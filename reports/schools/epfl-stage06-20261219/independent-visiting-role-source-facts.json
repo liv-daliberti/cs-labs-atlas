@@ -1,0 +1,3763 @@
+{
+  "schema_version": 1,
+  "school": "epfl",
+  "reviewer": "codex-epfl-visiting-role-review-20261220",
+  "reviewed_on": "2026-12-20T10:14:49.704414+00:00",
+  "decision": "source_facts_only_no_scientific_application_or_exact_repair_approval",
+  "bindings": {
+    "inventory_sha256": "6b1067d2147f5395b0f2a91c164e8718adb8e866a36ead91645736c5b37ec289",
+    "native_job": "33026033",
+    "students_sha256": "6b2c12d82f60665de35c63ae524d95eab73a7f283f91c25fce90efdeb3a4da5d",
+    "source_family_review_commit": "54fbad080",
+    "source_family_review_sha256": "4cda43d1e54beb6bff4ae27cc2bac2bd498c97b628a1a4f8ebce5dbad308290c"
+  },
+  "counts": {
+    "generated_signals_reviewed": 39,
+    "signal_primary_original_hashes_verified": 11,
+    "additional_original_hashes_verified": 3,
+    "extra_source_cohort_cases": 3,
+    "known_Yuanhao_case_already_in_signals": 3,
+    "current_Schwaller_postdoc_block_members_checked": 9,
+    "distinct_PI_name_pairs_reviewed": 40
+  },
+  "rules": [
+    "R-STU-17 visiting PhD/exchange/visiting student episodes are role visiting and membership, non-PhD statistics.",
+    "Own person-local role/currentness/date precedes accidental earlier or mixed heading; generic Visitors/visitor does not prove student status.",
+    "An undated former visitor is not dated by source capture year. An institution following year-dash is not an open-end programme.",
+    "Retain distinct current permanent PhD, past visiting and later postdoc/staff episodes; do not globally overwrite all roles.",
+    "Missing positive visiting proof is a hold, not proof that a person never visited; future 2027 author-note periods are not admissions."
+  ],
+  "ownership_scope": "Original sources are their named single-PI own lab/team/mentoring pages, separately checked in source-family review or explicit owner-caption source facts. Source-specific foreign internship at Universidad de Chile remains a school-scope hold. No per-person or global identity merge inferred.",
+  "cases": [
+    {
+      "signal_index": 0,
+      "pi": "Philippe Schwaller",
+      "name": "Taddäus Strunden",
+      "layer": "few-students-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Taddäus Strunden",
+        "role": "visiting",
+        "years": [
+          2026
+        ],
+        "relationship": "membership",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+        "quote": "Note Taddäus Strunden Since July 2026 From ETH Zürich",
+        "role_heading": "Visiting PhD Students",
+        "heading_quote": "Visiting PhD Students",
+        "source_degree_institution": "ETH Zürich",
+        "note": "Individually named hosted visiting doctoral student observed2026; screen-reader Note is excluded from the person name. No EPFL PhD degree or personal advising is asserted. Preserve other lab/school memberships separately.",
+        "lab_scoped_identity": true,
+        "reviewed_by": "codex-epfl-schwaller-precision-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "b019a170c5f63a78bd27cc05e2bb3ea95a8aa0d68730df29e945ba5275354ad9"
+      },
+      "source_sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+      "source_url": "https://schwallergroup.github.io/team.html",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://schwallergroup.github.io/team.html",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+        "fetched_at": "2026-11-29T11:34:08",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/work/student-recall-captures.sqlite",
+        "table": "live"
+      },
+      "original_person_local_contexts": [
+        "ober 2026 Research Engineers Jeremy Goumaz Shared with Prof. Maria Brbić Visiting PhD Students Note Taddäus Strunden Since July 2026 From ETH Zürich Note Luca Ruvo Since September 2026 From Vall d’Hebron Institute of Oncology (VHIO) Interns Note Duc Dat Dang Since February 2026 Note Artiom Hrynov Since July 2026 Note Octavian Susanu Since July "
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Own current Visiting PhD Students section: Taddäus Strunden Since July 2026 From ETH Zürich. R8 visiting membership correct; Note is interface text, not part of name. No EPFL PhD degree inferred.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:tadd-us-strunden-lab-eb9a779ce53b5b823e85",
+          "name": "Taddäus Strunden",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://schwallergroup.github.io/team.html",
+                  "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                  "quote": "Note Taddäus Strunden Since July 2026 From ETH Zürich"
+                }
+              ]
+            }
+          ],
+          "identityScope": "lab",
+          "fingerprint": "7f5c658ecc97dd87"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 1,
+      "pi": "Philippe Schwaller",
+      "name": "Luca Ruvo",
+      "layer": "few-students-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Luca Ruvo",
+        "role": "visiting",
+        "years": [
+          2026
+        ],
+        "relationship": "membership",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+        "quote": "Note Luca Ruvo Since September 2026 From Vall d’Hebron Institute of Oncology (VHIO)",
+        "role_heading": "Visiting PhD Students",
+        "heading_quote": "Visiting PhD Students",
+        "source_degree_institution": "Vall d’Hebron Institute of Oncology (VHIO)",
+        "note": "Individually named hosted visiting doctoral student observed2026; screen-reader Note is excluded from the person name. No EPFL PhD degree or personal advising is asserted. Preserve other lab/school memberships separately.",
+        "lab_scoped_identity": true,
+        "reviewed_by": "codex-epfl-schwaller-precision-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "b019a170c5f63a78bd27cc05e2bb3ea95a8aa0d68730df29e945ba5275354ad9"
+      },
+      "source_sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+      "source_url": "https://schwallergroup.github.io/team.html",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://schwallergroup.github.io/team.html",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+        "fetched_at": "2026-11-29T11:34:08",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/work/student-recall-captures.sqlite",
+        "table": "live"
+      },
+      "original_person_local_contexts": [
+        " Prof. Maria Brbić Visiting PhD Students Note Taddäus Strunden Since July 2026 From ETH Zürich Note Luca Ruvo Since September 2026 From Vall d’Hebron Institute of Oncology (VHIO) Interns Note Duc Dat Dang Since February 2026 Note Artiom Hrynov Since July 2026 Note Octavian Susanu Since July 2026 Note Louis Vasseur Since July 2026 Note Ma"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Own current Visiting PhD Students section: Luca Ruvo Since September 2026 From VHIO. R8 visiting membership correct; no home-degree awarding institution inferred merely from From label.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:luca-ruvo-lab-a3724ee2b3ce00f866f9",
+          "name": "Luca Ruvo",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://schwallergroup.github.io/team.html",
+                  "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                  "quote": "Note Luca Ruvo Since September 2026 From Vall d’Hebron Institute of Oncology (VHIO)"
+                }
+              ]
+            }
+          ],
+          "identityScope": "lab",
+          "fingerprint": "010f56f4406ceef1"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 2,
+      "pi": "Thomas Vidick",
+      "name": "Boyang Chen",
+      "layer": "few-students-evidence.json",
+      "layer_role": "other",
+      "original_layer_record": {
+        "name": "Boyang Chen",
+        "role": "other",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://www.epfl.ch/labs/qcc/members/",
+        "sha256": "527ba2cffb02ab33151343c5ba524f379a4a0f17bf5435b190ea8a5817492a46",
+        "quote": "Prof. Thomas Vidick Group Thomas Vidick Position Full Professor Office BC 110 [email protected] +41216931513 Chantal François Position Administrative Assistant Office BC 170 [email protected] +41216934318 Jonathan Conrad Position Postdoctoral Researcher Office BC 146 [email protected] +41216938141 Mehdi Aziz Jelassi Position Scientific Assistant Office BC 132 [email protected] Yupan Liu Position Postdoctoral Researcher Office BC 147 [email protected] +41216955615 Hamoon Mousavi Position Postdoctoral Researcher Office BC 146 [email protected] +41216938415 Petia Arabadjieva Position Doctoral Assistant Office BC 148 [email protected] +41216954100 Valentine Chloé Blanpain Position Doctoral Assistant Office BC 147 [email protected] +41216931043 Boyang Chen Position Doctoral Assistant",
+        "note": "visiting PhD student from Tsinghua University (10.26-10.27) listed as Doctoral Assistant"
+      },
+      "source_sha256": "527ba2cffb02ab33151343c5ba524f379a4a0f17bf5435b190ea8a5817492a46",
+      "source_url": "https://www.epfl.ch/labs/qcc/members/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://www.epfl.ch/labs/qcc/members/",
+        "url": "https://www.epfl.ch/labs/qcc/members/",
+        "sha256": "527ba2cffb02ab33151343c5ba524f379a4a0f17bf5435b190ea8a5817492a46",
+        "fetched_at": "2026-10-22T16:17:53+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "0 Valentine Chloé Blanpain Position Doctoral Assistant Office BC 147 [email protected] +41216931043 Boyang Chen Position Doctoral Assistant [email protected] Mark Nicholas Deaconu Position Doctoral Assistant Office BC 145 [email protected] +41216935131 Baocheng Sun Position Doctoral Assistant Office BC 146 [email protected] +41216936108 Av"
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Boyang Chen",
+          "href": "https://people.epfl.ch/boyang.chen?lang=en",
+          "parent": "Boyang Chen",
+          "heading": "Boyang Chen"
+        }
+      ],
+      "finding": "hold_visiting_subtype_unbound_author_note",
+      "source_safe_episode_role": null,
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Bound QCC original explicitly gives Boyang Chen Position Doctoral Assistant; it does not bind Tsinghua or10.26–10.27. Visiting Students exists only as navigation link. The source-record author note is not independent positive visiting proof. Retain positive current group observation; no 2027 relationship year or forced subtype until positive original visiting evidence.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_fb63df87203bb41e043a",
+          "name": "Boyang Chen",
+          "roles": [
+            "other",
+            "member"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "other",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/qcc/members/",
+                  "sha256": "527ba2cffb02ab33151343c5ba524f379a4a0f17bf5435b190ea8a5817492a46",
+                  "quote": "Prof. Thomas Vidick Group Thomas Vidick Position Full Professor Office BC 110 [email protected] +41216931513 Chantal François Position Administrative Assistant Office BC 170 [email protected] +41216934318 Jonathan Conrad Position Postdoctoral Researcher Office BC 146 [email protected] +41216938141 Mehdi Aziz Jelassi Position Scientific Assistant Office BC 132 [email protected] Yupan Liu Position Postdoctoral Researcher Office BC 147 [email protected] +41216955615 Hamoon Mousavi Position Postdoctoral Researcher Office BC 146 [email protected] +41216938415 Petia Arabadjieva Position Doctoral Assistant Office BC 148 [email protected] +41216954100 Valentine Chloé Blanpain Position Doctoral Assistant Office BC 147 [email protected] +41216931043 Boyang Chen Position Doctoral Assistant"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "member",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/qcc/members/",
+                  "sha256": "527ba2cffb02ab33151343c5ba524f379a4a0f17bf5435b190ea8a5817492a46",
+                  "quote": "Boyang Chen Position Doctoral"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "685e16abec9ecd7f"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 3,
+      "pi": "Ken Holstein",
+      "name": "Yuanhao Zhang",
+      "layer": "few-students-evidence.json",
+      "layer_role": "phd",
+      "original_layer_record": {
+        "name": "Yuanhao Zhang",
+        "role": "phd",
+        "years": [
+          2026
+        ],
+        "relationship": "membership",
+        "lab_scoped_identity": true,
+        "url": "https://www.thecoalalab.com/",
+        "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+        "quote": "Yuanhao Zhang Visiting PhD Researcher @ EPFL",
+        "additional_sources": [
+          {
+            "url": "https://www.thecoalalab.com/",
+            "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+            "quote": "Ken Holstein Lab Director"
+          },
+          {
+            "url": "https://www.thecoalalab.com/",
+            "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+            "quote": "The CoALA Lab is an interdisciplinary research group at EPFL ."
+          }
+        ],
+        "years_basis": "exact_current_owned_lab_section_capture",
+        "note": "Current EPFL lab membership observed2026-10-22 only. No degree conferral, programme span or personal advising inferred. Explicit visiting doctoral student; no EPFL degree asserted."
+      },
+      "source_sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+      "source_url": "https://www.thecoalalab.com/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://www.thecoalalab.com/",
+        "url": "https://www.thecoalalab.com/",
+        "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+        "fetched_at": "2026-10-22T19:04:46+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html;charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        " + Learning Sciences) Anna Sotnikova Postdoctoral Researcher @ EPFL (NLP + HCI + Learning Sciences) Yuanhao Zhang Visiting PhD Researcher @ EPFL (HCI + AI + Social Computing) Sarah Badr Masters Thesis Researcher @ EPFL (Data Science) Sandra Hünsch Administrative Assistant @ EPFL CoALA Alums (...or \"CoALums\", if you will) PhD Alicia DeVrio (C"
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Yuanhao Zhang",
+          "href": "https://yuanhaozhang.xyz/",
+          "parent": "Yuanhao Zhang Visiting PhD Researcher @ EPFL (HCI + AI + Social Computing)",
+          "heading": "People"
+        }
+      ],
+      "finding": "correct_only_this_episode_role",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Literal current Visiting PhD Researcher @ EPFL requires visiting membership under R-STU-17. R8 phd role on this 2026 episode is unsupported representation. Preserve current membership and lab-scoped identity; no EPFL degree/personal-adviser claim. Earlier source approval missed required representation and remains immutable provenance.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:yuanhao-zhang-lab-ecd3c893493ca8e23a61",
+          "name": "Yuanhao Zhang",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://www.thecoalalab.com/",
+                  "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                  "quote": "Yuanhao Zhang Visiting PhD Researcher @ EPFL"
+                },
+                {
+                  "url": "https://www.thecoalalab.com/",
+                  "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                  "quote": "Ken Holstein Lab Director"
+                },
+                {
+                  "url": "https://www.thecoalalab.com/",
+                  "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                  "quote": "The CoALA Lab is an interdisciplinary research group at EPFL ."
+                }
+              ]
+            }
+          ],
+          "identityScope": "lab",
+          "fingerprint": "c78d25bb9f496eea"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 4,
+      "pi": "Andrés Cristi",
+      "name": "Eugenio Cruz Ossa",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Eugenio Cruz Ossa",
+        "role": "visitor",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa",
+        "already_held": false,
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "2025), MSc in Computer Science. [ Soon PhD student at Columbia IEOR.] Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ET"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile is explicit person-local visiting proof; native visiting 2026 is supported.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:eugenio-cruz-ossa",
+          "name": "Eugenio Cruz Ossa",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "a4ccf4783a57592c"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 5,
+      "pi": "Andrés Cristi",
+      "name": "Tiago Oliveira Marques",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Tiago Oliveira Marques",
+        "role": "visitor",
+        "years": [
+          2025,
+          2025
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques",
+        "already_held": true,
+        "held_name": "Tiago Oliveira Marques",
+        "match": "exact",
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "s and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student a"
+      ],
+      "original_person_anchors": [],
+      "finding": "qualify_visiting_subtype_source_supports_intern",
+      "source_safe_episode_role": "intern",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Own entry says Jun-Aug 2025 summer intern, EPFL. Mixed Interns and Visiting Students heading and the preceding Eugenio visiting clause do not by themselves establish that Tiago was a visiting/exchange student. Source-safe literal internship; later Cambridge PhD is a destination, not EPFL programme or prior home-enrolment proof.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:tiago-oliveira-marques",
+          "name": "Tiago Oliveira Marques",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "2671d526dae2814d"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 6,
+      "pi": "Andrés Cristi",
+      "name": "Ioannis Dorkofikis",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Ioannis Dorkofikis",
+        "role": "visitor",
+        "years": [
+          2025,
+          2025
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis",
+        "already_held": true,
+        "held_name": "Ioannis Dorkofikis",
+        "match": "exact",
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at EN"
+      ],
+      "original_person_anchors": [],
+      "finding": "qualify_visiting_subtype_source_supports_intern",
+      "source_safe_episode_role": "intern",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Own entry says Jun-Aug 2025 summer intern, EPFL. Source-safe intern; later ETH PhD is destination only. Do not infer visiting subtype from another person or a mixed heading; preserve any independently supported visitor evidence separately.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:ioannis-dorkofikis",
+          "name": "Ioannis Dorkofikis",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "f5d4458b74cc63af"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 7,
+      "pi": "Andrés Cristi",
+      "name": "Alireza Danaei",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Alireza Danaei",
+        "role": "visitor",
+        "years": [
+          2024,
+          2024
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei",
+        "already_held": true,
+        "held_name": "Alireza Danaei",
+        "match": "exact",
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "ambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzot"
+      ],
+      "original_person_anchors": [],
+      "finding": "qualify_visiting_subtype_source_supports_intern",
+      "source_safe_episode_role": "intern",
+      "source_safe_years": [
+        2024
+      ],
+      "source_facts_and_qualifications": "Own entry says Jul-Sep 2024 summer intern, EPFL. Source-safe intern; later MIT PhD does not change this EPFL role or establish prior outside-student status. No personal research adviser inferred.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:alireza-danaei",
+          "name": "Alireza Danaei",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2024,
+                2024
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2024,
+                2024
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "c81e1d98674e7b20"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 8,
+      "pi": "Andrés Cristi",
+      "name": "Samuel Boite",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Samuel Boite",
+        "role": "visitor",
+        "years": [
+          2024,
+          2024
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite",
+        "already_held": false,
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "udent at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir (Fall 2025) Google Sites Report abuse Google Site"
+      ],
+      "original_person_anchors": [],
+      "finding": "hold_EPFL_scope_for_this_source_episode",
+      "source_safe_episode_role": "intern",
+      "source_safe_years": [
+        2024
+      ],
+      "source_facts_and_qualifications": "Own entry says Mar-Jun 2024 intern, Universidad de Chile. This is positive Chile internship/mentoring evidence, not a proven EPFL hosted episode. Hold the source-scoped EPFL claim absent independent EPFL proof; do not assert nonmembership or universal absence. Later ENS PhD is destination only.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:samuel-boite",
+          "name": "Samuel Boite",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2024,
+                2024
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "1c09ef9c7f7dce6c"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 9,
+      "pi": "Andrés Cristi",
+      "name": "Yifan Zhou",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Yifan Zhou",
+        "role": "visitor",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou",
+        "already_held": true,
+        "held_name": "Yifan Zhou",
+        "match": "exact",
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "uel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir (Fall 2025) Google Sites Report abuse Google Sites Report abuse"
+      ],
+      "original_person_anchors": [],
+      "finding": "source_role_student_not_inherited_visitor",
+      "source_safe_episode_role": "student",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Own Semester Projects heading and Yifan Zhou (Fall 2026) support degree-unspecified student membership; earlier visiting/intern heading is not this row. Current R8 other/visitor labels must be source-specifically reconciled, with student status retained.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:yifan-zhou",
+          "name": "Yifan Zhou",
+          "roles": [
+            "other",
+            "visitor"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "other",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Semester Projects Yifan Zhou (Fall 2026)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "visitor",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "24319142571ceed5"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 10,
+      "pi": "Andrés Cristi",
+      "name": "Yilin Kong",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Yilin Kong",
+        "role": "visitor",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong",
+        "already_held": true,
+        "held_name": "Yilin Kong",
+        "match": "exact",
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir (Fall 2025) Google Sites Report abuse Google Sites Report abuse"
+      ],
+      "original_person_anchors": [],
+      "finding": "source_role_student_not_inherited_visitor",
+      "source_safe_episode_role": "student",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Own Semester Projects: Yilin Kong (Spring 2026). Source supports student membership, degree unspecified; do not borrow preceding visiting heading or PhD destination from another student.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:yilin-kong",
+          "name": "Yilin Kong",
+          "roles": [
+            "other",
+            "visitor"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "other",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "visitor",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "5fd91b8f178e8e1e"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 11,
+      "pi": "Andrés Cristi",
+      "name": "Simone Palazzotto",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Simone Palazzotto",
+        "role": "visitor",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto",
+        "already_held": true,
+        "held_name": "Simone Palazzotto",
+        "match": "exact",
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        " Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir (Fall 2025) Google Sites Report abuse Google Sites Report abuse"
+      ],
+      "original_person_anchors": [],
+      "finding": "source_role_student_not_inherited_visitor",
+      "source_safe_episode_role": "student",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Own Semester Projects: Simone Palazzotto (Spring 2026). Generic student membership supported; no visiting, PhD or masters subtype supplied by this row.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:simone-palazzotto",
+          "name": "Simone Palazzotto",
+          "roles": [
+            "other",
+            "visitor"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "other",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "visitor",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "8ff812be2f9857a2"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 12,
+      "pi": "Andrés Cristi",
+      "name": "Elias Mir",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visitor",
+      "original_layer_record": {
+        "name": "Elias Mir",
+        "role": "visitor",
+        "years": [
+          2025,
+          2025
+        ],
+        "years_basis": "page",
+        "alumni": false,
+        "section": "Mentoring › Interns and Visiting Students",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir",
+        "already_held": true,
+        "held_name": "Elias Mir",
+        "match": "exact",
+        "aliases": []
+      },
+      "source_sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+      "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "url": "https://sites.google.com/view/andres-cristi/mentoring",
+        "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+        "fetched_at": "2026-10-22T16:18:49+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir (Fall 2025) Google Sites Report abuse Google Sites Report abuse"
+      ],
+      "original_person_anchors": [],
+      "finding": "source_role_student_not_inherited_visitor",
+      "source_safe_episode_role": "student",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Own Semester Projects: Elias Mir (Fall 2025). Keep 2025 and student status; no 2026 capture-date substitution, visitor label or degree inference from earlier sections.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:elias-mir",
+          "name": "Elias Mir",
+          "roles": [
+            "other",
+            "visitor"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "other",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir (Fall 2025)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visitor",
+              "sources": [
+                {
+                  "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                  "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                  "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "512d99b81c6dc1d8"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 13,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Palak Palak",
+      "layer": "labpage-evidence.json",
+      "layer_role": "phd",
+      "original_layer_record": {
+        "name": "Palak Palak",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "People › Interns and Visiting PhD students",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+        "quote": "Interns and Visiting PhD students Sayan Biswas Scientist [email protected] +41216938017 BC 166 Jade Garcia Bourrée Scientist [email protected] +41216934750 BC 166 Maxime Jacovella Doctoral Assistant [email protected] +41216958132 BC 106 Anne-Marie Kermarrec Full Professor [email protected] +41216931297 BC 162 Yunkai Liang Guest PhD Student [email protected] BC 102 Palak Palak",
+        "other_sources": [
+          {
+            "url": "https://people.epfl.ch/anne-marie.kermarrec",
+            "sha256": "c6405d45c2ebe83db7936bb3488ff73a715082d456e852ec95902d1c1b2b93a6",
+            "quote": "PhD Students Maxime Jacovella , Palak Palak",
+            "name_as_written": "Palak Palak",
+            "role": "phd",
+            "years": [
+              2026,
+              2026
+            ]
+          }
+        ],
+        "already_held": true,
+        "held_name": "Palak Palak",
+        "match": "exact",
+        "aliases": []
+      },
+      "source_sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+      "source_url": "https://www.epfl.ch/labs/sacs/people/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://www.epfl.ch/labs/sacs/people/",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+        "fetched_at": "2026-10-22T18:48:24+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "essor [email protected] +41216931297 BC 162 Yunkai Liang Guest PhD Student [email protected] BC 102 Palak Palak Doctoral Assistant [email protected] +41216957380 BC 168 Rafael Pires Scientist [email protected] +41216931965 BC 164 Ramya Narasimha Prabhu Doctoral Assistant [email protected] +41216954113 BC 102 Mathis Randl Doctoral Assistant"
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Palak Palak",
+          "href": "https://people.epfl.ch/palak.palak?lang=en",
+          "parent": "Palak Palak Doctoral Assistant [email protected] +41216957380 BC 168",
+          "heading": ""
+        }
+      ],
+      "finding": "false_visiting_signal_preserve_permanent_PhD",
+      "source_safe_episode_role": "phd",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Palak is in the manual PhD Students list and own official profile; own card Doctoral Assistant agrees. The entire appended card grid appears after mixed Interns and Visiting PhD students heading, even the professor. That incidental heading cannot convert Palak to visiting.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_c030f86a81c4cbf4a6b6",
+          "name": "Palak Palak",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/sacs/people/",
+                  "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+                  "quote": "Interns and Visiting PhD students Sayan Biswas Scientist [email protected] +41216938017 BC 166 Jade Garcia Bourrée Scientist [email protected] +41216934750 BC 166 Maxime Jacovella Doctoral Assistant [email protected] +41216958132 BC 106 Anne-Marie Kermarrec Full Professor [email protected] +41216931297 BC 162 Yunkai Liang Guest PhD Student [email protected] BC 102 Palak Palak"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2026
+              ],
+              "role": "phd",
+              "years_basis": "owned_current_PhD_section_capture",
+              "programme_span_not_asserted": true,
+              "sources": [
+                {
+                  "url": "https://people.epfl.ch/anne-marie.kermarrec?lang=en",
+                  "sha256": "eae1e7df7e7bba885bf1ef893baed90f72b826c82fa269f06d904045d484aaf7",
+                  "quote": "Palak Palak"
+                },
+                {
+                  "url": "https://people.epfl.ch/anne-marie.kermarrec?lang=en",
+                  "sha256": "eae1e7df7e7bba885bf1ef893baed90f72b826c82fa269f06d904045d484aaf7",
+                  "quote": "PhD Students"
+                }
+              ]
+            }
+          ],
+          "corrections": [
+            {
+              "action": "replace_relations",
+              "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+              "evidence": [
+                {
+                  "url": "https://www.epfl.ch/labs/sacs/people/",
+                  "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+                  "quote": "Interns and Visiting PhD students Sayan Biswas Scientist [email protected] +41216938017 BC 166 Jade Garcia Bourrée Scientist [email protected] +41216934750 BC 166 Maxime Jacovella Doctoral Assistant [email protected] +41216958132 BC 106 Anne-Marie Kermarrec Full Professor [email protected] +41216931297 BC 162 Yunkai Liang Guest PhD Student [email protected] BC 102 Palak Palak"
+                },
+                {
+                  "url": "https://people.epfl.ch/anne-marie.kermarrec?lang=en",
+                  "sha256": "eae1e7df7e7bba885bf1ef893baed90f72b826c82fa269f06d904045d484aaf7",
+                  "quote": "Palak Palak"
+                },
+                {
+                  "url": "https://people.epfl.ch/anne-marie.kermarrec?lang=en",
+                  "sha256": "eae1e7df7e7bba885bf1ef893baed90f72b826c82fa269f06d904045d484aaf7",
+                  "quote": "PhD Students"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "ba903dfbdaf090c2"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 14,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Yulong Tang",
+      "layer": "labpage-evidence.json",
+      "layer_role": "phd",
+      "original_layer_record": {
+        "name": "Yulong Tang",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "People › Interns and Visiting PhD students",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+        "quote": "Yulong Tang Doctoral",
+        "already_held": false,
+        "aliases": []
+      },
+      "source_sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+      "source_url": "https://www.epfl.ch/labs/sacs/people/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://www.epfl.ch/labs/sacs/people/",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+        "fetched_at": "2026-10-22T18:48:24+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "+41216934271 BC 102 Madeleine Robert Administrative Assistant [email protected] +41216937521 BC 347 Yulong Tang Doctoral Assistant [email protected] +41216938377 BC 168 Rasmus Moorits Veski Doctoral Assistant [email protected] +41216933464 BC 168 Marinus Abraham de Vos Scientist [email protected] +41216936145 BC 164 Milos Vujasinovic Docto"
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Yulong Tang",
+          "href": "https://people.epfl.ch/yulong.tang?lang=en",
+          "parent": "Yulong Tang Doctoral Assistant [email protected] +41216938377 BC 168",
+          "heading": ""
+        }
+      ],
+      "finding": "false_visiting_signal_own_current_doctoral_title",
+      "source_safe_episode_role": "phd",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Own Yulong Tang Doctoral Assistant card supports current doctoral membership; no person-local visiting clause was recovered. Incidental mixed heading above the appended grid is not visiting proof. No programme start inferred.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_73882c9b88eefe6eff2d",
+          "name": "Yulong Tang",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/sacs/people/",
+                  "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+                  "quote": "Yulong Tang Doctoral"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "aa5b88bbb3021ffa"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 15,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Rasmus Moorits Veski",
+      "layer": "labpage-evidence.json",
+      "layer_role": "phd",
+      "original_layer_record": {
+        "name": "Rasmus Moorits Veski",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "People › Interns and Visiting PhD students",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+        "quote": "Rasmus Moorits Veski (MSc",
+        "already_held": false,
+        "aliases": []
+      },
+      "source_sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+      "source_url": "https://www.epfl.ch/labs/sacs/people/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://www.epfl.ch/labs/sacs/people/",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+        "fetched_at": "2026-10-22T18:48:24+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "EDIC fellow) Palak (EDIC fellow) Maxime Jacovella (EDIC fellow) Master Thesis and Semester Projects Rasmus Moorits Veski (MSc Semester Project) Matisse van Schalkwijk (MSc Semester Project) Igor Pavlovic (MSc Semester Project) Zimu Zhao (MSc Semester Project) Carla Vila (MSc Exchange Semester Project) Interns and Visiting PhD students Sayan Biswas ",
+        "protected] +41216937521 BC 347 Yulong Tang Doctoral Assistant [email protected] +41216938377 BC 168 Rasmus Moorits Veski Doctoral Assistant [email protected] +41216933464 BC 168 Marinus Abraham de Vos Scientist [email protected] +41216936145 BC 164 Milos Vujasinovic Doctoral Assistant [email protected] +41216937002 BC 106"
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Rasmus Moorits Veski",
+          "href": "https://people.epfl.ch/rasmus.veski?lang=en",
+          "parent": "Rasmus Moorits Veski Doctoral Assistant [email protected] +41216933464 BC 168",
+          "heading": ""
+        }
+      ],
+      "finding": "hold_person_local_degree_role_conflict",
+      "source_safe_episode_role": "student",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Original manual Master Thesis and Semester Projects list says Rasmus Moorits Veski (MSc Semester Project); appended card says Doctoral Assistant. Native phd 2026 source quote is truncated Rasmus...(MSc. Preserve both positive source observations, hold an exclusive continuing-PhD/personal-advising interpretation, and use generic student membership only if exact proposal retains the unresolved degree/source-role conflict. Do not force visiting or erase the observed doctoral title.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_7058dc075d39d242e366",
+          "name": "Rasmus Moorits Veski",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/sacs/people/",
+                  "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+                  "quote": "Rasmus Moorits Veski (MSc"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "04a880289a969b92"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 16,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "David Kerriou",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "David Kerriou",
+        "role": "visiting",
+        "years": [
+          2025,
+          2025
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "People › Interns and Visiting PhD students",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "capture_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+        "quote": "Interns and Visiting PhD students David Kerriou",
+        "note": "listed in the 2025 Wayback capture of the page",
+        "other_sources": [
+          {
+            "url": "https://www.epfl.ch/labs/sacs/people/",
+            "capture_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+            "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+            "quote": "David Pierre Kerriou External Student",
+            "name_as_written": "David Pierre Kerriou",
+            "role": "visiting",
+            "years": [
+              2025,
+              2025
+            ]
+          }
+        ],
+        "already_held": false,
+        "aliases": [
+          "David Pierre Kerriou"
+        ],
+        "relationship": "membership",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+      "source_url": "https://www.epfl.ch/labs/sacs/people/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+        "fetched_at": "2026-10-22T21:23:54+00:00",
+        "status": 200,
+        "year": 2025,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "n Tranie (BSc Semester Project) Tom Jurien (BSc Semester Project) Interns and Visiting PhD students David Kerriou (Master’s student from École polytechnique, France) Thomas Pouponneau (Master’s student from École polytechnique, France) Dimitri Lerévérend (PhD student from INRIA Rennes) Sami Omar Charles Abuzakuk Doctoral Assistant [email pro",
+        "1 21 693 86 40 BC 102 Anne-Marie Kermarrec Full Professor [email protected] +41 21 693 12 97 BC 162 David Pierre Kerriou External Student [email protected] BC 163 Dimitri Nicolas Paul Lerévérend Guest PhD Student [email protected] BC 106 Rafael Pereira Pires Scientist [email protected] +41 21 693 47 79 BC 164 Diana Andreea Petrescu Doctoral Assista"
+      ],
+      "original_person_anchors": [
+        {
+          "name": "David Pierre Kerriou",
+          "href": "https://people.epfl.ch/david.kerriou?lang=en",
+          "parent": "David Pierre Kerriou External Student [email protected] BC 163",
+          "heading": ""
+        }
+      ],
+      "finding": "retain_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Master’s student from École polytechnique, France in the current hosted section plus same-person External Student card establishes hosted external student; native visiting 2025 supported. Raw short/full names are bound by person URI; no global identity merge.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:david-kerriou",
+          "name": "David Kerriou",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+                  "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+                  "quote": "Interns and Visiting PhD students David Kerriou"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "e64b5888fcff777d"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 17,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Thomas Pouponneau",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Thomas Pouponneau",
+        "role": "visiting",
+        "years": [
+          2025,
+          2025
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "People › Interns and Visiting PhD students",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "capture_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+        "quote": "Interns and Visiting PhD students David Kerriou (Master’s student from École polytechnique, France) Thomas Pouponneau",
+        "note": "listed in the 2025 Wayback capture of the page",
+        "other_sources": [
+          {
+            "url": "https://www.epfl.ch/labs/sacs/people/",
+            "capture_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+            "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+            "quote": "Thomas Pierre Vicent Pouponneau External Student",
+            "name_as_written": "Thomas Pierre Vicent Pouponneau",
+            "role": "visiting",
+            "years": [
+              2025,
+              2025
+            ]
+          }
+        ],
+        "already_held": false,
+        "aliases": [
+          "Thomas Pierre Vicent Pouponneau"
+        ],
+        "relationship": "membership",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+      "source_url": "https://www.epfl.ch/labs/sacs/people/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+        "fetched_at": "2026-10-22T21:23:54+00:00",
+        "status": 200,
+        "year": 2025,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "Interns and Visiting PhD students David Kerriou (Master’s student from École polytechnique, France) Thomas Pouponneau (Master’s student from École polytechnique, France) Dimitri Lerévérend (PhD student from INRIA Rennes) Sami Omar Charles Abuzakuk Doctoral Assistant [email protected] +41 21 693 33 73 BC 102 Sayan Biswas Scientist [email protecte",
+        "93 47 79 BC 164 Diana Andreea Petrescu Doctoral Assistant [email protected] +41 21 693 54 94 BC 106 Thomas Pierre Vicent Pouponneau External Student [email protected] BC 163 Mathis Benjamin Manuel Randl Doctoral Assistant [email protected] +41 21 693 42 71 BC 102 Madeleine Robert Administrative Assistant [email protected] +41 21 693 75 21 BC 347 Rishi Sharma "
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Thomas Pierre Vicent Pouponneau",
+          "href": "https://people.epfl.ch/thomas.pouponneau?lang=en",
+          "parent": "Thomas Pierre Vicent Pouponneau External Student [email protected] BC 163",
+          "heading": ""
+        }
+      ],
+      "finding": "retain_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Thomas Pouponneau Master’s student from École polytechnique, France and same-person External Student card establish hosted external student. Native visiting 2025 supported; archive year 2025, not 2026 retrieval.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:thomas-pouponneau",
+          "name": "Thomas Pouponneau",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+                  "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+                  "quote": "Interns and Visiting PhD students David Kerriou (Master’s student from École polytechnique, France) Thomas Pouponneau"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "39e177523371938d"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 18,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Dimitri Lerévérend",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Dimitri Lerévérend",
+        "role": "visiting",
+        "years": [
+          2025,
+          2025
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "People › Interns and Visiting PhD students",
+        "url": "https://www.epfl.ch/labs/sacs/people/",
+        "capture_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+        "quote": "Interns and Visiting PhD students David Kerriou (Master’s student from École polytechnique, France) Thomas Pouponneau (Master’s student from École polytechnique, France) Dimitri Lerévérend",
+        "note": "listed in the 2025 Wayback capture of the page",
+        "other_sources": [
+          {
+            "url": "https://www.epfl.ch/labs/sacs/people/",
+            "capture_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+            "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+            "quote": "Dimitri Nicolas Paul Lerévérend Guest PhD",
+            "name_as_written": "Dimitri Nicolas Paul Lerévérend",
+            "role": "visiting",
+            "years": [
+              2025,
+              2025
+            ]
+          }
+        ],
+        "already_held": false,
+        "aliases": [
+          "Dimitri Nicolas Paul Lerévérend"
+        ],
+        "relationship": "membership",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+      "source_url": "https://www.epfl.ch/labs/sacs/people/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+        "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+        "fetched_at": "2026-10-22T21:23:54+00:00",
+        "status": 200,
+        "year": 2025,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        " École polytechnique, France) Thomas Pouponneau (Master’s student from École polytechnique, France) Dimitri Lerévérend (PhD student from INRIA Rennes) Sami Omar Charles Abuzakuk Doctoral Assistant [email protected] +41 21 693 33 73 BC 102 Sayan Biswas Scientist [email protected] +41 21 693 80 17 BC 166 Akash Balasaheb Dhasade Doctoral Assistant [",
+        "l protected] +41 21 693 12 97 BC 162 David Pierre Kerriou External Student [email protected] BC 163 Dimitri Nicolas Paul Lerévérend Guest PhD Student [email protected] BC 106 Rafael Pereira Pires Scientist [email protected] +41 21 693 47 79 BC 164 Diana Andreea Petrescu Doctoral Assistant [email protected] +41 21 693 54 94 BC 106 Thomas Pierre Vicent Pouponne"
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Dimitri Nicolas Paul Lerévérend",
+          "href": "https://people.epfl.ch/dimitri.lereverend?lang=en",
+          "parent": "Dimitri Nicolas Paul Lerévérend Guest PhD Student [email protected] BC 106",
+          "heading": ""
+        }
+      ],
+      "finding": "retain_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Person-local PhD student from INRIA Rennes plus same-person Guest PhD Student card explicitly supports visiting, not permanent EPFL doctoral programme.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:dimitri-ler-v-rend",
+          "name": "Dimitri Lerévérend",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20250519141844id_/https://www.epfl.ch/labs/sacs/people/",
+                  "sha256": "6c0abedae79f7bf84fa47f7321857a6a71ad1fd54a9d99f7b546e919d5c77bff",
+                  "quote": "Interns and Visiting PhD students David Kerriou (Master’s student from École polytechnique, France) Thomas Pouponneau (Master’s student from École polytechnique, France) Dimitri Lerévérend"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "2427f0c20e142076"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 19,
+      "pi": "Haitham Al Hassanieh",
+      "name": "Bei Ouyang",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Bei Ouyang",
+        "role": "visiting",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "People › Visiting PhD Students",
+        "url": "https://sens.epfl.ch/people.html",
+        "sha256": "3186157800cda47bd7d0a4b23007b99ec1b4c764ee86cc32d137dace4db76b80",
+        "quote": "Visiting PhD Students Bei Ouyang",
+        "already_held": false,
+        "aliases": [],
+        "relationship": "membership",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "3186157800cda47bd7d0a4b23007b99ec1b4c764ee86cc32d137dace4db76b80",
+      "source_url": "https://sens.epfl.ch/people.html",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://sens.epfl.ch/people.html",
+        "url": "https://sens.epfl.ch/people.html",
+        "sha256": "3186157800cda47bd7d0a4b23007b99ec1b4c764ee86cc32d137dace4db76b80",
+        "fetched_at": "2026-10-22T18:58:28+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "f Arman Maghsoudnia Raphael Cannatà Aoyu Gong Jiachen (Victor) Lu Eduard Vlad Visiting PhD Students Bei Ouyang Master Students Giovanni Luigi Ranieri Oliver Daoud Marta Sierra Segovia Emile Schüpbach Luna Raithle Quan Zhang External Expert Dan Mihai Dumitriu Administrative Assistant Lena Farneman Andersson Lab Alumni Post-docs & PhD Stude"
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Bei Ouyang",
+          "href": "https://networks.imdea.org/team/imdea-networks-team/people/bei-ouyang/",
+          "parent": "Bei Ouyang",
+          "heading": "Visiting PhD Students"
+        }
+      ],
+      "finding": "retain_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Own SENS Visiting PhD Students section names Bei Ouyang, linked to IMDEA profile. Native visiting 2026 supported; no EPFL degree inferred.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_32c500d3889ffe9d3ee2",
+          "name": "Bei Ouyang",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://sens.epfl.ch/people.html",
+                  "sha256": "3186157800cda47bd7d0a4b23007b99ec1b4c764ee86cc32d137dace4db76b80",
+                  "quote": "Visiting PhD Students Bei Ouyang"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "2ac40ad4ef20ff21"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 20,
+      "pi": "Mathias Payer",
+      "name": "Qiang Liu",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Qiang Liu",
+        "already_held": false,
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Qiang Liu (visiting PhD student from Zhejiang University, fall '21 and spring '22)",
+        "role": "visiting",
+        "years": [
+          2021,
+          2022
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "g? A: Come play with the (EPFL) polygl0ts . Meet the members of the HexHive Mathias Payer Professor Qiang Liu Post Doc Qinying Wang Post Doc Luca Di Bartolomeo PhD Candidate Florian Hofhammer PhD Candidate Tao Lyu PhD Candidate Zhiyao Feng PhD Candidate Chibin Zhang PhD Candidate Philipp Mao PhD Candidate Han Zheng PhD Candidate Rafaila ",
+        "heng (visiting MSc student from University of Chinese Academy of Sciences, spring '22 and fall '22) Qiang Liu (visiting PhD student from Zhejiang University, fall '21 and spring '22) Majid Salehi (visiting PhD student from KU Leuven, fall '21) Anil Kurmus (visiting researcher, fall '19) Sushant Dinesh (PhD student/ MSc thesis , graduated"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_distinct_visiting_and_later_postdoc",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2021,
+        2022
+      ],
+      "source_facts_and_qualifications": "Own past entry explicitly visiting PhD from Zhejiang, fall21 and spring22. Current 2025/2026 cards independently say Post Doc. Keep both typed episodes; never globally force the later postdoc to visiting.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_8bf7b0555e81d9e7adf0",
+          "name": "Qiang Liu",
+          "roles": [
+            "postdoc",
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2026
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Qiang Liu Post Doc"
+                },
+                {
+                  "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+                  "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+                  "quote": "Qiang Liu Post Doc"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2021,
+                2022
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Qiang Liu (visiting PhD student from Zhejiang University, fall '21 and spring '22)"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "8ebfee51ffa0b2b9"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 21,
+      "pi": "Mathias Payer",
+      "name": "Qinying Wang",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Qinying Wang",
+        "already_held": false,
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Qinying Wang (visiting PhD student from Zhejiang University, spring '23 and fall '23)",
+        "role": "visiting",
+        "years": [
+          2023,
+          2023
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "h the (EPFL) polygl0ts . Meet the members of the HexHive Mathias Payer Professor Qiang Liu Post Doc Qinying Wang Post Doc Luca Di Bartolomeo PhD Candidate Florian Hofhammer PhD Candidate Tao Lyu PhD Candidate Zhiyao Feng PhD Candidate Chibin Zhang PhD Candidate Philipp Mao PhD Candidate Han Zheng PhD Candidate Rafaila Galanopoulou PhD Candi",
+        "1 to fall '23) Yishun Zeng (visiting PhD student from Tsinghua University, spring '23 and fall '23) Qinying Wang (visiting PhD student from Zhejiang University, spring '23 and fall '23) Zhiyuan Jiang (virtual visiting PhD student from NUDT, fall '21 to spring '22) Jianhao Xu (visiting PhD student from Nanjing University, fall '22 and spring"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_distinct_visiting_and_later_postdoc",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2023
+      ],
+      "source_facts_and_qualifications": "Own visiting PhD spring23/fall23 is separate from actual Post Doc 2025/2026 cards. Native split is correct.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_e8de58c921af53b92e45",
+          "name": "Qinying Wang",
+          "roles": [
+            "postdoc",
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2026
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Qinying Wang Post Doc"
+                },
+                {
+                  "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+                  "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+                  "quote": "Qinying Wang Post Doc"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2023,
+                2023
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Qinying Wang (visiting PhD student from Zhejiang University, spring '23 and fall '23)"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "0cac559d1b908ade"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 22,
+      "pi": "Mathias Payer",
+      "name": "Han Zheng",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Han Zheng",
+        "already_held": true,
+        "held_name": "Han Zheng",
+        "match": "exact",
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Han Zheng (visiting MSc student from University of Chinese Academy of Sciences, spring '22 and fall '22)",
+        "role": "visiting",
+        "years": [
+          2022,
+          2022
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "ao Lyu PhD Candidate Zhiyao Feng PhD Candidate Chibin Zhang PhD Candidate Philipp Mao PhD Candidate Han Zheng PhD Candidate Rafaila Galanopoulou PhD Candidate Claudio Migliorelli PhD Candidate Eduard Vlad PhD Candidate Yiwen Xu PhD Candidate Sofia Saltovskaia PhD Candidate Shibo Ai PhD Student Miloš Medić MSc Research Scholar Natascha Fo",
+        "from BU, fall '21 and spring '22) Hossein Moghaddas (MSc research scholar, fall '21 and spring '22) Han Zheng (visiting MSc student from University of Chinese Academy of Sciences, spring '22 and fall '22) Qiang Liu (visiting PhD student from Zhejiang University, fall '21 and spring '22) Majid Salehi (visiting PhD student from KU Leuven, "
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_distinct_visiting_and_later_permanent_PhD",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2022
+      ],
+      "source_facts_and_qualifications": "Own visiting MSc spring22/fall22 is separate from actual PhD Candidate 2025/2026 cards and owned current PhD profile. Native visiting 2022 plus permanent PhD 2025/2026 is preserved; no global visiting override.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_dd3244a9c31dc354ab3a",
+          "name": "Han Zheng",
+          "roles": [
+            "phd",
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Han Zheng PhD Candidate"
+                },
+                {
+                  "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+                  "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+                  "quote": "Han Zheng PhD Candidate"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2022,
+                2022
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Han Zheng (visiting MSc student from University of Chinese Academy of Sciences, spring '22 and fall '22)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2026
+              ],
+              "role": "phd",
+              "years_basis": "owned_current_PhD_section_capture",
+              "programme_span_not_asserted": true,
+              "sources": [
+                {
+                  "url": "https://people.epfl.ch/mathias.payer?lang=en",
+                  "sha256": "e4ac83881f5069df8e6d8edc3f3034b26fe81cd1c68329040278fc5ed07178ca",
+                  "quote": "Han Zheng"
+                },
+                {
+                  "url": "https://people.epfl.ch/mathias.payer?lang=en",
+                  "sha256": "e4ac83881f5069df8e6d8edc3f3034b26fe81cd1c68329040278fc5ed07178ca",
+                  "quote": "PhD Students"
+                }
+              ]
+            }
+          ],
+          "corrections": [
+            {
+              "action": "replace_relations",
+              "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+              "evidence": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Han Zheng PhD Candidate"
+                },
+                {
+                  "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+                  "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+                  "quote": "Han Zheng PhD Candidate"
+                },
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Han Zheng (visiting MSc student from University of Chinese Academy of Sciences, spring '22 and fall '22)"
+                },
+                {
+                  "url": "https://people.epfl.ch/mathias.payer?lang=en",
+                  "sha256": "e4ac83881f5069df8e6d8edc3f3034b26fe81cd1c68329040278fc5ed07178ca",
+                  "quote": "Han Zheng"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "d65b5bc3b993dde9"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 23,
+      "pi": "Mathias Payer",
+      "name": "Yi Xiang",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Yi Xiang",
+        "already_held": false,
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Yi Xiang (visiting PhD student from Zhejiang University, spring '25 and fall '25)",
+        "role": "visiting",
+        "years": [
+          2025,
+          2025
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "b: Huawei Past visitors and researchers: Rokhaya Fall (MSc research scholar fall '24 to spring '25) Yi Xiang (visiting PhD student from Zhejiang University, spring '25 and fall '25) Dariia Kharytonova (MSc research scholar, fall '24 to spring '25) Zezhong Ren (visiting PhD student from University of Chinese Academy of Science, spring '2"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_dated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Own past visitor entry explicitly spring25/fall25; date is 2025, not current capture 2026.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_21d362755fc0d7821a15",
+          "name": "Yi Xiang",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Yi Xiang (visiting PhD student from Zhejiang University, spring '25 and fall '25)"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "b0c95e179f95cbae"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 24,
+      "pi": "Mathias Payer",
+      "name": "Zezhong Ren",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Zezhong Ren",
+        "already_held": false,
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Zezhong Ren (visiting PhD student from University of Chinese Academy of Science, spring '24 and fall '24)",
+        "role": "visiting",
+        "years": [
+          2024,
+          2024
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "versity, spring '25 and fall '25) Dariia Kharytonova (MSc research scholar, fall '24 to spring '25) Zezhong Ren (visiting PhD student from University of Chinese Academy of Science, spring '24 and fall '24) Zheyu Ma (visiting PhD student from Tsinghia University, spring '24 and fall '24) Zurab Tsinadze (MSc research scholar, fall '22 to spr"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_dated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2024
+      ],
+      "source_facts_and_qualifications": "Own past visitor entry explicitly spring24/fall24. Preserve printed 2024 membership; no capture 2026 substitution.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:zezhong-ren",
+          "name": "Zezhong Ren",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2024,
+                2024
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Zezhong Ren (visiting PhD student from University of Chinese Academy of Science, spring '24 and fall '24)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+                  "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+                  "quote": "Zezhong Ren Visiting Student"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "1d294a089b7395db"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 25,
+      "pi": "Mathias Payer",
+      "name": "Zezhong Ren",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Zezhong Ren",
+        "already_held": false,
+        "aliases": [],
+        "url": "http://hexhive.epfl.ch/",
+        "capture_url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+        "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+        "quote": "Zezhong Ren Visiting Student",
+        "role": "visiting",
+        "years": [
+          2025,
+          2025
+        ],
+        "relationship": "membership",
+        "alumni": false,
+        "years_basis": "capture_date",
+        "section": "Meet the members of the HexHive",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+      "source_url": "http://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+        "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+        "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+        "fetched_at": "2026-10-22T21:46:06+00:00",
+        "status": 200,
+        "year": 2025,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "Dariia Kharytonova MSc Research Scholar Rokhaya Fall MSc Research Scholar Zheyu Ma Visiting Student Zezhong Ren Visiting Student Natascha Fontana Administrative Assistant Graduated PhD students and Post Docs Flavio Toffalini Post Doc, fall '21 to fall '24 First job: asst prof at RUB Andrés Sanchez Researcher, fall '19 to spring '24 First j"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_separate_actual2025_current_observation",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Exact January 2025 original current Meet the members card says Zezhong Ren Visiting Student. No same-page past/departure entry for him was found. Later 2026 alumni text prints a 2024 episode; it does not erase this independent 2025 observation or prove a continuous 2024–2025 programme.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:zezhong-ren",
+          "name": "Zezhong Ren",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2024,
+                2024
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Zezhong Ren (visiting PhD student from University of Chinese Academy of Science, spring '24 and fall '24)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+                  "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+                  "quote": "Zezhong Ren Visiting Student"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "1d294a089b7395db"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 26,
+      "pi": "Mathias Payer",
+      "name": "Zheyu Ma",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Zheyu Ma",
+        "already_held": false,
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Zheyu Ma (visiting PhD student from Tsinghia University, spring '24 and fall '24)",
+        "role": "visiting",
+        "years": [
+          2024,
+          2024
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "g Ren (visiting PhD student from University of Chinese Academy of Science, spring '24 and fall '24) Zheyu Ma (visiting PhD student from Tsinghia University, spring '24 and fall '24) Zurab Tsinadze (MSc research scholar, fall '22 to spring '24) Duo Xu (MSc research scholar, fall '21 to fall '23) Yishun Zeng (visiting PhD student from Tsi"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_dated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2024
+      ],
+      "source_facts_and_qualifications": "Own past visitor entry explicitly spring24/fall24. No 2026 capture-date membership.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_98933203fc54d5cd648e",
+          "name": "Zheyu Ma",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2024,
+                2024
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Zheyu Ma (visiting PhD student from Tsinghia University, spring '24 and fall '24)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+                  "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+                  "quote": "Zheyu Ma Visiting Student"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "b5d94cc613470f59"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 27,
+      "pi": "Mathias Payer",
+      "name": "Zheyu Ma",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Zheyu Ma",
+        "already_held": false,
+        "aliases": [],
+        "url": "http://hexhive.epfl.ch/",
+        "capture_url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+        "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+        "quote": "Zheyu Ma Visiting Student",
+        "role": "visiting",
+        "years": [
+          2025,
+          2025
+        ],
+        "relationship": "membership",
+        "alumni": false,
+        "years_basis": "capture_date",
+        "section": "Meet the members of the HexHive",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+      "source_url": "http://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+        "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+        "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+        "fetched_at": "2026-10-22T21:46:06+00:00",
+        "status": 200,
+        "year": 2025,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        " Galanopoulou PhD Student Dariia Kharytonova MSc Research Scholar Rokhaya Fall MSc Research Scholar Zheyu Ma Visiting Student Zezhong Ren Visiting Student Natascha Fontana Administrative Assistant Graduated PhD students and Post Docs Flavio Toffalini Post Doc, fall '21 to fall '24 First job: asst prof at RUB Andrés Sanchez Researcher, f"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_separate_actual2025_current_observation",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2025
+      ],
+      "source_facts_and_qualifications": "Exact January 2025 current Meet the members card says Zheyu Ma Visiting Student. Later 2026 printed 2024 alumni episode is separate; no same-page departure contradiction in 2025, no inferred continuous programme.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_98933203fc54d5cd648e",
+          "name": "Zheyu Ma",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2024,
+                2024
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Zheyu Ma (visiting PhD student from Tsinghia University, spring '24 and fall '24)"
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20250121185856id_/http://hexhive.epfl.ch/",
+                  "sha256": "56205b4579c36386d7d89ce1ab388e3395cda51839f7b5e8bbda5583ac47c200",
+                  "quote": "Zheyu Ma Visiting Student"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "b5d94cc613470f59"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 28,
+      "pi": "Mathias Payer",
+      "name": "Yishun Zeng",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Yishun Zeng",
+        "already_held": false,
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Yishun Zeng (visiting PhD student from Tsinghua University, spring '23 and fall '23)",
+        "role": "visiting",
+        "years": [
+          2023,
+          2023
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        " (MSc research scholar, fall '22 to spring '24) Duo Xu (MSc research scholar, fall '21 to fall '23) Yishun Zeng (visiting PhD student from Tsinghua University, spring '23 and fall '23) Qinying Wang (visiting PhD student from Zhejiang University, spring '23 and fall '23) Zhiyuan Jiang (virtual visiting PhD student from NUDT, fall '21 to spr"
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_dated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2023
+      ],
+      "source_facts_and_qualifications": "Own visiting PhD entry explicitly spring23/fall23, not capture 2026.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_e5cf18d96c94dba4ebe8",
+          "name": "Yishun Zeng",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2023,
+                2023
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Yishun Zeng (visiting PhD student from Tsinghua University, spring '23 and fall '23)"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "749fddabd377c15c"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 29,
+      "pi": "Mathias Payer",
+      "name": "Jianhao Xu",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Jianhao Xu",
+        "already_held": false,
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Jianhao Xu (visiting PhD student from Nanjing University, fall '22 and spring '23)",
+        "role": "visiting",
+        "years": [
+          2022,
+          2023
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "ng '23 and fall '23) Zhiyuan Jiang (virtual visiting PhD student from NUDT, fall '21 to spring '22) Jianhao Xu (visiting PhD student from Nanjing University, fall '22 and spring '23) Manuel Egele (visiting faculty during his sabbatical from BU, fall '21 and spring '22) Hossein Moghaddas (MSc research scholar, fall '21 and spring '22) Han "
+      ],
+      "original_person_anchors": [
+        {
+          "name": "Jianhao Xu",
+          "href": "https://www.xujianhao.top/",
+          "parent": "Jianhao Xu (visiting PhD student from Nanjing University, fall '22 and spring '23)",
+          "heading": "Past visitors and researchers:"
+        }
+      ],
+      "finding": "retain_dated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2022,
+        2023
+      ],
+      "source_facts_and_qualifications": "Own visiting PhD entry explicitly fall22 and spring23. Preserve both printed year components; no capture 2026 substitution.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_3db048a54cd8dc5aa77b",
+          "name": "Jianhao Xu",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2022,
+                2023
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Jianhao Xu (visiting PhD student from Nanjing University, fall '22 and spring '23)"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "9af9a8ad54546e8a"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 30,
+      "pi": "Mathias Payer",
+      "name": "Majid Salehi",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Majid Salehi",
+        "already_held": false,
+        "aliases": [],
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "quote": "Majid Salehi (visiting PhD student from KU Leuven, fall '21)",
+        "role": "visiting",
+        "years": [
+          2021,
+          2021
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "years_basis": "stated_in_entry",
+        "section": "Past visitors and researchers:",
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+      "source_url": "https://hexhive.epfl.ch/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://hexhive.epfl.ch/",
+        "url": "https://hexhive.epfl.ch/",
+        "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+        "fetched_at": "2026-10-22T19:12:18+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "22 and fall '22) Qiang Liu (visiting PhD student from Zhejiang University, fall '21 and spring '22) Majid Salehi (visiting PhD student from KU Leuven, fall '21) Anil Kurmus (visiting researcher, fall '19) Sushant Dinesh (PhD student/ MSc thesis , graduated spring '19) Alessandro Di Federico (visiting PhD student, fall '16) Contact Address: "
+      ],
+      "original_person_anchors": [],
+      "finding": "retain_dated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2021
+      ],
+      "source_facts_and_qualifications": "Own visiting PhD entry explicitly fall21. No later current-year inference.",
+      "native_candidates": [
+        {
+          "person": "epfl_person_5003e703dcb3fc850481",
+          "name": "Majid Salehi",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2021,
+                2021
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://hexhive.epfl.ch/",
+                  "sha256": "c7cca0d4a9eabb5e5d1388f5e52b4e83a7ab2c7241a02f96c6fe99ef3e48bf84",
+                  "quote": "Majid Salehi (visiting PhD student from KU Leuven, fall '21)"
+                }
+              ]
+            }
+          ],
+          "fingerprint": "37e71dbbece7b8a1"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 31,
+      "pi": "Philippe Schwaller",
+      "name": "Juliette Fenogli",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Juliette Fenogli",
+        "role": "visiting",
+        "years": null,
+        "years_basis": null,
+        "alumni": true,
+        "section": "Alumni › Visiting PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Visiting PhD Students Matthew Hart — University of North Carolina at Chapel Hill Juliette Fenogli",
+        "note": "undated alumni entry of a lab started in 2022",
+        "already_held": false,
+        "aliases": [],
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+      "source_url": "https://schwallergroup.github.io/team.html",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://schwallergroup.github.io/team.html",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "fetched_at": "2026-10-22T16:19:38+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "y of Denmark (DTU) Visiting PhD Students Matthew Hart — University of North Carolina at Chapel Hill Juliette Fenogli — ENS–PSL Rostislav Fedorov — Heidelberg Institute for Theoretical Studies (HITS) Matt Ball — University of Strasbourg Eric Alcaide — Università della Svizzera italiana (USI) Oliver Loveday — Institute of Chemical Research of Cat"
+      ],
+      "original_person_anchors": [],
+      "finding": "correct_current_postdoc_and_hold_undated_old_visit",
+      "source_safe_episode_role": "postdoc",
+      "source_safe_years": [
+        2026
+      ],
+      "source_facts_and_qualifications": "Older October 2026 source lists Juliette Fenogli among undated visiting PhD alumni. November29 source instead places Dr Juliette Fenogli Since November 2026 under Postdoctoral Researchers. Native visiting 2026 was attached to that later postdoc quote. Current episode must be postdoc 2026; old visiting observation remains undated provenance, never dates the visit to capture 2026. Earlier reviewer approval missed this role distinction and remains preserved.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:juliette-fenogli-lab-2d0a2df5eb7c6c5f2275",
+          "name": "Juliette Fenogli",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://schwallergroup.github.io/team.html",
+                  "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                  "quote": "Dr. Juliette Fenogli Since November 2026"
+                },
+                {
+                  "url": "https://schwallergroup.github.io/team.html",
+                  "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                  "quote": "Postdoctoral Researchers Dr. Matthew Hart"
+                }
+              ]
+            }
+          ],
+          "identityScope": "lab",
+          "fingerprint": "6f95a8b9687ab67c"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 32,
+      "pi": "Philippe Schwaller",
+      "name": "Matt Ball",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Matt Ball",
+        "role": "visiting",
+        "years": null,
+        "years_basis": null,
+        "alumni": true,
+        "section": "Alumni › Visiting PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Visiting PhD Students Matthew Hart — University of North Carolina at Chapel Hill Juliette Fenogli — ENS–PSL Rostislav Fedorov — Heidelberg Institute for Theoretical Studies (HITS) Matt Ball",
+        "note": "undated alumni entry of a lab started in 2022",
+        "already_held": false,
+        "aliases": [],
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+      "source_url": "https://schwallergroup.github.io/team.html",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://schwallergroup.github.io/team.html",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "fetched_at": "2026-10-22T16:19:38+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        " Juliette Fenogli — ENS–PSL Rostislav Fedorov — Heidelberg Institute for Theoretical Studies (HITS) Matt Ball — University of Strasbourg Eric Alcaide — Università della Svizzera italiana (USI) Oliver Loveday — Institute of Chemical Research of Catalonia (ICIQ) Nicholas Runcie — University of Oxford Ryo Kuroki — Asahi Kasei Master’s These"
+      ],
+      "original_person_anchors": [],
+      "finding": "hold_undated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": null,
+      "source_facts_and_qualifications": "Matt Ball is under alumni Visiting PhD Students, University of Strasbourg, with no relationship date. Do not manufacture a 2026 episode or merge another Matthew/Matt record by nickname alone.",
+      "native_candidates": [],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 33,
+      "pi": "Philippe Schwaller",
+      "name": "Eric Alcaide",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Eric Alcaide",
+        "role": "visiting",
+        "years": null,
+        "years_basis": null,
+        "alumni": true,
+        "section": "Alumni › Visiting PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Visiting PhD Students Matthew Hart — University of North Carolina at Chapel Hill Juliette Fenogli — ENS–PSL Rostislav Fedorov — Heidelberg Institute for Theoretical Studies (HITS) Matt Ball — University of Strasbourg Eric Alcaide",
+        "note": "undated alumni entry of a lab started in 2022",
+        "already_held": false,
+        "aliases": [],
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+      "source_url": "https://schwallergroup.github.io/team.html",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://schwallergroup.github.io/team.html",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "fetched_at": "2026-10-22T16:19:38+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        " Fedorov — Heidelberg Institute for Theoretical Studies (HITS) Matt Ball — University of Strasbourg Eric Alcaide — Università della Svizzera italiana (USI) Oliver Loveday — Institute of Chemical Research of Catalonia (ICIQ) Nicholas Runcie — University of Oxford Ryo Kuroki — Asahi Kasei Master’s Theses Master’s theses listing an external in"
+      ],
+      "original_person_anchors": [],
+      "finding": "hold_undated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": null,
+      "source_facts_and_qualifications": "Eric Alcaide is an undated visiting PhD alumnus, USI as printed. Positive historical affiliation is retained; no membership year from capture or EPFL degree.",
+      "native_candidates": [],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 34,
+      "pi": "Philippe Schwaller",
+      "name": "Nicholas Runcie",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Nicholas Runcie",
+        "role": "visiting",
+        "years": null,
+        "years_basis": null,
+        "alumni": true,
+        "section": "Alumni › Visiting PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Visiting PhD Students Matthew Hart — University of North Carolina at Chapel Hill Juliette Fenogli — ENS–PSL Rostislav Fedorov — Heidelberg Institute for Theoretical Studies (HITS) Matt Ball — University of Strasbourg Eric Alcaide — Università della Svizzera italiana (USI) Oliver Loveday — Institute of Chemical Research of Catalonia (ICIQ) Nicholas Runcie",
+        "note": "undated alumni entry of a lab started in 2022",
+        "already_held": false,
+        "aliases": [],
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+      "source_url": "https://schwallergroup.github.io/team.html",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://schwallergroup.github.io/team.html",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "fetched_at": "2026-10-22T16:19:38+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "à della Svizzera italiana (USI) Oliver Loveday — Institute of Chemical Research of Catalonia (ICIQ) Nicholas Runcie — University of Oxford Ryo Kuroki — Asahi Kasei Master’s Theses Master’s theses listing an external institution were carried out under Prof. Schwaller’s supervision at EPFL, with the degree awarded by the student’s home instituti"
+      ],
+      "original_person_anchors": [],
+      "finding": "hold_undated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": null,
+      "source_facts_and_qualifications": "Nicholas Runcie is an undated visiting PhD alumnus, Oxford as printed. No capture-year membership or degree inference.",
+      "native_candidates": [],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 35,
+      "pi": "Philippe Schwaller",
+      "name": "Ryo Kuroki",
+      "layer": "labpage-evidence.json",
+      "layer_role": "visiting",
+      "original_layer_record": {
+        "name": "Ryo Kuroki",
+        "role": "visiting",
+        "years": null,
+        "years_basis": null,
+        "alumni": true,
+        "section": "Alumni › Visiting PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Visiting PhD Students Matthew Hart — University of North Carolina at Chapel Hill Juliette Fenogli — ENS–PSL Rostislav Fedorov — Heidelberg Institute for Theoretical Studies (HITS) Matt Ball — University of Strasbourg Eric Alcaide — Università della Svizzera italiana (USI) Oliver Loveday — Institute of Chemical Research of Catalonia (ICIQ) Nicholas Runcie — University of Oxford Ryo Kuroki",
+        "note": "undated alumni entry of a lab started in 2022",
+        "already_held": false,
+        "aliases": [],
+        "reviewed_by": "codex-epfl-precision-patch-review-20261219",
+        "reviewed_on": "2026-12-19",
+        "independent_review_sha256": "434d761f8011a35448fa6581654e6254cde92ccb2fdbb6d1034935bc40bb02f0"
+      },
+      "source_sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+      "source_url": "https://schwallergroup.github.io/team.html",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://schwallergroup.github.io/team.html",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "fetched_at": "2026-10-22T16:19:38+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=utf-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "Loveday — Institute of Chemical Research of Catalonia (ICIQ) Nicholas Runcie — University of Oxford Ryo Kuroki — Asahi Kasei Master’s Theses Master’s theses listing an external institution were carried out under Prof. Schwaller’s supervision at EPFL, with the degree awarded by the student’s home institution. 2026/27 Michael Zhang - EPFL 2"
+      ],
+      "original_person_anchors": [],
+      "finding": "hold_undated_former_visiting_episode",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": null,
+      "source_facts_and_qualifications": "Ryo Kuroki is an undated visiting PhD alumnus, Asahi Kasei as printed. Preserve affiliation literal; no invented university/degree-awarding institution or capture-year membership.",
+      "native_candidates": [],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 36,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Elia Guerra",
+      "layer": "labpage-additions.json",
+      "layer_role": "phd",
+      "original_layer_record": {
+        "name": "Elia Guerra",
+        "role": "phd",
+        "years": [
+          2023,
+          null
+        ],
+        "url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+        "quote": "Visiting PhD Students Elia Guerra",
+        "note": "lab-page audit 2026-11-01; section: Visiting PhD Students",
+        "pi": "Anne-Marie Kermarrec",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2020,
+        "role_basis": "section_heading",
+        "years_basis": "stated_in_entry"
+      },
+      "source_sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+      "source_url": "https://www.epfl.ch/labs/sacs/alumni/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+        "fetched_at": "2026-10-31T11:02:15+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-audit-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "thmane Safsafi (2021 – 2022) PhD Students Anastasiia Kucherenko (2020 – 2024) Visiting PhD Students Elia Guerra (2023 – Centre Tecnològic de Telecomunicatcions de Catalunya) Tuan Anh Nguyen Huu (2023 – Université Grenoble Alpes) Marie Reinbigler (2023 – Telecom SudParis) Leijie Wu (2023 – Hong Kong Polythenic University) Master thesis Hugo"
+      ],
+      "original_person_anchors": [],
+      "finding": "native_already_visiting_align_metadata_only",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2023
+      ],
+      "source_facts_and_qualifications": "Source is Alumni > Visiting PhD Students: Elia Guerra (2023 – Centre Tecnològic...). Dash precedes institution, not an open-ended programme. Native already correctly visiting 2023; input phd[2023,null] is metadata alignment candidate only, no active R8 permanent-PhD error.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:elia-guerra",
+          "name": "Elia Guerra",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2023
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/sacs/alumni/",
+                  "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+                  "quote": "Visiting PhD Students Elia Guerra"
+                }
+              ],
+              "auto": true
+            }
+          ],
+          "auto": true,
+          "fingerprint": "f44967c410d9199d"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 37,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Tuan Anh Nguyen Huu",
+      "layer": "labpage-additions.json",
+      "layer_role": "phd",
+      "original_layer_record": {
+        "name": "Tuan Anh Nguyen Huu",
+        "role": "phd",
+        "years": [
+          2023,
+          null
+        ],
+        "url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+        "quote": "Visiting PhD Students Elia Guerra (2023 – Centre Tecnològic de Telecomunicatcions de Catalunya) Tuan Anh Nguyen Huu",
+        "note": "lab-page audit 2026-11-01; section: Visiting PhD Students",
+        "pi": "Anne-Marie Kermarrec",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2020,
+        "role_basis": "section_heading",
+        "years_basis": "stated_in_entry"
+      },
+      "source_sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+      "source_url": "https://www.epfl.ch/labs/sacs/alumni/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+        "fetched_at": "2026-10-31T11:02:15+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-audit-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        "24) Visiting PhD Students Elia Guerra (2023 – Centre Tecnològic de Telecomunicatcions de Catalunya) Tuan Anh Nguyen Huu (2023 – Université Grenoble Alpes) Marie Reinbigler (2023 – Telecom SudParis) Leijie Wu (2023 – Hong Kong Polythenic University) Master thesis Hugo Manuel Serge Lanfranchi (Spring/Summer 2024) Thibaud Trinca (Spring 2024) Lubor B"
+      ],
+      "original_person_anchors": [],
+      "finding": "native_already_visiting_align_metadata_only",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2023
+      ],
+      "source_facts_and_qualifications": "Alumni Visiting PhD Students: Tuan Anh Nguyen Huu (2023 – Université Grenoble Alpes). Native already visiting 2023; no open-ended permanent doctorate.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:tuan-anh-nguyen-huu",
+          "name": "Tuan Anh Nguyen Huu",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2023
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/sacs/alumni/",
+                  "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+                  "quote": "Visiting PhD Students Elia Guerra (2023 – Centre Tecnològic de Telecomunicatcions de Catalunya) Tuan Anh Nguyen Huu"
+                }
+              ],
+              "auto": true
+            }
+          ],
+          "auto": true,
+          "fingerprint": "fcd53121526f7259"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    },
+    {
+      "signal_index": 38,
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Leijie Wu",
+      "layer": "labpage-additions.json",
+      "layer_role": "phd",
+      "original_layer_record": {
+        "name": "Leijie Wu",
+        "role": "phd",
+        "years": [
+          2023,
+          null
+        ],
+        "url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+        "quote": "Visiting PhD Students Elia Guerra (2023 – Centre Tecnològic de Telecomunicatcions de Catalunya) Tuan Anh Nguyen Huu (2023 – Université Grenoble Alpes) Marie Reinbigler (2023 – Telecom SudParis) Leijie Wu",
+        "note": "lab-page audit 2026-11-01; section: Visiting PhD Students",
+        "pi": "Anne-Marie Kermarrec",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2020,
+        "role_basis": "section_heading",
+        "years_basis": "stated_in_entry"
+      },
+      "source_sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+      "source_url": "https://www.epfl.ch/labs/sacs/alumni/",
+      "original_available_and_sha256_verified": true,
+      "source_receipt": {
+        "source_url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "url": "https://www.epfl.ch/labs/sacs/alumni/",
+        "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+        "fetched_at": "2026-10-31T11:02:15+00:00",
+        "status": 200,
+        "year": 2026,
+        "content_type": "text/html; charset=UTF-8",
+        "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-audit-captures.sqlite",
+        "table": "captures"
+      },
+      "original_person_local_contexts": [
+        ") Tuan Anh Nguyen Huu (2023 – Université Grenoble Alpes) Marie Reinbigler (2023 – Telecom SudParis) Leijie Wu (2023 – Hong Kong Polythenic University) Master thesis Hugo Manuel Serge Lanfranchi (Spring/Summer 2024) Thibaud Trinca (Spring 2024) Lubor Budaj (Spring 2024) Michael Roust (Spring 2023) Milos Vujasinovic (Fall 2022) Jeffrey Wig"
+      ],
+      "original_person_anchors": [],
+      "finding": "native_already_visiting_align_metadata_only",
+      "source_safe_episode_role": "visiting",
+      "source_safe_years": [
+        2023
+      ],
+      "source_facts_and_qualifications": "Alumni Visiting PhD Students: Leijie Wu (2023 – Hong Kong Polythenic University). Native already visiting 2023. Preserve literal institution spelling, no open programme or capture 2026 membership.",
+      "native_candidates": [
+        {
+          "person": "ext:epfl:leijie-wu",
+          "name": "Leijie Wu",
+          "roles": [
+            "visiting"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2023
+              ],
+              "role": "visiting",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/sacs/alumni/",
+                  "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+                  "quote": "Visiting PhD Students Elia Guerra (2023 – Centre Tecnològic de Telecomunicatcions de Catalunya) Tuan Anh Nguyen Huu (2023 – Université Grenoble Alpes) Marie Reinbigler (2023 – Telecom SudParis) Leijie Wu"
+                }
+              ],
+              "auto": true
+            }
+          ],
+          "auto": true,
+          "fingerprint": "44ef479e0c6465e2"
+        }
+      ],
+      "exact_repair_or_identity_decision_approved": false
+    }
+  ],
+  "special_and_additional_source_cohort_cases": [
+    {
+      "pi": "George Candea",
+      "name": "Lucian Mogosanu",
+      "finding": "correct_exchange_episode_role",
+      "native": {
+        "person": "ext:epfl:lucian-mogosanu-lab-90388c9f9b266af01843",
+        "name": "Lucian Mogosanu",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2016
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+                "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+                "quote": "PhD students Baris Kasikci Volodymyr Kuznetsov Lucian Mogosanu (in exchange) Jonas Wagner Arseniy Zaostrovnykh"
+              },
+              {
+                "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+                "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+                "quote": "Dependable Systems Lab Faculty Prof. George Candea"
+              }
+            ]
+          }
+        ],
+        "identityScope": "lab",
+        "fingerprint": "f4b6347703371220"
+      },
+      "source_safe_episode": {
+        "role": "visiting",
+        "years": [
+          2016
+        ],
+        "relationship": "membership"
+      },
+      "original_evidence": [
+        {
+          "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+          "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+          "original_location": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/legacy-source-bytes/73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+          "receipt": {
+            "source_url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+            "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+            "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+            "fetched_at": "2026-10-22T21:33:16+00:00",
+            "status": 200,
+            "year": 2016,
+            "content_type": "text/html; charset=utf-8",
+            "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+            "table": "captures"
+          },
+          "contexts": [
+            "rative assistant Nicoletta Isaac PhD students Baris Kasikci Volodymyr Kuznetsov Lucian Mogosanu (in exchange) Jonas Wagner Arseniy Zaostrovnykh Research scholars Georg Schmid PocketCampus team Dr. Silviu Andrica Amer Chamseddine Loïc Gardiol Software developers Alexandru Cop"
+          ]
+        }
+      ],
+      "source_facts_and_qualifications": "Literal January 2016 current PhD students entry says Lucian Mogosanu (in exchange), with George Candea Faculty owner. Role must be visiting under R-STU-17. Preserve existing lab-scoped identity, current archived membership 2016 and source quotes; no EPFL degree or personal advising. Earlier one-member reviewer approval missed the required visiting-role representation and remains immutable provenance.",
+      "exact_repair_approved": false
+    },
+    {
+      "pi": "Anne-Marie Kermarrec",
+      "name": "Marie Reinbigler",
+      "finding": "additional_affected_source_case_not_in39",
+      "native": {
+        "person": "epfl_person_0cbb9f3d31a4daec7465",
+        "name": "Marie Reinbigler",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2023
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230315103151id_/https://www.epfl.ch/labs/sacs/people/",
+                "sha256": "db2868b19e925ecd57a6383de014b47b76c76947c4dae107064e15ed26e82c26",
+                "quote": "PhD Students Akash Dhasade Anastasiia Kucherenko Marie Reinbigler"
+              }
+            ]
+          }
+        ],
+        "fingerprint": "3add68ac016074f9"
+      },
+      "source_safe_episode": {
+        "role": "visiting",
+        "years": [
+          2023
+        ],
+        "relationship": "membership"
+      },
+      "original_evidence": [
+        {
+          "url": "https://web.archive.org/web/20230315103151id_/https://www.epfl.ch/labs/sacs/people/",
+          "sha256": "db2868b19e925ecd57a6383de014b47b76c76947c4dae107064e15ed26e82c26",
+          "original_location": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/legacy-source-bytes/db2868b19e925ecd57a6383de014b47b76c76947c4dae107064e15ed26e82c26",
+          "receipt": {
+            "source_url": "https://web.archive.org/web/20230315103151id_/https://www.epfl.ch/labs/sacs/people/",
+            "url": "https://web.archive.org/web/20230315103151id_/https://www.epfl.ch/labs/sacs/people/",
+            "sha256": "db2868b19e925ecd57a6383de014b47b76c76947c4dae107064e15ed26e82c26",
+            "fetched_at": "2026-10-22T21:23:35+00:00",
+            "status": 200,
+            "year": 2023,
+            "content_type": "text/html; charset=UTF-8",
+            "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+            "table": "captures"
+          },
+          "contexts": [
+            "s) Martijn de Vos Rafael Pires PhD Students Akash Dhasade Anastasiia Kucherenko Marie Reinbigler (guest from Telecom SudParis ) Rishi Sharma Semester Projects Spring 2023 Yassine Boukhari Alexandre de Matos Pascal Epple Emna Fendri Pierre Gimalac ( Master’s project in industr",
+            "BC 102 Rafael Pereira Pires Scientist [email protected] +41 21 693 47 79 BC 164 Marie Reinbigler Guest PhD Student [email protected] BC 166 Madeleine Robert Administrative Assistant [email protected] +41 21 693 75 21 BC 347 Rishi Sharma Doctoral Assistant [email protected] +4"
+          ]
+        },
+        {
+          "url": "https://www.epfl.ch/labs/sacs/alumni/",
+          "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202",
+          "quote": "Marie Reinbigler (2023 – Telecom SudParis)",
+          "section": "Visiting PhD Students"
+        }
+      ],
+      "source_facts_and_qualifications": "Complete four-person SACS visiting-alumni block includes Marie, omitted by lexical signal extraction. Original March 2023 own line explicitly says guest from Telecom SudParis and card Guest PhD Student; alumni source also types Visiting PhD 2023. The source-specific 2023 episode supports visiting, not permanent PhD. No separately proven permanent episode is removed by this fact finding.",
+      "exact_repair_approved": false
+    },
+    {
+      "pi": "Philippe Schwaller",
+      "name": "Junwu Chen",
+      "finding": "add_later_postdoc_preserve_earlier_PhD",
+      "native": {
+        "person": "ext:epfl:junwu-chen",
+        "name": "Junwu Chen",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/philippe.schwaller",
+                "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+                "quote": "PhD Students Sandro Agostini , Daniel Paul Armstrong , Junwu Chen"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+                "quote": "PhD Students Junwu Chen"
+              }
+            ]
+          }
+        ],
+        "fingerprint": "c1df5311e74b9fa6"
+      },
+      "source_safe_episode": {
+        "role": "postdoc",
+        "years": [
+          2026
+        ],
+        "since_literal": "November 2026",
+        "relationship": "membership"
+      },
+      "original_evidence": [
+        {
+          "url": "https://people.epfl.ch/philippe.schwaller",
+          "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+          "original_location": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/legacy-source-bytes/264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+          "receipt": {
+            "source_url": "https://people.epfl.ch/philippe.schwaller",
+            "url": "https://people.epfl.ch/philippe.schwaller",
+            "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+            "fetched_at": "2026-10-22T03:45:21+00:00",
+            "status": 200,
+            "year": 2026,
+            "content_type": "text/html; charset=utf-8",
+            "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+            "table": "captures"
+          },
+          "contexts": [
+            "research. Teaching & PhD PhD Students Sandro Agostini , Daniel Paul Armstrong , Junwu Chen , Gabriel Gibberd , Salomé Guilbert , Anna Kelmanson , Sarina Nicole Kopf , Amin Mansouri , Cassandra Lynn Masschelein , Bohdan Naida , Rebecca Manuela Neeser , Théo Alain Neukomm"
+          ]
+        },
+        {
+          "url": "https://schwallergroup.github.io/team.html",
+          "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+          "quote": "Junwu Chen Since August 2022",
+          "section": "PhD Students"
+        },
+        {
+          "url": "https://schwallergroup.github.io/team.html",
+          "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+          "quote": "Dr. Junwu Chen Since November 2026",
+          "section": "Postdoctoral Researchers"
+        },
+        {
+          "url": "https://schwallergroup.github.io/team.html",
+          "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+          "section": "Alumni / PhD Students",
+          "quote": "Dr. Junwu Chen, August 2022–November 2026 — Postdoctoral Researcher at LIAC.",
+          "qualification": "Person-local printed doctoral membership period and later postdoc destination, not an independently inferred legal degree-conferral date."
+        }
+      ],
+      "source_facts_and_qualifications": "Complete current postdoc block reveals a genuine role transition. Old October 2026 source explicitly has PhD Students / Since August 2022 and own PI profile lists Junwu among current PhD Students. November29 source says Postdoctoral Researchers / Dr Junwu Chen Since November 2026. Add later postdoc point while preserving supported earlier doctoral observations, literal 2022 start and ordinary PI-window guards. Do not infer a conferral date, erase the PhD episode or globally force visitor role. The later original ALSO explicitly lists Dr. Junwu Chen, August 2022–November 2026 under Alumni / PhD Students, then Postdoctoral Researcher at LIAC; both current cards reuse images/junwu.jpg. This directly binds the same-lab role transition and printed doctoral membership period, without inferring legal conferral.",
+      "exact_repair_approved": false,
+      "same_lab_source_identity_binding": {
+        "old_original_sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "new_original_sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+        "same_person_image_URI": "images/junwu.jpg",
+        "old_name_and_since": "Junwu Chen / Since August 2022",
+        "new_name_and_since": "Dr. Junwu Chen / Since November 2026",
+        "new_same_page_alumni_period": "August 2022–November 2026",
+        "scope": "Exact existing Schwaller-lab record only; no cross-lab/global join."
+      }
+    }
+  ],
+  "current_Schwaller_postdoc_block": {
+    "url": "https://schwallergroup.github.io/team.html",
+    "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+    "captured": "2026-11-29T11:34:08",
+    "section": "Postdoctoral Researchers",
+    "members": [
+      {
+        "name_literal": "Matthew Hart",
+        "since_literal": "September 2025",
+        "role": "postdoc"
+      },
+      {
+        "name_literal": "Ka Lok (Jacky) Chan",
+        "since_literal": "September 2025",
+        "role": "postdoc"
+      },
+      {
+        "name_literal": "Maarten R. Dobbelaere",
+        "since_literal": "August 2026",
+        "role": "postdoc"
+      },
+      {
+        "name_literal": "Tom Frömbgen",
+        "since_literal": "September 2026",
+        "role": "postdoc"
+      },
+      {
+        "name_literal": "Gianin Thomann",
+        "since_literal": "September 2026",
+        "role": "postdoc"
+      },
+      {
+        "name_literal": "Oliver Loveday",
+        "since_literal": "October 2026",
+        "role": "postdoc"
+      },
+      {
+        "name_literal": "Juliette Fenogli",
+        "since_literal": "November 2026",
+        "role": "postdoc"
+      },
+      {
+        "name_literal": "Jasper Schuurmans",
+        "since_literal": "November 2026",
+        "role": "postdoc"
+      },
+      {
+        "name_literal": "Junwu Chen",
+        "since_literal": "November 2026",
+        "role": "postdoc"
+      }
+    ],
+    "qualification": "Ka Lok Chan source also says Based in Singapore, CARES SM3 project; preserve that institutional/physical-location qualification, no EPFL-degree claim. Other existing postdoc episodes are retained; Juliette needs current-role correction and Junwu needs the later postdoc episode alongside legitimate PhD history."
+  },
+  "Boyang_qualification": {
+    "bound_original": "527ba2cffb02ab33151343c5ba524f379a4a0f17bf5435b190ea8a5817492a46",
+    "source_fact": "Boyang Chen Position Doctoral Assistant",
+    "unverified_author_note": "visiting PhD student from Tsinghua University (10.26-10.27)",
+    "separate_discovered_URL": "https://www.epfl.ch/labs/qcc/members/visiting-students/",
+    "registered_original_for_separate_URL_recovered": false,
+    "search_scope": "Exact visiting-students URL searched in registered source cache URL columns; no body recovered. Bound original raw has no Tsinghua or10.26/10.27 metadata; visiting wording is navigation only.",
+    "action": "Hold subtype/dates pending positive original source; retain actual current group observation; no2027 episode."
+  },
+  "source_verification_limit": "Sources and full R8 rows were read for this finite ledger, with recorded source facts reused only as immutable supporting evidence, not previous audit verdicts. No full thesis or cryptographic research content inspected. Earlier approval mistakes are disclosed, never silently rewritten.",
+  "scientific_inputs_changed": false,
+  "native_changed": false,
+  "stage_audit_or_recall_written": false,
+  "prior_R8_precision50": "Unchanged48pass/2unfixed failures; this source ledger adds facts outside that frozen sample and carries no precision/recall signoff."
+}
