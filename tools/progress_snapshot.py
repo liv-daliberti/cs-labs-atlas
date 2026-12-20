@@ -388,7 +388,7 @@ def render(dataset, output):
     rows = []
     for record in dataset["schools"]:
         row = {c: record["fields"][c]["value"] for c in dataset["columns"]}
-        count = sum(i["school"] == record["school"] for i in dataset["ledger"])
+        count = sum(i["school"] == record["school"] and i["status"] == "open" for i in dataset["ledger"])
         row["Reconciliation"] = f"{count} open items; see reconciliation ledger" if count else "No recorded gap"
         rows.append(row)
     metadata = {"snapshotId": dataset["snapshotId"], "baselineManifestSha256": dataset["baselineManifestSha256"],
@@ -402,7 +402,14 @@ def render(dataset, output):
     (output / "school-progress.json").write_bytes(encoded(website))
     (output / "school-progress.csv").write_text(csv_text(columns, rows))
     note = ("Local reconciliation candidate. Captured " + dataset["capturedAt"] + "; this is not a fresh research measurement.\n\n" + dataset["policy"] + "\n\n")
-    (output / "school-progress.md").write_text(note + table_text(columns, rows))
+    discovery = dataset["context"].get("discoveryExports", {})
+    links = ""
+    if discovery:
+        links = "\nDiscovery downloads are citation candidates with attribution/completeness under review; they contain no full papers.\n\n"
+        for sid, info in sorted(discovery.items()):
+            links += (f"- {info['label']}: [bibliography](downloads/discovery/{sid}/bibliography.csv.gz), "
+                      f"[all-lab index](downloads/discovery/{sid}/labs.csv), [review status](downloads/discovery/{sid}/summary.json).\n")
+    (output / "school-progress.md").write_text(note + table_text(columns, rows) + links)
     (output / "reconciliation-ledger.json").write_bytes(encoded(dataset["ledger"]))
     ledger_rows = [{"School": i["school"], "Field": i["field"], "Kind": i["kind"], "Status": i["status"],
                     "Observations": json.dumps(i["observations"], ensure_ascii=False, sort_keys=True), "Required resolution": i["requiredResolution"]}

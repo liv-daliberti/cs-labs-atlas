@@ -46,7 +46,8 @@
       "properties": {
         "value": {"type": "string"},
         "selectedView": {"type": "string"},
-        "status": {"enum": ["agreed", "unresolved", "release_only", "tracking_only"]},
+        "status": {"enum": ["agreed", "unresolved", "release_only", "tracking_only", "resolved"]},
+        "resolution": {"type": "object", "required": ["source", "details", "explanation"]},
         "observations": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/observation"}},
         "links": {"type": "array", "items": {"type": "object", "required": ["target", "frozenNote", "status"]}}
       },
@@ -74,7 +75,8 @@
         "kind": {"type": "string"},
         "status": {"enum": ["open", "resolved"]},
         "observations": {"type": "array", "items": {"$ref": "#/$defs/observation"}},
-        "requiredResolution": {"type": "string"}
+        "requiredResolution": {"type": "string"},
+        "resolution": {"type": "object"}
       },
       "additionalProperties": false
     }
