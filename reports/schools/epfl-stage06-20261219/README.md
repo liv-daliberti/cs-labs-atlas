@@ -18,7 +18,7 @@ The original 1,127-case temporal proposal was rejected before application: its f
 
 The third proposal (`proposed-legacy-temporal-repairs.v3.json`, SHA256 `3f545d152bc0664f1f010d5741d9d250bc562a48ad59aa23da5254a1e9411a44`) contains **1,169 guarded episode replacements and three source-scope holds**. All preparation cases resolve, schema and replay checks pass, and exactly twelve correction decisions differ from v2; the other 1,160 are unchanged. It preserves dated group observations with unproven student periods, quarantines publication-only membership dates, separates institutional issue dates from capture dates, and records conflicting doctoral-year labels explicitly. The full LAMP, Mathis, DSLAB and Brbić source cohorts were inspected, including historical role transitions and current master/intern headings. The expected post-correction population is 3,974 members.
 
-**V3 independent exact review and a new fresh20 are pending. No temporal correction has been recorded, no native package has been promoted, and no final Stage6 signoff has been issued.** The canonical package and latest completed private native build remain at the R6 state described above.
+**V3 independent exact review and a new fresh20 are pending. No temporal correction has been recorded, no native package has been promoted, and no final Stage6 signoff has been issued.** The canonical package remains unpromoted; the latest completed private native build remains at R6.
 
 ## Evidence-store work already recorded
 
