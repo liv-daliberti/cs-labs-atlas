@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "school": "cmu",
+  "worker": "codex-epfl-stage06-20261219",
+  "operation": "add_one_group_via_evidence_store_record",
+  "layer": "few-students-evidence.json",
+  "record": {
+    "pi": "Tom Costello",
+    "students": [
+      {
+        "name": "Kenneth Diao",
+        "role": "phd",
+        "relationship": "membership",
+        "years": [
+          2026
+        ],
+        "url": "https://thcostello.com/",
+        "sha256": "aa66011fffe5e18c4672a178390c532c456a3ed486605f4a8d38719e55f6b425",
+        "quote": "The lab is Thomas Costello (director) and Ph.D. students Kenneth Diao, Duncan Wood, and Ali Levontin, all in Social and Decision Sciences.",
+        "lab_scoped_identity": true,
+        "years_basis": "actual_owned_current_roster_observed_2026",
+        "note": "Observed current PhD membership on 2026-10-30; no programme start/end, degree conferral, exclusive personal adviser, or cross-lab identity merge inferred."
+      },
+      {
+        "name": "Duncan Wood",
+        "role": "phd",
+        "relationship": "membership",
+        "years": [
+          2026
+        ],
+        "url": "https://thcostello.com/",
+        "sha256": "aa66011fffe5e18c4672a178390c532c456a3ed486605f4a8d38719e55f6b425",
+        "quote": "The lab is Thomas Costello (director) and Ph.D. students Kenneth Diao, Duncan Wood, and Ali Levontin, all in Social and Decision Sciences.",
+        "lab_scoped_identity": true,
+        "years_basis": "actual_owned_current_roster_observed_2026",
+        "note": "Observed current PhD membership on 2026-10-30; no programme start/end, degree conferral, exclusive personal adviser, or cross-lab identity merge inferred."
+      },
+      {
+        "name": "Ali Levontin",
+        "role": "phd",
+        "relationship": "membership",
+        "years": [
+          2026
+        ],
+        "url": "https://thcostello.com/",
+        "sha256": "aa66011fffe5e18c4672a178390c532c456a3ed486605f4a8d38719e55f6b425",
+        "quote": "The lab is Thomas Costello (director) and Ph.D. students Kenneth Diao, Duncan Wood, and Ali Levontin, all in Social and Decision Sciences.",
+        "lab_scoped_identity": true,
+        "years_basis": "actual_owned_current_roster_observed_2026",
+        "note": "Observed current PhD membership on 2026-10-30; no programme start/end, degree conferral, exclusive personal adviser, or cross-lab identity merge inferred."
+      }
+    ],
+    "note": "Positive owned roster linked by official CMU HCII and SDS profiles. These three names are admitted only within this named lab; no global person identity is asserted."
+  },
+  "source_facts_report": {
+    "path": "reports/schools/cmu-stage06-20261220/independent-initial-source-family-review.json",
+    "sha256": "72d5747819609786556fdab123e1222ed0154e9b53ec495a0a0141e288074030"
+  },
+  "guards": {
+    "existing_layer_sha256": "15c09e1504954b3db7f66d9bd6e32b21b33ea5524f9acdb1dca47086e1675265",
+    "students_sha256": "8015b94215e10019bfcd305a76051138574335c62e713cfef45e711a72b5aa2b",
+    "pis_sha256": "26314452fb51c472250c68b72c584ae5e3c4817fe1ec91b82b39ee5f5d9aea40",
+    "collection_sha256": "51e5296ef41693df726dd8577e8128b408c78409db8b3edc66273d048a63207c",
+    "existing_same_pi_members": 0,
+    "existing_same_pi_group": 0
+  },
+  "counts": {
+    "new_memberships": 3,
+    "unchanged_existing_members": "all",
+    "new_global_identity_merges": 0
+  },
+  "requires_independent_exact_approval": true,
+  "native_build_requested": false
+}
