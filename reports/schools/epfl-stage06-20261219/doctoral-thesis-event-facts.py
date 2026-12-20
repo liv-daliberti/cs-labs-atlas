@@ -82,10 +82,14 @@ def main():
             record_dois={d for a in card.find_all('a')if(d:=doi(a.get('href')))}
             if len(record_dois)!=1:continue
             doctoral_doi=next(iter(record_dois))
-            if title_dois.get(key)!={doctoral_doi}:continue
+            if title_dois.get(key) and title_dois[key]!={doctoral_doi}:continue
             if not 2016<=year<=2026 or capture_year is None or year>capture_year:continue
             for row in targets[key]:
-                names=[row['name']]+list((row.get('preimage')or{}).get('pre_correction_member',{}).get('aliases')or[])+bylines[doctoral_doi]
+                names=[row['name']]+list((row.get('preimage')or{}).get('pre_correction_member',{}).get('aliases')or[])
+                if title_dois.get(key):names+=bylines[doctoral_doi]
+                # A missing work index does not erase a full institutional author
+                # plus exact unique same-lab thesis-title binding. Never guess a DOI.
+                if not title_dois.get(key) and sum(r['pi']==row['pi'] for r in targets[key])!=1:continue
                 identity_bound=any(full_key(author)==full_key(name)for name in names if len(full_key(name))>=2)
                 if not identity_bound:
                     held.append(dict(pi=row['pi'],student=row['student'],name=row['name'],title=title,doi=doctoral_doi,year=year,reason='No exact full author form in the existing same-thesis identity chain',author_fullname=author));continue
@@ -101,7 +105,7 @@ def main():
                     years_basis='explicit_institutional_doctoral_thesis_issue_event',degree_conferral_not_asserted=True,programme_span_not_asserted=True,
                     sources=[dict(url=url,sha256=sha,quote=quote)],doctoral_doi=doctoral_doi,title=title,
                     author_visible=anchors[0].get_text(' ',strip=True),author_fullname_same_anchor=author,matched_directors=matched,
-                    identity_basis='exact_existing_thesis_title_and_unique_DOI_plus_full_author_form',original_bytes_hash_verified=True))
+                    identity_basis='exact_existing_thesis_title_plus_full_institutional_author_form',indexed_DOI_present=bool(title_dois.get(key)),original_bytes_hash_verified=True))
     out=BASE/'proposed-doctoral-thesis-event-facts.json'
     out.write_text(json.dumps(dict(read_only=True,source_facts_only=True,facts=facts,held=held),indent=2,ensure_ascii=False)+'\n')
     print(json.dumps(dict(output=str(out),facts=len(facts),members=len({(f['pi'],f['student'])for f in facts}),held=len(held))))
