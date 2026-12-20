@@ -97,17 +97,19 @@ def main():
         roster[resolve[fact['pi'],fact['student']]].extend(fact['episodes'])
     # Extra reviewed facts and explicit scope holds are added only after source review.
     extra_path=BASE/'reviewed-temporal-supplement.json';extra=json.loads(extra_path.read_text())if extra_path.exists()else dict(facts=[],holds=[],replace_pages=[])
-    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json','reviewed-retained-cohort-supplement.json']:
+    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json','reviewed-retained-cohort-supplement.json','additional-current-role-supplement.json']:
         rework_path=BASE/name
         if rework_path.exists():
             rework=json.loads(rework_path.read_text())
-            for key in ['facts','holds','replace_pages','annotations','remove_source_hashes','remove_relation_hashes']:extra.setdefault(key,[]).extend(rework.get(key,[]))
+            for key in ['facts','holds','replace_pages','annotations','remove_source_hashes','remove_relation_hashes','flag_prepared_relation_hashes']:extra.setdefault(key,[]).extend(rework.get(key,[]))
     for key in ['facts','holds','replace_pages','annotations']:
         affected.update(resolve[item['pi'],item['student']]for item in extra.get(key,[]))
     removed_hashes=collections.defaultdict(set)
     for item in extra.get('remove_source_hashes',[]):removed_hashes[resolve[item['pi'],item['student']]].add(item['sha256'])
     removed_relations=collections.defaultdict(set)
     for item in extra.get('remove_relation_hashes',[]):removed_relations[resolve[item['pi'],item['student']]].add(item['relation_sha256'])
+    prepared_flags=collections.defaultdict(set)
+    for item in extra.get('flag_prepared_relation_hashes',[]):prepared_flags[resolve[item['pi'],item['student']]].add(item['relation_sha256'])
     additions=collections.defaultdict(list);holds={};extra_pages=collections.defaultdict(set);annotations=collections.defaultdict(list)
     for fact in extra['facts']:additions[resolve[fact['pi'],fact['student']]].append(fact['relation'])
     for hold in extra['holds']:holds[resolve[hold['pi'],hold['student']]]=hold
@@ -159,6 +161,15 @@ def main():
         for case in specials[target]:
             for fact in case['supported_distinct_observations']:add_unique(relations,reviewed_episode(case,fact))
         for relation in additions[target]:add_unique(relations,relation)
+        matched_flags=set()
+        for relation in relations:
+            fingerprint=digest(relation)
+            if fingerprint in prepared_flags[target]:
+                matched_flags.add(fingerprint)
+                assert relation['role']=='member'
+                relation['student_period_unproven']=True
+                relation['programme_span_not_asserted']=True
+        assert matched_flags==prepared_flags[target],(target,prepared_flags[target]-matched_flags)
         # Original unplaced observations remain fully conserved in the frozen before
         # package and immutable collection; none becomes unrestricted active years=[].
         if target in holds:

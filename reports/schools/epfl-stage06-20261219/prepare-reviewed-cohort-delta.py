@@ -23,16 +23,34 @@ def main():
     assert source['rejected_temporal_proposal_sha256'] == hashlib.sha256(old_path.read_bytes()).hexdigest()
     by_case = {c['case_id']: c for c in old['cases']}
     helpers = runpy.run_path(str(BASE / 'recall_evidence.py'))
-    facts = []; removals = []; annotations = []
+    facts = []; removals = []; annotations = []; prepared_flags = []
     for finding in source['cases']:
         case = by_case[finding['case_id']]; pi, sid = finding['pi'], finding['student']
         assert case['case_id'] == f'{pi}|{sid}'
-        relation = case['correction']['relations'][finding['unsupported_retained_relation_index']]
-        assert relation['role'] == finding['before_role'] and relation['years'] == finding['before_years']
-        assert finding['source']['sha256'] in {s['sha256'] for s in relation['sources']}
-        removals.append(dict(pi=pi, student=sid, relation_sha256=digest(relation)))
-        evidence = [finding['source']]
+        prepared = finding.get('phase') == 'prepared'
+        index = finding.get('unsupported_retained_relation_index')
+        if prepared:
+            assert finding['operation'] == 'flag_prepared_period'
+            relation = case['correction']['relations'][finding['prepared_relation_index']]
+            assert relation == finding['before_relation']
+            assert digest(relation) == finding['prepared_relation_sha256']
+            assert relation['role'] == 'member' and not relation.get('student_period_unproven')
+            expected = dict(relation, student_period_unproven=True, programme_span_not_asserted=True)
+            assert finding['supported_episodes'] == [expected]
+            prepared_flags.append(dict(pi=pi, student=sid, relation_sha256=digest(relation)))
+        elif index is not None:
+            relation = case['correction']['relations'][index]
+            assert relation['role'] == finding['before_role'] and relation['years'] == finding['before_years']
+            assert finding['source']['sha256'] in {s['sha256'] for s in relation['sources']}
+            removals.append(dict(pi=pi, student=sid, relation_sha256=digest(relation)))
+        else:
+            assert finding.get('phase') == 'add_only'
+            assert finding['operation'] == 'preserve_source_supported_group_observations'
+        evidence = [finding['source']] if finding.get('source') else []
         for episode in finding['supported_episodes']:
+            if prepared:
+                evidence.extend(episode['sources'])
+                continue
             proof = {k: episode[k] for k in ['url', 'sha256', 'quote']}
             evidence.append(proof)
             facts.append(dict(pi=pi, student=sid,
@@ -43,6 +61,9 @@ def main():
             if episode.get('student_period_unproven'):
                 assert episode['role']=='member'
                 facts[-1]['relation']['student_period_unproven']=True
+            for key in ['original_source_title', 'source_qualification', 'programme_span_not_asserted']:
+                if key in episode:
+                    facts[-1]['relation'][key] = episode[key]
         for proof in evidence:
             path = BASE / 'legacy-source-bytes' / proof['sha256']
             if not path.exists():
@@ -59,8 +80,8 @@ def main():
     out.write_text(json.dumps(dict(status='proposed_exact_consolidated_batch_still_requires_review',
                                    independent_source_facts_sha256=hashlib.sha256(source_bytes).hexdigest(),
                                    facts=facts, holds=[], replace_pages=[], annotations=annotations,
-                                   remove_relation_hashes=removals), indent=2, ensure_ascii=False) + '\n')
-    print(json.dumps(dict(output=str(out), retained_relations_reworked=len(removals), source_bound_episodes=len(facts))))
+                                   remove_relation_hashes=removals, flag_prepared_relation_hashes=prepared_flags), indent=2, ensure_ascii=False) + '\n')
+    print(json.dumps(dict(output=str(out), retained_relations_reworked=len(removals), prepared_generic_period_flags=len(prepared_flags), source_bound_episodes=len(facts))))
 
 
 if __name__ == '__main__':
