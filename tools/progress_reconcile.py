@@ -348,8 +348,10 @@ def score(row, published, copy, cohort_differences):
     if cohort_differences:
         return {"value": None, "status": "withheld", "reasons": ["Research and published package hashes differ: " + ", ".join(cohort_differences)]}
     c = published["counts"]
-    if not c["labs"] or not c["papers"] or copy["coverage"] != "complete":
-        return {"value": None, "status": "withheld", "reasons": ["Missing denominator or incomplete exact-paper copy inventory"]}
+    if not c["labs"] or not c["papers"] or "confirmed" not in copy:
+        return {"value": None, "status": "withheld", "reasons": ["Missing score denominator or confirmed-copy observation"]}
+    if copy["coverage"] != "complete" and not {"unobserved", "identityConflicts"}.issubset(copy):
+        return {"value": None, "status": "withheld", "reasons": ["Missing copy uncertainty accounting"]}
     gates = row.get("gates") or {}
     gates = {k: g for k, g in gates.items() if k in {str(n) for n in range(10)}}
     if set(gates) != {str(n) for n in range(10)} or any(g["gate"] == "error" for g in gates.values()) or not row.get("stage3_total"):
@@ -361,9 +363,15 @@ def score(row, published, copy, cohort_differences):
     weights = {"students": 30, "papers": 20, "homes_websites": 20, "gates": 20, "copies": 10}
     if any(v < 0 or v > 1 for v in components.values()):
         raise ValueError("Invalid score component")
-    return {"value": sum(weights[k] * v for k, v in components.items()), "components": components,
-            "status": "provisional" if row.get("score_provisional") else "dated_components",
-            "reasons": row.get("unmeasured_components", []),
+    lower = sum(weights[k] * v for k, v in components.items())
+    uncertain = copy.get("unobserved", 0) + copy.get("identityConflicts", 0)
+    upper = min(100, lower + 10 * uncertain / c["papers"])
+    if f"{lower:.1f}" != f"{upper:.1f}":
+        return {"value": None, "status": "withheld", "lowerBound": lower, "upperBound": upper,
+                "components": components, "reasons": ["Unresolved copy cases can change the displayed score"]}
+    return {"value": lower, "lowerBound": lower, "upperBound": upper, "components": components,
+            "status": "bounded_rounded" if uncertain else "provisional" if row.get("score_provisional") else "dated_components",
+            "reasons": row.get("unmeasured_components", []) + ([f"{uncertain} copy cases remain held; all supported outcomes round to the same displayed score"] if uncertain else []),
             "gateDates": {k: g.get("checked_at_utc") for k, g in gates.items()}}
 
 
@@ -456,9 +464,9 @@ def reconcile(baseline, source_dataset, inputs):
         cohorts[sid] = differences
         calculations[sid] = score(rows[sid], published[sid], copy, differences)
         result = calculations[sid]
-        value = "—" if result["value"] is None else f"{result['value']:.1f}" + ("*" if result["status"] == "provisional" else "")
+        value = "—" if result["value"] is None else f"{result['value']:.1f}" + ("*" if result["status"] in ("provisional", "bounded_rounded") else "")
         select(fields["Score"], value, "score-components.json", result,
-               "Recomputed only for matching PI/student/paper package hashes and complete exact-paper inventory; otherwise withheld. Gate and home observations retain their dates.")
+               "Matching PI/student/paper package hashes are required. Held copy cases supply score bounds: a numeric score is shown only when both bounds round identically, with an asterisk for uncertainty. Otherwise withheld. Gate/home observations retain their dates.")
         if result["status"] == "withheld":
             fields["Score"]["status"] = "unresolved"
         for column in ("PIs", "PIs w/ students", "PIs w/ papers"):
@@ -512,10 +520,10 @@ def reconcile(baseline, source_dataset, inputs):
     dataset["context"]["scoreCalculations"] = calculations
     dataset["context"]["copyReconciliation"] = copy_report
     dataset["schools"].sort(key=lambda r: (calculations[r["school"]]["value"] is None,
-                                           -(calculations[r["school"]]["value"] or 0), r["label"]))
+                                           -round(calculations[r["school"]]["value"] or 0, 1), r["label"]))
     for rank, record in enumerate(dataset["schools"], 1):
         select(record["fields"]["#"], rank, "score-components.json", {"rank": rank},
-               "Ranked by reconciled score; withheld scores follow ranked schools alphabetically. Historical ranks remain in observations.")
+               "Ranked by displayed one-decimal score with alphabetical ties; withheld scores follow alphabetically. Historical ranks remain in observations.")
     old_summary = dataset["summary"]
     open_items = [i for i in dataset["ledger"] if i["status"] == "open"]
     dataset["summary"] = {**old_summary, "openItems": len(open_items), "resolvedItems": sum(i["status"] == "resolved" for i in dataset["ledger"]),
@@ -529,6 +537,77 @@ def reconcile(baseline, source_dataset, inputs):
     return dataset, copy_projection, copy_report, calculations, code
 
 
+def verify_candidate(candidate, inputs, baseline):
+    """Check consumer agreement, complete download counts and exact runtime indexes."""
+    P.verify(baseline)
+    P.verify(inputs)
+    bundle = P.read_json(candidate / "outputs.json")
+    for name, expected in bundle["files"].items():
+        if file_hash(candidate / name) != expected:
+            raise ValueError("Candidate asset changed: " + name)
+    dataset = P.read_json(candidate / "progress-snapshot.json")
+    schema = P.read_json(Path(__file__).resolve().parents[1] / "schemas/progress/school-progress-snapshot.schema.json")
+    errors = P.schema_check.validate(dataset, schema)
+    if errors:
+        raise ValueError(str(errors[:5]))
+    web = P.read_json(candidate / "school-progress.json")
+    with (candidate / "school-progress.csv").open(newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    _, markdown = P.markdown_table((candidate / "school-progress.md").read_text())
+    if rows != web["rows"] or rows != markdown:
+        raise ValueError("Progress consumer values differ")
+    copies = P.read_json(candidate / "paper-copies.json")
+    codes = json.loads(gzip.decompress((candidate / "paper-code.json.gz").read_bytes()))
+    scores = P.read_json(candidate / "score-components.json")
+    found = 0
+    for record in dataset["schools"]:
+        sid = record["school"]
+        papers = json.loads(gzip.decompress((inputs / "hierarchy" / (sid + ".json.gz")).read_bytes()))["papers"]
+        states = Counter()
+        for paper in papers:
+            entry = codes["works"].get(paper.get("w") or paper.get("oa"))
+            states[entry["status"] if entry and compatible(paper, entry) else "pending"] += 1
+        if codes["schools"][sid]["confirmed"] != states["found"] or codes["schools"][sid]["searched"] != sum(states[s] for s in ("found", "not_found", "not_applicable")):
+            raise ValueError("Per-paper code index and summary disagree: " + sid)
+        if record["fields"]["Code found (papers)"]["value"] != f"{states['found']:,}/{len(papers):,}":
+            raise ValueError("Progress code count differs from the runtime index")
+        found += states["found"]
+        if not 0 <= copies["schools"][sid]["confirmed"] <= len(papers):
+            raise ValueError("Copy count exceeds eligible papers")
+        result = scores[sid]
+        if result["value"] is not None and f"{result['lowerBound']:.1f}" != f"{result['upperBound']:.1f}":
+            raise ValueError("A published numeric score has unresolved rounding")
+    discovery_records = lab_records = 0
+    for sid, info in dataset["context"]["discoveryExports"].items():
+        parent = candidate / "downloads/discovery" / sid
+        with (parent / "labs.csv").open(newline="") as handle:
+            labs = list(csv.DictReader(handle))
+        if len(labs) != info["labs"] or sum(int(r["records"]) > 0 for r in labs) != info["labsWithRecords"]:
+            raise ValueError("Discovery lab index differs: " + sid)
+        lab_records += len(labs)
+        count = 0
+        with gzip.open(parent / "bibliography.csv.gz", "rt", newline="") as handle:
+            reader = csv.DictReader(handle)
+            if reader.fieldnames != PUBLIC_COLUMNS:
+                raise ValueError("Unexpected public discovery columns")
+            for row in reader:
+                count += 1
+                if row["school"] != sid or row["review_status"] != "discovery_candidate_not_independently_admitted":
+                    raise ValueError("Discovery admission status changed")
+                if "/n/fs/" in row["source"] or row["source"].startswith(("file:", "/tmp/", "/home/")):
+                    raise ValueError("Local path in public discovery source")
+        if count != info["records"]:
+            raise ValueError("Discovery download count differs: " + sid)
+        discovery_records += count
+    original_review = P.read_json(baseline / "release/school-progress.json").get("releaseReview")
+    if dataset["context"]["releaseReview"] != original_review:
+        raise ValueError("Independent review state changed during metadata reconciliation")
+    return {"snapshotId": dataset["snapshotId"], "verifiedAt": now(), "schools": len(rows), "matchingColumns": len(web["columns"]),
+            "verifiedAssets": len(bundle["files"]), "discoverySchools": len(dataset["context"]["discoveryExports"]),
+            "discoveryLabEntries": lab_records, "discoveryRecords": discovery_records, "confirmedCodeSchoolPaperAssociations": found,
+            "suppliedCopyInventories": len(copies["schools"]), "schemaViolations": 0, "independentReviewStatePreserved": True}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -540,11 +619,14 @@ def main():
         p.add_argument("--baseline", type=Path, required=True)
         p.add_argument("--dataset", type=Path, required=True)
         p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("verify")
+    for name in ("candidate", "inputs", "baseline", "output"):
+        p.add_argument("--" + name, type=Path, required=True)
     args = parser.parse_args()
     if args.command == "capture":
         result = capture(args.baseline, args.dataset, args.site, args.output)
         print(json.dumps({"capturedFiles": len(result["files"]), "discoverySchools": len(result["discoverySchools"])}))
-    else:
+    elif args.command == "reconcile":
         dataset, copies, report, scores, code = reconcile(args.baseline, args.dataset, args.inputs)
         P.render(dataset, args.output)
         shutil.copytree(args.inputs / "discovery", args.output / "downloads/discovery")
@@ -555,6 +637,10 @@ def main():
         files = {str(p.relative_to(args.output)): file_hash(p) for p in sorted(args.output.rglob("*")) if p.is_file() and p.name != "outputs.json"}
         write_json(args.output / "outputs.json", {"snapshotId": dataset["snapshotId"], "baselineManifestSha256": dataset["baselineManifestSha256"], "datasetSha256": P.digest(P.encoded(dataset)), "localCandidate": True, "files": files})
         print(json.dumps(dataset["summary"]))
+    else:
+        result = verify_candidate(args.candidate, args.inputs, args.baseline)
+        write_json(args.output, result)
+        print(json.dumps(result))
 
 
 if __name__ == "__main__":

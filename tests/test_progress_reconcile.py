@@ -89,6 +89,17 @@ def test_public_export_excludes_paths_quotes_and_reviewers():
     assert not {"source_file", "listing_quote", "reviewer"}.intersection(public)
 
 
+def test_copy_uncertainty_only_allows_a_score_when_rounded_bounds_agree():
+    row = {"gates": {str(i): {"gate": "pass"} for i in range(10)}, "stage3_done": 1, "stage3_total": 1}
+    pub = {"counts": {"labs": 1, "papers": 10000, "labsWithoutQualifyingStudents": 0, "labsWithPapers": 1}}
+    copy = {"coverage": "partial", "confirmed": 5000, "unobserved": 0, "identityConflicts": 1}
+    result = R.score(row, pub, copy, [])
+    assert result["status"] == "bounded_rounded"
+    assert f"{result['lowerBound']:.1f}" == f"{result['upperBound']:.1f}" == "95.0"
+    copy["identityConflicts"] = 100
+    assert R.score(row, pub, copy, [])["value"] is None
+
+
 def test_code_projection_requires_native_identity_and_quoted_public_repository():
     paper = {"w": "paper1", "doi": "10.1/a", "y": 2020}
     review = {"status": "found", "fingerprint": "identity", "recorded_at": "2026-12-19T00:00:00Z",

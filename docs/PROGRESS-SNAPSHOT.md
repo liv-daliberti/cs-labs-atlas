@@ -147,8 +147,12 @@ PI/student/paper counts describe the published package rather than mixing in a
 different research cohort. Code counts are recomputed from the exact per-paper
 review index used for links. Scores use the established 30/20/20/20/10 weights
 only when PI, student and paper package hashes agree and required components are
-available. Inconsistent cohorts or partial copy inventories retain withheld
-scores, with reasons. Gate/home review dates and provisional-score qualifications
+available. Unresolved copy cases define lower and upper score bounds. A numeric
+score is shown only when both bounds round to the same one-decimal value; these
+bounded scores carry an asterisk and retain every held case. Inconsistent cohorts,
+missing components or bounds spanning different displayed values retain withheld
+scores, with reasons. Ranking uses displayed scores and alphabetical ties rather
+than claiming a precise ordering inside unresolved intervals. Gate/home review dates and provisional-score qualifications
 remain explicit. Recomputing a score does not complete an independent review.
 
 Resolved ledger rows retain their original conflicting observations and add the
@@ -156,3 +160,19 @@ selection rationale. Unresolved scores, held reviews and incomplete inventories
 remain open alongside the UI and audit work reserved for steps 7–10. The new
 download metadata and local copy/code projections are covered by `outputs.json`.
 This command never publishes or changes canonical native data or the shared table.
+
+Verify the actual candidate, including every discovery download, without network
+access or a deployment:
+
+```sh
+"$CS_ATLAS_PY" tools/progress_reconcile.py verify \
+  --baseline "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/baseline" \
+  --inputs "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/reconciliation-inputs" \
+  --candidate "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/reconciled" \
+  --output "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/verification-456.json"
+```
+
+This checks the frozen input and output hashes, schema, JSON/CSV/Markdown agreement,
+exact per-paper code counts, copy denominators, score rounding bounds, all-lab and
+per-school bibliography counts, public download fields and preserved independent
+review state. It does not replace the later browser and release-pipeline checks.
