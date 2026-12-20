@@ -118,18 +118,20 @@ def apache_path_denial(status, body):
 
 IIS_PATH_403_HOSTS = {'personal.ntu.edu.sg'}   # owner 2026-12-20: one member folder's refusal must not close the whole staff-page host
 IIS_PATH_403 = re.compile(rb'(?s)<title>403 - Forbidden: Access is denied\.</title>.*You do not have permission to view this directory or page using the credentials that you supplied\.')
-IIS_PATH_403_BURST = 3
+IIS_PATH_403_BURST, IIS_PATH_403_WINDOW = 3, 12   # three refusals within any 12 consecutive requests to the host
 
 
 def iis_path_denial(c, url, status, body):
     """The stock IIS directory-permission 403 on a host the owner named: that folder is denied (recorded, never retried), the host stays open.
-    Three such folders count as a burst and close the host (owner exception 2026-11-14: "a 403/429 burst stops the host")."""
+    Three such folders within 12 consecutive requests count as a burst and close the host (owner exception 2026-11-14: "a 403/429 burst
+    stops the host"); single refusals spread over hundreds of member folders do not (owner 2026-12-20: keep going, skip pages that refuse us)."""
     host = urllib.parse.urlsplit(url).netloc
     if status != 403 or host not in IIS_PATH_403_HOSTS or not IIS_PATH_403.search(body or b''):
         return False
-    n = c.execute('select count(*) from live where status=403 and url<>? and (url like ? or url like ?)',
-                  (url, f'https://{host}/%', f'http://{host}/%')).fetchone()[0]
-    return n + 1 < IIS_PATH_403_BURST
+    at = c.execute('select fetched_at from live where url=? and status=403', (url,)).fetchone()   # a stored refusal is judged at its own time
+    prior = c.execute('select status from live where url<>? and (url like ? or url like ?) and fetched_at<=? order by fetched_at desc limit ?',
+                      (url, f'https://{host}/%', f'http://{host}/%', at[0] if at and at[0] else '9999', IIS_PATH_403_WINDOW - 1)).fetchall()
+    return sum(s == 403 for (s,) in prior) + 1 < IIS_PATH_403_BURST
 
 
 def db_path(key):
