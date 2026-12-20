@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T12:05:36.598300+00:00",
+  "writtenAt": "2026-12-20T12:07:07.163642+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 110,
-  "unreadRows": 182,
-  "privateProposals": 80,
-  "readRowsWithSourceFollowups": 30,
+  "sourceContextsActuallyRead": 120,
+  "unreadRows": 172,
+  "privateProposals": 85,
+  "readRowsWithSourceFollowups": 35,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -1710,7 +1710,121 @@
       "sourceRegisterFingerprint": "70ecce6ca87e41c3",
       "sourceSha256": "7b43956d56a0151998735d912722936a91ef7b059a06350f203d01e3a8c8a3ee",
       "sourceUrl": "https://rahwan.me/"
+    },
+    {
+      "name": "Jack Dennis",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Jack Dennis",
+      "notes": "Actually read the person-specific official CSAIL directory API record: Emeritus, Professor Emeritus, /person/jack-dennis. Public directory name/title identifies him, but does not prove no owned homepage. Need actual profile outbound website and cached source ladder; preserve emeritus qualification and no new active appointment.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "c8f21633ae34fdcf",
+      "sourceSha256": "43d0bf47177178089cf64240b0dc935b9ece1edde0dbc17563c0d7fa3fb73e2f",
+      "sourceUrl": "https://www.csail.mit.edu/api-proxy/angular-solr?_api_proxy_uri=people&q=*%3A*&rows=216&start=0&fq%5B%5D=ss_name%3A%22Principal%20Investigators%22%20OR%20ss_name%3A%22Core%2FDual%22%20OR%20ss_name%3A%22Associates%22%20OR%20ss_name%3A%22Emeritus%22"
+    },
+    {
+      "name": "Jacob Andreas",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "I'm an associate professor at MIT in EECS and CSAIL .",
+      "notes": "Actual /~jda named personal source identifies Andreas/MIT EECS/CSAIL and has Lab and advising-statement links. Personal-path homepage precedence applies; prospective applications/advising text is not an actual member roster or new student admission.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "0a235325a5252434",
+      "sourceSha256": "2bf590ce3db0a79b308a95b516919181e569a300d65c0435e72ebc841c7b1969",
+      "sourceUrl": "http://www.mit.edu/~jda/"
+    },
+    {
+      "name": "Jacob White",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Professor Jacob K. White is a principal investigator of the Research Laboratory of Electronics",
+      "notes": "Actual RLE institutional biography names Jacob K. White/MIT, with standard laboratory-wide navigation. Need exact own-group/homepage anchor and original cached source before retaining a custom pi_homepage; institution card is not itself eligible owned site.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "e966e09928276c40",
+      "sourceSha256": "ab388fca279d60fd1117673bab79bbbcb23a22860af409b4d11ec0dfb3f17dca",
+      "sourceUrl": "http://www.rle.mit.edu/white"
+    },
+    {
+      "name": "Jae Lim",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Jae S. Lim Professor of Electrical Engineering",
+      "notes": "Actual RLE institutional biography names Jae S. Lim/MIT and director of Advanced Telecommunications Research Program. Need exact own-site/program anchor and original named source before selecting a replacement; directory hosting and personal biography do not automatically make a custom homepage.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "c243aa2aca33ffde",
+      "sourceSha256": "dc1d799df7d5d37fa9a2d6a86c3ce2afb3860008afea51c6e5785580e1bf045c",
+      "sourceUrl": "http://www.rle.mit.edu/lim"
+    },
+    {
+      "name": "Jaime Peraire",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Jaume Peraire Professor and Head, Department of Aeronautics & Astronautics",
+      "notes": "Actual custom ACDL-host biography names Jaume Peraire/MIT AeroAstro with program role; dedicated school-host rule supports lab_site for this non-personal-pattern URL. Preserve actual page given-name form Jaume rather than pretending Jaime is printed, and source-date limits on head/program roles. No identity rename or rank/current-period claim.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "18b51e91a6788735",
+      "sourceSha256": "28a8d3cab5740c259aa470dbaef505daa90479e4678a58748e1b94bb478da4ce",
+      "sourceUrl": "http://acdl.mit.edu/PERAIRE.bio.html",
+      "proposedNameFormReview": {
+        "form": "Jaume Peraire",
+        "why": "Actual named custom MIT ACDL biography uses this two-word form and AeroAstro/MIT appointment context; the existing official /people/jaime-peraire/ profile binds this website. Website name-form qualification only, no identity merge or rename."
+      }
+    },
+    {
+      "name": "James B. Orlin",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "James B. Orlin, PhD E. Pennell Brooks (1917) Professor in Management Professor of Operations Research (On leave)",
+      "notes": "Actually read named official Sloan catalog entry and explicit on-leave qualification. Catalog is no evidence that a website host blocks access; need actual profile/homepage leads and native source-specific response before host_access_blocked can be accepted.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "db5702f224c9c81f",
+      "sourceSha256": "957a3e6f7f080e7080742b66fcc429a1bc173b04000223b5a0048b7182418998",
+      "sourceUrl": "https://catalog.mit.edu/schools/sloan-management/management/"
+    },
+    {
+      "name": "James J. DiCarlo",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "DiCarlo Lab team members Principal Investigator James DiCarlo, MD, PhD",
+      "notes": "Read beyond the initial long team-norms section: actual selected group-owned community page names principal investigator James DiCarlo/MIT and real member/alumni/lab-photo contexts. Lab_site supported; no need to reject an actual roster because its opening is policies. No new member/role/period admission.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "753a909a9b8c13e9",
+      "sourceSha256": "bf4f6bfa8f6a9f50207db8bf6398c22a3075493ef60640939c962d6a8c93f42f",
+      "sourceUrl": "https://dicarlolab.mit.edu/dicarlo-lab-community/"
+    },
+    {
+      "name": "Jas Brooks",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "The Perceptual Engineering Lab is led by Assistant Professor Jas Brooks at MIT",
+      "notes": "Actual mit-pel.com source names Perceptual Engineering Lab, Jas Brooks and MIT EECS/CSAIL. Correct homepage classification to lab_site using explicit own-group heading/leadership, not hostname alone. No new appointment or roster-completeness certification.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "4f4f6d14db975c27",
+      "sourceSha256": "eaf4c2cd3ab59cf6cb81022d755a6f7227c7e832ca7b2311751ef4b331ed6d9a",
+      "sourceUrl": "https://mit-pel.com"
+    },
+    {
+      "name": "Jean-Jacques Slotine",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "The Nonlinear Systems Laboratory is headed by Professor Jean-Jacques Slotine .",
+      "notes": "Actual selected web.mit.edu/nsl/www group source has own Nonlinear Systems Laboratory heading, named head and actual Members and affiliates list. This is not a /~personal URL; correct homepage classification to lab_site. Preserve affiliate and historical-source qualifications, no automatic admissions.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "a8d3e4621e4384ae",
+      "sourceSha256": "2298bf9c93f0d8716bd987b97d4236c723e7b54a89da7e96a0002da13fb3aee6",
+      "sourceUrl": "https://web.mit.edu/nsl/www/"
+    },
+    {
+      "name": "Jeffrey Lang",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Laboratory for Electromagnetic and Electronic Systems LEES",
+      "notes": "Actual LEES group root establishes an MIT laboratory but does not print Jeffrey Lang in the read root. Need actual People link/cache with named ownership or an eligible own profile/site before certifying selected-source ownership; LEES collective/multi-leader status cannot create a solely owned Lang lab.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "b9e4884220d6c957",
+      "sourceSha256": "c550d812de327b0f83c4503b6425b49738ffa8fd808c83d10b864307bf4b590e",
+      "sourceUrl": "http://www.rle.mit.edu/lees"
     }
   ],
-  "limitation": "Partial private source-reading notes only: 110 of292 contexts read,182 unread,80 private proposals and30 source/final-authoring followups. No canonical source writes or independent verdicts. Source-date, actual member context, current-other-institution and access qualifications remain explicit; whole class and fresh independent audit remain open."
+  "limitation": "Partial private source-reading notes only: 120 of292 contexts read,172 unread,85 private proposals and35 source/final-authoring followups. No canonical source writes or independent verdicts. Actual named group ownership, original-source dates and access qualifications remain explicit; whole class and fresh independent audit remain open."
 }
