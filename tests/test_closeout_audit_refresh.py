@@ -68,3 +68,61 @@ def test_actual_refresh_additions_leave_existing_producer_controls_identical():
     source=Path(C.__file__).read_text()
     assert C.audit_control_tree(source)==C.audit_control_tree(source.replace("'fork-audits'", "'extra-audit-command'"))
     assert C.audit_control_tree(source)!=C.audit_control_tree(source.replace("GATES = " + repr(C.GATES), "GATES = (1, 2)"))
+
+
+def test_partial_maintenance_audit_failure_keeps_the_completed_native_and_build_count(parent, monkeypatch):
+    import census_overrides as CO
+    import student_audit as SA
+    p = parent
+    monkeypatch.setattr(C.P, 'SCRATCH', p.data.parent)
+    seal = C.read(p.old / 'inputs.json'); seal['through'] = 6
+    C.write(p.old / 'inputs.json', seal)
+    state = C.read(p.old / 'state.json')
+    native = {name: (p.data / name).read_bytes() for name in C.OUTPUTS['build']}
+    keep = set(C.OUTPUTS['build'] + C.OUTPUTS['diagnose'])
+    state.update(status='running', phases=['build', 'diagnose'], phase_names=['build', 'diagnose', 'students'],
+                 native_builds=1, artifacts={name: value for name, value in state['artifacts'].items() if name in keep})
+    C.write(p.old / 'state.json', state)
+    (p.data / 'student-audit-school.json').unlink()
+    p.delta = 'tools/student_audit.py\ntests/test_student_audit_shared_merge.py\ntools/school_closeout.py\n'
+    refreshed = C.fork_audits('u', p.old, p.new, run=p.run)
+    assert refreshed['audit_refresh']['native_job'] == '123'
+    assert refreshed['audit_refresh']['native_terminal'] == ['123', 'FAILED', '1:0']
+    assert C.read(p.new / 'state.json')['phases'] == ['build']
+    monkeypatch.setenv('SLURM_JOB_ID', '456')
+    monkeypatch.setattr(CO, 'onboarding', lambda school: False)
+    monkeypatch.setattr(SA, 'audit', lambda school: dict(school=school, counts={}))
+    monkeypatch.setattr(SA.P, 'data_w', lambda name, *args: p.data / name)
+    monkeypatch.setattr(SA.P, 'hfile_w', lambda *args: p.data / 'student-audit.json')
+    calls = []
+    def run(argv, **kwargs):
+        phase = next(name for name, args in C.phases('u') if args == argv)
+        calls.append(phase)
+        if phase == 'students':
+            SA.main(['u'])
+        else:
+            for name in C.OUTPUTS[phase]: (p.data / name).write_text('{"audit_refreshed":true}')
+        return SimpleNamespace(returncode=0)
+    result = C.worker('u', p.new, run=run, evaluate=lambda school, stage: dict(gate='pass'))
+    assert result['status'] == 'awaiting_completion'
+    assert calls == ['diagnose', 'students'] and result['native_builds'] == 1
+    assert all((p.data / name).read_bytes() == raw for name, raw in native.items())
+
+
+@pytest.mark.parametrize('failure', ['no_build', 'native_changed', 'producer_changed', 'live_job'])
+def test_partial_maintenance_refresh_still_refuses_unproven_native_reuse(parent, monkeypatch, failure):
+    p = parent
+    monkeypatch.setattr(C.P, 'SCRATCH', p.data.parent)
+    seal = C.read(p.old / 'inputs.json'); seal['through'] = 6
+    C.write(p.old / 'inputs.json', seal)
+    state = C.read(p.old / 'state.json')
+    keep = set(C.OUTPUTS['build'] + C.OUTPUTS['diagnose'])
+    state.update(status='running', phases=['build', 'diagnose'], phase_names=['build', 'diagnose', 'students'],
+                 artifacts={name: value for name, value in state['artifacts'].items() if name in keep})
+    if failure == 'no_build': state['phases'] = []
+    if failure == 'native_changed': (p.data / 'students.json').write_text('changed')
+    if failure == 'producer_changed': p.delta += 'tools/pihier/students.py\n'
+    if failure == 'live_job': p.terminal = '123|RUNNING|0:0|\n'
+    C.write(p.old / 'state.json', state)
+    with pytest.raises(ValueError): C.fork_audits('u', p.old, p.new, run=p.run)
+    assert not p.new.exists()

@@ -19,3 +19,17 @@ def test_missing_or_broken_file_starts_fresh(tmp_path):
     assert SA.write_shared([{'school': 'a'}], f) == [{'school': 'a'}]
     f.write_text('{broken')
     assert SA.write_shared([{'school': 'b'}], f) == [{'school': 'b'}]
+
+
+def test_released_school_has_local_maintenance_product_and_keeps_shared_readers(tmp_path, monkeypatch):
+    import census_overrides as CO
+    shared = tmp_path / 'student-audit.json'
+    shared.write_text(json.dumps([{'school': 'other', 'counts': {'pairs': 7}}]))
+    monkeypatch.setattr(CO, 'onboarding', lambda school: False)
+    row = {'school': 'released', 'counts': {'pairs': 12}}
+    monkeypatch.setattr(SA, 'audit', lambda school: row)
+    monkeypatch.setattr(SA.P, 'data_w', lambda name, school: tmp_path / name)
+    monkeypatch.setattr(SA.P, 'hfile_w', lambda *args: shared)
+    SA.main(['released'])
+    assert json.loads((tmp_path / 'student-audit-school.json').read_text()) == row
+    assert json.loads(shared.read_text()) == [{'school': 'other', 'counts': {'pairs': 7}}, row]

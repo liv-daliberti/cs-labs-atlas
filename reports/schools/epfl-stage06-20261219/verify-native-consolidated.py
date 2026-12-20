@@ -36,7 +36,8 @@ def main():
         assert generic_state['status'] in {'awaiting_completion', 'review_ready', 'review_failed', 'ready_for_promotion'}
         assert generic_state['phases'] == ['build', 'diagnose', 'students']
         assert str(generic_state['job']) == str(args.job)
-        producer = json.loads(Path(args.input_manifest).read_text())['code_commit']
+        manifest = json.loads(Path(args.input_manifest).read_text())
+        producer = (manifest.get('audit_refresh') or {}).get('native_code_commit', manifest['code_commit'])
     else:
         assert (run / 'worker.done').read_text().strip() == 'done'
         producer = (run / 'code.commit').read_text().strip()
@@ -59,7 +60,12 @@ def main():
         assert hashlib.sha256(committed).hexdigest() == sha(frozen_path), str(relative)
     if generic_state:
         assert seal['through'] == 6 and seal['scope_frozen']
-        assert seal['code_commit'] == producer
+        if seal.get('audit_refresh'):
+            refresh = seal['audit_refresh']
+            assert refresh['native_code_commit'] == producer and refresh['audit_code_commit'] == seal['code_commit']
+            assert refresh['native_phase_complete'] is True
+        else:
+            assert seal['code_commit'] == producer
     changed = [path for path, item in seal['inputs'].items() if C.fingerprint(path, item['content']) != item['fingerprint']]
     assert not changed, changed
     # The overlay receipt also inventories non-data files. A new empty
@@ -129,6 +135,9 @@ def main():
                      bytes=P.data(name, 'epfl').stat().st_size)
                 for name in ['pis.json', 'students.json', 'report.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz']]
     result = dict(school='epfl', job=args.job, producer_commit=producer, scheduler=scheduler.splitlines(),
+                  native_build_job=(seal.get('audit_refresh') or {}).get('native_job', args.job),
+                  native_build_terminal=(seal.get('audit_refresh') or {}).get('native_terminal'),
+                  audit_refresh=seal.get('audit_refresh'),
                   proposal_sha256=sha(proposal_path), input_manifest_sha256=sha(seal_path),
                   baseline_binding=dict(path=str(baseline_path), sha256=sha(baseline_path)),
                   actual_replay_binding=dict(path=str(replay_path), sha256=sha(replay_path)),

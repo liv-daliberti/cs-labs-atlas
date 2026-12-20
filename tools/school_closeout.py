@@ -348,6 +348,9 @@ def validate_seal(school, directory):
 AUDIT_ONLY_PATHS = frozenset({
     'tools/school_closeout.py', 'tools/link_diagnosis.py', 'tools/chain_audit.py',
     'tests/test_closeout_audit_refresh.py', 'tests/test_link_diagnosis_repeat.py', 'docs/RUNBOOK.md',
+    'tools/student_audit.py', 'tests/test_student_audit_shared_merge.py',
+    # Legacy read-only verifier; never imported by the native producer.
+    'reports/schools/epfl-stage06-20261219/verify-native-consolidated.py',
 })
 
 
@@ -376,14 +379,26 @@ def fork_audits(school, parent, directory, run=subprocess.run):
         seal, state = read(parent / 'inputs.json'), read(parent / 'state.json')
         if seal['school'] != school or seal['data_root'] != str(P.CODE) or seal['hierarchy'] != str(P.HIERARCHY):
             raise ValueError('Parent school/data roots differ')
-        if state['status'] not in ('gate_failed', 'awaiting_completion') or state['phases'] != list(OUTPUTS):
+        stage06 = seal.get('through') == 6
+        if stage06:
+            expected_phases = ['build', 'diagnose', 'students']
+            completed = state['phases']
+            if (not completed or completed[0] != 'build' or completed != expected_phases[:len(completed)]
+                    or state.get('phase_names') != expected_phases
+                    or state['status'] not in ('running', 'phase_failed', 'gate_failed', 'awaiting_completion')
+                    or (state['status'] == 'phase_failed' and state.get('failed_phase') == 'build')):
+                raise ValueError('Parent native build must have finished before an audit-only refresh')
+        elif state['status'] not in ('gate_failed', 'awaiting_completion') or state['phases'] != list(OUTPUTS):
             raise ValueError('Parent native phases must have finished')
         if (parent / 'draw-original.json').exists() or state.get('draw_fingerprint'):
             raise ValueError('A review draw exists; do not refresh or rotate that review')
         if changed_inputs(seal) or not set(input_specs(school)) <= set(seal['inputs']):
             raise ValueError('Producer inputs changed or were not sealed; finish a new native build')
-        if fingerprint(P.SCHOOL_CONFIGS / (school + '.toml')) != seal['charter'] or resume_index(state) != len(OUTPUTS):
+        expected_done = len(state['phases']) if stage06 else len(OUTPUTS)
+        if fingerprint(P.SCHOOL_CONFIGS / (school + '.toml')) != seal['charter'] or resume_index(state) != expected_done:
             raise ValueError('Parent charter or native outputs changed')
+        if any(name not in state['artifacts'] for name in OUTPUTS['build']):
+            raise ValueError('Parent native build artifact set is incomplete')
         code = read(P.data('report.json', school)).get('provenance', {}).get('code', {})
         native_commit = (seal.get('audit_refresh') or {}).get('native_code_commit', seal['code_commit'])
         if code.get('commit') != native_commit or code.get('snapshot') is not True or code.get('dirty') is not False:
@@ -403,20 +418,27 @@ def fork_audits(school, parent, directory, run=subprocess.run):
             raise ValueError('Parent exact producer job is absent')
         result = run(['sacct', '-n', '-P', '-j', job, '--format=JobIDRaw,State,ExitCode'], capture_output=True, text=True, check=True)
         exact = [r for line in result.stdout.splitlines() if len(r := line.split('|')) >= 3 and r[0] == job]
-        expected = ['FAILED', '1:0'] if state['status'] == 'gate_failed' else ['COMPLETED', '0:0']
+        expected = ['COMPLETED', '0:0'] if state['status'] == 'awaiting_completion' else ['FAILED', '1:0']
         if len(exact) != 1 or exact[0][1:3] != expected:
             raise ValueError('Parent exact job has not reached its expected terminal state')
-        preserved = list(OUTPUTS)[:3]
+        preserved = ['build'] if stage06 else list(OUTPUTS)[:3]
         names = {name for phase in preserved for name in OUTPUTS[phase]}
         artifacts = {name: state['artifacts'][name] for name in names}
         refreshed = dict(seal, code_commit=current, audit_refresh=dict(
             parent=str(parent), parent_seal=fingerprint(parent / 'inputs.json'),
             parent_state=fingerprint(parent / 'state.json'), native_code_commit=native_commit,
             audit_code_commit=current, changed_code_paths=sorted(paths), retained_phases=preserved,
+            native_job=(seal.get('audit_refresh') or {}).get('native_job', job),
+            native_terminal=(seal.get('audit_refresh') or {}).get('native_terminal', exact[0][:3]),
+            native_phase_complete=True, parent_terminal=exact[0][:3],
             qualification='Inputs and native producer code unchanged; retain native provenance, rerun audits/gates, carry no review.'))
         directory.mkdir(parents=True)
         write(directory / 'inputs.json', refreshed)
-        write(directory / 'state.json', dict(status='sealed', phases=preserved, artifacts=artifacts, submissions=[]))
+        refreshed_state = dict(status='sealed', phases=preserved, artifacts=artifacts, submissions=[],
+                               native_builds=state.get('native_builds', 1))
+        if stage06:
+            refreshed_state['phase_names'] = expected_phases
+        write(directory / 'state.json', refreshed_state)
     return refreshed
 
 

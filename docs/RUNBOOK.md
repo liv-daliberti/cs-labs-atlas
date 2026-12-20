@@ -343,6 +343,20 @@ waiting for its fresh audits; stages0–5 must pass before certification permits
 those draws. The maintenance path never accepts a review, lowers a bar, merges
 people, records scientific decisions, promotes files or edits a progress table.
 
+If diagnosis or student-audit recording fails after all native build artifacts
+were captured, preserve the failed run. An audit-only output/reader fix may use
+`closeout fork-audits SCHOOL --from-run OLD --run-dir NEW`: the driver checks
+every original input and recorded artifact, clean native provenance, an exact
+terminal scheduler result, the narrow audit-code allowlist and unchanged producer
+control AST. Private stages0–6 runs retain only `build` and rerun diagnosis and
+student audit. A live job, incomplete build, changed native file or producer code,
+or an existing review draw refuses reuse. The refresh records the original native
+job/terminal status separately from the new audit job and preserves the native
+build counter. Released schools emit a local student audit plus their compatible
+shared entry, preserving every other school's shared row. No review verdict is
+carried into the refreshed run.
+
+
 `atlas closeout plan <school>` includes the current source preflight. Stages 0
 (charter, access and snapshot) and 1 (historical faculty sources) must pass, or
 carry an existing owner-authorized gate exception, before sealing or running the
