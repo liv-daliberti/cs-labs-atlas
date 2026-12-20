@@ -24,6 +24,9 @@ def norm(name):
 
 
 def profile_key(url):
+    wrapped = re.search(r'/web/\d{4,14}(?:id_)?/(https?://people\.epfl\.ch/.*)', url)
+    if wrapped:
+        url = wrapped.group(1)
     u = urlsplit(url)
     if u.hostname == 'people.epfl.ch':
         return u.path.rstrip('/').lower()
@@ -57,16 +60,20 @@ def saved_profiles():
                 continue
             cols = {r[1] for r in con.execute('pragma table_info(' + table + ')')}
             url_col = 'url' if 'url' in cols else 'page_url'
-            if not {'sha256', 'status'} <= cols:
+            status_col = next((x for x in ('status', 'http_status') if x in cols), None)
+            if 'sha256' not in cols or not status_col:
                 continue
-            for row in con.execute('select * from ' + table + ' where status=200 and ' + url_col + " like '%people.epfl.ch/%'"):
+            for row in con.execute('select * from ' + table + ' where ' + status_col + '=200 and ' + url_col + " like '%people.epfl.ch/%'"):
                 r = dict(row); url = r[url_col]; key = profile_key(url); sha = r['sha256']
-                if not key or not sha or (url, sha) in seen:
+                carrier = r.get('capture_url') or url
+                stamp = r.get('fetched_at') or r.get('observed') or ''
+                observation_key = (url, sha, carrier, stamp)
+                if not key or not sha or observation_key in seen:
                     continue
                 raw = decode(r.get('raw_zlib') or r.get('content'), sha)
                 if raw is None:
                     continue
-                seen.add((url, sha))
+                seen.add(observation_key)
                 dom = BeautifulSoup(raw, 'html.parser')
                 headings = [h.get_text(' ', strip=True) for h in dom.find_all('h1')]
                 facts = []
@@ -79,25 +86,27 @@ def saved_profiles():
                         continue
                     sibling = h.find_next_sibling()
                     while sibling is not None and sibling.name not in {'h2', 'h3', 'h4'}:
-                        for anchor in sibling.find_all('a'):
+                        for anchor in ([sibling] if sibling.name == 'a' else sibling.find_all('a')):
                             literal = anchor.get_text(' ', strip=True)
                             match = re.fullmatch(r'(.+?)\s*\((19\d\d|20\d\d)\)', literal)
                             if past and match:
                                 facts.append(dict(name=match[1].strip(), years=[int(match[2])], role='phd_alumnus',
                                                   quote=literal, host_quote=title, anchor_href=anchor.get('href')))
-                            elif current and literal and profile_key(anchor.get('href') or ''):
+                            elif past and literal:
+                                facts.append(dict(name=literal, years=[], role='phd_alumnus', quote=literal,
+                                                  host_quote=title, anchor_href=anchor.get('href'), unresolved_date=True))
+                            elif current and literal and (profile_key(anchor.get('href') or '') or re.fullmatch(r'/[a-zA-Z0-9_.-]+', anchor.get('href') or '')):
                                 facts.append(dict(name=literal, role='phd', quote=literal, host_quote=title,
                                                   anchor_href=anchor.get('href')))
                         sibling = sibling.find_next_sibling()
-                carrier = r.get('capture_url') or url
-                stamp = r.get('fetched_at') or r.get('observed') or ''
-                archive = re.search(r'/web/(\d{4})\d{4,10}', carrier)
-                year = int(archive.group(1)) if archive else int(str(stamp)[:4]) if str(stamp)[:4].isdigit() else None
+                archive = re.search(r'/web/((\d{4})\d{4,10})', carrier + ' ' + url)
+                year = int(archive.group(2)) if archive else int(str(stamp)[:4]) if str(stamp)[:4].isdigit() else None
+                digits = archive.group(1).ljust(14, '0') if archive else re.sub(r'\D', '', str(stamp))[:14]
                 for fact in facts:
                     if 'years' not in fact:
                         fact['years'] = [year] if year else []
                 found.setdefault(key, []).append(dict(url=url, capture_url=carrier, sha256=sha,
-                    fetched_at=stamp, capture_year=year, owner_headings=headings, doctoral_headings=[h.get_text(" ",strip=True) for h in dom.find_all(["h2","h3","h4"]) if re.search(r"phd|doctorant|thèses",h.get_text(" ",strip=True),re.I)], facts=facts,
+                    fetched_at=stamp, capture_year=year, capture_sort=digits, owner_headings=headings, doctoral_headings=[h.get_text(" ",strip=True) for h in dom.find_all(["h2","h3","h4"]) if re.search(r"phd|doctorant|thèses",h.get_text(" ",strip=True),re.I)], facts=facts,
                     original_store=str(path.resolve()), original_table=table))
         con.close()
     return found
@@ -129,26 +138,36 @@ def main():
             for v in choices:
                 if any(norm(title) in own_norms for title in v['owner_headings']):
                     versions.append(v)
-        versions.sort(key=lambda v: (v['capture_year'] or 0, str(v['fetched_at']), v['sha256']), reverse=True)
+        versions.sort(key=lambda v: (v['capture_sort'], v['sha256']), reverse=True)
         latest = versions[0] if versions else None
+        # A dated completed degree remains a historical fact in an older source.
+        # Retain undated alumni as unresolved facts, never as capture-year members.
+        facts = []; fact_keys = set()
+        for version in versions:
+            for fact in version['facts']:
+                if fact['role'] == 'phd' and version is not latest:
+                    continue
+                key = (tuple(norm(fact['name'])), fact['role'], tuple(fact['years']))
+                if key in fact_keys:
+                    continue
+                fact_keys.add(key)
+                facts.append(dict(fact, source={k:v for k,v in version.items() if k != 'facts'}))
         pi_sources.append(dict(pi=name, profile_keys=sorted(owns), latest=latest, versions=len(versions)))
-        if latest:
-            for fact in latest['facts']:
-                all_owned_facts.append(dict(pi=name, **fact, source={k:v for k,v in latest.items() if k != 'facts'}))
+        all_owned_facts.extend(dict(pi=name, **fact) for fact in facts)
         for member in native.get(name, []):
             legacy = [r for r in member['relations'] if r['type'] in LEGACY]
             if not legacy:
                 continue
             aliases = [member['name']] + list(member.get('aliases') or [])
-            matches = [f for f in latest['facts'] if any(norm(f['name']) == norm(a) for a in aliases)] if latest else []
+            matches = [f for f in facts if any(norm(f['name']) == norm(a) for a in aliases)]
             row = dict(pi=name, student=member['person'], name=member['name'], native_roles=member.get('roles'),
                        legacy_relations=legacy, independently_sourced_relations=[r for r in member['relations'] if r['type'] not in LEGACY],
                        owned_profile=latest, matched_facts=matches, preimage=pre.get((name, member['person'])))
             rows.append(row)
     counts = dict(legacy_members=len(rows), academic_adviser_2026=sum(any(r['type']=='academic_adviser' and 2026 in r.get('years',[]) for r in x['legacy_relations']) for x in rows),
-                  owned_dated_alumni_matches=sum(any(f['role']=='phd_alumnus' for f in x['matched_facts']) for x in rows),
+                  owned_dated_alumni_matches=sum(any(f['role']=='phd_alumnus' and f['years'] for f in x['matched_facts']) for x in rows),
                   owned_current_phd_matches=sum(any(f['role']=='phd' for f in x['matched_facts']) for x in rows),
-                  no_matched_fact=sum(not x['matched_facts'] for x in rows), owned_profile_facts=len(all_owned_facts))
+                  no_matched_fact=sum(not x['matched_facts'] for x in rows), unresolved_date_only=sum(bool(x['matched_facts']) and not any(f['years'] for f in x['matched_facts']) for x in rows), owned_profile_facts=len(all_owned_facts))
     out = BASE / 'legacy-date-class-inventory.json'
     out.write_text(json.dumps(dict(school='epfl',read_only=True,counts=counts,rows=rows,pi_sources=pi_sources,all_owned_facts=all_owned_facts),indent=2,ensure_ascii=False)+'\n')
     print(json.dumps(dict(output=str(out),**counts)))
