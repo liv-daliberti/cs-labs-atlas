@@ -60,7 +60,8 @@ def main():
                 if block_rows:
                     rows.append(dict(pi=pi, profile_owner_h1=owner, source=H['summary'](version), blocks=block_rows, qualification='Binding may point to another faculty profile. Owner, school, appointment year, stale-page and identity guards require whole-source review. No current date or student admission is approved by this inventory.'))
     summary = dict(pis=len(pis), registered_profile_contexts=len(seen), roster_versions=len(rows), roster_pis=len({r['pi'] for r in rows}), helper_unrecovered=len(unresolved), distinct_missing_candidates=len({(r['pi'], n) for r in rows for b in r['blocks'] for n in b.get('unmatched', [])}))
-    payload = dict(school='epfl', status='source_inventory_only', binds=R.bindings('epfl'), summary=summary, rosters=rows, unresolved_originals=unresolved, scientific_inputs_changed=False)
+    helpers = {name: hashlib.sha256((BASE / name).read_bytes()).hexdigest() for name in ('read_sources.py', 'recall_evidence.py', 'r9-recall-work.py', 'research.json')}
+    payload = dict(school='epfl', status='source_inventory_only', binds=R.bindings('epfl'), helper_input_hashes=helpers, summary=summary, rosters=rows, unresolved_originals=unresolved, scientific_inputs_changed=False)
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + '\n')
     print(json.dumps(summary))
     candidates = collections.defaultdict(set)
