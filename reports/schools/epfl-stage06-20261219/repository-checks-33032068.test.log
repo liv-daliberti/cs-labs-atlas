@@ -1,0 +1,338 @@
++ /n/fs/resemble/homogenizing-science/env/atlas/bin/python -m pytest
+........................................................................ [  0%]
+........................................................................ [  1%]
+........................................................................ [  2%]
+...............................................................sssss.... [  2%]
+........................................................................ [  3%]
+........................................................................ [  4%]
+........................................................................ [  4%]
+........................................................................ [  5%]
+........................................................................ [  6%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [  9%]
+..............................s......................................... [ 10%]
+........................................................................ [ 11%]
+........................................................................ [ 12%]
+........................................................................ [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 14%]
+........................................................................ [ 14%]
+..............................................................s......... [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 18%]
+........................................................................ [ 19%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 21%]
+........................................................................ [ 21%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 24%]
+........................................................................ [ 25%]
+........................................................................ [ 26%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+.....ssss............................................................... [ 28%]
+........................................................................ [ 29%]
+........................................................................ [ 29%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 33%]
+ss.........................sssssss...................................... [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 36%]
+........................................................................ [ 36%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+........................................................................ [ 38%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 41%]
+........................................................................ [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 43%]
+........................................................................ [ 43%]
+...s.................................................................... [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 46%]
+........................................................................ [ 47%]
+........................................................................ [ 48%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 50%]
+........................................................................ [ 51%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 53%]
+........................................................................ [ 54%]
+........................................................................ [ 55%]
+........................................................................ [ 55%]
+.......................................................sss.............. [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 58%]
+.............................................................s.......... [ 58%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 62%]
+........................................................................ [ 63%]
+........................................................................ [ 63%]
+........................................................................ [ 64%]
+........................................................................ [ 65%]
+........................................................................ [ 65%]
+........................................................................ [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 67%]
+........................................................................ [ 68%]
+........................................................................ [ 69%]
+........................................................................ [ 70%]
+........................................................................ [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+........................................................................ [ 72%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+................................................................Fs...... [ 75%]
+.........................................................F.............. [ 75%]
+........................................................................ [ 76%]
+........................................................................ [ 77%]
+........................................................................ [ 77%]
+........................................................................ [ 78%]
+.........................sssss.......................................... [ 79%]
+........................................................................ [ 80%]
+........................................................................ [ 80%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 82%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+........................................................................ [ 86%]
+........................................................................ [ 87%]
+........................................................................ [ 87%]
+........................................................................ [ 88%]
+........................................................................ [ 89%]
+........................................................................ [ 89%]
+........................................................................ [ 90%]
+........................................................................ [ 91%]
+........................................................................ [ 92%]
+..........................................................s............. [ 92%]
+........................................................................ [ 93%]
+........................................................................ [ 94%]
+........................................................................ [ 94%]
+........................................................................ [ 95%]
+........................................................................ [ 96%]
+........................................................................ [ 97%]
+........................................................................ [ 97%]
+........................................................................ [ 98%]
+...................................................F.................... [ 99%]
+.................................s.s.................................... [ 99%]
+................                                                         [100%]
+=================================== FAILURES ===================================
+_______________ test_live_code_has_no_hardcoded_per_school_paths _______________
+
+    def test_live_code_has_no_hardcoded_per_school_paths():
+>       hits = R.scan(R.REPO, R.ALLOW_PREFIXES)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_route_school_paths.py:64: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/route_school_paths.py:114: in scan
+    for p in tracked(repo):
+             ^^^^^^^^^^^^^
+tools/route_school_paths.py:107: in tracked
+    r = subprocess.run(['git', '-C', str(repo), 'ls-files', '-z'], stdout=subprocess.PIPE, check=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['git', '-C', '/tmp/atlas-code-od2961-33032068', 'ls-files', '-z'],)
+kwargs = {'stdout': -1}
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['git', '-C', '/tmp/atlas-code-od2961-33032068', 'ls-files', '-z']' returned non-zero exit status 128.
+
+/n/fs/resemble/homogenizing-science/env/atlas/lib/python3.12/subprocess.py:571: CalledProcessError
+----------------------------- Captured stderr call -----------------------------
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+______________ test_data_dictionary_is_generated_from_the_schemas ______________
+
+    def test_data_dictionary_is_generated_from_the_schemas():
+        r = subprocess.run([sys.executable, str(CODE / 'tools' / 'data_dictionary.py'), '--check'], capture_output=True, text=True)
+>       assert r.returncode == 0, r.stdout + r.stderr
+E       AssertionError: /tmp/atlas-code-od2961-33032068/docs/DATA-DICTIONARY.md differs from the schemas: rerun tools/data_dictionary.py
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/n/fs/resemble/homogenizing-science/env/atlas/bin/python', '/tmp/atlas-code-od2961-33032068/to...as-code-od2961-33032068/docs/DATA-DICTIONARY.md differs from the schemas: rerun tools/data_dictionary.py\n', stderr='').returncode
+
+tests/test_schemas.py:89: AssertionError
+_ test_R_STU_17_the_directory_extractor_keeps_visiting_students_under_the_same_rules _
+
+tmp_path = PosixPath('/tmp/pytest-of-od2961/pytest-0/test_R_STU_17_the_directory_ex0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f4ccfc88110>
+
+    def test_R_STU_17_the_directory_extractor_keeps_visiting_students_under_the_same_rules(tmp_path, monkeypatch):
+        """Extract visiting students and generic graduates while holding visiting scholars."""
+        import hashlib
+        import json
+        import labpage_students_school as S
+    
+        url = 'https://lab.example.edu/people'
+        html = ("<h2>Visiting Students</h2><p><a href='/riley'>Riley Thompson</a>, visiting student, 2024</p>"
+                "<h2>Visiting Scholars</h2><p><a href='/robin'>Robin Walker</a>, visiting scholar, 2024</p>"
+                "<h2>Graduate Students</h2><p><a href='/patricia'>Patricia Morgan</a>, 2024</p>")
+        target = dict(name='Alice Mentor', years=[2016, 2026], urls=[url])
+        (tmp_path / 'census-faculty.json').write_text('[]')
+        monkeypatch.setattr(S.P, 'data', lambda name, *args, **kwargs: tmp_path / name)
+        monkeypatch.setattr(S.P, 'data_w', lambda name, *args, **kwargs: tmp_path / name)
+        monkeypatch.setattr(S.W, 'con', lambda key: None)
+        monkeypatch.setattr(S.PS, 'targets', lambda key: [target])
+        monkeypatch.setattr(S, 'targets_pages', lambda key: {'Alice Mentor': (target, [url])})
+        monkeypatch.setattr(S, 'stored_pages', lambda con, page: [(url, hashlib.sha256(html.encode()).hexdigest(), html, 2026)])
+        monkeypatch.setattr(S, 'previous_school_students', lambda key: {})
+        monkeypatch.setattr(S, 'all_faculty_names', lambda: set())
+        monkeypatch.setattr(S.S, 'get', lambda key: {})
+        monkeypatch.setattr(S.SD, 'load', lambda key: {})
+>       S.extract('fixture')
+
+tests/test_visiting.py:136: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/labpage_students_school.py:1158: in extract
+    if role not in ('phd', 'postdoc', 'visiting', 'student', 'graduate') or not lpdom.looks_like_name(name) or not lpdom.plausible_person(name) \
+                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+hierarchy/labpage-tools-epfl-berkeley/lpdom.py:463: in plausible_person
+    given, family, eng = _lex()
+                         ^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _lex():
+        global _LEX
+        if _LEX is None:
+            import json, os
+            f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "name_lexicon.json")
+            if not os.path.exists(f):  # a worktree or a job's code snapshot has no copy of this git-ignored data file: the main checkout's (CS_ATLAS_CODE)
+                here = os.path.dirname(os.path.abspath(__file__))
+                # CS_ATLAS_CODE when set; else the main checkout beside the worktrees directory (<root>/worktrees/<name>/hierarchy/... -> <root>/code/hierarchy/...)
+                cands = [os.path.join(os.environ.get("CS_ATLAS_CODE", ""), "hierarchy", "labpage-tools-epfl-berkeley", "name_lexicon.json"),
+                         os.path.join(here, "..", "..", "..", "..", "code", "hierarchy", "labpage-tools-epfl-berkeley", "name_lexicon.json")]
+                f = next((c for c in cands if os.path.exists(c)), cands[0])
+>           d = json.load(open(f))
+                          ^^^^^^^
+E           FileNotFoundError: [Errno 2] No such file or directory: '/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/hierarchy/labpage-tools-epfl-berkeley/name_lexicon.json'
+
+hierarchy/labpage-tools-epfl-berkeley/lpdom.py:445: FileNotFoundError
+=============================== warnings summary ===============================
+tests/test_build_report_counter.py: 3 warnings
+tests/test_paper_claim_review.py: 3 warnings
+tests/test_pi_lab_evidence_schema.py: 3 warnings
+tests/test_primary_pdf_affiliations_integration.py: 3 warnings
+tests/test_primary_pdf_footnotes.py: 3 warnings
+tests/test_publication_precision.py: 3 warnings
+tests/test_reviewed_dblp_orcids.py: 6 warnings
+tests/test_reviewed_identity_holds.py: 3 warnings
+tests/test_schemas.py: 9 warnings
+tests/test_student_authorship_reviews.py: 1 warning
+tests/test_title_enrichment.py: 3 warnings
+  /tmp/atlas-code-od2961-33032068/tools/pihier/build.py:58: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    rep = dict(school=school, builtAt=datetime.datetime.utcnow().isoformat() + 'Z', counts=dict(n), excluded=excluded,
+
+tests/test_census_profile_links.py: 1 warning
+tests/test_census_rejected_identity.py: 2 warnings
+tests/test_census_source_context_scope.py: 6 warnings
+tests/test_changde_owned_funding_host.py: 1 warning
+tests/test_cjk_member_identities.py: 1 warning
+tests/test_current_personal_funding_host.py: 1 warning
+tests/test_huiguang_named_group_header.py: 1 warning
+tests/test_native_source_qualified_census.py: 1 warning
+tests/test_owned_cv_project_pi.py: 1 warning
+tests/test_source_identity_groups.py: 3 warnings
+tests/test_source_role_corrections.py: 3 warnings
+  /tmp/atlas-code-od2961-33032068/tools/census_build.py:783: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    P.data_w('census-faculty.json', key).write_text(json.dumps(dict(school=key, built_at=datetime.datetime.utcnow().isoformat() + 'Z', rule=rule, faculty=census, source_observation_partition=source_partition),
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_route_school_paths.py::test_live_code_has_no_hardcoded_per_school_paths
+FAILED tests/test_schemas.py::test_data_dictionary_is_generated_from_the_schemas
+FAILED tests/test_visiting.py::test_R_STU_17_the_directory_extractor_keeps_visiting_students_under_the_same_rules
+3 failed, 10131 passed, 52 skipped, 61 warnings in 573.40s (0:09:33)

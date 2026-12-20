@@ -1163,6 +1163,7 @@ One relation tying the student to the PI: an advising context, a lab membership,
 | `auto` | boolean | no | An automatic, unreviewed lab-page relation. | always `true` | R-STU-01 |
 | `corroborated` | boolean | no | The lab-page student relation passed the role, capture and full-name coauthorship checks of R-STU-20. | always `true` | R-STU-20 |
 | `role_withheld` | boolean | no | The lab-page audit withheld this entry's role (its role round failed); the entry is a plain lab member, possibly a postdoc or visitor, and the record's roles are ['member']. | always `true` | R-STU-01 |
+| `student_period_unproven` | boolean | no | A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing. |  |  |
 
 ### students: shape `source`
 
@@ -2853,7 +2854,7 @@ The file is an array of items.
 | `[].school` | string | yes | School key. | pattern `^[a-z]+$` |  |
 | `[].pi` | string | yes | The lab (PI name). |  |  |
 | `[].student` | string | yes | The record id (or a merged id). |  |  |
-| `[].action` | string | yes | What to do. | one of `drop`, `rename`, `replace_sources` | R-STU-04 |
+| `[].action` | string | yes | What to do. | one of `drop`, `rename`, `replace_sources`, `replace_relations` | R-STU-04 |
 | `[].reason` | string | yes | Why. | non-empty |  |
 | `[].evidence` | array of `evidence` | no | Evidence items. |  |  |
 | `[].name` | string | no | rename: the new name. |  |  |
@@ -2863,6 +2864,14 @@ The file is an array of items.
 | `[].role` | string \| null | no | replace_sources: the role. |  |  |
 | `[].sources` | array of `evidence` | no | replace_sources: the new sources. |  |  |
 | `[].expected_member_sha256` | string | no | Optional exact whole-member preimage guard: SHA256 of UTF-8 JSON with ensure_ascii=False, sort_keys=True and compact comma/colon separators, omitting no fields. All applicable guards are checked before any correction; changed roles, years, aliases, sources or independent relations require review. | pattern `^[0-9a-f]{64}$` |  |
+| `[].relations` | array of object | no | replace_relations: the complete reviewed relation episodes, preserving independently supported earlier and later membership. Each source requires a captured hash and literal quote. | at least 1 item(s) |  |
+| `[].relations[]` | object | — |  |  |  |
+| `[].relations[].type` | string | yes | replace_sources: the relation type (default researched_advising). | pattern `^(direct_lab_membership\|researched_membership\|[a-z_]*advis[a-z_]*)$` |  |
+| `[].relations[].years` | array of integer | yes | replace_sources: the years. | at least 1 item(s) |  |
+| `[].relations[].role` | string \| null | no | replace_sources: the role. |  |  |
+| `[].relations[].sources` | array of any | yes |  | at least 1 item(s) |  |
+| `[].relations[].student_period_unproven` | boolean | no | A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing. |  |  |
+| `[].roles` | array of string | no | Optional complete displayed role replacement, permitted only with a guarded evidence replacement. | at least 1 item(s); items: pattern `\S` |  |
 
 ### student-corrections: shape `evidence`
 
@@ -2878,7 +2887,7 @@ An evidence item (url, sha256, verbatim quote; free-form extras).
 
 Constraints:
 
-- `[]`: rename needs name; replace_sources needs years and sources.
+- `[]`: rename needs name; replace_sources needs years and sources; replace_relations needs a whole-member guard and sourced relation episodes.
 
 ## `hierarchy/student-identity-review.json`
 

@@ -1,0 +1,50 @@
+{
+  "school": "epfl",
+  "job": 33032068,
+  "producer_commit": "9259dbaa6b11c8a854ffcbf74a4b251840aa0a27",
+  "scheduler_state": "COMPLETED",
+  "scheduler_exit_code": "0:0",
+  "worker_qualification": "Initial worker preserved each actual check exit but itself exited0; this is not a passing full-suite receipt.",
+  "tests": {
+    "passed": 10131,
+    "failed": 3,
+    "skipped": 52
+  },
+  "bindings": [
+    {
+      "check": "test",
+      "file": "repository-checks-33032068.test.log",
+      "sha256": "77a1f950b8fc3e66bd6494911168b00b5f23745356cc75f5f4bb4fdfe9cb55e3",
+      "exit_code": 1
+    },
+    {
+      "check": "lint",
+      "file": "repository-checks-33032068.lint.log",
+      "sha256": "6a529111f335ab229f59d5a3db517766e624f3e8fe1bec19f6ac0e4b1a38755f",
+      "exit_code": 0
+    },
+    {
+      "check": "charters",
+      "file": "repository-checks-33032068.charters.log",
+      "sha256": "0d221812d68c9e7107172aa2735d8f4230e4625a9ad9084c8747adf50affda65",
+      "exit_code": 0
+    }
+  ],
+  "failures": [
+    {
+      "test": "tests/test_route_school_paths.py::test_live_code_has_no_hardcoded_per_school_paths",
+      "cause": "Initial test code was a git archive lacking .git metadata required by the tracked-file scanner."
+    },
+    {
+      "test": "tests/test_visiting.py::test_R_STU_17_the_directory_extractor_keeps_visiting_students_under_the_same_rules",
+      "cause": "Initial CS_ATLAS_CODE points at the worktree, which lacks ignored name_lexicon.json; existing canonical data supplies the documented fallback."
+    },
+    {
+      "test": "tests/test_schemas.py::test_data_dictionary_is_generated_from_the_schemas",
+      "cause": "Generated DATA-DICTIONARY.md predates approved guarded relation/student-period schema changes; regenerating only this documentation."
+    }
+  ],
+  "rerun_requirement": "Run the entire unchanged test suite against an exact detached Git worktree and canonical data slots after the documentation fix; never skip failing tests.",
+  "scientific_inputs_changed": false,
+  "native_changed": false
+}
