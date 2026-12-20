@@ -216,6 +216,13 @@ def capture(baseline, prior, original_site, site, output, workers=2):
     hierarchy_data = {sid: json.loads(gzip.decompress((data / 'cs-hierarchy' / (sid + '.json.gz')).read_bytes())) for sid in changed}
     R.write_json(palette, align_department_colors(P.read_json(palette), hierarchy_data, changed))
     subprocess.run([sys.executable, str(site / 'scripts/build-cs-scope.py')], cwd=site, env=env, check=True)
+    subprocess.run([sys.executable, str(site / 'scripts/build-school-catalog.py'),
+                    '--hierarchy', str(composite / 'hierarchy')], cwd=site, env=env, check=True)
+    index = P.read_json(data / 'cs-hierarchy/index.json')
+    catalog = P.read_json(data / 'cs-hierarchy/schools.json')
+    indexed = {s['id']: s['counts'] for s in index['schools']}
+    if {s['id']: s['published'] for s in catalog['schools']} != indexed:
+        raise ValueError('School catalog differs from the refreshed hierarchy')
     subprocess.run([str(node), str(site / 'scripts/source-atlas-assets.mjs'), 'pack'], cwd=site, env=env, check=True)
     # Every unaffected school shard remains exactly the earlier verified bytes.
     for sid in baseline_rows:
