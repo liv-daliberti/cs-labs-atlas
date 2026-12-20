@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T12:44:08.472087+00:00",
+  "writtenAt": "2026-12-20T13:06:30.828355+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 291,
   "unreadRows": 1,
-  "privateProposals": 201,
-  "readRowsWithSourceFollowups": 90,
+  "privateProposals": 226,
+  "readRowsWithSourceFollowups": 65,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -476,7 +476,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "c01559052a3e66e5",
       "sourceSha256": "5cc225063f1dc7e619a39a6ee3f8de76e2ad3272ed2d5466a3d414dc351628cc",
-      "sourceUrl": "http://www.csail.mit.edu/user/801"
+      "sourceUrl": "http://www.csail.mit.edu/user/801",
+      "additionalCandidateContextRead": {
+        "sha256": "2c1a9c51e96948065b3d64adcd81d6b876b722d5c712f6aa8b1f394662e37fab",
+        "url": "http://groups.csail.mit.edu/tidor/",
+        "notes": "Actual cached groups.csail/tidor response redirects to tidor.csail and says The Tidor Lab, but this root does not print Bruce full name. Actual named CSAIL card Website href is mit.edu/tidor, a distinct unobserved redirect; its Tidor Lab link is to an institutional research card. Need a real named ownership/link chain; do not equate different hosts/paths."
+      },
+      "remainingSourceFollowup": "Actual cached groups.csail/tidor response redirects to tidor.csail and says The Tidor Lab, but this root does not print Bruce full name. Actual named CSAIL card Website href is mit.edu/tidor, a distinct unobserved redirect; its Tidor Lab link is to an institutional research card. Need a real named ownership/link chain; do not equate different hosts/paths."
     },
     {
       "name": "Caroline Uhler",
@@ -537,18 +543,57 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "6239130da436622c",
       "sourceSha256": "74608a698113348ba7519afee693be947f003019cb0d6b0a01297af313f04040",
-      "sourceUrl": "http://www-mtl.mit.edu/researchgroups/sodini/"
+      "sourceUrl": "http://www-mtl.mit.edu/researchgroups/sodini/",
+      "additionalCandidateContextRead": {
+        "sha256": "85e7515b586f05a0bafc51d79b84c592082ab2f8343a97e597f6483c94e429e8",
+        "url": "https://medrc.mit.edu/role/principal-investigators/",
+        "notes": "Actual MEDRC Principal Investigators source lists Charlie Sodini as one of four co-directors alongside multiple named PIs. This is a group-owned center roster, not sole Sodini lab. Exact named form/full-name relationship, original official-link chain and shared-center handling require final careful authoring; no guessed solo leadership."
+      },
+      "remainingSourceFollowup": "Actual MEDRC Principal Investigators source lists Charlie Sodini as one of four co-directors alongside multiple named PIs. This is a group-owned center roster, not sole Sodini lab. Exact named form/full-name relationship, original official-link chain and shared-center handling require final careful authoring; no guessed solo leadership."
     },
     {
       "name": "Charles Leiserson",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Charles E. Leiserson Professor",
-      "notes": "Actual selected CSAIL/user/960 source is an institutional PI card. Use the actual Website anchor and original-linked owned source instead of treating this profile as the homepage; preserve Charles E. spelling as an existing source form without a new alias/identity decision.",
+      "notes": "Named custom personal homepage; actual stored theory/~cel response redirects to people.csail/cel. Keep literal observed URLs. CSAIL Website label names people.csail/cel but actual href is supertech/~cel; do not invent a captured redirect for that distinct URL. No faculty identity rename or sole ownership of shared groups.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "731a6b321b805491",
       "sourceSha256": "51e0b8d0b1b929aef7f3c387208e57f47cbc00096a1b5cb7862e248d7d560881",
-      "sourceUrl": "http://www.csail.mit.edu/user/960"
+      "sourceUrl": "http://www.csail.mit.edu/user/960",
+      "initialSourceFollowupNotes": "Actual selected CSAIL/user/960 source is an institutional PI card. Use the actual Website anchor and original-linked owned source instead of treating this profile as the homepage; preserve Charles E. spelling as an existing source form without a new alias/identity decision.",
+      "proposedWebsite": {
+        "url": "http://theory.lcs.mit.edu/~cel/",
+        "sha256": "89db89fcbaeaaf968e0e6475647f83600df6e6a10861b2af414e40cd35c2a9dc",
+        "kind": "pi_homepage",
+        "quote": "Charles E. Leiserson is Professor of Computer Science and Engineering at MIT.",
+        "originalCacheSources": [
+          {
+            "sha256": "89db89fcbaeaaf968e0e6475647f83600df6e6a10861b2af414e40cd35c2a9dc",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/89db89fcbaeaaf968e0e6475647f83600df6e6a10861b2af414e40cd35c2a9dc.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://theory.lcs.mit.edu/~cel/",
+              "final_url": "https://people.csail.mit.edu/cel/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:22:17+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://theory.lcs.mit.edu/~cel/"
+            ],
+            "persons": [
+              "Charles Leiserson"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Cheng Zhi (Anna) Huang",
@@ -1090,14 +1135,115 @@
     },
     {
       "name": "David Karger",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual David Karger Professor",
-      "notes": "Actual numeric CSAIL/user1542 is an institutional profile rather than the PI custom homepage. Need its exact Website/own-group anchor and original cached ownership context before selecting replacement; do not accept the profile merely because it names the PI.",
+      "notes": "Actual named MIT academic homepage, with /~karger to /people/karger observed redirect. Personal-path precedence applies, and UROP opportunities do not prove a current roster or admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "155c09b05ed26954",
       "sourceSha256": "e338698d9420ef146f8ecb069e0f515b63f9870a5c147c3fc10897a9acabace4",
-      "sourceUrl": "http://www.csail.mit.edu/user/1542"
+      "sourceUrl": "http://www.csail.mit.edu/user/1542",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1542 is an institutional profile rather than the PI custom homepage. Need its exact Website/own-group anchor and original cached ownership context before selecting replacement; do not accept the profile merely because it names the PI.",
+      "proposedWebsite": {
+        "url": "http://theory.lcs.mit.edu/~karger/",
+        "sha256": "22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1",
+        "kind": "pi_homepage",
+        "quote": "David Karger MIT CSAIL Professor",
+        "originalCacheSources": [
+          {
+            "sha256": "22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://theory.lcs.mit.edu/~karger/",
+              "final_url": "https://people.csail.mit.edu/karger/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:21:56+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/karger",
+              "http://theory.lcs.mit.edu/~karger/"
+            ],
+            "persons": [
+              "David Karger"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/karger",
+              "final_url": "https://people.csail.mit.edu/karger/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:42:42+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/karger"
+            ],
+            "persons": [
+              "David Karger"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/karger/",
+              "final_url": "https://people.csail.mit.edu/karger/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:42:49+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/karger"
+            ],
+            "persons": [
+              "David Karger"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/22a19a1224ee7756887e9e2c2fecee991dd1fb6c788b8fcabb2f8c0ef80f34f1.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/karger/",
+              "capture_url": "https://web.archive.org/web/20260904082828id_/https://people.csail.mit.edu/karger/",
+              "final_url": "https://web.archive.org/web/20260904082828id_/https://people.csail.mit.edu/karger/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T22:23:46+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/karger"
+            ],
+            "persons": [
+              "David Karger"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "David Perreault",
@@ -1178,14 +1324,69 @@
     },
     {
       "name": "Dina Katabi",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Dina Katabi Professor",
-      "notes": "Actual numeric CSAIL/user687 is an institutional PI profile. Need its actual Website anchor and existing original named owned page rather than retaining the profile as pi_homepage. No research-content or algorithm claims reviewed.",
+      "notes": "Actual owned /people/dina page names MIT CSAIL and Katabi Lab leadership. Personal-path precedence applies despite lab/student links. Retain center leadership separately; no sole-center or new membership inference.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "6e0c3d9cd240eacc",
       "sourceSha256": "bc1dbbed261c25e28624010a3c333e44165ba6fc8ca67a52d003cb4bcd43c5a8",
-      "sourceUrl": "http://www.csail.mit.edu/user/687"
+      "sourceUrl": "http://www.csail.mit.edu/user/687",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user687 is an institutional PI profile. Need its actual Website anchor and existing original named owned page rather than retaining the profile as pi_homepage. No research-content or algorithm claims reviewed.",
+      "proposedWebsite": {
+        "url": "http://people.csail.mit.edu/dina",
+        "sha256": "ea877a70551607435b58a3b85177dd7218b439f7b352a224dd56ada7e5d9fb88",
+        "kind": "pi_homepage",
+        "quote": "Dina Katabi Thuan and Nicole Pham Professor",
+        "originalCacheSources": [
+          {
+            "sha256": "ea877a70551607435b58a3b85177dd7218b439f7b352a224dd56ada7e5d9fb88",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/ea877a70551607435b58a3b85177dd7218b439f7b352a224dd56ada7e5d9fb88.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/dina",
+              "final_url": "https://people.csail.mit.edu/dina/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:42:54+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/dina"
+            ],
+            "persons": [
+              "Dina Katabi"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "ea877a70551607435b58a3b85177dd7218b439f7b352a224dd56ada7e5d9fb88",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/ea877a70551607435b58a3b85177dd7218b439f7b352a224dd56ada7e5d9fb88.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/dina/",
+              "final_url": "https://people.csail.mit.edu/dina/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:55:53+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/dina"
+            ],
+            "persons": [
+              "Dina Katabi"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Dirk Englund",
@@ -1309,14 +1510,69 @@
     },
     {
       "name": "Elfar Adalsteinsson",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Elfar Adalsteinsson Professor of Electrical Engineering",
-      "notes": "Actual RLE institutional PI biography names Adalsteinsson/EECS/HST, with generic RLE navigation. Need exact own-group/homepage anchor and actual cached source, as with Collin Stultz; institutional biography cannot be retained as custom pi_homepage merely because it names the PI.",
+      "notes": "Actual MRI group-owned root names Elfar and MIT/RLE context and links People; observed RLE/mri to mri.mit.edu redirect. Source-backed group heading supports lab_site. Old2017news and copyright2026 do not prove uninterrupted appointments or current member admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "63015d6a4bcfcf68",
       "sourceSha256": "1b5bfd35cce51beb7e0287f82b8a80130f66c8fe80db05da24ae4ae094decaa8",
-      "sourceUrl": "http://www.rle.mit.edu/adalsteinsson"
+      "sourceUrl": "http://www.rle.mit.edu/adalsteinsson",
+      "initialSourceFollowupNotes": "Actual RLE institutional PI biography names Adalsteinsson/EECS/HST, with generic RLE navigation. Need exact own-group/homepage anchor and actual cached source, as with Collin Stultz; institutional biography cannot be retained as custom pi_homepage merely because it names the PI.",
+      "cachedCandidateContextRead": true,
+      "proposedWebsite": {
+        "url": "https://mri.mit.edu/",
+        "sha256": "e33a2b08f90f7729374ce3df4da92c84f887aa80b888f5e62920e6b2dc6278fa",
+        "kind": "lab_site",
+        "quote": "Magnetic Resonance Imaging Group Prof. Elfar Adalsteinsson",
+        "originalCacheSources": [
+          {
+            "sha256": "e33a2b08f90f7729374ce3df4da92c84f887aa80b888f5e62920e6b2dc6278fa",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/e33a2b08f90f7729374ce3df4da92c84f887aa80b888f5e62920e6b2dc6278fa.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://www.rle.mit.edu/mri",
+              "final_url": "https://mri.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:47:21+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://www.rle.mit.edu/mri"
+            ],
+            "persons": [
+              "Elfar Adalsteinsson"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "e33a2b08f90f7729374ce3df4da92c84f887aa80b888f5e62920e6b2dc6278fa",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/e33a2b08f90f7729374ce3df4da92c84f887aa80b888f5e62920e6b2dc6278fa.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://www.rle.mit.edu/mri/",
+              "final_url": "https://mri.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:57:27+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://www.rle.mit.edu/mri"
+            ],
+            "persons": [
+              "Elfar Adalsteinsson"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original ownership/site context read. Private source-author proposal only; native validation, full source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Emery N. Brown",
@@ -1353,14 +1609,72 @@
     },
     {
       "name": "Erik Demaine",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "Erik Demaine is a Professor in Computer Science at MIT.",
-      "notes": "Actual CSAIL/user666 institutional profile identifies Demaine, not a custom PI homepage. Need exact Website anchor and cached eligible named ownership source. Only identity/appointment metadata read; no algorithms, computational hardness or mathematical research is part of this task.",
+      "notes": "Named academic external homepage explicitly identifies MIT/EECS/CSAIL; actual theory/~edemaine response redirects to erikdemaine.org. Review is only website identity/appointment metadata; no research result or mathematical hardness judgment.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "504e839d2898c6fc",
       "sourceSha256": "089b7f1bb9c68ae9b12a54bb5c92ea89eb87ff7d4a1a89cefeba25a25007ee8b",
-      "sourceUrl": "http://www.csail.mit.edu/user/666"
+      "sourceUrl": "http://www.csail.mit.edu/user/666",
+      "initialSourceFollowupNotes": "Actual CSAIL/user666 institutional profile identifies Demaine, not a custom PI homepage. Need exact Website anchor and cached eligible named ownership source. Only identity/appointment metadata read; no algorithms, computational hardness or mathematical research is part of this task.",
+      "proposedWebsite": {
+        "url": "http://theory.lcs.mit.edu/~edemaine/",
+        "sha256": "efd5192750d1f2b40603952cce7c9af3cca3f01c0ae27b90b43e37b58922662c",
+        "kind": "pi_homepage",
+        "quote": "Erik Demaine Professor",
+        "originalCacheSources": [
+          {
+            "sha256": "efd5192750d1f2b40603952cce7c9af3cca3f01c0ae27b90b43e37b58922662c",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/efd5192750d1f2b40603952cce7c9af3cca3f01c0ae27b90b43e37b58922662c.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://theory.lcs.mit.edu/~edemaine/",
+              "final_url": "https://erikdemaine.org/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:18:13+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://erikdemaine.org",
+              "http://theory.lcs.mit.edu/~edemaine/",
+              "https://erikdemaine.org/"
+            ],
+            "persons": [
+              "Erik Demaine"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "efd5192750d1f2b40603952cce7c9af3cca3f01c0ae27b90b43e37b58922662c",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/efd5192750d1f2b40603952cce7c9af3cca3f01c0ae27b90b43e37b58922662c.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://erikdemaine.org",
+              "final_url": "https://erikdemaine.org/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:18:14+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://erikdemaine.org",
+              "https://erikdemaine.org/"
+            ],
+            "persons": [
+              "Erik Demaine"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Erik Hemberg",
@@ -1434,14 +1748,47 @@
     },
     {
       "name": "Gerald Sussman",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Gerald Sussman Professor- Post Tenure",
-      "notes": "Actual numeric CSAIL/user1512 is an institutional profile, not an eligible custom homepage. Need actual Website/own-group anchor and original named personal source before replacing; preserve source-stated post-tenure qualification rather than upgrading active regular appointment.",
+      "notes": "Actual /users/gjs/gjs.html is a custom personal page, not the shared MAC project root. Page names Panasonic Professor of Electrical Engineering and has personal teaching/biography links. Personal-path priority; source professor wording does not erase the institutional post-tenure qualification or date a new appointment.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ade87abe359baf91",
       "sourceSha256": "b2ee07405f9370e4a7ce6e56e30190f8d6469a17b6dd34eb976f79af38905692",
-      "sourceUrl": "http://www.csail.mit.edu/user/1512"
+      "sourceUrl": "http://www.csail.mit.edu/user/1512",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1512 is an institutional profile, not an eligible custom homepage. Need actual Website/own-group anchor and original named personal source before replacing; preserve source-stated post-tenure qualification rather than upgrading active regular appointment.",
+      "proposedWebsite": {
+        "url": "http://groups.csail.mit.edu/mac/users/gjs/gjs.html",
+        "sha256": "71a5ed20225cfc94fb8eb222991045331c4517d29ea5c4def96d8b411afe8c1f",
+        "kind": "pi_homepage",
+        "quote": "Gerald Jay Sussman",
+        "originalCacheSources": [
+          {
+            "sha256": "71a5ed20225cfc94fb8eb222991045331c4517d29ea5c4def96d8b411afe8c1f",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/71a5ed20225cfc94fb8eb222991045331c4517d29ea5c4def96d8b411afe8c1f.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://groups.csail.mit.edu/mac/users/gjs/gjs.html",
+              "final_url": "https://groups.csail.mit.edu/mac/users/gjs/gjs.html"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:44:14+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://groups.csail.mit.edu/mac/users/gjs/gjs.html"
+            ],
+            "persons": [
+              "Gerald Sussman"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Gioele Zardini",
@@ -1541,14 +1888,47 @@
     },
     {
       "name": "Hal Abelson",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Hal Abelson Professor",
-      "notes": "Actual numeric CSAIL/user1535 institutional profile even explicitly says See personal website. Need its actual href and cached eligible named original before retaining a positive PI homepage; the institution card itself is not the personal site.",
+      "notes": "Actual /users/hal/hal.html personal homepage explicitly states MIT EECS. Personal-path priority applies over shared MAC host. Student opportunities and project links do not create a roster/admissions verdict.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "fba1648a6a32bc61",
       "sourceSha256": "6cedfb54275c72439db4e3773239d973f66c4d7582b77b8bce44703c20d2c9f5",
-      "sourceUrl": "http://www.csail.mit.edu/user/1535"
+      "sourceUrl": "http://www.csail.mit.edu/user/1535",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1535 institutional profile even explicitly says See personal website. Need its actual href and cached eligible named original before retaining a positive PI homepage; the institution card itself is not the personal site.",
+      "proposedWebsite": {
+        "url": "http://groups.csail.mit.edu/mac/users/hal/hal.html",
+        "sha256": "8615725626a0fec4332ba81b998b6ac2e9dc5437508d50af3632dcc26170fcc1",
+        "kind": "pi_homepage",
+        "quote": "Hal Abelson is Class of 1922 Professor of Computer Science and Engineering",
+        "originalCacheSources": [
+          {
+            "sha256": "8615725626a0fec4332ba81b998b6ac2e9dc5437508d50af3632dcc26170fcc1",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/8615725626a0fec4332ba81b998b6ac2e9dc5437508d50af3632dcc26170fcc1.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://groups.csail.mit.edu/mac/users/hal/hal.html",
+              "final_url": "https://groups.csail.mit.edu/mac/users/hal/hal.html"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:40:53+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://groups.csail.mit.edu/mac/users/hal/hal.html"
+            ],
+            "persons": [
+              "Hal Abelson"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Hamsa Balakrishnan",
@@ -1720,7 +2100,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "c8f21633ae34fdcf",
       "sourceSha256": "43d0bf47177178089cf64240b0dc935b9ece1edde0dbc17563c0d7fa3fb73e2f",
-      "sourceUrl": "https://www.csail.mit.edu/api-proxy/angular-solr?_api_proxy_uri=people&q=*%3A*&rows=216&start=0&fq%5B%5D=ss_name%3A%22Principal%20Investigators%22%20OR%20ss_name%3A%22Core%2FDual%22%20OR%20ss_name%3A%22Associates%22%20OR%20ss_name%3A%22Emeritus%22"
+      "sourceUrl": "https://www.csail.mit.edu/api-proxy/angular-solr?_api_proxy_uri=people&q=*%3A*&rows=216&start=0&fq%5B%5D=ss_name%3A%22Principal%20Investigators%22%20OR%20ss_name%3A%22Core%2FDual%22%20OR%20ss_name%3A%22Associates%22%20OR%20ss_name%3A%22Emeritus%22",
+      "additionalCandidateContextRead": {
+        "sha256": "2dd5db9fe43b9607db7c6829dc3111ae33332aa876afe871bc0d4cb6ecae4610",
+        "url": "http://csg.csail.mit.edu/Users/dennis/",
+        "notes": "Actual cached /Users/dennis directory source is an Apache Index of /Users/dennis containing biography.htm/index.htm, not a readable named Jack Dennis academic homepage. Do not count directory filenames as full owner-name or appointment proof; actual discovered biography/index target remains a source lead."
+      },
+      "remainingSourceFollowup": "Actual cached /Users/dennis directory source is an Apache Index of /Users/dennis containing biography.htm/index.htm, not a readable named Jack Dennis academic homepage. Do not count directory filenames as full owner-name or appointment proof; actual discovered biography/index target remains a source lead."
     },
     {
       "name": "Jacob Andreas",
@@ -1742,7 +2128,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "e966e09928276c40",
       "sourceSha256": "ab388fca279d60fd1117673bab79bbbcb23a22860af409b4d11ec0dfb3f17dca",
-      "sourceUrl": "http://www.rle.mit.edu/white"
+      "sourceUrl": "http://www.rle.mit.edu/white",
+      "additionalCandidateContextRead": {
+        "sha256": "0f5d014efb8dc2d76500a3c88a969f4a295d6aa092f92f3b6e4c21da28bde12e",
+        "url": "http://www.rle.mit.edu/cpg",
+        "notes": "Actual CPG root is group-owned with Faculty/Staff/Students/Alumni links but no Jacob full name. Need actual Faculty target and named owner; no shared-page name waiver."
+      },
+      "remainingSourceFollowup": "Actual CPG root is group-owned with Faculty/Staff/Students/Alumni links but no Jacob full name. Need actual Faculty target and named owner; no shared-page name waiver."
     },
     {
       "name": "Jae Lim",
@@ -1849,14 +2241,47 @@
     },
     {
       "name": "Joel Emer",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Joel Emer Professor of the Practice",
-      "notes": "Actual numeric CSAIL/user1060 is an institutional profile, not custom homepage. It also names part-time Nvidia role, and register has an actual people.csail.mit.edu/emer/students source lead. Need original named own homepage or group-owned members page with actual anchor chain; preserve professor-of-practice/industry qualifications.",
+      "notes": "Named owned /people/emer homepage identifies EECS/CSAIL and separate Nvidia role. Personal-path precedence applies despite separate Students and co-advised Emze group link; preserve practice/industry/co-advising qualifications.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "5c6de5226831edc8",
       "sourceSha256": "d288a6fe678025aed040578d4def8a854196df7444f38b31d95d54547e3dcbb6",
-      "sourceUrl": "http://www.csail.mit.edu/user/1060"
+      "sourceUrl": "http://www.csail.mit.edu/user/1060",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1060 is an institutional profile, not custom homepage. It also names part-time Nvidia role, and register has an actual people.csail.mit.edu/emer/students source lead. Need original named own homepage or group-owned members page with actual anchor chain; preserve professor-of-practice/industry qualifications.",
+      "proposedWebsite": {
+        "url": "http://people.csail.mit.edu/emer",
+        "sha256": "0cb22d6917e94b8b59092004f9910c522b56d5909c7862c1e213bc1801960685",
+        "kind": "pi_homepage",
+        "quote": "Joel Emer is a Professor of the Practice at MIT",
+        "originalCacheSources": [
+          {
+            "sha256": "0cb22d6917e94b8b59092004f9910c522b56d5909c7862c1e213bc1801960685",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/0cb22d6917e94b8b59092004f9910c522b56d5909c7862c1e213bc1801960685.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/emer",
+              "final_url": "https://people.csail.mit.edu/emer/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T20:02:49+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/emer"
+            ],
+            "persons": [
+              "Joel Emer"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "John Fisher",
@@ -2201,14 +2626,47 @@
     },
     {
       "name": "Leslie Kaelbling",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Leslie Kaelbling Professor",
-      "notes": "Actual numeric CSAIL/user808 is an institutional profile with explicit Research Group/Website leads. Need exact hrefs and original named owned/group source; preserve joint Learning and Intelligent Systems leadership rather than treating group as solely owned or card as personal homepage.",
+      "notes": "Actual /people/lpk personal homepage states MIT EECS professorship and links LIS group. Personal-path precedence; shared LIS is not certified as a sole-leader lab. Existing middle-name form identifies same person without canonical identity changes.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f4983bd539c5733c",
       "sourceSha256": "1cffa0b55872ba5051f82249bc438ba6ad9d11dae6d493ec789587803d638732",
-      "sourceUrl": "http://www.csail.mit.edu/user/808"
+      "sourceUrl": "http://www.csail.mit.edu/user/808",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user808 is an institutional profile with explicit Research Group/Website leads. Need exact hrefs and original named owned/group source; preserve joint Learning and Intelligent Systems leadership rather than treating group as solely owned or card as personal homepage.",
+      "proposedWebsite": {
+        "url": "http://people.csail.mit.edu/lpk/",
+        "sha256": "06cded16d7c875fa6f0c86079507a027d2658e7a9e771d427ce588e0628f6433",
+        "kind": "pi_homepage",
+        "quote": "Leslie Pack Kaelbling's Home Page",
+        "originalCacheSources": [
+          {
+            "sha256": "06cded16d7c875fa6f0c86079507a027d2658e7a9e771d427ce588e0628f6433",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/06cded16d7c875fa6f0c86079507a027d2658e7a9e771d427ce588e0628f6433.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/lpk/",
+              "final_url": "https://people.csail.mit.edu/lpk/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:21:35+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/lpk/"
+            ],
+            "persons": [
+              "Leslie Kaelbling"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Li-Shiuan Peh",
@@ -2223,14 +2681,47 @@
     },
     {
       "name": "Lizhong Zheng",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Lizhong Zheng Professor of Electrical Engineering",
-      "notes": "Actual RLE institutional biography is not custom PI homepage. Heading says Professor while older body says associate professor, so preserve version-specific rank discrepancy without a new promotion decision. Need actual own-group/site anchor and cached named source.",
+      "notes": "Actual custom named source has observed web.mit.edu/lizhong/www to lizhongzheng.mit.edu redirect. Select the observed final dedicated MIT host; native dedicated-host rule gives lab_site without asserting an own lab heading/member roster. Source professor statement does not resolve a historical RLE associate-professor discrepancy or date a promotion.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "2f58e527b64a4245",
       "sourceSha256": "93217f4a6bdbdd2160fb7bc48dcde4aaeefe2b17fa6642af6b84b47c7c947d8c",
-      "sourceUrl": "http://www.rle.mit.edu/zheng"
+      "sourceUrl": "http://www.rle.mit.edu/zheng",
+      "initialSourceFollowupNotes": "Actual RLE institutional biography is not custom PI homepage. Heading says Professor while older body says associate professor, so preserve version-specific rank discrepancy without a new promotion decision. Need actual own-group/site anchor and cached named source.",
+      "cachedCandidateContextRead": true,
+      "proposedWebsite": {
+        "url": "https://lizhongzheng.mit.edu/",
+        "sha256": "e0b7f5001fedce0267dbe9520f24860a3393e636077d2304e496582f4bac91f4",
+        "kind": "lab_site",
+        "quote": "Lizhong Zheng is a Professor in the Department of Electrical Engineering and Computer Science at MIT.",
+        "originalCacheSources": [
+          {
+            "sha256": "e0b7f5001fedce0267dbe9520f24860a3393e636077d2304e496582f4bac91f4",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/e0b7f5001fedce0267dbe9520f24860a3393e636077d2304e496582f4bac91f4.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://web.mit.edu/lizhong/www/",
+              "final_url": "https://lizhongzheng.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:47:43+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://web.mit.edu/lizhong/www/"
+            ],
+            "persons": [
+              "Lizhong Zheng"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original ownership/site context read. Private source-author proposal only; native validation, full source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Luca Carlone",
@@ -2252,18 +2743,105 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f31bbafadbdc29e7",
       "sourceSha256": "d658b4f0705a9af4f213e6a18b8a3f5c5f76cd18b148725a353bc65d09e5a79c",
-      "sourceUrl": "http://www.rle.mit.edu/daniel"
+      "sourceUrl": "http://www.rle.mit.edu/daniel",
+      "additionalCandidateContextRead": {
+        "sha256": "0f5d014efb8dc2d76500a3c88a969f4a295d6aa092f92f3b6e4c21da28bde12e",
+        "url": "http://www.rle.mit.edu/cpg",
+        "notes": "Actual CPG root has group identity but no Luca full name. Actual Faculty anchor is a further lead; group identity alone cannot certify named ownership."
+      },
+      "remainingSourceFollowup": "Actual CPG root has group identity but no Luca full name. Actual Faculty anchor is a further lead; group identity alone cannot certify named ownership."
     },
     {
       "name": "M. Frans Kaashoek",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Frans Kaashoek Professor",
-      "notes": "Actual numeric CSAIL/user1525 is an institutional profile. It describes PDOS co-leadership with several other faculty, not a sole-leader own lab. Need exact Website/group anchors and cached named source before selecting homepage; no identity or lab admission changes.",
+      "notes": "Actual owned personal source at observed pdos/~kaashoek to people.csail/kaashoek redirect. Explicit named MIT EECS/CSAIL context. Personal-path priority; PDOS project link does not establish sole group leadership or change periods.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "c7a2a9a08ebab3f1",
       "sourceSha256": "67d8b76250b4309aa6a98d59fa4baa1f46c5f629317906ee781fe896a6d3a6f5",
-      "sourceUrl": "http://www.csail.mit.edu/user/1525"
+      "sourceUrl": "http://www.csail.mit.edu/user/1525",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1525 is an institutional profile. It describes PDOS co-leadership with several other faculty, not a sole-leader own lab. Need exact Website/group anchors and cached named source before selecting homepage; no identity or lab admission changes.",
+      "proposedWebsite": {
+        "url": "http://pdos.csail.mit.edu/~kaashoek/",
+        "sha256": "7399da50e2574a9cfcfd1c59bc0c9a7484aa8e992820d96d978959f54dbc9c13",
+        "kind": "pi_homepage",
+        "quote": "Frans Kaashoek is the Charles Piper Professor in MIT",
+        "originalCacheSources": [
+          {
+            "sha256": "7399da50e2574a9cfcfd1c59bc0c9a7484aa8e992820d96d978959f54dbc9c13",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/7399da50e2574a9cfcfd1c59bc0c9a7484aa8e992820d96d978959f54dbc9c13.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://pdos.csail.mit.edu/~kaashoek/",
+              "final_url": "https://people.csail.mit.edu/kaashoek/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:21:32+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://pdos.csail.mit.edu/~kaashoek/",
+              "https://people.csail.mit.edu/kaashoek",
+              "https://people.csail.mit.edu/kaashoek/"
+            ],
+            "persons": [
+              "M. Frans Kaashoek"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "7399da50e2574a9cfcfd1c59bc0c9a7484aa8e992820d96d978959f54dbc9c13",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/7399da50e2574a9cfcfd1c59bc0c9a7484aa8e992820d96d978959f54dbc9c13.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/kaashoek/",
+              "final_url": "https://people.csail.mit.edu/kaashoek/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:21:32+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://people.csail.mit.edu/kaashoek",
+              "https://people.csail.mit.edu/kaashoek/"
+            ],
+            "persons": [
+              "M. Frans Kaashoek"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "7399da50e2574a9cfcfd1c59bc0c9a7484aa8e992820d96d978959f54dbc9c13",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/7399da50e2574a9cfcfd1c59bc0c9a7484aa8e992820d96d978959f54dbc9c13.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/kaashoek",
+              "final_url": "https://people.csail.mit.edu/kaashoek/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:42:46+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://people.csail.mit.edu/kaashoek",
+              "https://people.csail.mit.edu/kaashoek/"
+            ],
+            "persons": [
+              "M. Frans Kaashoek"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Manish Raghavan",
@@ -2279,14 +2857,47 @@
     },
     {
       "name": "Manolis Kellis",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "PI Core/Dual Manolis Kellis Professor",
-      "notes": "Actual numeric CSAIL/user1562 is an institutional PI profile with MIT/CSAIL/Broad context. Need actual outbound Website/own-group links and original cached ownership source; institutional biography is not itself a custom homepage. No rank, academic-home or period change.",
+      "notes": "Actual own Kellis Lab group root names Manolis Kellis, MIT Computer Science and Broad Institute, Lab Head, People and named institutional addresses. Select actual group source, preserve multi-institution context and source-version role wording; no sole institute ownership or member admission.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "0fdd31df584ac24b",
       "sourceSha256": "c698596f60150d3429b698a6cc8354d84552a05833bedeb9ab39e8332813d6bb",
-      "sourceUrl": "http://www.csail.mit.edu/user/1562"
+      "sourceUrl": "http://www.csail.mit.edu/user/1562",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1562 is an institutional PI profile with MIT/CSAIL/Broad context. Need actual outbound Website/own-group links and original cached ownership source; institutional biography is not itself a custom homepage. No rank, academic-home or period change.",
+      "cachedCandidateContextRead": true,
+      "proposedWebsite": {
+        "url": "https://compbio.mit.edu/",
+        "sha256": "a53e1c9ed2db08735e834e351e374fcb3bc5b2de8dac90878547257804eb1c06",
+        "kind": "lab_site",
+        "quote": "Manolis Kellis Lab MIT Computer Science and Broad Institute",
+        "originalCacheSources": [
+          {
+            "sha256": "a53e1c9ed2db08735e834e351e374fcb3bc5b2de8dac90878547257804eb1c06",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/a53e1c9ed2db08735e834e351e374fcb3bc5b2de8dac90878547257804eb1c06.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://compbio.mit.edu/",
+              "final_url": "https://compbio.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:42:47+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://compbio.mit.edu/"
+            ],
+            "persons": [
+              "Manolis Kellis"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original ownership/site context read. Private source-author proposal only; native validation, full source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Manya Ghobadi",
@@ -2314,14 +2925,69 @@
     },
     {
       "name": "Martin Rinard",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Martin Rinard Professor",
-      "notes": "Actual numeric CSAIL/user724 institution card names Rinard and multiple shared center/group contexts. Need actual personal/group href and original named source before homepage selection; generic group/center leadership snippets are not a sole-owned lab or custom PI site.",
+      "notes": "Actual /people/rinard custom named academic page. Personal-path priority applies over own People/student links; keep the stated EECS/CSAIL tie without member-admission or publication-completeness claims.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "8d6a37cb1e8c82ef",
       "sourceSha256": "3fb95b3f66d02194921c372ccf60a75ab9b554ff3d357a70a77a32e426166dc6",
-      "sourceUrl": "http://www.csail.mit.edu/user/724"
+      "sourceUrl": "http://www.csail.mit.edu/user/724",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user724 institution card names Rinard and multiple shared center/group contexts. Need actual personal/group href and original named source before homepage selection; generic group/center leadership snippets are not a sole-owned lab or custom PI site.",
+      "proposedWebsite": {
+        "url": "https://people.csail.mit.edu/rinard/",
+        "sha256": "9a218ccd34a03b6244aae934c8b0ddd5a86e4ed50016593c060fe940cb857286",
+        "kind": "pi_homepage",
+        "quote": "Martin C. Rinard Dr. Rinard is a Professor in the Department of Electrical Engineering and Computer Science at the Massachusetts Institute of Technology",
+        "originalCacheSources": [
+          {
+            "sha256": "9a218ccd34a03b6244aae934c8b0ddd5a86e4ed50016593c060fe940cb857286",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/9a218ccd34a03b6244aae934c8b0ddd5a86e4ed50016593c060fe940cb857286.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/rinard/",
+              "final_url": "https://people.csail.mit.edu/rinard/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:23:58+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://people.csail.mit.edu/rinard/"
+            ],
+            "persons": [
+              "Martin Rinard"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "9a218ccd34a03b6244aae934c8b0ddd5a86e4ed50016593c060fe940cb857286",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/9a218ccd34a03b6244aae934c8b0ddd5a86e4ed50016593c060fe940cb857286.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/rinard/",
+              "final_url": "https://people.csail.mit.edu/rinard/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:56:14+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://people.csail.mit.edu/rinard/"
+            ],
+            "persons": [
+              "Martin Rinard"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Martin Wainwright",
@@ -2535,14 +3201,47 @@
     },
     {
       "name": "Muriel Médard",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Muriel Médard is the NEC Professor of Software Science and Engineering",
-      "notes": "Actual RLE institution biography identifies Medard/MIT and Network Coding and Reliable Communications Group leadership. Need exact own-group/homepage anchor and cached eligible original before replacing the institution card; only identity/appointment context read, no coding/crypto algorithms or mathematical research.",
+      "notes": "Actual Network Coding and Reliable Communications Group root explicitly names Medard, EECS and MIT/RLE group leadership, with Group Members anchor. Stored RLE/ncrc response redirects to ncrcg.mit.edu. Choose actual observed final group host; no paper/research/foundations conclusions or new admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "2e00e5cc6785e657",
       "sourceSha256": "9a94109b5a8e2f59a1d8a71d9dbe0f2303bbcb99fb6cb19b7b5b631992e278a4",
-      "sourceUrl": "http://www.rle.mit.edu/medard/"
+      "sourceUrl": "http://www.rle.mit.edu/medard/",
+      "initialSourceFollowupNotes": "Actual RLE institution biography identifies Medard/MIT and Network Coding and Reliable Communications Group leadership. Need exact own-group/homepage anchor and cached eligible original before replacing the institution card; only identity/appointment context read, no coding/crypto algorithms or mathematical research.",
+      "cachedCandidateContextRead": true,
+      "proposedWebsite": {
+        "url": "https://ncrcg.mit.edu/",
+        "sha256": "e48764d22341a725d2c8f0cc2b1926176629bb227ad0a2a91910a13058a54623",
+        "kind": "lab_site",
+        "quote": "Muriel Médard is the NEC Professor of Software Science and Engineering",
+        "originalCacheSources": [
+          {
+            "sha256": "e48764d22341a725d2c8f0cc2b1926176629bb227ad0a2a91910a13058a54623",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/e48764d22341a725d2c8f0cc2b1926176629bb227ad0a2a91910a13058a54623.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://www.rle.mit.edu/ncrc/",
+              "final_url": "https://ncrcg.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:43:21+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://www.rle.mit.edu/ncrc/"
+            ],
+            "persons": [
+              "Muriel Médard"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original ownership/site context read. Private source-author proposal only; native validation, full source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Nancy G. Leveson",
@@ -2557,14 +3256,69 @@
     },
     {
       "name": "Nancy Lynch",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Nancy Lynch Professor",
-      "notes": "Actual numeric CSAIL/user990 institution profile names Lynch/EECS and Theory of Distributed Systems leadership. Need exact own-homepage/group anchor and original named source before retaining homepage classification; only identity/appointment heading used, no algorithm or hardness research.",
+      "notes": "Actual theory/~lynch to people.csail/lynch named personal source states MIT EECS and TDS leadership. Personal-path priority applies over group/roster links. Review only identity/ownership context, no algorithms or foundations analysis.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "894d015d45e7d74d",
       "sourceSha256": "063387837329b49641cde988265fe37aba0f5105df326a55debbe5e9ca9ab2de",
-      "sourceUrl": "http://www.csail.mit.edu/user/990"
+      "sourceUrl": "http://www.csail.mit.edu/user/990",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user990 institution profile names Lynch/EECS and Theory of Distributed Systems leadership. Need exact own-homepage/group anchor and original named source before retaining homepage classification; only identity/appointment heading used, no algorithm or hardness research.",
+      "proposedWebsite": {
+        "url": "http://theory.lcs.mit.edu/~lynch/",
+        "sha256": "b60ffb10697768324b215e10ba54bd78fc88728b91ef9c2ab7cfd1aab98de327",
+        "kind": "pi_homepage",
+        "quote": "Nancy A. Lynch NEC Professor of Software Science and Engineering",
+        "originalCacheSources": [
+          {
+            "sha256": "b60ffb10697768324b215e10ba54bd78fc88728b91ef9c2ab7cfd1aab98de327",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/b60ffb10697768324b215e10ba54bd78fc88728b91ef9c2ab7cfd1aab98de327.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://theory.lcs.mit.edu/~lynch/",
+              "final_url": "https://people.csail.mit.edu/lynch/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:22:23+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://theory.lcs.mit.edu/~lynch/"
+            ],
+            "persons": [
+              "Nancy Lynch"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "b60ffb10697768324b215e10ba54bd78fc88728b91ef9c2ab7cfd1aab98de327",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/b60ffb10697768324b215e10ba54bd78fc88728b91ef9c2ab7cfd1aab98de327.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://theory.csail.mit.edu/~lynch/",
+              "final_url": "https://people.csail.mit.edu/lynch/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:43:10+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://theory.csail.mit.edu/~lynch/"
+            ],
+            "persons": [
+              "Nancy Lynch"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Navid Azizan",
@@ -2709,14 +3463,71 @@
     },
     {
       "name": "Nir Shavit",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Nir Shavit Professor",
-      "notes": "Actual CSAIL/person/nir-shavit is an institutional faculty card even though /person/ matches generic personal-path syntax. New charter profile exclusions must take precedence before own-homepage classification. Need actual Website/own-group href and named cached original, no algorithm or mathematical-hardness research.",
+      "notes": "Actual named custom /people/shanir homepage identifies MIT/CSAIL and group PI role. Personal-path precedence applies over separate groups. Source visibly says Updated Thursday October8,2020; retain date qualification, not a current2026 appointment/roster certification.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "a5d3bc602f63f9f4",
       "sourceSha256": "9451abe4fb06809538207d62853557d596b1908ce60c750f9b54aca9935bf5a4",
-      "sourceUrl": "https://www.csail.mit.edu/person/nir-shavit"
+      "sourceUrl": "https://www.csail.mit.edu/person/nir-shavit",
+      "initialSourceFollowupNotes": "Actual CSAIL/person/nir-shavit is an institutional faculty card even though /person/ matches generic personal-path syntax. New charter profile exclusions must take precedence before own-homepage classification. Need actual Website/own-group href and named cached original, no algorithm or mathematical-hardness research.",
+      "cachedCandidateContextRead": true,
+      "proposedWebsite": {
+        "url": "https://people.csail.mit.edu/shanir/",
+        "sha256": "849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3",
+        "kind": "pi_homepage",
+        "quote": "Nir Shavit homepage Massachusetts Institute of Technology",
+        "originalCacheSources": [
+          {
+            "sha256": "849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/shanir/",
+              "final_url": "https://people.csail.mit.edu/shanir/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:24:26+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/shanir",
+              "https://people.csail.mit.edu/shanir/"
+            ],
+            "persons": [
+              "Nir Shavit"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/shanir",
+              "final_url": "https://people.csail.mit.edu/shanir/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:44:11+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/shanir",
+              "https://people.csail.mit.edu/shanir/"
+            ],
+            "persons": [
+              "Nir Shavit"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original ownership/site context read. Private source-author proposal only; native validation, full source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Omar Khattab",
@@ -2821,14 +3632,69 @@
     },
     {
       "name": "Peter Szolovits",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Peter Szolovits Professor Post Tenure",
-      "notes": "Actual numeric CSAIL/user1513 institution profile names Szolovits/Clinical Decision-Making/MIT IMES/HST and post-tenure title. Need actual own-homepage/group href and cached named original before replacing card; no current regular-rank, sole-lab or interval inference.",
+      "notes": "Actual /people/psz named personal source with MIT EECS and associated IMES/HST context. Personal-path priority despite own-group/student links; institutional post-tenure qualification retained and no associated-role upgrade.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "2f91e0a8a5d98af7",
       "sourceSha256": "6aabeaecfda330161d647162e24795f31370c2403749efb04c3b5862e6e2b5a4",
-      "sourceUrl": "http://www.csail.mit.edu/user/1513"
+      "sourceUrl": "http://www.csail.mit.edu/user/1513",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1513 institution profile names Szolovits/Clinical Decision-Making/MIT IMES/HST and post-tenure title. Need actual own-homepage/group href and cached named original before replacing card; no current regular-rank, sole-lab or interval inference.",
+      "proposedWebsite": {
+        "url": "http://people.csail.mit.edu/psz/",
+        "sha256": "a2d242b5f444c030d88904d56d31e5bf67edc0bbe36dff0ab4ff6c72ceb40406",
+        "kind": "pi_homepage",
+        "quote": "Peter Szolovits is Professor of Computer Science and Engineering in the MIT Department",
+        "originalCacheSources": [
+          {
+            "sha256": "a2d242b5f444c030d88904d56d31e5bf67edc0bbe36dff0ab4ff6c72ceb40406",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/a2d242b5f444c030d88904d56d31e5bf67edc0bbe36dff0ab4ff6c72ceb40406.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/psz/",
+              "final_url": "https://people.csail.mit.edu/psz/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:25:14+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/psz/"
+            ],
+            "persons": [
+              "Peter Szolovits"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "a2d242b5f444c030d88904d56d31e5bf67edc0bbe36dff0ab4ff6c72ceb40406",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/a2d242b5f444c030d88904d56d31e5bf67edc0bbe36dff0ab4ff6c72ceb40406.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/psz/web/",
+              "final_url": "https://people.csail.mit.edu/psz/web/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:44:22+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/psz/web/"
+            ],
+            "persons": [
+              "Peter Szolovits"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Philip Harris",
@@ -2877,36 +3743,181 @@
     },
     {
       "name": "Polina Golland",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Polina Golland Professor",
-      "notes": "Actual numeric CSAIL/user791 institution card names Golland/MIT EECS and explicitly links Web page. Need exact outbound href and named cached owned source before positive homepage replacement; institutional card cannot itself serve as the custom PI site.",
+      "notes": "Actual /people/polina named personal homepage explicitly states EECS professorship and MIT CSAIL PI role. Personal-path precedence applies over group/People links; site states last updated Nov06,2025, not a new2026 appointment or admissions proof.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "75606cb7cf5748a8",
       "sourceSha256": "4f27e5f7b63c0f19f24816aa86549f6731cd8984ca952d0d89f9480bd13331e4",
-      "sourceUrl": "http://www.csail.mit.edu/user/791"
+      "sourceUrl": "http://www.csail.mit.edu/user/791",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user791 institution card names Golland/MIT EECS and explicitly links Web page. Need exact outbound href and named cached owned source before positive homepage replacement; institutional card cannot itself serve as the custom PI site.",
+      "proposedWebsite": {
+        "url": "http://people.csail.mit.edu/polina/",
+        "sha256": "e218fa7e3edfef851acc81888f0c612cf8d651562f04257d305a118f310c569f",
+        "kind": "pi_homepage",
+        "quote": "Polina Golland",
+        "originalCacheSources": [
+          {
+            "sha256": "e218fa7e3edfef851acc81888f0c612cf8d651562f04257d305a118f310c569f",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/e218fa7e3edfef851acc81888f0c612cf8d651562f04257d305a118f310c569f.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/polina/",
+              "final_url": "https://people.csail.mit.edu/polina/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:19:55+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/polina",
+              "http://people.csail.mit.edu/polina/"
+            ],
+            "persons": [
+              "Polina Golland"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "e218fa7e3edfef851acc81888f0c612cf8d651562f04257d305a118f310c569f",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/e218fa7e3edfef851acc81888f0c612cf8d651562f04257d305a118f310c569f.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/polina",
+              "final_url": "https://people.csail.mit.edu/polina/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:42:08+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/polina",
+              "http://people.csail.mit.edu/polina/"
+            ],
+            "persons": [
+              "Polina Golland"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Priya Donti",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Priya L. Donti Assistant Professor, MIT EECS and LIDS",
-      "notes": "Actual external named root identifies Donti/MIT and qualified nonprofit chair, but no own roster in its short body. Register records separate own /group page whose actual source still needs reading before deciding lab_site versus homepage under separate-members-page rule. Do not conflate nonprofit role with MIT academic unit or certify unseen members.",
+      "notes": "Actual separate /group page names Priya L. Donti and lists Current Members/Past Members, degree roles and MIT address. Owned root identifies MIT EECS/LIDS and literally links Group to this URL. Select actual group source, preserve qualified nonprofit Chair separately, and infer no student admission or continuous appointment.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "29abdf0e0303e051",
       "sourceSha256": "e26b11c4e1176d325985220907245051fe56d44dc8bf772c758351e56327cfe7",
-      "sourceUrl": "https://priyadonti.com/"
+      "sourceUrl": "https://priyadonti.com/",
+      "initialSourceFollowupNotes": "Actual external named root identifies Donti/MIT and qualified nonprofit chair, but no own roster in its short body. Register records separate own /group page whose actual source still needs reading before deciding lab_site versus homepage under separate-members-page rule. Do not conflate nonprofit role with MIT academic unit or certify unseen members.",
+      "proposedWebsite": {
+        "url": "https://priyadonti.com/group",
+        "sha256": "8be852bcf8dc2db853867c651a703064900252a81630f0384f3f8b6019be93d9",
+        "kind": "lab_site",
+        "quote": "Research Group - Priya L. Donti",
+        "originalCacheSources": [
+          {
+            "sha256": "8be852bcf8dc2db853867c651a703064900252a81630f0384f3f8b6019be93d9",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/8be852bcf8dc2db853867c651a703064900252a81630f0384f3f8b6019be93d9.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/gap-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://priyadonti.com/group",
+              "final_url": "https://priyadonti.com/group/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T16:43:25+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://priyadonti.com/group"
+            ],
+            "persons": [
+              "Priya Donti"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "8be852bcf8dc2db853867c651a703064900252a81630f0384f3f8b6019be93d9",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/8be852bcf8dc2db853867c651a703064900252a81630f0384f3f8b6019be93d9.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://priyadonti.com/group",
+              "final_url": "https://priyadonti.com/group/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T16:43:25+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://priyadonti.com/group"
+            ],
+            "persons": [
+              "Priya Donti"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Pulkit Agrawal",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Pulkit Agrawal Associate Professor",
-      "notes": "Actual CSAIL/person/pulkit-agrawal is an institution card, notwithstanding generic /person/ homepage pattern. It needs charter profile exclusion followed by actual EECS/profile outbound link/cached named owned site. Shared Embodied Intelligence community is not automatically his solely owned lab.",
+      "notes": "Actual named /people/pulkitag custom page states MIT EECS/CSAIL and LIDS affiliation. Personal-path precedence applies even with group-member sections; keep startup/advisory affiliations separate and do not infer admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "88ebec83cac6a5e6",
       "sourceSha256": "6db108dfc69f160081f5649522c4557f936f9f7d78eccdf34660d66de8780238",
-      "sourceUrl": "https://www.csail.mit.edu/person/pulkit-agrawal"
+      "sourceUrl": "https://www.csail.mit.edu/person/pulkit-agrawal",
+      "initialSourceFollowupNotes": "Actual CSAIL/person/pulkit-agrawal is an institution card, notwithstanding generic /person/ homepage pattern. It needs charter profile exclusion followed by actual EECS/profile outbound link/cached named owned site. Shared Embodied Intelligence community is not automatically his solely owned lab.",
+      "proposedWebsite": {
+        "url": "https://people.csail.mit.edu/pulkitag/",
+        "sha256": "9d7a9b7d948dfd29b7db59edee1a80f68cd05eb5c060d97a25cbfac4db77acb3",
+        "kind": "pi_homepage",
+        "quote": "I am an Associate Professor in the department of Electrical Engineering and Computer Science (EECS) at MIT",
+        "originalCacheSources": [
+          {
+            "sha256": "9d7a9b7d948dfd29b7db59edee1a80f68cd05eb5c060d97a25cbfac4db77acb3",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/9d7a9b7d948dfd29b7db59edee1a80f68cd05eb5c060d97a25cbfac4db77acb3.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/pulkitag/",
+              "final_url": "https://people.csail.mit.edu/pulkitag/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:55:35+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://people.csail.mit.edu/pulkitag/"
+            ],
+            "persons": [
+              "Pulkit Agrawal"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Qiqi Wang",
@@ -2959,7 +3970,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "876ac70df6cb55ed",
       "sourceSha256": "aa62f2dbdccd50e7ca48d0b4eddce39d22c7bffe1bd149cad49409344720822b",
-      "sourceUrl": "https://gomezbombarelli.mit.edu/"
+      "sourceUrl": "https://gomezbombarelli.mit.edu/",
+      "additionalCandidateContextRead": {
+        "sha256": "aa62f2dbdccd50e7ca48d0b4eddce39d22c7bffe1bd149cad49409344720822b",
+        "url": "https://gomezbombarelli.mit.edu/",
+        "notes": "Actual Learning Matter group root still lacks Rafael full name, but literal The Team href is https://gomezbombarelli.mit.edu/team/. The named team source remains required; recruiting Rafa alone cannot waive owner-name proof."
+      },
+      "remainingSourceFollowup": "Actual Learning Matter group root still lacks Rafael full name, but literal The Team href is https://gomezbombarelli.mit.edu/team/. The named team source remains required; recruiting Rafa alone cannot waive owner-name proof."
     },
     {
       "name": "Rahul Mazumder",
@@ -3225,14 +4242,47 @@
     },
     {
       "name": "Russ Tedrake",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Actual numeric CSAIL/user833 is an institutional profile with EECS/AeroAstro/ME professorships and Toyota Research Institute vice-presidency. Need actual Website/group href and original owned source before homepage replacement; preserve joint units/industry role without primary-home or departure inference.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "notes": "Actual Robot Locomotion Group-owned russt.html biography names Russ/MIT and joint EECS/AeroAstro/ME roles, plus startup activity. Stored groups.csail/locomotion/russt.html redirects to locomotion.csail/russt.html; neither path is a personal-path override. Group heading/dedicated group host supports lab_site. Historical TRI source qualification not replaced with an invented end date; no sole-lab membership inference.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "a95d86c43fff4436",
       "sourceSha256": "33badda82de23a49bfb031659601b60258ad59942776d0289adf34904f3f171c",
       "sourceUrl": "http://www.csail.mit.edu/user/833",
-      "quote": "PI Core/Dual Russ Tedrake Professor"
+      "quote": "PI Core/Dual Russ Tedrake Professor",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user833 is an institutional profile with EECS/AeroAstro/ME professorships and Toyota Research Institute vice-presidency. Need actual Website/group href and original owned source before homepage replacement; preserve joint units/industry role without primary-home or departure inference.",
+      "cachedCandidateContextRead": true,
+      "proposedWebsite": {
+        "url": "https://locomotion.csail.mit.edu/russt.html",
+        "sha256": "47e961e1753dddde850467c74b052d23c694acb2e2910a4d75c83b503d9bda97",
+        "kind": "lab_site",
+        "quote": "Russ Tedrake Toyota Professor of EECS, Aero/Astro, MechE.",
+        "originalCacheSources": [
+          {
+            "sha256": "47e961e1753dddde850467c74b052d23c694acb2e2910a4d75c83b503d9bda97",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/47e961e1753dddde850467c74b052d23c694acb2e2910a4d75c83b503d9bda97.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://groups.csail.mit.edu/locomotion/russt.html",
+              "final_url": "https://locomotion.csail.mit.edu/russt.html"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:46:23+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://groups.csail.mit.edu/locomotion/russt.html"
+            ],
+            "persons": [
+              "Russ Tedrake"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original ownership/site context read. Private source-author proposal only; native validation, full source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Ruth Rosenholtz",
@@ -3282,25 +4332,184 @@
     },
     {
       "name": "Saman Amarasinghe",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Actual selected source is the general MIT EECS Communication Lab coaching/support service, not an owned Saman Amarasinghe homepage. Do not accept generic navigation Lab links as person-specific ownership. Need actual own Website/group anchor from the stored named EECS profile and an eligible named original, retaining this wrong target as provenance.",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "notes": "Personal /people/<name> path takes priority over Commit-group leadership. Replaces the unrelated EECS Communication Lab service. Actual named CSAIL card links Website to this personal source; no general service navigation is ownership proof.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "994880127b8365c3",
       "sourceSha256": "14e8e92d2c159b3f5c84710aa93a81017a143c1454f34e6b179e9993196b17dc",
       "sourceUrl": "https://mitcommlab.mit.edu/eecs/",
-      "quote": "EECS Communication Lab"
+      "quote": "EECS Communication Lab",
+      "initialSourceFollowupNotes": "Actual selected source is the general MIT EECS Communication Lab coaching/support service, not an owned Saman Amarasinghe homepage. Do not accept generic navigation Lab links as person-specific ownership. Need actual own Website/group anchor from the stored named EECS profile and an eligible named original, retaining this wrong target as provenance.",
+      "proposedWebsite": {
+        "url": "https://people.csail.mit.edu/saman/",
+        "sha256": "3dc11efdb3d672fcafc95a8e3ffa9a4d3bf4370ff4343a4502cac905ec854892",
+        "kind": "pi_homepage",
+        "quote": "Saman Amarasinghe Professor, Department of Electrical Engineering and Computer Science (EECS) Principal Investigator",
+        "originalCacheSources": [
+          {
+            "sha256": "3dc11efdb3d672fcafc95a8e3ffa9a4d3bf4370ff4343a4502cac905ec854892",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/3dc11efdb3d672fcafc95a8e3ffa9a4d3bf4370ff4343a4502cac905ec854892.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/saman/",
+              "final_url": "https://people.csail.mit.edu/saman/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:15:30+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://people.csail.mit.edu/saman/"
+            ],
+            "persons": [
+              "Saman Amarasinghe"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "3dc11efdb3d672fcafc95a8e3ffa9a4d3bf4370ff4343a4502cac905ec854892",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/3dc11efdb3d672fcafc95a8e3ffa9a4d3bf4370ff4343a4502cac905ec854892.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/saman/",
+              "final_url": "https://people.csail.mit.edu/saman/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:41:00+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://people.csail.mit.edu/saman/"
+            ],
+            "persons": [
+              "Saman Amarasinghe"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Samuel Madden",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Actual numeric CSAIL/user877 is an institutional card; biography names Professor Samuel Madden/MIT and shared BigData/Data Systems leadership. Need actual Website/group href and named cached owned original before homepage replacement. Sam/Samuel form does not merge him with other Madden records or make shared group solely owned.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "notes": "Actual db.csail.mit.edu/madden page identifies Samuel Madden, MIT EECS/CSAIL, co-direction of two shared groups and explicit Current Postdocs/Current Ph.D. students/Graduated Ph.D. students. Not a generic personal-path override; actual member roster supports lab_site. Preserve co-direction, source-dated roster roles and no automatic member admission.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "8626ff174906ecfa",
       "sourceSha256": "bf502ceb2f0c9b4a8ced024c8832d6a667ea4e0de7eee1a6548609684cfa6085",
       "sourceUrl": "http://www.csail.mit.edu/user/877",
-      "quote": "PI Core/Dual Sam Madden Professor"
+      "quote": "PI Core/Dual Sam Madden Professor",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user877 is an institutional card; biography names Professor Samuel Madden/MIT and shared BigData/Data Systems leadership. Need actual Website/group href and named cached owned original before homepage replacement. Sam/Samuel form does not merge him with other Madden records or make shared group solely owned.",
+      "proposedWebsite": {
+        "url": "http://db.csail.mit.edu/madden/",
+        "sha256": "173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0",
+        "kind": "lab_site",
+        "quote": "Samuel Madden CS Head, MIT EECS Department",
+        "originalCacheSources": [
+          {
+            "sha256": "173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://db.csail.mit.edu/madden/",
+              "final_url": "https://db.csail.mit.edu/madden/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:22:45+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://db.csail.mit.edu/madden",
+              "http://db.csail.mit.edu/madden/"
+            ],
+            "persons": [
+              "Samuel Madden"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://db.csail.mit.edu/madden",
+              "final_url": "https://db.csail.mit.edu/madden/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:43:18+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://db.csail.mit.edu/madden",
+              "http://db.csail.mit.edu/madden/"
+            ],
+            "persons": [
+              "Samuel Madden"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://db.csail.mit.edu/madden",
+              "final_url": "https://db.csail.mit.edu/madden/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T22:06:31+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://db.csail.mit.edu/madden",
+              "http://db.csail.mit.edu/madden/"
+            ],
+            "persons": [
+              "Samuel Madden"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/173be0e150d924ac3db81f1d46bb8fe1effde7c46c2134f28b60e6121d9039e0.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://db.csail.mit.edu/madden/",
+              "capture_url": "https://web.archive.org/web/20260826153748id_/https://db.csail.mit.edu/madden/",
+              "final_url": "https://web.archive.org/web/20260826153748id_/https://db.csail.mit.edu/madden/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T22:26:10+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://db.csail.mit.edu/madden",
+              "http://db.csail.mit.edu/madden/"
+            ],
+            "persons": [
+              "Samuel Madden"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Sangbae Kim",
@@ -3525,7 +4734,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ec6a31898d3d0548",
       "sourceSha256": "6f35909eda79e00281bb5350aa51964e51aaaf1ccfef653a1b9471d32d51421d",
-      "sourceUrl": "http://www.rle.mit.edu/leeb"
+      "sourceUrl": "http://www.rle.mit.edu/leeb",
+      "additionalCandidateContextRead": {
+        "sha256": "fcbdf5fef23c017b750227b6c9ca47372b570c5debbc189d10263336c3accbd6",
+        "url": "http://www.rle.mit.edu/esg/",
+        "notes": "Actual ESG/emsg root has Electromechanical Systems Group identity and People anchor but no Steven full name in the read context. Need actual People target/named owner; no generic lab-title ownership waiver."
+      },
+      "remainingSourceFollowup": "Actual ESG/emsg root has Electromechanical Systems Group identity and People anchor but no Steven full name in the read context. Need actual People target/named owner; no generic lab-title ownership waiver."
     },
     {
       "name": "Suvrit Sra",
@@ -3707,14 +4922,47 @@
     },
     {
       "name": "Tomás Lozano-Pérez",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Tomas Lozano-Perez Professor",
-      "notes": "Actual numeric CSAIL/user810 is an institution card with named MIT professor and historical administrative roles. Need actual Website/LIS or own-site href and named original before replacement. Accent/hyphen-normalized page form does not justify a new identity merge or current administrative term.",
+      "notes": "Actual /people/tlp custom named biography states MIT/CSAIL and links LIS/Students. Personal-path precedence; shared LIS group not made sole-owned. Preserve historical administrative roles without new interval claims.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "d938ef5f8ef8cf78",
       "sourceSha256": "5ad8acb3297649b0c25add30d785dc19c398bddf3b8f1f9dedd8e3eb96ca03fa",
-      "sourceUrl": "http://www.csail.mit.edu/user/810"
+      "sourceUrl": "http://www.csail.mit.edu/user/810",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user810 is an institution card with named MIT professor and historical administrative roles. Need actual Website/LIS or own-site href and named original before replacement. Accent/hyphen-normalized page form does not justify a new identity merge or current administrative term.",
+      "proposedWebsite": {
+        "url": "http://people.csail.mit.edu/tlp",
+        "sha256": "4fa49dd846bdc2f9dc84c6aa19e4c18db62e1619b9bbf0dcee8bc29637b6ce9c",
+        "kind": "pi_homepage",
+        "quote": "Tomás Lozano-Pérez Professor of Computer Science & Engineering, MIT",
+        "originalCacheSources": [
+          {
+            "sha256": "4fa49dd846bdc2f9dc84c6aa19e4c18db62e1619b9bbf0dcee8bc29637b6ce9c",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/4fa49dd846bdc2f9dc84c6aa19e4c18db62e1619b9bbf0dcee8bc29637b6ce9c.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/tlp",
+              "final_url": "https://people.csail.mit.edu/tlp/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:43:13+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/tlp"
+            ],
+            "persons": [
+              "Tomás Lozano-Pérez"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
+      "cachedCandidateContextRead": true
     },
     {
       "name": "Una-May O'Reilly",
@@ -3848,14 +5096,47 @@
     },
     {
       "name": "William Freeman",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "PI Core/Dual William Freeman Professor",
-      "notes": "Actual numeric CSAIL/user800 is an institutional card naming William T. Freeman/MIT EECS and separate Google research-manager role, with historical associate-head term. Need actual own Website/group href and named cached original before homepage replacement; industry work is not MIT departure.",
+      "notes": "Actual custom named billf.mit.edu source explicitly states MIT EECS/CSAIL, historical associate-head term and separate Google role. Native dedicated-school-host rule gives lab_site even without an own Lab title or currently read roster. Do not infer a sole group or new member/appointment.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "6248f14dad52bcf1",
       "sourceSha256": "f7925002cb2758af769329cc28520eb9c8224de8f5f5ded263580d69ab370829",
-      "sourceUrl": "http://www.csail.mit.edu/user/800"
+      "sourceUrl": "http://www.csail.mit.edu/user/800",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user800 is an institutional card naming William T. Freeman/MIT EECS and separate Google research-manager role, with historical associate-head term. Need actual own Website/group href and named cached original before homepage replacement; industry work is not MIT departure.",
+      "cachedCandidateContextRead": true,
+      "proposedWebsite": {
+        "url": "https://billf.mit.edu/",
+        "sha256": "d2f168a17616c38e98856228418ada6435de6de9c717faa08ce8a25093940662",
+        "kind": "lab_site",
+        "quote": "William T. Freeman is the Thomas and Gerd Perkins Professor",
+        "originalCacheSources": [
+          {
+            "sha256": "d2f168a17616c38e98856228418ada6435de6de9c717faa08ce8a25093940662",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/d2f168a17616c38e98856228418ada6435de6de9c717faa08ce8a25093940662.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://billf.mit.edu/",
+              "final_url": "https://billf.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:41:43+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://billf.mit.edu/"
+            ],
+            "persons": [
+              "William Freeman"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original ownership/site context read. Private source-author proposal only; native validation, full source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Wojciech Matusik",
@@ -4014,7 +5295,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 91,
+  "sourceFollowupRows": 66,
   "unreadRowsWithSourceFollowups": 1,
   "allRowsAttempted": true,
   "allNamedContextsRead": false,
