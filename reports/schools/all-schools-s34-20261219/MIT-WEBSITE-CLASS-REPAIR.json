@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T14:56:10.177574+00:00",
+  "writtenAt": "2026-12-20T15:05:12.450816+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 266,
-  "readRowsWithSourceFollowups": 26,
+  "privateProposals": 270,
+  "readRowsWithSourceFollowups": 22,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -2121,7 +2121,14 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "1b4e79c6b96028d6",
       "sourceSha256": "c93d55c0ed16aad5842a9a0ce9c7ada0c6126270c777b568a429f7e7984ad389",
-      "sourceUrl": "https://education.mit.edu/person/eric_klopfer/"
+      "sourceUrl": "https://education.mit.edu/person/eric_klopfer/",
+      "actualGroupTeamSourceRead": {
+        "url": "https://education.mit.edu/person/",
+        "sha256": "9c08dfc99a4ebd9632009e7b20eedef90755b7f0836a79d566d33ea7a9e1b8e6",
+        "quote": "Eric Klopfer Professor and Director of STEP/TEA",
+        "note": "Actual entire shared program Team directory, not an individual page; native /person/ directory-root personal-path defect under correction on fix/website-person-directory-1220. Do not freeze wrong homepage kind or infer solely owned PI lab."
+      },
+      "remainingSourceFollowup": "Actual team source owner/director proof read; final native directory-root classification fix and source authoring required."
     },
     {
       "name": "Erik Demaine",
@@ -2837,7 +2844,33 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "c243aa2aca33ffde",
       "sourceSha256": "dc1d799df7d5d37fa9a2d6a86c3ce2afb3860008afea51c6e5785580e1bf045c",
-      "sourceUrl": "http://www.rle.mit.edu/lim"
+      "sourceUrl": "http://www.rle.mit.edu/lim",
+      "latestTailCollectionReceipts": [
+        {
+          "person": "Jae Lim",
+          "url": "http://www.rle.mit.edu/atsp",
+          "basis": "Literal Advanced Telecommunications and Signal Processing Group anchor",
+          "discoverySource": {
+            "source": "dc1d799df7d5"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": true,
+          "standardPolicyObservation": {
+            "host": "www.rle.mit.edu",
+            "fetched_at": "2026-11-10T10:46:27",
+            "status": 200,
+            "policyTextSha256": "8ab1ac56b3e814a86a7d2c992a53f562bd298cc07ff74494d771c27243fffb60"
+          },
+          "result": -1,
+          "sha256": "ccaed0486753337473fc22677fb47eae4a24b4eabaf7de335fdb14c1fb5b0550",
+          "newRequestAttempted": true,
+          "fetched_at": "2026-12-20T10:00:11",
+          "verifiedStoredResponseBytes": true
+        }
+      ]
     },
     {
       "name": "Jaime Peraire",
@@ -3311,14 +3344,39 @@
     },
     {
       "name": "Kent Larson",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Kent Larson, BArch Professor of the Practice of Media Arts and Sciences",
-      "notes": "Actually read official MAS catalog person-specific professor-of-practice entry. Catalog alone does not prove no personal/group site; need actual profile outbound links/cached source ladder before accepting profile_only_no_homepage. Preserve nonregular title rather than upgrading faculty eligibility.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Kent Larson Professor of the Practice",
+      "notes": "Actual City Science People roster explicitly names Kent Larson as Professor of the Practice among typed scientists, staff, visitors and graduate members. Exact People link comes from the group overview and the named institutional profile explicitly links City Science/director role. Select group website while preserving nonregular professor-of-practice status and his separately co-directed institute role; not new PI eligibility, ordinary ladder title or sole ownership of the international multi-lab network. No student/adviser or period admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ccc4944ee87bbbff",
       "sourceSha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
-      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/"
+      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+      "initialSourceFollowupNotes": "Actually read official MAS catalog person-specific professor-of-practice entry. Catalog alone does not prove no personal/group site; need actual profile outbound links/cached source ladder before accepting profile_only_no_homepage. Preserve nonregular title rather than upgrading faculty eligibility.",
+      "proposedWebsite": {
+        "url": "https://www.media.mit.edu/groups/city-science/people/",
+        "sha256": "9d2f44c8073f88aa6c54cbfa17ccf624c66cbe3032df92a398b06a3283cd3577",
+        "kind": "lab_site",
+        "quote": "Kent Larson Professor of the Practice",
+        "originalCacheSources": [
+          {
+            "person": "Kent Larson",
+            "target": "https://www.media.mit.edu/groups/city-science/people/",
+            "sha256": "9d2f44c8073f88aa6c54cbfa17ccf624c66cbe3032df92a398b06a3283cd3577",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/tail-links/sources/9d2f44c8073f88aa6c54cbfa17ccf624c66cbe3032df92a398b06a3283cd3577.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://www.media.mit.edu/groups/city-science/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T10:01:49",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual group overview People anchor"
+          }
+        ]
+      }
     },
     {
       "name": "Kevin P. O’Brien",
@@ -3378,7 +3436,34 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f59eb449cc56bce6",
       "sourceSha256": "4fe140e2b07ad98d104798bf8566f5cf7dc9a95f87bfa3218068733c4985fc17",
-      "sourceUrl": "https://hsl.mit.edu/biblio-author/stirling-leia/"
+      "sourceUrl": "https://hsl.mit.edu/biblio-author/stirling-leia/",
+      "latestTailCollectionReceipts": [
+        {
+          "person": "Leia Stirling",
+          "url": "https://stirling.engin.umich.edu",
+          "basis": "Literal Visit Lab Website anchor",
+          "discoverySource": {
+            "source": "4aeaad325c5d"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": true,
+          "standardPolicyObservation": {
+            "host": "stirling.engin.umich.edu",
+            "fetched_at": "2026-12-20T09:58:56",
+            "status": 200,
+            "policyTextSha256": "81de9a8c64bb5b6e29aea9ddb30031807fc3af731ceede9c91e581a9c47b454e"
+          },
+          "result": 999,
+          "sha256": "9c05cf542e106ec132897e29ccbae0dc57cab230679b1917db67c3baf85e3af0",
+          "newRequestAttempted": true,
+          "fetched_at": "2026-12-20T09:58:58",
+          "verifiedStoredResponseBytes": true
+        }
+      ],
+      "remainingSourceFollowup": "Actual Michigan institutional profile names current Robotics/IOE professorship and literal lab URL; owned lab response is native999 challenge, not named ownership evidence. Do not refetch around this challenge; current Michigan appointment source remains readable, MIT departure date not inferred."
     },
     {
       "name": "Leslie Kaelbling",
@@ -3959,14 +4044,39 @@
     },
     {
       "name": "Mitchel Resnick",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Mitchel Resnick, PhD LEGO Professor of Learning Research",
-      "notes": "Actually read named MAS catalog entry. Catalog does not itself prove robots blocking or lack of archived source; need actual owned/group links and stored provider/robots/access responses before host_blocked_by_robots can be accepted. No alternate-route fetch around any refusal.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Mitchel Resnick LEGO Papert Professor of Learning Research",
+      "notes": "Actual Lifelong Kindergarten People roster names Mitchel Resnick in the professor role and typed current/past members. Exact literal People link from the actual group overview was followed. Own institutional faculty profile directly links this group; select qualified group website, not blocked personal-host fetch or an institutional person card. Preserve current versus past roles and no new student/adviser or appointment-period admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "aeb5fdd077303be5",
       "sourceSha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
-      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/"
+      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+      "initialSourceFollowupNotes": "Actually read named MAS catalog entry. Catalog does not itself prove robots blocking or lack of archived source; need actual owned/group links and stored provider/robots/access responses before host_blocked_by_robots can be accepted. No alternate-route fetch around any refusal.",
+      "proposedWebsite": {
+        "url": "https://www.media.mit.edu/groups/lifelong-kindergarten/people/",
+        "sha256": "96d4065c2fe610794fdaa15bc013e5869a74cbd8e5d41cbd9c996829adf4bd19",
+        "kind": "lab_site",
+        "quote": "Mitchel Resnick LEGO Papert Professor of Learning Research",
+        "originalCacheSources": [
+          {
+            "person": "Mitchel Resnick",
+            "target": "https://www.media.mit.edu/groups/lifelong-kindergarten/people/",
+            "sha256": "96d4065c2fe610794fdaa15bc013e5869a74cbd8e5d41cbd9c996829adf4bd19",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/tail-links/sources/96d4065c2fe610794fdaa15bc013e5869a74cbd8e5d41cbd9c996829adf4bd19.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://www.media.mit.edu/groups/lifelong-kindergarten/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T10:01:28",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual group overview People anchor"
+          }
+        ]
+      }
     },
     {
       "name": "Mitchell Gordon",
@@ -4326,14 +4436,43 @@
     },
     {
       "name": "Nikolaos Trichakis",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Professor of Operations Management at the MIT Sloan School of Management.",
-      "notes": "Actually read person-specific Sloan profile biography naming Nikos/Nikolaos Trichakis and current professorship/SERC role. Institution profile is not evidence that an owned host is blocked; need actual outbound homepage href/original and native access-policy receipts before host_access_blocked.",
+      "notes": "Actual named Sloan profile explicitly links http://web.mit.edu/nitric/www/ as the owned homepage. Original native HTTP403 response at another web.mit.edu URL is byte/hash verified and the same host is persisted as blocked since2026-12-18; the nitric page was not requested around that refusal. Record host_access_blocked for the known linked host, not a false no-homepage claim, explicit robots Disallow, departure, or claim that every possible other website was exhausted. Institution faculty profile remains readable; speculative guessed faculty URL404 and unanswered archive source are not substantive absence evidence.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "4dd3a4190687e0f1",
       "sourceSha256": "a085ef340ff25853d2aab2c3a5c2ea5cc71479e30828325ac2fc1e5599379f1c",
-      "sourceUrl": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis"
+      "sourceUrl": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+      "initialSourceFollowupNotes": "Actually read person-specific Sloan profile biography naming Nikos/Nikolaos Trichakis and current professorship/SERC role. Institution profile is not evidence that an owned host is blocked; need actual outbound homepage href/original and native access-policy receipts before host_access_blocked.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual named Sloan profile explicitly links http://web.mit.edu/nitric/www/ as the owned homepage. Original native HTTP403 response at another web.mit.edu URL is byte/hash verified and the same host is persisted as blocked since2026-12-18; the nitric page was not requested around that refusal. Record host_access_blocked for the known linked host, not a false no-homepage claim, explicit robots Disallow, departure, or claim that every possible other website was exhausted. Institution faculty profile remains readable; speculative guessed faculty URL404 and unanswered archive source are not substantive absence evidence.",
+        "sources": [
+          {
+            "url": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+            "sha256": "a085ef340ff25853d2aab2c3a5c2ea5cc71479e30828325ac2fc1e5599379f1c",
+            "quote": "http://web.mit.edu/nitric/www/"
+          }
+        ],
+        "knownLinkedHomepage": "http://web.mit.edu/nitric/www/",
+        "accessReceipt": {
+          "url": "https://web.mit.edu/~pcharris/www/",
+          "status": 403,
+          "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+          "fetched_at": "2026-12-18T19:12:55",
+          "nativePersistedHostRefusal": {
+            "host": "web.mit.edu",
+            "at": "2026-12-18T19:12:55",
+            "why": "HTTP 403 access refusal at https://web.mit.edu/~pcharris/www/"
+          },
+          "scope": "web.mit.edu host refusal; not a separate request to nitric/www and not a claim that all other PI sites are unavailable"
+        },
+        "noNewRequests": true,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
+      }
     },
     {
       "name": "Nir Shavit",
@@ -4998,7 +5137,38 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "8641f0fed5278c38",
       "sourceSha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
-      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/"
+      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+      "latestTailCollectionReceipts": [
+        {
+          "person": "Ramesh Raskar",
+          "url": "http://www.media.mit.edu/people/raskar/",
+          "basis": "Exact normal public301 Location manually reviewed; no automatic redirects",
+          "discoverySource": {
+            "source": "33028920"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": true,
+          "standardPolicyObservation": {
+            "host": "www.media.mit.edu",
+            "fetched_at": "2026-12-20T09:47:26",
+            "status": 200,
+            "policyTextSha256": "613d6795897e84713bece60898df4644560ca5c670e16e31608dfdf68f8b09df"
+          },
+          "result": 308,
+          "sha256": "ae9be0ddae4cacc59a177b4be511b691468b34e4a88687b2bb671e1e07211f27",
+          "newRequestAttempted": true,
+          "fetched_at": "2026-12-20T10:01:18",
+          "verifiedStoredResponseBytes": true,
+          "redirectRequiresSeparateReview": {
+            "requested_url": "http://www.media.mit.edu/people/raskar/",
+            "location": "https://www.media.mit.edu/people/raskar/",
+            "status": "redirect_requires_policy_review"
+          }
+        }
+      ]
     },
     {
       "name": "Randall Davis",
@@ -5346,14 +5516,43 @@
     },
     {
       "name": "Rosalind Picard",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Actually read named official MAS catalog entry and source-specific on-sabbatical qualification. Catalog is not robots-blocking or missing-archive proof; need actual owned/group/profile source links and native provider/robots/access receipts before host_blocked_by_robots. No alternative route around refusal, departure or role upgrade inferred.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "notes": "Actual Affective Computing People roster explicitly names Rosalind W. Picard and professorship roles beside typed affiliates, visitors, staff and current/past graduate members. Exact People source is linked by the owned group overview and group by the named faculty profile. This independently permitted www.media group resource is not a proxy request to blocked web.media personal pages; personal-host refusal remains recorded. Preserve middle initial, multiple titles, source sabbatical qualification and past-member labels; no member or appointment admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f780871fedd1e14a",
       "sourceSha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
       "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
-      "quote": "Rosalind W. Picard, ScD Professor of Media Arts and Sciences (On sabbatical)"
+      "quote": "Rosalind W. Picard Grover M. Hermann Professor in Health Sciences and Technology ; Professor of Media Arts and Sciences",
+      "initialSourceFollowupNotes": "Actually read named official MAS catalog entry and source-specific on-sabbatical qualification. Catalog is not robots-blocking or missing-archive proof; need actual owned/group/profile source links and native provider/robots/access receipts before host_blocked_by_robots. No alternative route around refusal, departure or role upgrade inferred.",
+      "proposedWebsite": {
+        "url": "https://www.media.mit.edu/groups/affective-computing/people/",
+        "sha256": "19756ebe3027e03bf8a5f56fd6866027839916026851ff07e21a01e8cf9761c4",
+        "kind": "lab_site",
+        "quote": "Rosalind W. Picard Grover M. Hermann Professor in Health Sciences and Technology ; Professor of Media Arts and Sciences",
+        "originalCacheSources": [
+          {
+            "person": "Rosalind Picard",
+            "target": "https://www.media.mit.edu/groups/affective-computing/people/",
+            "sha256": "19756ebe3027e03bf8a5f56fd6866027839916026851ff07e21a01e8cf9761c4",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/tail-links/sources/19756ebe3027e03bf8a5f56fd6866027839916026851ff07e21a01e8cf9761c4.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://www.media.mit.edu/groups/affective-computing/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T10:01:38",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual group overview People anchor"
+          }
+        ]
+      },
+      "proposedNameFormReview": {
+        "form": "Rosalind W. Picard",
+        "why": "Actual own group faculty roster prints full given and family names with explicit middle initial; existing named institutional profile gives the same form. No identity rename or owner-name waiver."
+      }
     },
     {
       "name": "Roy E. Welsch",
@@ -5869,7 +6068,33 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f0b933480e5829e2",
       "sourceSha256": "744d1ddf4b6c7f4e657e5589c4cc2d76951a8b37dca25fbf09af6b8afd8aec39",
-      "sourceUrl": "https://meche.mit.edu/people/faculty/slloyd@mit.edu"
+      "sourceUrl": "https://meche.mit.edu/people/faculty/slloyd@mit.edu",
+      "latestTailCollectionReceipts": [
+        {
+          "person": "Seth Lloyd",
+          "url": "https://www.rle.mit.edu/quantum-information-group/",
+          "basis": "Exact primary RLE group overview search discovery; owner/heading metadata only",
+          "discoverySource": {
+            "source": "primary_search_2026-12-20"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": true,
+          "standardPolicyObservation": {
+            "host": "www.rle.mit.edu",
+            "fetched_at": "2026-11-10T10:46:27",
+            "status": 200,
+            "policyTextSha256": "8ab1ac56b3e814a86a7d2c992a53f562bd298cc07ff74494d771c27243fffb60"
+          },
+          "result": -1,
+          "sha256": "70ea2e07aef29dd9d0a6ce61d518ffb835cc013b1dbbe2735c14b9d029a90765",
+          "newRequestAttempted": true,
+          "fetched_at": "2026-12-20T10:01:15",
+          "verifiedStoredResponseBytes": true
+        }
+      ]
     },
     {
       "name": "Shafrira Goldwasser",
@@ -6189,7 +6414,27 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "0f5272ee59aac883",
       "sourceSha256": "f09a39e08c01396c2b63ac11114af91373600eb78f30aa8745601cc5fa25173f",
-      "sourceUrl": "https://architecture.mit.edu/people/takehiko-nagakura"
+      "sourceUrl": "https://architecture.mit.edu/people/takehiko-nagakura",
+      "latestTailCollectionReceipts": [
+        {
+          "person": "Takehiko Nagakura",
+          "url": "http://cat2.mit.edu/takehiko",
+          "basis": "Literal faculty website discovery in first-party Computation Group listing; honor existing whole-host/login refusal",
+          "discoverySource": {
+            "source": "primary_computation_group_listing"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "guardHold": "persisted_host_refusal",
+          "actualPageRequestAuthorized": false,
+          "result": "native_policy_or_host_refusal",
+          "sha256": null,
+          "newRequestAttempted": true
+        }
+      ],
+      "remainingSourceFollowup": "Exact published own-site lead cat2.mit.edu/takehiko was not requested because existing cat2 host has actual HTTP401/login refusal. Preserve host access limitation; no alternate path fetch, no global no-homepage assertion."
     },
     {
       "name": "Tamara Broderick",
@@ -6880,7 +7125,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 26,
+  "sourceFollowupRows": 22,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
