@@ -97,11 +97,11 @@ def main():
         roster[resolve[fact['pi'],fact['student']]].extend(fact['episodes'])
     # Extra reviewed facts and explicit scope holds are added only after source review.
     extra_path=BASE/'reviewed-temporal-supplement.json';extra=json.loads(extra_path.read_text())if extra_path.exists()else dict(facts=[],holds=[],replace_pages=[])
-    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json','reviewed-retained-cohort-supplement.json','additional-current-role-supplement.json','brbic-cohort-temporal-supplement.json']:
+    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json','reviewed-retained-cohort-supplement.json','additional-current-role-supplement.json','brbic-cohort-temporal-supplement.json','degree-label-conflict-supplement.json','v2-exception-edit-supplement.json']:
         rework_path=BASE/name
         if rework_path.exists():
             rework=json.loads(rework_path.read_text())
-            for key in ['facts','holds','replace_pages','annotations','remove_source_hashes','remove_relation_hashes','flag_prepared_relation_hashes']:extra.setdefault(key,[]).extend(rework.get(key,[]))
+            for key in ['facts','holds','replace_pages','annotations','remove_source_hashes','remove_relation_hashes','flag_prepared_relation_hashes','edit_prepared_relations']:extra.setdefault(key,[]).extend(rework.get(key,[]))
     for key in ['facts','holds','replace_pages','annotations']:
         affected.update(resolve[item['pi'],item['student']]for item in extra.get(key,[]))
     removed_hashes=collections.defaultdict(set)
@@ -110,6 +110,11 @@ def main():
     for item in extra.get('remove_relation_hashes',[]):removed_relations[resolve[item['pi'],item['student']]].add(item['relation_sha256'])
     prepared_flags=collections.defaultdict(set)
     for item in extra.get('flag_prepared_relation_hashes',[]):prepared_flags[resolve[item['pi'],item['student']]].add(item['relation_sha256'])
+    prepared_edits=collections.defaultdict(dict)
+    for item in extra.get('edit_prepared_relations',[]):
+        target=resolve[item['pi'],item['student']]
+        assert item['relation_sha256']not in prepared_edits[target]
+        prepared_edits[target][item['relation_sha256']]=item['replacement']
     additions=collections.defaultdict(list);holds={};extra_pages=collections.defaultdict(set);annotations=collections.defaultdict(list)
     for fact in extra['facts']:additions[resolve[fact['pi'],fact['student']]].append(fact['relation'])
     for hold in extra['holds']:holds[resolve[hold['pi'],hold['student']]]=hold
@@ -170,6 +175,16 @@ def main():
                 relation['student_period_unproven']=True
                 relation['programme_span_not_asserted']=True
         assert matched_flags==prepared_flags[target],(target,prepared_flags[target]-matched_flags)
+        edited=[];matched_edits=set()
+        for relation in relations:
+            fingerprint=digest(relation)
+            if fingerprint in prepared_edits[target]:
+                matched_edits.add(fingerprint)
+                replacement=prepared_edits[target][fingerprint]
+                if replacement is not None:add_unique(edited,replacement)
+            else:add_unique(edited,relation)
+        assert matched_edits==set(prepared_edits[target]),(target,set(prepared_edits[target])-matched_edits)
+        relations=edited
         # Original unplaced observations remain fully conserved in the frozen before
         # package and immutable collection; none becomes unrestricted active years=[].
         if target in holds:
@@ -198,7 +213,8 @@ def main():
             correction['reason']+=' '+annotation['reason_append']
             correction.setdefault('evidence',[]).extend(annotation['evidence'])
             case_holds.append(annotation['reason_append'])
-        cases.append(dict(case_id=f'{pi}|{pid}',name=before['name'],correction=correction,pre_correction_member=before,
+        held_source_events=[event for annotation in annotations[target]for event in annotation.get('held_source_events',[])]
+        cases.append(dict(case_id=f'{pi}|{pid}',name=before['name'],correction=correction,pre_correction_member=before,held_source_events=held_source_events,
             previous_native_member=native_member,source_claims_held=case_holds,
             removed_legacy_observations_preserved_in_before=True))
     decisions=[c['correction']for c in cases]

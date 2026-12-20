@@ -12,8 +12,8 @@ from schema_check import validate
 REPORT = Path(os.environ['EPFL_REPAIR_REPORT_ROOT']).resolve()
 BASE = P.SCRATCH / 'epfl-stage06-20261219'
 ROOT = Path(os.environ['EPFL_REPAIR_EXPORT_ROOT']).resolve()
-PROPOSAL = REPORT / 'proposed-legacy-temporal-repairs.v2.json'
-REVIEW = REPORT / 'independent-exact-temporal-repair-review.v2.json'
+PROPOSAL = REPORT / 'proposed-legacy-temporal-repairs.v3.json'
+REVIEW = REPORT / 'independent-exact-temporal-repair-review.v3.json'
 CHECKPOINT = BASE / 'temporal-store-application-checkpoint.json'
 RECEIPT = BASE / 'temporal-store-application-receipt.json'
 
