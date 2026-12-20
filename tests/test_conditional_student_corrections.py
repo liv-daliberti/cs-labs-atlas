@@ -142,3 +142,60 @@ def test_invalid_role_replacement_fails_before_any_mutation(tmp_path, roles, gua
     with pytest.raises(ValueError, match='roles require guarded'):
         apply(tmp_path, stu, [d])
     assert stu['One PI'][row['person']] == row
+
+
+def test_multiple_reviewed_episodes_preserve_later_membership_and_other_lab(tmp_path):
+    row = member()
+    later = dict(type='direct_lab_membership', role='postdoc', years=[2025], sources=[dict(
+        url='https://example.edu/team', sha256='3' * 64, quote='Jingyi Chen, Postdoctoral researcher')])
+    row['relations'].append(later)
+    row['roles'].append('postdoc')
+    stu = {'One PI': {row['person']: copy.deepcopy(row)}, 'Other PI': {row['person']: copy.deepcopy(row)}}
+    other = copy.deepcopy(stu['Other PI'])
+    degree = dict(type='researched_membership', role='phd_alumnus', years=[2016], sources=[dict(
+        url='https://example.edu/profile', sha256='2' * 64, quote='Past PhD students: Jingyi Chen (2016)')])
+    d = dict(decision(row), action='replace_relations', relations=[degree, later], roles=['phd_alumnus', 'postdoc'])
+    ctx = apply(tmp_path, stu, [d])
+    result = stu['One PI'][row['person']]
+    assert result['relations'] == [degree, later]
+    assert result['roles'] == ['phd_alumnus', 'postdoc']
+    assert stu['Other PI'] == other
+    assert ctx.n['student_corrections_replace_relations'] == 1
+    d['relations'][0]['years'].append(2026)
+    assert result['relations'][0]['years'] == [2016]
+
+
+@pytest.mark.parametrize('invalid', ['unguarded', 'empty', 'year', 'bool_year', 'source', 'quote', 'hash', 'type'])
+def test_malformed_episode_replacement_stops_before_earlier_mutation(tmp_path, invalid):
+    row = member()
+    relations = copy.deepcopy(row['relations'])
+    d = dict(decision(row), action='replace_relations', relations=relations)
+    if invalid == 'unguarded': d.pop('expected_member_sha256')
+    elif invalid == 'empty': d['relations'] = []
+    elif invalid == 'year': relations[0]['years'] = []
+    elif invalid == 'bool_year': relations[0]['years'] = [True]
+    elif invalid == 'source': relations[0]['sources'] = []
+    elif invalid == 'quote': relations[0]['sources'][0]['quote'] = ' '
+    elif invalid == 'hash': relations[0]['sources'][0]['sha256'] = 'not a hash'
+    elif invalid == 'type': relations[0]['type'] = 'unrelated_event'
+    stu = {'One PI': {row['person']: copy.deepcopy(row)}}
+    before = copy.deepcopy(stu)
+    with pytest.raises(ValueError, match='replace_relations'):
+        apply(tmp_path, stu, [decision(row), d])
+    assert stu == before
+
+
+def test_episode_schema_supports_runtime_validation_contract():
+    from pathlib import Path
+    from schema_check import validate
+    schema = json.loads((Path(__file__).parents[1] / 'schemas/student-corrections.schema.json').read_text())
+    row = member()
+    d = dict(decision(row), action='replace_relations', relations=row['relations'])
+    assert validate([d], schema) == []
+    for key in ['relations', 'expected_member_sha256']:
+        invalid = dict(d)
+        invalid.pop(key)
+        assert validate([invalid], schema)
+    invalid = copy.deepcopy(d)
+    invalid['relations'][0]['sources'][0].pop('quote')
+    assert validate([invalid], schema)

@@ -43,7 +43,8 @@
     "enum": [
      "drop",
      "rename",
-     "replace_sources"
+     "replace_sources",
+     "replace_relations"
     ],
     "x-rules": [
      "R-STU-04"
@@ -99,45 +100,115 @@
     "description": "Optional exact whole-member preimage guard: SHA256 of UTF-8 JSON with ensure_ascii=False, sort_keys=True and compact comma/colon separators, omitting no fields. All applicable guards are checked before any correction; changed roles, years, aliases, sources or independent relations require review.",
     "type": "string",
     "pattern": "^[0-9a-f]{64}$"
+   },
+   "relations": {
+    "description": "replace_relations: the complete reviewed relation episodes, preserving independently supported earlier and later membership. Each source requires a captured hash and literal quote.",
+    "type": "array",
+    "minItems": 1,
+    "items": {
+     "type": "object",
+     "required": [
+      "type",
+      "years",
+      "sources"
+     ],
+     "properties": {
+      "type": {
+       "description": "replace_sources: the relation type (default researched_advising).",
+       "type": "string",
+       "pattern": "^(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)$"
+      },
+      "years": {
+       "description": "replace_sources: the years.",
+       "type": "array",
+       "items": {
+        "type": "integer"
+       },
+       "minItems": 1
+      },
+      "role": {
+       "description": "replace_sources: the role.",
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "sources": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "allOf": [
+         {
+          "$ref": "#/$defs/evidence"
+         },
+         {
+          "required": [
+           "quote"
+          ],
+          "properties": {
+           "quote": {
+            "type": "string",
+            "pattern": "\\S"
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    }
+   },
+   "roles": {
+    "description": "Optional complete displayed role replacement, permitted only with a guarded evidence replacement.",
+    "type": "array",
+    "minItems": 1,
+    "items": {
+     "type": "string",
+     "pattern": "\\S"
+    }
    }
   },
-  "$comment": "rename needs name; replace_sources needs years and sources.",
+  "$comment": "rename needs name; replace_sources needs years and sources; replace_relations needs a whole-member guard and sourced relation episodes.",
   "allOf": [
    {
     "anyOf": [
      {
       "properties": {
        "action": {
-        "enum": [
-         "drop",
-         "replace_sources"
-        ]
+        "const": "drop"
        }
       }
      },
-     {
-      "required": [
-       "name"
-      ]
-     }
-    ]
-   },
-   {
-    "anyOf": [
      {
       "properties": {
        "action": {
-        "enum": [
-         "drop",
-         "rename"
-        ]
+        "const": "rename"
        }
-      }
+      },
+      "required": [
+       "name"
+      ]
      },
      {
+      "properties": {
+       "action": {
+        "const": "replace_sources"
+       }
+      },
       "required": [
        "years",
        "sources"
+      ]
+     },
+     {
+      "properties": {
+       "action": {
+        "const": "replace_relations"
+       }
+      },
+      "required": [
+       "relations",
+       "expected_member_sha256"
       ]
      }
     ]

@@ -3,7 +3,7 @@ R-HIER-03 (no merges across labs), R-HIER-04 (the PI is not their own student), 
 advising and readers), R-STU-03 (adviser names), R-STU-04 (reviewed corrections), R-STU-05 (doubled tokens), R-STU-06
 (hyphen halves), R-STU-07 (a PI's person id is never a student), R-STU-08 (re-captured evidence), R-STU-09 (program-wide
 advisers), R-STU-10 (the student's own roster entry), R-STU-11 (a basis record's advisor field), R-STU-17 (visiting students), R-STU-18 (evidence-confirmed roster pairs)."""
-import collections, hashlib, json, re, unicodedata
+import collections, copy, hashlib, json, re, unicodedata
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -778,6 +778,29 @@ def corrections(ctx, stu):
     # record keyed to the wrong person (the old name stays an alias), or replace a relation's mis-cut evidence
     corr_f = P.data('student-corrections.json', root=HERE)
     corr = read(corr_f) if corr_f.exists() else []
+    def check_relations(decision):
+        if decision.get('action') != 'replace_relations':
+            return
+        relations = decision.get('relations')
+        if 'expected_member_sha256' not in decision or not isinstance(relations, list) or not relations:
+            raise ValueError('student correction replace_relations requires a guard and nonempty relations')
+        for relation in relations:
+            if (not isinstance(relation, dict) or not isinstance(relation.get('type'), str)
+                    or not re.fullmatch(r'(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)', relation['type'])
+                    or not isinstance(relation.get('years'), list) or not relation['years']
+                    or any(type(year) is not int for year in relation['years'])
+                    or not isinstance(relation.get('sources'), list) or not relation['sources']):
+                raise ValueError('student correction replace_relations needs dated, sourced relations')
+            for source in relation['sources']:
+                if not isinstance(source, dict):
+                    raise ValueError('student correction replace_relations needs hashed quoted sources')
+                url = source.get('url')
+                parsed = urlsplit(url) if isinstance(url, str) else None
+                if (not parsed or parsed.scheme not in {'http', 'https'} or not parsed.hostname
+                        or not isinstance(source.get('sha256'), str)
+                        or not re.fullmatch(r'[0-9a-f]{64}', source['sha256'])
+                        or not isinstance(source.get('quote'), str) or not source['quote'].strip()):
+                    raise ValueError('student correction replace_relations needs hashed quoted sources')
     def check_preimage(decision, member):
         expected = decision.get('expected_member_sha256')
         if 'expected_member_sha256' not in decision:
@@ -793,12 +816,14 @@ def corrections(ctx, stu):
 
     # Validate all applicable guards before any correction, and recheck immediately before use.
     for decision in corr:
+        if decision.get('school') == school:
+            check_relations(decision)
         if decision.get('school') == school and 'roles' in decision:
             roles = decision['roles']
-            if (decision.get('action') != 'replace_sources' or 'expected_member_sha256' not in decision
+            if (decision.get('action') not in {'replace_sources', 'replace_relations'} or 'expected_member_sha256' not in decision
                     or not isinstance(roles, list) or not roles
                     or any(not isinstance(role, str) or not role.strip() for role in roles)):
-                raise ValueError('student correction roles require guarded replace_sources and a nonempty role list')
+                raise ValueError('student correction roles require guarded replacement and a nonempty role list')
         if 'expected_member_sha256' not in decision or decision.get('school') != school:
             continue
         group = stu.get(decision.get('pi')) or {}
@@ -819,8 +844,9 @@ def corrections(ctx, stu):
             r['aliases'].extend(a for a in x.get('aliases') or [] if a not in r['aliases'])   # reviewed extra name forms (a byline form such as 'Panos Tigas')
             if x.get('person'):
                 r.setdefault('merged', []).append(k); r['person'] = x['person']; S[x['person']] = S.pop(k)
-        elif x['action'] == 'replace_sources':
-            r['relations'] = [dict(type=x.get('type', 'researched_advising'), years=x['years'], role=x.get('role'), sources=x['sources'])]
+        elif x['action'] in {'replace_sources', 'replace_relations'}:
+            r['relations'] = (copy.deepcopy(x['relations']) if x['action'] == 'replace_relations'
+                              else [dict(type=x.get('type', 'researched_advising'), years=x['years'], role=x.get('role'), sources=x['sources'])])
             # Correct an unsupported displayed degree as well as its evidence. The original
             # accepted source remains immutable; an exact preimage guard demands renewed
             # review if another genuine role or source is added to this member.
