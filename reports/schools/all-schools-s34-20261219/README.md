@@ -14,7 +14,19 @@ The read-only audit (Slurm 33020970, code `f39795a2d89776aefbf9fcc1a1975f2b36a14
 
 The native Stage 3 gate reports independent audit problems without failing previously released schools. Full completion for this goal requires those reviews too. A native Stage 4 pass does not certify a new source-quality review. See `BASELINE.md` and `baseline.json` for per-school findings.
 
-The runtime Stage 4 findings are NTU (74 appointment-gap/interpolation cases) and Duke (Helen Li, missing 2024). Investigation found that both schools already pass using their accepted main reviewed inputs: NTU has 300 contiguous-listing, 130 period and 10 searched-no-source cases; Duke has 153 contiguous-listing and 20 period cases. NTU's input in closure commit `0e975969d` is byte-identical to main. Their older active Stage 3 branches mask those accepted closures. No active link or author file was changed. A second pinned all-school audit reads committed reviewed inputs from the code archive, retaining the runtime measurements separately.
+The runtime Stage 4 findings are NTU (74 appointment-gap/interpolation cases) and Duke (Helen Li, missing 2024). Investigation found that both schools already pass using their accepted main reviewed inputs: NTU has 300 contiguous-listing, 130 period and 10 searched-no-source cases; Duke has 153 contiguous-listing and 20 period cases. NTU's input in closure commit `0e975969d` is byte-identical to main. Their older active Stage 3 branches mask those accepted closures. No active link or author file was changed.
+
+## Accepted-evidence baseline
+
+The corrected accepted-evidence audit (Slurm 33021148, code `f39795a2d89776aefbf9fcc1a1975f2b36a14747`, 2026-12-20 03:33:38–03:36:23 UTC) reads committed reviewed files from the pinned code archive, retaining live generated/raw packages and read-only store-backed audits. It completed all 105 schools with zero errors and zero observed concurrent input changes. The archive's artificial common mtime was replaced with the byte-identical main file's real mtime, or the last committed source-change time when the live file differed. Two earlier diagnostic attempts are preserved in private scratch and are not used for completion counts.
+
+| Accepted-evidence measure | Schools |
+| --- | ---: |
+| Native Stage 3 pass | 88 / 105 |
+| Native Stage 4 pass | 104 / 105 |
+| Stage 3 pass with current independent homes and websites audits | 79 / 105 |
+
+See `ACCEPTED-BASELINE.md` and `accepted-baseline.json`. ETH Zurich is the remaining accepted-evidence Stage 4 failure: seven PIs, eleven PI-years. Its runtime pass relies on a separate uncommitted legacy extraction of 43 appointment periods. That extraction is preserved; appointment announcements and an unspecified end must not become proof through 2026. Source reconciliation is separately claimed and continues from original dated evidence.
 
 The sixteen working-branch routes are NTU, CAS, Duke, Fudan, HUST, SFU, UBC, Buffalo, Sydney, Beihang, Korea, Monash, PolyU, SYSU, UCF and UCL. Reconcile their accepted appointment decisions before their Stage 3 work lands. A searched-no-source year requires at least two logged source-ladder rounds under D-0191 and never admits that year's papers. Existing source and appointment decisions must be preserved and checked before further changes.
 

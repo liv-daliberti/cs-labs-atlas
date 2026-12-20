@@ -1,3 +1,27 @@
+# ETH Zurich Stage 4 — source-backed partial repair
+
+Reviewed 2026-12-20 by codex-all-schools-s34-1219. Current accepted-evidence result: **FAIL, one unresolved PI-year (Ender Konukoglu, 2018)**. Ten of the eleven gap years affecting seven PIs have new exact source support. Six PIs are settled by this repair; the remaining PI has 2020 proved and 2018 open.
+
+| PI | New proved years | Remaining target years |
+| --- | --- | --- |
+| Helmut Bölcskei |2018,2020 |none |
+| Joachim Buhmann |2017,2020 |none |
+| Benjamin Grewe |2018,2020 |none |
+| Ender Konukoglu |2020 |2018 |
+| Zhendong Su |2020 |none |
+| Taekwang Jang |2020 |none |
+| Daniel Razansky |2020 |none |
+
+Every new `gap_year_evidence` item has its original public URL, original SHA-256, literal quotation, original observation date, exact `proves_years` and review attribution. The contemporaneous department/profile captures prove only their own calendar year (D-0148(3)/D-0149). Buhmann's own official CV explicitly states professor-rank employment since October 2003 on a 2022 capture, covering 2017 (D-0151(1)). Grewe's own biography gives professor-rank employment 10/2016-present at ETH Zurich/UZH, covering 2018; its assistant/associate labels are preserved without inventing a promotion date.
+
+The existing uncommitted 43-record period extraction and 69-row gap file in the main checkout are preserved and were not staged. The proposal validation uses committed reviewed inputs only, excluding those uncommitted files: native findings fall from 7 to 1. No board appointment decision date is treated as an effective employment date; no unspecified end is expanded to 2026; no new broad period or searched-no-source mark is added. Old interpolation records remain historical provenance and do not establish the new closures.
+
+Ender’s 2018 case stays open. Local retained captures, existing ladder branches, current original profile/JSON and public source searches were inspected. A linked client asset and a discovered 2018 welcome PDF returned 404. A catalog record advertised a downloaded paper but its named ETH and CMU local objects were absent; no paper text or biography was inferred from that metadata. Appointment announcements from 2016 and a later promotion are points, not a span that can fill2018. Further source-ladder work remains required; two exhausted rounds are not claimed.
+
+The full source receipts and before/after validation are in `reports/schools/all-schools-s34-20261219/ETHZ-SOURCE-REPAIR.json`; original retained capture stores remain private. The current school progress table must keep Stage 4 open until the last PI-year is evidenced.
+
+## Preserved earlier report
+
 # ETH Zurich stage 4
 
 ## Source ladder (D-0143, 2026-12-11)
