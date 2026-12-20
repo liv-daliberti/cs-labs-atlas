@@ -1,0 +1,1229 @@
+{
+ "school": "hust",
+ "generated_at": "2026-12-19T22:34:44+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Yujun Ma",
+   "role": "phd",
+   "years": [
+    2012,
+    2016
+   ],
+   "url": "https://people.ece.ubc.ca/~minchen/",
+   "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+   "quote": "Yujun Ma ( Ph.D",
+   "note": "lab-page audit 2026-12-19; section: Faculty Members from EPIC Lab ( > Associate Professor",
+   "pi": "陈敏",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaobo Shi",
+   "role": "phd",
+   "years": [
+    2013,
+    2017
+   ],
+   "url": "https://people.ece.ubc.ca/~minchen/",
+   "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+   "quote": "Xiaobo Shi ( Ph.D",
+   "note": "lab-page audit 2026-12-19; section: Faculty Members from EPIC Lab ( > Associate Professor",
+   "pi": "陈敏",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junfeng Wang",
+   "role": "phd",
+   "years": [
+    2012,
+    2016
+   ],
+   "url": "https://people.ece.ubc.ca/~minchen/",
+   "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+   "quote": "Junfeng Wang ( Ph.D",
+   "note": "lab-page audit 2026-12-19; section: Faculty Members from EPIC Lab ( > Associate Professor",
+   "pi": "陈敏",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yiming Miao",
+   "role": "phd",
+   "years": [
+    2016,
+    2021
+   ],
+   "url": "https://people.ece.ubc.ca/~minchen/",
+   "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+   "quote": "Yiming Miao ( Ph.D",
+   "note": "lab-page audit 2026-12-19; section: Faculty Members from EPIC Lab ( > Associate Professor",
+   "pi": "陈敏",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Miao Li",
+   "role": "phd",
+   "years": [
+    2018,
+    2023
+   ],
+   "url": "https://people.ece.ubc.ca/~minchen/",
+   "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+   "quote": "Miao Li ( Ph.D",
+   "note": "lab-page audit 2026-12-19; section: Faculty Members from EPIC Lab ( > Associate Professor",
+   "pi": "陈敏",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenjing Xiao",
+   "role": "phd",
+   "years": [
+    2018,
+    2023
+   ],
+   "url": "https://people.ece.ubc.ca/~minchen/",
+   "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+   "quote": "Wenjing Xiao ( Ph.D",
+   "note": "lab-page audit 2026-12-19; section: Faculty Members from EPIC Lab ( > Associate Professor",
+   "pi": "陈敏",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yongfeng Qian",
+   "role": "phd",
+   "years": [
+    2015,
+    2018
+   ],
+   "url": "https://people.ece.ubc.ca/~minchen/",
+   "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+   "quote": "Yongfeng Qian ( Ph.D",
+   "note": "lab-page audit 2026-12-19; section: Faculty Members from EPIC Lab ( > Associate Professor",
+   "pi": "陈敏",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ruilin Luo",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Ruilin Luo, 2022 (Master at RUC)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zijian Zhang",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Zijian Zhang, 2020, (Master at HUST)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiaxin Yang",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Jiaxin Yang, 2018 （Huawei Inc.）",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qincheng Zheng",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Qincheng Zheng, 2020 (Master at NJU, LAMDA L ab)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yilin Zhang",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Yilin Zhang, 2019 (Megvii)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yichun Yan",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Yichun Yan, 2018 (Master at UMN)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kuan Huang",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Kuan Huang, 2018 (Maseter at SJTU)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhao Huang",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Zhao Huang, 2018 (Master at HUST)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chenwei Xu",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Chenwei Xu, 2018 (Master at HUST)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chaoyu Xue",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Chaoyu Xue, 2018 (Hundsun Technologies Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rui Cheng",
+   "role": null,
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Rui Cheng, 2016 (Master at HUST)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xin Zheng",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Xin Zheng, 2017 (Power Grid)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chan Yu",
+   "role": null,
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Chan Yu, 2016 (Master at HUST)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Alumni",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhiyi Chen",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Zhiyi Chen, 2018 （Huawei Inc.）",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hui Zeng",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Hui Zeng, 2019 (Start-up Business)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayi Liu",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Jiayi Liu, 2019 (Alibaba Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ziyang Wang",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Ziyang Wang, 2019 (Alibaba Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuanyuan Huang",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Yuanyuan Huang, 2020 (Honor Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Fuqiang Peng",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Fuqiang Peng, 2020 (Iflytek Co.,Ltd)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Luoluo Gao",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Luoluo Gao, 2020 (WuBa Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hangyu Liu",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Hangyu Liu, 2020 (ByteDance Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuo Liang",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Shuo Liang, 2020 (CUHK-> PhD. Degree)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ruihan Zhang",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Ruihan Zhang, 2020 (ZTE Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yifan Liu",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Yifan Liu, 2020 (ABC. Bank)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junchi Hu",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Junchi Hu, 2021 (JD Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaofei Wen",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Xiaofei Wen , 2021 (Tencent Inc. )",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yiting Yu",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Yiting Yu, 2021 (State Grid Corporation of China)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ding Zou",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Ding Zou, 2021 (ZTE Inc. )",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiangmin Zhang",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Xiangmin Zhang , 2022, (State Grid Corporation of China)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aohui Miao",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Aohui Miao , 2022, (ByteDance Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tianheng Xiong",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Tianheng Xiong , 2022, ( Ele.me Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhen Tan，",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Zhen Tan， 2022, (Pinduoduo, Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenlong Zhu",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Wenlong Zhu , 2022, (Papergames, Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yu Wang",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Yu Wang, 2022, (ByteDance Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jie Tian",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Jie Tian, 2022, (Meituan Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Guokun Cao",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Guokun Cao, 2022, (Bank of China)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shixuan Fan",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Shixuan Fan, 2022 (Huawei Inc.)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wendi Li",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Wendi Li, 2022, (UWM-> PhD. Degree)",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > Master",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shengzhe Zhang",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Shengzhe Zhang, 2023, ( State Grid Corporation of China ) Xinyao Liao, 202 3 , ( NUS",
+   "note": "lab-page audit 2026-12-19; section: Alumni: > 2023, (",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Zezhi Shao",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Zezhi Shao, Yongjun Xu, Wei Wei* , Fei Wang*, Zhao Zhang, Feida Zhu IEEE Transactions on Knowledge and Data En",
+   "note": "lab-page audit 2026-12-19; section: Data Structure, 2015-2017 (Undergraduate) > ), 2024,",
+   "pi": "魏巍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Hao Dong",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Hao Dong, Wei Wei* Expert Systems With Applications ( ESWA, IF=7.5 ), 2025. Path-Aware Reasoning Network for",
+   "note": "lab-page audit 2026-12-19; section: Data Structure, 2015-2017 (Undergraduate) > 2025",
+   "pi": "魏巍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yu-Ming Shang",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "http://www.eric-weiwei.com/",
+   "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+   "quote": "Yu-Ming Shang, Xin Sun, Wei Wei and Xianling Mao Knowledge-Based Systems ( KBS , IF = 5.101), 202 2 , to appear.",
+   "note": "lab-page audit 2026-12-19; section: Data Structure, 2015-2017 (Undergraduate) > ), 2023",
+   "pi": "魏巍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Zifan Xie",
+   "role": "phd",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Zifan Xie , PhD",
+   "note": "lab-page audit 2026-12-19; section: PhD Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zongze Jiang",
+   "role": "masters",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Zongze Jiang , Master Student ( Fall 2022 )",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaochen Guo",
+   "role": "masters",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Xiaochen Guo , Master Student ( Fall 2022 )",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiahao Zhu",
+   "role": "masters",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Jiahao Zhu , Master Student ( Fall 2022 )",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yulun Wu",
+   "role": "masters",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Yulun Wu , Master Student ( Fall 2021 ): working on static analysis and fuzzing",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zeliang Yu",
+   "role": "masters",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Zeliang Yu , Master Student ( Fall 2021 ): working on vulnerability analysis for software ecosystems",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haoxiang Jia",
+   "role": "masters",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Haoxiang Jia , Master Student ( Fall 2021 ): working on JVM Fuzzing",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kang Chen",
+   "role": "masters",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Kang Chen , Master Student ( Fall 2021 ): working on kernel security Jing Yang , Master Student ( Fall 2020",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Maolin Sun",
+   "role": "masters",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Maolin Sun , Master Student ( Fall 2020 ): working on SMT solver testing (co-supervised with Yibiao Yang)",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuting Zhang",
+   "role": "masters",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Yuting Zhang , Master Student ( Fall 2020 ): working on deep learning for vulnerability detection",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yixin Yang",
+   "role": "masters",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://justinwm.github.io/",
+   "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/",
+   "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+   "quote": "Yixin Yang , Master Student ( Fall 2020 ): working on code embedding for bug detection",
+   "note": "lab-page audit 2026-12-19; section: Master Students",
+   "pi": "文明",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shishir Panta",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://haivlab.wixsite.com/home/members",
+   "sha256": "c092bb2f89d869cea6209314b1ef9b2f0bbe5cf6b1ffb9f002fa0f63055a4842",
+   "quote": "Shishir Panta (石庆宇) 课程项目学生(2023,留学生)赴美国读博 PhD",
+   "note": "lab-page audit 2026-12-19; section: 马煦晖 本科生进实验室(2021)现在华中科技大学，现在中国人民大学高瓴人工智能学院读研 > 邵宗贺 本科生进实验室(智能20级) (2023)留学院(导师张海涛/袁烨)读研",
+   "pi": "Xiang Xiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2020,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Gregory D. Hager",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://haivlab.wixsite.com/home/members",
+   "sha256": "c092bb2f89d869cea6209314b1ef9b2f0bbe5cf6b1ffb9f002fa0f63055a4842",
+   "quote": "Gregory D. Hager ​约翰斯·霍普金斯大学&亚马逊 计算机科学系",
+   "note": "lab-page audit 2026-12-19; section: 王景轩 本科生进实验室(智实22级)(2025-2026)赴美国南加州大学(USC)读研 > 顾问(Advisory board)",
+   "pi": "Xiang Xiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2020,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Alan L. Yuille",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://haivlab.wixsite.com/home/members",
+   "sha256": "c092bb2f89d869cea6209314b1ef9b2f0bbe5cf6b1ffb9f002fa0f63055a4842",
+   "quote": "Alan L. Yuille 约翰斯·霍普金斯大学 计算机系和认知科学系",
+   "note": "lab-page audit 2026-12-19; section: 王景轩 本科生进实验室(智实22级)(2025-2026)赴美国南加州大学(USC)读研 > 顾问(Advisory board)",
+   "pi": "Xiang Xiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2020,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Réne Vidal",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://haivlab.wixsite.com/home/members",
+   "sha256": "c092bb2f89d869cea6209314b1ef9b2f0bbe5cf6b1ffb9f002fa0f63055a4842",
+   "quote": "Réne Vidal ​宾夕法尼亚大学 电子和系统工程系 高文 （鹏城实验室）",
+   "note": "lab-page audit 2026-12-19; section: 王景轩 本科生进实验室(智实22级)(2025-2026)赴美国南加州大学(USC)读研 > 顾问(Advisory board)",
+   "pi": "Xiang Xiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2020,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  }
+ ],
+ "papers": []
+}
