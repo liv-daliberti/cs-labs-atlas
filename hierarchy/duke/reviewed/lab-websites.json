@@ -20070,6 +20070,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "118808cf381f1105bd211f442a4accaa157a59e76a3e342e33d88ad44c1b32aa"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.fanzhang.me/",
+     "at": "2026-12-20T18:51:17+00:00",
+     "sha256": "17b969b9034fab1a056249434e151eeb3579bc411edb5e61d31b404d0a61f260",
+     "name_quote": "Fan Zhang Assistant Professor of Computer Science",
+     "tie_quote": "My research builds systems with provable security and privacy guarantees",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage. It now gives the later post at Yale and does not print Duke; the tie is the archived Duke CS faculty page, which links www.fanzhang.me as their website."
     }
    ],
    "places_checked": [
@@ -20082,37 +20094,66 @@
    "checked_at": "2026-12-19T06:04:26+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cs.duke.edu/fan-zhang",
+   "url": "https://www.fanzhang.me/",
    "kind": "pi_homepage",
    "people_page": "https://cs.duke.edu/fan-zhang",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.duke.edu/people/other-faculty/adjunct-and-visiting-faculty",
-   "sha256": "118808cf381f1105bd211f442a4accaa157a59e76a3e342e33d88ad44c1b32aa",
+   "sha256": "17b969b9034fab1a056249434e151eeb3579bc411edb5e61d31b404d0a61f260",
    "evidence": {
-    "url": "https://cs.duke.edu/fan-zhang",
-    "sha256": "118808cf381f1105bd211f442a4accaa157a59e76a3e342e33d88ad44c1b32aa",
-    "quote": "Fan Zhang | Department of Computer Science Skip to main content Enter"
+    "url": "https://www.fanzhang.me/",
+    "sha256": "17b969b9034fab1a056249434e151eeb3579bc411edb5e61d31b404d0a61f260",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cs.duke.edu/fan-zhang",
-     "at": "2026-12-19T05:32:17+00:00",
-     "result": "listed",
-     "anchor": "Fan Zhang",
-     "on": "https://cs.duke.edu/people/other-faculty/adjunct-and-visiting-faculty",
-     "sha256": "7776bc2dc49ebed38f6befdb79867e992f114cb797864e37c07496b3188fe2b2",
-     "capture_url": "https://web.archive.org/web/20260401185506id_/https://cs.duke.edu/people/other-faculty/adjunct-and-visiting-faculty"
+     "source": "web_search_reviewed",
+     "url": "https://www.fanzhang.me/",
+     "at": "2026-12-20T18:51:17+00:00",
+     "sha256": "17b969b9034fab1a056249434e151eeb3579bc411edb5e61d31b404d0a61f260",
+     "name_quote": "Fan Zhang Assistant Professor of Computer Science",
+     "tie_quote": "My research builds systems with provable security and privacy guarantees",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage. It now gives the later post at Yale and does not print Duke; the tie is the archived Duke CS faculty page, which links www.fanzhang.me as their website."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "fan zhang department of computer science skip to main content enter your keywords search "
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage. It now gives the later post at Yale and does not print Duke; the tie is the archived Duke CS faculty page, which links www.fanzhang.me as their website.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.fanzhang.me/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.fanzhang.me/",
+     "sha256": "17b969b9034fab1a056249434e151eeb3579bc411edb5e61d31b404d0a61f260",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Fan Zhang Assistant Professor of Computer Science",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-20",
+    "why": "Owned page names the PI by a short form ('Fan Zhang Assistant Professor of Computer Science') the full-name verifier cannot match; official source https://web.archive.org/web/20230513202453id_/https://www.cs.duke.edu/people/faculty/349 binds it to the registered person ('Fan Zhang'). Own homepage. It now gives the later post at Yale and does not print Duke; the tie is the archived Duke CS faculty page, which links www.fanzhang.me as their website.",
+    "selected_url": "https://www.fanzhang.me/",
+    "selected_sha256": "17b969b9034fab1a056249434e151eeb3579bc411edb5e61d31b404d0a61f260",
+    "name_quote": "Fan Zhang Assistant Professor of Computer Science",
+    "tie_quote": "My research builds systems with provable security and privacy guarantees",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20230513202453id_/https://www.cs.duke.edu/people/faculty/349",
+     "sha256": "09a5dacef5c1c4e3fd10419e5d9a31d60b3a73f83968ce734998f97f58c8137e",
+     "quote": "Fan Zhang"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Allison Chaney",
@@ -20555,8 +20596,8 @@
   {
    "pi": "David Page",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-20): Read the official Scholars@Duke page and the archived Duke CS faculty page; the only site linked is the department front page biostat.duke.edu, which is not a personal or lab site. One web search (\"C. David Page\" Duke University Biostatistics homepage OR lab machine learning) returned only Duke profiles, news and a training-program people page.",
    "audited_at": "2026-12-19T21:02:23+00:00",
    "checks": [
     {
@@ -20643,6 +20684,14 @@
      "result": "ok",
      "on": "https://biostat.duke.edu/",
      "sha256": "bc3d1ec57a50def3d9b7452c220e76972c8658f903a9cb0d199a15a557df80ae"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://scholars.duke.edu/person/david.page",
+     "at": "2026-12-20T18:51:17+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ff4a458a8cc9cfdd64d439ea4e25daa68050362ca19335fe12a910557f12188d",
+     "quote": "David Page Duke Health Distinguished Professor of Biostatistics & Bioinformatics"
     }
    ],
    "places_checked": [
@@ -20657,40 +20706,18 @@
    "checked_at": "2026-12-19T21:02:23+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://biostat.duke.edu/",
-   "kind": "lab_site",
-   "people_page": "https://biostat.duke.edu/biostatistics-and-bioinformatics-faculty",
-   "alumni_page": null,
-   "pubs_page": "https://biostat.duke.edu/research/publications",
-   "found_via": "school_profile_link",
-   "listed_on": "http://www.cs.duke.edu/people/faculty/363",
-   "sha256": "e46a518d68cea8bf730d34e1632f6aba67ff7d004be074ad841b04b7da1d7474",
-   "evidence": {
-    "url": "https://biostat.duke.edu/",
-    "sha256": "e46a518d68cea8bf730d34e1632f6aba67ff7d004be074ad841b04b7da1d7474",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://biostat.duke.edu/",
-     "at": "2026-12-19T21:02:16+00:00",
-     "result": "listed",
-     "anchor": "https://biostat.duke.edu/",
-     "on": "http://www.cs.duke.edu/people/faculty/363"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verified_via": {
-    "source": "people_link",
-    "url": "https://biostat.duke.edu/biostatistics-and-bioinformatics-faculty",
-    "sha256": "4371614e399e5a70a4d6fd9eb8f8357eca88d362f836ca130190aa4f94beb209"
-   },
-   "verification_quote": "surname 'Page' on the lab's own people page"
+   "rejected_url": "https://biostat.duke.edu/",
+   "rejected_reason": "Read the official Scholars@Duke page and the archived Duke CS faculty page; the only site linked is the department front page biostat.duke.edu, which is not a personal or lab site. One web search (\"C. David Page\" Duke University Biostatistics homepage OR lab machine learning) returned only Duke profiles, news and a training-program people page.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://scholars.duke.edu/person/david.page",
+     "sha256": "ff4a458a8cc9cfdd64d439ea4e25daa68050362ca19335fe12a910557f12188d",
+     "quote": "David Page Duke Health Distinguished Professor of Biostatistics & Bioinformatics"
+    }
+   ]
   },
   {
    "pi": "Jian Pei",
