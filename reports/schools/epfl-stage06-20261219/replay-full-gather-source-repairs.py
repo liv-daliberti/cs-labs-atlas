@@ -121,8 +121,17 @@ def main():
             assert row['name'] == case.get('expected_native_name', case['name']), case['case_id']
             assert row.get('aliases', []) == case.get('expected_native_aliases', []), case['case_id']
             assert len(row['relations']) == len(case['memberships'])
+            for relation, membership in zip(row['relations'], case['memberships'], strict=True):
+                student = membership['student']
+                expected_sources = (S.researched_sources(student) + S.reviewed_additional_sources(student)
+                                    + S.reviewed_additional_sources(dict(additional_sources=student.get('alias_evidence', []))))
+                expected_relation = dict(type='researched_membership', role=student['role'],
+                                         years=student['years'], sources=expected_sources,
+                                         **({'auto': True} if student.get('auto') else {}))
+                assert relation == expected_relation, (case['case_id'], relation, expected_relation)
             checks.append(dict(case_id=case['case_id'], person=row['person'], name=row['name'],
-                               eligible_student=student_role_ok(row), postimage_sha256=digest(row)))
+                               eligible_student=student_role_ok(row), exact_new_relations_verified=True,
+                               source_observations=len(row['relations']), postimage_sha256=digest(row)))
         probe = json.loads(Path(proposal['input_bindings']['preimage_probe']['path']).read_text())
         baseline = collections.defaultdict(dict)
         for r in probe['members']:

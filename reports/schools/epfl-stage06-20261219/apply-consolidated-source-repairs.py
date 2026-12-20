@@ -45,6 +45,8 @@ def main():
     proposal, review = json.loads(proposal_path.read_text()), json.loads(review_path.read_text())
     assert E.store_path('epfl').resolve() == Path(proposal['authoritative_evidence_store']).resolve()
     proposal_sha, review_sha = sha(proposal_path), sha(review_path)
+    persistent_review = root / 'reports/schools/epfl-stage06-20261219' / review_path.name
+    assert sha(persistent_review) == review_sha
     assert review['decision'] == 'approve_exact_consolidated_scientific_repairs'
     assert review['proposal_sha256'] == proposal_sha
     assert review['reviewer'] != proposal['author']
@@ -135,7 +137,7 @@ def main():
         else:
             if supersede is not None:
                 assert active[layer][supersede] == operation['old_record'], (layer, supersede)
-            eid = E.record('epfl', layer, record, source=str(review_path),
+            eid = E.record('epfl', layer, record, source=str(persistent_review),
                            decided_by=proposal['author'], reviewed_by=review['reviewer'],
                            supersede=supersede, shared=operation['shared'],
                            note='Exact consolidated source-repair postimage independently approved; all other histories/source holds preserved. Coupled identities and guards recorded in this same batch before any export or native rebuild.')
