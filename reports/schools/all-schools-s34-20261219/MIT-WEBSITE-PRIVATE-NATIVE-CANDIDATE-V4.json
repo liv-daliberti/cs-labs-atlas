@@ -1,0 +1,357 @@
+{
+  "previousAttempt": {
+    "job": "33031336",
+    "metadataFollowups": 2,
+    "nativeCliInvoked": false
+  },
+  "earlierAttempt": {
+    "job": "33030103",
+    "actualState": "FAILED",
+    "actualExitCode": "1:0",
+    "nativeCliInvoked": false,
+    "reason": "Two earlier absence proposals lacked formal payloads; source-backed outcomes unchanged"
+  },
+  "writtenAt": "2026-12-20T16:42:39.590061+00:00",
+  "job": "33031380",
+  "codeCommit": "17f7c83bb4bbe916446c0b7d08909d097f2ce40c",
+  "scriptSha256": "849651b7e9707d5bca2036676456c2f98944eb1a51b8b2224219503b9b179789",
+  "progressInputSha256": "ca053fd96ebbcbb6ab8f292c5902a07534349157b4a9e1b3687e1998de3aeb47",
+  "currentNativeCohort": 291,
+  "sourceAuthor": "codex-all-schools-s34-1219",
+  "independentVerdicts": 0,
+  "canonicalWrites": 0,
+  "newRequests": 0,
+  "privateOriginalCache": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/formal-candidate/v4/captures.sqlite",
+  "privateReviewRows": 291,
+  "proposedPositiveRows": 263,
+  "proposedQualifiedReasons": 28,
+  "authoringIssues": [],
+  "fullNativeCliInvoked": true,
+  "qualification": "Private source-author candidate only; final frozen-candidate independent review is still required.",
+  "fullNativeCliReturnCode": 0,
+  "nativeCounts": {
+    "labs": 291,
+    "website": 263,
+    "reason": 28,
+    "neither": 0,
+    "official_link_not_recorded": 0,
+    "pending_archive": 0,
+    "access_blocked": 13,
+    "documented": true,
+    "complete": true,
+    "official_provenance_complete": true
+  },
+  "nativeGateProblems": [],
+  "nativeSelectionMismatches": [],
+  "legacyRetainedReviewsPreservedButRechecked": [
+    {
+      "person": "Connor Wilson Coley",
+      "retainedReview": {
+        "reviewer": "claude-mit-sweep-1218",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('gle navigation Coley Research Group Home People Research Publications Positions Softw') the full-name verifier cannot match; official source https://www.eecs.mit.edu/people/connor-wilson-coley/ binds it to the registered person ('Website'). Coley Research Group site; the page prints \"Coley\" but not the registered full name. Official EECS profile has a \"Website\" link to https://coley.mit.edu/. Binding link href: https://coley.mit.edu/.",
+        "selected_url": "https://coley.mit.edu/",
+        "selected_sha256": "b27058fc586052a355bdfb2331a15b6243501d746254aabd3be8ee4df9275eeb",
+        "name_quote": "gle navigation Coley Research Group Home People Research Publications Positions Softw",
+        "tie_quote": "p Website! Based in MIT’s Department of Chemical Engineering, Department of Elec",
+        "binding_source": {
+          "url": "https://www.eecs.mit.edu/people/connor-wilson-coley/",
+          "sha256": "5ba1bf502d752a6de85b392b6230f523dbed14f9d8558946e3aa7b3a6f96f570",
+          "quote": "Website"
+        }
+      }
+    },
+    {
+      "person": "Frederic Durand",
+      "retainedReview": {
+        "reviewer": "atlas-worker-ac5d3b45",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Frédo Durand E-mail: fredo@mit.edu') the full-name verifier cannot match; official source https://www.csail.mit.edu/person/fredo-durand binds it to the registered person ('Website'). Own page (\"Frédo Durand\", Amar Bose Professor, MIT). Nickname Fredo/Frédo, so the registered full name is not printed. The CSAIL profile (person/fredo-durand) links it as \"Website\". Anchor \"Website\" on the official page has href http://people.csail.mit.edu/fredo/.",
+        "selected_url": "https://people.csail.mit.edu/fredo/",
+        "selected_sha256": "a980e9b31503471e0486f9a56d473c99b0f59d4c87b794acb34c934b2b549775",
+        "name_quote": "Frédo Durand E-mail: fredo@mit.edu",
+        "tie_quote": "rédo Durand E-mail: fredo@mit.edu Amar Bose Professor of Computing Computer Grap",
+        "binding_source": {
+          "url": "https://www.csail.mit.edu/person/fredo-durand",
+          "sha256": "ac67b08fd8b91747e01e990bda2511db92f995abb9729d8db5342b07d15e463c",
+          "quote": "Website"
+        }
+      }
+    },
+    {
+      "person": "Robert Miller",
+      "retainedReview": {
+        "reviewer": "atlas-worker-ac5d3b45",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Rob Miller [high-res version] I work on programming and HCI') the full-name verifier cannot match; official source https://www.csail.mit.edu/person/rob-miller binds it to the registered person ('Website'). Own page (\"Rob Miller\"); nickname Rob. The CSAIL profile (person/rob-miller) links \"Website\" http://www.mit.edu/~rcm, which answered 302 to people.csail.mit.edu/~rcm (the kit does not follow redirects; the stored people.csail.mit.edu/rcm/ is the page the search shows for it). Group site up.csail.mit.edu (Usable Programming) also stored and names him. Anchor \"Website\" on the official page has href http://www.mit.edu/~rcm.",
+        "selected_url": "https://people.csail.mit.edu/rcm/",
+        "selected_sha256": "83726e7de6ce4ad3b7d41efd005dcad8ee974ac74d41c2e89f07b120584fcd93",
+        "name_quote": "Rob Miller [high-res version] I work on programming and HCI",
+        "tie_quote": "of Computer Science MIT EECS, MIT CSAIL 45-541H MIT CSAIL 32 Vassar St Cambridge",
+        "binding_source": {
+          "url": "https://www.csail.mit.edu/person/rob-miller",
+          "sha256": "4e96c842ed4aeb8eb3a20a3c1c8fe28e0540c97d19453dfc41d9daf30ba91500",
+          "quote": "Website"
+        }
+      }
+    },
+    {
+      "person": "Joshua Tenenbaum",
+      "retainedReview": {
+        "reviewer": "claude-mit-sweep-1218",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('o content Josh Tenenbaum Resources Contact Us Computational Cognitive Science Lab Hom') the full-name verifier cannot match; official source https://www.csail.mit.edu/person/joshua-tenenbaum binds it to the registered person ('Website'). Own page; text uses \"Josh\" only (nickname). The CSAIL profile \"Website\" link points to it (href with trailing period in the profile). Binding link href: https://cocosci.mit.edu/josh-tenenbaum/..",
+        "selected_url": "https://cocosci.mit.edu/josh-tenenbaum/",
+        "selected_sha256": "3d0135109b5cd489447e59702dc3ea50c792028c4fc3056ccb671d788023b30c",
+        "name_quote": "o content Josh Tenenbaum Resources Contact Us Computational Cognitive Science Lab Hom",
+        "tie_quote": "Cognitive Sciences Massachusetts Institute of Technology Email: jbt@mit.edu Pho",
+        "binding_source": {
+          "url": "https://www.csail.mit.edu/person/joshua-tenenbaum",
+          "sha256": "65433f56a163f05de6d21de4337460b7d1f5c597cd3b0b701d9adfc9e1d4b785",
+          "quote": "Website"
+        }
+      }
+    },
+    {
+      "person": "Arvind",
+      "retainedReview": {
+        "reviewer": "claude-mit-sweep-1218",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Arvind Computer Science and Artificial Intelligence Laboratory 32-866, The Stata Cent') the full-name verifier cannot match; official source https://csg.csail.mit.edu/pubs/people.html binds it to the registered person ('<a href=\"http://csg.csail.mit.edu/Users/arvind/\">Arvind</b></a>, Architecture/Synthesis, arvind@csail.mit.edu, Professor'). Arvind is a mononym, so no two-word full name can appear. His own page on the CSAIL Computation Structures Group site, with his Stata Center office. The CSG people page on the CSAIL host links \"Arvind\" (arvind@csail.mit.edu, Professor) to this page.",
+        "selected_url": "https://csg.csail.mit.edu/Users/arvind/",
+        "selected_sha256": "196c94f4b028c08282d873eef818b9d7c2e779d50cf3d38e21df127f26127bb6",
+        "name_quote": "Arvind Computer Science and Artificial Intelligence Laboratory 32-866, The Stata Cent",
+        "tie_quote": "Arvind Computer Science and Artificial Intelligence Laboratory 32-866, The Stata",
+        "binding_source": {
+          "url": "https://csg.csail.mit.edu/pubs/people.html",
+          "sha256": "cbec1f441828effe5502559d9fe0b721da0849c9c6d8569817d0119d51945cd8",
+          "quote": "<a href=\"http://csg.csail.mit.edu/Users/arvind/\">Arvind</b></a>, Architecture/Synthesis, arvind@csail.mit.edu, Professor"
+        }
+      }
+    },
+    {
+      "person": "Michael Goemans",
+      "retainedReview": {
+        "reviewer": "claude-mit-sweep-1218",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Michel Goemans Home Bio Publications Teaching Students RSA Professor of Mathematics C') the full-name verifier cannot match; official source https://www.csail.mit.edu/person/michel-goemans binds it to the registered person ('Website'). Own page titled \"Michel Goemans\" (spelling variant; same MIT math person). CSAIL profile \"Website\" link goes to www-math.mit.edu/~goemans, same stored bytes. Binding link href: http://www-math.mit.edu/~goemans.",
+        "selected_url": "http://math.mit.edu/~goemans/",
+        "selected_sha256": "29bc3b2cd0c5a7d5540f2901f912cdecc05f6b0e0831c9f0247c871896a47848",
+        "name_quote": "Michel Goemans Home Bio Publications Teaching Students RSA Professor of Mathematics C",
+        "tie_quote": "matics Contact info MIT, Room 2-474 Department of Mathematics Cambridge, MA 0213",
+        "binding_source": {
+          "url": "https://www.csail.mit.edu/person/michel-goemans",
+          "sha256": "27b0c37560df8804fd6bf45dc4b6470c2300fef736f6ac553d3477d760f7d4c1",
+          "quote": "Website"
+        }
+      }
+    },
+    {
+      "person": "Patrick Winston",
+      "retainedReview": {
+        "reviewer": "claude-mit-sweep-1218",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Patrick Henry Winston This site was updated on 25 March 2019') the full-name verifier cannot match; official source https://news.mit.edu/2019/patrick-winston-professor-obituary-0719 binds it to the registered person ('<a href=\"https://people.csail.mit.edu/phw/\" target=\"_blank\">Patrick Winston</a>'). His own CSAIL home page; it prints \"Patrick Henry Winston\" (middle name), so the registered two-word form is not contiguous. The MIT News obituary's related links name \"Patrick Winston\" and link people.csail.mit.edu/phw/. Deceased 2019.",
+        "selected_url": "http://people.csail.mit.edu/phw/index.html",
+        "selected_sha256": "9f37049c82416c9e3b9ee7683cd11326700fa204a08a9d5420deea86b9a56ac8",
+        "name_quote": "Patrick Henry Winston This site was updated on 25 March 2019",
+        "tie_quote": "is Group is part of MIT's Computer Science and Artificial Intelligence Laborator",
+        "binding_source": {
+          "url": "https://news.mit.edu/2019/patrick-winston-professor-obituary-0719",
+          "sha256": "b7ec177f866b99d64991ac23ea25d0412ad8f1cdbc4e9074a121622be4ebf1ea",
+          "quote": "<a href=\"https://people.csail.mit.edu/phw/\" target=\"_blank\">Patrick Winston</a>"
+        }
+      }
+    },
+    {
+      "person": "YuFeng (Kevin) Chen",
+      "retainedReview": {
+        "reviewer": "atlas-worker-ac5d3b45",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Research Group of Professor Kevin Chen') the full-name verifier cannot match; official source https://www.rle.mit.edu/people/yufeng-chen/ binds it to the registered person ('Soft and Micro Robotics Laboratory'). Soft and Micro Robotics Laboratory, \"Research Group of Professor Kevin Chen\"; nickname Kevin, so the full registered name is not printed. The RLE profile (people/yufeng-chen) links the lab; http://www.rle.mit.edu/smrl/ answers 301 to https://smrl.mit.edu/. Anchor \"Soft and Micro Robotics Laboratory\" on the official page has href http://www.rle.mit.edu/smrl/.",
+        "selected_url": "https://smrl.mit.edu/",
+        "selected_sha256": "eb46724d5bf70b3764a44b4bdeb6e4ce8605e8e07e39bc77eecd5b55d219d0c6",
+        "name_quote": "Research Group of Professor Kevin Chen",
+        "tie_quote": "Skip to content Soft and Micro Robotics Laboratory Research Group of Professor K",
+        "binding_source": {
+          "url": "https://www.rle.mit.edu/people/yufeng-chen/",
+          "sha256": "252fa59f43e4a91dd142f3963277929378cbaab4c364c29be3e59fa6e96705b3",
+          "quote": "Soft and Micro Robotics Laboratory"
+        }
+      }
+    },
+    {
+      "person": "Alexandre Megretski",
+      "retainedReview": {
+        "reviewer": "atlas-worker-ac5d3b45",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Alexandre MEGRETSKI') the full-name verifier cannot match; official source https://idss.mit.edu/staff/alexandre-megretski/ binds it to the registered person ('Website >'). Own page, printed \"Alexandre MEGRETSKI\" (upper-case surname). The IDSS profile links it as \"Website >\". The LIDS card (lids.mit.edu/people/faculty/megretski-alex.html) now redirects to the people index and is not used. Anchor \"Website >\" on the official page has href http://www.mit.edu/~ameg/.",
+        "selected_url": "https://www.mit.edu/~ameg/",
+        "selected_sha256": "41ab0e13fa7369aa10dfa502b9b7702eb5480ada613d7bf20051419d40b1a8f1",
+        "name_quote": "Alexandre MEGRETSKI",
+        "tie_quote": "Information Email: ameg@mit.edu Office: Massachusetts Institute of Technology 7",
+        "binding_source": {
+          "url": "https://idss.mit.edu/staff/alexandre-megretski/",
+          "sha256": "5ae78f2fee423f1001117f708a923acb838c4bca560b3668af6e563c70b9c951",
+          "quote": "Website >"
+        }
+      }
+    },
+    {
+      "person": "Konstantin Turitsyn",
+      "retainedReview": {
+        "reviewer": "atlas-worker-ac5d3b45",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Konstantin \"Kostya\" Turitsyn I work in industry since late 2') the full-name verifier cannot match; official source https://www.mit.edu/~turitsyn/ binds it to the registered person ('MIT web space (www.mit.edu/~turitsyn); the page lists his MIT students with \"MIT e-mail\" links'). Own MIT-space page, \"Konstantin \"Kostya\" Turitsyn\", states he works in industry since late 2018 (left MIT); this is the site from his MIT years (kit fetch 200). Retained: the page prints \"Konstantin \\\"Kostya\\\" Turitsyn\", so the quoted nickname breaks the contiguous full name; the page is in MIT's own personal web space and lists his MIT students.",
+        "selected_url": "https://www.mit.edu/~turitsyn/",
+        "selected_sha256": "8ef889104b723ff521ba4a6a1057ae3cd3ffa6284187b066f937302cbd9c823c",
+        "name_quote": "Konstantin \"Kostya\" Turitsyn I work in industry since late 2",
+        "tie_quote": "Cavanagh MS, 2018, MIT e-mail Hung Dinh Nguyen PhD, 2017, MIT e-mail homepage A",
+        "binding_source": {
+          "url": "https://www.mit.edu/~turitsyn/",
+          "sha256": "8ef889104b723ff521ba4a6a1057ae3cd3ffa6284187b066f937302cbd9c823c",
+          "quote": "MIT web space (www.mit.edu/~turitsyn); the page lists his MIT students with \"MIT e-mail\" links"
+        }
+      }
+    },
+    {
+      "person": "Alexander Rakhlin",
+      "retainedReview": {
+        "reviewer": "atlas-worker-ac5d3b45",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Sasha Rakhlin Professor @ MIT') the full-name verifier cannot match; official source https://stat.mit.edu/people/alexander-sasha-rakhlin/ binds it to the registered person ('Website'). Own page, title \"Alexander (Sasha) Rakhlin\"; nickname Sasha breaks the contiguous name. Two official MIT pages link it: the SDSC profile stat.mit.edu/people/alexander-sasha-rakhlin/ (\"Website\" -> http://www.mit.edu/~rakhlin/) and the BCS directory page bcs.mit.edu/directory/alexander-rakhlin (\"Lab website\" -> same). The first is the binding source; the BCS anchor \"Lab website\" is also on its stored page. Anchor \"Website\" on the official page has href http://www.mit.edu/~rakhlin/.",
+        "selected_url": "https://www.mit.edu/~rakhlin/",
+        "selected_sha256": "a41d593bf53c0f92c6ae3f077cb2bd684de9f8b04e6a02e4d62c3d27b822a296",
+        "name_quote": "Sasha Rakhlin Professor @ MIT",
+        "tie_quote": "Rakhlin Professor @ MIT Director of the Statistics and Data Science Center, IDSS",
+        "binding_source": {
+          "url": "https://stat.mit.edu/people/alexander-sasha-rakhlin/",
+          "sha256": "b9507044b19df1015581d9be03897035c838a32961d349fe091af52b7911927c",
+          "quote": "Website"
+        }
+      }
+    },
+    {
+      "person": "Edward Gibson",
+      "retainedReview": {
+        "reviewer": "atlas-worker-ac5d3b45",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('The Language Lab at') the full-name verifier cannot match; official source https://bcs.mit.edu/directory/edward-gibson binds it to the registered person ('Lab website'). TedLab (Language Lab) home page; prints \"Ted\" not the registered \"Edward\"; the BCS directory page links it as \"Lab website\" (http://tedlab.mit.edu/, redirected to https). Anchor \"Lab website\" on the official page has href http://tedlab.mit.edu/.",
+        "selected_url": "https://tedlab.mit.edu/",
+        "selected_sha256": "e0cbea21d86bd79deb3f3f40d008787e285561b4670a1061fcce0b51345a2d84",
+        "name_quote": "The Language Lab at",
+        "tie_quote": "dia Hiking @LanguageMIT HSP2026 The Language Lab at MIT Views from Tedlab (photo",
+        "binding_source": {
+          "url": "https://bcs.mit.edu/directory/edward-gibson",
+          "sha256": "57f28f2385de945bab5852b3ea7f34cf98701c66cbd92c1454042b6fe42de7d3",
+          "quote": "Lab website"
+        }
+      }
+    },
+    {
+      "person": "Jaime Peraire",
+      "retainedReview": {
+        "reviewer": "claude-mit-sweep-1218",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Seminars Jaume Peraire Professor and Head, Department of Aeronautics & Astronautics P') the full-name verifier cannot match; official source https://aeroastro.mit.edu/people/jaime-peraire/ binds it to the registered person ('Aerospace Computational Science & Engineering Laboratory'). His bio page on the Aerospace Computational Design Lab site, spelled \"Jaume Peraire\". The AeroAstro profile links the lab as \"Aerospace Computational Science & Engineering Laboratory\" (acdl-web.mit.edu); the bio page is on the lab's older host acdl.mit.edu. Weak binding: owner may prefer reason. Binding link href: https://acdl-web.mit.edu/.",
+        "selected_url": "http://acdl.mit.edu/PERAIRE.bio.html",
+        "selected_sha256": "28a8d3cab5740c259aa470dbaef505daa90479e4678a58748e1b94bb478da4ce",
+        "name_quote": "Seminars Jaume Peraire Professor and Head, Department of Aeronautics & Astronautics P",
+        "tie_quote": "ineering, Singapore MIT Alliance Department of Aeronautics & Astronautics Massac",
+        "binding_source": {
+          "url": "https://aeroastro.mit.edu/people/jaime-peraire/",
+          "sha256": "f6ccb4148d8d84c166ff31040bff70e711e9a37be2c4a2082ff9603b393d83ae",
+          "quote": "Aerospace Computational Science & Engineering Laboratory"
+        }
+      }
+    },
+    {
+      "person": "Charles G. Sodini",
+      "retainedReview": {
+        "reviewer": "atlas-worker-ac5d3b45",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Medical Electronic Device Realization Center (MEDRC)') the full-name verifier cannot match; official source https://www.eecs.mit.edu/people/charles-sodini/ binds it to the registered person ('Website'). FLAGGED: the official EECS profile links \"Website\" to this address, but the stored page (labpage-audit capture) is the home page of the Medical Electronic Device Realization Center (MEDRC), a center Sodini co-directs, not a page that prints his name; his own medrc.mit.edu people page prints \"Charlie Sodini\" (nickname) with Principal Investigators. The live host www-mtl.mit.edu answers 301 on robots.txt (unreadable) so it was not re-fetched; medrc.mit.edu/people/charlie-sodoni/ links http://www-mtl.mit.edu/wpmu/sodini/ as \"Read More\". Owner decision whether a center site counts as his lab site. Anchor \"Website\" on the official page has href http://www-mtl.mit.edu/researchgroups/sodini/.",
+        "selected_url": "http://www-mtl.mit.edu/researchgroups/sodini/",
+        "selected_sha256": "74608a698113348ba7519afee693be947f003019cb0d6b0a01297af313f04040",
+        "name_quote": "Medical Electronic Device Realization Center (MEDRC)",
+        "tie_quote": "professionals, and MIT. Working together, we innovate and improve the cost and",
+        "binding_source": {
+          "url": "https://www.eecs.mit.edu/people/charles-sodini/",
+          "sha256": "c0a010b51afc046e06694f5aa054e5767d0927166b3a6e06dca6a877360823e1",
+          "quote": "Website"
+        }
+      }
+    },
+    {
+      "person": "Nicholas C. Makris",
+      "retainedReview": {
+        "reviewer": "atlas-worker-a4eea7bd",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Professor Nicholas Makris Massachusetts Institute of Technology') the full-name verifier cannot match; official source https://acoustics.mit.edu/ binds it to the registered person ('Prof. Nicholas C. Makris'). Own page (also his lab page Laboratory_for_Undersea_Remote_Sensing.html in the same folder, \"Director: Prof. Nicholas Makris\"). Page says \"Nicholas Makris\" without the middle initial; the MIT acoustics group page lists \"Prof. Nicholas C. Makris\" and hosts this folder.",
+        "selected_url": "https://acoustics.mit.edu/faculty/makris/makris.html",
+        "selected_sha256": "252679cd165d098896d509133c45a46a0310873767bcba2f41ad3f3db9882df3",
+        "name_quote": "Professor Nicholas Makris Massachusetts Institute of Technology",
+        "tie_quote": "Director of the Laboratory for Acoustics, Sensing, and Undersea Remote Sensing",
+        "binding_source": {
+          "url": "https://acoustics.mit.edu/",
+          "sha256": "7a3c8e531e7509796d192d82c1ed51e34ddd791228e550ade9bb0fdd5f9e3a97",
+          "quote": "Prof. Nicholas C. Makris"
+        }
+      }
+    },
+    {
+      "person": "Yanchong Zheng",
+      "retainedReview": {
+        "reviewer": "atlas-worker-a4eea7bd",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Yanchong (Karen) Zheng') the full-name verifier cannot match; official source https://mitsloan.mit.edu/faculty/directory/y-karen-zheng binds it to the registered person ('yanchong@mit.edu (617) 253-4512 (617) 258-7579 http://mitmgmtfaculty.mit.edu/yanchong/'). Own page on the MIT Sloan faculty-site host; the page uses \"Yanchong (Karen) Zheng\". The Sloan profile (slug y-karen-zheng) lists the address http://mitmgmtfaculty.mit.edu/yanchong/ and the same email yanchong@mit.edu.",
+        "selected_url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+        "selected_sha256": "ff62e06eaf78da3f245e51f27d66de0ff70b69a0d985a3745051f6a9b072a762",
+        "name_quote": "Yanchong (Karen) Zheng",
+        "tie_quote": "Email yanchong@mit.edu",
+        "binding_source": {
+          "url": "https://mitsloan.mit.edu/faculty/directory/y-karen-zheng",
+          "sha256": "bb1f080fe7a5f85c195677997906053b2500b2f82c14109b36cf97598734f523",
+          "quote": "yanchong@mit.edu (617) 253-4512 (617) 258-7579 http://mitmgmtfaculty.mit.edu/yanchong/"
+        }
+      }
+    },
+    {
+      "person": "Ethan Zuckerman",
+      "retainedReview": {
+        "reviewer": "atlas-worker-a4eea7bd",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('Ethan Zuckerman Hi. I’m Ethan Zuckerman.') the full-name verifier cannot match; official source https://www.media.mit.edu/people/ethanz/overview/ binds it to the registered person ('Zuckerman blogs at ethanzuckerman.com/blog'). His personal domain, now at UMass Amherst. The MIT Media Lab profile of his MIT years ties the same domain to him (\"Zuckerman blogs at ethanzuckerman.com/blog\", link anchor ethanzuckerman.com/blog).",
+        "selected_url": "https://ethanzuckerman.com/",
+        "selected_sha256": "48d3d204d2a3bd10ca1c354b46f0668f3a6e0b603cf7ecb4033bae1b7c972429",
+        "name_quote": "Ethan Zuckerman Hi. I’m Ethan Zuckerman.",
+        "tie_quote": "I’m a professor at the University of Massachusetts at Amherst",
+        "binding_source": {
+          "url": "https://www.media.mit.edu/people/ethanz/overview/",
+          "sha256": "e8ea12fbb0d1f8be6378cecc6de6fe5d0dcb7f0698e58e92d7782bda92616186",
+          "quote": "Zuckerman blogs at ethanzuckerman.com/blog"
+        }
+      }
+    },
+    {
+      "person": "Rafael Gomez-Bombarelli",
+      "retainedReview": {
+        "reviewer": "atlas-worker-a4eea7bd",
+        "reviewed_on": "2026-12-14",
+        "why": "Owned page names the PI by a short form ('should contact Rafa') the full-name verifier cannot match; official source https://dmse.mit.edu/people/faculty/rafael-gomez-bombarelli/ binds it to the registered person ('Website/Lab: Learning Matter Lab'). Learning Matter Lab site. robots.txt (status 200) has only a generic rule for /wp-admin/ and Crawl-delay 30; no rule names ClaudeBot or anthropic, so it is readable (the earlier robots_disallowed record is stale). The register profile link http://gomezbombarelli.mit.edu/ (anchor \"Learning Matter Lab\") redirects 301 to https. Page text says \"Rafa\", not the full name.",
+        "selected_url": "https://gomezbombarelli.mit.edu/",
+        "selected_sha256": "aa62f2dbdccd50e7ca48d0b4eddce39d22c7bffe1bd149cad49409344720822b",
+        "name_quote": "should contact Rafa",
+        "tie_quote": "We are a computational research group",
+        "binding_source": {
+          "url": "https://dmse.mit.edu/people/faculty/rafael-gomez-bombarelli/",
+          "sha256": "0d0c3b651914434757c1be5ace6a65b3ace2c847c82b34e594556e7d199c26bb",
+          "quote": "Website/Lab: Learning Matter Lab"
+        }
+      }
+    }
+  ],
+  "fullNativeCandidatePassed": true,
+  "canonicalRegisterUnchanged": true,
+  "canonicalReviewLayerUnchanged": true
+}

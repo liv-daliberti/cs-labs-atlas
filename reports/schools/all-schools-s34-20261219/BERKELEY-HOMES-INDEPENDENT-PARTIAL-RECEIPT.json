@@ -1,0 +1,80 @@
+{
+  "written_at": "2026-12-20T16:37:45.577333+00:00",
+  "school": "berkeley",
+  "class_name": "homes",
+  "task": "BERKELEY-S3-HOMES-FRESH-INDEPENDENT-1220",
+  "reviewer": "codex-berkeley-independent-1220",
+  "worker": "codex-all-schools-s34-1219",
+  "seed": "e2d11e2d2d73",
+  "sample_hash": "b41f35b6653f13c3",
+  "sample_size": 50,
+  "population_size": 213,
+  "population_unchanged": true,
+  "verdicts_recorded": 34,
+  "passes": 34,
+  "failures": 0,
+  "pending_count": 16,
+  "pending_names": [
+    "Alexei (Alyosha) Efros",
+    "Alistair Sinclair",
+    "Avishay Tal",
+    "Christopher Fletcher",
+    "Emma Pierson",
+    "Joseph M. Hellerstein",
+    "Kannan Ramchandran",
+    "Koushik Sen",
+    "Moritz Hardt",
+    "Natacha Crooks",
+    "Prabal Dutta",
+    "Prasad Raghavendra",
+    "Ren Ng",
+    "Serina Chang",
+    "Stuart J. Russell",
+    "Yun S. Song"
+  ],
+  "native_store": "/n/fs/resemble/homogenizing-science/schools/berkeley/store/evidence.sqlite",
+  "native_audit_run_id": 6,
+  "native_stored_doc_sha256": "0fd9c34792d2bb9b77b4a2271f6460ad0026595c4ebe1c79bf66563b6372b4dd",
+  "history": [
+    {
+      "audit_run_id": 4,
+      "written_at": "2026-12-20T05:37:17Z",
+      "sample_hash": "5d59498605c5354b",
+      "verdicts": 50,
+      "failures": 1,
+      "stored_doc_sha256": "b1a6c7621ac3ec721d9e7845cd7b278d76b405902cd34838baf67e948ba71a43"
+    },
+    {
+      "audit_run_id": 5,
+      "written_at": "2026-12-20T11:57:59Z",
+      "sample_hash": "b41f35b6653f13c3",
+      "verdicts": 0,
+      "failures": 0,
+      "stored_doc_sha256": "6d8e7ee99dc8e19287b7f781743bba3574f7ddeaefa9f2a1aac21324066c56bd"
+    },
+    {
+      "audit_run_id": 6,
+      "written_at": "2026-12-20T16:37:45Z",
+      "sample_hash": "b41f35b6653f13c3",
+      "verdicts": 34,
+      "failures": 0,
+      "stored_doc_sha256": "0fd9c34792d2bb9b77b4a2271f6460ad0026595c4ebe1c79bf66563b6372b4dd"
+    }
+  ],
+  "findings": [
+    "homes audit: verdicts do not cover exactly the drawn sample"
+  ],
+  "counts": {
+    "audit_homes_rows": 213,
+    "audit_homes_sample": 50,
+    "audit_homes_failed": 0,
+    "audit_homes_seed": "e2d11e2d2d73"
+  },
+  "status": "partial_incomplete",
+  "approval_review_resolution": "Only34 exact frozen-carrier cases recorded. Sixteen missing frozen-carrier cases remain pending; alternative originals are observations only. No source decision or population repair performed.",
+  "coordinatorReceiptSource": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/berkeley-independent-1220/partial-native-audit-receipt.json",
+    "sha256": "b94b997f0e0be2f4048e39e7564fdf4f42dbfd67585bf0c5f42d3455e558c96b"
+  },
+  "qualification": "Independent34pass0fail16pending; incomplete. Alternative captured observations remain source-repair discovery only, no pass labels. Automatic review rejected all-pass alternative carrier compilation; safe partial record preserves prior failures."
+}
