@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T15:05:12.450816+00:00",
+  "writtenAt": "2026-12-20T15:15:29.699530+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 270,
-  "readRowsWithSourceFollowups": 22,
+  "privateProposals": 282,
+  "readRowsWithSourceFollowups": 10,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -14,9 +14,9 @@
   "rows": [
     {
       "name": "Adam Belay",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Actual EECS profile source read but opening is mostly navigation; need its person-specific appointment/link block and actual recorded access responses. CSAIL410/removed path is not an employment/departure date, and TLS/reset is not proof of robots disallow. Do not certify the existing host_access_blocked/departure speculation as appointment proof.",
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
+      "notes": "Actual ACE Illinois partner-center profile names Adam Belay, MIT associate professorship and the exact Website http://www.abelay.me/. Native standard HTTPS robots probe for that exact host is technically unreachable (-1), so no page request was authorized. Select host_access_blocked as a qualified unknown-access outcome, not explicit robots Disallow, no website, departure or global absence. The older people.csail page is an empty directory and old CSAIL profile resolves to a removed/login resource; neither proves employment departure and neither is accepted as an own homepage. No alternate host or tool bypass.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "a95a5190095cf101",
       "sourceSha256": "070347cdf9583bc7f14c325b6ec63fc22d4c3058ac63daee397e1de1b7530e14",
@@ -25,6 +25,44 @@
         "sha256": "8f2869bcc68e117ba61f9afc547fba03217f61d9b3d4613224c20563cc37d89d",
         "url": "https://people.csail.mit.edu/abelay/",
         "notes": "Actual stored /abelay original is an empty Apache directory index, not an owner-named academic homepage. No professor/departure/robots inference from index or removed CSAIL redirect."
+      },
+      "initialSourceFollowupNotes": "Actual EECS profile source read but opening is mostly navigation; need its person-specific appointment/link block and actual recorded access responses. CSAIL410/removed path is not an employment/departure date, and TLS/reset is not proof of robots disallow. Do not certify the existing host_access_blocked/departure speculation as appointment proof.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual ACE Illinois partner-center profile names Adam Belay, MIT associate professorship and the exact Website http://www.abelay.me/. Native standard HTTPS robots probe for that exact host is technically unreachable (-1), so no page request was authorized. Select host_access_blocked as a qualified unknown-access outcome, not explicit robots Disallow, no website, departure or global absence. The older people.csail page is an empty directory and old CSAIL profile resolves to a removed/login resource; neither proves employment departure and neither is accepted as an own homepage. No alternate host or tool bypass.",
+        "sources": [
+          {
+            "url": "https://acecenter.grainger.illinois.edu/people/belay",
+            "sha256": "cfd44006ffd5c5b1b79208077ce657884a9453e63e886a5e48be4eb18c41107e",
+            "quote": "Website: http://www.abelay.me/"
+          }
+        ],
+        "accessReceipt": {
+          "person": "Adam Belay",
+          "url": "http://www.abelay.me/",
+          "basis": "Literal Website address printed in first-party ACE Illinois Belay profile",
+          "discoverySource": null,
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": false,
+          "standardPolicyObservation": {
+            "host": "www.abelay.me",
+            "fetched_at": "2026-12-20T10:04:31",
+            "status": -1,
+            "policyTextSha256": "0389b0fe1218bf6e4811a6dedf720601724054e719591640d8261467f911f2a6"
+          },
+          "guardHold": "standard_native_policy_gives_no_permission",
+          "result": "native_policy_or_host_refusal",
+          "sha256": null,
+          "newRequestAttempted": true
+        },
+        "accessIsTechnicalUnknown": true,
+        "explicitRobotsDisallow": false,
+        "MITDepartureDateInferred": false,
+        "globalSiteAbsenceClaim": false
       }
     },
     {
@@ -1160,14 +1198,51 @@
     },
     {
       "name": "Cynthia Barnhart",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Barnhart was Chancellor of MIT from 2014 until 2021.",
-      "notes": "Actual Sloan biography calls her a Professor of Management, Engineering and Operations Research and explicitly makes Chancellor historical. Earlier reason that she is Chancellor does not establish absence of a lab. Need source-specific outbound site and access evidence before a truthful fallback decision; no emeritus inference.",
+      "notes": "Actual current-read Sloan biography describes professor roles and explicitly past Chancellor2014–2021; the old admin-no-lab rationale was false. The separately read ORC profile website anchor literally points back to her Sloan institution profile. Neither inspected profile has a separate owned homepage/lab link; recorded DBLP/ORCID have no homepage/researcher URL. Current targeted search found institution profiles/news, not a separate custom owned site. Record bounded profile_only_no_homepage for this source ladder, not emeritus/admin-no-lab, no-advising or universal absence. Academic titles and prior admin history retained without changes to homes, eligibility or periods.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "bec79f4747d2ca2c",
       "sourceSha256": "ac5f2a6effa21e3210525ce4ebe267def23323ed60818795ddc38a869920e13e",
-      "sourceUrl": "https://mitsloan.mit.edu/faculty/directory/cynthia-barnhart"
+      "sourceUrl": "https://mitsloan.mit.edu/faculty/directory/cynthia-barnhart",
+      "actualOrcWebsiteAnchorRead": {
+        "url": "https://orc.mit.edu/faculty_person/cynthia-barnhart/",
+        "sha256": "c807124bb3bfbec22587c505476e6391e7b1ec9fb677866816fc8d594e3aa9ba",
+        "anchor": "website",
+        "actualHref": "https://mitsloan.mit.edu/faculty/directory/cynthia-barnhart",
+        "destinationIsInstitutionProfile": true
+      },
+      "initialSourceFollowupNotes": "Actual Sloan biography calls her a Professor of Management, Engineering and Operations Research and explicitly makes Chancellor historical. Earlier reason that she is Chancellor does not establish absence of a lab. Need source-specific outbound site and access evidence before a truthful fallback decision; no emeritus inference.",
+      "proposedReasonCode": "profile_only_no_homepage",
+      "proposedAbsenceReview": {
+        "reason_code": "profile_only_no_homepage",
+        "reason": "Actual current-read Sloan biography describes professor roles and explicitly past Chancellor2014–2021; the old admin-no-lab rationale was false. The separately read ORC profile website anchor literally points back to her Sloan institution profile. Neither inspected profile has a separate owned homepage/lab link; recorded DBLP/ORCID have no homepage/researcher URL. Current targeted search found institution profiles/news, not a separate custom owned site. Record bounded profile_only_no_homepage for this source ladder, not emeritus/admin-no-lab, no-advising or universal absence. Academic titles and prior admin history retained without changes to homes, eligibility or periods.",
+        "sources": [
+          {
+            "url": "https://orc.mit.edu/faculty_person/cynthia-barnhart/",
+            "sha256": "c807124bb3bfbec22587c505476e6391e7b1ec9fb677866816fc8d594e3aa9ba",
+            "quote": "Cynthia Barnhart Abraham J. Siegel Professor of Management"
+          }
+        ],
+        "globalSiteNonexistenceClaim": false,
+        "newAppointmentOrEligibilityDecision": false,
+        "recordedBibliographicDiscoveryChecks": [
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/03/1302",
+            "at": "2026-10-31T04:20:35+00:00",
+            "result": "no_homepage_url"
+          },
+          {
+            "source": "orcid_researcher_urls",
+            "url": "https://orcid.org/0000-0003-2725-2227/person.json",
+            "at": "2026-10-31T04:20:35+00:00",
+            "result": "no_urls",
+            "sha256": "1cb5a279913a11321bfc62be5045600f0c7e29134b6cb575edb3dea814e78085"
+          }
+        ]
+      }
     },
     {
       "name": "Cynthia Breazeal",
@@ -1495,10 +1570,10 @@
     },
     {
       "name": "Dara Entekhabi",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Dara Entekhabi, PhD Bacardi and Stockholm Water Foundation Professor",
-      "notes": "Actually read person-specific entry in the official CEE catalog; it also names EAPS professorship. Catalog alone does not prove no homepage: need actual department/profile outbound-site ladder and access receipts before accepting profile_only_no_homepage. No changes to joint units/periods.",
+      "notes": "Actual named CEE/EAPS profiles read, including explicit CEE primary appointment and distinct EAPS role. The discovered PAOC research-group page could not be requested because its native robots302 gives no permission. Record qualified host_access_blocked as unknown technical access to this known research-group candidate, not explicit AI robots prohibition, no group, dead website or universal homepage absence. Named institutional sources remain readable and academic-role distinctions are unchanged.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "049d1c2f5fe18e2e",
       "sourceSha256": "88215223f121f8b88c51835662d095b13af20e738658612a5870fb08a9fff9fe",
@@ -1508,7 +1583,45 @@
         "url": "https://eaps.mit.edu/people/faculty/dara-entekhabi/",
         "notes": "Actual EAPS profile names Entekhabi and explicitly states Primary Appointment Civil and Environmental Engineering. This is a school profile, not an owned homepage or absence proof; actual website/source ladder still required, with primary-vs-EAPS unit distinction retained."
       },
-      "remainingSourceFollowup": "Exact discovered PAOC research-group resource not requested because native HTTPS robots302 provides no permission; this is an unknown technical policy hold, not explicit AI disallow or global no-homepage finding. Existing CEE/EAPS named sources remain available."
+      "remainingSourceFollowup": "Exact discovered PAOC research-group resource not requested because native HTTPS robots302 provides no permission; this is an unknown technical policy hold, not explicit AI disallow or global no-homepage finding. Existing CEE/EAPS named sources remain available.",
+      "initialSourceFollowupNotes": "Actually read person-specific entry in the official CEE catalog; it also names EAPS professorship. Catalog alone does not prove no homepage: need actual department/profile outbound-site ladder and access receipts before accepting profile_only_no_homepage. No changes to joint units/periods.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual named CEE/EAPS profiles read, including explicit CEE primary appointment and distinct EAPS role. The discovered PAOC research-group page could not be requested because its native robots302 gives no permission. Record qualified host_access_blocked as unknown technical access to this known research-group candidate, not explicit AI robots prohibition, no group, dead website or universal homepage absence. Named institutional sources remain readable and academic-role distinctions are unchanged.",
+        "sources": [
+          {
+            "url": "https://cee.mit.edu/people_individual/dara-entekhabi/",
+            "sha256": "77f0fb5cfe8253cfa4ec7bfcac4a0f4ddc79dc6efc6e84e51483a5ed8c509091",
+            "quote": "Dara Entekhabi"
+          }
+        ],
+        "accessReceipt": {
+          "person": "Dara Entekhabi",
+          "url": "https://paocweb.mit.edu/research-group/dara-entekhabis-group",
+          "basis": "Exact first-party institutional research-group discovery, not a per-person card",
+          "discoverySource": null,
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": false,
+          "standardPolicyObservation": {
+            "host": "paocweb.mit.edu",
+            "fetched_at": "2026-12-20T09:38:21",
+            "status": 302,
+            "policyTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "guardHold": "standard_native_policy_gives_no_permission",
+          "result": "native_policy_or_host_refusal",
+          "sha256": null,
+          "newRequestAttempted": true
+        },
+        "accessIsTechnicalUnknown": true,
+        "explicitRobotsDisallow": false,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
+      }
     },
     {
       "name": "David Clark",
@@ -1869,14 +1982,47 @@
     },
     {
       "name": "Drew Fudenberg",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Drew Fudenberg Paul A. Samuelson Professor of Economics",
-      "notes": "Actually read person-specific section in the official Economics faculty profile. It contains Students/Teaching/Working Papers sections; still need original outbound links and existing native policy/access/source ladder before asserting profile_only_no_homepage. No missing-lab inference from title or administrative hosting.",
+      "notes": "Actual MIT Economics profile has biography, Students/Teaching/Working Papers and no separate own-site link among inspected original anchors. Actual original PDF CV explicitly designates that institution profile as Homepage and prints Last Update December5,2024; retain that document date versus fetch2026. Recorded DBLP points to RePEc aggregator, ORCID records no researcher URLs, and current targeted search found profile/CV rather than a separate own group/custom homepage. Qualified no eligible separate website found in this inspected ladder, not a global nonexistence claim. Public CV was processed privately for name/Homepage/date only; home address, family data and full document are excluded from committed evidence.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "1149d4dd3d4facda",
       "sourceSha256": "5eca64c9432b291c6d48f880d234d75c59b05deb44e590fe2ac18e77072861f9",
-      "sourceUrl": "https://economics.mit.edu/people/faculty/drew-fudenberg"
+      "sourceUrl": "https://economics.mit.edu/people/faculty/drew-fudenberg",
+      "initialSourceFollowupNotes": "Actually read person-specific section in the official Economics faculty profile. It contains Students/Teaching/Working Papers sections; still need original outbound links and existing native policy/access/source ladder before asserting profile_only_no_homepage. No missing-lab inference from title or administrative hosting.",
+      "proposedReasonCode": "profile_only_no_homepage",
+      "proposedAbsenceReview": {
+        "reason_code": "profile_only_no_homepage",
+        "reason": "Actual MIT Economics profile has biography, Students/Teaching/Working Papers and no separate own-site link among inspected original anchors. Actual original PDF CV explicitly designates that institution profile as Homepage and prints Last Update December5,2024; retain that document date versus fetch2026. Recorded DBLP points to RePEc aggregator, ORCID records no researcher URLs, and current targeted search found profile/CV rather than a separate own group/custom homepage. Qualified no eligible separate website found in this inspected ladder, not a global nonexistence claim. Public CV was processed privately for name/Homepage/date only; home address, family data and full document are excluded from committed evidence.",
+        "sources": [
+          {
+            "url": "https://economics.mit.edu/sites/default/files/2024-12/cv-fudenberg-12.5.24.pdf",
+            "sha256": "d75d9324a74777a3842908f1d9c88b1be7a73ae8d4b0315a3602042e8a8b3530",
+            "quote": "Homepage: https://economics.mit.edu/people/faculty/drew-fudenberg"
+          }
+        ],
+        "globalSiteNonexistenceClaim": false,
+        "newAppointmentOrEligibilityDecision": false,
+        "recordedBibliographicDiscoveryChecks": [
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/63/1841",
+            "at": "2026-10-31T04:20:49+00:00",
+            "result": "listed",
+            "urls": [
+              "https://authors.repec.org/pro/pfu49/"
+            ]
+          },
+          {
+            "source": "orcid_researcher_urls",
+            "url": "https://orcid.org/0000-0002-6747-0125/person.json",
+            "at": "2026-10-31T04:20:49+00:00",
+            "result": "no_urls",
+            "sha256": "894a8854958ca24aa580ad9f707b59aafc537e87671307cf63431867a2f074c0"
+          }
+        ]
+      }
     },
     {
       "name": "Duane S. Boning",
@@ -2114,10 +2260,10 @@
     },
     {
       "name": "Eric Klopfer",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Eric Klopfer is Professor and Director of the Scheller Teacher Education Program and The Education Arcade at MIT",
-      "notes": "Actual education.mit.edu/person/eric_klopfer profile identifies lab/program leadership on a group-hosted site. Existing profile_only reason needs the actual Home/STEP team/group-site source checked, rather than concluding no lab from person-profile hosting. No solely owned PI lab or new student admission inferred from director title alone.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Eric Klopfer Professor and Director of STEP/TEA",
+      "notes": "Actual whole STEP/TEA Team directory names Eric Klopfer as professor/director beside multiple typed programme staff/researchers and a separately named TEA Director. This is a qualified shared programme team website, not a sole PI lab or individual person profile; no students/adviser relationships inferred. Native person-directory-root classification defect is fixed on separate branch8eeb1de58 with full website87tests passed; required full integration is still in progress, final source/native validation still required. No rank, eligibility or periods changed.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "1b4e79c6b96028d6",
       "sourceSha256": "c93d55c0ed16aad5842a9a0ce9c7ada0c6126270c777b568a429f7e7984ad389",
@@ -2128,7 +2274,35 @@
         "quote": "Eric Klopfer Professor and Director of STEP/TEA",
         "note": "Actual entire shared program Team directory, not an individual page; native /person/ directory-root personal-path defect under correction on fix/website-person-directory-1220. Do not freeze wrong homepage kind or infer solely owned PI lab."
       },
-      "remainingSourceFollowup": "Actual team source owner/director proof read; final native directory-root classification fix and source authoring required."
+      "remainingSourceFollowup": "Actual team source owner/director proof read; final native directory-root classification fix and source authoring required.",
+      "initialSourceFollowupNotes": "Actual education.mit.edu/person/eric_klopfer profile identifies lab/program leadership on a group-hosted site. Existing profile_only reason needs the actual Home/STEP team/group-site source checked, rather than concluding no lab from person-profile hosting. No solely owned PI lab or new student admission inferred from director title alone.",
+      "proposedWebsite": {
+        "url": "https://education.mit.edu/person/",
+        "sha256": "9c08dfc99a4ebd9632009e7b20eedef90755b7f0836a79d566d33ea7a9e1b8e6",
+        "kind": "lab_site",
+        "quote": "Eric Klopfer Professor and Director of STEP/TEA",
+        "originalCacheSources": [
+          {
+            "person": "Eric Klopfer",
+            "target": "https://education.mit.edu/person/",
+            "sha256": "9c08dfc99a4ebd9632009e7b20eedef90755b7f0836a79d566d33ea7a9e1b8e6",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/tail-links/sources/9c08dfc99a4ebd9632009e7b20eedef90755b7f0836a79d566d33ea7a9e1b8e6.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://education.mit.edu/person/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T09:59:07",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Literal Team anchor"
+          }
+        ],
+        "requiresNativeDirectoryRootFix": "ce610943b",
+        "groupHeading": "Our Team",
+        "listsMembers": true
+      }
     },
     {
       "name": "Erik Demaine",
@@ -2378,14 +2552,53 @@
     },
     {
       "name": "Graham M. Jones",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Graham M. Jones Professor of Anthropology",
-      "notes": "Actual MIT Anthropology faculty profile names Jones and unit, with Biography/Research/Publications/Links sections. Need actual person-specific outbound links/source ladder before concluding no own homepage. No scope/eligibility decision from research description; institutional profile is not recast as custom personal site.",
+      "notes": "Actual Anthropology original profile names Jones and his role; its full outbound anchor context points to books, papers, courses, HASTS programme and a collaborator profile, not a personal homepage or own group site. Recorded DBLP has no homepage and ORCID no researcher URLs. New exact primary-domain personal-website search returned no results, while existing dated search record found only institution profiles/news/CV. Qualified no eligible separate site found among these inspected sources; no global nonexistence, scope/eligibility exclusion or appointment inference.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ad17e094a8521867",
       "sourceSha256": "3f47afd9a0abdf396801bc42b73470ef315c7bfdef5cda3bd8bd2e7803338e67",
-      "sourceUrl": "https://anthropology.mit.edu/people/faculty/graham-jones"
+      "sourceUrl": "https://anthropology.mit.edu/people/faculty/graham-jones",
+      "initialSourceFollowupNotes": "Actual MIT Anthropology faculty profile names Jones and unit, with Biography/Research/Publications/Links sections. Need actual person-specific outbound links/source ladder before concluding no own homepage. No scope/eligibility decision from research description; institutional profile is not recast as custom personal site.",
+      "proposedReasonCode": "profile_only_no_homepage",
+      "proposedAbsenceReview": {
+        "reason_code": "profile_only_no_homepage",
+        "reason": "Actual Anthropology original profile names Jones and his role; its full outbound anchor context points to books, papers, courses, HASTS programme and a collaborator profile, not a personal homepage or own group site. Recorded DBLP has no homepage and ORCID no researcher URLs. New exact primary-domain personal-website search returned no results, while existing dated search record found only institution profiles/news/CV. Qualified no eligible separate site found among these inspected sources; no global nonexistence, scope/eligibility exclusion or appointment inference.",
+        "sources": [
+          {
+            "url": "https://anthropology.mit.edu/people/faculty/graham-jones",
+            "sha256": "3f47afd9a0abdf396801bc42b73470ef315c7bfdef5cda3bd8bd2e7803338e67",
+            "quote": "Graham M. Jones Professor of Anthropology"
+          }
+        ],
+        "globalSiteNonexistenceClaim": false,
+        "newAppointmentOrEligibilityDecision": false,
+        "recordedBibliographicDiscoveryChecks": [
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/42/8833",
+            "at": "2026-10-31T04:21:32+00:00",
+            "result": "no_homepage_url"
+          },
+          {
+            "source": "orcid_researcher_urls",
+            "url": "https://orcid.org/0000-0001-6435-7066/person.json",
+            "at": "2026-10-31T04:21:32+00:00",
+            "result": "no_urls",
+            "sha256": "6cff7c8cc679b66022e08df9e1754c8738d62314ed643182adb95c1bba89edd7"
+          }
+        ],
+        "newSearch": {
+          "query": "\"Graham M. Jones\" \"personal website\" MIT anthropology",
+          "domains": [
+            "mit.edu"
+          ],
+          "date": "2026-12-20",
+          "result": "Empty search results",
+          "source": "web search discovery only, not a webpage absence proof"
+        }
+      }
     },
     {
       "name": "Gregory Wornell",
@@ -2837,10 +3050,10 @@
     },
     {
       "name": "Jae Lim",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Jae S. Lim Professor of Electrical Engineering",
-      "notes": "Actual RLE institutional biography names Jae S. Lim/MIT and director of Advanced Telecommunications Research Program. Need exact own-site/program anchor and original named source before selecting a replacement; directory hosting and personal biography do not automatically make a custom homepage.",
+      "notes": "Actual named RLE biography links the Advanced Telecommunications and Signal Processing Group at the exact atsp URL. Its native page collection returned transport failure(-1), not a readable owner-named group body. Record qualified host_access_blocked as a source-specific unknown transport outcome; not no group, explicit robots Disallow, global no-homepage or exhausted archive proof. Existing RLE professor identity and programme wording are preserved; no rank/period change.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "c243aa2aca33ffde",
       "sourceSha256": "dc1d799df7d5d37fa9a2d6a86c3ce2afb3860008afea51c6e5785580e1bf045c",
@@ -2870,7 +3083,48 @@
           "fetched_at": "2026-12-20T10:00:11",
           "verifiedStoredResponseBytes": true
         }
-      ]
+      ],
+      "initialSourceFollowupNotes": "Actual RLE institutional biography names Jae S. Lim/MIT and director of Advanced Telecommunications Research Program. Need exact own-site/program anchor and original named source before selecting a replacement; directory hosting and personal biography do not automatically make a custom homepage.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual named RLE biography links the Advanced Telecommunications and Signal Processing Group at the exact atsp URL. Its native page collection returned transport failure(-1), not a readable owner-named group body. Record qualified host_access_blocked as a source-specific unknown transport outcome; not no group, explicit robots Disallow, global no-homepage or exhausted archive proof. Existing RLE professor identity and programme wording are preserved; no rank/period change.",
+        "sources": [
+          {
+            "url": "http://www.rle.mit.edu/lim",
+            "sha256": "dc1d799df7d5d37fa9a2d6a86c3ce2afb3860008afea51c6e5785580e1bf045c",
+            "quote": "Jae S. Lim"
+          }
+        ],
+        "accessReceipt": {
+          "person": "Jae Lim",
+          "url": "http://www.rle.mit.edu/atsp",
+          "basis": "Literal Advanced Telecommunications and Signal Processing Group anchor",
+          "discoverySource": {
+            "source": "dc1d799df7d5"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": true,
+          "standardPolicyObservation": {
+            "host": "www.rle.mit.edu",
+            "fetched_at": "2026-11-10T10:46:27",
+            "status": 200,
+            "policyTextSha256": "8ab1ac56b3e814a86a7d2c992a53f562bd298cc07ff74494d771c27243fffb60"
+          },
+          "result": -1,
+          "sha256": "ccaed0486753337473fc22677fb47eae4a24b4eabaf7de335fdb14c1fb5b0550",
+          "newRequestAttempted": true,
+          "fetched_at": "2026-12-20T10:00:11",
+          "verifiedStoredResponseBytes": true
+        },
+        "accessIsTechnicalUnknown": true,
+        "explicitRobotsDisallow": false,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
+      }
     },
     {
       "name": "Jaime Peraire",
@@ -3214,14 +3468,35 @@
     },
     {
       "name": "Juan Pablo Vielma",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Juan Pablo Vielma, Associate Professor of Operations Research and Statistics at MIT Sloan School of Management",
-      "notes": "Actual2017 Sloan news item says an August9–26 Chile visit, not permanent MIT departure. Need actual current/historical owned website, school-profile chain and access evidence before accepting pi_left_school_site_moved. Preserve2017 MIT appointment as a dated point, not an interval or departure inferred from travel.",
+      "notes": "Actual own personal website names Juan Pablo Vielma and states research scientist in the Operations Research team at Google. Record bounded site_at_other_institution for the observed current employer website, preserving industry research role rather than inventing an academic professorship. The earlier2017 Chile visit is travel, not a departure. A primary own CV lead separately reports overlapping low-effort MIT research affiliation after regular professorship; original CV capture/period review remains a separate followup, so no exact MIT end, end of all MIT association or all-historical-MIT-site absence is inferred.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "1a98a395327063e6",
       "sourceSha256": "a0fc525b57d0ea1667a406ca475f2c9294e9d26b672f4eb8b16b7a46976d9e5f",
-      "sourceUrl": "https://mitsloan.mit.edu/press/mit-sloan-associate-professor-to-visit-chile-to-encourage-entrepreneurship-new-optimization-language-jump"
+      "sourceUrl": "https://mitsloan.mit.edu/press/mit-sloan-associate-professor-to-visit-chile-to-encourage-entrepreneurship-new-optimization-language-jump",
+      "initialSourceFollowupNotes": "Actual2017 Sloan news item says an August9–26 Chile visit, not permanent MIT departure. Need actual current/historical owned website, school-profile chain and access evidence before accepting pi_left_school_site_moved. Preserve2017 MIT appointment as a dated point, not an interval or departure inferred from travel.",
+      "proposedReasonCode": "site_at_other_institution",
+      "proposedAbsenceReview": {
+        "reason_code": "site_at_other_institution",
+        "reason": "Actual own personal website names Juan Pablo Vielma and states research scientist in the Operations Research team at Google. Record bounded site_at_other_institution for the observed current employer website, preserving industry research role rather than inventing an academic professorship. The earlier2017 Chile visit is travel, not a departure. A primary own CV lead separately reports overlapping low-effort MIT research affiliation after regular professorship; original CV capture/period review remains a separate followup, so no exact MIT end, end of all MIT association or all-historical-MIT-site absence is inferred.",
+        "sources": [
+          {
+            "url": "https://juan-pablo-vielma.github.io/",
+            "sha256": "e6a88ca2e9f16377292c6b64916d91bff96cf7544f894ebb703e8e680f67306a",
+            "quote": "I am a research scientist in the Operations Research team at Google in Cambridge, MA."
+          }
+        ],
+        "MITDepartureDateInferred": false,
+        "globalHistoricalSiteAbsenceClaim": false,
+        "observedOtherInstitutionType": "Google industrial research team"
+      },
+      "separatePeriodSourceLead": {
+        "url": "https://juan-pablo-vielma.github.io/jpv_cv.pdf",
+        "nativeOriginalStillNeeded": true,
+        "qualification": "Primary search discovery reports Google research scientist July2020–present and overlapping MIT Research Scientist(3% effort) July2020–December2023, regular faculty endingJune2020. Not applied as accepted periods without original capture and role review."
+      }
     },
     {
       "name": "Juanjuan Zhang",
@@ -4381,14 +4656,43 @@
     },
     {
       "name": "Neville Hogan",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "User not found.",
-      "notes": "Actual named MechE institutional profile request returns a page containing User not found, rather than a person-specific biography. This is not proof that the PI own website is blocked. Need actual catalog/profile/owned-site leads and native source-specific responses; do not infer departure, death, no lab or robots disallow from soft404.",
+      "notes": "Actual MIT Robotics group directory names Newman Lab for Biomechanics and Human Rehabilitation with Neville Hogan and literally links http://web.mit.edu/hogan/www/. That host has a byte-verified original403 and persisted refusal sinceDec18, so no alternate request was made. Record host_access_blocked for the known linked MIT lab host, not a lack of lab/homepage. The BCS directory redirects to a login and that login was not followed around; the MechE soft404 is not a faculty departure or identity finding. No appointment, rank, adviser/student or historical-site absence inferred.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "20c1035e56ccd540",
       "sourceSha256": "28cbfa91a7df4f3453e4941f291403c32d3aafc5d6284df5b256dd010a24dd3e",
-      "sourceUrl": "https://meche.mit.edu/people/faculty/neville-hogan"
+      "sourceUrl": "https://meche.mit.edu/people/faculty/neville-hogan",
+      "initialSourceFollowupNotes": "Actual named MechE institutional profile request returns a page containing User not found, rather than a person-specific biography. This is not proof that the PI own website is blocked. Need actual catalog/profile/owned-site leads and native source-specific responses; do not infer departure, death, no lab or robots disallow from soft404.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual MIT Robotics group directory names Newman Lab for Biomechanics and Human Rehabilitation with Neville Hogan and literally links http://web.mit.edu/hogan/www/. That host has a byte-verified original403 and persisted refusal sinceDec18, so no alternate request was made. Record host_access_blocked for the known linked MIT lab host, not a lack of lab/homepage. The BCS directory redirects to a login and that login was not followed around; the MechE soft404 is not a faculty departure or identity finding. No appointment, rank, adviser/student or historical-site absence inferred.",
+        "sources": [
+          {
+            "url": "https://robotics.mit.edu/",
+            "sha256": "0493f3ac9e8ed94790633b6082e677234ef86258f6c835834b5750be9a17d541",
+            "quote": "Newman Lab for Biomechanics and Human Rehabilitation Neville Hogan"
+          }
+        ],
+        "knownLinkedLab": "http://web.mit.edu/hogan/www/",
+        "accessReceipt": {
+          "url": "https://web.mit.edu/~pcharris/www/",
+          "status": 403,
+          "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+          "fetched_at": "2026-12-18T19:12:55",
+          "nativePersistedHostRefusal": {
+            "host": "web.mit.edu",
+            "at": "2026-12-18T19:12:55",
+            "why": "HTTP 403 access refusal at https://web.mit.edu/~pcharris/www/"
+          },
+          "scope": "web.mit.edu host refusal; not a separate request to nitric/www and not a claim that all other PI sites are unavailable"
+        },
+        "noNewRequests": true,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
+      }
     },
     {
       "name": "Nicholas C. Makris",
@@ -6061,10 +6365,10 @@
     },
     {
       "name": "Seth Lloyd",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Professor Seth Lloyd Professor of Mechanical Engineering",
-      "notes": "Actually read person-specific MechE profile beyond navigation. More About Seth/link and owned website sources still need actual href/cache validation before profile_only_no_homepage; institution card is not absence proof. Review limited to identity/appointment metadata, no quantum algorithms or security research.",
+      "notes": "Actual MechE named professor profile and precise RLE Quantum Information Group discovery remain distinct from an owned readable homepage. The exact primary group URL returned native transport failure(-1), so record host_access_blocked as a specific unknown access outcome, not profile-only/no site, an explicit Disallow or exhausted archive assertion. Only professional identity, page heading/link/access metadata reviewed; no quantum or cryptographic methods, proofs, algorithms or papers investigated.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f0b933480e5829e2",
       "sourceSha256": "744d1ddf4b6c7f4e657e5589c4cc2d76951a8b37dca25fbf09af6b8afd8aec39",
@@ -6094,7 +6398,48 @@
           "fetched_at": "2026-12-20T10:01:15",
           "verifiedStoredResponseBytes": true
         }
-      ]
+      ],
+      "initialSourceFollowupNotes": "Actually read person-specific MechE profile beyond navigation. More About Seth/link and owned website sources still need actual href/cache validation before profile_only_no_homepage; institution card is not absence proof. Review limited to identity/appointment metadata, no quantum algorithms or security research.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual MechE named professor profile and precise RLE Quantum Information Group discovery remain distinct from an owned readable homepage. The exact primary group URL returned native transport failure(-1), so record host_access_blocked as a specific unknown access outcome, not profile-only/no site, an explicit Disallow or exhausted archive assertion. Only professional identity, page heading/link/access metadata reviewed; no quantum or cryptographic methods, proofs, algorithms or papers investigated.",
+        "sources": [
+          {
+            "url": "https://meche.mit.edu/people/faculty/slloyd@mit.edu",
+            "sha256": "744d1ddf4b6c7f4e657e5589c4cc2d76951a8b37dca25fbf09af6b8afd8aec39",
+            "quote": "Seth Lloyd"
+          }
+        ],
+        "accessReceipt": {
+          "person": "Seth Lloyd",
+          "url": "https://www.rle.mit.edu/quantum-information-group/",
+          "basis": "Exact primary RLE group overview search discovery; owner/heading metadata only",
+          "discoverySource": {
+            "source": "primary_search_2026-12-20"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": true,
+          "standardPolicyObservation": {
+            "host": "www.rle.mit.edu",
+            "fetched_at": "2026-11-10T10:46:27",
+            "status": 200,
+            "policyTextSha256": "8ab1ac56b3e814a86a7d2c992a53f562bd298cc07ff74494d771c27243fffb60"
+          },
+          "result": -1,
+          "sha256": "70ea2e07aef29dd9d0a6ce61d518ffb835cc013b1dbbe2735c14b9d029a90765",
+          "newRequestAttempted": true,
+          "fetched_at": "2026-12-20T10:01:15",
+          "verifiedStoredResponseBytes": true
+        },
+        "accessIsTechnicalUnknown": true,
+        "explicitRobotsDisallow": false,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
+      }
     },
     {
       "name": "Shafrira Goldwasser",
@@ -6615,14 +6960,51 @@
     },
     {
       "name": "Thomas Magnanti",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "PI Core/Dual Thomas Magnanti Institute Professor",
-      "notes": "Actually read named CSAIL institution card as well as EECS profile lead. Neither faculty card proves absence of an own homepage; need actual outbound href/cached eligible site/source ladder. Institute Professor title preserved without inventing an active ordinary department or new primary appointment.",
+      "notes": "Actual separate ORC profile Website anchor points to the named Sloan institution profile, whose person-specific biography was read alongside prior EECS/CSAIL institution cards. These sources name Institute Professor/OperationsResearch/Sloan roles but supply no separate custom homepage or lab link. Prior CSAIL Website card path is a recorded login and was not followed around its restriction. Current targeted search likewise found institution profiles and historical biographies. Record bounded no eligible separate owned website found in this documented ladder, not absence of all web presence, no lab/advising, new primary home, emeritus status or appointment interval.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "6b89643d4d2f296c",
       "sourceSha256": "99df3388e7d3b7740b04224b7a3fceea9ef59fa66c1a7f62fc0d5def922695c1",
-      "sourceUrl": "https://www.csail.mit.edu/person/thomas-magnanti"
+      "sourceUrl": "https://www.csail.mit.edu/person/thomas-magnanti",
+      "actualOrcWebsiteAnchorRead": {
+        "url": "https://orc.mit.edu/faculty_person/thomas-magnanti/",
+        "sha256": "cae63afa2cf01606781296880162207fff27b73359b34d4a9dd4905f110f799b",
+        "anchor": "website",
+        "actualHref": "http://mitsloan.mit.edu/faculty/directory/thomas-magnanti",
+        "destinationIsInstitutionProfile": true
+      },
+      "initialSourceFollowupNotes": "Actually read named CSAIL institution card as well as EECS profile lead. Neither faculty card proves absence of an own homepage; need actual outbound href/cached eligible site/source ladder. Institute Professor title preserved without inventing an active ordinary department or new primary appointment.",
+      "proposedReasonCode": "profile_only_no_homepage",
+      "proposedAbsenceReview": {
+        "reason_code": "profile_only_no_homepage",
+        "reason": "Actual separate ORC profile Website anchor points to the named Sloan institution profile, whose person-specific biography was read alongside prior EECS/CSAIL institution cards. These sources name Institute Professor/OperationsResearch/Sloan roles but supply no separate custom homepage or lab link. Prior CSAIL Website card path is a recorded login and was not followed around its restriction. Current targeted search likewise found institution profiles and historical biographies. Record bounded no eligible separate owned website found in this documented ladder, not absence of all web presence, no lab/advising, new primary home, emeritus status or appointment interval.",
+        "sources": [
+          {
+            "url": "https://orc.mit.edu/faculty_person/thomas-magnanti/",
+            "sha256": "cae63afa2cf01606781296880162207fff27b73359b34d4a9dd4905f110f799b",
+            "quote": "Thomas Magnanti Institute Professor Sloan School of Management"
+          }
+        ],
+        "globalSiteNonexistenceClaim": false,
+        "newAppointmentOrEligibilityDecision": false,
+        "recordedBibliographicDiscoveryChecks": [
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/25/991",
+            "at": "2026-10-31T04:18:42+00:00",
+            "result": "no_homepage_url"
+          },
+          {
+            "source": "orcid_researcher_urls",
+            "url": "https://orcid.org/0000-0002-0771-3850/person.json",
+            "at": "2026-10-31T04:18:42+00:00",
+            "result": "no_urls",
+            "sha256": "fa5fa8c08b1c6af4dd55ca337e5bc302fcefa52304b4a028310c1bfa87e840e3"
+          }
+        ]
+      }
     },
     {
       "name": "Thomas W. Malone",
@@ -6981,14 +7363,40 @@
     },
     {
       "name": "Yael Kalai",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "PI Core/Dual Yael Kalai Professor",
-      "notes": "Actual CSAIL/person/yael-kalai is an institution professor card, not custom homepage despite generic /person/ syntax. Need exact own Website/group source from actual profile anchors/caches. Review limited to name, MIT appointment/header and hosting; no cryptography, mathematical security, algorithms, proofs or papers investigated.",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Yael Kalai",
+      "notes": "Actual own kal.ai/yael homepage names Yael Kalai and expressly states professor at MIT EECS and member of CSAIL. Its personal Home/Teaching/Group header and MIT contact/affiliation bind the existing canonical PI identity. This replaces an ineligible institutional CSAIL person card with an actual custom homepage. Review is limited to name, professional affiliation, page hosting and URL binding; no cryptographic methods, security proofs, algorithms, hardness, papers or mathematical results investigated. No rank/period/identity changes.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "05ae581ecd903d4e",
       "sourceSha256": "492beeadd3a5fef957c277b21451f2a694daf4c5d0014c6939f4a8cdcaca6092",
-      "sourceUrl": "https://www.csail.mit.edu/person/yael-kalai"
+      "sourceUrl": "https://www.csail.mit.edu/person/yael-kalai",
+      "initialSourceFollowupNotes": "Actual CSAIL/person/yael-kalai is an institution professor card, not custom homepage despite generic /person/ syntax. Need exact own Website/group source from actual profile anchors/caches. Review limited to name, MIT appointment/header and hosting; no cryptography, mathematical security, algorithms, proofs or papers investigated.",
+      "proposedWebsite": {
+        "url": "https://kal.ai/yael/",
+        "sha256": "069ac2c6266026927695de446f1e9822533985f48d9ead7b74c6fb11c1cd0098",
+        "kind": "pi_homepage",
+        "quote": "Yael Kalai",
+        "tieQuote": "I am a professor at MIT EECS and a member of CSAIL",
+        "originalCacheSources": [
+          {
+            "person": "Yael Kalai",
+            "target": "https://kal.ai/yael/",
+            "sha256": "069ac2c6266026927695de446f1e9822533985f48d9ead7b74c6fb11c1cd0098",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/primary-tail/sources/069ac2c6266026927695de446f1e9822533985f48d9ead7b74c6fb11c1cd0098.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://kal.ai/yael/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T10:04:35",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Exact current owned-homepage search discovery; name/MIT affiliation/link metadata only, no cryptographic methods or papers inspected"
+          }
+        ]
+      }
     },
     {
       "name": "Yanchong Zheng",
@@ -7125,7 +7533,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 22,
+  "sourceFollowupRows": 10,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
