@@ -1,0 +1,24 @@
+{
+  "school": "epfl",
+  "job": 33028047,
+  "producer_commit": "770e3469d24cdf3b45e278d9e84a87a6aa5b3473",
+  "scheduler_state": "FAILED",
+  "scheduler_exit_code": "1:0",
+  "elapsed": "00:00:33",
+  "peak_RSS": "4374640K",
+  "proposal": {
+    "file": "proposed-r8-consolidated-scientific-repairs.json",
+    "sha256": "97abb661da6da2e0e09360559477cb04b762bd1bdb64d9ad7971939116c4fe33"
+  },
+  "stdout": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/full-gather-v1-33028047.out",
+    "sha256": "001f5a28436586e1994bf2f2f0e48de88dfef3d09809485a47985b2ed54d98f7"
+  },
+  "result": "rejected_by_existing_whole_member_guard",
+  "error": "student correction source preimage changed; review required: ('epfl', 'Emmanuel Abbé', 'epfl_person_88d8640e1358d1718230')",
+  "interpretation": "Actual gather automatic name merge of the proposed AryoLotfi duplicate changes an existing corrected member. This independently demonstrates the earlier limited-order replay was insufficient. Frozen scientific proposal and all scientific/native inputs remain unchanged. Preserve the failed job; revise the exact batch and use full-gather validation.",
+  "all_frozen_input_bindings_unchanged": true,
+  "scientific_inputs_changed": false,
+  "native_written": false,
+  "independent_approval": false
+}

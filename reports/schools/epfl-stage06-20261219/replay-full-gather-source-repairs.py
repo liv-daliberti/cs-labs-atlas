@@ -84,6 +84,26 @@ def main():
                 result['issues'].append(dict(case_id=case['case_id'], issue='actual_full_gather_preimage_differs', actual_member=row))
         if result['issues']:
             raise Captured
+        # Retained earlier corrections must also remain valid after new
+        # researched rows and automatic merges. A proposed alternate-name
+        # admission can change a member outside the new correction targets.
+        for decision in combined:
+            if decision.get('school') != 'epfl' or not decision.get('expected_member_sha256'):
+                continue
+            group = groups.get(decision['pi'], {})
+            member = next((r for key, r in group.items() if key == decision['student']
+                           or decision['student'] in r.get('merged', [])), None)
+            if member is not None and digest(member) != decision['expected_member_sha256']:
+                result['issues'].append(dict(pi=decision['pi'], student=decision['student'],
+                                              issue='retained_scientific_correction_guard_changed_after_actual_gather',
+                                              expected=decision['expected_member_sha256'], actual=digest(member),
+                                              actual_member=copy.deepcopy(member)))
+        if result['issues']:
+            result['proposed_new_ids_absent_after_actual_automatic_merges'] = [
+                dict(case_id=c['case_id'], pi=c['pi'], name=c['name'], proposed_id=c['expected_new_student_id'])
+                for c in proposal['new_membership_cases']
+                if c['expected_new_student_id'] not in groups.get(c['pi'], {})]
+            raise Captured
         original_corrections(context, groups)
         for case in proposal['correction_cases']:
             d = case['correction']
