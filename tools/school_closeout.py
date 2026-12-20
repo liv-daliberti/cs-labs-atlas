@@ -649,7 +649,7 @@ def finish_stage06(school, directory, evaluate=None, precision_audit=None):
         existing = student_gate.get('unwaived_items', student_gate.get('items', []))
         items = list(dict.fromkeys(existing + audit_items))
         student_gate.update(gate='fail', items=items, unwaived_items=items,
-                            open=max(student_gate.get('open') or 0, len(existing)) + len(audit_items))
+                            open=max(student_gate.get('open') or 0, len(existing)) + sum(item not in existing for item in audit_items))
     passed = all(g.get('gate') == 'pass' and not g.get('open') and not g.get('waived_items') and not g.get('waiver')
                  for g in state['final_gates'].values())
     state.update(status='ready_for_promotion' if passed else 'review_failed')

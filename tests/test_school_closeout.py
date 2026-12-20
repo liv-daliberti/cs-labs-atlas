@@ -487,6 +487,9 @@ def test_stage06_released_gate_pass_cannot_hide_an_unfixed_precision_failure(cas
     assert result['status'] == 'review_failed'
     assert result['final_gates']['6']['gate'] == 'fail'
     assert result['metrics']['remaining_requirements'] == 1
+    def already_reported(school, stage):
+        return dict(gate='fail', open=1, items=['PI: students audit failed row is not fixed']) if stage == '6' else passing(school, stage)
+    assert C.finish_stage06('u', case.out, already_reported)['metrics']['remaining_requirements'] == 1
     monkeypatch.setattr(A, 'load', lambda *args: dict(draw, seed='different'))
     assert 'does not bind' in C.maintenance_precision_findings('u', case.out, state)[0][0]
 
