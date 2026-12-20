@@ -1,0 +1,22 @@
+{
+  "writtenAt": "2026-12-20T15:48:48.382266+00:00",
+  "problem": "Native website_found replaced selected URL and hash while retaining the former evidence pointer or leaving it missing. The actual MIT cached25 preview first identified this stale-evidence class.",
+  "change": "Set selected evidence URL/SHA from the exact reviewed selection and preserve the former evidence object under review_prior. Original document URL, original-byte hash and full-name verification remain mandatory. Unverified different-document originals remain rejected.",
+  "baselineRegression": {
+    "command": "python -m pytest tests/test_lab_websites.py -k reviewed_discovery_verifies_its_replacement_original -q",
+    "cases": 4,
+    "failed": 4,
+    "scope": "Existing four native replacement cases extended with evidence-pointer/history assertions; genuine and wrong-document originals, prior website and prior reason."
+  },
+  "after": {
+    "command": "python -m pytest tests/test_lab_websites.py -q",
+    "passed": 87,
+    "exitCode": 0,
+    "targetedNativeRuff": "passed",
+    "gitDiffCheck": "passed"
+  },
+  "canonicalScientificInputWrites": 0,
+  "independentScientificVerdicts": 0,
+  "newVerificationBypass": false,
+  "fullIntegrationCompleteAtAuthoring": false
+}

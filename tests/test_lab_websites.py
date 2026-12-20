@@ -812,10 +812,15 @@ def test_reviewed_discovery_verifies_its_replacement_original(tmp_path, monkeypa
     monkeypatch.setattr(W, 'website_review', lambda school, near=None: {('Ada Example', url): review})
     monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
     row = dict(pi='Ada Example', coverage=prior_coverage)
+    old_evidence = dict(url='https://old.example/', sha256='a' * 64, source='old_capture')
     if prior_coverage == 'website':
-        row.update(url='https://old.example/', sha256='a' * 64)
+        row.update(url='https://old.example/', sha256='a' * 64, evidence=old_evidence)
     out = W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]
     assert out['url'] == url and out['sha256'] == digest
+    assert (out['evidence']['url'], out['evidence']['sha256']) == (url, digest)
+    if prior_coverage == 'website':
+        assert out['review_prior']['evidence'] == old_evidence
+        assert old_evidence['url'] == 'https://old.example/'
     assert out['verified'] is matching_document
     if not matching_document:
         assert out['unverified_reason'] == 'stored capture belongs to a different document URL'

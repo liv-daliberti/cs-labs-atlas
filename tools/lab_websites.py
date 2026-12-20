@@ -1190,8 +1190,11 @@ def verify_websites(school, doc, near=None):
                 chk = dict(source='web_search_reviewed', url=rv['url'], at=rv.get('at'), sha256=rv['sha256'], name_quote=rv['name_quote'], tie_quote=rv['tie_quote'],
                            reviewer=rv['reviewer'], result='primary_page_names_pi_and_uw', reviewed_on=rv.get('reviewed_on'), note=rv.get('reason'))
                 prior = {k: r.get(k) for k in ('coverage', 'reason_code', 'url', 'rejected_url')}
+                if r.get('evidence') is not None:
+                    prior['evidence'] = r['evidence']
                 kind_ = reviewed_site_kind(rv, school_domains(school), dept_hosts(school))
                 r.update(coverage='website', url=rv['url'], kind=kind_, reason_code='lab_site' if kind_ == 'lab_site' else 'pi_homepage_only_no_lab_site', sha256=rv['sha256'],
+                         evidence=dict(url=rv['url'], sha256=rv['sha256'], source='web_search_reviewed'),
                          found_via='web_search_reviewed', official_link_status='recorded', official_link_evidence=[chk], verified=True,
                          verified_by='hand_review', verification_reason=rv.get('reason'), reason='Captured lab/group website.' if kind_ == 'lab_site' else 'Captured PI homepage used as the lab-page fallback.',
                          review_prior=prior)
