@@ -24,7 +24,13 @@ with patch('requests.sessions.Session.send', side_effect=RuntimeError('Offline d
         urls = sorted({r['url'] for r in rows})
         held = [n for r in students.get(pi, []) for n in [r['name']] + (r.get('aliases') or [])]
         plan = dict(auto=urls, strict=True, pi_start=L.pi_start_year(p), pi_end=L.pi_left_year(p), pi_names=p.get('names') or [pi])
-        candidates, unreadable = L.pm_candidates(kit, 'cmu', pi, plan, held)
+        try:
+            candidates, unreadable = L.pm_candidates(kit, 'cmu', pi, plan, held)
+        except Exception as exc:
+            # A damaged or missing cached source is an explicit diagnosis blocker,
+            # never evidence that the proposed person was absent from the lab.
+            candidates = []
+            unreadable = [dict(error=type(exc).__name__, detail=str(exc), urls=urls)]
         for row in rows:
             matches = [c for c in candidates if kit.names.fold(c['name']) == kit.names.fold(row['name'])]
             results.append(dict(pi=pi, name=row['name'], before=row,
