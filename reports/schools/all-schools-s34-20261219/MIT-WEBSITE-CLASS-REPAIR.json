@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T14:37:15.088255+00:00",
+  "writtenAt": "2026-12-20T14:49:22.573405+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 256,
-  "readRowsWithSourceFollowups": 36,
+  "privateProposals": 258,
+  "readRowsWithSourceFollowups": 34,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -1425,7 +1425,7 @@
         "url": "https://eaps.mit.edu/people/faculty/dara-entekhabi/",
         "notes": "Actual EAPS profile names Entekhabi and explicitly states Primary Appointment Civil and Environmental Engineering. This is a school profile, not an owned homepage or absence proof; actual website/source ladder still required, with primary-vs-EAPS unit distinction retained."
       },
-      "remainingSourceFollowup": "Actual EAPS profile names Entekhabi and explicitly states Primary Appointment Civil and Environmental Engineering. This is a school profile, not an owned homepage or absence proof; actual website/source ladder still required, with primary-vs-EAPS unit distinction retained."
+      "remainingSourceFollowup": "Exact discovered PAOC research-group resource not requested because native HTTPS robots302 provides no permission; this is an unknown technical policy hold, not explicit AI disallow or global no-homepage finding. Existing CEE/EAPS named sources remain available."
     },
     {
       "name": "David Clark",
@@ -1961,7 +1961,12 @@
         "url": "https://imes.mit.edu/people/brown-emery",
         "notes": "Actual named IMES original identifies MIT HST/ComputationalNeuroscience and other institutional roles, and literally links Neuroscience Statistics Research Lab to http://www.neurostat.mit.edu/. Need named owned lab source before replacing catalog-only absence."
       },
-      "remainingSourceFollowup": "Actual named IMES original identifies MIT HST/ComputationalNeuroscience and other institutional roles, and literally links Neuroscience Statistics Research Lab to http://www.neurostat.mit.edu/. Need named owned lab source before replacing catalog-only absence."
+      "remainingSourceFollowup": "Read entire actual Neuroscience Statistics Research Lab root: lab identity and Lab Members anchor present but no Emery or Brown anywhere. Must read actual Lab Members source for owner binding; root research prose is not an owner-name waiver.",
+      "redirectDestinationSourceRead": {
+        "url": "https://www.neurostat.mit.edu/",
+        "sha256": "e52b84017d9c6a4f65965739739ca225b2cc2f6ebd687a43c5ce6335784d6139",
+        "notes": "Read entire actual Neuroscience Statistics Research Lab root: lab identity and Lab Members anchor present but no Emery or Brown anywhere. Must read actual Lab Members source for owner binding; root research prose is not an owner-name waiver."
+      }
     },
     {
       "name": "Emilio Frazzoli",
@@ -2658,14 +2663,39 @@
     },
     {
       "name": "James B. Orlin",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "James B. Orlin, PhD E. Pennell Brooks (1917) Professor in Management Professor of Operations Research (On leave)",
-      "notes": "Actually read named official Sloan catalog entry and explicit on-leave qualification. Catalog is no evidence that a website host blocks access; need actual profile/homepage leads and native source-specific response before host_access_blocked can be accepted.",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "James B. Orlin is the E. Pennell Brooks (1917) Professor in Management",
+      "notes": "Actual exact observed HTTPS destination is a custom MIT Personal Faculty website with About, Publications, Teaching and personal contact sections; names James B. Orlin and MIT Sloan professor roles. Shared faculty host is not a dedicated lab host; no group/roster invented. The original catalog On leave qualification remains a separate source observation and this website result does not clear leave, alter rank or establish appointment intervals.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "db5702f224c9c81f",
       "sourceSha256": "957a3e6f7f080e7080742b66fcc429a1bc173b04000223b5a0048b7182418998",
-      "sourceUrl": "https://catalog.mit.edu/schools/sloan-management/management/"
+      "sourceUrl": "https://catalog.mit.edu/schools/sloan-management/management/",
+      "initialSourceFollowupNotes": "Actually read named official Sloan catalog entry and explicit on-leave qualification. Catalog is no evidence that a website host blocks access; need actual profile/homepage leads and native source-specific response before host_access_blocked can be accepted.",
+      "proposedWebsite": {
+        "url": "https://mitmgmtfaculty.mit.edu/jorlin/",
+        "sha256": "93a52c275d995d24bf1e6bb84a1a4d51fd0c2887983a6e16886751c0526953e6",
+        "kind": "pi_homepage",
+        "quote": "James B. Orlin is the E. Pennell Brooks (1917) Professor in Management",
+        "originalCacheSources": [
+          {
+            "person": "James B. Orlin",
+            "target": "https://mitmgmtfaculty.mit.edu/jorlin/",
+            "sha256": "93a52c275d995d24bf1e6bb84a1a4d51fd0c2887983a6e16886751c0526953e6",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/observed-redirect-destinations/sources/93a52c275d995d24bf1e6bb84a1a4d51fd0c2887983a6e16886751c0526953e6.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://mitmgmtfaculty.mit.edu/jorlin/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T09:37:59",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Exact observed public Location manually reviewed; new target must independently pass normal native host/robots policy"
+          }
+        ]
+      }
     },
     {
       "name": "James J. DiCarlo",
@@ -5493,7 +5523,12 @@
         "url": "https://cse.mit.edu/people/sanjay-sarma/",
         "notes": "Actual named CCSE profile states affiliated PI/ME professorship and an older VP OpenLearning role, and Website href points to a MechE faculty profile. Follow actual second hop; do not treat it as a custom homepage or upgrade affiliated CCSE/dated administrative role."
       },
-      "remainingSourceFollowup": "Actual named CCSE profile states affiliated PI/ME professorship and an older VP OpenLearning role, and Website href points to a MechE faculty profile. Follow actual second hop; do not treat it as a custom homepage or upgrade affiliated CCSE/dated administrative role."
+      "remainingSourceFollowup": "Read actual MechE faculty biography: explicitly Professor Sanjay Sarma, Mechanical Engineering (On Leave), former Asia School of Business dean and former VP Open Learning. Page has no homepage anchor in scanned site-related labels; new biography wording supersedes stale admin shorthand only as a source note, no period endpoint or website absence yet.",
+      "redirectDestinationSourceRead": {
+        "url": "https://meche.mit.edu/people/faculty/sesarma@mit.edu",
+        "sha256": "4d82e0418e671d93545ff23cb5facfe4df3bcc8eaa63e7db3076055193e0fcfd",
+        "notes": "Read actual MechE faculty biography: explicitly Professor Sanjay Sarma, Mechanical Engineering (On Leave), former Asia School of Business dean and former VP Open Learning. Page has no homepage anchor in scanned site-related labels; new biography wording supersedes stale admin shorthand only as a source note, no period endpoint or website absence yet."
+      }
     },
     {
       "name": "Sara Beery",
@@ -5509,10 +5544,10 @@
     },
     {
       "name": "Saurabh Amin",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Saurabh Amin, PhD Edmund K. Turner Professor",
-      "notes": "Actually read named CEE catalog professor/IDSS entry. Need actual profile/owned group/site anchors and cached originals before accepting profile_only_no_homepage. Catalog listing/center affiliation alone is not absence, formal primary or newly current faculty-role proof.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Saurabh Amin is the Edmund K. Turner Professor in Civil Engineering at the Massachusetts Institute of Technology (MIT).",
+      "notes": "Actual own lab People root is the owner biography, naming Saurabh Amin, MIT CEE and the Resilient Infrastructure Networks Lab. The literal owned-group People link was followed and the original whole named source read. This satisfies owner binding without using unnamed root or unnamed student roster. Current-member and alumni sections remain separate, co-advising/degree dates are preserved, and no students or appointment periods are admitted here.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "e6f8f7875355cb90",
       "sourceSha256": "88215223f121f8b88c51835662d095b13af20e738658612a5870fb08a9fff9fe",
@@ -5522,7 +5557,32 @@
         "url": "https://resil.mit.edu/people/current-lab-members/",
         "notes": "Actual own Current Lab Members page contains named postdocs/graduate students and co-advising qualifications but no Saurabh/Amin anywhere in full extracted body. Need actual owner-named Contact/About source; do not use student surnames, expected graduations or generic people/current-lab-members path as owner proof. This collective directory path also needs correct group-vs-person handling in the classifier."
       },
-      "remainingSourceFollowup": "Actual Resilient Infrastructure Networks Lab root is named as a group/MIT-LIDS but does not print Saurabh Amin full name. CEE RESEARCH WEBSITE literal was read; need actual own People/Current Lab Members source before final owner verification."
+      "remainingSourceFollowup": "Actual Resilient Infrastructure Networks Lab root is named as a group/MIT-LIDS but does not print Saurabh Amin full name. CEE RESEARCH WEBSITE literal was read; need actual own People/Current Lab Members source before final owner verification.",
+      "initialSourceFollowupNotes": "Actually read named CEE catalog professor/IDSS entry. Need actual profile/owned group/site anchors and cached originals before accepting profile_only_no_homepage. Catalog listing/center affiliation alone is not absence, formal primary or newly current faculty-role proof.",
+      "proposedWebsite": {
+        "url": "https://resil.mit.edu/people/",
+        "sha256": "dafd134d2ce3b1929100feef660f4860b7034c4e32fa32cd6a5e34858bab9cde",
+        "kind": "lab_site",
+        "quote": "Saurabh Amin is the Edmund K. Turner Professor in Civil Engineering at the Massachusetts Institute of Technology (MIT).",
+        "originalCacheSources": [
+          {
+            "person": "Saurabh Amin",
+            "target": "https://resil.mit.edu/people/",
+            "sha256": "dafd134d2ce3b1929100feef660f4860b7034c4e32fa32cd6a5e34858bab9cde",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/observed-redirect-destinations/sources/dafd134d2ce3b1929100feef660f4860b7034c4e32fa32cd6a5e34858bab9cde.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://resil.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T09:38:27",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual own-group People or named ProfAmin anchor"
+          }
+        ]
+      }
     },
     {
       "name": "Scott Aaronson",
@@ -6577,7 +6637,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 36,
+  "sourceFollowupRows": 34,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
