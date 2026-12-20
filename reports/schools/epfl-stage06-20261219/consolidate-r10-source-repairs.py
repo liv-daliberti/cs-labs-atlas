@@ -46,6 +46,9 @@ def main():
     assert plan['source_pass_complete'] is True
     assert plan['native_round'] == 'R9' and plan['scientific_mutations_authorized_by_this_plan'] is False
     assert plan['native_bindings'] == R.bindings('epfl')
+    assert not E.check_view('epfl', root=P.CODE)
+    for binding in plan['source_fact_bindings']:
+        assert sha(REPORT / binding['file']) == binding['sha256']
     parts = {}
     for binding in plan['parts']:
         path = REPORT / binding['file']
@@ -123,6 +126,12 @@ def main():
         if len(candidates) > 1:
             overlaps.append(dict(target=list(key), original_case_ids=[c['case_id'] for _, c in candidates], complete_R9_relation_preimage=row['relations'], removed_R9_relations=unique(removed), added_relations=unique(added), resolved_relations=relations, qualification='Union of explicit relation-level source repairs against the exact common R9 baseline, never last-writer replacement. Exact independent review must adjudicate all combined source roles/times.'))
         cases.append(case)
+    for identity in identities:
+        decision = identity['identity_decision']
+        linked = next(c for c in cases if (c['correction']['pi'], c['correction']['student']) == (decision['pi'], decision['a'][0]))
+        identity['original_part_coupled_correction_case_id'] = identity['coupled_correction_case_id']
+        identity['coupled_correction_case_id'] = linked['case_id']
+        linked['coupled_identity_case_id'] = identity['case_id']
     groups = collections.defaultdict(list)
     for case in additions.values():
         groups[case['pi']].extend(m['student'] for m in case['memberships'])

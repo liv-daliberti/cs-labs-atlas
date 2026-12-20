@@ -1,0 +1,85 @@
+{
+  "school": "epfl",
+  "status": "source_capture_and_local_preparation_history_only_not_scientific_approval",
+  "source_capture_bindings": [
+    {
+      "file": "disal-linked-roster-captures.r9.json",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/disal-linked-roster-captures.r9.json",
+      "sha256": "eb555402473cc237027d3ce7d9649d131dbab9fe4ac6829a0054af77083921be"
+    },
+    {
+      "file": "proposed-student-profile-captures.r9.v2.json",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/proposed-student-profile-captures.r9.v2.json",
+      "sha256": "bf508569b44aae7a0ddeb44ce916bf065237cfaf7a91ff0c85b35d65c68c327d"
+    },
+    {
+      "file": "biorob-past-project-capture.r9.json",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/biorob-past-project-capture.r9.json",
+      "sha256": "e2d7eab8c361604dfdf53cc2d2f9651ccabe890b81c2fbcd2810690fca49d9af"
+    },
+    {
+      "file": "biorob-past-project-cached-search.r9.json",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/biorob-past-project-cached-search.r9.json",
+      "sha256": "42dea150c8fc03ce9b4e1052f8a378ba1f5e6b8ae24113457e5b076f6766c64d"
+    }
+  ],
+  "individual_profile_capture_counts": {
+    "exact_URLs": 56,
+    "outcomes": {
+      "200": 54,
+      "unknown": 2
+    },
+    "skipped_noninstitutional_links": 2
+  },
+  "new_job_terminal_receipts": [
+    {
+      "job": 33029771,
+      "producer": "c7dc798c28d5efd48be23b3429230059a48583f2",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:25",
+      "work": "DISALsource-onlyproposal"
+    },
+    {
+      "job": 33029808,
+      "producer": "3fd1dbefe7bb775bf13578c4dcd478818c2d9b4d",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:19",
+      "work": "Plainrostersource-onlyproposal"
+    },
+    {
+      "job": 33030062,
+      "producer": "bde4af85095332164d2bd091bf31d4fce5a6b779",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:25",
+      "work": "ExactBioRoblinked-sourcecapture"
+    }
+  ],
+  "preserved_local_validation_attempts": [
+    {
+      "script": "prepare-r9-disal-memberships.py",
+      "outcome": "Targeted termination of own long local generator PID3741280 before any frozen proposal output; rerun as snapshot-bound33029771 with memoized original text checks."
+    },
+    {
+      "script": "prepare-r9-plain-roster-memberships.py",
+      "outcome": "Initial local assertion rejected an unrecognized SUMMERprogramme unresolved visitor role before proposal output. Revised classifier retains only generic member status without student or doctoral inference."
+    },
+    {
+      "script": "prepare-r9-qualified-student-memberships.py",
+      "outcome": "Initial local attempt raised AttributeError for absent norm_name helper before proposal output. Corrected to established name_tokens equality; no SCI/native write."
+    },
+    {
+      "script": "prepare-r9-mario-thesis-identity.py",
+      "outcome": "Initial local guard assertion correctly stopped when active full-name correction3257 was found; no proposal output. Final source-bound draft explicitly supersedes that record and refreshes merged whole-member guard."
+    }
+  ],
+  "source_qualification": "Unapproved redirects and missing individual pages are access outcomes, never absence or permission to bypass the existing route. Source facts are separately reviewed. Cache inventory and source capture alone supply no roster acceptance, mutation approval or recall/precision signoff.",
+  "preservation_binding": {
+    "file": "r9-research-preservation-and-proposal-bindings.v2.json",
+    "sha256": "95bf0795fb88ac60ca4a4a4f90375180aca55c6cfafd40394f580c5334ca4194"
+  },
+  "scientific_inputs_changed": false,
+  "native_changed": false
+}
