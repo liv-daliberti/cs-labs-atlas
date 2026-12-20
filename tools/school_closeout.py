@@ -103,6 +103,21 @@ def code_commit():
         ['git', '-C', str(CODE), 'rev-parse', 'HEAD'], text=True).strip()
 
 
+def maintenance_home_findings(school):
+    """Released-stage exemptions do not close a requested home source audit."""
+    import stage_audit
+    return stage_audit.findings(school, 'homes')
+
+
+def attach_audit_findings(gate, items, counts, label):
+    gate[label] = counts
+    if items:
+        existing = gate.get('unwaived_items', gate.get('items', []))
+        merged = list(dict.fromkeys(existing + items))
+        gate.update(gate='fail', items=merged, unwaived_items=merged,
+                    open=max(gate.get('open') or 0, len(existing)) + sum(item not in existing for item in items))
+
+
 def stage_board(school, evaluate=None, through=None):
     """All current gates, explicit prerequisites, and one next eligible stage.
 
@@ -118,6 +133,9 @@ def stage_board(school, evaluate=None, through=None):
             results[stage] = evaluate(school, str(stage))
         except (OSError, ValueError, KeyError) as exc:
             results[stage] = dict(gate='unmeasured', items=[str(exc)])
+    if through == 6:
+        items, counts = maintenance_home_findings(school)
+        attach_audit_findings(results[3], items, counts, 'maintenance_home_audit')
     complete, rows = set(), []
     for stage, (label, requires, action) in selected.items():
         result = results[stage]
@@ -651,7 +669,7 @@ def maintenance_precision_findings(school, directory, state):
     return A.findings(school, 'students')
 
 
-def finish_stage06(school, directory, evaluate=None, precision_audit=None):
+def finish_stage06(school, directory, evaluate=None, precision_audit=None, home_audit=None):
     """Check fresh existing audit gates; this never accepts reviews or promotes."""
     import stage_gate
     seal = validate_seal(school, directory)
@@ -665,6 +683,8 @@ def finish_stage06(school, directory, evaluate=None, precision_audit=None):
             state['final_gates'][str(n)] = evaluate(school, str(n))
         except (OSError, ValueError, KeyError) as exc:
             state['final_gates'][str(n)] = dict(gate='fail', open=1, items=['Gate evaluation failed: ' + str(exc)])
+    home_items, home_counts = (home_audit or maintenance_home_findings)(school)
+    attach_audit_findings(state['final_gates']['3'], home_items, home_counts, 'maintenance_home_audit')
     audit_items, audit_counts = (precision_audit(school) if precision_audit
                                  else maintenance_precision_findings(school, directory, state))
     student_gate = state['final_gates']['6']

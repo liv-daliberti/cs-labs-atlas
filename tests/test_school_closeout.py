@@ -19,6 +19,7 @@ def case(tmp_path, monkeypatch):
     monkeypatch.setattr(C.P, 'data', lambda name, *a: data / name)
     monkeypatch.setattr(C.P, 'data_w', lambda name, *a: data / name)
     monkeypatch.setattr(C, 'code_commit', lambda: 'a' * 40)
+    monkeypatch.setattr(C, 'maintenance_home_findings', lambda school: ([], {}))
     monkeypatch.setenv('SLURM_JOB_ID', '123')
     seal = dict(school='u', code_commit='a' * 40, data_root=str(data), hierarchy=str(data / 'hierarchy'),
                 school_configs=str(data / 'schools'), charter=None,
@@ -41,6 +42,29 @@ def case(tmp_path, monkeypatch):
 
 def passing(_school, stage):
     return dict(stage=int(stage), gate='pass', items=[])
+
+
+def test_stage06_diagnosis_surfaces_home_failures_hidden_by_legacy_gates(monkeypatch):
+    monkeypatch.setattr(C, 'maintenance_home_findings', lambda school: (
+        ['PI: homes audit failed row is not fixed yet'], {'audit_homes_failed': 1}))
+    board = C.stage_board('u', passing, through=6)
+    home = next(row for row in board['stages'] if row['stage'] == 3)
+    assert home['gate'] == 'fail' and not board['requested_ready']
+    assert home['findings'] == ['PI: homes audit failed row is not fixed yet']
+
+
+def test_stage06_finish_requires_home_audit_even_when_native_gates_pass(case, monkeypatch):
+    monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
+    case.seal['through'] = 6
+    C.write(case.out / 'inputs.json', case.seal)
+    C.worker('u', case.out, run=case.run, evaluate=passing)
+    C.certify('u', case.out, run=terminal())
+    result = C.finish_stage06('u', case.out, passing,
+                             precision_audit=lambda school: ([], {}),
+                             home_audit=lambda school: (['homes audit stale'], {'audit_homes_sample': 50}))
+    assert result['status'] == 'review_failed'
+    assert result['final_gates']['3']['open'] == 1
+    assert result['final_gates']['3']['maintenance_home_audit']['audit_homes_sample'] == 50
 
 
 def terminal(job='123', state='COMPLETED', exit_code='0:0'):
