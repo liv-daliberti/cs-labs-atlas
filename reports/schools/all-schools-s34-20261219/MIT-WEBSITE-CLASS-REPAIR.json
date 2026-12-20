@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T13:40:33.085995+00:00",
+  "writtenAt": "2026-12-20T14:03:04.692539+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 244,
-  "readRowsWithSourceFollowups": 48,
+  "privateProposals": 248,
+  "readRowsWithSourceFollowups": 44,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -861,16 +861,48 @@
     },
     {
       "name": "Connor Wilson Coley",
-      "outcome": "followup_pending",
+      "outcome": "private_proposal",
       "selectedKind": "lab_site",
       "quote": "Welcome to the Coley Group Website!",
-      "notes": "The actual Coley Research Group root supports group identity/MIT ChemE/EECS context but contains no Connor given name anywhere in its extracted body. Readiness33028236 correctly refused a full-name ownership verdict after old unbound retained review was removed privately. Actual People href is https://coley.mit.edu/people. Need original named group-owned people source or equivalent source-backed ownership binding before final acceptance; do not use surname-only root or old retained marker as a name waiver.",
+      "notes": "Actual original group-owned People page, visibly October2026, names Connor W. Coley as Principal Investigator and explicitly states MIT ChemE/EECS/Schwarzman roles. This resolves the un-named Coley group root using its actual People anchor and a verified cached original, without new requests or old retained-review skip. Select named group roster source, preserve actual multiunit roles and source version, and infer no member admission or interval.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "626bdfb757377906",
       "sourceSha256": "b27058fc586052a355bdfb2331a15b6243501d746254aabd3be8ee4df9275eeb",
       "sourceUrl": "https://coley.mit.edu/",
       "earlierPrivateProposalNotes": "Actual Coley Research Group heading and MIT ChemE/EECS/Schwarzman institutional context support lab-site classification. This does not independently certify roster/paper completeness or change the already source-reviewed home department.",
-      "remainingSourceFollowup": "The actual Coley Research Group root supports group identity/MIT ChemE/EECS context but contains no Connor given name anywhere in its extracted body. Readiness33028236 correctly refused a full-name ownership verdict after old unbound retained review was removed privately. Actual People href is https://coley.mit.edu/people. Need original named group-owned people source or equivalent source-backed ownership binding before final acceptance; do not use surname-only root or old retained marker as a name waiver."
+      "remainingSourceFollowup": "The actual Coley Research Group root supports group identity/MIT ChemE/EECS context but contains no Connor given name anywhere in its extracted body. Readiness33028236 correctly refused a full-name ownership verdict after old unbound retained review was removed privately. Actual People href is https://coley.mit.edu/people. Need original named group-owned people source or equivalent source-backed ownership binding before final acceptance; do not use surname-only root or old retained marker as a name waiver.",
+      "initialSourceFollowupNotes": "The actual Coley Research Group root supports group identity/MIT ChemE/EECS context but contains no Connor given name anywhere in its extracted body. Readiness33028236 correctly refused a full-name ownership verdict after old unbound retained review was removed privately. Actual People href is https://coley.mit.edu/people. Need original named group-owned people source or equivalent source-backed ownership binding before final acceptance; do not use surname-only root or old retained marker as a name waiver.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://coley.mit.edu/people",
+        "sha256": "7d6b458fc9a5f23fbc4a894256df6732ab0482ec8130ee884fd7a9883583c86f",
+        "kind": "lab_site",
+        "quote": "Principal Investigator Connor W. Coley",
+        "originalCacheSources": [
+          {
+            "person": "Connor Wilson Coley",
+            "target": "https://coley.mit.edu/people",
+            "sha256": "7d6b458fc9a5f23fbc4a894256df6732ab0482ec8130ee884fd7a9883583c86f",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-round2/sources/7d6b458fc9a5f23fbc4a894256df6732ab0482ec8130ee884fd7a9883583c86f.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://coley.mit.edu/people",
+              "final_url": "https://coley.mit.edu/people"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T20:18:21+00:00",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual original HTML next-hop People"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named group-owned original read, exact SHA/URL/date retained. Private source author proposal only; full native validation/freeze and different-reviewer audit remain required.",
+      "proposedNameFormReview": {
+        "form": "Connor W. Coley",
+        "why": "Actual own People page prints Connor W. Coley, a name already listed in the current PI registry for Connor Wilson Coley, with explicit MIT ChemE/EECS roles; no canonical rename or missing-name waiver."
+      }
     },
     {
       "name": "Constantinos Daskalakis",
@@ -2404,10 +2436,10 @@
     },
     {
       "name": "Jacob White",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Professor Jacob K. White is a principal investigator of the Research Laboratory of Electronics",
-      "notes": "Actual RLE institutional biography names Jacob K. White/MIT, with standard laboratory-wide navigation. Need exact own-group/homepage anchor and original cached source before retaining a custom pi_homepage; institution card is not itself eligible owned site.",
+      "notes": "Actual cached CPG Faculty page names Jacob K. White as principal investigator, and separately names Professor Luca Daniel. Source is group-owned under /cpg/people_faculty.htm, not a generic RLE institutional PI card. Actual root Faculty anchor resolves against observed final /cpg/ base; cached original recovered without retrying the earlier wrong root-path refusal. Retain shared faculty context and exact capture date, with no solo ownership, department change or continuous interval inference.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "e966e09928276c40",
       "sourceSha256": "ab388fca279d60fd1117673bab79bbbcb23a22860af409b4d11ec0dfb3f17dca",
@@ -2417,7 +2449,39 @@
         "url": "http://www.rle.mit.edu/cpg",
         "notes": "Actual CPG root is group-owned with Faculty/Staff/Students/Alumni links but no Jacob full name. Need actual Faculty target and named owner; no shared-page name waiver."
       },
-      "remainingSourceFollowup": "Actual CPG root is group-owned with Faculty/Staff/Students/Alumni links but no Jacob full name. Need actual Faculty target and named owner; no shared-page name waiver."
+      "remainingSourceFollowup": "Actual CPG root is group-owned with Faculty/Staff/Students/Alumni links but no Jacob full name. Need actual Faculty target and named owner; no shared-page name waiver.",
+      "initialSourceFollowupNotes": "Actual RLE institutional biography names Jacob K. White/MIT, with standard laboratory-wide navigation. Need exact own-group/homepage anchor and original cached source before retaining a custom pi_homepage; institution card is not itself eligible owned site.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://www.rle.mit.edu/cpg/people_faculty.htm",
+        "sha256": "5c579417d1e9e19e02611263262bb2254fc1c079d5c685b00e6eb0e04f15a11f",
+        "kind": "lab_site",
+        "quote": "Professor Jacob K. White is the principal investigator of the RLE Computational Prototyping Group.",
+        "originalCacheSources": [
+          {
+            "person": "Jacob White and Luca Daniel",
+            "target": "https://www.rle.mit.edu/cpg/people_faculty.htm",
+            "sha256": "5c579417d1e9e19e02611263262bb2254fc1c079d5c685b00e6eb0e04f15a11f",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-round2/sources/5c579417d1e9e19e02611263262bb2254fc1c079d5c685b00e6eb0e04f15a11f.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://www.rle.mit.edu/cpg/people_faculty.htm",
+              "final_url": "https://www.rle.mit.edu/cpg/people_faculty.htm"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:56:27+00:00",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual Faculty anchor resolved against observed final /cpg/ base; cached only after prior wrong-target refusal"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named group-owned original read, exact SHA/URL/date retained. Private source author proposal only; full native validation/freeze and different-reviewer audit remain required.",
+      "proposedNameFormReview": {
+        "form": "Jacob K. White",
+        "why": "Literal group-owned faculty source prints canonical given name and surname with middle initial K. and explicit CPG PI/MIT role; no identity rename or missing-name waiver."
+      }
     },
     {
       "name": "Jae Lim",
@@ -3063,10 +3127,10 @@
     },
     {
       "name": "Luca Daniel",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Personal Website Luca Daniel is a professor of electrical engineering and computer science",
-      "notes": "Actual RLE institutional biography explicitly links Personal Website and names MIT/RLE/MTL roles. Need exact outbound href and actual cached eligible named original before replacing the institutional card. No homepage-absence or primary-unit inference.",
+      "notes": "Actual cached group-owned CPG Faculty page names Luca Daniel and MIT EECS professorship alongside Jacob White, with a separate personal Web Page anchor. Select qualified shared group faculty source, not the RLE individual profile and not a sole Daniel lab. Correct literal root Faculty link base is preserved, previous erroneous root-target refusal retained, and no new fetch or appointment/home inference.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f31bbafadbdc29e7",
       "sourceSha256": "d658b4f0705a9af4f213e6a18b8a3f5c5f76cd18b148725a353bc65d09e5a79c",
@@ -3076,7 +3140,35 @@
         "url": "http://www.rle.mit.edu/cpg",
         "notes": "Actual CPG root has group identity but no Luca full name. Actual Faculty anchor is a further lead; group identity alone cannot certify named ownership."
       },
-      "remainingSourceFollowup": "Actual CPG root has group identity but no Luca full name. Actual Faculty anchor is a further lead; group identity alone cannot certify named ownership."
+      "remainingSourceFollowup": "Actual CPG root has group identity but no Luca full name. Actual Faculty anchor is a further lead; group identity alone cannot certify named ownership.",
+      "initialSourceFollowupNotes": "Actual RLE institutional biography explicitly links Personal Website and names MIT/RLE/MTL roles. Need exact outbound href and actual cached eligible named original before replacing the institutional card. No homepage-absence or primary-unit inference.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://www.rle.mit.edu/cpg/people_faculty.htm",
+        "sha256": "5c579417d1e9e19e02611263262bb2254fc1c079d5c685b00e6eb0e04f15a11f",
+        "kind": "lab_site",
+        "quote": "Luca Daniel is a Professor in the Electrical Engineering and Computer Science Department of the Massachusetts Institute of Technology (MIT).",
+        "originalCacheSources": [
+          {
+            "person": "Jacob White and Luca Daniel",
+            "target": "https://www.rle.mit.edu/cpg/people_faculty.htm",
+            "sha256": "5c579417d1e9e19e02611263262bb2254fc1c079d5c685b00e6eb0e04f15a11f",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-round2/sources/5c579417d1e9e19e02611263262bb2254fc1c079d5c685b00e6eb0e04f15a11f.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://www.rle.mit.edu/cpg/people_faculty.htm",
+              "final_url": "https://www.rle.mit.edu/cpg/people_faculty.htm"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:56:27+00:00",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual Faculty anchor resolved against observed final /cpg/ base; cached only after prior wrong-target refusal"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named group-owned original read, exact SHA/URL/date retained. Private source author proposal only; full native validation/freeze and different-reviewer audit remain required."
     },
     {
       "name": "M. Frans Kaashoek",
@@ -3340,14 +3432,35 @@
     },
     {
       "name": "Max M. Shulaker",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Professor Max Shulaker began as Assistant Professor",
-      "notes": "Actual RLE institution profile has broken person-ID messages but retains a named MIT faculty paragraph and NOVELS group-leadership claim. Need actual group-site anchor/source before profile_only_no_homepage. Broken widget is not evidence of departure or absence; historical assistant-professor start is not a current rank upgrade.",
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
+      "quote": "Max Shulaker is currently a medical student at the NYU Grossman School of Medicine.",
+      "notes": "Actually read named MIT/RLE institutional profile, retained broken-widget/older2017 biography context, existing local DBLP/ORCID/native candidate checks, current primary Hertz fellows biography, and targeted named website search. Located sources are institutional/fellowship profiles and historical lab-name references, with no separately eligible owned academic site located in this bounded search. Record profile_only_no_homepage as the researched source-ladder outcome, not proof no website can exist. Hertz source explicitly makes the MIT associate-professor role previous and calls him a current NYU medical student. Do not infer a precise MIT departure date, discard historical PI eligibility, certify old2017 active-role wording as current, or treat a medical-student role as a new academic appointment.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "c4f76555a7286d41",
       "sourceSha256": "2ee45e864f8f22bfa22af4da170a8b95973875616483a2198c1b16f46ddc0dce",
-      "sourceUrl": "https://www.rle.mit.edu/people/max-m-shulaker/"
+      "sourceUrl": "https://www.rle.mit.edu/people/max-m-shulaker/",
+      "initialSourceFollowupNotes": "Actual RLE institution profile has broken person-ID messages but retains a named MIT faculty paragraph and NOVELS group-leadership claim. Need actual group-site anchor/source before profile_only_no_homepage. Broken widget is not evidence of departure or absence; historical assistant-professor start is not a current rank upgrade.",
+      "proposedReasonCode": "profile_only_no_homepage",
+      "proposedAbsenceReview": {
+        "reason_code": "profile_only_no_homepage",
+        "reason": "Actually read named MIT/RLE institutional profile, retained broken-widget/older2017 biography context, existing local DBLP/ORCID/native candidate checks, current primary Hertz fellows biography, and targeted named website search. Located sources are institutional/fellowship profiles and historical lab-name references, with no separately eligible owned academic site located in this bounded search. Record profile_only_no_homepage as the researched source-ladder outcome, not proof no website can exist. Hertz source explicitly makes the MIT associate-professor role previous and calls him a current NYU medical student. Do not infer a precise MIT departure date, discard historical PI eligibility, certify old2017 active-role wording as current, or treat a medical-student role as a new academic appointment.",
+        "sources": [
+          {
+            "url": "https://www.hertzfoundation.org/people/max-shulaker/",
+            "sha256": "a67f01ebdbdbd4780f438fad5d598a7c8234855743ec31c76eabeb300bbae605",
+            "quote": "Max Shulaker is currently a medical student at the NYU Grossman School of Medicine."
+          },
+          {
+            "url": "https://www.rle.mit.edu/people/max-m-shulaker/",
+            "sha256": "2ee45e864f8f22bfa22af4da170a8b95973875616483a2198c1b16f46ddc0dce",
+            "quote": "Professor Max Shulaker began as Assistant Professor in the Department of Electrical Engineering and Computer Science in 2016"
+          }
+        ],
+        "notGlobalAbsenceProof": true,
+        "preciseDepartureDateInferred": false
+      },
+      "stage4QualificationFollowup": "New primary source calls MIT role previous without an end date. Check period-source version/current-role qualifications separately; current non-MIT role alone does not disprove presence earlier in the same calendar year and cannot set an endpoint."
     },
     {
       "name": "Max Tegmark",
@@ -5233,9 +5346,9 @@
       "sourceSha256": "88215223f121f8b88c51835662d095b13af20e738658612a5870fb08a9fff9fe",
       "sourceUrl": "https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/",
       "guardedCollectedFollowupRead": {
-        "sha256": "cf10cb03befad044ff45338076ab8e3edc827d544beff2f313b5222b09f16b20",
-        "url": "https://resil.mit.edu",
-        "notes": "Actual Resilient Infrastructure Networks Lab root is named as a group/MIT-LIDS but does not print Saurabh Amin full name. CEE RESEARCH WEBSITE literal was read; need actual own People/Current Lab Members source before final owner verification."
+        "sha256": "cd28d0fec21c2a75d41ed0ed937a2363cd579fdb21e7d4bdaf1e3ba4dfe73a28",
+        "url": "https://resil.mit.edu/people/current-lab-members/",
+        "notes": "Actual own Current Lab Members page contains named postdocs/graduate students and co-advising qualifications but no Saurabh/Amin anywhere in full extracted body. Need actual owner-named Contact/About source; do not use student surnames, expected graduations or generic people/current-lab-members path as owner proof. This collective directory path also needs correct group-vs-person handling in the classifier."
       },
       "remainingSourceFollowup": "Actual Resilient Infrastructure Networks Lab root is named as a group/MIT-LIDS but does not print Saurabh Amin full name. CEE RESEARCH WEBSITE literal was read; need actual own People/Current Lab Members source before final owner verification."
     },
@@ -5501,7 +5614,7 @@
       "outcome": "private_proposal",
       "selectedKind": "lab_site",
       "quote": "Group Websites Electromechanical Systems Group",
-      "notes": "Actual group-owned LEES People roster names Leeb as one of many Principal Investigators at MIT/RLE. Select qualified named shared-group website, not a sole-owned LEES lab or ESG student roster. The independently discovered ESG/emsg People source remains a further site lead; its unread members are not admitted.",
+      "notes": "Actual own Electromechanical Systems Group Contact page names Professor Steve Leeb, MIT/RLE and faculty-office context. The previously read named RLE Steven Leeb profile links the ESG group, whose actual Contact href was followed. Select exact named own-group Contact source instead of shared LEES roster; dedicated group-host rule supports lab_site without inventing an own roster. Steve is an explicitly reviewed shortened form of Steven in this source-bound chain. ESG People is alumni stories without Leeb name and is not current-student or adviser proof.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ec6a31898d3d0548",
       "sourceSha256": "6f35909eda79e00281bb5350aa51964e51aaaf1ccfef653a1b9471d32d51421d",
@@ -5515,6 +5628,36 @@
       "initialSourceFollowupNotes": "Actual RLE institutional profile names Steven Leeb/MIT and explicitly links Electromechanical Systems Group and LEES. Need their exact hrefs/named cached originals, or eligible own homepage, before replacing institution card. Group/associate-director roles are not sole-PI collection lab or primary academic unit.",
       "cachedFollowupContextRead": true,
       "proposedWebsite": {
+        "url": "https://emsg.mit.edu/contact/",
+        "sha256": "436a4028510b316bf150150ca71dadf0289a6fa435c38c7ce043a55380b974d1",
+        "kind": "lab_site",
+        "quote": "Professor Steve Leeb",
+        "originalCacheSources": [
+          {
+            "person": "Steven Leeb",
+            "target": "https://emsg.mit.edu/contact/",
+            "sha256": "436a4028510b316bf150150ca71dadf0289a6fa435c38c7ce043a55380b974d1",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-round2/sources/436a4028510b316bf150150ca71dadf0289a6fa435c38c7ce043a55380b974d1.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://emsg.mit.edu/contact/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T08:45:01",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual original HTML next-hop Contact"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required.",
+      "guardedCollectedFollowupRead": {
+        "sha256": "26ef13b4e39332951daae6d9ff856900e8ea3c2455a20666cd99a2f74f70d824",
+        "url": "https://emsg.mit.edu/people/",
+        "notes": "Actually read own ESG/emsg People source. It is alumni story collection and contains no Leeb name in full extracted body. Do not reclassify alumni as current students or use this source as an owner-name waiver. Qualified named shared LEES primary proposal remains separate; own ESG Contact/Place source is a further lead."
+      },
+      "earlierSharedGroupProposal": {
         "url": "https://lees-rle.mit.edu/people/",
         "sha256": "39d5d26a46b2158b343d1b387f07f5c0e2702bcd8ece39005dfeda2476ff7a75",
         "kind": "lab_site",
@@ -5545,11 +5688,10 @@
           }
         ]
       },
-      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required.",
-      "guardedCollectedFollowupRead": {
-        "sha256": "26ef13b4e39332951daae6d9ff856900e8ea3c2455a20666cd99a2f74f70d824",
-        "url": "https://emsg.mit.edu/people/",
-        "notes": "Actually read own ESG/emsg People source. It is alumni story collection and contains no Leeb name in full extracted body. Do not reclassify alumni as current students or use this source as an owner-name waiver. Qualified named shared LEES primary proposal remains separate; own ESG Contact/Place source is a further lead."
+      "earlierPrivateProposalNotes": "Actual group-owned LEES People roster names Leeb as one of many Principal Investigators at MIT/RLE. Select qualified named shared-group website, not a sole-owned LEES lab or ESG student roster. The independently discovered ESG/emsg People source remains a further site lead; its unread members are not admitted.",
+      "proposedNameFormReview": {
+        "form": "Steve Leeb",
+        "why": "Literal own ESG Contact page names Professor Steve Leeb at MIT/RLE. Named institutional Steven Leeb profile points to this same ESG group and shared LEES roster names Steven Leeb. Source-bound shortened given name, no canonical rename or missing-name waiver."
       }
     },
     {
@@ -6245,7 +6387,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 48,
+  "sourceFollowupRows": 44,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
