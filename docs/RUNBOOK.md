@@ -316,7 +316,9 @@ closeout retains its onboarding restriction.
    commit is not a reason to rebuild native data: use the sealed code snapshot
    for outstanding certify/draw/finish commands.
 6. Independently judge the samples using the existing audit tools, then run
-   `finish`. A failing audit remains a failure and starts a new finite repair
+   `finish`. Maintenance explicitly checks its bound precision50 even for
+   released schools whose global gate retains a legacy audit exemption.
+   A failing audit remains a failure and starts a new finite repair
    batch. Passing candidate gates produce `ready_for_promotion`, not publication.
    Complete controlled landing and promote the exact verified native/audit
    package, recheck canonical gates0–6, then refresh only that school's table

@@ -354,10 +354,10 @@ def test_stage06_worker_preserves_native_skips_downstream_work_and_requires_fres
     assert state['status'] == 'awaiting_completion'
     assert state['gates']['6']['gate'] == 'fail'
     C.certify('u', case.out, run=terminal())
-    failed = C.finish_stage06('u', case.out, pending_review)
+    failed = C.finish_stage06('u', case.out, pending_review, precision_audit=lambda school: ([], {}))
     assert failed['status'] == 'review_failed'
     assert failed['metrics']['remaining_requirements'] == 2
-    completed = C.finish_stage06('u', case.out, passing)
+    completed = C.finish_stage06('u', case.out, passing, precision_audit=lambda school: ([], {}))
     assert completed['status'] == 'ready_for_promotion'
     assert completed['metrics']['remaining_requirements'] == 0
     assert not completed['metrics']['canonical_promoted']
@@ -388,7 +388,7 @@ def test_stage06_finish_refuses_authorized_waivers_instead_of_calling_them_passe
     def waived(school, stage):
         return dict(gate='waived' if stage == '4' else 'pass', open=0, items=[])
 
-    assert C.finish_stage06('u', case.out, waived)['status'] == 'review_failed'
+    assert C.finish_stage06('u', case.out, waived, precision_audit=lambda school: ([], {}))['status'] == 'review_failed'
 
 
 def test_stage06_seal_accepts_a_released_school_only_in_private_target_scope(tmp_path, monkeypatch):
@@ -462,7 +462,39 @@ def test_stage06_finish_collects_all_gates_when_one_cannot_be_measured(case, mon
             raise FileNotFoundError('Current lab evidence missing')
         return passing(school, stage)
 
-    state = C.finish_stage06('u', case.out, missing)
+    state = C.finish_stage06('u', case.out, missing, precision_audit=lambda school: ([], {}))
     assert seen == [str(n) for n in range(7)]
     assert state['status'] == 'review_failed'
     assert 'Current lab evidence missing' in state['final_gates']['3']['items'][0]
+
+
+def test_stage06_released_gate_pass_cannot_hide_an_unfixed_precision_failure(case, monkeypatch):
+    import stage_audit as A
+    monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
+    case.seal['through'] = 6
+    C.write(case.out / 'inputs.json', case.seal)
+    C.worker('u', case.out, run=case.run, evaluate=passing)
+    C.certify('u', case.out, run=terminal())
+    original = case.out / 'precision-original.json'
+    draw = dict(population={'PI | member': 'fingerprint'}, sample=['PI | member'], sample_hash='sample', seed='seed', worker='preparer', n=50)
+    C.write(original, draw)
+    state = C.read(case.out / 'state.json')
+    state['precision_draw_fingerprint'] = C.fingerprint(original)
+    C.write(case.out / 'state.json', state)
+    monkeypatch.setattr(A, 'load', lambda *args: dict(draw, reviewer='independent'))
+    monkeypatch.setattr(A, 'findings', lambda *args: (['PI: students audit failed row is not fixed'], {'audit_students_failed': 1}))
+    result = C.finish_stage06('u', case.out, passing)
+    assert result['status'] == 'review_failed'
+    assert result['final_gates']['6']['gate'] == 'fail'
+    assert result['metrics']['remaining_requirements'] == 1
+    monkeypatch.setattr(A, 'load', lambda *args: dict(draw, seed='different'))
+    assert 'does not bind' in C.maintenance_precision_findings('u', case.out, state)[0][0]
+
+
+def test_stage06_finish_requires_its_fixed_precision_draw_even_if_all_global_gates_pass(case, monkeypatch):
+    monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
+    case.seal['through'] = 6
+    C.write(case.out / 'inputs.json', case.seal)
+    C.worker('u', case.out, run=case.run, evaluate=passing)
+    C.certify('u', case.out, run=terminal())
+    assert C.finish_stage06('u', case.out, passing)['status'] == 'review_failed'

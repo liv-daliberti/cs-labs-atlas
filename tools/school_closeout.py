@@ -614,7 +614,20 @@ def draw_once(school, directory, drawn_by):
     return record
 
 
-def finish_stage06(school, directory, evaluate=None):
+def maintenance_precision_findings(school, directory, state):
+    """Released gates retain legacy exemptions; this explicit run needs its own50."""
+    import stage_audit as A
+    original = Path(directory) / 'precision-original.json'
+    if not original.is_file() or fingerprint(original) != state.get('precision_draw_fingerprint'):
+        return ['Maintenance precision draw missing or changed; draw and judge the fixed final sample'], {}
+    drawn, reviewed = read(original), A.load(school, 'students')
+    fields = ('population', 'sample', 'sample_hash', 'seed', 'worker', 'n')
+    if not reviewed or any(drawn.get(key) != reviewed.get(key) for key in fields):
+        return ['Maintenance precision review does not bind this run\'s fixed draw'], {}
+    return A.findings(school, 'students')
+
+
+def finish_stage06(school, directory, evaluate=None, precision_audit=None):
     """Check fresh existing audit gates; this never accepts reviews or promotes."""
     import stage_gate
     seal = validate_seal(school, directory)
@@ -628,6 +641,15 @@ def finish_stage06(school, directory, evaluate=None):
             state['final_gates'][str(n)] = evaluate(school, str(n))
         except (OSError, ValueError, KeyError) as exc:
             state['final_gates'][str(n)] = dict(gate='fail', open=1, items=['Gate evaluation failed: ' + str(exc)])
+    audit_items, audit_counts = (precision_audit(school) if precision_audit
+                                 else maintenance_precision_findings(school, directory, state))
+    student_gate = state['final_gates']['6']
+    student_gate['maintenance_precision_audit'] = audit_counts
+    if audit_items:
+        existing = student_gate.get('unwaived_items', student_gate.get('items', []))
+        items = list(dict.fromkeys(existing + audit_items))
+        student_gate.update(gate='fail', items=items, unwaived_items=items,
+                            open=max(student_gate.get('open') or 0, len(existing)) + len(audit_items))
     passed = all(g.get('gate') == 'pass' and not g.get('open') and not g.get('waived_items') and not g.get('waiver')
                  for g in state['final_gates'].values())
     state.update(status='ready_for_promotion' if passed else 'review_failed')
