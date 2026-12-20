@@ -1,0 +1,2353 @@
+{
+  "schema_version": 1,
+  "school": "epfl",
+  "audit_class": "students",
+  "native_round": "R11",
+  "decision": "fail_one_unfixed_source_proven_date_error",
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewed_on": "2026-12-20T19:32:03.545070+00:00",
+  "independent_of_author": true,
+  "draw_worker": "codex-epfl-stage06-20261219",
+  "native_producer_commit": "f748862052e531af9a700a0b64fbb65c5712a53e",
+  "audit_code_pin": "d8c62e2b7903b54c4dcfacbe54b3a0dc6cd6827e",
+  "native_build_job": "33032674",
+  "native_build_terminal_qualification": "Native phase completed; overall original job failed late on missing released-school student-audit output. Audit-only recovery33032787 completed0:0, retained exact native and reran audits/gates without source changes.",
+  "audit_refresh_job": "33032787",
+  "bindings": {
+    "native": {
+      "students.json": "7c73702ff7072e9bece3e8e3b430865ed28694731e90029051d54f9d22e75f15",
+      "pis.json": "9a905cc2b3627b5914a2573578427eb3bd61f6b390522161721628d3e47d68fb"
+    },
+    "precision_draw": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r11-maintenance-audit-refresh/precision-original.json",
+      "sha256": "8d396ada772600a432902e80e8bbe38de47f0e80dde769b2063dcc594e9dbd6e"
+    },
+    "all50_full_native_rows": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-final-students50-r11-full-cases.json",
+      "sha256": "78120f5fddc2b8b04a4c473d7ae209e6b8594bfb767e0756529c2c0448bf3145"
+    },
+    "source_receipts": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-final-students50-r11-source-receipts.json",
+      "sha256": "1d56b2dae2bb68ed9d5213bd906ceeb9af6a4ae24de6757967bfcbea3ecf9dbf"
+    },
+    "full_source_observations": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-final-students50-r11-source-observations.json",
+      "sha256": "567d270e4d71ee33cecdb5e94cf1eba4d8397229f02c5b32c39cb13cb016c972"
+    },
+    "supplementary_Elena_historical_originals": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-r11-elena-historical-source-checks.json",
+      "sha256": "504335d04bc9ef31fe62774dd5f02322ed6866d7cb7d9a817eb107a98dd43d7f"
+    },
+    "native_invariants": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/native-r11-invariants.json",
+      "sha256": "eb2e4655f057dc59a5be452c193816653d6b0a75a090a8b1784ec726b21247f0"
+    }
+  },
+  "seed": "621b307a2727abda",
+  "sample_hash": "e6c7c59cceb40499",
+  "population_sha256": "621b307a2727abdab26fc858f499aa0002b8fe0980e7b0ff823409b4e8aeb278",
+  "population_count": 4912,
+  "population_and_all50_fingerprints_verified": true,
+  "sample_is_exact_frozen_draw": true,
+  "counts": {
+    "sample_size": 50,
+    "pass": 49,
+    "fail": 1,
+    "unfixed_source_proven_errors": 1,
+    "source_proven_date_errors": 1,
+    "source_proven_role_errors": 0,
+    "source_proven_membership_errors": 0,
+    "source_URL_SHA_pairs": 66,
+    "unique_original_hashes": 66,
+    "supplementary_original_archive_hashes": 3,
+    "unavailable_originals": 0
+  },
+  "standard": {
+    "code": "tools/stage_audit.py",
+    "max_source_proven_failed_rows": 2,
+    "every_failed_row_must_be_fixed_in_the_same_final_package": true,
+    "missing_proof_alone_is_not_source_proven_error": true,
+    "bar_or_seed_changes": false,
+    "qualification": "One source-proven failed row remains unfixed; this exact R11precision audit fails despite being below the2-row rework bar."
+  },
+  "results": [
+    {
+      "sample_index": 0,
+      "row": "Alcherio Martinoli | Alexandre Hébert",
+      "pi": "Alcherio Martinoli",
+      "student": "Alexandre Hébert",
+      "person": "ext:epfl:alexandre-h-bert-lab-339f230bc8cdf9b946d5",
+      "population_fingerprint": "b1062186b2835b00",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Own DISAL row Alexandre Hébert(master) under Master and Bachelor Students(EPFL), AY2024–25; separate actual Faculty AlcherioMartinoli source identifies owner. Cohort endpoints are not programme/conferral dates.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "8f496f7e7777ef5106558edc78ce42530be161d2e718a3e76c95f87174e937c6",
+      "source_observations_case_index": 0,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "masters",
+          "years": [
+            2024,
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/disal/visitors-and-students-2023-2028/",
+              "sha256": "bbbe76e61b4a790c0afe1ba02b60852e06c5e327ab10d5a95d9de0e54e237658"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/disal/visitors-and-students-2023-2028/",
+              "sha256": "bbbe76e61b4a790c0afe1ba02b60852e06c5e327ab10d5a95d9de0e54e237658"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/disal/visitors-and-students-2023-2028/",
+              "sha256": "bbbe76e61b4a790c0afe1ba02b60852e06c5e327ab10d5a95d9de0e54e237658"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/disal/people/team/",
+              "sha256": "723ddfff8f9195c7a165a9d5fa035a176b6423a7cd83bb4124ae2194cac3b5dc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 1,
+      "row": "Alcherio Martinoli | Arnaud Guibbert",
+      "pi": "Alcherio Martinoli",
+      "student": "Arnaud Guibbert",
+      "person": "ext:epfl:arnaud-guibbert-lab-154640c82ac35802d4f1",
+      "population_fingerprint": "634b7f0e3b44037c",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Own DISAL row ArnaudGuibbert(master) under Master and Bachelor Students(EPFL), AY2020–21. Same owned team source supplies faculty context; no calendar-term/programme invention.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "b61483108dad06eabf7640a41215fc5b700743c57440c95362e76128af529470",
+      "source_observations_case_index": 1,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "masters",
+          "years": [
+            2020,
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/disal/people/alumni/visitors2018-2023/",
+              "sha256": "fc723132f1cbf5d826110572fe2dad06abab1d19326b3cb2ac13dc99855e3135"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/disal/people/alumni/visitors2018-2023/",
+              "sha256": "fc723132f1cbf5d826110572fe2dad06abab1d19326b3cb2ac13dc99855e3135"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/disal/people/alumni/visitors2018-2023/",
+              "sha256": "fc723132f1cbf5d826110572fe2dad06abab1d19326b3cb2ac13dc99855e3135"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/disal/people/team/",
+              "sha256": "723ddfff8f9195c7a165a9d5fa035a176b6423a7cd83bb4124ae2194cac3b5dc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 2,
+      "row": "Alexandre Alahi | Vladimir Somers",
+      "pi": "Alexandre Alahi",
+      "student": "Vladimir Somers",
+      "person": "ext:epfl:vladimir-somers",
+      "population_fingerprint": "782b99d9d3dbfea5",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Own VITA FormerPhDStudents row VladimirSomers,10/2020–05/2025, nowSportradar explicitly supports the native2020–25doctoral membership interval; destination employer does not supply dates.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "efc67eff5f4bdc37850b60843b9f5b95ded1446e59a87ca0717e4a0b163a70bb",
+      "source_observations_case_index": 2,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2020,
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/vita/people/",
+              "sha256": "1c6b9756628620a6de5f4d1e93069a0273bd8337423144b994fc090aa1eb6cd2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 3,
+      "row": "Ali H. Sayed | Gesualdo Scutari",
+      "pi": "Ali H. Sayed",
+      "student": "Gesualdo Scutari",
+      "person": "ext:epfl:gesualdo-scutari",
+      "population_fingerprint": "f5b8753a2dd2ab06",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Own ASL Visitors entry GesualdoScutari(Apr2026–Jul2026),PurdueUniversity supports visitor2026. No student/PhD-degree claim is inferred for this visiting scholar.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "c27535d1dd120eb2056b7adaa8b7506698351d6004d4bc498b2b55e3a4654ec0",
+      "source_observations_case_index": 3,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "visitor",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://asl.epfl.ch/members/",
+              "sha256": "205ba0bc37f6eb5e58b47fb68215dd2c15eb1c52ed949e5063006036eb9383ad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 4,
+      "row": "Anastasia Ailamaki | Ananya Gupta",
+      "pi": "Anastasia Ailamaki",
+      "student": "Ananya Gupta",
+      "person": "epfl_person_repair_30c97440ce2ed2199c27",
+      "population_fingerprint": "6389624307be9b50",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both exact institutional person-JSON originals bind Gupta,Ananya UUID7dd92600..., affiliation place0 DIAS, ProjectStudent, start2026-09-21. Queryscope MLO does not override the actual DIAS slot; unknown placeholder end is not currentness proof.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "912bfd6353eaea87bb60446da57415f0241c100314bdb90f0ea52891e6400c56",
+      "source_observations_case_index": 4,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=0cc41a32-c388-4406-94a7-fcf3a98139ef&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "4b8d4b56f36aa819e391acc3ff07519097216833a218b3a45f70e78a6b51e609"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=0cc41a32-c388-4406-94a7-fcf3a98139ef&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "4b8d4b56f36aa819e391acc3ff07519097216833a218b3a45f70e78a6b51e609"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=0cc41a32-c388-4406-94a7-fcf3a98139ef&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "4b8d4b56f36aa819e391acc3ff07519097216833a218b3a45f70e78a6b51e609"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=0cc41a32-c388-4406-94a7-fcf3a98139ef&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "4b8d4b56f36aa819e391acc3ff07519097216833a218b3a45f70e78a6b51e609"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=0cc41a32-c388-4406-94a7-fcf3a98139ef&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "4b8d4b56f36aa819e391acc3ff07519097216833a218b3a45f70e78a6b51e609"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=0cc41a32-c388-4406-94a7-fcf3a98139ef&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "4b8d4b56f36aa819e391acc3ff07519097216833a218b3a45f70e78a6b51e609"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=4ec05286-5e85-43a2-add2-fb9432c5646f&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "10e76f7cc0318e1868c53d7fb6fac4f1419fd697c34876980e43315205bf003c"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=4ec05286-5e85-43a2-add2-fb9432c5646f&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "10e76f7cc0318e1868c53d7fb6fac4f1419fd697c34876980e43315205bf003c"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=4ec05286-5e85-43a2-add2-fb9432c5646f&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "10e76f7cc0318e1868c53d7fb6fac4f1419fd697c34876980e43315205bf003c"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=4ec05286-5e85-43a2-add2-fb9432c5646f&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "10e76f7cc0318e1868c53d7fb6fac4f1419fd697c34876980e43315205bf003c"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=4ec05286-5e85-43a2-add2-fb9432c5646f&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "10e76f7cc0318e1868c53d7fb6fac4f1419fd697c34876980e43315205bf003c"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=4ec05286-5e85-43a2-add2-fb9432c5646f&size=100&page=0&sort=dc.title%2CASC",
+              "sha256": "10e76f7cc0318e1868c53d7fb6fac4f1419fd697c34876980e43315205bf003c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 5,
+      "row": "Andreas Peter Burg | Michel Cancalon",
+      "pi": "Andreas Peter Burg",
+      "student": "Michel Cancalon",
+      "person": "ext:epfl:michel-cancalon",
+      "population_fingerprint": "07465882e884cd00",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned TCL current card MichelCancalon PositionProjectStudent supports genericstudent2026 without a degree claim.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "f8493188247f144413dbb574f27e9d51017a3bd449a56249e1a35af4e4b2c06b",
+      "source_observations_case_index": 5,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/tcl/page-55969-en-html/",
+              "sha256": "3adfe810cc3018a53e913a9fc7648e9e99cf1b95be8ec3cb9f544ef3d6f11e27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 6,
+      "row": "Andreas Peter Burg | Tarik Ibrahimovic",
+      "pi": "Andreas Peter Burg",
+      "student": "Tarik Ibrahimovic",
+      "person": "ext:epfl:tarik-ibrahimovic-lab-a4de3239e4b772fef1b4",
+      "population_fingerprint": "603ea822b72d6e67",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned Burg French currentDoctorant·es block names TarikIbrahimovic; same-name English/French individual profiles say Student/Etudiant and DoctoralAssistant/Assistant-doctorant. Positive current2026Phi membership.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "410314f995e75390f61dd4d496803c6409eee77ede09c3dadae256abce10676a",
+      "source_observations_case_index": 6,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/andreas.burg",
+              "sha256": "d796cfdf0c4966480205053dfcc6acbc62d8377123b127e3fb663ef0eaae8808"
+            },
+            {
+              "url": "https://people.epfl.ch/tarik.ibrahimovic?lang=en",
+              "sha256": "872523a2c6399baf07d4f1d5429bafd869f7a80558e5c84fbb041155def9b465"
+            },
+            {
+              "url": "https://people.epfl.ch/tarik.ibrahimovic?lang=en",
+              "sha256": "872523a2c6399baf07d4f1d5429bafd869f7a80558e5c84fbb041155def9b465"
+            },
+            {
+              "url": "https://people.epfl.ch/tarik.ibrahimovic?lang=en",
+              "sha256": "872523a2c6399baf07d4f1d5429bafd869f7a80558e5c84fbb041155def9b465"
+            },
+            {
+              "url": "https://people.epfl.ch/tarik.ibrahimovic?lang=fr",
+              "sha256": "066d325803d03d00ae825a76ef2607d6cc9b9f3e00a9d2e89a27f220f02baed1"
+            },
+            {
+              "url": "https://people.epfl.ch/tarik.ibrahimovic?lang=fr",
+              "sha256": "066d325803d03d00ae825a76ef2607d6cc9b9f3e00a9d2e89a27f220f02baed1"
+            },
+            {
+              "url": "https://people.epfl.ch/tarik.ibrahimovic?lang=fr",
+              "sha256": "066d325803d03d00ae825a76ef2607d6cc9b9f3e00a9d2e89a27f220f02baed1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 7,
+      "row": "Anne-Florence Bitbol | Damiano Sgarbossa",
+      "pi": "Anne-Florence Bitbol",
+      "student": "Damiano Sgarbossa",
+      "person": "ext:epfl:damiano-sgarbossa",
+      "population_fingerprint": "eddf451bee162704",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral metadata names Sgarbossa,Damiano, advisor Bitbol,Anne-FlorenceRaphaëlle, issue2025, EPFL and DOI11286. Supports the doctoral advising event, not programme span/conferral.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "b4dddc88d45efb41c91ed6284045ae5a96f7b883cd965ccb057dc42300f80613",
+      "source_observations_case_index": 7,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2025,
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=2&f.dateIssued=%5B2025+TO+2025%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "fe57526c504f7f9f60c1ba3221eb8f988ba7607864991f145870d014394c4ac9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 8,
+      "row": "Anne-Marie Kermarrec | Samuel Thirion",
+      "pi": "Anne-Marie Kermarrec",
+      "student": "Samuel Thirion",
+      "person": "ext:epfl:samuel-thirion",
+      "population_fingerprint": "0d51bf97f4b86fab",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both original SaCS alumni pages place SamuelThirion under MasterSemesterProjects/Fall2021. Native withheld coarse role and explicitmasters2021 event are compatible; no adjacentSpring2022 date borrowing.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "db2a71ed193bdb0f6f117c22bd9565986ff7e94ee8133cd58fe7d10e66694839",
+      "source_observations_case_index": 8,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": null,
+          "years": [
+            2021,
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20220702021744id_/https://www.epfl.ch/labs/sacs/alumni/",
+              "sha256": "9d6f0336be2b7982e05b2aed48e9e0995aa3b383c7574a73a6aab489005d7de4"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "masters",
+          "years": [
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/sacs/alumni/",
+              "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/sacs/alumni/",
+              "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/sacs/alumni/",
+              "sha256": "7b22ae8a6c38da0d2b29d5422297bd366b1ec0f289aee704a320954716b5f202"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 9,
+      "row": "Antoine Bosselut | Shaobo Cui",
+      "pi": "Antoine Bosselut",
+      "student": "Shaobo Cui",
+      "person": "epfl_person_5a2aa9d038745afea82f",
+      "population_fingerprint": "5d1e49fec9ce7a5b",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Bosselut own alumni PhDStudents list names ShaoboCui; owned institutional profile explicitly has PastEPFLPhDStudents as codirector ShaoboCui(2025). Supports2025doctoral/codirector event; not current2026PhD from alumni capture.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "468bdd93249babb55793e23e07d3d2e66debcd2b329034f01b984b51c1726f61",
+      "source_observations_case_index": 9,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2025,
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://atcbosselut.github.io",
+              "sha256": "8630c0ae6a59a9fb385ffb9d057aad8649751d8d0db89bc726dc7e3c9f822864"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "phd_alumnus",
+          "years": [
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/antoine.bosselut?lang=en",
+              "sha256": "515af790656ac3d87bd5353b537ea7cba31942ca94169c8a1b9b0f8f525af68d"
+            },
+            {
+              "url": "https://people.epfl.ch/antoine.bosselut?lang=en",
+              "sha256": "515af790656ac3d87bd5353b537ea7cba31942ca94169c8a1b9b0f8f525af68d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 10,
+      "row": "Aude Billard | Ines Malfettone",
+      "pi": "Aude Billard",
+      "student": "Ines Malfettone",
+      "person": "ext:epfl:ines-malfettone-lab-40019c8e83737c54eb16",
+      "population_fingerprint": "38909a650814c584",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Actual April2026 archived LASA own card InesMalfettone PositionProjectStudent supports degree-unspecified student2026 under owned AudeBillard group.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "396f008390ac38e7b7662cdd1a4dd75ec17f58d17debb3a0568587ff8e1e7b0c",
+      "source_observations_case_index": 10,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20260418101024id_/https://www.epfl.ch/labs/lasa/people/",
+              "sha256": "458e281518175b61efabb20bec92801b89c99d08aacce6071ac5f1763a337489"
+            },
+            {
+              "url": "https://web.archive.org/web/20260418101024id_/https://www.epfl.ch/labs/lasa/people/",
+              "sha256": "458e281518175b61efabb20bec92801b89c99d08aacce6071ac5f1763a337489"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 11,
+      "row": "Auke Ijspeert | Anastasia Bolotnikova",
+      "pi": "Auke Ijspeert",
+      "student": "Anastasia Bolotnikova",
+      "person": "ext:epfl:anastasia-bolotnikova",
+      "population_fingerprint": "94a4a46b35f4af40",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "BioRob own PastMembers caption says DrAnastasiaBolotnikova Post-doc. Role and historical membership supported; cited undated body does not independently prove the2022–25interval endpoints and supplies no contradictory personal period.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "a692e17c870c28cf8c0a6c295b88e3a2de1ca008d1d759af885112b9920966d0",
+      "source_observations_case_index": 11,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "postdoc",
+          "years": [
+            2022,
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/biorob/people/",
+              "sha256": "fd3bfd62454c6f31030432991d9bd1c0b8c2121ac57c65870ba18a99bf17c0cc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 12,
+      "row": "Boi Faltings | Fei Mi",
+      "pi": "Boi Faltings",
+      "student": "Fei Mi",
+      "person": "epfl_person_ef140324832fb2bf556c",
+      "population_fingerprint": "a90daa9be227881d",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned Faltings PastEPFLPhDStudents FeiMi(2021) and exact MARC authorMiFei/SCIPER254921, directorFaltings, EPFL2021/DOI7214 support doctoral completion/advising2021; former-memberDr label alone was not treated as PhD proof.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "105d2e4d0fc6aa1afb4f237f7e1704d31e69683d987359411213564dec2ca4c6",
+      "source_observations_case_index": 12,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2021,
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/lia/people/",
+              "sha256": "09fdd6e5e4b80fc04dcdb6927088d1fa7eb8581fec0b585eb76091bd99577572"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "phd_alumnus",
+          "years": [
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/boi.faltings?lang=en",
+              "sha256": "69bf383889a9e66864109dc1230fccc51cfe306dcb7170cf2ddc848b16d6d23d"
+            },
+            {
+              "url": "https://people.epfl.ch/boi.faltings?lang=en",
+              "sha256": "69bf383889a9e66864109dc1230fccc51cfe306dcb7170cf2ddc848b16d6d23d"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "thesis_adviser",
+          "role": "phd",
+          "years": [
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160200",
+              "sha256": "b73afe98af8275c522316858317a3bb4df4dffb7763c524fef4d7cba95064070"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160200",
+              "sha256": "b73afe98af8275c522316858317a3bb4df4dffb7763c524fef4d7cba95064070"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160200",
+              "sha256": "b73afe98af8275c522316858317a3bb4df4dffb7763c524fef4d7cba95064070"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160200",
+              "sha256": "b73afe98af8275c522316858317a3bb4df4dffb7763c524fef4d7cba95064070"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160200",
+              "sha256": "b73afe98af8275c522316858317a3bb4df4dffb7763c524fef4d7cba95064070"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 13,
+      "row": "Carmela Troncoso | Ana-Maria Cretu",
+      "pi": "Carmela Troncoso",
+      "student": "Ana-Maria Cretu",
+      "person": "epfl_person_6d6ccd2debe5ea1dc68f",
+      "population_fingerprint": "e1c07a4d12d9e335",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Own SPRING current card Ana-MariaCretu PostdoctoralResearcher supports broadmember observation. Cited2026body alone does not independently prove the2024interval start; no actual contradictory period found.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "fe9221521b3b2130de53d054cf568e7a2d98b63bcf3f1e876c722134fe257268",
+      "source_observations_case_index": 13,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "member",
+          "years": [
+            2024,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://spring.epfl.ch/team.html",
+              "sha256": "05bd4108c74f54037124b2d3dcfc6919740ec9d7cb14c1ca457e178e9c9d7aee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 14,
+      "row": "Catherine Dehollain | Mohammad Javad Karimi",
+      "pi": "Catherine Dehollain",
+      "student": "Mohammad Javad Karimi",
+      "person": "ext:epfl:mohammad-javad-karimi",
+      "population_fingerprint": "23ca0581e852f233",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral item names Karimi,MohammadJavad, advisorsSchmidAlexandre/DehollainCatherine, EPFL issue2024, DOI10749. Co-advising preserved; no sole-adviser inference.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "a140d1182621d370c08cb93e26b96d4f17bed72a5c01b5b85786a2477b511350",
+      "source_observations_case_index": 14,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2024,
+            2024
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=2&f.dateIssued=%5B2024+TO+2024%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "63ca5cae5384e7df41f155cdb5ba4928cea1a474cc7646187459511f97b85bef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 15,
+      "row": "Charlotte Bunne | Alireza Malekhosseini",
+      "pi": "Charlotte Bunne",
+      "student": "Alireza Malekhosseini",
+      "person": "ext:epfl:alireza-malekhosseini",
+      "population_fingerprint": "5e84b8fa47b6465a",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned AIMM Visitors card names AlirezaMalekhosseini,SUMMER@EPFL. Broadvisitor2026 is compatible with hosting; no narrower PhD/degree level claimed.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "e55732481746ad0d7d171366961ac2069783e24a7ebd30f94e70f8eaa7b9d60d",
+      "source_observations_case_index": 15,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "visitor",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://aimm.epfl.ch/group/",
+              "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 16,
+      "row": "Christoph Koch | Kseniya Shastakova",
+      "pi": "Christoph Koch",
+      "student": "Kseniya Shastakova",
+      "person": "epfl_person_567f817613acda3d84d8",
+      "population_fingerprint": "a350e32f30919a1d",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both owned Koch profiles name KseniyaShastakova under current PhDStudents/Doctorant·esactuel·les. Both2026episodes support doctoral membership.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "d74a5cfa734db687b84515b35438a0fe538be96f61d04a944deaf923adf4bc49",
+      "source_observations_case_index": 16,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/christoph.koch",
+              "sha256": "8a14f23ad3b9bd54e376033ad8996bc17af53aa2700280560f982d787ed30d6f"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/christoph.koch",
+              "sha256": "c7bccc2f83de896a563139ae7a6ca560f8d0f14387b912345848d0e7358b4740"
+            },
+            {
+              "url": "https://people.epfl.ch/christoph.koch",
+              "sha256": "c7bccc2f83de896a563139ae7a6ca560f8d0f14387b912345848d0e7358b4740"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 17,
+      "row": "Clément Hongler | Vassilis Papadopoulos",
+      "pi": "Clément Hongler",
+      "student": "Vassilis Papadopoulos",
+      "person": "ext:epfl:vassilis-papadopoulos",
+      "population_fingerprint": "648dc0f18302ab3b",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned CSFT Post-Docs block names VassilisPapadopoulos. Both native postdoc relations have positive role/current membership, but the cited current list alone does not independently date their2022/2024starts; no source-proven contradiction found.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "9583ff6414b98765c69ecf6dd655ed70efc8fe7e2451920bb9b4016e45e4712b",
+      "source_observations_case_index": 17,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "postdoc",
+          "years": [
+            2022,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/csft/members/",
+              "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "postdoc",
+          "years": [
+            2024,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/csft/members/",
+              "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 18,
+      "row": "David Atienza | Hossein Taji",
+      "pi": "David Atienza",
+      "student": "Hossein Taji",
+      "person": "ext:epfl:hossein-taji",
+      "population_fingerprint": "b28c64bb2d6819e2",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral item names Taji,Hossein, advisorsAtienzaAlonsoDavid/MirandaCaleroJoséAngel, EPFL issue2026, DOI11041. Existing PI census alias used, no new identity merge.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "e340de2852c0d5d2bcb2c62f344554a623bd21ef0f01b21fff1e1e9a918f76c7",
+      "source_observations_case_index": 18,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2026+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "d813a811cbf0e319b7f4cb02e86194f656dffda61c5b6a50177682d7e4f3496b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 19,
+      "row": "Devis Tuia | Lionel Safar",
+      "pi": "Devis Tuia",
+      "student": "Lionel Safar",
+      "person": "ext:epfl:lionel-safar",
+      "population_fingerprint": "a58f1f0673fe4a25",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned ECEO own card LionelSafar DoctoralAssistant under PhDStudents; grouphead DevisTuia. Both duplicate2026relations are compatible, not separate invented people.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "2ba3c229afe022cb9092853b3548897992b72ada09620931ea109dd5a5861b0b",
+      "source_observations_case_index": 19,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/eceo/eceo/team/",
+              "sha256": "eb5f675ef18d631b5ee9f91ce0ba6eb968f06511df58fcef795aafd133ce575e"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/eceo/eceo/team/",
+              "sha256": "eb5f675ef18d631b5ee9f91ce0ba6eb968f06511df58fcef795aafd133ce575e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 20,
+      "row": "Drazen Dujic | Celia Hermoso Díaz",
+      "pi": "Drazen Dujic",
+      "student": "Celia Hermoso Díaz",
+      "person": "ext:epfl:celia-hermoso-d-az-lab-4c0aebba1e9d89f25482",
+      "population_fingerprint": "1d7473ade0707edb",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned Dujic profile current PhDStudents explicitly names CeliaHermosoDíaz;2026membership only, no programme start inference.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "ef21b052d0cd66bc1d017cc5a7f4608a2b58f9a8a28517a73d4005883b73578c",
+      "source_observations_case_index": 20,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/drazen.dujic?lang=en",
+              "sha256": "5dbfcc0d5e2c425ca73adbed99af9cc2f7f457c715d716824452ff0e72ad0e2a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 21,
+      "row": "Drazen Dujic | Takumi Iwamoto",
+      "pi": "Drazen Dujic",
+      "student": "Takumi Iwamoto",
+      "person": "ext:epfl:takumi-iwamoto-lab-869b76f637b58541235a",
+      "population_fingerprint": "5cf3a94371c71096",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Actual June2026 archived PEL own card TakumiIwamoto PositionDoctoralAssistant and named head DrazenDujic support current-at-snapshot doctoral membership2026.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "396749aa8edb1bb64cbae467d872f67b5e663bf7c58e02a10073887c449091a6",
+      "source_observations_case_index": 21,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20260610131527id_/https://www.epfl.ch/labs/pel/people_en/",
+              "sha256": "0ad0d3fe3471b520ce73e231b4cc69ba6fe1e0d317656052f20595e90137e6d8"
+            },
+            {
+              "url": "https://web.archive.org/web/20260610131527id_/https://www.epfl.ch/labs/pel/people_en/",
+              "sha256": "0ad0d3fe3471b520ce73e231b4cc69ba6fe1e0d317656052f20595e90137e6d8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 22,
+      "row": "Edoardo Charbon | Yating Zou",
+      "pi": "Edoardo Charbon",
+      "student": "Yating Zou",
+      "person": "ext:epfl:yating-zou-lab-3ece12bc290c043254b1",
+      "population_fingerprint": "056d3ffebe292709",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned AQUA own YatingZou PositionDoctoralAssistant card, named head EdoardoCharbon, supports doctoral membership2026 without borrowing other person roles.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "4a474f2e64e0155b2fca0268b34fe51125d8b5cfa2176e2ffdc8c83b7a603cde",
+      "source_observations_case_index": 22,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/aqua/people/",
+              "sha256": "0a5258e9fce6054dee84d0e60f1a8262ddbedbe759a18a0428d2d5c17ec2fb99"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/aqua/people/",
+              "sha256": "0a5258e9fce6054dee84d0e60f1a8262ddbedbe759a18a0428d2d5c17ec2fb99"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 23,
+      "row": "Emmanuel Abbé | Elena Grigorescu",
+      "pi": "Emmanuel Abbé",
+      "student": "Elena Grigorescu",
+      "person": "ext:epfl:elena-grigorescu",
+      "population_fingerprint": "037deddf5ef3b756",
+      "verdict": "fail",
+      "fixed": false,
+      "source_proven_error": true,
+      "finding": "FAIL: exact own MDS Visitors row is ElenaGrigorescu,08.2019–02.2020, whereas native visitor interval is2019–2025. Recovered2021/2023/2025plain undated repeats do not print a new/current2025visit; same source family supplies explicit2019–20episode. Preserve possible independent later hosting if separately proven; no universal absence claim.",
+      "all_native_roles_and_relations_reviewed": true,
+      "error_kind": "historical_visitor_period_extended_by_undated_archive_observations",
+      "source_proven_date_error": true,
+      "source_proven_role_error": false,
+      "source_proven_membership_error": false,
+      "source_safe_period": "Source explicitly prints August2019–February2020; retain any separately proven later episode if found during bounded class review, not a continuous2019–2025visit.",
+      "absence_not_claimed": true,
+      "full_native_row_sha256": "62ae7b753ca669c707888a885dc2140d470d87914d0900b0899ea3feb0bc3de4",
+      "source_observations_case_index": 23,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "visitor",
+          "years": [
+            2019,
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 24,
+      "row": "Giancarlo Ferrari-Trecate | Clara Galimberti",
+      "pi": "Giancarlo Ferrari-Trecate",
+      "student": "Clara Galimberti",
+      "person": "ext:epfl:clara-galimberti",
+      "population_fingerprint": "f858b1affd2069bd",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral item names Galimberti,Clara, advisorFerrariTrecateGiancarlo, EPFL issue2024 and DOI10264; supports the doctoral advising event.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "d93ff1e7f46b05b0713cb6d58949b2481e8956784eb3e4c56708f26e3ce13102",
+      "source_observations_case_index": 24,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2024,
+            2024
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=3&f.dateIssued=%5B2024+TO+2024%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "cf3d2d1dd8e6ebc1eccda344e4ed84774b19a970007590348ef5ccd2a6343aca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 25,
+      "row": "Hervé Bourlard | Sibo Tong",
+      "pi": "Hervé Bourlard",
+      "student": "Sibo Tong",
+      "person": "ext:epfl:sibo-tong",
+      "population_fingerprint": "7517056a76dfcd3f",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral item names Tong,Sibo, advisorsBourlardHervé/GarnerPhilipNeil, EPFL issue2020, DOI7896; no sole-adviser claim.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "1f29e70e1a54536cbe4f1b54ef9954e32ac4e93a6928a2bc61cde48b83eac797",
+      "source_observations_case_index": 25,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2020,
+            2020
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2020+TO+2020%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "ccb34fab2dc2b745cae898335377cbbc02abbbe7040efe8eca1f5bf3e6f5a8c5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 26,
+      "row": "Jean-Marc Odobez | Eklavya Sarkar",
+      "pi": "Jean-Marc Odobez",
+      "student": "Eklavya Sarkar",
+      "person": "ext:epfl:eklavya-sarkar",
+      "population_fingerprint": "a1d9561ee87f2400",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral item names Sarkar,Eklavya, advisorsOdobezJean-Marc/MagimaiDossMathew, EPFL issue2025, DOI11175; supports dated advising metadata only.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "8cab79ee9004764a9270a8d827bab527f0b58bcdd89f89b84075a7d7ee8697b2",
+      "source_observations_case_index": 26,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2025,
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=2&f.dateIssued=%5B2025+TO+2025%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "fe57526c504f7f9f60c1ba3221eb8f988ba7607864991f145870d014394c4ac9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 27,
+      "row": "Jean-Philippe Thiran | Baptiste Ghislain Emmanuel Hériard-Dubreuil",
+      "pi": "Jean-Philippe Thiran",
+      "student": "Baptiste Ghislain Emmanuel Hériard-Dubreuil",
+      "person": "ext:epfl:baptiste-ghislain-emmanuel-h-riard-dubreuil",
+      "population_fingerprint": "59c77b049fba95b2",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral item names Hériard-Dubreuil,BaptisteGhislainEmmanuel, advisorThiranJean-Philippe, EPFL issue2024, DOI10864. Full name and typed degree-year event agree.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "93b3db6bd0c7456993c139aa5123497777bb8a771330a6f60bdac4b3067741a2",
+      "source_observations_case_index": 27,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2024,
+            2024
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=3&f.dateIssued=%5B2024+TO+2024%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "cf3d2d1dd8e6ebc1eccda344e4ed84774b19a970007590348ef5ccd2a6343aca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 28,
+      "row": "Jean-Philippe Thiran | Lina Bacha",
+      "pi": "Jean-Philippe Thiran",
+      "student": "Lina Bacha",
+      "person": "ext:epfl:lina-bacha-lab-9b6b2004948f17d9ff18",
+      "population_fingerprint": "9bc9f1d13717c958",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned Thiran current PhDStudents block explicitly names LinaBacha; positive2026membership, no inferred degree duration.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "080ffca455e8da401f9f25c42a309ac537809c94677d7376e9c6d263c4e2499a",
+      "source_observations_case_index": 28,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/jean-philippe.thiran?lang=en",
+              "sha256": "5df5bf96dc2e8dcd13aa40c8e63d6ef3bc9179253ed54a919385aafafbd2170e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 29,
+      "row": "Jeffrey Huang | Amélie Mischler",
+      "pi": "Jeffrey Huang",
+      "student": "Amélie Mischler",
+      "person": "ext:epfl:am-lie-mischler",
+      "population_fingerprint": "061800bc45930c11",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional master-thesis item names Mischler,Amélie, advisorsHuangJeffrey/NicholsSarah/HolzGeorg-Christoph, issue2023. Correct degree/event year, not capture2026.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "c35210b79ec8697cb3f1366f2a7d5e576dde3b2237318b84c94fe57d9067fbf1",
+      "source_observations_case_index": 29,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "masters",
+          "years": [
+            2023,
+            2023
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22student+work%3A%3Amaster+thesis%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2023+TO+2023%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "5cdd60fa2034c5d9915261971a1de6766b0d85be844e09a5b1ba06ea831034e3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 30,
+      "row": "Jeffrey Huang | Laureen Hu",
+      "pi": "Jeffrey Huang",
+      "student": "Laureen Hu",
+      "person": "ext:epfl:laureen-hu",
+      "population_fingerprint": "dabb8db8f0700699",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional master-thesis item names Hu,Laureen, advisorsHuangJeffrey/PedrazziniYves/SadeghiAlexandre, issue2023; correct masters/advising point.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "6a7f680cd5429164d1aa3e8e144a712e2d7f56ae091cdcc9ccfd8639047460d9",
+      "source_observations_case_index": 30,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "masters",
+          "years": [
+            2023,
+            2023
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22student+work%3A%3Amaster+thesis%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2023+TO+2023%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "2c72b595e148d46267260d68138eb70b6343202c941810bdb4b19a5794a8b3a9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 31,
+      "row": "Jeffrey Huang | Ruojun Zhao",
+      "pi": "Jeffrey Huang",
+      "student": "Ruojun Zhao",
+      "person": "ext:epfl:ruojun-zhao",
+      "population_fingerprint": "7bc2430bb08a417c",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional master-thesis item names Zhao,Ruojun, advisorsHuangJeffrey/KaufmannVincent/ChandoKimFrederick, issue2021; correct masters/advising point.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "741f46ab13f1db13f73c4bf9f2330a2b16e810df1a9eea4f18aee61be5d0562e",
+      "source_observations_case_index": 31,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "masters",
+          "years": [
+            2021,
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22student+work%3A%3Amaster+thesis%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2021+TO+2021%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "b65cbeef30ae36d042447d6dfefd9e038698a7405cb258f56e337bbb2cfab616"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 32,
+      "row": "Katerina Argyraki | Petr Sícho",
+      "pi": "Katerina Argyraki",
+      "student": "Petr Sícho",
+      "person": "ext:epfl:petr-s-cho",
+      "population_fingerprint": "f51ddc007af394af",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both owned NAL body variants give own PetrSícho Student card under assistants, with KaterinaArgyraki professor context. Genericstudent2026 does not infer PhD or personal programme.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "7e53acb870e6f9662d9ad5e1af5f08f7b7079ba12057af931e9f589652c1dee8",
+      "source_observations_case_index": 32,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/nal/people/",
+              "sha256": "791762b806f3557a27eb8c519bd9315ce9f832ecfdc73eb6b6113b3d430e62ba"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/nal/people/#content",
+              "sha256": "e4492a1b2feb80663ca77dfde5ea2de75879707607078341ef261f1b90378c54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 33,
+      "row": "Maher Kayal | Denis Sallin",
+      "pi": "Maher Kayal",
+      "student": "Denis Sallin",
+      "person": "ext:epfl:denis-sallin",
+      "population_fingerprint": "a373b6fd036b752c",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral item names Sallin,Denis, advisorsKayalMaher/KoukabAdil, EPFL issue2016, DOI6869; actual in-window doctoral event, not capture-year membership.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "299593c5c8e1070f359ce483ec6deae873bd540ebccdba79961ad3e96d07377f",
+      "source_observations_case_index": 33,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2016,
+            2016
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2016%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "8ad5bdd60ef6edc25b1ae6f409311d666e609c61ceaedfa6eddfa241d1d9d449"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 34,
+      "row": "Martin Vetterli | Mitra Fatemi",
+      "pi": "Martin Vetterli",
+      "student": "Mitra Fatemi",
+      "person": "epfl_person_776ef929e0942cfc13fe",
+      "population_fingerprint": "ff63d2127104cedc",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both owned Vetterli profiles print MitraFatemi(2016) under PastEPFLPhDStudents; same-person MARC authorSCIPER201745/directorVetterli/EPFL2016/DOI6986 agrees. No president/reader role borrowed.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "6d132accfdf7585adc927e56546e0d893ee279b2a58bb59cc812bfed8e36afdf",
+      "source_observations_case_index": 34,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2016,
+            2016
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/martin.vetterli",
+              "sha256": "c7cd27f5585a39297afbeb6685396ccc6f73ab6a3b90535756a26e0376ea2116"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "phd_alumnus",
+          "years": [
+            2016
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/107537?lang=en",
+              "sha256": "1cebbacbbb5b9fcaf7067c541892e4f2b45f0ac48105d762e1f5564ef30b6708"
+            },
+            {
+              "url": "https://people.epfl.ch/107537?lang=en",
+              "sha256": "1cebbacbbb5b9fcaf7067c541892e4f2b45f0ac48105d762e1f5564ef30b6708"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "thesis_adviser",
+          "role": "phd",
+          "years": [
+            2016
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/40200",
+              "sha256": "e8f19f9a18e6eab9c3f7413daa8bbf8d2848315399b14dcb2c3e897d300ee765"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/40200",
+              "sha256": "e8f19f9a18e6eab9c3f7413daa8bbf8d2848315399b14dcb2c3e897d300ee765"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/40200",
+              "sha256": "e8f19f9a18e6eab9c3f7413daa8bbf8d2848315399b14dcb2c3e897d300ee765"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/40200",
+              "sha256": "e8f19f9a18e6eab9c3f7413daa8bbf8d2848315399b14dcb2c3e897d300ee765"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/40200",
+              "sha256": "e8f19f9a18e6eab9c3f7413daa8bbf8d2848315399b14dcb2c3e897d300ee765"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 35,
+      "row": "Michael Unser | Youssef Haouchat",
+      "pi": "Michael Unser",
+      "student": "Youssef Haouchat",
+      "person": "ext:epfl:youssef-haouchat-lab-8883af7c38eb1c5cfe3a",
+      "population_fingerprint": "3fd7518357e007de",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned Unser French Doctorant·esactuel·les explicitly names YoussefHaouchat; positive current2026doctoral membership.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "b6751737d4edc4476337c6b5b59a026cde69a8adb12f071a9ab1612ad406103a",
+      "source_observations_case_index": 35,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/michael.unser",
+              "sha256": "269eb7d1747402e6de455a1e4596437c6081f2ee29923e317d06ddfc90929ee5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 36,
+      "row": "Michel Bierlaire | Cloe Cortes Balcells",
+      "pi": "Michel Bierlaire",
+      "student": "Cloe Cortes Balcells",
+      "person": "ext:epfl:cloe-cortes-balcells",
+      "population_fingerprint": "4116d32606a6c6c5",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional doctoral item names CortesBalcells,Cloe, advisorsBierlaireMichel/KrügerRico, EPFL issue2025, DOI10918; supports typed advising event.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "5651ef903450f9eb29d83dcfa17883d6d8b475d333ee7feb9b19b5ed155a9713",
+      "source_observations_case_index": 36,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2025,
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22thesis%3A%3Adoctoral+thesis%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2025+TO+2025%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "214afffa0a57ecc6b5386c7f699e1dc53059779ec6a27fd53873d3474d015246"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 37,
+      "row": "Olaf Blanke | Maham Cheema",
+      "pi": "Olaf Blanke",
+      "student": "Maham Cheema",
+      "person": "ext:epfl:maham-cheema",
+      "population_fingerprint": "380b29f75bb01a22",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Own Blanke page says MahamCheema ScientificAssistant under named laboratory directorOlafBlanke. Broadmember2026 is compatible; adjacent DoctoralAssistant is another person.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "0871ed93ffee6e44363939ad030321e2aa5717fc0f5661e88494a303a0b26301",
+      "source_observations_case_index": 37,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "member",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/lnco/index-html/blanke-lab-team/",
+              "sha256": "ec4cb6c59d7fe31a3429daff18f73d51bc4af187cb257291f938a22a92587fbf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 38,
+      "row": "Paolo Ienne | Shabnam Sheikhha",
+      "pi": "Paolo Ienne",
+      "student": "Shabnam Sheikhha",
+      "person": "ext:epfl:shabnam-sheikhha",
+      "population_fingerprint": "3b5c16f04f89138b",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Actual June2021 LAP archive puts ShabnamSheikhha ExternalStudent under GuestStudents,guestPhDstudentsandInterns with directorPaoloIenne. Visiting student2021 supported without permanentPhD/degree-level inference.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "28e980b49cd6d30630f8f30fb21f66efc6ec46f083d984683c13a8e1b01761e6",
+      "source_observations_case_index": 38,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "visiting",
+          "years": [
+            2021,
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20210614210912id_/https://www.epfl.ch/labs/lap/people/",
+              "sha256": "0e60b7747184846afd352584b5585ef9ecb471851a6088f38e604f8558bfb4aa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 39,
+      "row": "Philippe Schwaller | Amin Mansouri",
+      "pi": "Philippe Schwaller",
+      "student": "Amin Mansouri",
+      "person": "epfl_person_fb118182f0d88c0d66fc",
+      "population_fingerprint": "66e42a0584c8490e",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both owned Schwaller current doctoral profiles name AminMansouri; own team card SinceApril2025, co-supervisedProfCaglarGulcehre agrees with current2026episode. No sole-adviser/degree-start inference.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "a83f2933c056024ab4b630e3c0bdefe43b5339d92ef57610d16c26a9d9b10f4b",
+      "source_observations_case_index": 39,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/philippe.schwaller",
+              "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://schwallergroup.github.io/team.html",
+              "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/philippe.schwaller",
+              "sha256": "f61082d6e7ae745c4619e6adde255ac0f70ec0987378a9714d27246fb573f334"
+            },
+            {
+              "url": "https://people.epfl.ch/philippe.schwaller",
+              "sha256": "f61082d6e7ae745c4619e6adde255ac0f70ec0987378a9714d27246fb573f334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 40,
+      "row": "Pierre Vandergheynst | Kyle Michael Matoba",
+      "pi": "Pierre Vandergheynst",
+      "student": "Kyle Michael Matoba",
+      "person": "epfl_person_583c2c4b155f1ac98fba",
+      "population_fingerprint": "2a920a1326890471",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both owned Vandergheynst profiles print KyleMichaelMatoba(2024); same-person MARC authorSCIPER312224/directorsVandergheynst+Fleuret/EPFL2024/DOI10384 agrees. Metadata only, no thesis content.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "1fbd06b2a944d5a1471513974ee82e99f4a329332243cb78c552f19fecf1eb82",
+      "source_observations_case_index": 40,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2024,
+            2024
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/pierre.vandergheynst",
+              "sha256": "3e670c1db403ab7979a6cb8b747fd7c52138bcbe8130fd14732e43d29ad813ba"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "phd_alumnus",
+          "years": [
+            2024
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+              "sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2"
+            },
+            {
+              "url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+              "sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "thesis_adviser",
+          "role": "phd",
+          "years": [
+            2024
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/36500",
+              "sha256": "50cc8cf121495faaa4c4f2a720c24b5b0ef8373180a2ff1972aa533a98fd67a4"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/36500",
+              "sha256": "50cc8cf121495faaa4c4f2a720c24b5b0ef8373180a2ff1972aa533a98fd67a4"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/36500",
+              "sha256": "50cc8cf121495faaa4c4f2a720c24b5b0ef8373180a2ff1972aa533a98fd67a4"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/36500",
+              "sha256": "50cc8cf121495faaa4c4f2a720c24b5b0ef8373180a2ff1972aa533a98fd67a4"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/36500",
+              "sha256": "50cc8cf121495faaa4c4f2a720c24b5b0ef8373180a2ff1972aa533a98fd67a4"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/36500",
+              "sha256": "50cc8cf121495faaa4c4f2a720c24b5b0ef8373180a2ff1972aa533a98fd67a4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 41,
+      "row": "Pierre Vandergheynst | Stanislav Sergeev",
+      "pi": "Pierre Vandergheynst",
+      "student": "Stanislav Sergeev",
+      "person": "epfl_person_e95f101e6bdde38bb58f",
+      "population_fingerprint": "1cc342da4b0d0f7f",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both owned Vandergheynst profiles print StanislavSergeev(2022) under PastEPFLPhDStudents; doctoral/advising2022point supported, no capture2026programme.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "ca205d2e07573930b308d392c70eefa7352c334e7ed1039c7c2ae1942e308ba2",
+      "source_observations_case_index": 41,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2022,
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/pierre.vandergheynst",
+              "sha256": "3e670c1db403ab7979a6cb8b747fd7c52138bcbe8130fd14732e43d29ad813ba"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "phd_alumnus",
+          "years": [
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+              "sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2"
+            },
+            {
+              "url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+              "sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 42,
+      "row": "Rachid Guerraoui | Gal Sela",
+      "pi": "Rachid Guerraoui",
+      "student": "Gal Sela",
+      "person": "ext:epfl:gal-sela",
+      "population_fingerprint": "de5b07e9bb4a980e",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Actual January2026 DCL archive own GalSela Scientist card with RachidGuerraoui professor context supports research_staff2026; no doctoral claim borrowed.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "e356ad3d35b07e958d15b81fc422c2812714ba437aefed788e2b7013d59b4940",
+      "source_observations_case_index": 42,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "research_staff",
+          "years": [
+            2026,
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20260121195223id_/https://dcl.epfl.ch/site/people",
+              "sha256": "83a985626e17d38fe63095c03005a0a2a09438ca83b899601e6c0a1b389cbdfb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 43,
+      "row": "Robert West | Léo Meynent",
+      "pi": "Robert West",
+      "student": "Léo Meynent",
+      "person": "ext:epfl:l-o-meynent-lab-7f4e60d0c3c6c8b1ebf9",
+      "population_fingerprint": "7ffe58f050bb1746",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned DLAB primary places LéoMeynent under Until2022/MSSemesterProjectStudents; own West institutional profile supplies lab ownership. Endpoint/cohort observation2022, not conferral/programme span.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "3ef39d1ae47e589ce5f645c7cd3b6c0d9534cdc32d0cf9fca5a87c7c179ba27d",
+      "source_observations_case_index": 43,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "masters",
+          "years": [
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://dlab.epfl.ch/people",
+              "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f"
+            },
+            {
+              "url": "https://dlab.epfl.ch/people",
+              "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f"
+            },
+            {
+              "url": "https://dlab.epfl.ch/people",
+              "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f"
+            },
+            {
+              "url": "https://people.epfl.ch/robert.west",
+              "sha256": "1de780a33182aff11167ec7c7333fd1a56c4e0d32427219c03a2430f7eed3011"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 44,
+      "row": "Robert West | Yujia Zheng",
+      "pi": "Robert West",
+      "student": "Yujia Zheng",
+      "person": "ext:epfl:yujia-zheng",
+      "population_fingerprint": "d702504fda2bb10a",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned DLAB Until2020/Interns row says YujiaZheng(UESTC). Positive EPFL-hosted internship2020 retained with external-home context; no EPFLdegree claim.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "94b4ae72a28943ceafba9294e37709ef3bd80e8705d8b32bdf876e40b5ce9737",
+      "source_observations_case_index": 44,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "intern",
+          "years": [
+            2020
+          ],
+          "sources": [
+            {
+              "url": "https://dlab.epfl.ch/people",
+              "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 45,
+      "row": "Rüdiger Urbanke | Kirill Ivanov",
+      "pi": "Rüdiger Urbanke",
+      "student": "Kirill Ivanov",
+      "person": "epfl_person_d7c0aa4e324674e09714",
+      "population_fingerprint": "9da0f180a3f9b241",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Both owned Urbanke profiles print KirillIvanov(2022); same-person institutional MARC authorSCIPER279692/directorUrbanke/EPFL2022/DOI8989 agrees. Only academic metadata inspected, no research contents.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "0aa39467addfbc2c433edfd13e32ce5383ee536979d7df64508df5df281be4eb",
+      "source_observations_case_index": 45,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2022,
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/rudiger.urbanke",
+              "sha256": "2ac87e078e1f7a47e9094f90ab7f0429a4208b43c4c4f59673287ff2341214cb"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "phd_alumnus",
+          "years": [
+            2022
+          ],
+          "sources": [
+            {
+              "url": "http://people.epfl.ch/rudiger.urbanke",
+              "sha256": "1152cb4c4f56980e3f248261bdb1d27c38b279992c737aa5139e2a6ff91a0aa4"
+            },
+            {
+              "url": "http://people.epfl.ch/rudiger.urbanke",
+              "sha256": "1152cb4c4f56980e3f248261bdb1d27c38b279992c737aa5139e2a6ff91a0aa4"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "thesis_adviser",
+          "role": "phd",
+          "years": [
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/27800",
+              "sha256": "6bdbbad12a6c1779d9cbd0a64e7880ed3deb773c658ec8d13acb46298fee71c1"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/27800",
+              "sha256": "6bdbbad12a6c1779d9cbd0a64e7880ed3deb773c658ec8d13acb46298fee71c1"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/27800",
+              "sha256": "6bdbbad12a6c1779d9cbd0a64e7880ed3deb773c658ec8d13acb46298fee71c1"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/27800",
+              "sha256": "6bdbbad12a6c1779d9cbd0a64e7880ed3deb773c658ec8d13acb46298fee71c1"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/27800",
+              "sha256": "6bdbbad12a6c1779d9cbd0a64e7880ed3deb773c658ec8d13acb46298fee71c1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 46,
+      "row": "Sandro Carrara | Marco Scarpetta",
+      "pi": "Sandro Carrara",
+      "student": "Marco Scarpetta",
+      "person": "ext:epfl:marco-scarpetta-lab-6894dfb69c6c55c02b62",
+      "population_fingerprint": "1a044eef05a366ea",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned Carrara OtherStudents compound PhDStudentsinremote/GuestPhDStudents row explicitly names MarcoScarpetta(2022). Genericstudent conservatively preserves hosting and subtype uncertainty without forced permanentPhD/visiting degree claim.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "70ad90129f469359fba5917e14e22626e31e095c8d399b71bc1c53156d9aeb02",
+      "source_observations_case_index": 46,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "student",
+          "years": [
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/sandro.carrara?lang=en",
+              "sha256": "5203ae569ab472aa40a587ce8a73f767a1cfb0a295e884590986550951030fef"
+            },
+            {
+              "url": "https://people.epfl.ch/sandro.carrara?lang=en",
+              "sha256": "5203ae569ab472aa40a587ce8a73f767a1cfb0a295e884590986550951030fef"
+            },
+            {
+              "url": "https://people.epfl.ch/sandro.carrara?lang=en",
+              "sha256": "5203ae569ab472aa40a587ce8a73f767a1cfb0a295e884590986550951030fef"
+            },
+            {
+              "url": "https://people.epfl.ch/sandro.carrara?lang=en",
+              "sha256": "5203ae569ab472aa40a587ce8a73f767a1cfb0a295e884590986550951030fef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 47,
+      "row": "Sandro Carrara | Myriam Briki",
+      "pi": "Sandro Carrara",
+      "student": "Myriam Briki",
+      "person": "epfl_person_7b3f2ddd510779c9afc7",
+      "population_fingerprint": "9ea61f1085ca5ca9",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned Carrara separate current PhDStudents block explicitly names MyriamBriki. No compound remote/Guest qualifier appears in this own current block;2026Phi membership supported.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "bf2d55c00aa17e3c6524adb82b9a3f6d1d86c99c022bbf92f61383318b3f815b",
+      "source_observations_case_index": 47,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2026
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/sandro.carrara?lang=en",
+              "sha256": "5203ae569ab472aa40a587ce8a73f767a1cfb0a295e884590986550951030fef"
+            },
+            {
+              "url": "https://people.epfl.ch/sandro.carrara?lang=en",
+              "sha256": "5203ae569ab472aa40a587ce8a73f767a1cfb0a295e884590986550951030fef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 48,
+      "row": "Viktor Kuncak | Charline Montial",
+      "pi": "Viktor Kuncak",
+      "student": "Charline Montial",
+      "person": "ext:epfl:charline-montial",
+      "population_fingerprint": "a790260e3e6ab247",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Exact institutional master-thesis item names Montial,Charline, advisorsMorandAntoine/JobstmannBarbara/KuncakViktor, issue2022-04-23. Correctmasters advising event and year.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "48c93d7cda5468f9be22113a32d7d0d63c004ee6eb66f5cf05795db67c8f4baf",
+      "source_observations_case_index": 48,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "masters",
+          "years": [
+            2022,
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.type%3A%22student+work%3A%3Amaster+thesis%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2022+TO+2022%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+              "sha256": "6674b96e4937f6e9ac680b03bf7ab2b53be52d815b77da947d72e45fbcf569d7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_index": 49,
+      "row": "Volkan Cevher | Baran Gözcü",
+      "pi": "Volkan Cevher",
+      "student": "Baran Gözcü",
+      "person": "epfl_person_8a05f32fd943fbb3f10d",
+      "population_fingerprint": "1117d17844afc846",
+      "verdict": "pass",
+      "fixed": false,
+      "source_proven_error": false,
+      "finding": "Owned LIONS alumni own BaranGözcü row prints2013–2019; later ETHZjobs are separate destinations. Owned pastPhD2019 and same-person MARC authorSCIPER200700/directorCevher/EPFL2019/DOI9651 corroborate. No destination or capture year used as group period.",
+      "all_native_roles_and_relations_reviewed": true,
+      "full_native_row_sha256": "316b7eb8c7f87ac502056ffe3928e5df9baea50a6a6558b9fb13e207396d8b6a",
+      "source_observations_case_index": 49,
+      "relations_reviewed": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2013,
+            2019
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/lions/people/",
+              "sha256": "756c6602a7b0a6e9b506129c71035dbd9ea0e1f95306521d9f79bd2274e783d0"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "researched_membership",
+          "role": "phd_alumnus",
+          "years": [
+            2019
+          ],
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/volkan.cevher?lang=en",
+              "sha256": "9171c0bc18a8329c95ef547706eb903f50eeb3b11e566d1677585cc5776729ae"
+            },
+            {
+              "url": "https://people.epfl.ch/volkan.cevher?lang=en",
+              "sha256": "9171c0bc18a8329c95ef547706eb903f50eeb3b11e566d1677585cc5776729ae"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "thesis_adviser",
+          "role": "phd",
+          "years": [
+            2019
+          ],
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+              "sha256": "2a0a555bee635da418912317129a1fa716f13cbab25f216e8555d6afd9d9472b"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+              "sha256": "2a0a555bee635da418912317129a1fa716f13cbab25f216e8555d6afd9d9472b"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+              "sha256": "2a0a555bee635da418912317129a1fa716f13cbab25f216e8555d6afd9d9472b"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+              "sha256": "2a0a555bee635da418912317129a1fa716f13cbab25f216e8555d6afd9d9472b"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+              "sha256": "2a0a555bee635da418912317129a1fa716f13cbab25f216e8555d6afd9d9472b"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failure_sample_indices": [
+    23
+  ],
+  "source_class_findings": [
+    {
+      "pi": "Emmanuel Abbé",
+      "source_url": "https://www.epfl.ch/labs/mds/members/",
+      "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+      "section": "Visitors",
+      "exact_original_person_row": {
+        "literal_raw_HTML": "<li>Elena Grigorescu, 08.2019 &#8211; 02.2020</li>",
+        "raw_byte_offset": 48120,
+        "person_local_quote": "Elena Grigorescu, 08.2019 – 02.2020"
+      },
+      "native_before": {
+        "person": "ext:epfl:elena-grigorescu",
+        "name": "Elena Grigorescu",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2019,
+              2025
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Visitors Elena Grigorescu"
+              }
+            ]
+          }
+        ]
+      },
+      "consulted_historical_originals": [
+        {
+          "observation_year": 2021,
+          "archive_url": "https://web.archive.org/web/20210301192912id_/https://www.epfl.ch/labs/mds/members/",
+          "sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "original_binding": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-r11-elena-original-79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+            "sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b"
+          },
+          "person_local_quote": "Elena Grigorescu",
+          "section": "Visitors",
+          "date_printed_in_own_row": null,
+          "same_source_list": "Enric Boix / Elena Grigorescu / Min Ye",
+          "currentness_qualification": "Plain undated visitor list unchanged across2021/2023/2025; no current label, appointment date or separately dated repeat visit. Later same source family explicitly dates the Elena visit2019–02.2020; archive capture alone does not establish another visit."
+        },
+        {
+          "observation_year": 2023,
+          "archive_url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+          "sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "original_binding": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-r11-elena-original-31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+            "sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903"
+          },
+          "person_local_quote": "Elena Grigorescu",
+          "section": "Visitors",
+          "date_printed_in_own_row": null,
+          "same_source_list": "Enric Boix / Elena Grigorescu / Min Ye",
+          "currentness_qualification": "Plain undated visitor list unchanged across2021/2023/2025; no current label, appointment date or separately dated repeat visit. Later same source family explicitly dates the Elena visit2019–02.2020; archive capture alone does not establish another visit."
+        },
+        {
+          "observation_year": 2025,
+          "archive_url": "https://web.archive.org/web/20250108134259id_/https://www.epfl.ch/labs/mds/members/",
+          "sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "original_binding": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-r11-elena-original-9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+            "sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d"
+          },
+          "person_local_quote": "Elena Grigorescu",
+          "section": "Visitors",
+          "date_printed_in_own_row": null,
+          "same_source_list": "Enric Boix / Elena Grigorescu / Min Ye",
+          "currentness_qualification": "Plain undated visitor list unchanged across2021/2023/2025; no current label, appointment date or separately dated repeat visit. Later same source family explicitly dates the Elena visit2019–02.2020; archive capture alone does not establish another visit."
+        }
+      ],
+      "finding": "Native2019–2025visitor range contradicts own explicitly dated08.2019–02.2020visit. Repeated undated2021/2023/2025plain-name visitor blocks contain no independently dated/current new visit. No universal2025absence claimed.",
+      "next_action": "After preserving this fixed audit, independently inspect the bounded23-member MDS source/date family and all registered positive originals; preserve independently supported later episodes, freeze one exact repair batch, then follow existing fixed-seed/fresh-independent-review protocol. No broad school sweep."
+    }
+  ],
+  "compatible_underclassification_leads": [
+    {
+      "sample_index": 13,
+      "name": "Ana-Maria Cretu",
+      "actual_title": "Postdoctoral Researcher",
+      "native_role": "member",
+      "not_counted_as_failure": true
+    },
+    {
+      "sample_index": 15,
+      "name": "Alireza Malekhosseini",
+      "actual_title": "Visitors / SUMMER@EPFL",
+      "native_role": "visitor",
+      "not_counted_as_failure": true
+    },
+    {
+      "sample_index": 37,
+      "name": "Maham Cheema",
+      "actual_title": "Scientific Assistant",
+      "native_role": "member",
+      "not_counted_as_failure": true
+    }
+  ],
+  "limitations": [
+    "AnastasiaBolotnikova2022–25, Ana-MariaCretu2024–26 and VassilisPapadopoulos2022/2024–26 interval starts/endpoints are not fully independently dated by the cited latest original bodies. Their own roles/positive group associations are supported; none of those sources prints a contradictory individual period, so missing proof alone is not counted as an error.",
+    "Generic staff/member/visitor labels are compatible broad roles. No doctoral status inferred from honorificDr, third-party degree home, neighboring card, destination job or undated capture.",
+    "Legacy condensed/ellipsis native excerpts remain provenance, not certified verbatim quotations. Actual same-person institutional metadata records and own roster/doctoral blocks supplied judgments."
+  ],
+  "prohibited_content_not_inspected": [
+    "full_theses_or_PDF_text",
+    "cryptographic_methods_proofs_or_attack_research",
+    "Cloudflare_email_decoding",
+    "images_or_faces"
+  ],
+  "scientific_source_mutations": 0,
+  "native_mutations": 0,
+  "recall_mutations": 0,
+  "canonical_audit_mutations": 0,
+  "final_stage6_signoff": false,
+  "recall_signoff": false,
+  "prior_verdicts_carried_forward": false,
+  "private_audit_recording": {
+    "private_evidence_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/audit-stores/epfl/evidence.sqlite",
+    "backup_binding": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-final-students50-r11-before-private-audit.sqlite",
+      "sha256": "c30a0d9ff0c128552beeb9ef6d1be74568fe54763a0a2a42ebe7cd3ec912d588"
+    },
+    "before_audit_runs": 15,
+    "after_audit_runs": 16,
+    "new_audit_run_id": 16,
+    "all15prior_rows_exactly_preserved": true,
+    "recorded_via": "stage_audit.record",
+    "reviewer": "codex-epfl-v2-recall-review-20261220",
+    "seed": "621b307a2727abda",
+    "sample_hash": "e6c7c59cceb40499",
+    "recorded_verdicts_binding": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-final-students50-r11-private-recorded-verdicts.json",
+      "sha256": "329bfb4b8765c12e5b8a713501900653ff4e46cc20a9785cba0c20758e07039b"
+    },
+    "findings": [
+      "Emmanuel Abbé: students audit failed row Emmanuel Abbé | Elena Grigorescu is not fixed yet (fix it, then record fixed)"
+    ],
+    "counts": {
+      "audit_students_rows": 4912,
+      "audit_students_sample": 50,
+      "audit_students_failed": 1,
+      "audit_students_seed": "621b307a2727abda"
+    },
+    "canonical_audit_or_scientific_store_written": false
+  },
+  "commit_status": "Uncommitted report as explicitly required until generic finish; code/index pin unchanged by reviewer.",
+  "source_receipt_qualification": "Complete66original receipts,full50native rows and curated source metadata remain in the exact hash-bound bindings above;this report states per-row verdicts,relation/source bindings and limits without duplicating those artifacts."
+}
