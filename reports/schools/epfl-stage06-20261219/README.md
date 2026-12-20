@@ -4,9 +4,11 @@ The owner requested school-by-school work in table order. EPFL remains first; CM
 
 ## Current result
 
-The latest completed isolated native rebuild (Slurm **33021825**, producer `2103c18324d622b844d68660ee94ba5a3902b090`) has 174 PIs and 3,987 PI–member pairs. A final rebuild will include five additional independently approved dated alumni and one guarded year correction. Stages 0–5 pass with zero open items and no waivers. Stage 6 still fails: the final recall worksheet has not been filled or independently signed. The canonical native package and progress table have not been promoted.
+The latest completed isolated native rebuild (Slurm **33022393**, producer `079d9a05c001e000d3d544f6090aabdf25ac805d`) has 174 PIs and 3,992 PI–member pairs. Stages 0–5 pass with zero open items and no waivers. Stage 6 remains incomplete: the fresh precision audit failed, and final recall has not been completed or independently signed. The canonical native package and progress table have not been promoted.
 
-The independent 50-row precision audit of this candidate found **3 failures / 47 passes**, exceeding the fixed two-error limit. Its original round must be preserved as failed. Confirmed failures concern a mixed-section role, a visiting PhD misclassified as an EPFL PhD, and a visitor’s dates borrowed from a neighboring entry. The independently reviewed 85-case class repair is now recorded in the authoritative store and verified in the rebuilt native candidate. Its fresh 20-case check had zero errors. A fresh final draw follows the last consolidated rebuild. The unchanged pass bar must not be weakened.
+The first independent 50-row precision audit found **3 failures / 47 passes**. Its 85-case source-reviewed class repair was recorded and verified, with zero errors in a fresh 20-case check. Following the five dated Wyart alumni additions and guarded Favero correction, the R6 fresh 50-row audit found **8 failures / 42 passes** (sample hash `ecd93c46c7aef904`). Both failed rounds remain preserved. R6 reveals inherited observation dates being used as advising years, including alumni captured in 2026. The full inherited class contains 1,129 member records; 1,128 carry academic-adviser 2026 claims across 113 PIs. This is an affected-class inventory, not a claim that every row is wrong.
+
+The independent eight-case source review supplies seven explicit owned-profile completion-year facts and holds Eray Molla's 2015 presentation versus 2016 bibliographic issue as distinct events. No active 2016 membership is inferred from publication year. Source-backed earlier or later lab observations must remain distinct. A read-only private probe captured all 3,992 whole-member preimages; guarded multi-episode corrections require exact matching inputs and hashed quoted sources. The fixed audit and recall bars are unchanged.
 
 ## Evidence-store work already recorded
 
@@ -32,11 +34,11 @@ The recall reader also needed a functional HTML fix: an empty SVG script had swa
 
 The private overlay preserves canonical native data, collection, caches and shared audit slices. The original EPFL collection was recovered byte-for-byte from an existing immutable project archive after its legacy runtime path was missing. SHA-256: `f3d5224cd86e44520004ac1cdefe54c7da64852da3fd550bf6c80f3be0a77637`. Recovery was into the private candidate only.
 
-Earlier jobs 33021003 and 33021021 failed because of the missing legacy collection and inherited runtime paths. The committed verification script now asserts that native outputs and audit aggregates resolve inside the private candidate. Jobs 33021029, 33021125 and 33021825 completed successfully. Failed-round native products and the private audit database are preserved before replacement. Their different populations represent successive evidence corrections; audits are bound to the precise final input hashes and cannot be transferred between builds.
+Earlier jobs 33021003 and 33021021 failed because of the missing legacy collection and inherited runtime paths. The committed verification script now asserts that native outputs and audit aggregates resolve inside the private candidate. Jobs 33021029, 33021125, 33021825 and 33022393 completed successfully. The R6 native package, failed sample and private audit database are preserved under the private `audit-history/native-round6` directory; `native-round6-preservation.json` records their hashes. Failed-round native products and the private audit database are preserved before replacement. Their different populations represent successive evidence corrections; audits are bound to the precise final input hashes and cannot be transferred between builds.
 
 ## Required closeout
 
-1. Completed: preserve the failed 50-row round, independently review the full affected class, and record approved class and dated-alumni corrections through the evidence store.
+1. Preserve both failed precision rounds; complete independent full inherited-date class review and record only source-approved episode corrections through the evidence store.
 2. Rebuild privately from committed inputs and perform a fresh independent precision draw.
 3. Draw a fresh stratified 30-PI recall sample after the final rebuild. Read complete original member pages, retain unresolved scope honestly, and obtain independent signoff. Fixed bars: R1 ≥ 0.90, U ≤ 0.60, R2 ≥ 0.35, X ≤ 0.20, Z ≤ 0.05.
 4. Complete repository checks and controlled landing; promote the exact verified native package and its bound recall evidence while preserving other sessions’ work.
