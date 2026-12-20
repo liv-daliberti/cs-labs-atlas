@@ -42,3 +42,23 @@ def test_an_empty_census_is_fine_when_the_reviewed_additions_hold_the_faculty(tm
     add.parent.mkdir(parents=True, exist_ok=True)
     add.write_bytes(b'x' * 5000)
     preflight.check('sjtu', root=tmp_path)
+
+
+@pytest.mark.parametrize('school', ['princeton', 'cmu', 'epfl', 'mit'])
+def test_missing_legacy_collection_fails_before_build(tmp_path, monkeypatch, school):
+    monkeypatch.setattr(P, 'SITE_DATA', tmp_path / 'legacy-site')
+    missing = P.SITE_DATA / f'collection-{school}.json.gz'
+    assert dict(preflight.problems(school, root=tmp_path))[str(missing)] == 'missing'
+    missing.parent.mkdir()
+    missing.write_bytes(b'x' * 500)
+    assert str(missing) not in dict(preflight.problems(school, root=tmp_path))
+
+
+def test_existing_school_collection_takes_precedence_over_legacy_fallback(tmp_path, monkeypatch):
+    monkeypatch.setattr(P, 'SITE_DATA', tmp_path / 'legacy-site')
+    own = P.data('collection.json.gz', 'princeton', root=tmp_path)
+    own.parent.mkdir(parents=True, exist_ok=True)
+    own.write_bytes(b'x' * 120)
+    assert dict(preflight.problems('princeton', root=tmp_path))[str(own)].startswith('a stub: 120 bytes')
+    own.write_bytes(b'x' * 500)
+    assert str(own) not in dict(preflight.problems('princeton', root=tmp_path))

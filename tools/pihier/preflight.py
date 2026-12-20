@@ -9,11 +9,12 @@ import atlas_paths as P
 
 MIN_BYTES = {'census-faculty.json': 300, 'collection.json.gz': 300, 'openalex-sweep.sqlite': 4096}   # smaller than this is a stub, not the input (the smallest real census file is 466 bytes in a test fixture, 39 kB in production)
 ADDITIONS_MIN = 1000   # a school whose faculty all sit in reviewed census-additions.json (SJTU) legitimately has an empty census-faculty.json (153 bytes)
+LEGACY_SITE_COLLECTIONS = {'princeton', 'cmu', 'epfl', 'mit'}
 ALL_SCHOOLS = ('census-faculty.json',)
 REQUIRED = {   # data name -> schools whose build opens it (an absent school key means "not required for that school")
     'census-faculty.json': None,   # every school
     'openalex-sweep.sqlite': {'berkeley', 'cmu', 'hkust', 'mit', 'ntu', 'princeton', 'stanford', 'zju'},
-    'collection.json.gz': {'berkeley', 'hkust', 'ntu', 'stanford', 'zju'},
+    'collection.json.gz': {'berkeley', 'hkust', 'ntu', 'stanford', 'zju'} | LEGACY_SITE_COLLECTIONS,
 }
 
 
@@ -35,6 +36,10 @@ def problems(school, root=None):
     out = []
     for name in required_for(school):
         path = Path(P.data(name, school, root=root)) if root is not None else Path(P.data(name, school))
+        if name == 'collection.json.gz' and school in LEGACY_SITE_COLLECTIONS and not path.exists():
+            # Match census.load's fallback. Archive cleanup can remove this file
+            # even while the school's native products and gates remain present.
+            path = P.SITE_DATA / f'collection-{school}.json.gz'
         if not path.exists():
             out.append((str(path), 'missing'))
         elif path.stat().st_size < MIN_BYTES.get(name, 1):
