@@ -619,7 +619,9 @@ def draw_once(school, directory, drawn_by):
                     if dst.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
                         raise ValueError('Private audit backup failed its integrity check')
         population = {key: value[0] for key, value in A.population(school, 'students').items()}
-        seed = hashlib.sha256(json.dumps(population, sort_keys=True).encode()).hexdigest()[:16]
+        # Match the existing audit protocol: keep the precommitted seed across
+        # repairs while drawing a new unjudged document on changed facts.
+        seed = (A.load(school, 'students') or {}).get('seed') or hashlib.sha256(json.dumps(population, sort_keys=True).encode()).hexdigest()[:16]
         precision = A.draw(school, 'students', worker=drawn_by, n=50, seed=seed)
         if precision.get('verdicts') or precision.get('reviewer'):
             raise ValueError('A judged precision draw already exists on this population; resume that review')

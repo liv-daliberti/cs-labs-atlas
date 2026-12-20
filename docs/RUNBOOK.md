@@ -310,7 +310,12 @@ closeout retains its onboarding restriction.
    `CS_ATLAS_EVIDENCE_DIR` to the private audit-store copy under scratch only for
    audit operations. Never use that override to record scientific repairs.
    Existing draw files and private audit history are preserved; a repeat resumes
-   the original draws. Reuse unchanged source facts, never old final verdicts.
+   the original draws. After a scientific repair, precision retains the prior
+   precommitted seed, as the existing stage-audit tool does. Changed facts receive
+   a new unjudged audit and a complete independent reread. The tool recomputes
+   sample IDs from the final population and must-draw rules; never force old IDs.
+   Recall is drawn anew after the final native build. Reuse unchanged source
+   facts, never old final verdicts.
    Keep the code checkout pinned from sealing through `finish`; write final
    review reports during the run and commit them after finishing. A report-only
    commit is not a reason to rebuild native data: use the sealed code snapshot

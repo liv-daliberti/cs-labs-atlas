@@ -448,6 +448,33 @@ def test_stage06_draw_refuses_to_write_a_canonical_audit_store(case, monkeypatch
     assert not (case.out / 'draw-original.json').exists()
 
 
+def test_stage06_repaired_population_keeps_precision_seed_but_carries_no_verdicts(case, monkeypatch):
+    import evidence_store as E
+    import stage_audit as A
+    import student_recall as R
+    monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
+    case.seal['through'] = 6
+    C.write(case.out / 'inputs.json', case.seal)
+    C.worker('u', case.out, run=case.run, evaluate=passing)
+    C.certify('u', case.out, run=terminal())
+    population = {f'PI | member{i}': ('repaired' if i == 3 else 'unchanged', {}) for i in range(60)}
+    old_population = {key: ('wrong' if key == 'PI | member3' else value[0]) for key, value in population.items()}
+    old = dict(seed='precommitted', population=old_population, n=50, reviewer='independent', verdicts=[{'verdict': 'fail'}])
+    saved = []
+    monkeypatch.setattr(E, 'source_of', lambda school: 'json')
+    monkeypatch.setattr(A, 'population', lambda *args: population)
+    monkeypatch.setattr(A, 'load', lambda *args: old)
+    monkeypatch.setattr(A, 'save', lambda school, cls, doc: saved.append(doc))
+    monkeypatch.setattr(R, 'draw', lambda school, drawn_by: dict(sample=[1], seed=123))
+    C.draw_once('u', case.out, 'preparer')
+    fresh = C.read(case.out / 'precision-original.json')
+    assert fresh['seed'] == old['seed']
+    assert fresh['population'] == {key: value[0] for key, value in population.items()}
+    assert fresh['sample'] == A.drawn_sample('u', 'students', fresh['population'], 50, old['seed'])
+    assert fresh['reviewer'] is None and fresh['verdicts'] == []
+    assert saved == [fresh]
+
+
 def test_stage06_finish_collects_all_gates_when_one_cannot_be_measured(case, monkeypatch):
     monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
     case.seal['through'] = 6
