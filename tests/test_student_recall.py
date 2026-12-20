@@ -525,6 +525,32 @@ def test_R_STU_32_captured_pdf_supervision_text_is_checked_against_original_byte
     assert R.stored_page(conn, 'https://lab.example/cv.pdf')['sha256'] == hashlib.sha256(raw).hexdigest()
 
 
+@pytest.mark.parametrize('decode', [R.page_text, R.page_text_lines])
+def test_visible_roster_after_empty_svg_script_survives_footer_script(decode):
+    # EPFL's owned profile has this empty foreign-content script before its roster.
+    raw = (b'<html><body><script>Hidden Before</script>'
+           b'<svg><path d="M0 0"/><script xmlns=""/></svg>'
+           b'<h3>Past EPFL PhD Students</h3><p>Adrian Schumacher (2022)</p>'
+           b'<script src="footer.js">Hidden After</script>'
+           b'<style>Hidden Style</style><noscript>Hidden Fallback</noscript>'
+           b'</body></html>')
+    text = R.norm_text(decode(raw))
+    assert 'past epfl phd students adrian schumacher (2022)' in text
+    assert all(hidden not in text for hidden in
+               ['hidden before', 'hidden after', 'hidden style', 'hidden fallback'])
+
+
+@pytest.mark.parametrize('decode', [R.page_text, R.page_text_lines])
+def test_empty_svg_script_handling_keeps_real_svg_and_html_scripts_hidden(decode):
+    raw = (b'<html><body><svg><script>Hidden SVG Student</script></svg>'
+           b'<script/>Hidden HTML Student</script><p>Visible Student</p>'
+           b'</body></html>')
+    text = R.norm_text(decode(raw))
+    assert 'visible student' in text
+    assert 'hidden svg student' not in text
+    assert 'hidden html student' not in text
+
+
 def test_page_text_joins_adjacent_inline_spans_in_a_name():
     raw = b'<html><body><span>J</span><span>onas Ballweg</span></body></html>'
     assert 'jonas ballweg' in R.page_text(raw)

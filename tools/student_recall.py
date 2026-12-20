@@ -673,6 +673,21 @@ def record_pages(r):
     return out
 
 
+def without_hidden_html(source):
+    """Keep visible text after an empty SVG script while excluding hidden blocks.
+
+    SVG permits self-closing script elements. Treating one as an HTML script
+    opener can consume the following roster through a later footer script.
+    Ordinary HTML script openers, including ``<script/>``, still need an end tag.
+    """
+    source = re.sub(r'<!--.*?(?:-->|$)', ' ', source, flags=re.S)
+    source = re.sub(
+        r'(?is)<svg\b[^>]*>.*?</svg\s*>',
+        lambda svg: re.sub(r'(?is)<script\b[^>]*?/\s*>', ' ', svg.group()),
+        source)
+    return re.sub(r'(?is)<(script|style|noscript)[^>]*>.*?</\1>', ' ', source)
+
+
 def page_text(raw, fold_smallcaps=False):
     """The visible text of a stored page, whitespace-collapsed, accent-folded and lower-cased (a name or quote must be a substring of it).
     fold_smallcaps: a small-caps surname that the page splits after its first letter ('S HEWCHUK') is ALSO available joined ('SHEWCHUK'); the
@@ -685,8 +700,7 @@ def page_text(raw, fold_smallcaps=False):
             s += ' ' + SMALLCAPS.sub(r'\1\2', s)
         return norm_text(s)
     s = decode_page(raw)
-    s = re.sub(r'<!--.*?(?:-->|$)', ' ', s, flags=re.S)
-    s = re.sub(r'(?is)<(script|style|noscript)[^>]*>.*?</\1>', ' ', s)
+    s = without_hidden_html(s)
     spaced_spans = s
     # Inline spans can split a single visible name (for example J</span><span>onas).
     # Adjacent spans introduce no visual word boundary, so keep their text joined.
@@ -734,8 +748,7 @@ def page_text_lines(raw):
             return ''
         return '\n'.join(' '.join(line.split()) for line in extracted.splitlines() if line.strip())
     s = decode_page(raw)
-    s = re.sub(r'<!--.*?(?:-->|$)', ' ', s, flags=re.S)
-    s = re.sub(r'(?is)<(script|style|noscript)[^>]*>.*?</\1>', ' ', s)
+    s = without_hidden_html(s)
     s = re.sub(r'(?i)</(p|div|li|tr|h\d|section|ul|table)>|<br\s*/?>', '\n', s)
     s = html.unescape(re.sub(r'(?s)<[^>]+>', ' ', s)).replace('\xa0', ' ')
     return '\n'.join(' '.join(x.split()) for x in s.split('\n') if x.strip())
