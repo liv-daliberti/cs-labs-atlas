@@ -36,7 +36,7 @@ print(json.dumps(dict(private_data_root=str(root),verified_paths={k:str(v) for k
 PYGUARD
 # Read-only probe: stop before corrections and all native output writes.
 : "${EPFL_PROBE_OUT:?private output required}"
-"$CS_ATLAS_PY" -u - <<'PYPROBE'
+PYTHONPATH="$CS_ATLAS_TOOLS" "$CS_ATLAS_PY" -u - <<'PYPROBE'
 import json,hashlib,os
 from pathlib import Path
 import atlas_paths as P
