@@ -97,7 +97,7 @@ def main():
         roster[resolve[fact['pi'],fact['student']]].extend(fact['episodes'])
     # Extra reviewed facts and explicit scope holds are added only after source review.
     extra_path=BASE/'reviewed-temporal-supplement.json';extra=json.loads(extra_path.read_text())if extra_path.exists()else dict(facts=[],holds=[],replace_pages=[])
-    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json','reviewed-retained-cohort-supplement.json','additional-current-role-supplement.json']:
+    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json','reviewed-retained-cohort-supplement.json','additional-current-role-supplement.json','brbic-cohort-temporal-supplement.json']:
         rework_path=BASE/name
         if rework_path.exists():
             rework=json.loads(rework_path.read_text())
