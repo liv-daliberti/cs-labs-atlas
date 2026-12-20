@@ -2,6 +2,10 @@
 
 Owner objective: finish every configured school through Stage 3 and Stage 4 carefully, with source-backed decisions and required independent audits. The goal remains open.
 
+## Latest accepted-input measurement
+
+The fresh audit at `ebdcaabdb3ed10abb5b394d89803a196e118a2c2` (Slurm33022523,2026-12-20 04:45:08–04:48:59UTC) measures **105/105 native Stage4 passes**, **88/105 native Stage3 passes**, and **80/105 Stage3 passes with current independent homes and websites audits**. It observed zero evaluation errors and zero concurrent reviewed-input changes. The remaining25 schools need Stage3 work; known source-quality corrections remain open even where an older released-school gate passes. See `CURRENT-STATUS.md` for the full table and `post-ethz-closure.json` for source fingerprints, audit findings and appointment bases. These are gate/audit measurements, not a new independent source review of every historical appointment.
+
 ## Fresh runtime baseline
 
 The read-only audit (Slurm 33020970, code `f39795a2d89776aefbf9fcc1a1975f2b36a14747`) measured all 105 configured schools between 2026-12-20 03:05:50 and 03:09:07 UTC. No school raised an evaluation error or changed its observed inputs during its read. These are runtime measurements: sixteen reviewed-directory links point into working branches. They do not measure committed main evidence alone.
@@ -66,6 +70,22 @@ Princeton's native independent homes audit is now recorded in the source-of-trut
 
 The completed audit was first validated against a private SQLite backup, then saved through the native `stage_audit` API only after the live population fingerprints matched the frozen draw. Native integrity/row-count backups bracket the write; `evidence-store check princeton` confirms the 28 exported JSON files still match the store. `PRINCETON-HOMES-AUDIT.json` preserves the complete seeded review and backup hashes. No home allocation or exported reviewed JSON was changed. A fresh all-school measurement is still required before updating completion totals.
 
-## Remaining completion standard
+## CMU homes counterexamples: class rework required
+
+The independent native draw covers50 of496 accepted home rows, seed `5bcaa1eaaea2`. Original-byte-verified official and owned supplements establish three wrong homes: Inseung Kang is Mechanical Engineering with a courtesy RI appointment; Sarah Cen is ranked in ECE and EPP while the S3D program lists her as affiliated; Nicholas Boffi's owned site identifies MLD and Mathematical Sciences, while the CSD phrase cited by the allocation describes a student. All three fail with literal source quotes; none has been silently fixed. The47 other verdicts remain pending. The whole class must be reworked and freshly independently sampled because three failures exceed the native limit of two. This is a failed partial source review, not a completed home audit.
+
+The current CMU charter is store-sourced, as are Princeton, EPFL, Berkeley, Stanford and Michigan. The native draw initially wrote the unreviewed CMU sample to `audit_run` while the task scope still named the JSON path; that scope error was logged and corrected to `stores/cmu/evidence.sqlite` before any verdict save. A private SQLite backup held the source review. Frozen population and sample equality were checked before the three verdicts were saved with the native API, with native integrity/row-count backups before and after. Source decisions and exported JSON were not edited. `CMU-HOMES-REWORK.json` preserves the actual verdicts, pending count, fingerprints and backup hashes.
+
+CMU's separate `labpage-evidence.json` export differs from its store. The same mismatch is present when checking the frozen pre-verdict store. Source decision and layer-table hashes are identical before and after this audit; only audit history was written. No sync was performed, preserving the unrelated author/export discrepancy for separate reconciliation.
+
+## Required next steps
+
+## MIT homes review and separate source follow-ups
+
+The native independent homes draw covers50 of298 rows, seed `c0c69d0b54cc`. The reviewer read retained original named faculty/owned-page contexts, an archived2016 EECS roster for Patrick Winston, and four newly captured original MIT News sources for historical Hidalgo, Picard, Gershenfeld and Zuckerman contexts. Exact older API/listing versions unavailable locally are explicitly not certified; separate verified originals are cited in their place. Under the native criterion, no source read proves a different home among the50 sampled rows. This is a pass of the evidence read, not a new certificate of every appointment, rank or formal primary tenure line. Visiting Scientist, post-tenure, emeritus and historical-only qualifications remain explicit.
+
+Six follow-ups keep full MIT Stage3 completion open: missing ranked secondary units for Stultz, Coley, Gifford and Wainwright; Adib's joint Media Lab/EECS allocation and single-unit basis; and stronger departmental evidence for Asada's allocation, which cited advisory metadata. These were not silently repaired or counted as wrong-home counterexamples. `MIT-HOMES-AUDIT.json` contains the full native draw, actual source quotations and open follow-ups. Website audit and full school completion remain separate. Any allocation repair must be sourced, preserve all named units and receive a fresh independent audit against the changed population.
+
+## Completion work that remains
 
 Resolve each PI's basis, reviewed home and lab website or evidenced reason, preserve secondary affiliations, and finish the required source-read independent draws. Verify appointment intervals and missing years from actual sources; retain holds and excluded years transparently. Recompute gates and audit fingerprints after changes, land only tested exact files under the shared landing lock, and refresh the progress table from fresh measurements. The website release completed before this goal is version 86 at https://etai.works; subsequent research completion is a separate process.
