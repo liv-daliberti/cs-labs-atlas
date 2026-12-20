@@ -150,6 +150,13 @@ def compile_proposal(fact_paths, override_paths=()):
                                    before_sha256=digest(old_groups[0]) if old_groups else None,
                                    after=group, student=student, source_fact_receipt=receipt,
                                    expected_student_role_eligible=False))
+    old_text = E.rendered('cmu')['labpage-additions.json']
+    assert hashlib.sha256(old_text.encode()).hexdigest() == hashlib.sha256(path.read_bytes()).hexdigest()
+    style = E.find_style(old, old_text)
+    assert E.dumps(old, style) == old_text
+    next_doc = copy.deepcopy(old)
+    next_doc['students'] = retained
+    next_text = E.dumps(next_doc, style)
     return dict(schema=1, school='cmu', worker='codex-epfl-stage06-20261219',
                 scientific_inputs_changed=False, native_written=False,
                 guards=dict(additions_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
@@ -159,6 +166,9 @@ def compile_proposal(fact_paths, override_paths=()):
                 source_fact_receipts=bindings, cases=cases, new_students=retained,
                 held_original_proposals=held, native_overlaps=overlaps,
                 qualified_native_retention_operations=few_operations,
+                expected_additions_export=dict(sha256=hashlib.sha256(next_text.encode()).hexdigest(),
+                                               bytes=len(next_text.encode()),
+                                               generated_at=next_doc.get('generated_at')),
                 counts=dict(before=len(old['students']), retained=len(retained), held=len(held),
                             native_overlap_proposals=len(overlaps), protected_papers=len(old['papers'])),
                 mutation_policy='Evidence-store supersede/retract only after independent exact approval. Full retracted preimages remain in retract_log; no global person exclusions.',
