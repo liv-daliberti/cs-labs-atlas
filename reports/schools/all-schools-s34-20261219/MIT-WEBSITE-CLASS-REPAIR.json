@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T12:17:08.986952+00:00",
+  "writtenAt": "2026-12-20T12:18:17.183514+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 180,
-  "unreadRows": 112,
-  "privateProposals": 128,
-  "readRowsWithSourceFollowups": 52,
+  "sourceContextsActuallyRead": 190,
+  "unreadRows": 102,
+  "privateProposals": 136,
+  "readRowsWithSourceFollowups": 54,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -2554,7 +2554,137 @@
       "sourceRegisterFingerprint": "7fdc8e79d3bfc2be",
       "sourceSha256": "2a897a3cd7ec1e759ea369c8061a32f71d782a3782a3c6955fc3e56a829f126a",
       "sourceUrl": "https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/"
+    },
+    {
+      "name": "Nancy Lynch",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Nancy Lynch Professor",
+      "notes": "Actual numeric CSAIL/user990 institution profile names Lynch/EECS and Theory of Distributed Systems leadership. Need exact own-homepage/group anchor and original named source before retaining homepage classification; only identity/appointment heading used, no algorithm or hardness research.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "894d015d45e7d74d",
+      "sourceSha256": "063387837329b49641cde988265fe37aba0f5105df326a55debbe5e9ca9ab2de",
+      "sourceUrl": "http://www.csail.mit.edu/user/990"
+    },
+    {
+      "name": "Navid Azizan",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Current Members Principal Investigator Navid Azizan",
+      "notes": "Actual azizan.mit.edu/group.html group-owned page lists named PI and real current/alumni/visiting/affiliate members. It is not a personal /~ path, so own roster/heading support lab_site rather than homepage. Source-generated date preserved; no automatic member admission or visitor/affiliate role conversion.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "45c7aa75bb9b3ddd",
+      "sourceSha256": "66de4e7272d3b097566071dc29172c03e0558d1e84a4f44f349966d90ff5b5f4",
+      "sourceUrl": "https://azizan.mit.edu/group.html"
+    },
+    {
+      "name": "Negar Reiskarimian",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Principal Investigator Negar Reiskarimian",
+      "notes": "Actual Radius Lab Team page names PI Negar Reiskarimian and MIT EECS/MTL appointment; own group/dedicated-host context supports lab_site. Keep appointment/source dates and lab-member/role/period decisions separate from website classification.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "76d7529cf2f1b337",
+      "sourceSha256": "863184930d7d8188f2b3a924e40e9a8b0ef73ed2eec17e1f4d4931d4b75e11fb",
+      "sourceUrl": "https://radiuslab.mit.edu/team.html"
+    },
+    {
+      "name": "Negin Golrezaei",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Group | Negin Golrezaei",
+      "notes": "Actual /~golrezae/students.html original names Golrezaei and real current/former MIT researchers/students with co-advisers. Correct no_web_presence_found to positive homepage under personal-path precedence, even though this is an actual group roster. Exact old hash was recovered natively; no invented new capture date or student admission.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "ad56c1dd17ea2de6",
+      "sourceSha256": "73c638512fa818e2be86f7af4e680ff85424e6817aa9216b8caf55634a4c6fdf",
+      "sourceUrl": "https://www.mit.edu/~golrezae/students.html",
+      "recoveredExactOriginalBinding": {
+        "person": "Negin Golrezaei",
+        "sha256": "73c638512fa818e2be86f7af4e680ff85424e6817aa9216b8caf55634a4c6fdf",
+        "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/sources/73c638512fa818e2be86f7af4e680ff85424e6817aa9216b8caf55634a4c6fdf.txt",
+        "target": "https://www.mit.edu/~golrezae/students.html",
+        "oldClaimedSha256": "73c638512fa818e2be86f7af4e680ff85424e6817aa9216b8caf55634a4c6fdf",
+        "oldHashMatched": true,
+        "originals": [
+          {
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://www.mit.edu/~golrezae/students.html"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T05:49:20",
+            "verifiedOriginalBytes": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Neil Gershenfeld",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Prof. Neil Gershenfeld Director, The Center for Bits and Atoms MIT",
+      "notes": "Actual ng.cba.mit.edu dedicated school-host custom page names Gershenfeld/MIT and CBA directorship. Dedicated-host rule supports website kind; center remains a collective under hierarchy rules and is not silently converted to sole-PI lab or academic department.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "1d8fd97505a3f245",
+      "sourceSha256": "b9aefb1de6dec73fbe413dc990cf25c747e38fdead9546352697d5d229d30dca",
+      "sourceUrl": "http://ng.cba.mit.edu"
+    },
+    {
+      "name": "Neil Thompson",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "MIT FUtureTech Director Neil Thompson",
+      "notes": "Actual FutureTech group root identifies interdisciplinary research group and explicitly names Thompson as MIT FutureTech director in its news context. Own-group/dedicated-host classification supported with source-context qualification; director title is not a new regular professorship or academic unit.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "96263e35175fd1a6",
+      "sourceSha256": "f50c4a23b8ff42332bc8f159870d6be71df8600275bba40f7fcbeb970fce7664",
+      "sourceUrl": "https://futuretech.mit.edu/"
+    },
+    {
+      "name": "Neville Hogan",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "User not found.",
+      "notes": "Actual named MechE institutional profile request returns a page containing User not found, rather than a person-specific biography. This is not proof that the PI own website is blocked. Need actual catalog/profile/owned-site leads and native source-specific responses; do not infer departure, death, no lab or robots disallow from soft404.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "20c1035e56ccd540",
+      "sourceSha256": "28cbfa91a7df4f3453e4941f291403c32d3aafc5d6284df5b256dd010a24dd3e",
+      "sourceUrl": "https://meche.mit.edu/people/faculty/neville-hogan"
+    },
+    {
+      "name": "Nicholas C. Makris",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Professor Nicholas Makris Massachusetts Institute of Technology",
+      "notes": "Actual custom faculty/makris page on MIT acoustics group host names Makris and Laboratory for Acoustics, Sensing, and Undersea Remote Sensing directorship. Native personal-path patterns do not include this URL; dedicated group host/lab ownership support lab_site. No new current roster or interval certification.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "c672a92689a62696",
+      "sourceSha256": "252679cd165d098896d509133c45a46a0310873767bcba2f41ad3f3db9882df3",
+      "sourceUrl": "https://acoustics.mit.edu/faculty/makris/makris.html"
+    },
+    {
+      "name": "Nicholas Roy",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "To contact Professor Nicholas Roy, please write to him:",
+      "notes": "Actual Robust Robotics Group Contact page names Professor Nicholas Roy and MIT, and describes our interdisciplinary lab/People navigation. This is a group-owned contact page with explicit own-group context, not personal homepage; correct kind to lab_site without inferring student recruitment success or member completeness.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "46ed4bc98d9e2013",
+      "sourceSha256": "6f94949a29f1ccf9290b54d98c4856c701c47b8207c177c1d2935e13ca7fde85",
+      "sourceUrl": "https://robustrobotics.github.io/contact.html"
+    },
+    {
+      "name": "Nickolai Zeldovich",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Nickolai Zeldovich Professor",
+      "notes": "Actual people.csail.mit.edu/nickolai personal source names MIT EECS/CSAIL and PDOS/CSS groups, preserving named professorship and shared-group context. Personal-path precedence applies; only identity/appointment/site metadata used, no cryptographic analysis, security attack work or paper investigation.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "4a8e8b0f739857ee",
+      "sourceSha256": "6b66fd4dd54a7621bbc7e3a1cc6e840f8d1b0213f548083dc5f4995da151c019",
+      "sourceUrl": "http://people.csail.mit.edu/nickolai/"
     }
   ],
-  "limitation": "Partial private source-reading notes only: 180 of292 contexts read,112 unread,128 private proposals and52 source/final-authoring followups. Proposals still need final native source-ladder/classification validation. No canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
+  "limitation": "Partial private source-reading notes only: 190 of292 contexts read,102 unread,136 private proposals and54 source/final-authoring followups. Proposals still need final native source-ladder/classification validation. No canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
 }
