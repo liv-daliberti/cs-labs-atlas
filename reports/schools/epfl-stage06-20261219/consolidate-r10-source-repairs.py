@@ -151,6 +151,9 @@ def main():
     fixture = collections.defaultdict(dict)
     for c in additions.values():
         fixture[c['pi']][c['expected_new_student_id']] = dict(person=c['expected_new_student_id'], name=c['name'], roles=list(dict.fromkeys(m['student']['role'] for m in c['memberships'])), relations=[dict(type='researched_membership', role=m['student']['role'], years=m['student']['years'], sources=S.researched_sources(m['student']) + S.reviewed_additional_sources(m['student'])) for m in c['memberships']], identityScope='lab')
+        aliases = list(dict.fromkeys(a for m in c['memberships'] for a in m['student'].get('reviewed_aliases', [])))
+        if aliases:
+            fixture[c['pi']][c['expected_new_student_id']]['aliases'] = aliases
     ctx = SimpleNamespace(pis=[dict(pi=pi) for pi in fixture], n=collections.defaultdict(int), initials_merges=[])
     fixture_before = copy.deepcopy(fixture)
     merge_count = S.merge_within_lab(ctx, fixture)
