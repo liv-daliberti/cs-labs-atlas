@@ -2809,8 +2809,8 @@
   {
    "pi": "Mike Genesereth",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "The exact named profile’s logic.stanford.edu/people/genesereth pointer is real; the actual HTTP200 target body is the CS157 Computational Logic course page, rather than an own named academic homepage. The old robots-blocked claim is unsupported and is replaced with this observed source limitation. Known link and original source facts remain recorded. This is a qualified source/access limitation, not absence of a website, lab, person, or archive capture; native scientific inputs are unchanged.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (codex-all-schools-s34-1219, 2026-12-20): Read the named official CS profile and its exact personal-page pointer. The retained HTTP200 original at logic.stanford.edu/people/genesereth contains only the CS157 Computational Logic course heading, so this checked destination does not establish an owned academic homepage. This is a source-scoped search_no_eligible_site outcome, not a host refusal. Preserve the exact pointer, the profile’s Logic Group/CodeX roles, all older checks and any other unreviewed group leads. No global no-site, no-lab, no-archive or appointment assertion is made.",
    "audited_at": "2026-11-07T21:20:29+00:00",
    "checks": [
     {
@@ -3014,6 +3014,22 @@
      "result": "actual_original_source_read",
      "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
      "quote": "CS 157: Computational Logic"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+     "at": "2026-12-20T00:00:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+     "quote": "Michael Genesereth Associate Professor of Computer Science"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://logic.stanford.edu/people/genesereth",
+     "at": "2026-12-20T00:00:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+     "quote": "CS 157: Computational Logic"
     }
    ],
    "places_checked": [
@@ -3033,19 +3049,13 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "site_unavailable",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded exact-source research/access outcome only; no global no-site/no-lab/no-archive or appointment assertion.",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://logic.stanford.edu/people/genesereth",
     "why": "official profile links this site but the crawler may not read it (robots_or_blocked); kept as a lead, not a selected website",
     "anchor": "http://logic.stanford.edu/people/genesereth",
     "profile": "https://www.cs.stanford.edu/people/michael-genesereth"
-   },
-   "retained_review": {
-    "reviewer": "codex-stanford-stage3-source-20261216",
-    "reviewed_on": "2026-12-16",
-    "why": "The exact named profile’s logic.stanford.edu/people/genesereth pointer is real; the actual HTTP200 target body is the CS157 Computational Logic course page, rather than an own named academic homepage. The old robots-blocked claim is unsupported and is replaced with this observed source limitation. Known link and original source facts remain recorded. This is a qualified source/access limitation, not absence of a website, lab, person, or archive capture; native scientific inputs are unchanged."
    },
    "stage3_source_review": {
     "reviewed_by": "codex-stanford-stage3-source-20261216",
@@ -3115,7 +3125,36 @@
       }
      }
     ]
-   }
+   },
+   "website_source_history": [
+    {
+     "url": null,
+     "sha256": null,
+     "kind": null,
+     "coverage": "reason",
+     "reason_code": "host_access_blocked",
+     "reason_type": "site_unavailable",
+     "reason": "The exact named profile’s logic.stanford.edu/people/genesereth pointer is real; the actual HTTP200 target body is the CS157 Computational Logic course page, rather than an own named academic homepage. The old robots-blocked claim is unsupported and is replaced with this observed source limitation. Known link and original source facts remain recorded. This is a qualified source/access limitation, not absence of a website, lab, person, or archive capture; native scientific inputs are unchanged.",
+     "people_page": null,
+     "alumni_page": null,
+     "pubs_page": null,
+     "reviewed_by": "codex-all-schools-s34-1219",
+     "why": "Preserved pre-repair source decision; independent source audit found it incorrect."
+    }
+   ],
+   "rejected_reason": "Read the named official CS profile and its exact personal-page pointer. The retained HTTP200 original at logic.stanford.edu/people/genesereth contains only the CS157 Computational Logic course heading, so this checked destination does not establish an owned academic homepage. This is a source-scoped search_no_eligible_site outcome, not a host refusal. Preserve the exact pointer, the profile’s Logic Group/CodeX roles, all older checks and any other unreviewed group leads. No global no-site, no-lab, no-archive or appointment assertion is made.",
+   "review_sources": [
+    {
+     "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+     "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+     "quote": "Michael Genesereth Associate Professor of Computer Science"
+    },
+    {
+     "url": "http://logic.stanford.edu/people/genesereth",
+     "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+     "quote": "CS 157: Computational Logic"
+    }
+   ]
   },
   {
    "pi": "Leonidas Guibas",
@@ -18981,6 +19020,18 @@
      "at": "2026-10-31T10:38:35+00:00",
      "result": "ok_wayback",
      "sha256": "b23f5f31ecfb5e0ea8809ceb18a3132d86a43a68aa9afffd91ee94d0f518e1c2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://isl.stanford.edu/~abbas/",
+     "at": "2026-10-31T10:38:22+00:00",
+     "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
+     "name_quote": "Abbas El Gamal",
+     "tie_quote": "Hitachi America Professor in the School of Engineering Senior Fellow at the Precourt Institute for Energy Stanford University",
+     "reviewer": "codex-all-schools-s34-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "Actual owned custom ISL faculty homepage names Abbas El Gamal with Stanford professorship and contact. Original archived20260724, retained fetch date unchanged. Replace separately linked celebration event as selected homepage; event is only a link from this homepage, not itself an owned faculty site. No active employment interval or roster admission inferred."
     }
    ],
    "places_checked": [
@@ -18996,16 +19047,13 @@
     "wayback_cdx:1 captures"
    ],
    "checked_at": "2026-10-31T10:38:35+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "http://isl.stanford.edu/~abbas/",
    "kind": "pi_homepage",
-   "people_page": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "http://isl.stanford.edu/~abbas/",
-   "sha256": "5cfac023975b7aeb79fd28ee197fa883807f15278e5d25018410d4580c00d0de",
+   "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
    "evidence": {
     "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
     "sha256": "5cfac023975b7aeb79fd28ee197fa883807f15278e5d25018410d4580c00d0de",
@@ -19014,19 +19062,46 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+     "source": "web_search_reviewed",
+     "url": "http://isl.stanford.edu/~abbas/",
      "at": "2026-10-31T10:38:22+00:00",
-     "result": "listed",
-     "anchor": "Celebration Workshop 2025",
-     "on": "http://isl.stanford.edu/~abbas/"
+     "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
+     "name_quote": "Abbas El Gamal",
+     "tie_quote": "Hitachi America Professor in the School of Engineering Senior Fellow at the Precourt Institute for Energy Stanford University",
+     "reviewer": "codex-all-schools-s34-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "Actual owned custom ISL faculty homepage names Abbas El Gamal with Stanford professorship and contact. Original archived20260724, retained fetch date unchanged. Replace separately linked celebration event as selected homepage; event is only a link from this homepage, not itself an owned faculty site. No active employment interval or roster admission inferred."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "abbas el gamal celebration skip to main content stanford university link is external main"
+   "verification_quote": "abbas el gamal abbas el gamal hitachi america professor in the school of engineering senior fe",
+   "website_source_history": [
+    {
+     "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+     "sha256": "5cfac023975b7aeb79fd28ee197fa883807f15278e5d25018410d4580c00d0de",
+     "kind": "pi_homepage",
+     "coverage": "website",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason_type": null,
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "people_page": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+     "alumni_page": null,
+     "pubs_page": null,
+     "reviewed_by": "codex-all-schools-s34-1219",
+     "why": "Preserved pre-repair source decision; independent source audit found it incorrect."
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_reason": "Actual owned custom ISL faculty homepage names Abbas El Gamal with Stanford professorship and contact. Original archived20260724, retained fetch date unchanged. Replace separately linked celebration event as selected homepage; event is only a link from this homepage, not itself an owned faculty site. No active employment interval or roster admission inferred.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+    "rejected_url": null
+   }
   },
   {
    "pi": "Bernd Girod",

@@ -1,0 +1,2022 @@
+{
+  "school": "stanford",
+  "sourceRepairs": 2,
+  "nativeWebsiteVerificationPassed": true,
+  "schoolComplete": false,
+  "proposals": {
+    "school": "stanford",
+    "labs": [
+      {
+        "pi": "Abbas El Gamal",
+        "status": "none_found",
+        "reason_code": "pi_homepage_only_no_lab_site",
+        "reason": "Captured PI homepage used as the lab-page fallback.",
+        "audited_at": "2026-10-31T10:38:35+00:00",
+        "checks": [
+          {
+            "source": "prior_labpage_pass",
+            "url": "https://www-isl.stanford.edu/~abbas/aegpublications.php",
+            "at": "2026-10-31T10:38:05+00:00",
+            "result": "recorded_page"
+          },
+          {
+            "source": "department_listing",
+            "url": "https://ee.stanford.edu/people/faculty?page=1",
+            "at": "2026-10-31T10:38:05+00:00",
+            "result": "ok",
+            "sha256": "21de08b2908ed8595cf387d07d0480bbee58af57401dd7410c56776f4e50d0e6"
+          },
+          {
+            "source": "school_profile",
+            "url": "http://isl.stanford.edu/~abbas/",
+            "at": "2026-10-31T10:38:22+00:00",
+            "result": "ok_wayback",
+            "capture_url": "https://web.archive.org/web/20260724022409id_/https://isl.stanford.edu/~abbas/",
+            "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+            "at": "2026-10-31T10:38:22+00:00",
+            "result": "listed",
+            "anchor": "Celebration Workshop 2025",
+            "on": "http://isl.stanford.edu/~abbas/"
+          },
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/g/AbbasElGamal",
+            "at": "2026-10-31T10:38:22+00:00",
+            "result": "listed",
+            "urls": [
+              "http://www-isl.stanford.edu/people/abbas/"
+            ]
+          },
+          {
+            "source": "orcid_researcher_urls",
+            "url": "https://orcid.org/0000-0002-0853-0415/person.json",
+            "at": "2026-10-31T10:38:23+00:00",
+            "result": "no_urls",
+            "sha256": "3e99298066ba75571798308f918e14493204071872bbb7286b7eb8d621b73821"
+          },
+          {
+            "source": "openalex_author",
+            "url": null,
+            "at": "2026-10-31T10:38:23+00:00",
+            "result": "no_homepage_field_in_schema"
+          },
+          {
+            "source": "pi_evidence_url",
+            "url": "https://profiles.stanford.edu/abbas-el-gamal",
+            "at": "2026-10-31T10:38:23+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://www-isl.stanford.edu/~abbas/aegpublications.php",
+            "at": "2026-10-31T10:38:23+00:00",
+            "result": "ok",
+            "via": "earlier_homepage_find",
+            "sha256": "bcafc0249db748d0cd891617e9993ced0f21b85f267e161e29a1e7c7f854b769"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+            "at": "2026-10-31T10:38:24+00:00",
+            "result": "ok",
+            "via": "school_profile_link",
+            "sha256": "5cfac023975b7aeb79fd28ee197fa883807f15278e5d25018410d4580c00d0de"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://profiles.stanford.edu/abbas-el-gamal",
+            "at": "2026-10-31T10:38:25+00:00",
+            "result": "ok",
+            "via": "pi_evidence_url",
+            "sha256": "e7ccd60c814143329f1432b9827d117af15cc737f439a7e06d5ba9ae8116df05"
+          },
+          {
+            "source": "wayback_cdx",
+            "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+            "at": "2026-10-31T10:38:32+00:00",
+            "result": "1 captures",
+            "frm": 2016
+          },
+          {
+            "source": "wayback_capture",
+            "url": "https://web.archive.org/web/20260919083002id_/https://ee.stanford.edu/celebrating-abbas-el-gamal",
+            "at": "2026-10-31T10:38:35+00:00",
+            "result": "ok_wayback",
+            "sha256": "b23f5f31ecfb5e0ea8809ceb18a3132d86a43a68aa9afffd91ee94d0f518e1c2"
+          },
+          {
+            "source": "web_search_reviewed",
+            "url": "http://isl.stanford.edu/~abbas/",
+            "at": "2026-10-31T10:38:22+00:00",
+            "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
+            "name_quote": "Abbas El Gamal",
+            "tie_quote": "Hitachi America Professor in the School of Engineering Senior Fellow at the Precourt Institute for Energy Stanford University",
+            "reviewer": "codex-all-schools-s34-1219",
+            "result": "primary_page_names_pi_and_uw",
+            "reviewed_on": "2026-12-20",
+            "note": "Actual owned custom ISL faculty homepage names Abbas El Gamal with Stanford professorship and contact. Original archived20260724, retained fetch date unchanged. Replace separately linked celebration event as selected homepage; event is only a link from this homepage, not itself an owned faculty site. No active employment interval or roster admission inferred."
+          }
+        ],
+        "places_checked": [
+          "candidate_site:ok",
+          "dblp_person_url:listed",
+          "department_listing:ok",
+          "orcid_researcher_urls:no_urls",
+          "pi_evidence_url:listed",
+          "prior_labpage_pass:recorded_page",
+          "school_profile:ok_wayback",
+          "school_profile_link:listed",
+          "wayback_capture:ok_wayback",
+          "wayback_cdx:1 captures"
+        ],
+        "checked_at": "2026-10-31T10:38:35+00:00",
+        "students_page_status": "pending_review",
+        "papers_page_status": "pending_review",
+        "url": "http://isl.stanford.edu/~abbas/",
+        "kind": "pi_homepage",
+        "found_via": "web_search_reviewed",
+        "listed_on": "http://isl.stanford.edu/~abbas/",
+        "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
+        "evidence": {
+          "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+          "sha256": "5cfac023975b7aeb79fd28ee197fa883807f15278e5d25018410d4580c00d0de",
+          "quote": "Abbas El Gamal Celebration Skip to main content Stanford University (link"
+        },
+        "official_link_status": "recorded",
+        "official_link_evidence": [
+          {
+            "source": "web_search_reviewed",
+            "url": "http://isl.stanford.edu/~abbas/",
+            "at": "2026-10-31T10:38:22+00:00",
+            "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
+            "name_quote": "Abbas El Gamal",
+            "tie_quote": "Hitachi America Professor in the School of Engineering Senior Fellow at the Precourt Institute for Energy Stanford University",
+            "reviewer": "codex-all-schools-s34-1219",
+            "result": "primary_page_names_pi_and_uw",
+            "reviewed_on": "2026-12-20",
+            "note": "Actual owned custom ISL faculty homepage names Abbas El Gamal with Stanford professorship and contact. Original archived20260724, retained fetch date unchanged. Replace separately linked celebration event as selected homepage; event is only a link from this homepage, not itself an owned faculty site. No active employment interval or roster admission inferred."
+          }
+        ],
+        "coverage": "website",
+        "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+        "verified": true,
+        "verification_quote": "abbas el gamal abbas el gamal hitachi america professor in the school of engineering senior fe",
+        "website_source_history": [
+          {
+            "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+            "sha256": "5cfac023975b7aeb79fd28ee197fa883807f15278e5d25018410d4580c00d0de",
+            "kind": "pi_homepage",
+            "coverage": "website",
+            "reason_code": "pi_homepage_only_no_lab_site",
+            "reason_type": null,
+            "reason": "Captured PI homepage used as the lab-page fallback.",
+            "people_page": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+            "alumni_page": null,
+            "pubs_page": null,
+            "reviewed_by": "codex-all-schools-s34-1219",
+            "why": "Preserved pre-repair source decision; independent source audit found it incorrect."
+          }
+        ],
+        "verified_by": "hand_review",
+        "verification_reason": "Actual owned custom ISL faculty homepage names Abbas El Gamal with Stanford professorship and contact. Original archived20260724, retained fetch date unchanged. Replace separately linked celebration event as selected homepage; event is only a link from this homepage, not itself an owned faculty site. No active employment interval or roster admission inferred.",
+        "review_prior": {
+          "coverage": "website",
+          "reason_code": "pi_homepage_only_no_lab_site",
+          "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+          "rejected_url": null
+        }
+      },
+      {
+        "pi": "Mike Genesereth",
+        "status": "none_found",
+        "reason_code": "profile_only_no_homepage",
+        "reason": "reviewed (codex-all-schools-s34-1219, 2026-12-20): Read the named official CS profile and its exact personal-page pointer. The retained HTTP200 original at logic.stanford.edu/people/genesereth contains only the CS157 Computational Logic course heading, so this checked destination does not establish an owned academic homepage. This is a source-scoped search_no_eligible_site outcome, not a host refusal. Preserve the exact pointer, the profile’s Logic Group/CodeX roles, all older checks and any other unreviewed group leads. No global no-site, no-lab, no-archive or appointment assertion is made.",
+        "audited_at": "2026-11-07T21:20:29+00:00",
+        "checks": [
+          {
+            "source": "department_listing",
+            "url": "https://www.cs.stanford.edu/people/faculty",
+            "at": "2026-11-07T21:20:28+00:00",
+            "result": "ok",
+            "sha256": "6ec9a3ff128291ddfc2ed88682b33ad688594089504fe695d372dca6f5b42eee"
+          },
+          {
+            "source": "department_listing",
+            "url": "https://www.cs.stanford.edu/people-cs/faculty-name",
+            "at": "2026-11-07T21:20:28+00:00",
+            "result": "ok",
+            "sha256": "64d70bdd39f1c891f2ae57b59f6bfd99ecc9e4b4c6dd8fb5e338b087dd84060e"
+          },
+          {
+            "source": "school_profile",
+            "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "ok",
+            "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "listed",
+            "anchor": "http://logic.stanford.edu/people/genesereth",
+            "on": "https://www.cs.stanford.edu/people/michael-genesereth"
+          },
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/g/MRGenesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "listed",
+            "urls": [
+              "http://logic.stanford.edu/people/genesereth/"
+            ]
+          },
+          {
+            "source": "orcid_researcher_urls",
+            "url": "https://orcid.org/0000-0001-9124-7487/person.json",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "no_urls",
+            "sha256": "da0cea539000083d25ac2a427283384b4c29bdf7c097dfbca6b855950beb5cf0"
+          },
+          {
+            "source": "openalex_author",
+            "url": null,
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "no_homepage_field_in_schema"
+          },
+          {
+            "source": "pi_evidence_url",
+            "url": "https://profiles.stanford.edu/michael-genesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://profiles.stanford.edu/michael-genesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "ok",
+            "via": "pi_evidence_url",
+            "sha256": "a48334d557b3c85da18ceb64fc7dd49746487ae5c57179e63c81190c5fd8f02d"
+          },
+          {
+            "source": "pubs_link",
+            "url": "https://profiles.stanford.edu/michael-genesereth?tab=publications",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "ok",
+            "on": "https://profiles.stanford.edu/michael-genesereth",
+            "sha256": "500ba515cf906a6b23a73429d76caa9c3fdade20d554a208b19de1b867f3b75c"
+          },
+          {
+            "source": "wayback_cdx",
+            "url": "https://profiles.stanford.edu/michael-genesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "27 captures",
+            "frm": 2016
+          },
+          {
+            "source": "wayback_capture",
+            "url": "https://web.archive.org/web/20160312101855id_/https://profiles.stanford.edu/michael-genesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "ok_wayback",
+            "sha256": "1564ed98405e940444f98879630c177e08787e9bbb0ce9a15160fda03833a9fd"
+          },
+          {
+            "source": "wayback_capture",
+            "url": "https://web.archive.org/web/20220707131341id_/https://profiles.stanford.edu/michael-genesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "ok_wayback",
+            "sha256": "d54676d4255e3c573490b2c00760b4412db096a9f6f54a87c8dbac472fd1ef32"
+          },
+          {
+            "source": "wayback_capture",
+            "url": "https://web.archive.org/web/20260715050439id_/https://profiles.stanford.edu/michael-genesereth",
+            "at": "2026-11-07T21:20:29+00:00",
+            "result": "ok_wayback",
+            "sha256": "12e0ad776adca619129c2d00e3fc7742ee3f948211bfde3c6017b3ed6b5c9134"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "on": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "at": "2026-11-11T04:13:13+00:00",
+            "result": "listed",
+            "anchor": "http://logic.stanford.edu/people/genesereth",
+            "linked_url": "http://logic.stanford.edu/people/genesereth",
+            "source_sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+            "provenance": "stage3_profile_links_2026-11-10"
+          },
+          {
+            "source": "candidate_site",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "at": "2026-11-11T04:13:13+00:00",
+            "result": "robots_or_blocked"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "on": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "at": "2026-11-11T04:14:10+00:00",
+            "result": "listed",
+            "anchor": "http://logic.stanford.edu/people/genesereth",
+            "linked_url": "http://logic.stanford.edu/people/genesereth",
+            "source_sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+            "provenance": "stage3_profile_links_2026-11-10"
+          },
+          {
+            "source": "candidate_site",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "at": "2026-11-11T04:14:10+00:00",
+            "result": "robots_or_blocked"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "on": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "at": "2026-11-11T04:18:12+00:00",
+            "result": "listed",
+            "anchor": "http://logic.stanford.edu/people/genesereth",
+            "linked_url": "http://logic.stanford.edu/people/genesereth",
+            "source_sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+            "provenance": "stage3_profile_links_2026-11-10"
+          },
+          {
+            "source": "candidate_site",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "at": "2026-11-11T04:18:12+00:00",
+            "result": "robots_or_blocked"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "on": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "at": "2026-11-11T04:21:13+00:00",
+            "result": "listed",
+            "anchor": "http://logic.stanford.edu/people/genesereth",
+            "linked_url": "http://logic.stanford.edu/people/genesereth",
+            "source_sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+            "provenance": "stage3_profile_links_2026-11-10"
+          },
+          {
+            "source": "candidate_site",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "at": "2026-11-11T04:21:13+00:00",
+            "result": "robots_or_blocked"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "on": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "at": "2026-11-11T05:16:28+00:00",
+            "result": "listed",
+            "anchor": "http://logic.stanford.edu/people/genesereth",
+            "linked_url": "http://logic.stanford.edu/people/genesereth",
+            "source_sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+            "provenance": "stage3_profile_links_2026-11-10"
+          },
+          {
+            "source": "candidate_site",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "at": "2026-11-11T05:16:28+00:00",
+            "result": "robots_or_blocked"
+          },
+          {
+            "source": "reviewed_source_read",
+            "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "at": "2026-12-16T00:00:00+00:00",
+            "result": "actual_original_source_read",
+            "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+            "quote": "Main content start Michael Genesereth Associate Professor of Computer Science Genesereth is most known for his work on Computational Logic and applications of that work in Enterprise Management, Computational Law, and General Game Playing. He is one of the founders of Teknowledge, CommerceNet, Mergent Systems, and Symbium. Genesereth is the director of the Logic Group at Stanford and the founder and research director of CodeX - the Stanford Center for Legal Informatics. Education PhD, Harvard Un"
+          },
+          {
+            "source": "reviewed_source_read",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "at": "2026-12-16T00:00:00+00:00",
+            "result": "actual_original_source_read",
+            "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+            "quote": "CS 157: Computational Logic"
+          },
+          {
+            "source": "reviewed_absence_source",
+            "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "at": "2026-12-20T00:00:00+00:00",
+            "result": "reviewed_profile_only_no_homepage",
+            "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+            "quote": "Michael Genesereth Associate Professor of Computer Science"
+          },
+          {
+            "source": "reviewed_absence_source",
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "at": "2026-12-20T00:00:00+00:00",
+            "result": "reviewed_profile_only_no_homepage",
+            "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+            "quote": "CS 157: Computational Logic"
+          }
+        ],
+        "places_checked": [
+          "candidate_site:ok",
+          "dblp_person_url:listed",
+          "department_listing:ok",
+          "orcid_researcher_urls:no_urls",
+          "pi_evidence_url:listed",
+          "pubs_link:ok",
+          "school_profile:ok",
+          "school_profile_link:listed",
+          "wayback_capture:ok_wayback",
+          "wayback_cdx:27 captures"
+        ],
+        "checked_at": "2026-11-07T21:20:29+00:00",
+        "students_page_status": "pending_review",
+        "papers_page_status": "pending_review",
+        "coverage": "reason",
+        "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+        "reason_type": "search_no_eligible_site",
+        "reason_scope": "Recorded exact-source research/access outcome only; no global no-site/no-lab/no-archive or appointment assertion.",
+        "website_note": {
+          "replaced_url": "http://logic.stanford.edu/people/genesereth",
+          "why": "official profile links this site but the crawler may not read it (robots_or_blocked); kept as a lead, not a selected website",
+          "anchor": "http://logic.stanford.edu/people/genesereth",
+          "profile": "https://www.cs.stanford.edu/people/michael-genesereth"
+        },
+        "stage3_source_review": {
+          "reviewed_by": "codex-stanford-stage3-source-20261216",
+          "reviewed_on": "2026-12-16",
+          "why": "The exact named profile’s logic.stanford.edu/people/genesereth pointer is real; the actual HTTP200 target body is the CS157 Computational Logic course page, rather than an own named academic homepage. The old robots-blocked claim is unsupported and is replaced with this observed source limitation. Known link and original source facts remain recorded. This is a qualified source/access limitation, not absence of a website, lab, person, or archive capture; native scientific inputs are unchanged.",
+          "sources": [
+            {
+              "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+              "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+              "quote": "Main content start Michael Genesereth Associate Professor of Computer Science Genesereth is most known for his work on Computational Logic and applications of that work in Enterprise Management, Computational Law, and General Game Playing. He is one of the founders of Teknowledge, CommerceNet, Mergent Systems, and Symbium. Genesereth is the director of the Logic Group at Stanford and the founder and research director of CodeX - the Stanford Center for Legal Informatics. Education PhD, Harvard Un",
+              "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/stanford/originals/284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a.original",
+              "observation": {
+                "id": 143,
+                "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+                "final_url": "https://www.cs.stanford.edu/people/michael-genesereth",
+                "capture_url": null,
+                "fetched_at": "2026-10-31T09:59:38+00:00",
+                "status": 200,
+                "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+                "content_type": "text/html; charset=utf-8",
+                "error": null,
+                "copied_from": null
+              }
+            },
+            {
+              "url": "http://logic.stanford.edu/people/genesereth",
+              "source_kind": "native_literal_source_outcome",
+              "receipt": {
+                "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/stanford-author/FINITE-FOLLOWUP-OUTCOMES.json",
+                "sha256": "f8af89da7293200c5b337fc9b160c71cee419f45ce99438f761126eb781463d6",
+                "json_pointer": "/0/outcome"
+              },
+              "observed_result": {
+                "id": 19,
+                "url": "http://logic.stanford.edu/people/genesereth",
+                "final_url": "http://logic.stanford.edu/people/genesereth/",
+                "capture_url": null,
+                "status": 200,
+                "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+                "content_type": "text/html",
+                "error": null,
+                "fetched_at": "2026-10-27T20:06:56+00:00",
+                "cached": true,
+                "copied_from": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/stanford-author/network-school-data/stanford/raw/labpage-audit-captures.sqlite",
+                "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/stanford-author/originals/4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8.original"
+              },
+              "qualification": "HTTP status and stored error are the native observed outcome; no denied request was retried and no robot/challenge/no-archive fact is inferred."
+            },
+            {
+              "url": "http://logic.stanford.edu/people/genesereth",
+              "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+              "quote": "CS 157: Computational Logic",
+              "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/stanford-author/originals/4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8.original",
+              "observation": {
+                "id": 19,
+                "url": "http://logic.stanford.edu/people/genesereth",
+                "final_url": "http://logic.stanford.edu/people/genesereth/",
+                "capture_url": null,
+                "status": 200,
+                "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+                "content_type": "text/html",
+                "error": null,
+                "fetched_at": "2026-10-27T20:06:56+00:00",
+                "cached": true,
+                "copied_from": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/stanford-author/network-school-data/stanford/raw/labpage-audit-captures.sqlite",
+                "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/stanford-author/originals/4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8.original"
+              }
+            }
+          ]
+        },
+        "website_source_history": [
+          {
+            "url": null,
+            "sha256": null,
+            "kind": null,
+            "coverage": "reason",
+            "reason_code": "host_access_blocked",
+            "reason_type": "site_unavailable",
+            "reason": "The exact named profile’s logic.stanford.edu/people/genesereth pointer is real; the actual HTTP200 target body is the CS157 Computational Logic course page, rather than an own named academic homepage. The old robots-blocked claim is unsupported and is replaced with this observed source limitation. Known link and original source facts remain recorded. This is a qualified source/access limitation, not absence of a website, lab, person, or archive capture; native scientific inputs are unchanged.",
+            "people_page": null,
+            "alumni_page": null,
+            "pubs_page": null,
+            "reviewed_by": "codex-all-schools-s34-1219",
+            "why": "Preserved pre-repair source decision; independent source audit found it incorrect."
+          }
+        ],
+        "rejected_reason": "Read the named official CS profile and its exact personal-page pointer. The retained HTTP200 original at logic.stanford.edu/people/genesereth contains only the CS157 Computational Logic course heading, so this checked destination does not establish an owned academic homepage. This is a source-scoped search_no_eligible_site outcome, not a host refusal. Preserve the exact pointer, the profile’s Logic Group/CodeX roles, all older checks and any other unreviewed group leads. No global no-site, no-lab, no-archive or appointment assertion is made.",
+        "review_sources": [
+          {
+            "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+            "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+            "quote": "Michael Genesereth Associate Professor of Computer Science"
+          },
+          {
+            "url": "http://logic.stanford.edu/people/genesereth",
+            "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+            "quote": "CS 157: Computational Logic"
+          }
+        ]
+      }
+    ]
+  },
+  "reviewDecisions": [
+    {
+      "person": "Abbas El Gamal",
+      "url": "http://isl.stanford.edu/~abbas/",
+      "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
+      "decision": "website_found",
+      "reviewer": "codex-all-schools-s34-1219",
+      "reviewed_on": "2026-12-20",
+      "at": "2026-10-31T10:38:22+00:00",
+      "name_quote": "Abbas El Gamal",
+      "tie_quote": "Hitachi America Professor in the School of Engineering Senior Fellow at the Precourt Institute for Energy Stanford University",
+      "reason": "Actual owned custom ISL faculty homepage names Abbas El Gamal with Stanford professorship and contact. Original archived20260724, retained fetch date unchanged. Replace separately linked celebration event as selected homepage; event is only a link from this homepage, not itself an owned faculty site. No active employment interval or roster admission inferred.",
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20260724022409id_/https://isl.stanford.edu/~abbas/",
+          "sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
+          "quote": "Abbas El Gamal Abbas El Gamal Hitachi America Professor in the School of Engineering Senior Fellow at the Precourt Institute for Energy Stanford University"
+        }
+      ]
+    },
+    {
+      "person": "Mike Genesereth",
+      "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+      "decision": "absence",
+      "reviewer": "codex-all-schools-s34-1219",
+      "reviewed_on": "2026-12-20",
+      "reason_code": "profile_only_no_homepage",
+      "reason": "Read the named official CS profile and its exact personal-page pointer. The retained HTTP200 original at logic.stanford.edu/people/genesereth contains only the CS157 Computational Logic course heading, so this checked destination does not establish an owned academic homepage. This is a source-scoped search_no_eligible_site outcome, not a host refusal. Preserve the exact pointer, the profile’s Logic Group/CodeX roles, all older checks and any other unreviewed group leads. No global no-site, no-lab, no-archive or appointment assertion is made.",
+      "sources": [
+        {
+          "url": "https://www.cs.stanford.edu/people/michael-genesereth",
+          "sha256": "284cb3ef5b1b16a010867cda2698e7cc3361b34dbe19cdd0e701f0edd52bbe7a",
+          "quote": "Michael Genesereth Associate Professor of Computer Science"
+        },
+        {
+          "url": "http://logic.stanford.edu/people/genesereth",
+          "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+          "quote": "CS 157: Computational Logic"
+        }
+      ]
+    }
+  ],
+  "limitation": "Website-source corrections only. No census, ranked periods, roster admissions or paper decisions changed. Stanford homes class rework and other retained source leads remain open.",
+  "applied": true,
+  "beforeBackupSha256": "cf57f1017e5e41a66b880c56cbfc6d331cb398cccc49aeceaebac3c9948f453e",
+  "afterBackupSha256": "6332880f1856a44cc6ab3b0daa9da95082913c17e27e318d63d41ae5d2f997ba",
+  "changedEvidenceIds": [
+    3542,
+    3457,
+    641,
+    583
+  ],
+  "unchangedOtherEvidenceRows": 3534,
+  "beforeEvidenceRows": 3537,
+  "afterEvidenceRows": 3538,
+  "changedExports": [
+    "lab-websites.json",
+    "person-website-review.json"
+  ],
+  "nativeAuditItems": [],
+  "nativeAuditCounts": {
+    "audit_websites_rows": 241,
+    "audit_websites_sample": 50,
+    "audit_websites_failed": 2,
+    "audit_websites_seed": "3c7fdbed369c"
+  },
+  "audit": {
+    "school": "stanford",
+    "cls": "websites",
+    "stage": "3",
+    "drawn_at": "2026-12-20T06:21:17Z",
+    "seed": "3c7fdbed369c",
+    "n": 50,
+    "worker": "codex-stanford-stage3-source-20261216",
+    "population": {
+      "Maneesh Agrawala": "5592564dcc7e7040",
+      "Alex Aiken": "a04391dc11cc3bb3",
+      "Peter Bailis": "e05309aecd7ca2cc",
+      "Gill Bejerano": "991d756efa1dff91",
+      "Michael Bernstein": "23bb69cab2d094f4",
+      "Dan Boneh": "d3439285ba207757",
+      "Moses Charikar": "3d3e9b3d15df542c",
+      "Ron Dror": "380291680bdccdfd",
+      "Dawson Engler": "10857a6994410f48",
+      "Stefano Ermon": "d9e61fb29c88c893",
+      "Ron Fedkiw": "c2a08e9f8391b6f9",
+      "Mike Genesereth": "871485b3a3d82421",
+      "Leonidas Guibas": "f5a90c339cc82471",
+      "Patrick Hanrahan": "b5a8ecac5e5f9fda",
+      "John L. Hennessy": "b5ba4bfddd05dc03",
+      "Mark Horowitz": "dac9bfaec572a54f",
+      "Doug James": "7223a3d6bac568d6",
+      "Dan Jurafsky": "848c8106fec23d88",
+      "Sachin Katti": "62d3670a08c5158f",
+      "Oussama Khatib": "16a5b768809c6262",
+      "Christos Kozyrakis": "6bb2ccf08d534b95",
+      "Anshul Kundaje": "20ed11c79ef95c65",
+      "Monica Lam": "8fd1e3cf8fd2568e",
+      "James Landay": "fe4e4fc1bff8d121",
+      "Jure Leskovec": "7fbffef25cedcb18",
+      "Philip Levis": "e95cf465ef0b3e6b",
+      "Fei-Fei Li": "25ec9be15a2b777f",
+      "Percy Liang": "612edfc7fc132ee4",
+      "Chris Manning": "acee3d3d7cfadfb6",
+      "David Mazieres": "e982f55aeda96069",
+      "Nick McKeown": "9d36f64afdf0ac15",
+      "John Mitchell": "e644a3d55f3d2663",
+      "Subhasish Mitra": "7b90e66c4f1668be",
+      "Andrew Ng": "067410010bc003a8",
+      "Kunle Olukotun": "a627c88b1b7a0737",
+      "John Ousterhout": "c2d9846de7b920d7",
+      "Balaji Prabhakar": "f35207f44bf7a10e",
+      "Chris Re": "f571ae22e53c3721",
+      "Mendel Rosenblum": "bc2c81844267134a",
+      "Tim Roughgarden": "32d98bd05bb8f601",
+      "Kenneth Salisbury": "c0962def36db8248",
+      "Silvio Savarese": "64ebee664bc25f6f",
+      "Greg Valiant": "483961487590356c",
+      "Ryan Williams": "c31835c6e7bcbc4d",
+      "Virginia Williams": "81d3812e87b949ea",
+      "Keith Winstein": "c5b7200c2d2ff857",
+      "Matei Zaharia": "cf51b35edd41f9a8",
+      "Chris Piech": "ffe0e678c607d7e8",
+      "Yoav Shoham": "24237ae3234a4d37",
+      "Russ Altman": "8bffa6db4d13aebb",
+      "Stephen Boyd": "6f18508ed226fae2",
+      "John Duchi": "80eb6efdcbbe818c",
+      "Martin Fischer": "6cc11129647d77a6",
+      "Sean Follmer": "27d0a10a7f33e0a8",
+      "Ashish Goel": "8f4401d37cb1f3d5",
+      "Sharad Goel": "570f33073f70694e",
+      "Noah Goodman": "bb617e312acd1557",
+      "Ramesh Johari": "aef3f96e0e2d83ed",
+      "Mykel Kochenderfer": "fa29e5e73a94acb4",
+      "Michael Levitt": "f4f1bdfcf4637870",
+      "Stephen Montgomery": "70d951bf3398104f",
+      "Allison Okamura": "aef2d975ec8ef42a",
+      "Roy Pea": "ec1e51abbd34bd92",
+      "Benjamin Van Roy": "db156e3db52e84e3",
+      "Ge Wang": "9ccbdd6f32e71006",
+      "Clark Barrett": "8e7766a741512077",
+      "Juan Carlos Niebles": "4f150ecf24b80470",
+      "Amin Arbabian": "fa11c860a7078c82",
+      "Nicholas Bambos": "bc1fac9dde86e012",
+      "Abbas El Gamal": "d1b30bb72e325921",
+      "Bernd Girod": "6fac20a959a19d88",
+      "Andrea Goldsmith": "48f3086e89cf518a",
+      "Joseph M. Kahn": "cc9a998918c8e254",
+      "Sanjay Lall": "c57d9927c78655a5",
+      "Thomas Lee": "275313a76e04dda7",
+      "Andrea Montanari": "4ea04375cdfb26f1",
+      "Boris Murmann": "5897020da86a6934",
+      "Ayfer Ozgur": "2b775ee3f2e797a5",
+      "John M. Pauly": "a685f442ca539c18",
+      "Mary Wootters": "8714adb28c96cd0c",
+      "Howard Zebker": "61ac5efe72a9ab34",
+      "Emma Brunskill": "bb554762a43ee49a",
+      "Omer Reingold": "69aa294dc6409d33",
+      "Justin Grimmer": "13504d7cc3044122",
+      "Patrick Hayden": "9af7f2970d28e8d1",
+      "Thomas Icard": "4497a201d08b6436",
+      "Russell Poldrack": "9c61d7559f9b9f34",
+      "Chris Potts": "4ee6f81c4e5c34ff",
+      "Aaron Sidford": "97448e49d0c7a687",
+      "Gordon Wetzstein": "b9f2a8026fc8b623",
+      "Daniel Yamins": "4526b32425ba69c3",
+      "James Zou": "63851e17d2efe2e1",
+      "Kwabena Boahen": "0ddc83a021e66cd4",
+      "Jeannette Bohg": "c4a28a95964344ad",
+      "Zakir Durumeric": "8597da358862c345",
+      "Kayvon Fatahalian": "d00ed5debac4bbf8",
+      "Tengyu Ma": "0bcd6b646604d483",
+      "Aviad Rubinstein": "18494e53281e0f9b",
+      "Dorsa Sadigh": "3000a76c89101150",
+      "Li-Yang Tan": "827b5dc9210e1d98",
+      "Jacob Fox": "7c0b5ad0420a2766",
+      "Surya Ganguli": "7dad10d56b19570e",
+      "Nima Anari": "04e7219798fe84cc",
+      "Chelsea Finn": "46789904d890d982",
+      "Karen Liu": "a625995d518e8284",
+      "Mohammad Akbarpour": "a55f8be999597f91",
+      "Marco Pavone": "fd6ff1a680b281c4",
+      "Daniel Rubin": "f1286ec9781a6bbb",
+      "Serena Yeung-Levy": "72582363933cd7b8",
+      "Mert Pilanci": "d33d5a4421f7c1ff",
+      "Priyanka Raina": "dd8a65394275da14",
+      "Fredrik Kjolstad": "53d11d0deb66641b",
+      "Caroline Trippel": "e71ea86bfc4ef849",
+      "Jiajun Wu": "0998003a40406779",
+      "Sara Achour": "6fba5982336d3ec8",
+      "Adam Bouland": "7235519814d216d9",
+      "Carlos Guestrin": "3699e51009497021",
+      "Tatsunori Hashimoto": "0cdcf0db1b1f8daf",
+      "Emily Fox": "aef6150223f8d7f7",
+      "Scott Linderman": "ff6c46be4c82136b",
+      "Jay McClelland": "934665ac1bca0cdb",
+      "Nicholas Haber": "1eba70b50ff96808",
+      "Monroe Kennedy III": "3790b5d7dddabb30",
+      "Sanmi Koyejo": "bcbfca7cc5f17830",
+      "Ellen Vitercik": "c560ec1848e20f90",
+      "Diyi Yang": "4289b501de9a561c",
+      "Azalia Mirhoseini": "f406f688cc5bf08c",
+      "Ram Rajagopal": "dee5cd4d91dde648",
+      "Dustin Schroeder": "951d450e99747c10",
+      "Zerina Kapetanovic": "fb2c80be59a1d537",
+      "Shuran Song": "f202a29d77a29885",
+      "David Tse": "41a3c3f48ad611cc",
+      "Dora Demszky": "b100421b117989c7",
+      "Daniel Ho": "145e0ef66706aace",
+      "Tselil Schramm": "cc7e2168482c19ee",
+      "Hariharan Subramonyam": "530a0ff26a9c12af",
+      "Vasilis Syrgkanis": "9fb81a323927d70a",
+      "Ehsan Adeli": "80340d7de63153bc",
+      "Emily Alsentzer": "cc0ae65757a6fcbf",
+      "Yejin Choi": "49a8a0065b7ab384",
+      "Mark Zhandry": "705a5c06ff64531a",
+      "Judith Fan": "387a0cbf1ed212d3",
+      "Tobias Gerstenberg": "a31372af3b696d18",
+      "Sherri Rose": "842c90daa00112bc",
+      "Mac Schwager": "e4a8d6f46193bf93",
+      "Mark Cutkosky": "7521d048ce8bc40c",
+      "Amin Saberi": "870b662b85dcce6d",
+      "Jeffrey Hancock": "af76a3373ec98500",
+      "Peter Glynn": "a7511996d4aafcea",
+      "Lexing Ying": "d4f2efb3ddd61fed",
+      "Itai Ashlagi": "a93cbda389269e00",
+      "Mark Musen": "1ae25375b1daba21",
+      "Curtis Langlotz": "d9940c39ff6dd8fa",
+      "Hae Young Noh": "431e068db5bbe416",
+      "David Lobell": "baa1654c833c484a",
+      "Dennis Wall": "2d9eea10a7a03744",
+      "J. Christian Gerdes": "81dfceb97bfa29e4",
+      "Eric Darve": "b8c4476483ff3260",
+      "Mirabela Rusu": "46d4697c3dfbdb4d",
+      "Simona Onori": "00aa0672395accf7",
+      "Daniel Bruce Ennis": "3f022067159e0a1f",
+      "Jason Alan Fries": "716e2995f4f48d99",
+      "Geoffrey Sonn": "13e0e61ec64d757d",
+      "Jan Vondrak": "ee9dc2c9d980703a",
+      "Bruce Daniel": "56746442373417e4",
+      "Steven Hartley Collins": "cadfac2a4dff3580",
+      "George Papanicolaou": "59a33a238bca2419",
+      "Mohsen Bayati": "c1d09d2f167b37ab",
+      "Madeleine Udell": "244837db869d78f2",
+      "Kincho Law": "4b190a1fcce6dbff",
+      "Iro Armeni": "5e5b24e75b02a853",
+      "Todd Walter": "9f601c6aeef70828",
+      "Johannes van Benthem": "8bbde8f2c8a26ddf",
+      "Kawin Setsompop": "5ec6cdf1a73733d0",
+      "Mike Cherry": "eb96cbd2c0a131f5",
+      "Art Owen": "8d6725561813806b",
+      "Daniel McFarland": "a0e1470c624869c1",
+      "Jennifer A McNab": "53c316d705baf5c3",
+      "Julian Nyarko": "8f46259b9e0eb371",
+      "Melissa Valentine": "4644db19a681f569",
+      "Chris Chafe": "a9a6a48e31ccb9d5",
+      "Gabriella M. Harari": "04c81f78287c199e",
+      "Sergios Gatidis": "e0ea9a177da6750a",
+      "Gunnar Carlsson": "ef589d45440e733b",
+      "Byron Reeves": "75a480c76fdea8f4",
+      "Stephen A. Baccus": "b67b6d04f5bfa62d",
+      "Candace Thille": "a9fe3043680f8d6f",
+      "Marc Levenston": "6bf83a3b84ebcc24",
+      "Daniel Schwartz": "70710d1fb2043188",
+      "Jonathan Berger": "b609edcc87e1a146",
+      "Erica Plambeck": "ef2089e03a90d72a",
+      "Paul Milgrom": "62c383e66d80f6ce",
+      "Barbara Elizabeth Engelhardt": "32cd1cf753faefd1",
+      "Mitchell L. Stevens": "2cb9cf44ef25b465",
+      "David Donoho": "ae0ff4b02acc6d5a",
+      "Renyuan Xu": "9d2e371803a63b9a",
+      "Somil Bansal": "0e799588a38fe334",
+      "Pamela Hinds": "ba92d60637368110",
+      "Tijana Zrnic": "78b5d7251c66ef52",
+      "Yinyu Ye": "6837ffa106be67d4",
+      "Kuang Xu": "256256903a5dd44c",
+      "Michael Saunders": "7ad7a5c5ca8e0007",
+      "Brian A. Wandell": "5663ad56cc7acc6d",
+      "Parag Mallick": "eb1d37a33e6de9ab",
+      "Gary Glover": "55d50281e7b61118",
+      "S Simon Wong": "8f2de7d64e4edc0b",
+      "Stephen Rock": "809aee96c8e459ca",
+      "Nigam H. Shah": "9a8cba46e7d181b1",
+      "Jose H. Blanchet": "786a389488f53f9e",
+      "Kay Giesecke": "7d8ff047042e34eb",
+      "Judith Degen": "7f063fb13c7152ae",
+      "Daniela Saban": "5ced45e770a6bd9f",
+      "Gabriel Y. Weintraub": "ed0a71d97f69e16c",
+      "E.J. Chichilnisky": "32c8ebbfd170379b",
+      "Kilian M. Pohl": "40ca620f73d02353",
+      "H.-S. Philip Wong": "9cd8fb3460edec1f",
+      "Grace Gao": "f818b4bb3217cbec",
+      "Victor R. Lee": "95c0a58326d3b61e",
+      "Todd Coleman": "312ee007b2f5aceb",
+      "Wing Hung Wong": "5d7cb072a77c8c5e",
+      "Johan Ugander": "662250e07a4e4adf",
+      "Per Enge": "efede4536968932f",
+      "Antony Jameson": "c572512106cbc2da",
+      "Fuhito Kojima": "68ddb555cf9ec469",
+      "Zachary Manchester": "744a941d23885db3",
+      "Ingmar Riedel-Kruse": "55871d871214a921",
+      "Stefan Wager": "7a7167bedb030573",
+      "Md Tauhidul Islam": "edc068e6ded8e1e2",
+      "Harikesh S. Nair": "7563584e38b736b1",
+      "Emmanuel Candès": "807f2c9c0c5c8b8d",
+      "Lei Xing": "73242ef8bb559e4f",
+      "Greg Zaharchuk": "c90371ba4324b9a1",
+      "Olivier Gevaert": "357545791f103538",
+      "Robert Tibshirani": "1834cf415d658c76",
+      "Irene Lo": "651422b0a8a400c4",
+      "Charbel Farhat": "a805780d979ed5d3",
+      "John M. Cioffi": "825a125a303918d8",
+      "Jeremy Bailenson": "29a0f19944ad4fcd",
+      "Tsachy Weissman": "e4d6b802c5655594",
+      "Jennifer Widom": "dedb53f5d02bb561",
+      "Mehran Sahami": "9f5a65dcb620be5f"
+    },
+    "sample": [
+      "Abbas El Gamal",
+      "Alex Aiken",
+      "Andrea Montanari",
+      "Anshul Kundaje",
+      "Ashish Goel",
+      "Benjamin Van Roy",
+      "Carlos Guestrin",
+      "Charbel Farhat",
+      "Chris Manning",
+      "Chris Potts",
+      "Curtis Langlotz",
+      "Dan Boneh",
+      "Dan Jurafsky",
+      "Daniel McFarland",
+      "Daniel Rubin",
+      "David Lobell",
+      "David Tse",
+      "Dawson Engler",
+      "Diyi Yang",
+      "Emily Alsentzer",
+      "Erica Plambeck",
+      "Fuhito Kojima",
+      "Gary Glover",
+      "Geoffrey Sonn",
+      "Gill Bejerano",
+      "Gunnar Carlsson",
+      "Itai Ashlagi",
+      "Jason Alan Fries",
+      "Jeremy Bailenson",
+      "John M. Cioffi",
+      "Kayvon Fatahalian",
+      "Kenneth Salisbury",
+      "Madeleine Udell",
+      "Marc Levenston",
+      "Mendel Rosenblum",
+      "Mike Genesereth",
+      "Mitchell L. Stevens",
+      "Nick McKeown",
+      "Nima Anari",
+      "Olivier Gevaert",
+      "Omer Reingold",
+      "Ron Dror",
+      "Russell Poldrack",
+      "Ryan Williams",
+      "Silvio Savarese",
+      "Stephen A. Baccus",
+      "Stephen Rock",
+      "Surya Ganguli",
+      "Victor R. Lee",
+      "Zakir Durumeric"
+    ],
+    "sample_hash": "8207f4c519c21bc7",
+    "reviewer": "codex-all-schools-s34-1219",
+    "verdicts": [
+      {
+        "name": "Abbas El Gamal",
+        "verdict": "fail",
+        "fixed": true,
+        "evidence": "https://ee.stanford.edu/celebrating-abbas-el-gamal | SHA-256 5cfac023975b7aeb79fd28ee197fa883807f15278e5d25018410d4580c00d0de | \"adcrumb Home Celebrating Professor Abbas El Gamal Friday, June 20, 2025 Stanford University The Stanford Department of Electrical Engineering held a workshop to celebrate the remarkable research contributions of Professor Abbas El Gamal in honor of his 75th birthday. During the workshop, former students and colleagues came together to recognize his substantial impact on Network Information Theory,\" | FAIL, unfixed. The selected page is an institutional celebration/event, explicitly Friday June20,2025 and a75th-birthday workshop. Naming the PI does not make an event his academic homepage or lab site. A different retained owned ISL homepage is a repair lead, not proof that this selected URL is correct.",
+        "source_evidence": {
+          "url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+          "sha256": "5cfac023975b7aeb79fd28ee197fa883807f15278e5d25018410d4580c00d0de",
+          "quote": "adcrumb Home Celebrating Professor Abbas El Gamal Friday, June 20, 2025 Stanford University The Stanford Department of Electrical Engineering held a workshop to celebrate the remarkable research contributions of Professor Abbas El Gamal in honor of his 75th birthday. During the workshop, former students and colleagues came together to recognize his substantial impact on Network Information Theory,",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "28ae8e06028d86c023ccc1b74f5e0ce75ebbd443a33a5294be1e4ade143d5c82",
+            "source_url": "https://web.archive.org/web/20260724022409id_/https://isl.stanford.edu/~abbas/",
+            "literal_href": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+            "linked_url": "https://ee.stanford.edu/celebrating-abbas-el-gamal",
+            "anchor": "Celebration Workshop 2025"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7",
+        "fix_evidence": "Native source repair verified against retained originals; see STANFORD-WEBSITE-SOURCE-REPAIR.json. Both old and current fingerprints retained; no redraw.",
+        "fixed_fingerprint": "fffa97900bbd61f1"
+      },
+      {
+        "name": "Alex Aiken",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://theory.stanford.edu/~aiken | SHA-256 10fe075d061962a7c559fd39d09181a32633fe338013399ade4ce9f91d28f1f8 | \"Alex Aiken Alex Aiken Alcatel-Lucent Professor, Stanford University Computer Science Division Director, SLAC past portraits Contact FAQ Publications Software Bio Teaching Research Misc Current Students Graduated Students Contact Information email aaiken@stanford.edu office E462 CoDa phone 650-725-3359 assistant Opeta Henderson opetah@stanford.edu 650-721-1166 Biographical Sketch Alex Aiken is the \" | Owned custom faculty homepage names Alex Aiken and Stanford professorship, with contact, students and scholarly navigation.",
+        "source_evidence": {
+          "url": "http://theory.stanford.edu/~aiken",
+          "sha256": "10fe075d061962a7c559fd39d09181a32633fe338013399ade4ce9f91d28f1f8",
+          "quote": "Alex Aiken Alex Aiken Alcatel-Lucent Professor, Stanford University Computer Science Division Director, SLAC past portraits Contact FAQ Publications Software Bio Teaching Research Misc Current Students Graduated Students Contact Information email aaiken@stanford.edu office E462 CoDa phone 650-725-3359 assistant Opeta Henderson opetah@stanford.edu 650-721-1166 Biographical Sketch Alex Aiken is the ",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "69457ea8bc15ffb1372a7802c4c3ee189ea70a78d254b41c05049cc78f9de038",
+            "source_url": "https://www.cs.stanford.edu/people/alex-aiken",
+            "literal_href": "http://theory.stanford.edu/~aiken",
+            "linked_url": "http://theory.stanford.edu/~aiken",
+            "anchor": "http://theory.stanford.edu/~aiken"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Andrea Montanari",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.stanford.edu/~montanar/ | SHA-256 ececfd5b8171f82fd6265b1ae2ddb14b7ca935861b37aeff1e8a3003b11c7e9d | \"Andrea Montanari Info Main Bio Group Research Book Projects Papers Teaching Math 230A / Stat 310A Past Other Talks/Slides Tutorials Andrea Montanari John D. and Sigrid Banks Professor Department of Statistics and Department of Mathematics Stanford University Contact Sequoia 133, Stanford, CA 94304 Tel: (650) 736-7422 montanari@stanford.edu Some representative recent papers A. Montanari and K. Zhou\" | Owned named homepage states Stanford Statistics/Mathematics professorship and has group navigation; website eligibility is separate from current CS-home metadata.",
+        "source_evidence": {
+          "url": "https://web.stanford.edu/~montanar/",
+          "sha256": "ececfd5b8171f82fd6265b1ae2ddb14b7ca935861b37aeff1e8a3003b11c7e9d",
+          "quote": "Andrea Montanari Info Main Bio Group Research Book Projects Papers Teaching Math 230A / Stat 310A Past Other Talks/Slides Tutorials Andrea Montanari John D. and Sigrid Banks Professor Department of Statistics and Department of Mathematics Stanford University Contact Sequoia 133, Stanford, CA 94304 Tel: (650) 736-7422 montanari@stanford.edu Some representative recent papers A. Montanari and K. Zhou",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Anshul Kundaje",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://anshul.kundaje.net | SHA-256 d78eae23870c0cd5e7ac107abd719a296fad4d0a249140b55e29c05bae0de628 | \"Google Drive: Sign-in Sign in to continue to Google Drive Email or phone Forgot email? Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account Afrikaans azərbaycan bosanski català Čeština Cymraeg Dansk Deutsch eesti English (United Kingdom) English (United States) Español (España) Español (Latinoamérica) euskara Filipino Français (Canada) \" | Exact named official CS profile links My website to anshul.kundaje.net; verified target original is a Google Drive sign-in page. This is an actual access-limited observation, not a no-lab finding. No login attempted.",
+        "source_evidence": {
+          "url": "http://anshul.kundaje.net",
+          "sha256": "d78eae23870c0cd5e7ac107abd719a296fad4d0a249140b55e29c05bae0de628",
+          "quote": "Google Drive: Sign-in Sign in to continue to Google Drive Email or phone Forgot email? Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account Afrikaans azərbaycan bosanski català Čeština Cymraeg Dansk Deutsch eesti English (United Kingdom) English (United States) Español (España) Español (Latinoamérica) euskara Filipino Français (Canada) ",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Ashish Goel",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.stanford.edu/~ashishg/ashishg.html | SHA-256 682ffd708b9ee518030938397cd5649f356c91c4d011993e3d27fbf6b223dd05 | \"Ashish Goel Toggle navigation Ashish Goel Home Research Students and Postdocs Teaching Contact Miscellaneous Ashish Goel Professor and Department Chair, Management Science and Engineering , and Professor (by courtesy), Computer Science , Stanford University About MS&E Management Science and Engineering is the foremost academic department conducting research and teaching at the all important nexus \" | Named owned homepage states Stanford MS&E professorship/chair and CS courtesy, with students navigation. Exact selected path is bound to the original response; host/root aliases alone were not assumed equivalent.",
+        "source_evidence": {
+          "url": "https://web.stanford.edu/~ashishg/ashishg.html",
+          "sha256": "682ffd708b9ee518030938397cd5649f356c91c4d011993e3d27fbf6b223dd05",
+          "quote": "Ashish Goel Toggle navigation Ashish Goel Home Research Students and Postdocs Teaching Contact Miscellaneous Ashish Goel Professor and Department Chair, Management Science and Engineering , and Professor (by courtesy), Computer Science , Stanford University About MS&E Management Science and Engineering is the foremost academic department conducting research and teaching at the all important nexus ",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "8a36d6d59291da560f9123b946678896dece52bcaa46742179a065b126b5bc15",
+            "source_url": "https://www.cs.stanford.edu/people/ashish-goel",
+            "literal_href": "https://web.stanford.edu/~ashishg/ashishg.html",
+            "linked_url": "https://web.stanford.edu/~ashishg/ashishg.html",
+            "anchor": "https://web.stanford.edu/~ashishg/ashishg.html"
+          },
+          {
+            "source_sha256": "e07f2f562b293ab01de187899dfd51d41d77777a1c8dd91a8eb7f0814190868f",
+            "source_url": "https://web.stanford.edu/~ashishg/students.html",
+            "literal_href": "ashishg.html",
+            "linked_url": "https://web.stanford.edu/~ashishg/ashishg.html",
+            "anchor": "Ashish Goel"
+          },
+          {
+            "source_sha256": "e07f2f562b293ab01de187899dfd51d41d77777a1c8dd91a8eb7f0814190868f",
+            "source_url": "https://web.stanford.edu/~ashishg/students.html",
+            "literal_href": "ashishg.html",
+            "linked_url": "https://web.stanford.edu/~ashishg/ashishg.html",
+            "anchor": "Home"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Benjamin Van Roy",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://profiles.stanford.edu/benjamin-van-roy | SHA-256 6d9dd975df13f3c1d098f8ecfdff8103e966b26da19cacbd7cf055e3874d268e | \"Benjamin Van Roy's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering\" | Read the full named Stanford profile and outbound links. The retained reason is explicitly bounded to that observed profile, not a global claim of no website or group. Preserve separate publication and DeepMind leads; those are not newly exhausted or certified here.",
+        "source_evidence": {
+          "url": "https://profiles.stanford.edu/benjamin-van-roy",
+          "sha256": "6d9dd975df13f3c1d098f8ecfdff8103e966b26da19cacbd7cf055e3874d268e",
+          "quote": "Benjamin Van Roy's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Carlos Guestrin",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://guestrin.stanford.edu | SHA-256 9f7f5e31beaef2c0399c14de8962bbbf377e83a782cf7ea17b6d05759aa37fe1 | \"Carlos Guestrin – Computer Science, Stanford University Skip to content Carlos Guestrin Computer Science, Stanford University Menu Home About Open-Source Google Scholar Teaching Group Contact Professor Director, Stanford AI Lab (SAIL) Fortinet Founders Professor Senior Fellow, Institute for Human-Centered AI Chief Scientist, Visual Layer Chief Scientist, Virtue AI Member of the National Academy of\" | Owned named Stanford CS homepage states Guestrin professorship and SAIL directorship, with separate Group navigation.",
+        "source_evidence": {
+          "url": "http://guestrin.stanford.edu",
+          "sha256": "9f7f5e31beaef2c0399c14de8962bbbf377e83a782cf7ea17b6d05759aa37fe1",
+          "quote": "Carlos Guestrin – Computer Science, Stanford University Skip to content Carlos Guestrin Computer Science, Stanford University Menu Home About Open-Source Google Scholar Teaching Group Contact Professor Director, Stanford AI Lab (SAIL) Fortinet Founders Professor Senior Fellow, Institute for Human-Centered AI Chief Scientist, Visual Layer Chief Scientist, Virtue AI Member of the National Academy of",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "83c822512c94218b2aaec0eea7fe9d641ebdd4301a22dd12b799b8db295a016f",
+            "source_url": "https://www.cs.stanford.edu/people/carlos-guestrin",
+            "literal_href": "http://guestrin.stanford.edu",
+            "linked_url": "http://guestrin.stanford.edu",
+            "anchor": "My faculty website."
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Charbel Farhat",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://profiles.stanford.edu/charbel-farhat | SHA-256 05bdbb467cfc6fdba8b21bdcb5b27cd221b4d8c721bdce1be0b6605106d98292 | \"Charbel Farhat's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering (\" | Named full profile literally links Research and Teaching Site to FRG. Replayed exact saved native receipt reports previous-host-refusal-no-retry with prior403. No invented robots Disallow, bot challenge, nonexistent archive or new GET; older missing crawler original is not certified.",
+        "source_evidence": {
+          "url": "https://profiles.stanford.edu/charbel-farhat",
+          "sha256": "05bdbb467cfc6fdba8b21bdcb5b27cd221b4d8c721bdce1be0b6605106d98292",
+          "quote": "Charbel Farhat's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering (",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Chris Manning",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://ai.stanford.edu/ | SHA-256 e8b222fbc386bd5c34c0693d99efe1058f31a58eaa30c4780716d04653d5b759 | \"ience and industry.” Read More Congratulations to Chris Manning on being awarded 2024 IEEE John von Neumann Medal! Chris Manning has been awarded the 2024 IEEE John von Neumann Medal “for advances in computational representation and analysis of natural language.” This is one of IEEE’s top awards in computing, given with very broad scope “for outstanding achievements in computer-related science and\" | Owned Manning page literally links Stanford AI Lab. The selected SAIL original explicitly thanks Christopher Manning as director2018–2025 and welcomes Carlos Guestrin as new director. Accept only this qualified shared research-site/historical role; no current Manning directorship, sole PI lab or collective census reuse is inferred.",
+        "source_evidence": {
+          "url": "https://ai.stanford.edu/",
+          "sha256": "e8b222fbc386bd5c34c0693d99efe1058f31a58eaa30c4780716d04653d5b759",
+          "quote": "ience and industry.” Read More Congratulations to Chris Manning on being awarded 2024 IEEE John von Neumann Medal! Chris Manning has been awarded the 2024 IEEE John von Neumann Medal “for advances in computational representation and analysis of natural language.” This is one of IEEE’s top awards in computing, given with very broad scope “for outstanding achievements in computer-related science and",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "cb338fc6bee1d774bb8c9e0a4f5901b35c2637a6e4556f6f512de3043c3c6fba",
+            "source_url": "https://web.archive.org/web/20260901153546id_/https://nlp.stanford.edu/~manning/",
+            "literal_href": "https://ai.stanford.edu/",
+            "linked_url": "https://ai.stanford.edu/",
+            "anchor": "Stanford AI Lab"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Chris Potts",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.stanford.edu/~cgpotts/ | SHA-256 52bb6a975ef34e324e1480e75c3ff34a8f21023d9c1392cd17da2c5aedb93436 | \"Christopher Potts Home Papers Talks Curios Data/Code Teaching Group CV Christopher Potts Professor of Linguistics and, by courtesy, Computer Science , Stanford University Margaret Jacks Hall, Bldg 460 Stanford University Stanford CA 94305-2150 Office: 460-116 Maintained by Christopher Potts . ©Stanford University. Terms of Use | Copyright Complaints .\" | Custom owned Christopher Potts homepage states Stanford Linguistics professorship and CS courtesy; maintained by Potts with Group navigation. Existing Chris/Christopher identity is preserved.",
+        "source_evidence": {
+          "url": "https://web.stanford.edu/~cgpotts/",
+          "sha256": "52bb6a975ef34e324e1480e75c3ff34a8f21023d9c1392cd17da2c5aedb93436",
+          "quote": "Christopher Potts Home Papers Talks Curios Data/Code Teaching Group CV Christopher Potts Professor of Linguistics and, by courtesy, Computer Science , Stanford University Margaret Jacks Hall, Bldg 460 Stanford University Stanford CA 94305-2150 Office: 460-116 Maintained by Christopher Potts . ©Stanford University. Terms of Use | Copyright Complaints .",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "1bc35fa2510fb2479dfcfe6bfac78985da83ded8a1c8eda3c3f613a5c2878bd1",
+            "source_url": "https://web.stanford.edu/~cgpotts/students.html",
+            "literal_href": ".",
+            "linked_url": "https://web.stanford.edu/~cgpotts/",
+            "anchor": "Home"
+          },
+          {
+            "source_sha256": "1bc35fa2510fb2479dfcfe6bfac78985da83ded8a1c8eda3c3f613a5c2878bd1",
+            "source_url": "https://web.stanford.edu/~cgpotts/students.html",
+            "literal_href": ".",
+            "linked_url": "https://web.stanford.edu/~cgpotts/",
+            "anchor": "Christopher Potts"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Curtis Langlotz",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://curtlanglotz.com/ | SHA-256 e7ddda23c1cdca030a8a888a4ba81ac29ed4d3a27e319ed2bb17f15b6df16adc | \"Curt Langlotz Curt Langlotz Menu Skip to content Home Long Bio Curtis P. Langlotz, MD, PhD, FACMI, FSIIM Dr. Langlotz is Professor of Radiology, Medicine, and Biomedical Data Science and Director of the Center for Artificial Intelligence in Medicine and Imaging (AIMI Center) at Stanford University, which supports outstanding interdisciplinary artificial intelligence research that optimizes how cli\" | Custom owned Curt Langlotz site explicitly names Curtis P. Langlotz and Stanford professorships/AIMI role, with scholarly biography. Existing identity retained.",
+        "source_evidence": {
+          "url": "https://curtlanglotz.com/",
+          "sha256": "e7ddda23c1cdca030a8a888a4ba81ac29ed4d3a27e319ed2bb17f15b6df16adc",
+          "quote": "Curt Langlotz Curt Langlotz Menu Skip to content Home Long Bio Curtis P. Langlotz, MD, PhD, FACMI, FSIIM Dr. Langlotz is Professor of Radiology, Medicine, and Biomedical Data Science and Director of the Center for Artificial Intelligence in Medicine and Imaging (AIMI Center) at Stanford University, which supports outstanding interdisciplinary artificial intelligence research that optimizes how cli",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Dan Boneh",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://crypto.stanford.edu/~dabo | SHA-256 caf78da69145b6a4ee1ce90238ba6fb1bb3b709aed28af290668aae0a4cc3747 | \"Dan Boneh Publications Courses Research Dan Boneh dabo@cs.stanford.edu Professor of Computer Science and Electrical Engineering , Stanford University . Co-director of the Stanford Computer Security Lab Address Mail: Computer Science Dept., 389 Jane Stanford Way, Stanford, CA 94305 Office: CoDa Building , office W218. Directions to the CoDa building. Orcid ID: https://orcid.org/0000-0003-0820-0421 \" | Custom owned Dan Boneh page explicitly states Stanford CS/EE professorship and institutional contact. Review is limited to identity, ownership and appointments; no research algorithms evaluated.",
+        "source_evidence": {
+          "url": "http://crypto.stanford.edu/~dabo",
+          "sha256": "caf78da69145b6a4ee1ce90238ba6fb1bb3b709aed28af290668aae0a4cc3747",
+          "quote": "Dan Boneh Publications Courses Research Dan Boneh dabo@cs.stanford.edu Professor of Computer Science and Electrical Engineering , Stanford University . Co-director of the Stanford Computer Security Lab Address Mail: Computer Science Dept., 389 Jane Stanford Way, Stanford, CA 94305 Office: CoDa Building , office W218. Directions to the CoDa building. Orcid ID: https://orcid.org/0000-0003-0820-0421 ",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "e9d1e34c4f5a4ddd52ffae4f4bf6b11c82eccacedc69b2567d763ef24d7476f9",
+            "source_url": "https://www.cs.stanford.edu/people/dan-boneh",
+            "literal_href": "http://crypto.stanford.edu/~dabo",
+            "linked_url": "http://crypto.stanford.edu/~dabo",
+            "anchor": "http://crypto.stanford.edu/~dabo"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Dan Jurafsky",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.stanford.edu/~jurafsky/ | SHA-256 15483877f61b7a28973613aba082739ec7853f212561bda052182574b48d6e07 | \"Dan Jurafsky - Home Page Image: Do Pham, Stanford DAN JURAFSKY Reynolds Professor in Humanities, Professor of Linguistics Professor of Computer Science Stanford University I study NLP as well as its implications for society and application to linguistics and the other social and cognitive sciences. I am a past MacArthur Fellow and also work on the language of food . jurafsky@stanford.edu Margaret \" | Custom owned Dan Jurafsky Stanford page includes personal contact, BIO and NLP group links. Sabbatical and dated teaching details remain qualified, not new faculty-period evidence.",
+        "source_evidence": {
+          "url": "https://web.stanford.edu/~jurafsky/",
+          "sha256": "15483877f61b7a28973613aba082739ec7853f212561bda052182574b48d6e07",
+          "quote": "Dan Jurafsky - Home Page Image: Do Pham, Stanford DAN JURAFSKY Reynolds Professor in Humanities, Professor of Linguistics Professor of Computer Science Stanford University I study NLP as well as its implications for society and application to linguistics and the other social and cognitive sciences. I am a past MacArthur Fellow and also work on the language of food . jurafsky@stanford.edu Margaret ",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "955b4566ea4f200131cbf950a0e2ebda2b1758d3bf90d20eee3a694e141aaab5",
+            "source_url": "https://www.cs.stanford.edu/people/dan-jurafsky",
+            "literal_href": "https://web.stanford.edu/~jurafsky/",
+            "linked_url": "https://web.stanford.edu/~jurafsky/",
+            "anchor": "Personal Website"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Daniel McFarland",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://profiles.stanford.edu/daniel-mcfarland | SHA-256 62e66ec3d0ad44faac6fd5a2635484cad2408b358d49a615b20a7a2f88a9410a | \"Daniel McFarland's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering\" | Read full named Stanford profile and actual outbound anchors, which point to GSE faculty card and Scholar rather than an owned site. Retained reason is source-scoped; leave/return details do not create a new ranked interval or global no-group assertion.",
+        "source_evidence": {
+          "url": "https://profiles.stanford.edu/daniel-mcfarland",
+          "sha256": "62e66ec3d0ad44faac6fd5a2635484cad2408b358d49a615b20a7a2f88a9410a",
+          "quote": "Daniel McFarland's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Daniel Rubin",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20260401093305id_/https://operaverace.org/ | SHA-256 fcf4b762b0a39858777dbb8f75e716703e645c770421de7a2076153c5b782822 | \"Opera Verace – Where Opera Meets Tomorrow Opera Verace Foundation Website Coming Winter 2025! NEWS RELEASE: Opera Verace Foundation awards first Young Artist Career Development Grant to Alma Neuhaus Be first to know, sign up for our waitlist today Enter your email Помилка Sign Up Thank you for joining the waitlist. We will see you soon with our updates! Error! This email already used.\" | Read named emeritus profile and Opera Verace placeholder original, which does not identify an owned academic Rubin page. Replayed exact saved native receipt for the separately literal arts path shows prior403 host-refusal/no-retry. Earlier RubinLab publications leads remain OPEN; no no-lab or archive-absence claim.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20260401093305id_/https://operaverace.org/",
+          "sha256": "fcf4b762b0a39858777dbb8f75e716703e645c770421de7a2076153c5b782822",
+          "quote": "Opera Verace – Where Opera Meets Tomorrow Opera Verace Foundation Website Coming Winter 2025! NEWS RELEASE: Opera Verace Foundation awards first Young Artist Career Development Grant to Alma Neuhaus Be first to know, sign up for our waitlist today Enter your email Помилка Sign Up Thank you for joining the waitlist. We will see you soon with our updates! Error! This email already used.",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "David Lobell",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://lobell-lab.stanford.edu/ | SHA-256 d499e12a127b02a263756bcf2e1307ebb61dcb102da52788f26dc60484bdc93c | \"condary navigation Stanford University Lobell Lab David Lobell Search this site Submit Search Menu Home People Research Publications Join Lobell Lab Mission Statement To advance the science that guides investment in food security and crop productivity, and to effectively communicate this science to a broad audience. Main content start Back to Top Lobell Lab David Lobell Web Login Address Stanford \" | Actual Lobell Lab Stanford site identifies David Lobell in named lab/contact context and institutional Earth Systems Science footer.",
+        "source_evidence": {
+          "url": "http://lobell-lab.stanford.edu/",
+          "sha256": "d499e12a127b02a263756bcf2e1307ebb61dcb102da52788f26dc60484bdc93c",
+          "quote": "condary navigation Stanford University Lobell Lab David Lobell Search this site Submit Search Menu Home People Research Publications Join Lobell Lab Mission Statement To advance the science that guides investment in food security and crop productivity, and to effectively communicate this science to a broad audience. Main content start Back to Top Lobell Lab David Lobell Web Login Address Stanford ",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "75a1412a353c8f6b9cc6c7558f84be6343f95c4f870e3b426faea6df6bdb041e",
+            "source_url": "https://profiles.stanford.edu/david-lobell",
+            "literal_href": "http://lobell-lab.stanford.edu/",
+            "linked_url": "http://lobell-lab.stanford.edu/",
+            "anchor": "Lobell Lab"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "David Tse",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://tselab.stanford.edu/ | SHA-256 3ebc893a06196d2462c239c2314888fa7d0ea6f227d509d77ccbb427da21661e | \"Contact Workshop at SBC'25 Members of the Tse Lab David Tse and his postdocs and students Research: Blockchains & Decentralized Systems First-principles approaches for scalable blockchain technology Research: Machine Learning & Statistics Theoretically sound and practically relevant algorithms for data science Research: Computational Genomics Principled approaches for better sequencing analysis, a\" | Actual Stanford Tse Lab home explicitly names David Tse and his lab. Only group ownership/website purpose is reviewed; no cryptographic research content assessed.",
+        "source_evidence": {
+          "url": "https://tselab.stanford.edu/",
+          "sha256": "3ebc893a06196d2462c239c2314888fa7d0ea6f227d509d77ccbb427da21661e",
+          "quote": "Contact Workshop at SBC'25 Members of the Tse Lab David Tse and his postdocs and students Research: Blockchains & Decentralized Systems First-principles approaches for scalable blockchain technology Research: Machine Learning & Statistics Theoretically sound and practically relevant algorithms for data science Research: Computational Genomics Principled approaches for better sequencing analysis, a",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Dawson Engler",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.stanford.edu/~engler | SHA-256 1e684f6a7d91b3155b33598ab661bf9f778f6d07f7c096aa3e05f1a26107e9d7 | \"Dawson Engler Dawson Engler Associate Professor Computer Science and Electrical Engineering Gates Building 3A-314 353 Serra Mall Stanford University Stanford, CA 94305-9030 engler WHERE stanford DOM edu I am a joint EE/CS associate professor. Before that, I was an irresponsible graduate student in Frans Kaashoek's PDOS group at MIT's Lab for Computer Science , where I co-founded the exokernel oper\" | Custom named EE/CS Stanford faculty homepage describes his own students. Preserve the original historical snapshot and do not infer that all dated content remains current.",
+        "source_evidence": {
+          "url": "https://web.stanford.edu/~engler",
+          "sha256": "1e684f6a7d91b3155b33598ab661bf9f778f6d07f7c096aa3e05f1a26107e9d7",
+          "quote": "Dawson Engler Dawson Engler Associate Professor Computer Science and Electrical Engineering Gates Building 3A-314 353 Serra Mall Stanford University Stanford, CA 94305-9030 engler WHERE stanford DOM edu I am a joint EE/CS associate professor. Before that, I was an irresponsible graduate student in Frans Kaashoek's PDOS group at MIT's Lab for Computer Science , where I co-founded the exokernel oper",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "7308be5eee243fb8abb56add148d913d9cad4aea1a9d4439c21765f225e8235c",
+            "source_url": "https://www.cs.stanford.edu/people/dawson-engler",
+            "literal_href": "https://web.stanford.edu/~engler",
+            "linked_url": "https://web.stanford.edu/~engler",
+            "anchor": "https://web.stanford.edu/~engler"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Diyi Yang",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://cs.stanford.edu/~diyiy/ | SHA-256 dcc5787ae22130b82c85f4990e0095e06d10f97fdcdfb4b1cb569d5aef4d8477 | \"Diyi Yang Diyi Yang diyiy@cs.stanford.edu Computer Science Department Natural Language Processing Group Stanford University Gates 370 Home Group Publications Teaching I am an assistant professor in the Computer Science Department at Stanford , affiliated with the Stanford NLP Group , Stanford HCI Group , Stanford AI Lab (SAIL) , and Stanford Human-Centered Artificial Intelligence (HAI) . I am inte\" | Custom owned Diyi Yang faculty page states Stanford CS assistant professorship, institutional email and Group navigation; this is not a standard institutional directory card.",
+        "source_evidence": {
+          "url": "https://cs.stanford.edu/~diyiy/",
+          "sha256": "dcc5787ae22130b82c85f4990e0095e06d10f97fdcdfb4b1cb569d5aef4d8477",
+          "quote": "Diyi Yang Diyi Yang diyiy@cs.stanford.edu Computer Science Department Natural Language Processing Group Stanford University Gates 370 Home Group Publications Teaching I am an assistant professor in the Computer Science Department at Stanford , affiliated with the Stanford NLP Group , Stanford HCI Group , Stanford AI Lab (SAIL) , and Stanford Human-Centered Artificial Intelligence (HAI) . I am inte",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "98516caa1c7475bf4d41b4d1b33ae53a8cf6ab93cce131af0963d3bef292c80d",
+            "source_url": "https://www.cs.stanford.edu/people/diyi-yang",
+            "literal_href": "https://cs.stanford.edu/~diyiy/",
+            "linked_url": "https://cs.stanford.edu/~diyiy/",
+            "anchor": "Personal Site"
+          },
+          {
+            "source_sha256": "22d5a6b6085deb70369b9a85cc77e10f3602e004599b331d776b21d12e2be455",
+            "source_url": "https://cs.stanford.edu/~diyiy/group.html",
+            "literal_href": "index.html",
+            "linked_url": "https://cs.stanford.edu/~diyiy/index.html",
+            "anchor": "Home"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Emily Alsentzer",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://emilyalsentzer.com/ | SHA-256 6fed70e77ea1fdfde8c95619216fd4b2df188e61035408354b809e52b7c894f1 | \"Emily Alsentzer Search Emily Alsentzer Emily Alsentzer Home Publications Light Dark Automatic Emily Alsentzer Assistant Professor Stanford University I am an Assistant Professor of Biomedical Data Science and, by courtesy, of Computer Science at Stanford University. The core goal of my research is to augment clinical decision making and broaden access to high quality healthcare through the use of \" | Owned named homepage states Stanford Biomedical Data Science professorship and CS courtesy, with personal scholarly navigation.",
+        "source_evidence": {
+          "url": "https://emilyalsentzer.com/",
+          "sha256": "6fed70e77ea1fdfde8c95619216fd4b2df188e61035408354b809e52b7c894f1",
+          "quote": "Emily Alsentzer Search Emily Alsentzer Emily Alsentzer Home Publications Light Dark Automatic Emily Alsentzer Assistant Professor Stanford University I am an Assistant Professor of Biomedical Data Science and, by courtesy, of Computer Science at Stanford University. The core goal of my research is to augment clinical decision making and broaden access to high quality healthcare through the use of ",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "538876bf5aa9e28f439d73b875bf57cf71533db3c2f3ba20ae1bb33c8cc2536b",
+            "source_url": "https://www.cs.stanford.edu/people/emily-alsentzer",
+            "literal_href": "https://emilyalsentzer.com/",
+            "linked_url": "https://emilyalsentzer.com/",
+            "anchor": "Web page"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Erica Plambeck",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://profiles.stanford.edu/erica-plambeck | SHA-256 c3690d6240be6283471231c724d52bb82cd5777b103e03839ea541aa26c024e3 | \"Erica Plambeck's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering (\" | Read full named Stanford profile and literal anchors. The profile-only reason is bounded to this observed source; it is not a new global absence proof.",
+        "source_evidence": {
+          "url": "https://profiles.stanford.edu/erica-plambeck",
+          "sha256": "c3690d6240be6283471231c724d52bb82cd5777b103e03839ea541aa26c024e3",
+          "quote": "Erica Plambeck's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering (",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Fuhito Kojima",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://sites.google.com/site/fuhitokojimaeconomics/ | SHA-256 4f76ffd826a89b6fdb7641168189440ee4875cafdcb5abd34a11357736b236cc | \"Fuhito Kojima Search this site Embedded Files Skip to main content Skip to navigation Fuhito Kojima HOME 学部ゼミについて CV Research Teaching Media/Interview Japanese Contact Fuhito Kojima HOME 学部ゼミについて CV Research Teaching Media/Interview Japanese Contact More HOME 学部ゼミについて CV Research Teaching Media/Interview Japanese Contact Fuhito Kojima \"Matching theory\" that considers how to bring people to people \" | Actual Google personal-site original explicitly gives Professor, Department of Economics, University of Tokyo. Historical Stanford profile and actual profile link preserved. This records current-site institution, not a Stanford departure date or a new employment interval.",
+        "source_evidence": {
+          "url": "https://sites.google.com/site/fuhitokojimaeconomics/",
+          "sha256": "4f76ffd826a89b6fdb7641168189440ee4875cafdcb5abd34a11357736b236cc",
+          "quote": "Fuhito Kojima Search this site Embedded Files Skip to main content Skip to navigation Fuhito Kojima HOME 学部ゼミについて CV Research Teaching Media/Interview Japanese Contact Fuhito Kojima HOME 学部ゼミについて CV Research Teaching Media/Interview Japanese Contact More HOME 学部ゼミについて CV Research Teaching Media/Interview Japanese Contact Fuhito Kojima \"Matching theory\" that considers how to bring people to people ",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Gary Glover",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://rsl.stanford.edu/glover/ | SHA-256 670a163c2f606ba3775dd536f15e3db1276dd81e446920b944c331857a76afdb | \"Gary H. Glover | Radiological Sciences Lab | Stanford University Gary H. Glover Professor of Radiology Professor in Neurosciences & Biophysics Professor of Electrical Engineering & Psychology - courtesy Director, Radiological Sciences Lab office: Lucas Center P-074 phone: 650-723-7577 fax: 650-736-7925 email: gary.glover@stanford.edu My research interests encompass the physics and mathematics of i\" | Custom RSL faculty homepage names Gary H. Glover, Stanford medical/research roles and institutional contact. A custom faculty page is eligible despite institutional hosting.",
+        "source_evidence": {
+          "url": "https://rsl.stanford.edu/glover/",
+          "sha256": "670a163c2f606ba3775dd536f15e3db1276dd81e446920b944c331857a76afdb",
+          "quote": "Gary H. Glover | Radiological Sciences Lab | Stanford University Gary H. Glover Professor of Radiology Professor in Neurosciences & Biophysics Professor of Electrical Engineering & Psychology - courtesy Director, Radiological Sciences Lab office: Lucas Center P-074 phone: 650-723-7577 fax: 650-736-7925 email: gary.glover@stanford.edu My research interests encompass the physics and mathematics of i",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "5585b546d515478e9ef07da50038cb769e7ea6ad1b27f49e87bbbf2fdcc5dabc",
+            "source_url": "https://profiles.stanford.edu/gary-glover",
+            "literal_href": "http://rsl.stanford.edu/glover",
+            "linked_url": "http://rsl.stanford.edu/glover",
+            "anchor": "My Lab Site"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Geoffrey Sonn",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://med.stanford.edu/ucil.html | SHA-256 982c9515b7c7dfee21e4d2eddaa27bca7a1f6d431756b0622138bd9f6afd8d49 | \"logic Cancer Innovation Lab (UCIL) is directed by Geoffrey Sonn, M.D ., and is part of the Department of Urology and Radiology in the Stanford School of Medicine . We are affiliated with the Stanford Cancer Institute , Bio-X , and the Center for Artificial Intelligence in Medicine & Imaging (AIMI) . Our mission is to develop cutting-edge technologies and rapidly translate them into clinical use to\" | Actual UCIL site explicitly states directed by Geoffrey Sonn and Stanford School of Medicine institutional tie.",
+        "source_evidence": {
+          "url": "https://med.stanford.edu/ucil.html",
+          "sha256": "982c9515b7c7dfee21e4d2eddaa27bca7a1f6d431756b0622138bd9f6afd8d49",
+          "quote": "logic Cancer Innovation Lab (UCIL) is directed by Geoffrey Sonn, M.D ., and is part of the Department of Urology and Radiology in the Stanford School of Medicine . We are affiliated with the Stanford Cancer Institute , Bio-X , and the Center for Artificial Intelligence in Medicine & Imaging (AIMI) . Our mission is to develop cutting-edge technologies and rapidly translate them into clinical use to",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "6eb14de1c42053ba478452ede09fa9902b13e45e8ce75c47dd92115450400a78",
+            "source_url": "https://profiles.stanford.edu/geoffrey-sonn",
+            "literal_href": "https://med.stanford.edu/ucil.html",
+            "linked_url": "https://med.stanford.edu/ucil.html",
+            "anchor": "My Lab Website"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Gill Bejerano",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://bejerano.stanford.edu | SHA-256 671f904f2eef308dcc1128d9d454b588751e6904aad3841021192a57f1a374eb | \" Projects Projects (cs) Rotations (9/2017) People Gill Bejerano Publications Protocols Press Openings (4/2017) Contact Us Open Office Resources M-CAP S-CAP AMELIE Viva La Revolucion! It is a common mistake to think of Genomics as a sub-field of Genetics. It is not. Genomics and Genetics are equals. The only reason Genetics has taken the lead is that we have had access to the phenotype forever. We \" | Actual Bejerano Lab Stanford home and own People original identify Gill Bejerano under Principal Investigator. Historical2017 page content remains dated.",
+        "source_evidence": {
+          "url": "http://bejerano.stanford.edu",
+          "sha256": "671f904f2eef308dcc1128d9d454b588751e6904aad3841021192a57f1a374eb",
+          "quote": " Projects Projects (cs) Rotations (9/2017) People Gill Bejerano Publications Protocols Press Openings (4/2017) Contact Us Open Office Resources M-CAP S-CAP AMELIE Viva La Revolucion! It is a common mistake to think of Genomics as a sub-field of Genetics. It is not. Genomics and Genetics are equals. The only reason Genetics has taken the lead is that we have had access to the phenotype forever. We ",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "0133236aad26c980d495785fc7457f24d9ccb607cb4dd43e8ace6a3ec34cbbb5",
+            "source_url": "https://www.cs.stanford.edu/people/gill-bejerano",
+            "literal_href": "http://bejerano.stanford.edu",
+            "linked_url": "http://bejerano.stanford.edu",
+            "anchor": "Bejerano Lab"
+          },
+          {
+            "source_sha256": "6a8a031e36cecbc173f0bd7bf7a916a84221b8fa449b18bbe2ed4c9a3168c03f",
+            "source_url": "http://bejerano.stanford.edu/people.html",
+            "literal_href": "http://bejerano.stanford.edu/",
+            "linked_url": "http://bejerano.stanford.edu/",
+            "anchor": ""
+          },
+          {
+            "source_sha256": "6a8a031e36cecbc173f0bd7bf7a916a84221b8fa449b18bbe2ed4c9a3168c03f",
+            "source_url": "http://bejerano.stanford.edu/people.html",
+            "literal_href": "/",
+            "linked_url": "http://bejerano.stanford.edu/",
+            "anchor": "Ode to Genome"
+          },
+          {
+            "source_sha256": "6a8a031e36cecbc173f0bd7bf7a916a84221b8fa449b18bbe2ed4c9a3168c03f",
+            "source_url": "http://bejerano.stanford.edu/people.html",
+            "literal_href": "http://bejerano.stanford.edu/",
+            "linked_url": "http://bejerano.stanford.edu/",
+            "anchor": "Bejerano Lab"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Gunnar Carlsson",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://profiles.stanford.edu/gunnar-carlsson | SHA-256 a36c6f7bb15d7d5ca54d6fcab22b2acb72e857b93ffbede329dad53b466af8c0 | \"Gunnar Carlsson's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering \" | Read complete named emeritus Stanford profile and exact linked17-page CV original50ae9427. CV has no URI annotations and no printed owned-homepage lead; only unrelated AMS bibliographic-series URL. Source-scoped profile-only finding, not global no-site proof.",
+        "source_evidence": {
+          "url": "https://profiles.stanford.edu/gunnar-carlsson",
+          "sha256": "a36c6f7bb15d7d5ca54d6fcab22b2acb72e857b93ffbede329dad53b466af8c0",
+          "quote": "Gunnar Carlsson's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering ",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Itai Ashlagi",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://web.stanford.edu/~iashlagi/ | SHA-256 959acf52dccdb8483fda765a03bc3d79ffcb1274fd1f8e6465fe10d0b7ade148 | \"Itai Ashlagi Itai Ashlagi Professor of Management Science and Engineering Stanford University Research interests: market design, matching, mechanism design and game theory Email: iashlagi@stanford.edu Phone: (650) 725-8171 C.V. Statement Current PhD Students Xin Jennifer Chen Elaine Liu Graduated Students Grace Guan (Stripe) Faidra Monachou (Yale) Suleyman Kerimov (Rice) Wanyi Dai Li Maxwell Allma\" | Custom owned named Stanford MS&E faculty homepage includes contact and current/graduated students.",
+        "source_evidence": {
+          "url": "http://web.stanford.edu/~iashlagi/",
+          "sha256": "959acf52dccdb8483fda765a03bc3d79ffcb1274fd1f8e6465fe10d0b7ade148",
+          "quote": "Itai Ashlagi Itai Ashlagi Professor of Management Science and Engineering Stanford University Research interests: market design, matching, mechanism design and game theory Email: iashlagi@stanford.edu Phone: (650) 725-8171 C.V. Statement Current PhD Students Xin Jennifer Chen Elaine Liu Graduated Students Grace Guan (Stripe) Faidra Monachou (Yale) Suleyman Kerimov (Rice) Wanyi Dai Li Maxwell Allma",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "4ffd5e2addba1052ecf4282c470eb19dd2d45dde5cc496be0fc334b955312410",
+            "source_url": "https://profiles.stanford.edu/itai-ashlagi",
+            "literal_href": "http://web.stanford.edu/~iashlagi/",
+            "linked_url": "http://web.stanford.edu/~iashlagi/",
+            "anchor": "Personal Website"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Jason Alan Fries",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.stanford.edu/~jfries/ | SHA-256 4b925bd27138184f776b521378d662452bf14c4a5fc233200ff49de84f995922 | \"Jason Alan Fries Jason Alan Fries Publications Talks Projects Teaching Fries Lab Join Us Jason Alan Fries Assistant professor developing foundation models for longitudinal healthcare data. Follow Palo Alto, CA Stanford University Email Google Scholar ORCID PubMed Github Bluesky LinkedIn X (formerly Twitter) I’m an Assistant Professor of Biomedical Data Science and of Medicine at Stanford Universit\" | Custom owned Jason Alan Fries page explicitly states Stanford Biomedical Data Science/Medicine assistant professorship and Fries Lab navigation.",
+        "source_evidence": {
+          "url": "https://web.stanford.edu/~jfries/",
+          "sha256": "4b925bd27138184f776b521378d662452bf14c4a5fc233200ff49de84f995922",
+          "quote": "Jason Alan Fries Jason Alan Fries Publications Talks Projects Teaching Fries Lab Join Us Jason Alan Fries Assistant professor developing foundation models for longitudinal healthcare data. Follow Palo Alto, CA Stanford University Email Google Scholar ORCID PubMed Github Bluesky LinkedIn X (formerly Twitter) I’m an Assistant Professor of Biomedical Data Science and of Medicine at Stanford Universit",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "1caca87a65b68b58870e9d4c0dfc6acdb16e8aca010562048ae49a40de65d68d",
+            "source_url": "https://profiles.stanford.edu/jason-fries",
+            "literal_href": "https://web.stanford.edu/~jfries/",
+            "linked_url": "https://web.stanford.edu/~jfries/",
+            "anchor": "Personal Website"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Jeremy Bailenson",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://vhil.stanford.edu/the-team | SHA-256 a22269227fa16b93be38e5fba11d29468f49d01ef2fe4a70d743621ef80eb75d | \"pes All Faculty Scholars Staff Main content start Jeremy Bailenson Founding Director Cyan DeVeaux Ph.D. Student Geraldine Fauville Affiliate Ariel Gordon Ph.D. Student Walter Greenleaf Affiliate Dina Hashash Graduate Researcher Gustav Bøg Petersen Visiting Postdoctoral Scholar Rabindra (Robby) Ratan Visiting Scholar Monique Tania Santoso Ph.D. Student Tara Srirangarajan Ph.D. Student Yujie Tao Ph.\" | Actual VHIL own Team page lists Jeremy Bailenson as Founding Director and has Stanford lab contact/footer.",
+        "source_evidence": {
+          "url": "https://vhil.stanford.edu/the-team",
+          "sha256": "a22269227fa16b93be38e5fba11d29468f49d01ef2fe4a70d743621ef80eb75d",
+          "quote": "pes All Faculty Scholars Staff Main content start Jeremy Bailenson Founding Director Cyan DeVeaux Ph.D. Student Geraldine Fauville Affiliate Ariel Gordon Ph.D. Student Walter Greenleaf Affiliate Dina Hashash Graduate Researcher Gustav Bøg Petersen Visiting Postdoctoral Scholar Rabindra (Robby) Ratan Visiting Scholar Monique Tania Santoso Ph.D. Student Tara Srirangarajan Ph.D. Student Yujie Tao Ph.",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "John M. Cioffi",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://cioffi-group.stanford.edu/mlc/group.html | SHA-256 05aa2557968f01c8da566683a6be41ae56b145cd1c15be88eb33b19df4ed46df | \" Meet the team behind our research! Faculty Prof. John M. Cioffi Hitachi Professor Emeritus of Engineering [Recalled] Prof. Cioffi's research focuses on high-performance digital transmission. He is widely recognized as the \"Father of DSL\" for his pioneering work in Discrete Multi-tone (DMT) modulation, the technology that became the global standard for DSL services. His current research interests \" | Actual Stanford MLC/Cioffi Group own Group page lists John M. Cioffi under Faculty, explicitly Emeritus [Recalled]. Preserve that qualification.",
+        "source_evidence": {
+          "url": "https://cioffi-group.stanford.edu/mlc/group.html",
+          "sha256": "05aa2557968f01c8da566683a6be41ae56b145cd1c15be88eb33b19df4ed46df",
+          "quote": " Meet the team behind our research! Faculty Prof. John M. Cioffi Hitachi Professor Emeritus of Engineering [Recalled] Prof. Cioffi's research focuses on high-performance digital transmission. He is widely recognized as the \"Father of DSL\" for his pioneering work in Discrete Multi-tone (DMT) modulation, the technology that became the global standard for DSL services. His current research interests ",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Kayvon Fatahalian",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://graphics.stanford.edu/~kayvonf/ | SHA-256 8057e4820cd10b1f74171d2f5ac31bdf2587e9aee9df3c6b2017b8d2c6f0d92e | \"Kayvon Fatahalian - Stanford University KAYVON FATAHALIAN Associate Professor of Computer Science Stanford University CoDa Building, Room E358 Our group creates computing systems that enable advanced computer graphics and AI applications. Recent research efforts include: High-performance simulation of virtual environments for \"AI training\". Future virtual environments will be used for generating e\" | Custom graphics Stanford homepage names Kayvon Fatahalian, CS associate professorship and his own computing-systems group. Original recovered from canonical live table; actual bytes and selected URL verified, not passed by prior hash.",
+        "source_evidence": {
+          "url": "https://graphics.stanford.edu/~kayvonf/",
+          "sha256": "8057e4820cd10b1f74171d2f5ac31bdf2587e9aee9df3c6b2017b8d2c6f0d92e",
+          "quote": "Kayvon Fatahalian - Stanford University KAYVON FATAHALIAN Associate Professor of Computer Science Stanford University CoDa Building, Room E358 Our group creates computing systems that enable advanced computer graphics and AI applications. Recent research efforts include: High-performance simulation of virtual environments for \"AI training\". Future virtual environments will be used for generating e",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Kenneth Salisbury",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://sr.stanford.edu | SHA-256 48ee62e697233dabde457155b9e93419f7d0c096f4eeb25919974c66fd736d2b | \"is Professors, PIs, and Clinical Collaborators J. Kenneth Salisbury, Ph.D. Nicholas Blevins Projects Menu Toggle Grasper Design Haptics A Friction Differential and Cable Transmission Design for a 3-DOF Haptic Device with Spherical Kinematics Constraint-based Haptic Rendering of Point Clouds PHANTOM Haptic Device Variable Impedance Teleoperation Third Arm Surgical Simulation A 6-DoF Haptic Device f\" | Actual Stanford Robotics Lab site lists J. Kenneth Salisbury under Professors, PIs, and Clinical Collaborators. Existing canonical Kenneth Salisbury identity is retained; no new alias/eligibility decision.",
+        "source_evidence": {
+          "url": "http://sr.stanford.edu",
+          "sha256": "48ee62e697233dabde457155b9e93419f7d0c096f4eeb25919974c66fd736d2b",
+          "quote": "is Professors, PIs, and Clinical Collaborators J. Kenneth Salisbury, Ph.D. Nicholas Blevins Projects Menu Toggle Grasper Design Haptics A Friction Differential and Cable Transmission Design for a 3-DOF Haptic Device with Spherical Kinematics Constraint-based Haptic Rendering of Point Clouds PHANTOM Haptic Device Variable Impedance Teleoperation Third Arm Surgical Simulation A 6-DoF Haptic Device f",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Madeleine Udell",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://web.stanford.edu/~udell/ | SHA-256 a510fa95e846aa7c6357e3ded88d0b13125d59468a9ac449dff531bfa239a0cd | \"Madeleine Udell madeleine udell basics bio cv research papers projects talks software students teaching ai products applied stats optimization safe ai big messy data opt for ml faster opt convex opt practical tools Madeleine Udell Associate Professor, Management Science and Engineering and (by courtesy) Electrical Engineering Gabilan Faculty Fellow Affiliations: ICME , Operations Research , Data S\" | Owned named homepage states Stanford MS&E professorship with EE courtesy and gives institutional contact/student navigation.",
+        "source_evidence": {
+          "url": "http://web.stanford.edu/~udell/",
+          "sha256": "a510fa95e846aa7c6357e3ded88d0b13125d59468a9ac449dff531bfa239a0cd",
+          "quote": "Madeleine Udell madeleine udell basics bio cv research papers projects talks software students teaching ai products applied stats optimization safe ai big messy data opt for ml faster opt convex opt practical tools Madeleine Udell Associate Professor, Management Science and Engineering and (by courtesy) Electrical Engineering Gabilan Faculty Fellow Affiliations: ICME , Operations Research , Data S",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "4840cf79cf417feff9c365dc1d67eeb3e3553383420a0f39ad26710c916ce715",
+            "source_url": "https://profiles.stanford.edu/madeleine-udell",
+            "literal_href": "http://web.stanford.edu/~udell",
+            "linked_url": "http://web.stanford.edu/~udell",
+            "anchor": "http://web.stanford.edu/~udell"
+          },
+          {
+            "source_sha256": "96b91fc3392920d7902c12a1c4b26acafdf3409a93d3a42821a7a30e5ca8fb5c",
+            "source_url": "https://web.stanford.edu/~udell/students.html",
+            "literal_href": "index.html",
+            "linked_url": "https://web.stanford.edu/~udell/index.html",
+            "anchor": "basics"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Marc Levenston",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://stbl.stanford.edu | SHA-256 c1e319f23bf0787261903ec9c86117c8cb26e1ab57ccb1097aeef753425c01d6 | \"Soft Tissue Biomechanics Lab Skip to main content Skip to secondary navigation Stanford University Stanford Engineering Soft Tissue Biomechanics Lab Soft Tissue Search this site Submit Search Menu Home Research Publications Teaching People Current Team Alumni Contact Soft Tissue Biomechanics Lab More about us! Main content start Welcome to the STBL! We integrate tissue mechanics, cell and tissue c\" | Named Stanford profile literally links Soft Tissue Biomechanics Lab. Actual selected original is that Stanford research lab. Exact original profile anchor and lab purpose read; no inference from a merely similar surname.",
+        "source_evidence": {
+          "url": "http://stbl.stanford.edu",
+          "sha256": "c1e319f23bf0787261903ec9c86117c8cb26e1ab57ccb1097aeef753425c01d6",
+          "quote": "Soft Tissue Biomechanics Lab Skip to main content Skip to secondary navigation Stanford University Stanford Engineering Soft Tissue Biomechanics Lab Soft Tissue Search this site Submit Search Menu Home Research Publications Teaching People Current Team Alumni Contact Soft Tissue Biomechanics Lab More about us! Main content start Welcome to the STBL! We integrate tissue mechanics, cell and tissue c",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "41f12bcfead12875cf6d0e360e742ccb228eaac5a243432e92e925e7f3345d35",
+            "source_url": "https://profiles.stanford.edu/marc-levenston",
+            "literal_href": "http://stbl.stanford.edu",
+            "linked_url": "http://stbl.stanford.edu",
+            "anchor": "Soft Tissue Biomechanics Lab"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Mendel Rosenblum",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.stanford.edu/~mendel | SHA-256 f59c3d35506d7002a38c421ed86eda865df7754af2d14f2644b124de54abd60a | \"Mendel Rosenblum Contact Info: Email: Office: Gates Building 4-A, Room 450 353 Jane Stanford Way Stanford University Stanford, CA 94305 Phone: (650) 723-0474 Short Bio: Mendel Rosenblum is a Cheriton Family Professor in the School Engineering with appointments in the Computer Science and Electrical Engineering Departments at Stanford University. Professor Rosenblum research interests include syste\" | Custom owned Stanford faculty homepage identifies Mendel Rosenblum and institutional CS/EE roles with personal biography.",
+        "source_evidence": {
+          "url": "http://www.stanford.edu/~mendel",
+          "sha256": "f59c3d35506d7002a38c421ed86eda865df7754af2d14f2644b124de54abd60a",
+          "quote": "Mendel Rosenblum Contact Info: Email: Office: Gates Building 4-A, Room 450 353 Jane Stanford Way Stanford University Stanford, CA 94305 Phone: (650) 723-0474 Short Bio: Mendel Rosenblum is a Cheriton Family Professor in the School Engineering with appointments in the Computer Science and Electrical Engineering Departments at Stanford University. Professor Rosenblum research interests include syste",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "e6c42febe869218b1e8256a1fd4d758673f61e7829d2a0aa9291980802360322",
+            "source_url": "https://web.archive.org/web/20230801020141id_/https://cs.stanford.edu/directory/faculty",
+            "literal_href": "http://www.stanford.edu/~mendel",
+            "linked_url": "http://www.stanford.edu/~mendel",
+            "anchor": "Mendel Rosenblum"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Mike Genesereth",
+        "verdict": "fail",
+        "fixed": true,
+        "evidence": "http://logic.stanford.edu/people/genesereth/ | SHA-256 4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8 | \"CS 157: Computational Logic\" | FAIL, unfixed reason-code contradiction. The claimed host_access_blocked outcome is not established by the readable exact target original: HTTP200 body is CS157 Computational Logic course content. The narrative correctly admits the old robots claim is unsupported, but a wrong-content course destination is not proof of access refusal. Preserve real official pointer; fix classification without claiming global absence or nonexistent archive.",
+        "source_evidence": {
+          "url": "http://logic.stanford.edu/people/genesereth/",
+          "sha256": "4574006127f6b95df05a7fcdbbaa7bc9b6452f399a5f094ed144d198634302a8",
+          "quote": "CS 157: Computational Logic",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7",
+        "fix_evidence": "Native source repair verified against retained originals; see STANFORD-WEBSITE-SOURCE-REPAIR.json. Both old and current fingerprints retained; no redraw.",
+        "fixed_fingerprint": "a18befb7a5d8eeb1"
+      },
+      {
+        "name": "Mitchell L. Stevens",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://profiles.stanford.edu/mitchell-stevens | SHA-256 bb426fecea8310b652518ed2ac0897e5000f0ea39e8baf8d486002d9741a6ed3 | \"Mitchell L. Stevens' Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineeri\" | Read complete named Stanford profile and actual anchors. Profile-only reason is explicitly source-scoped. Preserve Pathways Network, PACS and Learning Society collective/project leads as OPEN purpose/ownership follow-ups; shared-site eligibility is not rejected merely because multi-faculty.",
+        "source_evidence": {
+          "url": "https://profiles.stanford.edu/mitchell-stevens",
+          "sha256": "bb426fecea8310b652518ed2ac0897e5000f0ea39e8baf8d486002d9741a6ed3",
+          "quote": "Mitchell L. Stevens' Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineeri",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Nick McKeown",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://tiny-tera.stanford.edu/~nickm/ | SHA-256 0972f2cd0a797e7698b6e343d6407f97ee4c2396c49a53d545419ed538ff9040 | \"Nick McKeown – Stanford University Nick McKeown Professor Emeritus of Computer Science and Electrical Engineering Stanford University Papers PhD Students Talks McKeown Group Google Scholar CV LinkedIn Bio Public Domain Statement Short Biography Nick McKeown (PhD/MS UC Berkeley ’95/’92; B.E Univ. of Leeds, ’86) is the Kleiner Perkins, Mayfield and Sequoia Professor Emeritus of Electrical Engineerin\" | Owned named custom Stanford homepage states Emeritus CS/EE role and own McKeown Group. Exact selected tiny-tera URL has its own verified original binding; yuba-host similarity was not assumed to prove it.",
+        "source_evidence": {
+          "url": "http://tiny-tera.stanford.edu/~nickm/",
+          "sha256": "0972f2cd0a797e7698b6e343d6407f97ee4c2396c49a53d545419ed538ff9040",
+          "quote": "Nick McKeown – Stanford University Nick McKeown Professor Emeritus of Computer Science and Electrical Engineering Stanford University Papers PhD Students Talks McKeown Group Google Scholar CV LinkedIn Bio Public Domain Statement Short Biography Nick McKeown (PhD/MS UC Berkeley ’95/’92; B.E Univ. of Leeds, ’86) is the Kleiner Perkins, Mayfield and Sequoia Professor Emeritus of Electrical Engineerin",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Nima Anari",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://nimaanari.com | SHA-256 9112e5dcb9d26f89d609518e925e660ca5a1b7ae77c1fc9f48089ae40dd022f8 | \"Nima Anari | Contact Nima Anari About Research Teaching Contact I am an Assistant Professor of Computer Science at Stanford University , and a member of the Theory Group . I am a theoretical computer scientist, with broad interests in algorithms, probability, and combinatorics. Some of my current research interests include: Sampling algorithms and Markov chains Parallel algorithms High-dimensional\" | Owned named homepage explicitly states Stanford CS assistant professorship and institutional Theory Group membership.",
+        "source_evidence": {
+          "url": "https://nimaanari.com",
+          "sha256": "9112e5dcb9d26f89d609518e925e660ca5a1b7ae77c1fc9f48089ae40dd022f8",
+          "quote": "Nima Anari | Contact Nima Anari About Research Teaching Contact I am an Assistant Professor of Computer Science at Stanford University , and a member of the Theory Group . I am a theoretical computer scientist, with broad interests in algorithms, probability, and combinatorics. Some of my current research interests include: Sampling algorithms and Markov chains Parallel algorithms High-dimensional",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "844e705e2c923485ae9cfb82bd93da9ea75140f8a47234d75ad8b2ba014d2649",
+            "source_url": "https://www.cs.stanford.edu/people/nima-anari",
+            "literal_href": "https://nimaanari.com",
+            "linked_url": "https://nimaanari.com",
+            "anchor": "Personal Website"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Olivier Gevaert",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://med.stanford.edu:443/gevaertlab.html | SHA-256 bc71be07e87b43f30a597aabac9c23681b789996a485cfbb5392c8eda38ac144 | \"Gevaert Lab | Gevaert Lab | Stanford Medicine Skip to Content Stanford Medicine Gevaert Lab – Computational Medicine Site Nav Menu Multimodal AI for biomedicine Stanford Medicine Explore Stanford Medicine Health Care Find a doctor Adult-care doctor Pediatrician or pediatric specialist Obstetrician Clinics & Services Adult care Pediatric care Obstetrics Clinical trials Locations Stanford Health Car\" | Named Stanford profile literally links Homepage to exact Gevaert Lab destination; actual selected original is the computational-medicine research lab. Default443/http variants follow native normalization; no different host/path assumed.",
+        "source_evidence": {
+          "url": "https://med.stanford.edu:443/gevaertlab.html",
+          "sha256": "bc71be07e87b43f30a597aabac9c23681b789996a485cfbb5392c8eda38ac144",
+          "quote": "Gevaert Lab | Gevaert Lab | Stanford Medicine Skip to Content Stanford Medicine Gevaert Lab – Computational Medicine Site Nav Menu Multimodal AI for biomedicine Stanford Medicine Explore Stanford Medicine Health Care Find a doctor Adult-care doctor Pediatrician or pediatric specialist Obstetrician Clinics & Services Adult care Pediatric care Obstetrics Clinical trials Locations Stanford Health Car",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "820eab72f0c5f4bf0e02813aca758abf40c96c5c5e8b3ba3b756e86404435964",
+            "source_url": "https://profiles.stanford.edu/olivier-gevaert",
+            "literal_href": "http://med.stanford.edu/gevaertlab.html",
+            "linked_url": "http://med.stanford.edu/gevaertlab.html",
+            "anchor": "Homepage"
+          },
+          {
+            "source_sha256": "2093076319e827d88130dc15d437a10a0d2b0ba731015e691463618c16b2ac0a",
+            "source_url": "https://profiles.stanford.edu/olivier-gevaert?tab=bio",
+            "literal_href": "http://med.stanford.edu/gevaertlab.html",
+            "linked_url": "http://med.stanford.edu/gevaertlab.html",
+            "anchor": "Homepage"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Omer Reingold",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://omereingold.wordpress.com/ | SHA-256 c58cc2ba5f4b046b4cb5a6f7ad4e84ad67fb60851618092b2a03d1392f519a40 | \"Omer Reingold Omer Reingold Menu Skip to content Home Bio Research and Publications Advising and Teaching Talks and Professional Activities Research Blogs Extra Curricular The Rajeev Motwani Professor of Computer Science at Stanford ‘s theory group and the director of the Simons Collaboration on the Theory of Algorithmic Fairness . Contact : reingold@stanford.edu Bio Research and Publications Blog\" | Custom owned named academic homepage explicitly states Stanford Rajeev Motwani CS professorship and institutional contact. No research algorithms or cryptographic hardness assessed.",
+        "source_evidence": {
+          "url": "https://omereingold.wordpress.com/",
+          "sha256": "c58cc2ba5f4b046b4cb5a6f7ad4e84ad67fb60851618092b2a03d1392f519a40",
+          "quote": "Omer Reingold Omer Reingold Menu Skip to content Home Bio Research and Publications Advising and Teaching Talks and Professional Activities Research Blogs Extra Curricular The Rajeev Motwani Professor of Computer Science at Stanford ‘s theory group and the director of the Simons Collaboration on the Theory of Algorithmic Fairness . Contact : reingold@stanford.edu Bio Research and Publications Blog",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "e6c42febe869218b1e8256a1fd4d758673f61e7829d2a0aa9291980802360322",
+            "source_url": "https://web.archive.org/web/20230801020141id_/https://cs.stanford.edu/directory/faculty",
+            "literal_href": "https://omereingold.wordpress.com/",
+            "linked_url": "https://omereingold.wordpress.com/",
+            "anchor": "Omer Reingold"
+          },
+          {
+            "source_sha256": "84ba151795066e2e1312d24fcda38166b4c9716f357c0857fcce9a81adeb7fcb",
+            "source_url": "https://www.cs.stanford.edu/people/omer-reingold",
+            "literal_href": "https://omereingold.wordpress.com/",
+            "linked_url": "https://omereingold.wordpress.com/",
+            "anchor": "My homepage"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Ron Dror",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://drorlab.stanford.edu/ | SHA-256 3ac921ebc3082d3fd5468f12f2f9415999ddcf68b8c87d618113060e72dbc377 | \"Dror Lab Toggle navigation Dror Lab Home Research Publications People Teaching Join Us Contact Dror Lab Stanford University We are a highly multidisciplinary lab whose work spans fields ranging from high-performance computing, computer vision, and machine learning to biochemistry, cell biology, and drug discovery. We study the spatial organization and dynamics of biomolecules and cells in order to\" | Named official profile literally links Dror Lab; own People original independently identifies Prof Ron Dror as Principal Investigator. Actual lab purpose and Stanford tie verified.",
+        "source_evidence": {
+          "url": "http://drorlab.stanford.edu/",
+          "sha256": "3ac921ebc3082d3fd5468f12f2f9415999ddcf68b8c87d618113060e72dbc377",
+          "quote": "Dror Lab Toggle navigation Dror Lab Home Research Publications People Teaching Join Us Contact Dror Lab Stanford University We are a highly multidisciplinary lab whose work spans fields ranging from high-performance computing, computer vision, and machine learning to biochemistry, cell biology, and drug discovery. We study the spatial organization and dynamics of biomolecules and cells in order to",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "7493e0ef05804bf438b448c096808cb6912e4330ce0d3cd27a934ed2a035544f",
+            "source_url": "https://www.cs.stanford.edu/people/ron-dror",
+            "literal_href": "http://drorlab.stanford.edu/",
+            "linked_url": "http://drorlab.stanford.edu/",
+            "anchor": "Dror Lab"
+          },
+          {
+            "source_sha256": "140d391283c36f456851f899402a2227a7ffad6e4d3ae1a9a778a612a1e4e8cc",
+            "source_url": "http://drorlab.stanford.edu/people.html",
+            "literal_href": ".",
+            "linked_url": "http://drorlab.stanford.edu/",
+            "anchor": "Home"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Russell Poldrack",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.poldracklab.org | SHA-256 26fb93dba39127bd415f452dcfcd65d73185481e14bd14015118ce3206f40c99 | \"The Poldrack Lab @Stanford Home The Poldrack Lab @Stanford Home Lab members Projects Poldracklab Publications Code/Data Getting involved Research subjects Open Positions Lab guide Mission statement Lab environment Code of conduct Work/life balance Expectations of lab engagement Working remotely Annual environment survey General lab policies Computing Computing Sherlock Access and resources Job sub\" | Named Stanford profile literally links Poldracklab web site; actual selected page is Poldrack Lab at Stanford with lab navigation. Do not confuse a different Cognitive Atlas source with this selected original.",
+        "source_evidence": {
+          "url": "http://www.poldracklab.org",
+          "sha256": "26fb93dba39127bd415f452dcfcd65d73185481e14bd14015118ce3206f40c99",
+          "quote": "The Poldrack Lab @Stanford Home The Poldrack Lab @Stanford Home Lab members Projects Poldracklab Publications Code/Data Getting involved Research subjects Open Positions Lab guide Mission statement Lab environment Code of conduct Work/life balance Expectations of lab engagement Working remotely Annual environment survey General lab policies Computing Computing Sherlock Access and resources Job sub",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "7cee92488d6990cd92edad9c15cac9e579504065631148d6a7311f14277997cf",
+            "source_url": "https://profiles.stanford.edu/russell-poldrack",
+            "literal_href": "https://poldracklab.org",
+            "linked_url": "https://poldracklab.org",
+            "anchor": "Poldracklab web site"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Ryan Williams",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://people.csail.mit.edu/rrw/ | SHA-256 37e6955ee23959c9579aa50e29de1579c667fc39176a62aeeea145c607d831ed | \"Ryan Williams Accessibility ☀️ Light Ryan Williams Professor of Electrical Engineering and Computer Science MIT CSAIL and EECS 32 Vassar St, Cambridge, MA 02139 Email: rr + my last name at gmail.com I've been at MIT since 2017. I got a PhD from Carnegie Mellon , advised by the marvelous Manuel Blum , and I was an undergrad at Cornell . For more, see my CV below. Spring 2026: Teaching 18.405 (Advan\" | Actual named owned MIT CSAIL/EECS homepage identifies Ryan Williams with MIT; historical Stanford teaching remains historical. Source-scoped other-institution outcome does not infer a Stanford departure or update any employment interval.",
+        "source_evidence": {
+          "url": "http://people.csail.mit.edu/rrw/",
+          "sha256": "37e6955ee23959c9579aa50e29de1579c667fc39176a62aeeea145c607d831ed",
+          "quote": "Ryan Williams Accessibility ☀️ Light Ryan Williams Professor of Electrical Engineering and Computer Science MIT CSAIL and EECS 32 Vassar St, Cambridge, MA 02139 Email: rr + my last name at gmail.com I've been at MIT since 2017. I got a PhD from Carnegie Mellon , advised by the marvelous Manuel Blum , and I was an undergrad at Cornell . For more, see my CV below. Spring 2026: Teaching 18.405 (Advan",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Silvio Savarese",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://profiles.stanford.edu/silvio-savarese | SHA-256 3437e2f5a096a6ba571a86666ca66be0b723075948d125ca47e5b6759e4505f0 | \"Silvio Savarese's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering \" | Read complete named Stanford adjunct profile and actual anchors. Retained profile-only observation is source-scoped; separate CVGL/publication leads remain OPEN and are not evidence of global no-group status.",
+        "source_evidence": {
+          "url": "https://profiles.stanford.edu/silvio-savarese",
+          "sha256": "3437e2f5a096a6ba571a86666ca66be0b723075948d125ca47e5b6759e4505f0",
+          "quote": "Silvio Savarese's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering ",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Stephen A. Baccus",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://baccuslab.stanford.edu | SHA-256 33a3ceeafe07d7ba979d4b08c92b4a9abe15df085559625d219092e55d5ac73f | \"Baccus Lab Home Research People Publications Resources Photos Baccus Lab Department of Neurobiology Stanford University School of Medicine Function, Mechanisms and Theory of Neural Computation Sensation, cognition, learning and action are generated by the dynamic effects of neurons, synapses and molecules. We study the function, mechanisms and theory of how neural circuits perform computations usi\" | Named Stanford profile literally links Lab website; actual selected original is Baccus Lab, Department of Neurobiology, Stanford School of Medicine.",
+        "source_evidence": {
+          "url": "https://baccuslab.stanford.edu",
+          "sha256": "33a3ceeafe07d7ba979d4b08c92b4a9abe15df085559625d219092e55d5ac73f",
+          "quote": "Baccus Lab Home Research People Publications Resources Photos Baccus Lab Department of Neurobiology Stanford University School of Medicine Function, Mechanisms and Theory of Neural Computation Sensation, cognition, learning and action are generated by the dynamic effects of neurons, synapses and molecules. We study the function, mechanisms and theory of how neural circuits perform computations usi",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "c11b472fd91f249bb79ab68ebd5ebd9601e982766385234289dde5712f295c40",
+            "source_url": "https://profiles.stanford.edu/stephen-baccus",
+            "literal_href": "https://baccuslab.stanford.edu",
+            "linked_url": "https://baccuslab.stanford.edu",
+            "anchor": "Lab website"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Stephen Rock",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://profiles.stanford.edu/stephen-rock | SHA-256 04699150ab5ae349168bf4ed806196ddf6be76e58a5acc4664dc6fdc7e820f60 | \"Stephen Rock's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering (IC\" | Read complete named Stanford emeritus AA profile and literal anchors. The profile-only outcome stays bounded; ARL research/publication leads remain OPEN rather than being silently treated as exhausted or no lab.",
+        "source_evidence": {
+          "url": "https://profiles.stanford.edu/stephen-rock",
+          "sha256": "04699150ab5ae349168bf4ed806196ddf6be76e58a5acc4664dc6fdc7e820f60",
+          "quote": "Stephen Rock's Profile | Stanford Profiles Stanford Profiles Menu Browse Schools Graduate School of Business Graduate School of Education School of Engineering School of Humanities and Sciences School of Medicine Stanford Doerr School of Sustainability Institutes & Research Centers Bio-X Freeman Spogli Institute for International Studies Institute for Computational and Mathematical Engineering (IC",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Surya Ganguli",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://ganguli-gang.stanford.edu/index.html | SHA-256 2c7f26610e07584535289db00f11b9e179aaa541daf6475eeffe70fbd5b982e7 | \"Neural Dynamics and Computation Lab Home People Publications Teaching Neural Dynamics and Computation Lab About us The last century witnessed the unfolding of a great intellectual adventure, as the collective human mind turned outwards to conceptually reorganize our understanding of space, time, matter and energy, now codified in the theoretical frameworks of quantum mechanics, general relativity,\" | Named official CS profile literally links Lab Website to exact ganguli-gang index page. Actual selected original is Neural Dynamics and Computation Lab. Read profile appointment/ownership context; no inference from host name alone.",
+        "source_evidence": {
+          "url": "http://ganguli-gang.stanford.edu/index.html",
+          "sha256": "2c7f26610e07584535289db00f11b9e179aaa541daf6475eeffe70fbd5b982e7",
+          "quote": "Neural Dynamics and Computation Lab Home People Publications Teaching Neural Dynamics and Computation Lab About us The last century witnessed the unfolding of a great intellectual adventure, as the collective human mind turned outwards to conceptually reorganize our understanding of space, time, matter and energy, now codified in the theoretical frameworks of quantum mechanics, general relativity,",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "8178ddada1c5d01d94ce6bed20aeb44e765f4879ef2d026bbf68a6e9e1fbc603",
+            "source_url": "https://www.cs.stanford.edu/people/surya-ganguli",
+            "literal_href": "http://ganguli-gang.stanford.edu/index.html",
+            "linked_url": "http://ganguli-gang.stanford.edu/index.html",
+            "anchor": "Lab Website"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Victor R. Lee",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://victor-r-lee.com/ | SHA-256 980d2b5ad9e51085cb55e70f11ab0cfbaf1f956fe3ea1a11ce932eb1f6ac45fa | \"Victor R. Lee Victor R. Lee Welcome LinkedIn Welcome Victor R. Lee Learning Scientist and Technologist LinkedIn Scroll I design and research STEM education experiences and technologies, with a longstanding interest in understanding how people engage and learn with data across a range of settings. Other current lines of work include AI literacy, elementary school computer science education, and sci\" | Owned custom Victor R. Lee site is a learning-scientist homepage and explicitly identifies Stanford GSE role in its body. Original recovered from canonical live table and actual bytes/source URL verified.",
+        "source_evidence": {
+          "url": "http://victor-r-lee.com/",
+          "sha256": "980d2b5ad9e51085cb55e70f11ab0cfbaf1f956fe3ea1a11ce932eb1f6ac45fa",
+          "quote": "Victor R. Lee Victor R. Lee Welcome LinkedIn Welcome Victor R. Lee Learning Scientist and Technologist LinkedIn Scroll I design and research STEM education experiences and technologies, with a longstanding interest in understanding how people engage and learn with data across a range of settings. Other current lines of work include AI literacy, elementary school computer science education, and sci",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "0e6c57ab959de97d9a87da54d325c484df661e61e7d335648cacd09a9859a82d",
+            "source_url": "https://profiles.stanford.edu/victorlee",
+            "literal_href": "http://www.victor-r-lee.com",
+            "linked_url": "http://www.victor-r-lee.com",
+            "anchor": "Personal Website"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      },
+      {
+        "name": "Zakir Durumeric",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://zakird.com | SHA-256 9b1d6d874de4342ece8ded580130fd4320166962710eac22d085a9a63ee6623a | \"Zakir Durumeric Zakir Durumeric Assistant Professor Stanford Computer Science zakir@cs.stanford.edu CoDa W346 | (650) 724-6279 publications | cv | scholar I'm an Assistant Professor of Computer Science at Stanford University where my research focuses on Internet security, trust, and safety. I am also Founder/CEO of Censys , which provides Internet infrastructure visibility and intelligence to ente\" | Owned named personal faculty homepage explicitly states Stanford CS assistant professorship, institutional contact and research-group context.",
+        "source_evidence": {
+          "url": "https://zakird.com",
+          "sha256": "9b1d6d874de4342ece8ded580130fd4320166962710eac22d085a9a63ee6623a",
+          "quote": "Zakir Durumeric Zakir Durumeric Assistant Professor Stanford Computer Science zakir@cs.stanford.edu CoDa W346 | (650) 724-6279 publications | cv | scholar I'm an Assistant Professor of Computer Science at Stanford University where my research focuses on Internet security, trust, and safety. I am also Founder/CEO of Censys , which provides Internet infrastructure visibility and intelligence to ente",
+          "original_bytes_verified": true
+        },
+        "literal_source_anchors": [
+          {
+            "source_sha256": "bc8668b14c330186517aa7ab1166df2562c31003cedb97a3e1dcfdc6ccd07992",
+            "source_url": "https://www.cs.stanford.edu/people/zakir-durumeric",
+            "literal_href": "https://zakird.com",
+            "linked_url": "https://zakird.com",
+            "anchor": "https://zakird.com"
+          }
+        ],
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "3c7fdbed369c",
+        "sample_hash": "8207f4c519c21bc7"
+      }
+    ],
+    "reviewed_at": "2026-12-20T07:12:42Z"
+  },
+  "sourceAcceptance": "Current-population audit validates against prepared branch exports; main view remains older until guarded full-test landing.",
+  "unchangedOtherWebsiteRows": 239
+}
