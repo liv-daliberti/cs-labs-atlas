@@ -38,11 +38,18 @@ def supported_fields(case):
     years = next((facts[k] for k in year_keys if k in facts), case.get('years_supported'))
     if years is not None and (not isinstance(years, list) or any(y is not None and type(y) is not int for y in years)):
         raise ValueError('Invalid source-bound years: ' + str(case['proposal_index']))
+    # Legacy census inputs take two endpoints, even for a dated observation.
+    # This encodes the same source dates; an undated person remains undated.
+    dated = [y for y in (years or []) if y is not None]
+    years = [min(dated), max(dated)] if dated else None
     quote = facts.get('literal_quote') or facts.get('literal_member_quote') or case.get('literal_quote')
     name = facts.get('literal_person_name') or facts.get('person_name_supported') or case.get('literal_person_name')
-    return dict(role=role, years=years, quote=quote, name=name,
+    heading = facts.get('source_heading', '').casefold()
+    alumni = True if ('alumni' in heading or 'former' in heading) else None
+    return dict(role=role, years=years, quote=quote, name=name, alumni=alumni,
                 source_url=facts.get('source_url'), source_sha256=facts.get('source_sha256'),
-                source_capture_url=facts.get('source_capture_url')), disposition
+                source_capture_url=facts.get('source_capture_url'),
+                source_capture_supplied='source_capture_url' in facts), disposition
 
 
 def compile_proposal(fact_paths, override_paths=()):
@@ -97,7 +104,10 @@ def compile_proposal(fact_paths, override_paths=()):
                 after['name'] = fields['name']
             if fields['quote']:
                 after['quote'] = fields['quote']
-            if fields['source_sha256'] and fields['source_sha256'] != before['sha256']:
+            if fields['alumni'] is not None:
+                after['alumni'] = fields['alumni']
+            if fields['source_sha256'] and (fields['source_sha256'] != before['sha256']
+                                           or fields['source_capture_supplied']):
                 assert fields['source_url'], 'An alternate original needs its own source URL'
                 after.update(url=fields['source_url'], sha256=fields['source_sha256'],
                              capture_url=fields['source_capture_url'])
@@ -172,7 +182,7 @@ def compile_proposal(fact_paths, override_paths=()):
                 counts=dict(before=len(old['students']), retained=len(retained), held=len(held),
                             native_overlap_proposals=len(overlaps), protected_papers=len(old['papers'])),
                 mutation_policy='Evidence-store supersede/retract only after independent exact approval. Full retracted preimages remain in retract_log; no global person exclusions.',
-                round_policy='Preserve all prior rounds; freeze this pool, then draw fresh independent round9/30 before accepting students. Paper array and accepted paper decision remain semantically unchanged.')
+                round_policy='Preserve all prior rounds including the rejected V1/round9; freeze this pool, then draw fresh independent round10/30 before accepting students. Paper array and accepted paper decision remain semantically unchanged.')
 
 
 def main():
