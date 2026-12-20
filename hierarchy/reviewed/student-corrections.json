@@ -47844,9 +47844,41 @@
     "school": "epfl",
     "pi": "Ken Holstein",
     "student": "epfl_person_0f8d3cb20a85f494a8cc",
-    "action": "drop",
+    "action": "replace_relations",
     "expected_member_sha256": "049a5be6a915f61cafa4f81cae87107a9c4335c5b240d55fdff03d7bef3eb673",
-    "reason": "The owned current doctoral list labels Sophie Chavigny as HEP; no independently bound EPFL episode is present in this record. Hold this active EPFL PI row for school scope, preserve the original advising observation, and do not assert universal absence or affect another supported episode.",
+    "roles": [
+      "phd"
+    ],
+    "relations": [
+      {
+        "type": "researched_membership",
+        "role": "phd",
+        "years": [
+          2026
+        ],
+        "sources": [
+          {
+            "url": "https://www.thecoalalab.com/",
+            "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+            "quote": "Sophie Chavigny PhD Researcher @ HEP + EPFL"
+          },
+          {
+            "url": "https://www.thecoalalab.com/",
+            "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+            "quote": "Ken Holstein Lab Director"
+          },
+          {
+            "url": "https://www.thecoalalab.com/",
+            "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+            "quote": "The CoALA Lab is an interdisciplinary research group at EPFL ."
+          }
+        ],
+        "years_basis": "owned_current_EPFL_lab_roster_observed2026",
+        "degree_conferral_not_asserted": true,
+        "programme_span_not_asserted": true
+      }
+    ],
+    "reason": "Supersede the profile-only school-scope hold: the separately captured owned CoALA roster explicitly places Sophie Chavigny at HEP + EPFL as a current PhD researcher in2026. Preserve the original HEP-only profile observation and prior hold in store provenance; the added source proves hosted EPFL membership, not degree conferral or personal advising.",
     "evidence": [
       {
         "url": "https://people.epfl.ch/ken.holstein?lang=en",
@@ -47857,12 +47889,27 @@
         "url": "https://people.epfl.ch/ken.holstein?lang=en",
         "sha256": "ef759ac2907fccba11d8fba2d7ec2febf449290ef99572c4e3ed8519a54120af",
         "quote": "Current PhD students"
+      },
+      {
+        "url": "https://www.thecoalalab.com/",
+        "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+        "quote": "Sophie Chavigny PhD Researcher @ HEP + EPFL"
+      },
+      {
+        "url": "https://www.thecoalalab.com/",
+        "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+        "quote": "Ken Holstein Lab Director"
+      },
+      {
+        "url": "https://www.thecoalalab.com/",
+        "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+        "quote": "The CoALA Lab is an interdisciplinary research group at EPFL ."
       }
     ],
-    "case_id": "Ken Holstein|epfl_person_0f8d3cb20a85f494a8cc",
-    "proposal_sha256": "3f545d152bc0664f1f010d5741d9d250bc562a48ad59aa23da5254a1e9411a44",
-    "independent_review_sha256": "cd420544bd320e14cf69c983b47cf1e08d2ffc5c748ae0cba60426205116bd16",
-    "reviewed_by": "codex-epfl-exact-temporal-v3-review-20261220",
+    "case_id": "Ken Holstein|Sophie Chavigny|current2026-restored",
+    "proposal_sha256": "beb582cd86dc382c542a1108925af00d9c71b03c4787105d3710036c8aa95ee6",
+    "independent_review_sha256": "b1e52e2be6d2ddd3459241768c8bb47f8b1f2b22c144de3c1a1e5b405efd3163",
+    "reviewed_by": "codex-epfl-coala-source-review-20261220",
     "reviewed_on": "2026-12-20"
   },
   {
