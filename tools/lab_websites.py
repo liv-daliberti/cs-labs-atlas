@@ -70,14 +70,18 @@ def capture_body_view(content):
 
 
 def name_form_on_page(body, form, person, why):
-    """A reviewed page form of the PI's name (person-website-review `name_form_review`): a non-empty reason, two or more words, the PI's
-    registered surname as one of its words, and the whole form contiguous in the page text (person_fetch.text_of on both sides)."""
+    """A reviewed full name form with a reason and the registered surname, contiguous in the page text.
+
+    A registered mononym may use its exact single-word form; a given name alone cannot replace a multiword registered name.
+    """
     from person_fetch import text_of
     if not (form and str(why or '').strip()) or not isinstance(body, (bytes, bytearray)):
         return False
     words = text_of(str(form).encode()).split()
-    surname = (text_of(str(person).encode()).split() or [''])[-1]
-    if len(words) < 2 or len(surname) < 2 or surname not in words:
+    registered = text_of(str(person).encode()).split()
+    surname = (registered or [''])[-1]
+    mononym = len(registered) == 1 and words == registered and registered[0].isalpha()
+    if (len(words) < 2 and not mononym) or len(surname) < 2 or surname not in words:
         return False
     return re.search(r'(?<![a-z0-9])' + re.escape(' '.join(words)) + r'(?![a-z0-9])', text_of(bytes(body))) is not None
 

@@ -1,0 +1,22 @@
+{
+  "writtenAt": "2026-12-20T13:33:58.014218+00:00",
+  "kind": "native_functional_correctness_fix",
+  "sourceAuthor": "codex-all-schools-s34-1219",
+  "problem": "An explicitly reviewed canonical single-word faculty name such as Arvind was rejected by a helper requiring two words, even on an exact named original academic page.",
+  "change": "Only an exact alphabetic single-word registered canonical name may use its exact single-word reviewed page form. Multiword canonical names still need a multiword form carrying their registered surname. Explanation and contiguous literal source text remain required; caller still requires source author, website_found source quotes, exact original SHA and document URL.",
+  "validation": {
+    "before": "New six-case native verifier regression: canonical-mononym case failed, five guard cases passed.",
+    "after": "Entire tests/test_lab_websites.py passed, exit0, using private /dev/shm pytest temp. Targeted ruff and git diff checks pass.",
+    "guardCases": [
+      "wrong document URL",
+      "changed original response bytes",
+      "missing name-form explanation",
+      "given name only for ordinary multiword registered name",
+      "name embedded in another word"
+    ]
+  },
+  "canonicalReviewedWrites": 0,
+  "independentVerdicts": 0,
+  "landed": false,
+  "fullIntegrationValidationStillRequired": true
+}

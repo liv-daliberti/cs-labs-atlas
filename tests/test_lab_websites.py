@@ -801,3 +801,48 @@ def test_reviewed_discovery_verifies_its_replacement_original(tmp_path, monkeypa
     assert out['verified'] is matching_document
     if not matching_document:
         assert out['unverified_reason'] == 'stored capture belongs to a different document URL'
+
+
+@pytest.mark.parametrize('case, expected', [
+    ('canonical_mononym', True),
+    ('wrong_document_url', False),
+    ('changed_original_bytes', False),
+    ('unexplained_form', False),
+    ('given_name_only', False),
+    ('embedded_in_other_name', False),
+])
+def test_reviewed_canonical_mononym_keeps_original_and_full_name_requirements(tmp_path, monkeypatch, case, expected):
+    """Arvind's complete name is one word; an ordinary given name is not a complete name."""
+    import hashlib
+    import sqlite3
+    import zlib
+
+    person = 'Ada Example' if case == 'given_name_only' else 'Arvind'
+    form = 'Ada' if case == 'given_name_only' else 'Arvind'
+    page_name = 'Arvindeer' if case == 'embedded_in_other_name' else form
+    body = f'<h1>{page_name}</h1><p>Professor at Example University.</p>'.encode()
+    digest = hashlib.sha256(body).hexdigest()
+    url = 'https://school.edu/people/arvind/'
+    stored_url = 'https://school.edu/people/another/' if case == 'wrong_document_url' else url
+    stored_body = body + b' changed' if case == 'changed_original_bytes' else body
+    db = tmp_path / 'captures.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(url text, sha256 text, status int, content blob)')
+        con.execute('insert into captures values (?,?,?,?)', (stored_url, digest, 200, zlib.compress(stored_body)))
+    review = dict(person=person, url=url, sha256=digest, decision='website_found', reviewer='source-author',
+                  reviewed_on='2026-12-20', name_quote=form, tie_quote='Professor at Example University.',
+                  reason='Read the named original academic homepage.', name_form_review={
+                      'page_form': form, 'why': '' if case == 'unexplained_form' else 'Literal complete registered name on the original page.'})
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [db])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'js_render_views', lambda school, shas: [])
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {(person, url): review})
+    monkeypatch.setattr(W, 'school_domains', lambda school: ['school.edu'])
+    monkeypatch.setattr(W, 'dept_hosts', lambda school: [])
+    monkeypatch.setattr(W.P, 'data', lambda name, school=None: tmp_path / name)
+    row = dict(pi=person, coverage='pending', checks=[])
+    out = W.verify_websites('unknown-fixture', {'labs': [row]})['labs'][0]
+    assert bool(out.get('verified')) is expected
+    if expected:
+        assert out['url'] == url and out['sha256'] == digest
+        assert out['verification_quote'] == 'Arvind'
