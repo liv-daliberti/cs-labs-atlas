@@ -118,6 +118,8 @@ def main():
             if row is None:
                 result['issues'].append(dict(case_id=case['case_id'], issue='proposed_new_member_not_independently_retained_after_actual_gather'))
                 continue
+            assert row['name'] == case.get('expected_native_name', case['name']), case['case_id']
+            assert row.get('aliases', []) == case.get('expected_native_aliases', []), case['case_id']
             assert len(row['relations']) == len(case['memberships'])
             checks.append(dict(case_id=case['case_id'], person=row['person'], name=row['name'],
                                eligible_student=student_role_ok(row), postimage_sha256=digest(row)))
