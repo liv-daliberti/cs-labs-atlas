@@ -20,7 +20,7 @@ def sha(path):
 
 
 def main():
-    output = REPORT / 'proposed-v1-person-card-memberships.json'
+    output = REPORT / 'proposed-v1-person-card-memberships.v2.json'
     assert not output.exists(), 'Preserve frozen exact proposals'
     review_path = REPORT / 'independent-current-person-card-source-facts.json'
     reviewed = json.loads(review_path.read_text())
@@ -56,7 +56,7 @@ def main():
                 continue
             year = card['source_safe_membership_observation_year']
             role_class = card['literal_role_class']
-            role = {'student': 'member', 'phd': 'phd', 'visiting': 'visiting', 'intern': 'intern'}[role_class]
+            role = {'student': 'student', 'phd': 'phd', 'visiting': 'visiting', 'intern': 'intern'}[role_class]
             assert card['student_status_from_this_card'] is True
             assert year in (2025, 2026)
             if (role, year) in seen:

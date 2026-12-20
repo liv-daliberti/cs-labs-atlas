@@ -1,0 +1,3587 @@
+{
+  "school": "epfl",
+  "author": "codex-epfl-stage06-20261219",
+  "status": "frozen_pending_exact_independent_source_review",
+  "scientific_inputs_changed": false,
+  "native_job": 33026033,
+  "students_sha256": "6b2c12d82f60665de35c63ae524d95eab73a7f283f91c25fce90efdeb3a4da5d",
+  "corrections_input_sha256": "346639be17f8245aa2c7c7b28661618ad7ff7fc2f2a4d26571114894f9107299",
+  "preimage_probe_sha256": "e309002559f13679ecf76c52e2cd179c4ea12a4a9cc8e859fc8496aeb8eefcdc",
+  "visiting_source_review": {
+    "file": "independent-visiting-role-source-facts.json",
+    "sha256": "4dcffb007af86ecd0518259923117aa128d1d6ae2abfdfbc9c701363a024f291"
+  },
+  "previous_unapplied_proposal_sha256": "425e68a0a0963c43521a662bfde112048c3c393fbe583cbf24adb983dd15ff46",
+  "cases": [
+    {
+      "case_id": "Mark Pauly|ext:epfl:yuanpeng-liu|R8-role-date",
+      "name": "Yuanpeng Liu",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:yuanpeng-liu",
+        "action": "replace_relations",
+        "expected_member_sha256": "9a15bdf91ecc314a7213b9504da75ef3735ca151d47eae5080b2f788dcab047d",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Yuanpeng Liu February – July 2025"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Visitors"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Yuanpeng Liu Position Scientist"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visitor",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Yuanpeng Liu February – July 2025"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Visitors"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          },
+          {
+            "type": "researched_membership",
+            "role": "researcher",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Yuanpeng Liu Position Scientist"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "exact_current_owned_staff_card_capture"
+          }
+        ],
+        "roles": [
+          "visitor",
+          "researcher"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:yuanpeng-liu",
+        "name": "Yuanpeng Liu",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Yuanpeng Liu Position Scientist"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:yuanpeng-liu",
+        "name": "Yuanpeng Liu",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Yuanpeng Liu Position Scientist"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:lei-shu|R8-role-date",
+      "name": "Lei Shu",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:lei-shu",
+        "action": "replace_relations",
+        "expected_member_sha256": "a3263f1872e10495413351dfdfefa1e275f3adc6349826739332df721f7118f3",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Lei Shu June – October 2023"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Visitors"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visitor",
+            "years": [
+              2023
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Lei Shu June – October 2023"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Visitors"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "visitor"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:lei-shu",
+        "name": "Lei Shu",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Visitors Zoë Marschner June – August 2026 Yuanpeng Liu February – July 2025 Lei Shu"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:lei-shu",
+        "name": "Lei Shu",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Visitors Zoë Marschner June – August 2026 Yuanpeng Liu February – July 2025 Lei Shu"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:liane-makatura|R8-role-date",
+      "name": "Liane Makatura",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:liane-makatura",
+        "action": "replace_relations",
+        "expected_member_sha256": "f71f47d1cbf791ba03c9a8eac9664e695826af25a3552ab3bfead94d3921336e",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Liane Makatura September 2017 – July 2018"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Visitors"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visitor",
+            "years": [
+              2017,
+              2018
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Liane Makatura September 2017 – July 2018"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Visitors"
+              }
+            ],
+            "programme_span_not_asserted": false,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "visitor"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:liane-makatura",
+        "name": "Liane Makatura",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Visitors Zoë Marschner June – August 2026 Yuanpeng Liu February – July 2025 Lei Shu June – October 2023 Liane Makatura"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:liane-makatura",
+        "name": "Liane Makatura",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Visitors Zoë Marschner June – August 2026 Yuanpeng Liu February – July 2025 Lei Shu June – October 2023 Liane Makatura"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:ziyu-alice-wei|R8-role-date",
+      "name": "Ziyu (Alice) Wei",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:ziyu-alice-wei",
+        "action": "replace_relations",
+        "expected_member_sha256": "a929f5ef6bd1caeac85eefbbc9123953630629e4f2b338f50805ce9a215dbbe3",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Ziyu (Alice) Wei 2025"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Ziyu (Alice) Wei 2025"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:ziyu-alice-wei",
+        "name": "Ziyu (Alice) Wei",
+        "roles": [
+          "other"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "2026 Ziyu (Alice) Wei"
+              }
+            ],
+            "auto": true
+          }
+        ],
+        "auto": true
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:ziyu-alice-wei",
+        "name": "Ziyu (Alice) Wei",
+        "roles": [
+          "other"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "2026 Ziyu (Alice) Wei"
+              }
+            ],
+            "auto": true
+          }
+        ],
+        "auto": true
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:janet-qian|R8-role-date",
+      "name": "Janet Qian",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:janet-qian",
+        "action": "replace_relations",
+        "expected_member_sha256": "4bef98a13c8cd3fc7349f9142019454680696a68fe91fdc306f7bc00900c1593",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Janet Qian 2024"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2024
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Janet Qian 2024"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:janet-qian",
+        "name": "Janet Qian",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Ziyu (Alice) Wei 2025 Janet Qian"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:janet-qian",
+        "name": "Janet Qian",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Ziyu (Alice) Wei 2025 Janet Qian"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:jae-yoon-cha|R8-role-date",
+      "name": "Jae Yoon Cha",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:jae-yoon-cha",
+        "action": "replace_relations",
+        "expected_member_sha256": "de3dd956b7ba9361da3dfb226c5d8f70f6f993cce9fddec0016aef92303275c5",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Jae Yoon (David) Cha 2023"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2023
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Jae Yoon (David) Cha 2023"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:jae-yoon-cha",
+        "name": "Jae Yoon Cha",
+        "roles": [
+          "member"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "member",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20240118235436id_/https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "3810f8623f433255d9eda13ecdd094d794764cadea5846f9c474fec1fa5a79c4",
+                "quote": "Jae Yoon Cha Position Project Student"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:jae-yoon-cha",
+        "name": "Jae Yoon Cha",
+        "roles": [
+          "member"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "member",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20240118235436id_/https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "3810f8623f433255d9eda13ecdd094d794764cadea5846f9c474fec1fa5a79c4",
+                "quote": "Jae Yoon Cha Position Project Student"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:yuwei-xiao|R8-role-date",
+      "name": "Yuwei Xiao",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:yuwei-xiao",
+        "action": "replace_relations",
+        "expected_member_sha256": "72afc36e34dce780aa677e61894c76237adad7e1ab63307d65737bf4e7f38edc",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Yuwei Xiao 2019"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2019
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Yuwei Xiao 2019"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:yuwei-xiao",
+        "name": "Yuwei Xiao",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Hang (Hesper) Yin 2021 Yuwei Xiao"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:yuwei-xiao",
+        "name": "Yuwei Xiao",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Hang (Hesper) Yin 2021 Yuwei Xiao"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:jie-pan|R8-role-date",
+      "name": "Jie Pan",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:jie-pan",
+        "action": "replace_relations",
+        "expected_member_sha256": "eee736035eb2d7d0e8a1e813cc28542384c098875873473423c78e28c014d076",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Jie Pan 2019"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2019
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Jie Pan 2019"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:jie-pan",
+        "name": "Jie Pan",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Hang (Hesper) Yin 2021 Yuwei Xiao 2019 Jie Pan"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:jie-pan",
+        "name": "Jie Pan",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Hang (Hesper) Yin 2021 Yuwei Xiao 2019 Jie Pan"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:jean-jouve|R8-role-date",
+      "name": "Jean Jouve",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:jean-jouve",
+        "action": "replace_relations",
+        "expected_member_sha256": "81b42b3a40e89d25a8d659c1234a5ed28c573dec462ed45ff2548420cb956ee0",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Jean Jouve 2019"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2019
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Jean Jouve 2019"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:jean-jouve",
+        "name": "Jean Jouve",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Hang (Hesper) Yin 2021 Yuwei Xiao 2019 Jie Pan 2019 Jean Jouve"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:jean-jouve",
+        "name": "Jean Jouve",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Hang (Hesper) Yin 2021 Yuwei Xiao 2019 Jie Pan 2019 Jean Jouve"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:xiaofei-wang|R8-role-date",
+      "name": "Xiaofei Wang",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:xiaofei-wang",
+        "action": "replace_relations",
+        "expected_member_sha256": "37a956fcebae2791200b1fc9f8cf53b51998a7956d30e99cd97ec725cc06107b",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Xiaofei Wang 2018"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2018
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Xiaofei Wang 2018"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:xiaofei-wang",
+        "name": "Xiaofei Wang",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Hang (Hesper) Yin 2021 Yuwei Xiao 2019 Jie Pan 2019 Jean Jouve 2019 Xiaofei Wang"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:xiaofei-wang",
+        "name": "Xiaofei Wang",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Hang (Hesper) Yin 2021 Yuwei Xiao 2019 Jie Pan 2019 Jean Jouve 2019 Xiaofei Wang"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Mark Pauly|epfl_person_8d046c969f7b8e169fae|R8-role-date",
+      "name": "Yingying Ren",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "epfl_person_8d046c969f7b8e169fae",
+        "action": "replace_relations",
+        "expected_member_sha256": "62e4764c902b026e6c8fd7c02a25b6a5f2d68250a548d9cd256f7e61c921ae99",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20230922223013id_/https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "9bfff3e16ab6bf70d8414ada8fce6a238d3f6df893e9532defbe946f197da8b3",
+            "quote": "Yingying Ren Position Doctoral"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Yingying Ren (2024)"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Past EPFL PhD Students"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Yingying (Samara) Ren 2018"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230922223013id_/https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "9bfff3e16ab6bf70d8414ada8fce6a238d3f6df893e9532defbe946f197da8b3",
+                "quote": "Yingying Ren Position Doctoral"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2024
+            ],
+            "role": "phd_alumnus",
+            "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Yingying Ren (2024)"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Past EPFL PhD Students"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2018
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Yingying (Samara) Ren 2018"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "phd",
+          "phd_alumnus",
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "epfl_person_8d046c969f7b8e169fae",
+        "name": "Yingying Ren",
+        "roles": [
+          "phd_alumnus",
+          "phd_student",
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "source_advising_context",
+            "years": [
+              2020,
+              2021,
+              2022,
+              2023,
+              2024
+            ],
+            "role": null,
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:04:55.643671+00:00",
+                "sha256": "3c5ec545250264beacb60102dee79679c46d5ae0470b9e770a2ac4365524b54f",
+                "quote": ""
+              },
+              {
+                "url": "https://web.archive.org/web/20201117164256id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:33:27.811666+00:00",
+                "sha256": "e71dc19d3879ad9ea575171c9430c55d925ac989d27413d44d02542d0d66de42",
+                "quote": ""
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "source_advising_context",
+            "years": [
+              2020,
+              2021,
+              2022,
+              2023,
+              2024
+            ],
+            "role": null,
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:04:55.643671+00:00",
+                "sha256": "3c5ec545250264beacb60102dee79679c46d5ae0470b9e770a2ac4365524b54f",
+                "quote": ""
+              },
+              {
+                "url": "https://web.archive.org/web/20201117164256id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:33:27.811666+00:00",
+                "sha256": "e71dc19d3879ad9ea575171c9430c55d925ac989d27413d44d02542d0d66de42",
+                "quote": ""
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "edic_published_theses",
+                "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+                "fetched_at": "2026-10-19T03:04:55.643671+00:00",
+                "sha256": "3c5ec545250264beacb60102dee79679c46d5ae0470b9e770a2ac4365524b54f",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "faculty_profile",
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "fetched_at": "2026-10-19T03:41:30.385796+00:00",
+                "sha256": "9c411b12d8b2cd2d2c669b018c8c05cdd0fafa18067de22d8986f40a5e48184c",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "infoscience_oai_marcxml",
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/68300",
+                "fetched_at": "2026-10-19T03:59:56.386097+00:00",
+                "sha256": "c8632b59fe228424539f95ea211c7ba0a2aba632805f75e473f17c2c2fe32460",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "thesis_adviser",
+            "years": [
+              2024
+            ],
+            "role": "Computational Inverse Design of Shape Morphing Structures",
+            "sources": [
+              {
+                "kind": "infoscience_oai_marcxml",
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/68300",
+                "fetched_at": "2026-10-19T03:59:56.386097+00:00",
+                "sha256": "c8632b59fe228424539f95ea211c7ba0a2aba632805f75e473f17c2c2fe32460",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230922223013id_/https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "9bfff3e16ab6bf70d8414ada8fce6a238d3f6df893e9532defbe946f197da8b3",
+                "quote": "Yingying Ren Position Doctoral"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "epfl_person_8d046c969f7b8e169fae",
+        "name": "Yingying Ren",
+        "roles": [
+          "phd",
+          "phd_alumnus"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230922223013id_/https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "9bfff3e16ab6bf70d8414ada8fce6a238d3f6df893e9532defbe946f197da8b3",
+                "quote": "Yingying Ren Position Doctoral"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2024
+            ],
+            "role": "phd_alumnus",
+            "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Yingying Ren (2024)"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Past EPFL PhD Students"
+              }
+            ]
+          }
+        ],
+        "corrections": [
+          {
+            "action": "replace_relations",
+            "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+            "evidence": [
+              {
+                "url": "https://web.archive.org/web/20230922223013id_/https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "9bfff3e16ab6bf70d8414ada8fce6a238d3f6df893e9532defbe946f197da8b3",
+                "quote": "Yingying Ren Position Doctoral"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Yingying Ren (2024)"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Past EPFL PhD Students"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "epfl_person_8d046c969f7b8e169fae",
+        "action": "replace_relations",
+        "expected_member_sha256": "62e4764c902b026e6c8fd7c02a25b6a5f2d68250a548d9cd256f7e61c921ae99",
+        "roles": [
+          "phd",
+          "phd_alumnus"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230922223013id_/https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "9bfff3e16ab6bf70d8414ada8fce6a238d3f6df893e9532defbe946f197da8b3",
+                "quote": "Yingying Ren Position Doctoral"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2024
+            ],
+            "role": "phd_alumnus",
+            "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Yingying Ren (2024)"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Past EPFL PhD Students"
+              }
+            ]
+          }
+        ],
+        "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20230922223013id_/https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "9bfff3e16ab6bf70d8414ada8fce6a238d3f6df893e9532defbe946f197da8b3",
+            "quote": "Yingying Ren Position Doctoral"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Yingying Ren (2024)"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Past EPFL PhD Students"
+          }
+        ],
+        "case_id": "Mark Pauly|epfl_person_8d046c969f7b8e169fae",
+        "proposal_sha256": "3f545d152bc0664f1f010d5741d9d250bc562a48ad59aa23da5254a1e9411a44",
+        "independent_review_sha256": "cd420544bd320e14cf69c983b47cf1e08d2ffc5c748ae0cba60426205116bd16",
+        "reviewed_by": "codex-epfl-exact-temporal-v3-review-20261220",
+        "reviewed_on": "2026-12-20"
+      }
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:anna-goncharova|R8-role-date",
+      "name": "Anna Goncharova",
+      "correction": {
+        "school": "epfl",
+        "pi": "Mark Pauly",
+        "student": "ext:epfl:anna-goncharova",
+        "action": "replace_relations",
+        "expected_member_sha256": "70bebbe7b5d0c9fa53a06e41a2aa552f7afbd9922223be6c11cb1d520d799f3d",
+        "reason": "Use the complete person-local GCM date, not a neighboring person or capture year. Preserve the separate positive staff/doctoral episode where supported.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Anna Goncharova 2018"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Summer Interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2018
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Anna Goncharova 2018"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_visit_or_internship_dates"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:anna-goncharova",
+        "name": "Anna Goncharova",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Yingying (Samara) Ren 2018 Anna Goncharova"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:anna-goncharova",
+        "name": "Anna Goncharova",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Yingying (Samara) Ren 2018 Anna Goncharova"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:laura-toni|R8-role-date",
+      "name": "Laura Toni",
+      "correction": {
+        "school": "epfl",
+        "pi": "Pascal Frossard",
+        "student": "ext:epfl:laura-toni",
+        "action": "replace_relations",
+        "expected_member_sha256": "95d810932c908cb93f4cd7b55cb6b6e27693f6fdbcb0c1bec984647db68904a1",
+        "reason": "The PhD is a possessed credential; the explicit2012–2016 role is senior researcher, not doctoral student or advising. Preserve the2016 in-window staff membership.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+            "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+            "quote": "Laura Toni , PhD, senior researcher, 2012-2016"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+            "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+            "quote": "Researchers"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "researcher",
+            "years": [
+              2016
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+                "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+                "quote": "Laura Toni , PhD, senior researcher, 2012-2016"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+                "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+                "quote": "Researchers"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_senior_researcher_interval_intersection_with_2016_2026"
+          }
+        ],
+        "roles": [
+          "researcher"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:laura-toni",
+        "name": "Laura Toni",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2012,
+              2016
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+                "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+                "quote": "Laura Toni , PhD"
+              }
+            ],
+            "auto": true
+          }
+        ],
+        "auto": true
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:laura-toni",
+        "name": "Laura Toni",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2012,
+              2016
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+                "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+                "quote": "Laura Toni , PhD"
+              }
+            ],
+            "auto": true
+          }
+        ],
+        "auto": true
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:xue-zhang|R8-role-date",
+      "name": "Xue Zhang",
+      "correction": {
+        "school": "epfl",
+        "pi": "Pascal Frossard",
+        "student": "ext:epfl:xue-zhang",
+        "action": "replace_relations",
+        "expected_member_sha256": "9fed8983b42229d9e54142e9a986de4338b946f123f0bab8dcf76a9668d34f96",
+        "reason": "A visiting doctoral student from Beijing Jiaotong University is hosted membership, role visiting under R-STU-17; no EPFL PhD degree or permanent programme inferred.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+            "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+            "quote": "Xue Zhang, PhD student, Beijing Jiaotong University, 2015-2017"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+            "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+            "quote": "Visitors & Research interns"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visiting",
+            "years": [
+              2016,
+              2017
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+                "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+                "quote": "Xue Zhang, PhD student, Beijing Jiaotong University, 2015-2017"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+                "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+                "quote": "Visitors & Research interns"
+              }
+            ],
+            "programme_span_not_asserted": false,
+            "years_basis": "explicit_hosted_visitor_period_intersection_with_window"
+          }
+        ],
+        "roles": [
+          "visiting"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:xue-zhang",
+        "name": "Xue Zhang",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2015,
+              2017
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+                "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+                "quote": "Xue Zhang, PhD"
+              }
+            ],
+            "auto": true
+          }
+        ],
+        "auto": true
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:xue-zhang",
+        "name": "Xue Zhang",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2015,
+              2017
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/lts4/people/people-former/",
+                "sha256": "8c87f93bbc50b1f5ebfb904e911b0bbde7ab4c8dbd93f859edfabf81cf1890df",
+                "quote": "Xue Zhang, PhD"
+              }
+            ],
+            "auto": true
+          }
+        ],
+        "auto": true
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:zhijie-ren|R8-role-date",
+      "name": "Zhijie Ren",
+      "correction": {
+        "school": "epfl",
+        "pi": "Michael C. Gastpar",
+        "student": "ext:epfl:zhijie-ren",
+        "action": "drop",
+        "expected_member_sha256": "64705b0a0dc1222010fc2d1bbca9ca6a547ed06942519cb6435b968c750decea",
+        "reason": "Hold this EPFL episode: the cited own alumni entry explicitly dates a2016 Delft doctorate. It does not prove EPFL membership or degree. The foreign positive source and immutable preimage remain; no universal absence asserted.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/linx/people/alumni/",
+            "sha256": "1ac20784eb796dc1ce689008dc02ff2d5fe862ea7e61e90602f84bf2e8fa0b0a",
+            "quote": "Zhijie Ren, PhD 2016 Delft University of Technology"
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:zhijie-ren",
+        "name": "Zhijie Ren",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2016
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/linx/people/alumni/",
+                "sha256": "1ac20784eb796dc1ce689008dc02ff2d5fe862ea7e61e90602f84bf2e8fa0b0a",
+                "quote": "Zhijie Ren, PhD"
+              }
+            ],
+            "auto": true
+          }
+        ],
+        "auto": true
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:zhijie-ren",
+        "name": "Zhijie Ren",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2016
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/linx/people/alumni/",
+                "sha256": "1ac20784eb796dc1ce689008dc02ff2d5fe862ea7e61e90602f84bf2e8fa0b0a",
+                "quote": "Zhijie Ren, PhD"
+              }
+            ],
+            "auto": true
+          }
+        ],
+        "auto": true
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Ken Holstein|ext:epfl:yuanhao-zhang-lab-ecd3c893493ca8e23a61|R8-role-date",
+      "name": "Yuanhao Zhang",
+      "correction": {
+        "school": "epfl",
+        "pi": "Ken Holstein",
+        "student": "ext:epfl:yuanhao-zhang-lab-ecd3c893493ca8e23a61",
+        "action": "replace_relations",
+        "expected_member_sha256": "d42d4148cce7a141ec210050d326ed0fa12a96d43b616e0e32ad3de9875d9d9d",
+        "reason": "Literal current Visiting PhD Researcher @ EPFL requires visiting membership under R-STU-17. R8 phd role on this 2026 episode is unsupported representation. Preserve current membership and lab-scoped identity; no EPFL degree/personal-adviser claim. Earlier source approval missed required representation and remains immutable provenance.",
+        "evidence": [
+          {
+            "url": "https://www.thecoalalab.com/",
+            "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+            "quote": "Yuanhao Zhang Visiting PhD Researcher @ EPFL"
+          },
+          {
+            "url": "https://www.thecoalalab.com/",
+            "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+            "quote": "Ken Holstein Lab Director"
+          },
+          {
+            "url": "https://www.thecoalalab.com/",
+            "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+            "quote": "The CoALA Lab is an interdisciplinary research group at EPFL ."
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "Yuanhao Zhang Visiting PhD Researcher @ EPFL"
+              },
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "Ken Holstein Lab Director"
+              },
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "The CoALA Lab is an interdisciplinary research group at EPFL ."
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "visiting"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:yuanhao-zhang-lab-ecd3c893493ca8e23a61",
+        "name": "Yuanhao Zhang",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "Yuanhao Zhang Visiting PhD Researcher @ EPFL"
+              },
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "Ken Holstein Lab Director"
+              },
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "The CoALA Lab is an interdisciplinary research group at EPFL ."
+              }
+            ]
+          }
+        ],
+        "identityScope": "lab"
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:yuanhao-zhang-lab-ecd3c893493ca8e23a61",
+        "name": "Yuanhao Zhang",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "Yuanhao Zhang Visiting PhD Researcher @ EPFL"
+              },
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "Ken Holstein Lab Director"
+              },
+              {
+                "url": "https://www.thecoalalab.com/",
+                "sha256": "f23260910efcfe4367d566e07380dcd645df4ec61b4b1caf7d3c4f17013914e4",
+                "quote": "The CoALA Lab is an interdisciplinary research group at EPFL ."
+              }
+            ]
+          }
+        ],
+        "identityScope": "lab"
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Philippe Schwaller|ext:epfl:juliette-fenogli-lab-2d0a2df5eb7c6c5f2275|R8-role-date",
+      "name": "Juliette Fenogli",
+      "correction": {
+        "school": "epfl",
+        "pi": "Philippe Schwaller",
+        "student": "ext:epfl:juliette-fenogli-lab-2d0a2df5eb7c6c5f2275",
+        "action": "replace_relations",
+        "expected_member_sha256": "4be5b4d3ac351767918c650d0927b843eb94f24d1ee2f9a0b8442bfd2331a242",
+        "reason": "Older October 2026 source lists Juliette Fenogli among undated visiting PhD alumni. November29 source instead places Dr Juliette Fenogli Since November 2026 under Postdoctoral Researchers. Native visiting 2026 was attached to that later postdoc quote. Current episode must be postdoc 2026; old visiting observation remains undated provenance, never dates the visit to capture 2026. Earlier reviewer approval missed this role distinction and remains preserved.",
+        "evidence": [
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+            "quote": "Dr. Juliette Fenogli Since November 2026"
+          },
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+            "quote": "Postdoctoral Researchers Dr. Matthew Hart"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Dr. Juliette Fenogli Since November 2026"
+              },
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Postdoctoral Researchers Dr. Matthew Hart"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "postdoc"
+        ],
+        "source_holds": [
+          {
+            "source": {
+              "url": "https://schwallergroup.github.io/team.html",
+              "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+              "quote": "Juliette Fenogli"
+            },
+            "role_heading": "Visiting PhD Students",
+            "qualification": "Positive undated former visiting episode. Do not date the visit to the2026 capture or infer degree/conferral."
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:juliette-fenogli-lab-2d0a2df5eb7c6c5f2275",
+        "name": "Juliette Fenogli",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Dr. Juliette Fenogli Since November 2026"
+              },
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Postdoctoral Researchers Dr. Matthew Hart"
+              }
+            ]
+          }
+        ],
+        "identityScope": "lab"
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:juliette-fenogli-lab-2d0a2df5eb7c6c5f2275",
+        "name": "Juliette Fenogli",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Dr. Juliette Fenogli Since November 2026"
+              },
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Postdoctoral Researchers Dr. Matthew Hart"
+              }
+            ]
+          }
+        ],
+        "identityScope": "lab"
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "George Candea|ext:epfl:lucian-mogosanu-lab-90388c9f9b266af01843|R8-role-date",
+      "name": "Lucian Mogosanu",
+      "correction": {
+        "school": "epfl",
+        "pi": "George Candea",
+        "student": "ext:epfl:lucian-mogosanu-lab-90388c9f9b266af01843",
+        "action": "replace_relations",
+        "expected_member_sha256": "e34c69a0ccb64ebf421f8e52a4123b78703ac9597e34dce108f7c3ea50b5fd40",
+        "reason": "The original dated2016 PhD-students entry explicitly says in exchange. Represent this episode as visiting membership under R-STU-17; preserve its lab identity and2016 evidence.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+            "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+            "quote": "PhD students Baris Kasikci Volodymyr Kuznetsov Lucian Mogosanu (in exchange) Jonas Wagner Arseniy Zaostrovnykh"
+          },
+          {
+            "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+            "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+            "quote": "Dependable Systems Lab Faculty Prof. George Candea"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2016
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+                "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+                "quote": "PhD students Baris Kasikci Volodymyr Kuznetsov Lucian Mogosanu (in exchange) Jonas Wagner Arseniy Zaostrovnykh"
+              },
+              {
+                "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+                "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+                "quote": "Dependable Systems Lab Faculty Prof. George Candea"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "visiting"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:lucian-mogosanu-lab-90388c9f9b266af01843",
+        "name": "Lucian Mogosanu",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2016
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+                "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+                "quote": "PhD students Baris Kasikci Volodymyr Kuznetsov Lucian Mogosanu (in exchange) Jonas Wagner Arseniy Zaostrovnykh"
+              },
+              {
+                "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+                "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+                "quote": "Dependable Systems Lab Faculty Prof. George Candea"
+              }
+            ]
+          }
+        ],
+        "identityScope": "lab"
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:lucian-mogosanu-lab-90388c9f9b266af01843",
+        "name": "Lucian Mogosanu",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2016
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+                "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+                "quote": "PhD students Baris Kasikci Volodymyr Kuznetsov Lucian Mogosanu (in exchange) Jonas Wagner Arseniy Zaostrovnykh"
+              },
+              {
+                "url": "https://web.archive.org/web/20160119044956id_/http://dslab.epfl.ch:80/people/",
+                "sha256": "73c7774c8ff99887a8684d849078b119bea6cb310afc4c01d57adf7a520e8147",
+                "quote": "Dependable Systems Lab Faculty Prof. George Candea"
+              }
+            ]
+          }
+        ],
+        "identityScope": "lab"
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|epfl_person_0cbb9f3d31a4daec7465|R8-role-date",
+      "name": "Marie Reinbigler",
+      "correction": {
+        "school": "epfl",
+        "pi": "Anne-Marie Kermarrec",
+        "student": "epfl_person_0cbb9f3d31a4daec7465",
+        "action": "replace_relations",
+        "expected_member_sha256": "a2f4a80788f2bec5725963f34ea53493ed513bff63efa3c6bbaf947a6a69d8e4",
+        "reason": "Own March2023 original explicitly types Guest PhD Student and guest from Telecom SudParis. Role visiting/membership, not permanent PhD or advising.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20230315103151id_/https://www.epfl.ch/labs/sacs/people/",
+            "sha256": "db2868b19e925ecd57a6383de014b47b76c76947c4dae107064e15ed26e82c26",
+            "quote": "Marie Reinbigler Guest PhD Student"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visiting",
+            "years": [
+              2023
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230315103151id_/https://www.epfl.ch/labs/sacs/people/",
+                "sha256": "db2868b19e925ecd57a6383de014b47b76c76947c4dae107064e15ed26e82c26",
+                "quote": "Marie Reinbigler Guest PhD Student"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "actual_archived_current_guest_card_observation"
+          }
+        ],
+        "roles": [
+          "visiting"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "epfl_person_0cbb9f3d31a4daec7465",
+        "name": "Marie Reinbigler",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2023
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230315103151id_/https://www.epfl.ch/labs/sacs/people/",
+                "sha256": "db2868b19e925ecd57a6383de014b47b76c76947c4dae107064e15ed26e82c26",
+                "quote": "PhD Students Akash Dhasade Anastasiia Kucherenko Marie Reinbigler"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "epfl_person_0cbb9f3d31a4daec7465",
+        "name": "Marie Reinbigler",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2023
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230315103151id_/https://www.epfl.ch/labs/sacs/people/",
+                "sha256": "db2868b19e925ecd57a6383de014b47b76c76947c4dae107064e15ed26e82c26",
+                "quote": "PhD Students Akash Dhasade Anastasiia Kucherenko Marie Reinbigler"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:tiago-oliveira-marques|R8-role-date",
+      "name": "Tiago Oliveira Marques",
+      "correction": {
+        "school": "epfl",
+        "pi": "Andrés Cristi",
+        "student": "ext:epfl:tiago-oliveira-marques",
+        "action": "replace_relations",
+        "expected_member_sha256": "ef0405759a85ee5f4b211f5d48021df9a93ef4462d176e81fa959c629a41e135",
+        "reason": "Own entry says Jun-Aug 2025 summer intern, EPFL. Mixed Interns and Visiting Students heading and the preceding Eugenio visiting clause do not by themselves establish that Tiago was a visiting/exchange student. Source-safe literal internship; later Cambridge PhD is a destination, not EPFL programme or prior home-enrolment proof.",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_project_or_internship_date"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:tiago-oliveira-marques",
+        "name": "Tiago Oliveira Marques",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:tiago-oliveira-marques",
+        "name": "Tiago Oliveira Marques",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:ioannis-dorkofikis|R8-role-date",
+      "name": "Ioannis Dorkofikis",
+      "correction": {
+        "school": "epfl",
+        "pi": "Andrés Cristi",
+        "student": "ext:epfl:ioannis-dorkofikis",
+        "action": "replace_relations",
+        "expected_member_sha256": "113df505b9946efa2c1b6cb80f44973757021c8f79103d509af51e27e9f529ce",
+        "reason": "Own entry says Jun-Aug 2025 summer intern, EPFL. Source-safe intern; later ETH PhD is destination only. Do not infer visiting subtype from another person or a mixed heading; preserve any independently supported visitor evidence separately.",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_project_or_internship_date"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:ioannis-dorkofikis",
+        "name": "Ioannis Dorkofikis",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:ioannis-dorkofikis",
+        "name": "Ioannis Dorkofikis",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:alireza-danaei|R8-role-date",
+      "name": "Alireza Danaei",
+      "correction": {
+        "school": "epfl",
+        "pi": "Andrés Cristi",
+        "student": "ext:epfl:alireza-danaei",
+        "action": "replace_relations",
+        "expected_member_sha256": "1cd6383dae68ef7d9709a22cc506a97bd6747409a86497beab87030e4879bc6d",
+        "reason": "Own entry says Jul-Sep 2024 summer intern, EPFL. Source-safe intern; later MIT PhD does not change this EPFL role or establish prior outside-student status. No personal research adviser inferred.",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2024
+            ],
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_project_or_internship_date"
+          }
+        ],
+        "roles": [
+          "intern"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:alireza-danaei",
+        "name": "Alireza Danaei",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:alireza-danaei",
+        "name": "Alireza Danaei",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:yifan-zhou|R8-role-date",
+      "name": "Yifan Zhou",
+      "correction": {
+        "school": "epfl",
+        "pi": "Andrés Cristi",
+        "student": "ext:epfl:yifan-zhou",
+        "action": "replace_relations",
+        "expected_member_sha256": "3b5a3df8255aaa3cbbc239f8622507c70b23ce0dac8d7f8320926fc6389acb53",
+        "reason": "Own Semester Projects heading and Yifan Zhou (Fall 2026) support degree-unspecified student membership; earlier visiting/intern heading is not this row. Current R8 other/visitor labels must be source-specifically reconciled, with student status retained.",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Yifan Zhou (Fall 2026)"
+          },
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Semester Projects"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "student",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Yifan Zhou (Fall 2026)"
+              },
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_project_or_internship_date"
+          }
+        ],
+        "roles": [
+          "student"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:yifan-zhou",
+        "name": "Yifan Zhou",
+        "roles": [
+          "other",
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects Yifan Zhou (Fall 2026)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:yifan-zhou",
+        "name": "Yifan Zhou",
+        "roles": [
+          "other",
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects Yifan Zhou (Fall 2026)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:yilin-kong|R8-role-date",
+      "name": "Yilin Kong",
+      "correction": {
+        "school": "epfl",
+        "pi": "Andrés Cristi",
+        "student": "ext:epfl:yilin-kong",
+        "action": "replace_relations",
+        "expected_member_sha256": "dd4326b7381af42bc7911407a137522f7019ad927b0748c2f2bbe3ab128b0d6c",
+        "reason": "Own Semester Projects: Yilin Kong (Spring 2026). Source supports student membership, degree unspecified; do not borrow preceding visiting heading or PhD destination from another student.",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Yilin Kong (Spring 2026)"
+          },
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Semester Projects"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "student",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Yilin Kong (Spring 2026)"
+              },
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_project_or_internship_date"
+          }
+        ],
+        "roles": [
+          "student"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:yilin-kong",
+        "name": "Yilin Kong",
+        "roles": [
+          "other",
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:yilin-kong",
+        "name": "Yilin Kong",
+        "roles": [
+          "other",
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:simone-palazzotto|R8-role-date",
+      "name": "Simone Palazzotto",
+      "correction": {
+        "school": "epfl",
+        "pi": "Andrés Cristi",
+        "student": "ext:epfl:simone-palazzotto",
+        "action": "replace_relations",
+        "expected_member_sha256": "6cdda1aa8e094c0f7292ddf19dc86877edc8975c0d76632ed4fc08298c6d6a51",
+        "reason": "Own Semester Projects: Simone Palazzotto (Spring 2026). Generic student membership supported; no visiting, PhD or masters subtype supplied by this row.",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Simone Palazzotto (Spring 2026)"
+          },
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Semester Projects"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "student",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Simone Palazzotto (Spring 2026)"
+              },
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_project_or_internship_date"
+          }
+        ],
+        "roles": [
+          "student"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:simone-palazzotto",
+        "name": "Simone Palazzotto",
+        "roles": [
+          "other",
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:simone-palazzotto",
+        "name": "Simone Palazzotto",
+        "roles": [
+          "other",
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:elias-mir|R8-role-date",
+      "name": "Elias Mir",
+      "correction": {
+        "school": "epfl",
+        "pi": "Andrés Cristi",
+        "student": "ext:epfl:elias-mir",
+        "action": "replace_relations",
+        "expected_member_sha256": "9bbbc6c9b7fa39188a06811e4d996ff6ae9761c579d620c1f0d0fd62bdc53c12",
+        "reason": "Own Semester Projects: Elias Mir (Fall 2025). Keep 2025 and student status; no 2026 capture-date substitution, visitor label or degree inference from earlier sections.",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Elias Mir (Fall 2025)"
+          },
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Semester Projects"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "student",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Elias Mir (Fall 2025)"
+              },
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_person_local_project_or_internship_date"
+          }
+        ],
+        "roles": [
+          "student"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:elias-mir",
+        "name": "Elias Mir",
+        "roles": [
+          "other",
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir (Fall 2025)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:elias-mir",
+        "name": "Elias Mir",
+        "roles": [
+          "other",
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "other",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir (Fall 2025)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile. [Now PhD student at ENS.] Semester Projects Yifan Zhou (Fall 2026) Yilin Kong (Spring 2026) Simone Palazzotto (Spring 2026) Elias Mir"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:samuel-boite|R8-role-date",
+      "name": "Samuel Boite",
+      "correction": {
+        "school": "epfl",
+        "pi": "Andrés Cristi",
+        "student": "ext:epfl:samuel-boite",
+        "action": "drop",
+        "expected_member_sha256": "2f1a88cb5024e82299b99025593e88915acce766430acac690e5fede684e8454",
+        "reason": "Own entry says Mar-Jun 2024 intern, Universidad de Chile. This is positive Chile internship/mentoring evidence, not a proven EPFL hosted episode. Hold the source-scoped EPFL claim absent independent EPFL proof; do not assert nonmembership or universal absence. Later ENS PhD is destination only.",
+        "evidence": [
+          {
+            "url": "https://sites.google.com/view/andres-cristi/mentoring",
+            "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+            "quote": "Samuel Boite (Mar-Jun 2024), intern, Universidad de Chile."
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:samuel-boite",
+        "name": "Samuel Boite",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:samuel-boite",
+        "name": "Samuel Boite",
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "visiting",
+            "sources": [
+              {
+                "url": "https://sites.google.com/view/andres-cristi/mentoring",
+                "sha256": "67dda9e5815a7eb2ac529d482093866c386233e041c0857dc1276d6225d4d32f",
+                "quote": "Interns and Visiting Students Eugenio Cruz Ossa (Feb-Mar 2026), visiting student at EPFL, from PUC Chile. Tiago Oliveira Marques (Jun-Aug 2025), summer intern, EPFL. [Soon PhD student at Cambridge.] Ioannis Dorkofikis (Jun-Aug 2025), summer intern, EPFL. [Now PhD student at ETH Zurich.] Alireza Danaei (Jul-Sep 2024), summer intern, EPFL. [Now PhD student at MIT.] Samuel Boite"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|epfl_person_7058dc075d39d242e366|R8-role-date",
+      "name": "Rasmus Moorits Veski",
+      "correction": {
+        "school": "epfl",
+        "pi": "Anne-Marie Kermarrec",
+        "student": "epfl_person_7058dc075d39d242e366",
+        "action": "replace_relations",
+        "expected_member_sha256": "b986de5d3419cd03846cc70518334a990bec879b108cdc610589385868ce12aa",
+        "reason": "Original manual Master Thesis and Semester Projects list says Rasmus Moorits Veski (MSc Semester Project); appended card says Doctoral Assistant. Native phd 2026 source quote is truncated Rasmus...(MSc. Preserve both positive source observations, hold an exclusive continuing-PhD/personal-advising interpretation, and use generic student membership only if exact proposal retains the unresolved degree/source-role conflict. Do not force visiting or erase the observed doctoral title.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/sacs/people/",
+            "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+            "quote": "Rasmus Moorits Veski (MSc Semester Project)"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "student",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/sacs/people/",
+                "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+                "quote": "Rasmus Moorits Veski (MSc Semester Project)"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "current_owned_student_observation_degree_role_conflict",
+            "degree_role_unresolved": true
+          }
+        ],
+        "roles": [
+          "student"
+        ],
+        "source_holds": [
+          {
+            "source": {
+              "url": "https://www.epfl.ch/labs/sacs/people/",
+              "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+              "quote": "Rasmus Moorits Veski Doctoral Assistant"
+            },
+            "qualification": "Positive same-page doctoral title retained; sequence/exclusive degree status unresolved against explicit MSc semester-project entry."
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "epfl_person_7058dc075d39d242e366",
+        "name": "Rasmus Moorits Veski",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/sacs/people/",
+                "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+                "quote": "Rasmus Moorits Veski (MSc"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "epfl_person_7058dc075d39d242e366",
+        "name": "Rasmus Moorits Veski",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/sacs/people/",
+                "sha256": "65db3ec0f3df33b90bf55459a54cb7de7ce61cb9204fdd28fd193ee4a00279b9",
+                "quote": "Rasmus Moorits Veski (MSc"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    },
+    {
+      "case_id": "Philippe Schwaller|ext:epfl:junwu-chen|R8-role-date",
+      "name": "Junwu Chen",
+      "correction": {
+        "school": "epfl",
+        "pi": "Philippe Schwaller",
+        "student": "ext:epfl:junwu-chen",
+        "action": "replace_relations",
+        "expected_member_sha256": "5753cf94143fcaae577201bc079444850584eb6c32d50e4712e85562a1fd87b4",
+        "reason": "Preserve the independently supported earlier PhD episodes and explicit2022–November2026 doctoral period; add the distinct postdoc since November2026. Same-lab image identity is verified in the source review; no legal conferral date inferred.",
+        "evidence": [
+          {
+            "url": "https://people.epfl.ch/philippe.schwaller",
+            "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+            "quote": "PhD Students Sandro Agostini , Daniel Paul Armstrong , Junwu Chen"
+          },
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+            "quote": "PhD Students Junwu Chen"
+          },
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+            "quote": "Dr. Junwu Chen, August 2022–November 2026"
+          },
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+            "quote": "PhD Students"
+          },
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+            "quote": "Dr. Junwu Chen Since November 2026"
+          },
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+            "quote": "Postdoctoral Researchers"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/philippe.schwaller",
+                "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+                "quote": "PhD Students Sandro Agostini , Daniel Paul Armstrong , Junwu Chen"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+                "quote": "PhD Students Junwu Chen"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "role": "phd",
+            "years": [
+              2022,
+              2023,
+              2024,
+              2025,
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Dr. Junwu Chen, August 2022–November 2026"
+              },
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "PhD Students"
+              }
+            ],
+            "programme_span_not_asserted": false,
+            "years_basis": "explicit_person_local_doctoral_lab_period",
+            "degree_conferral_not_asserted": true
+          },
+          {
+            "type": "researched_membership",
+            "role": "postdoc",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Dr. Junwu Chen Since November 2026"
+              },
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+                "quote": "Postdoctoral Researchers"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "explicit_later_postdoc_start_2026"
+          }
+        ],
+        "roles": [
+          "phd",
+          "postdoc"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:junwu-chen",
+        "name": "Junwu Chen",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/philippe.schwaller",
+                "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+                "quote": "PhD Students Sandro Agostini , Daniel Paul Armstrong , Junwu Chen"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+                "quote": "PhD Students Junwu Chen"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:junwu-chen",
+        "name": "Junwu Chen",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/philippe.schwaller",
+                "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+                "quote": "PhD Students Sandro Agostini , Daniel Paul Armstrong , Junwu Chen"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2023,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://schwallergroup.github.io/team.html",
+                "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+                "quote": "PhD Students Junwu Chen"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null
+    }
+  ],
+  "new_membership_cases": [
+    {
+      "case_id": "Mark Pauly|Hang (Hesper) Yin|missing-dated-intern",
+      "pi": "Mark Pauly",
+      "student": {
+        "name": "Hang (Hesper) Yin",
+        "role": "intern",
+        "years": [
+          2021
+        ],
+        "relationship": "membership",
+        "lab_scoped_identity": true,
+        "url": "https://www.epfl.ch/labs/gcm/team/",
+        "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+        "quote": "Hang (Hesper) Yin 2021",
+        "role_heading": "Summer Interns",
+        "heading_quote": "Summer Interns",
+        "additional_sources": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Mark Pauly Position Full Professor"
+          }
+        ],
+        "note": "Printed summer internship2021; no capture-year dating, degree or personal-adviser claim."
+      }
+    }
+  ],
+  "protected_cases": [
+    {
+      "pi": "Mark Pauly",
+      "member": {
+        "person": "ext:epfl:zo-marschner",
+        "name": "Zoë Marschner",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Visitors Zoë Marschner"
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "Existing episode has correct role and printed year."
+    },
+    {
+      "pi": "Mark Pauly",
+      "member": {
+        "person": "ext:epfl:lana-yang-maccini",
+        "name": "Lana Yang-Maccini",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Summer Interns Lana Yang-Maccini"
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "Existing episode has correct role and printed year."
+    }
+  ],
+  "qualification": "No mutation or final audit approval. Exact guards bind complete pre-correction members. Existing corrections must be superseded, never stacked after changing a guarded member. Full GCM, LTS4 and LINX source-cohort review and any additional v2 role findings remain required before application and R9."
+}
