@@ -14,14 +14,15 @@ REPORT = Path(__file__).resolve().parent
 PARTS = [
     'proposed-r9-precision-source-repairs.v2.json',
     'proposed-r9-pi-basis-date-repairs.v1.json',
-    'proposed-r9-owned-profile-memberships.v1.json',
+    'proposed-r9-owned-profile-memberships.v2.json',
     'proposed-r9-complete-disal-memberships.v1.json',
     'proposed-r9-complete-plain-roster-memberships.v1.json',
     'proposed-r9-plain-roster-corrections.v2.json',
     'proposed-r9-qualified-student-memberships.v1.json',
     'proposed-r9-complete-sacs-alumni-memberships.v1.json',
-    'proposed-r9-complete-biorob-project-memberships.v1.json',
+    'proposed-r9-complete-biorob-project-memberships.v2.json',
     'proposed-r9-mario-formal-thesis-identity.v1.json',
+    'proposed-r9-complete-direct-unit-repairs.v1.json',
 ]
 
 
@@ -47,11 +48,11 @@ def main():
     for group in R._students('epfl').values():
         for member in group:
             for rel in member['relations']:
-                native_sources.update((s['url'], s['sha256'], s['quote']) for s in rel.get('sources', []))
+                native_sources.update((s['url'], s['sha256'], s.get('quote') or '') for s in rel.get('sources', []))
     proofs = {}
 
     def add(source, case_id, filename):
-        key = source['url'], source['sha256'], source['quote']
+        key = source['url'], source['sha256'], source.get('quote') or ''
         proofs.setdefault(key, []).append(dict(case_id=case_id, part=filename))
 
     bindings = []
@@ -68,7 +69,7 @@ def main():
             d = case['correction']
             sources = d.get('evidence', []) + [s for rel in d.get('relations', []) for s in rel.get('sources', [])]
             for source in sources:
-                if (source['url'], source['sha256'], source['quote']) not in native_sources:
+                if (source['url'], source['sha256'], source.get('quote') or '') not in native_sources:
                     add(source, case['case_id'], filename)
         for case in part.get('identity_cases', []):
             for source in case['identity_decision']['evidence']:
@@ -84,11 +85,11 @@ def main():
             else:
                 originals[key] = dict(found=False)
         original = originals[key]
-        matched = original['found'] and any(R.norm_text(quote) in original[k] for k in ('raw_normalized', 'visible_normalized'))
+        matched = bool(quote) and original['found'] and any(R.norm_text(quote) in original[k] for k in ('raw_normalized', 'visible_normalized'))
         checks.append(dict(url=url, sha256=digest, quote=quote, original_found=original['found'], literal_quote_matched=bool(matched), contexts=contexts))
         if not matched:
             issues.append(checks[-1])
-    result = dict(school='epfl', checked_by='codex-epfl-stage06-20261219', proposal_part_bindings=bindings, source_receipts=[v['receipt'] for v in originals.values() if v['found']], literal_source_checks=checks, issues=issues, counts=dict(parts=len(bindings), source_keys=len(originals), recovered_source_keys=sum(v['found'] for v in originals.values()), distinct_new_source_triples=len(proofs), issues=len(issues)), qualification='Mechanical original-byte and literal-quote checks only. No role, school, identity, chronology, roster completeness, scientific mutation or final precision/recall approval. The unrevised48profile candidate part includes known duplicate/role protections pending revision. Unchanged R9 source triples are not claimed newly re-reviewed. Lookup failures are not absence evidence.', scientific_inputs_changed=False, native_changed=False)
+    result = dict(school='epfl', checked_by='codex-epfl-stage06-20261219', proposal_part_bindings=bindings, source_receipts=[v['receipt'] for v in originals.values() if v['found']], literal_source_checks=checks, issues=issues, counts=dict(parts=len(bindings), source_keys=len(originals), recovered_source_keys=sum(v['found'] for v in originals.values()), distinct_new_source_triples=len(proofs), issues=len(issues)), qualification='Mechanical original-byte and literal-quote checks only. No role, school, identity, chronology, roster completeness, scientific mutation or final precision/recall approval. The revised45profile candidate part preserves independent duplicate and role protections. Unchanged R9 source triples are not claimed newly re-reviewed. Lookup failures are not absence evidence.', scientific_inputs_changed=False, native_changed=False)
     output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n')
     print(json.dumps(dict(counts=result['counts'], sha256=sha(output))))
     assert not issues, 'Preserved literal-binding failures; no scientific inputs/native changed'
