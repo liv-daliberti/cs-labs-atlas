@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "school": "epfl",
+  "scope": "One explicit same-lab identity and two source-bound aliases; not a random20 admission round",
+  "proposal_file": "proposed-gillet-alias.json",
+  "proposal_sha256": "ed500d3226a35113589b5be38f1ebd412a83b7a3336db31f748a70e5427e6575",
+  "decision": "pass",
+  "reviewed_on": "2026-12-19",
+  "reviewed_at_utc": "2026-12-20T03:04:54.985666+00:00",
+  "reviewer": "codex-epfl-gillet-alias-review-20261219",
+  "reviewer_agent": "/root/epfl_batch_review",
+  "approved_population_indices": [
+    0
+  ],
+  "held_population_indices": [],
+  "rejected_population_indices": [],
+  "independence": {
+    "proposal_author": "codex-epfl-stage06-20261219",
+    "reviewer_did_not_author_proposal": true,
+    "canonical_data_modified": false,
+    "author_files_modified": false
+  },
+  "existing_identity": {
+    "pi": "Denis Gillet",
+    "name": "Jérémy Alain La Scala-Jayet",
+    "person": "ext:epfl:j-r-my-alain-la-scala-jayet",
+    "native_students_sha256": "4d59ff429186352224ff7454e8c94398502a827088000687d2e340b463916971",
+    "legacy_key_constructor_result": "ext:epfl:j-r-my-alain-la-scala-jayet",
+    "judgment": "Exact existing canonical name and omitted new lab/source identity selectors preserve the legacy external key. No new person or cross-lab merge is approved."
+  },
+  "approved_aliases": [
+    "Jérémy Alain La Scala",
+    "La Scala-Jayet Jérémy Alain"
+  ],
+  "approved_observation_years": [
+    2023,
+    2026
+  ],
+  "binding": {
+    "kind": "same_owned_profile_student_href",
+    "person_path": "/247203",
+    "matching_original_paths": true
+  },
+  "source_receipts": [
+    {
+      "url": "https://web.archive.org/web/20260521205140id_/https://people.epfl.ch/denis.gillet?lang=en",
+      "sha256": "06661a2fd423ae1f4988a4b508884d25f28bcd5427d9964ad562d7e35f752ca5",
+      "http_status": 200,
+      "original_hash_verified": true,
+      "original_bytes": 40490,
+      "stored_fetched_at": "2026-11-29T11:39:32",
+      "archive_timestamp": "20260521205140",
+      "current_heading": "PhD Students",
+      "heading_tag": "h3",
+      "printed_name": "Jérémy Alain La Scala",
+      "verbatim_quote": "PhD Students Jérémy Alain La Scala , Nour Ghalia Abassi",
+      "raw_student_href": "https://people.epfl.ch/247203?lang=en",
+      "normalized_student_href": "https://people.epfl.ch/247203?lang=en",
+      "student_person_path": "/247203",
+      "judgment": "Exact printed student anchor occurs under the owned Gillet current doctoral heading before past students. Both original captures identify the same EPFL student person path; identity is not inferred from name similarity."
+    },
+    {
+      "url": "https://web.archive.org/web/20230326085329id_/https://people.epfl.ch/denis.gillet?lang=en",
+      "sha256": "60d36d1b2c76d7360b3d3d396f06bcffe6b2fd59b041891e7cbffb168fc14e6d",
+      "http_status": 200,
+      "original_hash_verified": true,
+      "original_bytes": 57221,
+      "stored_fetched_at": "2026-11-29T11:39:25",
+      "archive_timestamp": "20230326085329",
+      "current_heading": "PhD Students",
+      "heading_tag": "h4",
+      "printed_name": "La Scala-Jayet Jérémy Alain",
+      "verbatim_quote": "PhD Students Abassi Nour Ghalia , Farah Juan Carlos , Islambouli Rania , La Scala-Jayet Jérémy Alain ,",
+      "raw_student_href": "/247203",
+      "normalized_student_href": "https://people.epfl.ch/247203",
+      "student_person_path": "/247203",
+      "judgment": "Exact printed student anchor occurs under the owned Gillet current doctoral heading before past students. Both original captures identify the same EPFL student person path; identity is not inferred from name similarity."
+    }
+  ],
+  "findings": [],
+  "qualifications": [
+    "Original doctoral rosters establish observation points in2023 and2026; they do not authorize filling2024–2025 or inferring a programme start.",
+    "Approves a same-lab identity/alias addition to the existing canonical student with membership only. No additional personal advising or global identity merge is approved.",
+    "After native rebuild verify one same-lab record preserves person ext:epfl:j-r-my-alain-la-scala-jayet, contains both aliases and creates no second La Scala person.",
+    "This explicit identity decision does not replace final school-wide student audit, recall sample or Stage6 signoff."
+  ]
+}
