@@ -1,0 +1,1324 @@
+{
+  "school": "epfl",
+  "author": "codex-epfl-stage06-20261219",
+  "status": "frozen_pending_exact_coupled_identity_guard_and_full_gather_independent_review",
+  "input_bindings": {
+    "independent_source_facts": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/independent-r9-precision-error-source-class-facts.json",
+      "sha256": "cf1f6887e81ab45690efb9305d87c10e783751d8cb006de41a92025dbb4adda3"
+    },
+    "preimage_probe": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/all-member-preimages-r9-repair-inputs.json",
+      "sha256": "950d348e0f0d334c251642db322f6890c8350cf29572a0e082e1a831a11850e0"
+    },
+    "native": {
+      "students.json": "4c2c309f64f5c886c7224a3ca48b5ed95e5a06817d12f78d94d3f4023ab88b1d",
+      "pis.json": "32bc8390fef997a51a9eb1cb7ed92f03b895d9b8de91df4789f514a7bc693ce4"
+    }
+  },
+  "identity_cases": [
+    {
+      "case_id": "Martin Jaggi|epfl_person_ae1e3006a00e0c50f78d|ext:epfl:mario-drumond|R9-formal-thesis-identity",
+      "identity_decision": {
+        "school": "epfl",
+        "scope": "within_lab",
+        "pi": "Martin Jaggi",
+        "a": [
+          "epfl_person_ae1e3006a00e0c50f78d",
+          "Mario Paulo Drumond Lages De Oliveira"
+        ],
+        "b": [
+          "ext:epfl:mario-drumond",
+          "Mario Drumond"
+        ],
+        "verdict": "same_person",
+        "canonical_name": "Mario Paulo Drumond Lages De Oliveira",
+        "reason": "Own MLO MarioDrumond link points to exact formal record280118. Its original MARC035280118/DOI10265 gives full authorDrumondLagesDeOliveira,MarioPaulo/SCIPER243976, EPFL2020 and Jaggi/Falsafi directors; owned PI full-name2020 alumni anchor links the same DOI. Merge only these two within-Jaggi records. No name-only/global identity or degree-conferral inference.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mlo/team/",
+            "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+            "quote": "Mario Drumond"
+          },
+          {
+            "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+            "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+            "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"024\" ind1=\"7\" ind2=\" \">\n        <subfield code=\"2\">doi</subfield>\n        <subfield code=\"a\">10.5075/epfl-thesis-10265</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"035\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">280118</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+          }
+        ]
+      },
+      "coupled_correction_case_id": "Martin Jaggi|epfl_person_ae1e3006a00e0c50f78d|R9-merged-guard-and-doctoral-events",
+      "expected_merged_pre_correction_member": {
+        "person": "epfl_person_ae1e3006a00e0c50f78d",
+        "name": "Mario Paulo Drumond Lages De Oliveira",
+        "roles": [
+          "phd_alumnus",
+          "phd_student",
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "source_advising_context",
+            "years": [
+              2016,
+              2017,
+              2018,
+              2020
+            ],
+            "role": null,
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:32:48.102110+00:00",
+                "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+                "quote": ""
+              },
+              {
+                "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:32:57.405107+00:00",
+                "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+                "quote": ""
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "source_advising_context",
+            "years": [
+              2016,
+              2017,
+              2018,
+              2020
+            ],
+            "role": null,
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:32:48.102110+00:00",
+                "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+                "quote": ""
+              },
+              {
+                "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:32:57.405107+00:00",
+                "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+                "quote": ""
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2020
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "edic_published_theses_wayback",
+                "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+                "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+                "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+                "capture": "20201111095842"
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "faculty_profile",
+                "url": "https://people.epfl.ch/276449?lang=en",
+                "fetched_at": "2026-10-19T03:37:33.142897+00:00",
+                "sha256": "62c8d300c6afdd2bb9d8896967232ffa740459e2c701a7680939669aa0c3ab2f",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "faculty_profile",
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "fetched_at": "2026-10-19T03:14:26.039879+00:00",
+                "sha256": "1df3f7e472efb0b1c95370df39cb7219246dcc92bad2d2df781b3870541a0569",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "infoscience_oai_marcxml",
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160100",
+                "fetched_at": "2026-10-19T04:46:44.775281+00:00",
+                "sha256": "638ec35f47f8636b3aade8bfa8f8c76d5eb2579e9b5e9f0d70bd29841eef2c56",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "thesis_adviser",
+            "years": [
+              2020
+            ],
+            "role": "ColTraIn: Co-located DNN training and inference",
+            "sources": [
+              {
+                "kind": "infoscience_oai_marcxml",
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160100",
+                "fetched_at": "2026-10-19T04:46:44.775281+00:00",
+                "sha256": "638ec35f47f8636b3aade8bfa8f8c76d5eb2579e9b5e9f0d70bd29841eef2c56",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2020,
+              2020
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mlo/team/",
+                "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+                "quote": "Mario Drumond (now at CodeDepot) Former"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "Mario Drumond"
+        ],
+        "merged": [
+          "ext:epfl:mario-drumond"
+        ],
+        "identityReview": [
+          {
+            "merged": "ext:epfl:mario-drumond",
+            "reason": "Own MLO MarioDrumond link points to exact formal record280118. Its original MARC035280118/DOI10265 gives full authorDrumondLagesDeOliveira,MarioPaulo/SCIPER243976, EPFL2020 and Jaggi/Falsafi directors; owned PI full-name2020 alumni anchor links the same DOI. Merge only these two within-Jaggi records. No name-only/global identity or degree-conferral inference.",
+            "evidence": [
+              {
+                "url": "https://www.epfl.ch/labs/mlo/team/",
+                "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+                "quote": "Mario Drumond"
+              },
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"024\" ind1=\"7\" ind2=\" \">\n        <subfield code=\"2\">doi</subfield>\n        <subfield code=\"a\">10.5075/epfl-thesis-10265</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"035\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">280118</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+              }
+            ]
+          }
+        ]
+      },
+      "unmerged_pre_correction_members": [
+        {
+          "person": "epfl_person_ae1e3006a00e0c50f78d",
+          "name": "Mario Paulo Drumond Lages De Oliveira",
+          "roles": [
+            "phd_alumnus",
+            "phd_student"
+          ],
+          "relations": [
+            {
+              "type": "source_advising_context",
+              "years": [
+                2016,
+                2017,
+                2018,
+                2020
+              ],
+              "role": null,
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+                  "kind": "dept_sweep_ic",
+                  "date": "2026-10-19T03:32:48.102110+00:00",
+                  "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+                  "quote": ""
+                },
+                {
+                  "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+                  "kind": "dept_sweep_ic",
+                  "date": "2026-10-19T03:32:57.405107+00:00",
+                  "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+                  "quote": ""
+                }
+              ],
+              "work": null
+            },
+            {
+              "type": "source_advising_context",
+              "years": [
+                2016,
+                2017,
+                2018,
+                2020
+              ],
+              "role": null,
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+                  "kind": "dept_sweep_ic",
+                  "date": "2026-10-19T03:32:48.102110+00:00",
+                  "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+                  "quote": ""
+                },
+                {
+                  "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+                  "kind": "dept_sweep_ic",
+                  "date": "2026-10-19T03:32:57.405107+00:00",
+                  "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+                  "quote": ""
+                }
+              ],
+              "work": null
+            },
+            {
+              "type": "academic_adviser",
+              "years": [
+                2020
+              ],
+              "role": null,
+              "sources": [
+                {
+                  "kind": "edic_published_theses_wayback",
+                  "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+                  "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+                  "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+                  "capture": "20201111095842"
+                }
+              ],
+              "work": null
+            },
+            {
+              "type": "academic_adviser",
+              "years": [
+                2026
+              ],
+              "role": null,
+              "sources": [
+                {
+                  "kind": "faculty_profile",
+                  "url": "https://people.epfl.ch/276449?lang=en",
+                  "fetched_at": "2026-10-19T03:37:33.142897+00:00",
+                  "sha256": "62c8d300c6afdd2bb9d8896967232ffa740459e2c701a7680939669aa0c3ab2f",
+                  "capture": null
+                }
+              ],
+              "work": null
+            },
+            {
+              "type": "academic_adviser",
+              "years": [
+                2026
+              ],
+              "role": null,
+              "sources": [
+                {
+                  "kind": "faculty_profile",
+                  "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                  "fetched_at": "2026-10-19T03:14:26.039879+00:00",
+                  "sha256": "1df3f7e472efb0b1c95370df39cb7219246dcc92bad2d2df781b3870541a0569",
+                  "capture": null
+                }
+              ],
+              "work": null
+            },
+            {
+              "type": "academic_adviser",
+              "years": [
+                2026
+              ],
+              "role": null,
+              "sources": [
+                {
+                  "kind": "infoscience_oai_marcxml",
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160100",
+                  "fetched_at": "2026-10-19T04:46:44.775281+00:00",
+                  "sha256": "638ec35f47f8636b3aade8bfa8f8c76d5eb2579e9b5e9f0d70bd29841eef2c56",
+                  "capture": null
+                }
+              ],
+              "work": null
+            },
+            {
+              "type": "thesis_adviser",
+              "years": [
+                2020
+              ],
+              "role": "ColTraIn: Co-located DNN training and inference",
+              "sources": [
+                {
+                  "kind": "infoscience_oai_marcxml",
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160100",
+                  "fetched_at": "2026-10-19T04:46:44.775281+00:00",
+                  "sha256": "638ec35f47f8636b3aade8bfa8f8c76d5eb2579e9b5e9f0d70bd29841eef2c56",
+                  "capture": null
+                }
+              ],
+              "work": null
+            }
+          ]
+        },
+        {
+          "person": "ext:epfl:mario-drumond",
+          "name": "Mario Drumond",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2020,
+                2020
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/mlo/team/",
+                  "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+                  "quote": "Mario Drumond (now at CodeDepot) Former"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "native_records_before": [
+        {
+          "person": "epfl_person_ae1e3006a00e0c50f78d",
+          "name": "Mario Paulo Drumond Lages De Oliveira",
+          "roles": [
+            "phd",
+            "phd_alumnus"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2020
+              ],
+              "role": "phd_alumnus",
+              "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+              "programme_span_not_asserted": true,
+              "sources": [
+                {
+                  "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                  "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                  "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+                },
+                {
+                  "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                  "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                  "quote": "Past EPFL PhD Students as codirector"
+                }
+              ]
+            },
+            {
+              "type": "thesis_adviser",
+              "role": "phd",
+              "years": [
+                2020
+              ],
+              "years_basis": "explicit_institutional_doctoral_thesis_issue_event",
+              "degree_conferral_not_asserted": true,
+              "programme_span_not_asserted": true,
+              "sources": [
+                {
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                  "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                  "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">ColTraIn: Co-located DNN training and inference</subfield>\n    </datafield>"
+                },
+                {
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                  "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                  "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+                },
+                {
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                  "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                  "quote": "<datafield tag=\"502\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Prof. Christoph Koch (président) ; Prof. Babak Falsafi, Prof. Martin Jaggi (directeurs) ; Prof. James Larus, Prof. Andreas Moshovos, Dr Michael Papamichael (rapporteurs)</subfield>\n    </datafield>"
+                },
+                {
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                  "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                  "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+                },
+                {
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                  "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                  "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Falsafi, Babak</subfield>\n        <subfield code=\"g\">177958</subfield>\n    </datafield>"
+                },
+                {
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                  "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                  "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+                }
+              ],
+              "title": "ColTraIn: Co-located DNN training and inference",
+              "matched_directors": [
+                "Martin Jaggi"
+              ],
+              "identity_basis": "literal_same_SCIPER_author",
+              "exact_capture_bytes_verified": true,
+              "original_collection_response_not_claimed_recovered": true
+            }
+          ],
+          "corrections": [
+            {
+              "action": "replace_relations",
+              "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+              "evidence": [
+                {
+                  "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                  "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                  "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+                },
+                {
+                  "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                  "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                  "quote": "Past EPFL PhD Students as codirector"
+                },
+                {
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                  "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                  "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">ColTraIn: Co-located DNN training and inference</subfield>\n    </datafield>"
+                },
+                {
+                  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                  "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                  "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "person": "ext:epfl:mario-drumond",
+          "name": "Mario Drumond",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2020,
+                2020
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/mlo/team/",
+                  "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+                  "quote": "Mario Drumond (now at CodeDepot) Former"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "independently_reviewed_source_facts": {
+        "pi": "Martin Jaggi",
+        "existing_records": [
+          {
+            "name": "Mario Drumond",
+            "person": "ext:epfl:mario-drumond"
+          },
+          {
+            "name": "Mario Paulo Drumond Lages De Oliveira",
+            "person": "epfl_person_ae1e3006a00e0c50f78d"
+          }
+        ],
+        "disposition": "positive_within_lab_same_formal_thesis_record_chain_requires_separate_frozen_identity_proposal",
+        "short_name_anchor": {
+          "url": "https://www.epfl.ch/labs/mlo/team/",
+          "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+          "literal_name": "Mario Drumond",
+          "href": "https://infoscience.epfl.ch/record/280118"
+        },
+        "institutional_metadata_source": {
+          "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+          "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+          "receipt": {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "raw_path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/legacy-source-bytes/577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "previously_recovered_original_bytes": true
+          },
+          "record_fields": [
+            {
+              "tag": "024",
+              "subfields": [
+                {
+                  "code": "2",
+                  "value": "doi"
+                },
+                {
+                  "code": "a",
+                  "value": "10.5075/epfl-thesis-10265"
+                }
+              ]
+            },
+            {
+              "tag": "035",
+              "subfields": [
+                {
+                  "code": "a",
+                  "value": "280118"
+                }
+              ]
+            },
+            {
+              "tag": "245",
+              "subfields": [
+                {
+                  "code": "a",
+                  "value": "ColTraIn: Co-located DNN training and inference"
+                }
+              ]
+            },
+            {
+              "tag": "260",
+              "subfields": [
+                {
+                  "code": "a",
+                  "value": "Lausanne"
+                },
+                {
+                  "code": "b",
+                  "value": "EPFL"
+                },
+                {
+                  "code": "c",
+                  "value": "2020"
+                }
+              ]
+            },
+            {
+              "tag": "502",
+              "subfields": [
+                {
+                  "code": "a",
+                  "value": "Prof. Christoph Koch (président) ; Prof. Babak Falsafi, Prof. Martin Jaggi (directeurs) ; Prof. James Larus, Prof. Andreas Moshovos, Dr Michael Papamichael (rapporteurs)"
+                }
+              ]
+            },
+            {
+              "tag": "700",
+              "subfields": [
+                {
+                  "code": "a",
+                  "value": "Drumond Lages De Oliveira, Mario Paulo"
+                },
+                {
+                  "code": "g",
+                  "value": "243976"
+                }
+              ]
+            },
+            {
+              "tag": "720",
+              "subfields": [
+                {
+                  "code": "a",
+                  "value": "Falsafi, Babak"
+                },
+                {
+                  "code": "g",
+                  "value": "177958"
+                }
+              ]
+            },
+            {
+              "tag": "720",
+              "subfields": [
+                {
+                  "code": "a",
+                  "value": "Jaggi, Martin"
+                },
+                {
+                  "code": "g",
+                  "value": "276449"
+                }
+              ]
+            }
+          ]
+        },
+        "owned_PI_anchor": {
+          "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+          "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+          "literal_name": "Mario Paulo Drumond Lages De Oliveira (2020)",
+          "href": "http://dx.doi.org/10.5075/epfl-thesis-10265"
+        },
+        "qualification": "OriginalMARC035=280118,DOI10265,fullauthor/SCIPER243976,EPFL2020 and directorsFalsafi/Jaggi bind the short roster anchor to existing full record. No scientific identity write or exact pair approval. All real doctoral events and source histories must survive any later guarded within_lab merge."
+      }
+    }
+  ],
+  "correction_cases": [
+    {
+      "case_id": "Martin Jaggi|epfl_person_ae1e3006a00e0c50f78d|R9-merged-guard-and-doctoral-events",
+      "name": "Mario Paulo Drumond Lages De Oliveira",
+      "correction": {
+        "school": "epfl",
+        "pi": "Martin Jaggi",
+        "student": "epfl_person_ae1e3006a00e0c50f78d",
+        "action": "replace_relations",
+        "expected_member_sha256": "bb380691ac0a9f7325c05dd72c66904e9f1bc6fcdb61644c72f40ce38a547c4a",
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2020
+            ],
+            "role": "phd_alumnus",
+            "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+              },
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Past EPFL PhD Students as codirector"
+              }
+            ]
+          },
+          {
+            "type": "thesis_adviser",
+            "role": "phd",
+            "years": [
+              2020
+            ],
+            "years_basis": "explicit_institutional_doctoral_thesis_issue_event",
+            "degree_conferral_not_asserted": true,
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">ColTraIn: Co-located DNN training and inference</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"502\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Prof. Christoph Koch (président) ; Prof. Babak Falsafi, Prof. Martin Jaggi (directeurs) ; Prof. James Larus, Prof. Andreas Moshovos, Dr Michael Papamichael (rapporteurs)</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Falsafi, Babak</subfield>\n        <subfield code=\"g\">177958</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+              }
+            ],
+            "title": "ColTraIn: Co-located DNN training and inference",
+            "matched_directors": [
+              "Martin Jaggi"
+            ],
+            "identity_basis": "literal_same_SCIPER_author",
+            "exact_capture_bytes_verified": true,
+            "original_collection_response_not_claimed_recovered": true
+          }
+        ],
+        "roles": [
+          "phd_alumnus",
+          "phd"
+        ],
+        "reason": "After the exact formal-record identity merge, preserve both source-bound owned2020 doctoral-alumnus and typed institutional2020 doctoral issue/adviser events. The short-name undated former roster remains provenance and alias, not an independently dated2020 or capture-year programme claim.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mlo/team/",
+            "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+            "quote": "Mario Drumond"
+          },
+          {
+            "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+            "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+            "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"024\" ind1=\"7\" ind2=\" \">\n        <subfield code=\"2\">doi</subfield>\n        <subfield code=\"a\">10.5075/epfl-thesis-10265</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"035\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">280118</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+          }
+        ],
+        "source_holds": [
+          {
+            "previous_short_name_relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2020,
+                  2020
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://www.epfl.ch/labs/mlo/team/",
+                    "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+                    "quote": "Mario Drumond (now at CodeDepot) Former"
+                  }
+                ]
+              }
+            ],
+            "qualification": "Undated former student label survives as positive historical provenance.2020 is established by the same-identity owned/typed thesis originals, not by the undated roster alone."
+          }
+        ]
+      },
+      "R9_native_member": {
+        "person": "epfl_person_ae1e3006a00e0c50f78d",
+        "name": "Mario Paulo Drumond Lages De Oliveira",
+        "roles": [
+          "phd",
+          "phd_alumnus"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2020
+            ],
+            "role": "phd_alumnus",
+            "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+              },
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Past EPFL PhD Students as codirector"
+              }
+            ]
+          },
+          {
+            "type": "thesis_adviser",
+            "role": "phd",
+            "years": [
+              2020
+            ],
+            "years_basis": "explicit_institutional_doctoral_thesis_issue_event",
+            "degree_conferral_not_asserted": true,
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">ColTraIn: Co-located DNN training and inference</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"502\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Prof. Christoph Koch (président) ; Prof. Babak Falsafi, Prof. Martin Jaggi (directeurs) ; Prof. James Larus, Prof. Andreas Moshovos, Dr Michael Papamichael (rapporteurs)</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Falsafi, Babak</subfield>\n        <subfield code=\"g\">177958</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+              }
+            ],
+            "title": "ColTraIn: Co-located DNN training and inference",
+            "matched_directors": [
+              "Martin Jaggi"
+            ],
+            "identity_basis": "literal_same_SCIPER_author",
+            "exact_capture_bytes_verified": true,
+            "original_collection_response_not_claimed_recovered": true
+          }
+        ],
+        "corrections": [
+          {
+            "action": "replace_relations",
+            "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+            "evidence": [
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+              },
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Past EPFL PhD Students as codirector"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">ColTraIn: Co-located DNN training and inference</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "epfl_person_ae1e3006a00e0c50f78d",
+        "name": "Mario Paulo Drumond Lages De Oliveira",
+        "roles": [
+          "phd_alumnus",
+          "phd_student",
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "source_advising_context",
+            "years": [
+              2016,
+              2017,
+              2018,
+              2020
+            ],
+            "role": null,
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:32:48.102110+00:00",
+                "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+                "quote": ""
+              },
+              {
+                "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:32:57.405107+00:00",
+                "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+                "quote": ""
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "source_advising_context",
+            "years": [
+              2016,
+              2017,
+              2018,
+              2020
+            ],
+            "role": null,
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:32:48.102110+00:00",
+                "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+                "quote": ""
+              },
+              {
+                "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:32:57.405107+00:00",
+                "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+                "quote": ""
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2020
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "edic_published_theses_wayback",
+                "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+                "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+                "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+                "capture": "20201111095842"
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "faculty_profile",
+                "url": "https://people.epfl.ch/276449?lang=en",
+                "fetched_at": "2026-10-19T03:37:33.142897+00:00",
+                "sha256": "62c8d300c6afdd2bb9d8896967232ffa740459e2c701a7680939669aa0c3ab2f",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "faculty_profile",
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "fetched_at": "2026-10-19T03:14:26.039879+00:00",
+                "sha256": "1df3f7e472efb0b1c95370df39cb7219246dcc92bad2d2df781b3870541a0569",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "infoscience_oai_marcxml",
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160100",
+                "fetched_at": "2026-10-19T04:46:44.775281+00:00",
+                "sha256": "638ec35f47f8636b3aade8bfa8f8c76d5eb2579e9b5e9f0d70bd29841eef2c56",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "thesis_adviser",
+            "years": [
+              2020
+            ],
+            "role": "ColTraIn: Co-located DNN training and inference",
+            "sources": [
+              {
+                "kind": "infoscience_oai_marcxml",
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160100",
+                "fetched_at": "2026-10-19T04:46:44.775281+00:00",
+                "sha256": "638ec35f47f8636b3aade8bfa8f8c76d5eb2579e9b5e9f0d70bd29841eef2c56",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2020,
+              2020
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mlo/team/",
+                "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+                "quote": "Mario Drumond (now at CodeDepot) Former"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "Mario Drumond"
+        ],
+        "merged": [
+          "ext:epfl:mario-drumond"
+        ],
+        "identityReview": [
+          {
+            "merged": "ext:epfl:mario-drumond",
+            "reason": "Own MLO MarioDrumond link points to exact formal record280118. Its original MARC035280118/DOI10265 gives full authorDrumondLagesDeOliveira,MarioPaulo/SCIPER243976, EPFL2020 and Jaggi/Falsafi directors; owned PI full-name2020 alumni anchor links the same DOI. Merge only these two within-Jaggi records. No name-only/global identity or degree-conferral inference.",
+            "evidence": [
+              {
+                "url": "https://www.epfl.ch/labs/mlo/team/",
+                "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+                "quote": "Mario Drumond"
+              },
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"024\" ind1=\"7\" ind2=\" \">\n        <subfield code=\"2\">doi</subfield>\n        <subfield code=\"a\">10.5075/epfl-thesis-10265</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"035\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">280118</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "bb380691ac0a9f7325c05dd72c66904e9f1bc6fcdb61644c72f40ce38a547c4a",
+      "coupled_identity_case_id": "Martin Jaggi|epfl_person_ae1e3006a00e0c50f78d|ext:epfl:mario-drumond|R9-formal-thesis-identity",
+      "supersedes_evidence_id": 3257,
+      "supersedes_existing_correction": {
+        "school": "epfl",
+        "pi": "Martin Jaggi",
+        "student": "epfl_person_ae1e3006a00e0c50f78d",
+        "action": "replace_relations",
+        "expected_member_sha256": "35983bced19eaeb5865eb66315d4635097c76518f933c35a40b1df1c35d73240",
+        "roles": [
+          "phd",
+          "phd_alumnus"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2020
+            ],
+            "role": "phd_alumnus",
+            "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+              },
+              {
+                "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+                "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+                "quote": "Past EPFL PhD Students as codirector"
+              }
+            ]
+          },
+          {
+            "type": "thesis_adviser",
+            "role": "phd",
+            "years": [
+              2020
+            ],
+            "years_basis": "explicit_institutional_doctoral_thesis_issue_event",
+            "degree_conferral_not_asserted": true,
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">ColTraIn: Co-located DNN training and inference</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"502\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Prof. Christoph Koch (président) ; Prof. Babak Falsafi, Prof. Martin Jaggi (directeurs) ; Prof. James Larus, Prof. Andreas Moshovos, Dr Michael Papamichael (rapporteurs)</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Falsafi, Babak</subfield>\n        <subfield code=\"g\">177958</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+                "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+              }
+            ],
+            "title": "ColTraIn: Co-located DNN training and inference",
+            "matched_directors": [
+              "Martin Jaggi"
+            ],
+            "identity_basis": "literal_same_SCIPER_author",
+            "exact_capture_bytes_verified": true,
+            "original_collection_response_not_claimed_recovered": true
+          }
+        ],
+        "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+        "evidence": [
+          {
+            "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+            "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+            "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+          },
+          {
+            "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+            "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+            "quote": "Past EPFL PhD Students as codirector"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">ColTraIn: Co-located DNN training and inference</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+            "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+            "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+          }
+        ],
+        "case_id": "Martin Jaggi|epfl_person_ae1e3006a00e0c50f78d",
+        "proposal_sha256": "3f545d152bc0664f1f010d5741d9d250bc562a48ad59aa23da5254a1e9411a44",
+        "independent_review_sha256": "cd420544bd320e14cf69c983b47cf1e08d2ffc5c748ae0cba60426205116bd16",
+        "reviewed_by": "codex-epfl-exact-temporal-v3-review-20261220",
+        "reviewed_on": "2026-12-20"
+      }
+    }
+  ],
+  "new_membership_cases": [],
+  "scientific_inputs_changed": false,
+  "native_changed": false
+}

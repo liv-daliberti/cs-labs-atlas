@@ -60,14 +60,17 @@ def main():
     raw = {(r['pi'], r['student']): r for r in probe['members']}
     by_target = collections.defaultdict(list)
     additions = {}
-    identities = []
+    identities = [copy.deepcopy(c) for part in parts.values() for c in part.get('identity_cases', [])]
+    identity_preimages = {(c['identity_decision']['pi'], c['identity_decision']['a'][0]): c['expected_merged_pre_correction_member'] for c in identities}
+    assert len(identity_preimages) == len(identities)
     for filename, part in parts.items():
         for case in part.get('correction_cases', []):
             d = case['correction']
             key = d['pi'], d['student']
             assert case['R9_native_member'] == native[key]
-            assert case['pre_correction_member'] == raw[key]['pre_correction_member']
-            assert d['expected_member_sha256'] == raw[key]['expected_member_sha256']
+            expected_preimage = identity_preimages.get(key, raw[key]['pre_correction_member'])
+            assert case['pre_correction_member'] == expected_preimage
+            assert d['expected_member_sha256'] == digest(expected_preimage)
             by_target[key].append((filename, case))
         for case in part.get('new_membership_cases', []):
             pi, name, sid = case['pi'], case['name'], case['expected_new_student_id']
@@ -85,11 +88,13 @@ def main():
                 if membership not in entry['memberships']:
                     entry['memberships'].append(copy.deepcopy(membership))
             entry['proposal_provenance'].append(dict(file=filename, sha256=sha(REPORT / filename), original_case_id=case['case_id']))
-        identities.extend(copy.deepcopy(part.get('identity_cases', [])))
     store_corrections = list(E.find('epfl', 'student-corrections.json'))
     cases, overlaps = [], []
     for key, candidates in sorted(by_target.items()):
-        row, pre = native[key], raw[key]
+        row, pre = native[key], copy.deepcopy(raw[key])
+        if key in identity_preimages:
+            pre['pre_correction_member'] = identity_preimages[key]
+            pre['expected_member_sha256'] = digest(identity_preimages[key])
         decisions = [c['correction'] for _, c in candidates]
         drops = [d for d in decisions if d['action'] == 'drop']
         assert not drops or len(decisions) == 1, ('A scoped drop conflicts with another positive mutation; resolve explicitly.', key)
