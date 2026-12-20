@@ -1,6 +1,5 @@
 """Find current roster layouts beyond person cards; no names are admitted."""
 import collections
-import hashlib
 import json
 import re
 import runpy
