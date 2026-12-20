@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T14:03:04.692539+00:00",
+  "writtenAt": "2026-12-20T14:12:07.124997+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 248,
-  "readRowsWithSourceFollowups": 44,
+  "privateProposals": 249,
+  "readRowsWithSourceFollowups": 43,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -558,9 +558,9 @@
     },
     {
       "name": "Catherine D'Ignazio",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Existing reason relies on one web search and catalog source, with no actual department-profile/outbound lab-link chain read. Directory/news-only results do not establish no owned site. Follow actual official source links and verified cache evidence before accepting profile_only_no_homepage; no fresh ORCID or unsupported global-absence assertion.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "notes": "Actually read native Firefox-rendered Data+Feminism Lab group root after its ordinary HTTP original contained title only. Rendered body explicitly names Catherine Dignazio as Director and MIT DUSP associate professor, with lab/People context. Named original DUSP profile directly links this root. Select native rendered-DOM source with separate original HTTP SHA; do not relabel rendered bytes under the raw title-only hash. No member admission, eligibility change or interval inference. Initial missing-Selenium collection failure retained; isolated runtime left shared environment unchanged.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "0ee0bfa6890227c5",
       "sourceSha256": "5dd46e4f00e63c80417d1f1620184a326901273f7a9b06f24d35d84d03b0400e",
@@ -570,7 +570,38 @@
         "url": "https://dataplusfeminism.mit.edu/",
         "notes": "Actual guarded original of linked Data+Feminism Lab root is JS-empty except title. Named DUSP profile actually read and links the lab, but title-only root does not satisfy full named source ownership. Use established native JS rendering if permitted or actual linked personal source; do not certify an unread dynamic body."
       },
-      "remainingSourceFollowup": "Actual guarded original of linked Data+Feminism Lab root is JS-empty except title. Named DUSP profile actually read and links the lab, but title-only root does not satisfy full named source ownership. Use established native JS rendering if permitted or actual linked personal source; do not certify an unread dynamic body."
+      "remainingSourceFollowup": "Actual guarded original of linked Data+Feminism Lab root is JS-empty except title. Named DUSP profile actually read and links the lab, but title-only root does not satisfy full named source ownership. Use established native JS rendering if permitted or actual linked personal source; do not certify an unread dynamic body.",
+      "initialSourceFollowupNotes": "Existing reason relies on one web search and catalog source, with no actual department-profile/outbound lab-link chain read. Directory/news-only results do not establish no owned site. Follow actual official source links and verified cache evidence before accepting profile_only_no_homepage; no fresh ORCID or unsupported global-absence assertion.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://dataplusfeminism.mit.edu/",
+        "sha256": "fa7f2449685084cb2ea45a57b9815a0207e922acba111a33129066f54a1c81cf",
+        "kind": "lab_site",
+        "quote": "Catherine D'Ignazio Director",
+        "sourceKind": "native_js_rendered_dom",
+        "renderedSource": {
+          "job": "33028425",
+          "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+          "table": "js_render",
+          "fetched_at": "2026-12-20T09:10:05",
+          "dom_sha256": "fa7f2449685084cb2ea45a57b9815a0207e922acba111a33129066f54a1c81cf",
+          "raw_sha256": "19a2e1630a83ab97271d9794df681d3f66d96722c78873391a29e99d77d60cc3",
+          "browser": "firefox 153.8.0",
+          "driver": "geckodriver 0.37.1",
+          "sourceTool": "js_render_capture/1",
+          "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-round2/rendered-source/fa7f2449685084cb2ea45a57b9815a0207e922acba111a33129066f54a1c81cf.txt",
+          "verifiedRenderedDomBytes": true,
+          "verifiedSeparateRawOriginalBytes": true
+        }
+      },
+      "officialLinkProof": {
+        "sourceUrl": "https://dusp.mit.edu/people/catherine-dignazio",
+        "sourceSha256": "e8a464d3ddd03612a17c7faba686e9654be3a4492c7fc68287a3bec8a438621d",
+        "anchor": "Data + Feminism Lab",
+        "href": "https://dataplusfeminism.mit.edu/",
+        "actualOriginalHtmlAnchorRead": true
+      },
+      "sourceFollowupResolution": "Native guarded render33028425 COMPLETED0:0, actual group-owner context read by source author. Private proposal; full source freeze/native school validation/fresh different-reviewer audit remain required."
     },
     {
       "name": "Cathy Wu",
@@ -2456,7 +2487,7 @@
         "url": "https://www.rle.mit.edu/cpg/people_faculty.htm",
         "sha256": "5c579417d1e9e19e02611263262bb2254fc1c079d5c685b00e6eb0e04f15a11f",
         "kind": "lab_site",
-        "quote": "Professor Jacob K. White is the principal investigator of the RLE Computational Prototyping Group.",
+        "quote": "Professor Jacob K. White",
         "originalCacheSources": [
           {
             "person": "Jacob White and Luca Daniel",
@@ -3147,7 +3178,7 @@
         "url": "https://www.rle.mit.edu/cpg/people_faculty.htm",
         "sha256": "5c579417d1e9e19e02611263262bb2254fc1c079d5c685b00e6eb0e04f15a11f",
         "kind": "lab_site",
-        "quote": "Luca Daniel is a Professor in the Electrical Engineering and Computer Science Department of the Massachusetts Institute of Technology (MIT).",
+        "quote": "Professor Luca Daniel",
         "originalCacheSources": [
           {
             "person": "Jacob White and Luca Daniel",
@@ -6387,7 +6418,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 44,
+  "sourceFollowupRows": 43,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
