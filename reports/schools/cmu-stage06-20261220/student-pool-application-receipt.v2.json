@@ -1,0 +1,1571 @@
+{
+  "school": "cmu",
+  "proposal_sha256": "d656d95acd60dd2a44fd37d96a4b393d0330adf47b876210bc767b5cc7da1476",
+  "approval_sha256": "7a8c358b66b06f84e0f43dd2e8a11a4607446171e922aaba8897060fd05526a8",
+  "fresh_sample_review_sha256": "3f7fe248c0a705358902b8800094a77119b63f5568802bea035ad07db112311c",
+  "before_managed_sha256": {
+    "census-additions.json": "2855ecdffcc21967c93dd401b2b6159e7ec23c3d29feda1c687f1be665f3e1bb",
+    "cs-related-home-departments.json": "9cd579d83f2fab40a18a3f5829270af8e7815c9f751a6941fb21ac246fe3479c",
+    "cs-related-review.json": "8016207272aedd14f93369f85d7b250fbef935a624141543a17c57ce65d78fb4",
+    "departures-20261031.json": "e851b639110d0294a0e3eed9fc3c7efbf4b29abc274b4ad87c20e2af3916ab7d",
+    "faculty-periods.json": "808ed56ee6babcf429eb553928f75d7b4764d83b319fd52383b4ee1814d2fced",
+    "few-students-evidence.json": "ad133dd1e5c7f7283f3ca383fac537856e71ea034b046f860eba58fc1727b505",
+    "few-students-input.json": "de2450964d6cd618d9a9919feefcbb8c95e2f9a6a51ed3084291834c2f89bf28",
+    "gap-evidence.json": "9a3029798795c4141d7970d117849130996d03743a5f9461cefaf8d0970c52f4",
+    "gap-input.json": "f273190d69db197f3174c6b7ab3b782f0ae20fd9c3e8cb73f6b3609e67b56ccf",
+    "gap-year-evidence.json": "1471ddc7e6c4b0943cfa3d2a92b8319a3f143aa3a0af5b0b9331b6bd8b2c8755",
+    "home-department-decisions.json": "e3e0ddb7858d110d448c9e0ae656d8b3a934761d7ec25e61994af817c93c3e7c",
+    "home-department-rules.json": "8ef90462a8ba1ace4b05fd50ca0d85c586185fbefa5d01e08ea124bf9e0eb3f1",
+    "home-review-sample-courtesy.json": "2915e307cad3a33354d11b359f89743acf83ca3e65d93fc80c700d879c92adb7",
+    "lab-websites.json": "ffa3a1172d28ede1acff985bc8fee0af30f4dfbdec099f7ba732d56b100b50d9",
+    "labpage-acceptance.json": "32bf5ce4bac6d2619c396cc714d4d922c006bfaffc2ab7203510069c88c53a0d",
+    "labpage-additions.json": "98716a87639f1d2b7515e28b69ff1fdde14efc9355dfa6b6730468b71f3bc059",
+    "labpage-evidence.json": "50b97a19020e11987f30aebcac02525fd6aa4c7e5a3c1d8c718190484f4d1b44",
+    "labpage-handcheck.json": "30d3408a92e9673998f2713d45289d4db9efa3af7a39e8a3e7276dcac218dfaa",
+    "labpage-input.json": "bda72d949b0b56fedf712c053a81e023b3038e22888fb2b6174e731f2803f2c6",
+    "missed-labs-review.json": "15ea3d357b95035337cd5682394908b2fc4cfa77ec6bf88d5052517d76d1cdc4",
+    "missing-pi-review.json": "2ead73753dde486cd9071d2c42badf40c757c5d45d3c767b0adc685c6ddb88e5",
+    "paper-claim-review.json": "7ca9074bab0d7c060e0d9b927e2b69cabb48e92d359eb897d2e9505cf6ace96b",
+    "paper-title-review.json": "f5ee8a642faf5f6a76918c13ab35b04c692e30417aa86fb71e97a79781451f89",
+    "pi-basis-hand.json": "0d196ff616330e90cae5032f35467f66451fb2731e0c25de62bcd63856832a43",
+    "recovery-source-review.json": "02e135186a2e9bbceaae2cf745dba9bac81648ef2f43df68731c812e3bfe3853",
+    "stage4-review-sample.json": "4f0856a17c5d43cb9d67b65c648ee4356b4c0c1a93fcc22682be05921a685a4b",
+    "student-decisions.json": "62b1d367c8d01880defe3795e950e233fb53d808b6daf8d11f77b084a6ba0dd3",
+    "thesis-evidence.json": "e129ee01cd73b4c82f0a3ae45d4d180a05b9694a6a2c1ef42f10d11425b6008e",
+    "website-review-sample.json": "f2033382bcc8aba39875a7c1e2e684e56d607b62071d484976b856d330b934b4",
+    "release-corrections.json": "23117b5135d5a489248cd02feda4a948dc5cbdc3a1d44fd4dd8dc22627e2d044",
+    "person-website-review.json": "5fa6bf7b3000bbdaca0b86a1757b7de835e5b219e8f4a0c9342e573e7f891464"
+  },
+  "backup_before": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/student-pool-store-backups/before/cmu-evidence.sqlite",
+    "sha256": "6937d6159ac39c8af23ded25bfda4984b3899b5df0f4cf5bbc60225f933a20da",
+    "bytes": 22331392
+  },
+  "operations": [
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1355,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1356,
+      "operation": "retract",
+      "case_id": "proposal:1"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1357,
+      "operation": "retract",
+      "case_id": "proposal:2"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1358,
+      "operation": "retract",
+      "case_id": "proposal:3"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1359,
+      "operation": "retract",
+      "case_id": "proposal:4"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1360,
+      "operation": "retract",
+      "case_id": "proposal:5"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1361,
+      "operation": "retract",
+      "case_id": "proposal:6"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1362,
+      "operation": "retract",
+      "case_id": "proposal:7"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1363,
+      "operation": "retract",
+      "case_id": "proposal:8"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1364,
+      "operation": "retract",
+      "case_id": "proposal:9"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1365,
+      "operation": "retract",
+      "case_id": "proposal:10"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1366,
+      "operation": "retract",
+      "case_id": "proposal:11"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1367,
+      "operation": "retract",
+      "case_id": "proposal:12"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1368,
+      "operation": "retract",
+      "case_id": "proposal:13"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1369,
+      "operation": "retract",
+      "case_id": "proposal:14"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1370,
+      "operation": "retract",
+      "case_id": "proposal:15"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1371,
+      "operation": "retract",
+      "case_id": "proposal:16"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1372,
+      "operation": "retract",
+      "case_id": "proposal:17"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1373,
+      "operation": "retract",
+      "case_id": "proposal:18"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1374,
+      "operation": "retract",
+      "case_id": "proposal:19"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1375,
+      "operation": "retract",
+      "case_id": "proposal:20"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1376,
+      "operation": "retract",
+      "case_id": "proposal:21"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1377,
+      "operation": "retract",
+      "case_id": "proposal:22"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1378,
+      "operation": "retract",
+      "case_id": "proposal:23"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1379,
+      "operation": "retract",
+      "case_id": "proposal:24"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1380,
+      "operation": "retract",
+      "case_id": "proposal:25"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1381,
+      "operation": "retract",
+      "case_id": "proposal:26"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1382,
+      "operation": "retract",
+      "case_id": "proposal:27"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1383,
+      "operation": "retract",
+      "case_id": "proposal:28"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1384,
+      "operation": "retract",
+      "case_id": "proposal:29"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1385,
+      "operation": "retract",
+      "case_id": "proposal:30"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1386,
+      "operation": "retract",
+      "case_id": "proposal:31"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1387,
+      "operation": "retract",
+      "case_id": "proposal:32"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1388,
+      "operation": "retract",
+      "case_id": "proposal:33"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1389,
+      "operation": "retract",
+      "case_id": "proposal:34"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1390,
+      "operation": "retract",
+      "case_id": "proposal:35"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1391,
+      "operation": "retract",
+      "case_id": "proposal:36"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1392,
+      "operation": "retract",
+      "case_id": "proposal:37"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1393,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1394,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1395,
+      "operation": "retract",
+      "case_id": "proposal:40"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1396,
+      "operation": "retract",
+      "case_id": "proposal:41"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1397,
+      "operation": "retract",
+      "case_id": "proposal:42"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1398,
+      "operation": "retract",
+      "case_id": "proposal:43"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1399,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1400,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1401,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1402,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1403,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1404,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1405,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1406,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1407,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1408,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1409,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1410,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1411,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1412,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1413,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1414,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1415,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1416,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1417,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1418,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1419,
+      "operation": "retract",
+      "case_id": "proposal:64"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1420,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1421,
+      "operation": "retract",
+      "case_id": "proposal:66"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1422,
+      "operation": "retract",
+      "case_id": "proposal:67"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1423,
+      "operation": "retract",
+      "case_id": "proposal:68"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1424,
+      "operation": "retract",
+      "case_id": "proposal:69"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1425,
+      "operation": "retract",
+      "case_id": "proposal:70"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1426,
+      "operation": "retract",
+      "case_id": "proposal:71"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1427,
+      "operation": "retract",
+      "case_id": "proposal:72"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1428,
+      "operation": "retract",
+      "case_id": "proposal:73"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1429,
+      "operation": "retract",
+      "case_id": "proposal:74"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1430,
+      "operation": "retract",
+      "case_id": "proposal:75"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1431,
+      "operation": "retract",
+      "case_id": "proposal:76"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1432,
+      "operation": "retract",
+      "case_id": "proposal:77"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1433,
+      "operation": "retract",
+      "case_id": "proposal:78"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1434,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1435,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1436,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1437,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1438,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1439,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1440,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1441,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1442,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1443,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1444,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1445,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1446,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1447,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1448,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1449,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1450,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1451,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1452,
+      "operation": "retract",
+      "case_id": "proposal:97"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1453,
+      "operation": "retract",
+      "case_id": "proposal:98"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1454,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1455,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1456,
+      "operation": "retract",
+      "case_id": "proposal:101"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1457,
+      "operation": "retract",
+      "case_id": "proposal:102"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1458,
+      "operation": "retract",
+      "case_id": "proposal:103"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1459,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1460,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1461,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1462,
+      "operation": "retract",
+      "case_id": "proposal:107"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1463,
+      "operation": "retract",
+      "case_id": "proposal:108"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1464,
+      "operation": "retract",
+      "case_id": "proposal:109"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1465,
+      "operation": "retract",
+      "case_id": "proposal:110"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1466,
+      "operation": "retract",
+      "case_id": "proposal:111"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1467,
+      "operation": "retract",
+      "case_id": "proposal:112"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1468,
+      "operation": "retract",
+      "case_id": "proposal:113"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1469,
+      "operation": "retract",
+      "case_id": "proposal:114"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1470,
+      "operation": "retract",
+      "case_id": "proposal:115"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1471,
+      "operation": "retract",
+      "case_id": "proposal:116"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1472,
+      "operation": "retract",
+      "case_id": "proposal:117"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1473,
+      "operation": "retract",
+      "case_id": "proposal:118"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1474,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1475,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1476,
+      "operation": "retract",
+      "case_id": "proposal:121"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1477,
+      "operation": "retract",
+      "case_id": "proposal:122"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1478,
+      "operation": "retract",
+      "case_id": "proposal:123"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1479,
+      "operation": "retract",
+      "case_id": "proposal:124"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1480,
+      "operation": "retract",
+      "case_id": "proposal:125"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1481,
+      "operation": "retract",
+      "case_id": "proposal:126"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1482,
+      "operation": "retract",
+      "case_id": "proposal:127"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1483,
+      "operation": "retract",
+      "case_id": "proposal:128"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1484,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1485,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1486,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1487,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1488,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1489,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1490,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1491,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1492,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1493,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1494,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1495,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1496,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1497,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1498,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1499,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1500,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1501,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1502,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1503,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1504,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1505,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1506,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1507,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1508,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1509,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1510,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1511,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1512,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1513,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1514,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1515,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1516,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1517,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1518,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1519,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1520,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1521,
+      "operation": "retract",
+      "case_id": "proposal:166"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1522,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1523,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1524,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1525,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1526,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1527,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1528,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1529,
+      "operation": "retract",
+      "case_id": "proposal:174"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1530,
+      "operation": "retract",
+      "case_id": "proposal:175"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1531,
+      "operation": "retract",
+      "case_id": "proposal:176"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1532,
+      "operation": "retract",
+      "case_id": "proposal:177"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1533,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1534,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1535,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1536,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1537,
+      "operation": "retract",
+      "case_id": "proposal:182"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1538,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1539,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1540,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1541,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1542,
+      "operation": "retract",
+      "case_id": "proposal:187"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1543,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1544,
+      "operation": "retract",
+      "case_id": "proposal:189"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1545,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1546,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1547,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1548,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1549,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1550,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1551,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1552,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1553,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1554,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1555,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1556,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1557,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1558,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1559,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1560,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1561,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1562,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1563,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1564,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1565,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1566,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1567,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1568,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1569,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1570,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1571,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1572,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1573,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1574,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1575,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1576,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1577,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1578,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1579,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1580,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1581,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1582,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1583,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1584,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1585,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1586,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1587,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1588,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1589,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1590,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1591,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1592,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1593,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1594,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1595,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1596,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1597,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1598,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1599,
+      "operation": "retract",
+      "case_id": "proposal:244"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1600,
+      "operation": "retract",
+      "case_id": "proposal:245"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1601,
+      "operation": "retract",
+      "case_id": "proposal:246"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1602,
+      "operation": "retract",
+      "case_id": "proposal:247"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1603,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1604,
+      "operation": "retract",
+      "case_id": "proposal:249"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1605,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1606,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1607,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1608,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1609,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1610,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1611,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1612,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1613,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1614,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1615,
+      "operation": "retract",
+      "case_id": "proposal:260"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1616,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1617,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1618,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1619,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1620,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1621,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1622,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1623,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1624,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1625,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1626,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1627,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1628,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1629,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-additions.json",
+      "evidence_id": 1630,
+      "operation": "record"
+    },
+    {
+      "layer": "few-students-evidence.json",
+      "evidence_id": 5398,
+      "operation": "record"
+    },
+    {
+      "layer": "few-students-evidence.json",
+      "evidence_id": 5399,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-handcheck.json",
+      "evidence_id": 5400,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-handcheck.json",
+      "evidence_id": 5401,
+      "operation": "record"
+    },
+    {
+      "layer": "labpage-acceptance.json",
+      "evidence_id": 1354,
+      "operation": "record"
+    }
+  ],
+  "exported_files": [
+    "few-students-evidence.json",
+    "labpage-acceptance.json",
+    "labpage-additions.json",
+    "labpage-handcheck.json"
+  ],
+  "backup_after": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/student-pool-store-backups/after/cmu-evidence.sqlite",
+    "sha256": "1cf082df9b3c069cf253a37be79371651d86f372eb912c90ab4008f9f53b69bf",
+    "bytes": 22646784
+  },
+  "counts": {
+    "before": 276,
+    "retained": 182,
+    "held": 94,
+    "native_overlap_proposals": 49,
+    "protected_papers": 213
+  },
+  "protected_prior_rounds": 8,
+  "preserved_rejected_round": 9,
+  "accepted_round": 10,
+  "native_written": false,
+  "native_rebuilds": 0,
+  "protected_papers_unchanged": true,
+  "unrelated_managed_layers_unchanged": true,
+  "additions_sha256": "c02a3f3ec7e3fef69e5957eb5afc5e08855211b7697be794bd795e775fa421fd"
+}

@@ -1,20 +1,26 @@
 {
  "school": "cmu",
- "decided_at": "2026-11-02",
+ "decided_at": "2026-12-20",
  "bar": "docs/LAB-PAGES.md, acceptance bar",
  "additions_file": "hierarchy/cmu/reviewed/labpage-additions.json",
  "additions_generated_at": "2026-11-02T17:29:15+00:00",
- "additions_sha256": "98716a87639f1d2b7515e28b69ff1fdde14efc9355dfa6b6730468b71f3bc059",
+ "additions_sha256": "c02a3f3ec7e3fef69e5957eb5afc5e08855211b7697be794bd795e775fa421fd",
  "students": {
-  "accepted": false,
-  "round": "wire-students-1115-bigr",
-  "round_limit_extended_by_owner": 10,
+  "accepted": true,
+  "round": 10,
   "sample_size": 30,
-  "reason": "owner ruled 2026-11-11: up to 10 rounds per school. Round 8 (seed 8052, membership 6 wrong + 1 doubtful = 6.5, role/year 3) also failed. Round 7 (seed 7041, 30 rows, fresh reviewer) failed: membership 1 wrong + 3 doubtful = 2.5 against 1.5; role/year errors 3 (bar 3). Patterns: a Toronto-era page (copyright footer names another university), students of other institutions, a name found only in a bio blurb. Earlier rounds: six failed (membership errors 11, 4, 3, 4.0, 2.5 and 8.0). Repairs are on the stage-6 tool branch; round 8 follows with a new seed.",
+  "sampled": 30,
+  "seed": 6823983797795068125,
+  "round_limit_extended_by_owner": 10,
+  "membership_errors": 0,
+  "doubtful_count": 0,
+  "role_or_year_errors": 0,
   "counts": {
-   "proposed": 276
+   "proposed": 182
   },
-  "note": " | wire-asia-1113 (2026-11-13): +2 rows of the legacy recall package (undated/current or stated-year members; fresh Sonnet reviewers review-mit-a1/review-b/review-other-a1: 0 membership errors on the checked rows; Borrelli 6 reviewed by a fresh reviewer on the live page), with their reviewed registrations. The sha bound here is the union file (263 rows). | wire-students-1115 (2026-11-13): +3 rows (legacy-memberlist-1113 and undated-current-1114 packages; fresh reviewers ac7160da/abda44e1; current-rank periods only where a reviewed statement exists). The sha bound here is the union file (266 rows). | wire-students-1115 (2026-11-13): +10 big-roster tool rows (James C. Hoe, Katherine A. Flanigan; fresh reviewer ok). The sha bound here is the union file (276 rows)."
+  "exact_approval_sha256": "7a8c358b66b06f84e0f43dd2e8a11a4607446171e922aaba8897060fd05526a8",
+  "independent_review_sha256": "3f7fe248c0a705358902b8800094a77119b63f5568802bea035ad07db112311c",
+  "reason": "Complete276 source-class repair; exact V2 approved and new independent round10 passes. All prior rounds and positive holds retained; no waiver."
  },
  "papers": {
   "accepted": true,
