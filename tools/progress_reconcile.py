@@ -245,6 +245,17 @@ def compatible(paper, inventory):
         not (paper.get("y") and inventory.get("year")) or str(paper["y"]) == str(inventory["year"]))
 
 
+def copy_compatible(paper, inventory):
+    """An exact-key, quality-confirmed copy can retain a different version year.
+
+    This applies only to collection copies, never paper attribution, appointment
+    dates or code-review fingerprints. Matching nonempty DOIs establish the
+    identity while both the accepted paper year and copy-version year are kept.
+    """
+    left, right = normalize_doi(paper.get("doi")), normalize_doi(inventory.get("doi"))
+    return left == right if left and right else compatible(paper, inventory)
+
+
 def identity_digest(value):
     return P.digest(json.dumps(value, sort_keys=True, ensure_ascii=False).encode())
 
@@ -327,13 +338,17 @@ def reconcile_copies(sid, papers, inventory):
             counts["unobserved"] += 1
             continue
         counts["matched"] += 1
-        if not compatible(paper, record):
+        if record.get("status") not in ("downloaded", "fulltext_xml"):
+            counts["notConfirmed"] += 1
+            continue
+        if not copy_compatible(paper, record):
             counts["identityConflicts"] += 1
             held.append({"paper": key, "reason": "doi_or_year_conflict", "inventoryStatus": record.get("status")})
             continue
         if record.get("status") in ("downloaded", "fulltext_xml"):
             positives[key] = {"format": "pdf" if record["status"] == "downloaded" else "xml",
-                              "countedAt": summary["counted_at"], "doi": normalize_doi(paper.get("doi")), "year": paper.get("y")}
+                              "countedAt": summary["counted_at"], "doi": normalize_doi(paper.get("doi")), "year": paper.get("y"),
+                              "copyVersionYear": record.get("year")}
         else:
             counts["notConfirmed"] += 1
     return {"inventory": "supplied", "countedAt": summary["counted_at"], "papers": len(papers),
@@ -348,7 +363,7 @@ def score(row, published, copy, cohort_differences):
     if cohort_differences:
         return {"value": None, "status": "withheld", "reasons": ["Research and published package hashes differ: " + ", ".join(cohort_differences)]}
     c = published["counts"]
-    if not c["labs"] or not c["papers"] or "confirmed" not in copy:
+    if not c["labs"] or "confirmed" not in copy:
         return {"value": None, "status": "withheld", "reasons": ["Missing score denominator or confirmed-copy observation"]}
     if copy["coverage"] != "complete" and not {"unobserved", "identityConflicts"}.issubset(copy):
         return {"value": None, "status": "withheld", "reasons": ["Missing copy uncertainty accounting"]}
@@ -359,19 +374,20 @@ def score(row, published, copy, cohort_differences):
     components = {"students": (c["labs"] - c["labsWithoutQualifyingStudents"]) / c["labs"],
                   "papers": c["labsWithPapers"] / c["labs"], "homes_websites": row["stage3_done"] / row["stage3_total"],
                   "gates": sum(g["gate"] in ("pass", "waived") for g in gates.values()) / 10,
-                  "copies": copy["confirmed"] / c["papers"]}
+                  "copies": copy["confirmed"] / c["papers"] if c["papers"] else 0}
     weights = {"students": 30, "papers": 20, "homes_websites": 20, "gates": 20, "copies": 10}
     if any(v < 0 or v > 1 for v in components.values()):
         raise ValueError("Invalid score component")
     lower = sum(weights[k] * v for k, v in components.items())
     uncertain = copy.get("unobserved", 0) + copy.get("identityConflicts", 0)
-    upper = min(100, lower + 10 * uncertain / c["papers"])
+    upper = min(100, lower + 10 * uncertain / c["papers"]) if c["papers"] else lower
     if f"{lower:.1f}" != f"{upper:.1f}":
         return {"value": None, "status": "withheld", "lowerBound": lower, "upperBound": upper,
                 "components": components, "reasons": ["Unresolved copy cases can change the displayed score"]}
     return {"value": lower, "lowerBound": lower, "upperBound": upper, "components": components,
-            "status": "bounded_rounded" if uncertain else "provisional" if row.get("score_provisional") else "dated_components",
-            "reasons": row.get("unmeasured_components", []) + ([f"{uncertain} copy cases remain held; all supported outcomes round to the same displayed score"] if uncertain else []),
+            "status": "bounded_rounded" if uncertain else "provisional" if row.get("score_provisional") or not c["papers"] else "dated_components",
+            "reasons": row.get("unmeasured_components", []) + ([f"{uncertain} copy cases remain held; all supported outcomes round to the same displayed score"] if uncertain else []) +
+                       (["No eligible papers in this package; copy component receives zero verified completion credit"] if not c["papers"] else []),
             "gateDates": {k: g.get("checked_at_utc") for k, g in gates.items()}}
 
 
@@ -397,16 +413,21 @@ def reconcile(baseline, source_dataset, inputs):
         raise ValueError("Reconciliation inputs belong to another baseline")
     if file_hash(baseline / "manifest.json") != dataset["baselineManifestSha256"]:
         raise ValueError("Source dataset belongs to another baseline")
-    dataset["snapshotId"] = "release-table-gap-20261220.2"
+    dataset["snapshotId"] = manifest.get("snapshotId", "release-table-gap-20261220.2")
+    dataset["publication"] = manifest.get("publication", dataset["publication"])
     dataset["context"]["baselineCapturedAt"] = dataset["capturedAt"]
     dataset["capturedAt"] = manifest["capturedAt"]
     dataset["context"]["reconciliationInputsSha256"] = file_hash(inputs / "manifest.json")
     rows = P.keyed(P.read_json(baseline / "table/snapshot-ranked.json")["rows"], "school")
-    published = P.keyed(P.read_json(baseline / "release/hierarchy-index.json")["schools"], "id")
+    updated_measurements = P.read_json(inputs / "measurements.json") if (inputs / "measurements.json").exists() else {}
+    for sid, measurement in updated_measurements.items():
+        rows[sid] = {**rows[sid], **measurement}
+    published = P.keyed(P.read_json(inputs / "hierarchy-index.json" if (inputs / "hierarchy-index.json").exists() else baseline / "release/hierarchy-index.json")["schools"], "id")
     publication_inputs = P.read_json(inputs / "publication-inputs.json")["files"]
     code = json.loads(gzip.decompress((baseline / "release/paper-code.json.gz").read_bytes()))
+    code['publication'] = dataset['publication']
     copy_projection = {"schema": 1, "publication": dataset["publication"], "inputManifestSha256": file_hash(inputs / "manifest.json"),
-                       "updatedAt": manifest["capturedAt"], "semantics": "Confirmed local copies matched to exact v87 papers; no reader admission. Missing/unconfirmed records remain unknown.",
+                       "updatedAt": manifest["capturedAt"], "semantics": "Confirmed local copies matched to exact candidate paper identities. Accepted publication dates and copy-version dates remain separate; no reader admission. Missing/unconfirmed records remain unknown.",
                        "schools": {}, "works": {}, "ambiguousKeys": 0}
     held_code_reviews = {}
     code_sources = P.read_json(inputs / "code-sources.json") if (inputs / "code-sources.json").exists() else {}
@@ -428,10 +449,15 @@ def reconcile(baseline, source_dataset, inputs):
         copy_results[sid] = result
         for key, positive in result["positiveRecords"].items():
             prior = all_positives.get(key)
-            if prior and not compatible({"doi": prior["doi"], "y": prior["year"]}, positive):
+            if prior and not copy_compatible({"doi": prior["doi"], "y": prior["year"]}, positive):
                 ambiguous.add(key)
+            years = sorted({v for v in ([prior.get("year"), positive.get("year"), prior.get("copyVersionYear"), positive.get("copyVersionYear")] + prior.get("observedVersionYears", [])) if v is not None}, key=str) if prior else []
             if not prior or newer(positive["countedAt"], prior["countedAt"]):
                 all_positives[key] = positive
+            if len(years) > 1 and prior and copy_compatible({"doi": prior["doi"], "y": prior["year"]}, positive):
+                all_positives[key] = {**all_positives[key], "year": None, "observedVersionYears": years}
+            if prior and not all_positives[key].get('doi'):
+                all_positives[key] = {**all_positives[key], 'doi': prior.get('doi') or positive.get('doi') or ''}
     for key in ambiguous:
         all_positives.pop(key, None)
     copy_projection["works"] = all_positives
@@ -453,7 +479,7 @@ def reconcile(baseline, source_dataset, inputs):
         copy = copy_results[sid]
         copy_projection["schools"][sid] = {k: v for k, v in copy.items() if k not in ("positiveRecords", "held")}
         qualifier = "" if copy["coverage"] == "complete" else " (partial inventory)"
-        display = f"{100 * copy['confirmed'] / len(papers):.0f}%{qualifier}" if papers and copy["matched"] else "— (no matching observations)"
+        display = f"{100 * copy['confirmed'] / len(papers):.0f}%{qualifier}" if papers and copy["matched"] else "— (no eligible papers)" if not papers else "— (no matching observations)"
         select(fields["Copies"], display, "paper-copies.json", {k: v for k, v in copy.items() if k != "positiveRecords"},
                "Latest frozen inventory projected onto exact published paper keys with DOI/year conflicts held. This is collection coverage, not website reader access.")
         differences = [f for f in ("pis.json", "students.json", "lab_papers.jsonl.gz")
@@ -470,8 +496,30 @@ def reconcile(baseline, source_dataset, inputs):
         if result["status"] == "withheld":
             fields["Score"]["status"] = "unresolved"
         for column in ("PIs", "PIs w/ students", "PIs w/ papers"):
-            select(fields[column], fields[column]["observations"][0]["value"], "baseline/release/hierarchy-index.json", counts,
-                   "The canonical website progress row describes the frozen published package; differing research-cohort observations remain in evidence.")
+            value = str(counts["labs"]) if column == "PIs" else f"{100 * (counts['labs'] - counts['labsWithoutQualifyingStudents']) / counts['labs']:.1f}%" if column == "PIs w/ students" and counts['labs'] else f"{100 * counts['labsWithPapers'] / counts['labs']:.1f}%" if counts['labs'] else "—"
+            select(fields[column], value, "hierarchy-index.json" if updated_measurements else "baseline/release/hierarchy-index.json", counts,
+                   "The progress row describes the exact candidate package; historical source-cohort observations remain in evidence.")
+        if sid in updated_measurements:
+            native = rows[sid]
+            total, done = native.get("stage3_total"), native.get("stage3_done")
+            home = f"{round(100 * done / total)}% ({done}/{total})" if total else "—"
+            select(fields["Lab homes & websites (PIs done)"], home, "measurements.json", {"measuredAt": native['measured_at_utc'], "numerator": done, "denominator": total}, "Fresh native process-inventory measurement; independent scientific acceptance remains separate.")
+            def ranges(numbers):
+                if not numbers:
+                    return '—'
+                parts, first, last = [], numbers[0], numbers[0]
+                for number in numbers[1:] + [None]:
+                    if number is not None and number == last + 1:
+                        last = number
+                        continue
+                    parts.append(str(first) if first == last else f'{first}–{last}')
+                    first = last = number
+                return ', '.join(parts)
+            gates = native['gates']
+            passed = ranges([int(k) for k, g in gates.items() if g['gate'] == 'pass'])
+            failing = ', '.join(f"{k} ({g.get('open',len(g.get('items',[])))})" for k,g in gates.items() if g['gate'] in ('fail','error')) or '—'
+            for column, value in [('Gates passed', passed), ('Gates failing (open items)', failing), ('Stage 0', gates['0']['gate']), ('Stage 1', gates['1']['gate'])]:
+                select(fields[column], value, 'measurements.json', {'checkedAt': native['measured_at_utc']}, 'Fresh read-only native gate evaluation, without completing or waiving open cases.')
         statuses = Counter()
         for paper in papers:
             entry = code["works"].get(paper.get("w") or paper.get("oa"))
@@ -515,10 +563,12 @@ def reconcile(baseline, source_dataset, inputs):
         if held:
             dataset["ledger"].append(P.issue(sid, "Code reviews", "code_review_evidence_held", [],
                                             f"Review {len(held)} held per-paper outcomes; details are in copy-reconciliation.json. No unsupported new code links were promoted."))
-    dataset["policy"] = "Reconciled local candidate for the exact v87 paper/PI/student packages. Discovery exports are separate unadmitted candidates. Copy counts use newer frozen inventories with exact identity checks; partial observations stay explicit. Scientific package hashes must agree before scores are recomputed. Gates, home reviews and per-paper code evidence retain their source dates. Unresolved cases do not earn completion credit."
+    dataset["policy"] = "Reconciled local candidate with exact, checksum-bound paper/PI/student packages. Discovery exports are separate unadmitted candidates. Copy counts use frozen inventories with exact identity checks and separate version dates; partial observations stay explicit. Scientific package hashes must agree before scores are recomputed. Empty eligible-paper sets earn zero copy credit. Gates, home reviews and per-paper code evidence retain their source dates. Unresolved cases do not earn completion credit."
     dataset["context"]["discoveryExports"] = manifest["discoverySchools"]
     dataset["context"]["scoreCalculations"] = calculations
     dataset["context"]["copyReconciliation"] = copy_report
+    dataset["context"]["refreshedNativeCohorts"] = manifest.get('refreshedSchools', [])
+    dataset["context"]["retainedSchoolShards"] = manifest.get('retainedSchoolShards', len(dataset['schools']))
     dataset["schools"].sort(key=lambda r: (calculations[r["school"]]["value"] is None,
                                            -round(calculations[r["school"]]["value"] or 0, 1), r["label"]))
     for rank, record in enumerate(dataset["schools"], 1):
@@ -533,7 +583,7 @@ def reconcile(baseline, source_dataset, inputs):
                           "scoresRecomputed": sum(r["value"] is not None for r in calculations.values()),
                           "scoresWithheld": sum(r["value"] is None for r in calculations.values())}
     code["reconciliationInputsSha256"] = file_hash(inputs / "manifest.json")
-    code["semantics"] += " Reconciled against exact v87 paper keys; validated newer reviews supplement retained evidence. Counts describe the same per-paper index used for links."
+    code["semantics"] += " Reconciled against exact candidate paper keys; validated newer reviews supplement retained evidence. Counts describe the same per-paper index used for links."
     return dataset, copy_projection, copy_report, calculations, code
 
 
