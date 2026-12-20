@@ -1,0 +1,598 @@
+{
+  "schema": "independent-r6-temporal-replacement-facts-v1",
+  "school": "epfl",
+  "reviewer": "codex-epfl-r6-failure-facts-20261220",
+  "reviewed_on": "2026-12-20",
+  "reviewed_at_utc": "2026-12-20T05:08:25.648976+00:00",
+  "task": "EPFL-S6-R6-FAILURE-FACTS-INDEPENDENT-1220",
+  "decision": "source_facts_only_seven_explicit_degree_points_one_event_scope_hold",
+  "signed_failed_audit_file": "independent-final-students50-r6.json",
+  "signed_failed_audit_sha256": "fb60544a0c270b7f6889bf442dbe4de6de6157db81d0c752311e2ac92abad4db",
+  "failed_sample_hash": "ecd93c46c7aef904",
+  "numbers": {
+    "failed_rows_preserved": 8,
+    "explicit_owned_completion_year_replacement_facts": 7,
+    "held_event_date_inference_cases": 1
+  },
+  "source_facts": [
+    {
+      "sample_index": 1,
+      "name": "Anastasia Ailamaki | Iraklis Psaroudakis",
+      "pi": "Anastasia Ailamaki",
+      "student": "epfl_person_d8b81c5e6bb35674b01e",
+      "native_emitted_member_sha256_reference_only": "e6ee0e8e1a52fade5851695c5a009d32ff02cbfb1acfd8878ad1e1c4d23d5af0",
+      "native_hash_is_not_a_pre_correction_guard": true,
+      "preserved_r6_failure_fingerprint": "ecd93c46c7aef904:52edbed676d80153",
+      "rejected_temporal_claims": {
+        "source_derived_membership_or_adviser_years": [
+          2020,
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "other_episode_policy": "Do not delete independently supported school/student/lab observations, doctoral-thesis adviser facts, or later staff/member episodes. No general exclusion after graduation is inferred. Exact retained native provenance may be observational rather than membership time; split semantics instead of converting every context into a membership interval.",
+      "source_safe_replacement_fact": {
+        "name": "Iraklis Psaroudakis",
+        "role": "phd_alumnus",
+        "years": [
+          2016
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "degree_completed_year": 2016,
+        "years_basis": "explicit_owned_past_phd_completion_year",
+        "url": "https://people.epfl.ch/anastasia.ailamaki?lang=en",
+        "sha256": "48e835cfcc406a920970a875144907581da5a1949cf0cd5f0d9bb621210e3caa",
+        "quote": "Iraklis Psaroudakis (2016)",
+        "host_quote": "Past EPFL PhD Students",
+        "original_anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-7222",
+        "interpretation": "Explicit completed EPFL doctoral membership point; no claim of programme start, full programme span, continuing enrolment, or personal-adviser relation beyond the dated degree context."
+      },
+      "relationship_date_status": "explicit_owned_completed_degree_year",
+      "original_scope_qualification": "FAIL: exact owned profile48e835 lists IraklisPsaroudakis as PastEPFLPhDStudent(2016), and own DIAS graduate roster1df755 states doctorate2016. Native academic_adviser2026 and archive-bibliography-derived2020 are capture/retrieval observations, not new advising/membership dates. Preserve actual historical membership; no later group observation is established by these alumni sources. Exact OAI7268 retrieved carrier lacks the claimed thesis record; a matching-person2017 book chapter is not proof of thesis advising2026."
+    },
+    {
+      "sample_index": 28,
+      "name": "Martin Vetterli | Golnooshsadat Elhami",
+      "pi": "Martin Vetterli",
+      "student": "epfl_person_8f6b7187c52d23a1306a",
+      "native_emitted_member_sha256_reference_only": "579f413e3007bdc1956bfbd847bb6519cf0facce8b492d77f0ff2f0309dffe97",
+      "native_hash_is_not_a_pre_correction_guard": true,
+      "preserved_r6_failure_fingerprint": "ecd93c46c7aef904:0fc3678b3c1bb147",
+      "rejected_temporal_claims": {
+        "source_derived_membership_or_adviser_years": [
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "other_episode_policy": "Do not delete independently supported school/student/lab observations, doctoral-thesis adviser facts, or later staff/member episodes. No general exclusion after graduation is inferred. Exact retained native provenance may be observational rather than membership time; split semantics instead of converting every context into a membership interval.",
+      "source_safe_replacement_fact": {
+        "name": "Golnooshsadat Elhami",
+        "role": "phd_alumnus",
+        "years": [
+          2021
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "degree_completed_year": 2021,
+        "years_basis": "explicit_owned_past_phd_completion_year",
+        "url": "https://people.epfl.ch/martin.vetterli",
+        "sha256": "c7cd27f5585a39297afbeb6685396ccc6f73ab6a3b90535756a26e0376ea2116",
+        "quote": "Golnooshsadat Elhami (2021)",
+        "host_quote": "Past EPFL PhD Students",
+        "original_anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-7209",
+        "interpretation": "Explicit completed EPFL doctoral membership point; no claim of programme start, full programme span, continuing enrolment, or personal-adviser relation beyond the dated degree context."
+      },
+      "relationship_date_status": "explicit_owned_completed_degree_year",
+      "original_scope_qualification": "FAIL: exact owned Vetterli profiles explicitly PastEPFLPhDStudent GolnooshsadatElhami(2021); exact local MARC thesis record also2021/directorMartinVetterli andAdamJamesScholefield. Native academic_adviser2026 uses alumni capture year. Preserve real2016–2021 source observations/doctoral2021, not invented current2026 advising."
+    },
+    {
+      "sample_index": 33,
+      "name": "Paolo Ienne | Grace Zgheib",
+      "pi": "Paolo Ienne",
+      "student": "epfl_person_f2eed538f6413ef04876",
+      "native_emitted_member_sha256_reference_only": "0b923473c844b0ec8dc6565e32c34c3e625ceb146c8712753b1212c1469e9796",
+      "native_hash_is_not_a_pre_correction_guard": true,
+      "preserved_r6_failure_fingerprint": "ecd93c46c7aef904:69b4a377d0c277f4",
+      "rejected_temporal_claims": {
+        "source_derived_membership_or_adviser_years": [
+          2020,
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "other_episode_policy": "Do not delete independently supported school/student/lab observations, doctoral-thesis adviser facts, or later staff/member episodes. No general exclusion after graduation is inferred. Exact retained native provenance may be observational rather than membership time; split semantics instead of converting every context into a membership interval.",
+      "source_safe_replacement_fact": {
+        "name": "Grace Zgheib",
+        "role": "phd_alumnus",
+        "years": [
+          2017
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "degree_completed_year": 2017,
+        "years_basis": "explicit_owned_past_phd_completion_year",
+        "url": "https://people.epfl.ch/paolo.ienne",
+        "sha256": "48e404117e472df08b60aa363f8731ca1042b57571d4534b95bbf9b14d9a7ac5",
+        "quote": "Grace Zgheib (2017)",
+        "host_quote": "Past EPFL PhD Students",
+        "original_anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-7928",
+        "interpretation": "Explicit completed EPFL doctoral membership point; no claim of programme start, full programme span, continuing enrolment, or personal-adviser relation beyond the dated degree context."
+      },
+      "relationship_date_status": "explicit_owned_completed_degree_year",
+      "original_scope_qualification": "FAIL: exact owned Ienne profiles list PastEPFLPhDStudent GraceZgheib(2017); exact local MARC record LeadingtheBlind2017 namesIenne as directeurdethèse. Native academic_adviser2026 and bibliography-capture2020 are not membership/advising dates. Preserve actual historical/student2016 and doctoral2017 observations."
+    },
+    {
+      "sample_index": 35,
+      "name": "Pascal Frossard | Guillermo Ortiz Jimenez",
+      "pi": "Pascal Frossard",
+      "student": "epfl_person_14c9c88c943b64f7df61",
+      "native_emitted_member_sha256_reference_only": "63758c9ea22c72afe5d6c5793e0cd4442835cc8d6ab9b2e48b10128f8f575e5e",
+      "native_hash_is_not_a_pre_correction_guard": true,
+      "preserved_r6_failure_fingerprint": "ecd93c46c7aef904:79258a713d065c38",
+      "rejected_temporal_claims": {
+        "source_derived_membership_or_adviser_years": [
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "other_episode_policy": "Do not delete independently supported school/student/lab observations, doctoral-thesis adviser facts, or later staff/member episodes. No general exclusion after graduation is inferred. Exact retained native provenance may be observational rather than membership time; split semantics instead of converting every context into a membership interval.",
+      "source_safe_replacement_fact": {
+        "name": "Guillermo Ortiz Jimenez",
+        "role": "phd_alumnus",
+        "years": [
+          2023
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "degree_completed_year": 2023,
+        "years_basis": "explicit_owned_past_phd_completion_year",
+        "url": "https://people.epfl.ch/pascal.frossard",
+        "sha256": "77f980a48bd8e8c0065522941a18bb607e5793e484bc31ce854aa373345a20db",
+        "quote": "Guillermo Ortiz Jimenez (2023)",
+        "host_quote": "Past EPFL PhD Students",
+        "original_anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-9898",
+        "interpretation": "Explicit completed EPFL doctoral membership point; no claim of programme start, full programme span, continuing enrolment, or personal-adviser relation beyond the dated degree context."
+      },
+      "relationship_date_status": "explicit_owned_completed_degree_year",
+      "original_scope_qualification": "FAIL: exact owned Frossard profiles list PastEPFLPhDStudent GuillermoOrtizJimenez(2023); exact local MARC thesis record2023 namesFrossard as directeurdethèse. Native academic_adviser2026 uses retrieval/capture year. Preserve completed doctorate/membership2023. Missing secondary867519 is disclosed, not treated as positive proof."
+    },
+    {
+      "sample_index": 36,
+      "name": "Pascal Frossard | Seyed Mohsen Moosavi Dezfooli",
+      "pi": "Pascal Frossard",
+      "student": "epfl_person_5cbf85fed890d3c217fd",
+      "native_emitted_member_sha256_reference_only": "225c4979be5d482096f11bd85253c3e11dd48a396895c77581f26d0162181e2b",
+      "native_hash_is_not_a_pre_correction_guard": true,
+      "preserved_r6_failure_fingerprint": "ecd93c46c7aef904:f588af83900fc108",
+      "rejected_temporal_claims": {
+        "source_derived_membership_or_adviser_years": [
+          2020,
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "other_episode_policy": "Do not delete independently supported school/student/lab observations, doctoral-thesis adviser facts, or later staff/member episodes. No general exclusion after graduation is inferred. Exact retained native provenance may be observational rather than membership time; split semantics instead of converting every context into a membership interval.",
+      "source_safe_replacement_fact": {
+        "name": "Seyed Mohsen Moosavi Dezfooli",
+        "role": "phd_alumnus",
+        "years": [
+          2019
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "degree_completed_year": 2019,
+        "years_basis": "explicit_owned_past_phd_completion_year",
+        "url": "https://people.epfl.ch/pascal.frossard",
+        "sha256": "77f980a48bd8e8c0065522941a18bb607e5793e484bc31ce854aa373345a20db",
+        "quote": "Seyed Mohsen Moosavi Dezfooli (2019)",
+        "host_quote": "Past EPFL PhD Students",
+        "original_anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-9579",
+        "interpretation": "Explicit completed EPFL doctoral membership point; no claim of programme start, full programme span, continuing enrolment, or personal-adviser relation beyond the dated degree context."
+      },
+      "relationship_date_status": "explicit_owned_completed_degree_year",
+      "original_scope_qualification": "FAIL: exact owned Frossard profiles list PastEPFLPhDStudent SeyedMohsenMoosaviDezfooli(2019). Native academic_adviser2020/2026 reflects later bibliography/capture observations, not explicit new advising dates. Preserve supported2016 roster/2019degree context. Retrieved exact96c9 MARC page does not contain a matched target thesis/person record; do not pretend it verifies thesis year or advising."
+    },
+    {
+      "sample_index": 42,
+      "name": "Rachid Guerraoui | Matteo Monti",
+      "pi": "Rachid Guerraoui",
+      "student": "epfl_person_f1271fb6253d443b16fc",
+      "native_emitted_member_sha256_reference_only": "3d15aff9306f3cd843296603fc75eca33725051d251d871271678e08bc4fac48",
+      "native_hash_is_not_a_pre_correction_guard": true,
+      "preserved_r6_failure_fingerprint": "ecd93c46c7aef904:15c97fad7e1b5b99",
+      "rejected_temporal_claims": {
+        "source_derived_membership_or_adviser_years": [
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "other_episode_policy": "Do not delete independently supported school/student/lab observations, doctoral-thesis adviser facts, or later staff/member episodes. No general exclusion after graduation is inferred. Exact retained native provenance may be observational rather than membership time; split semantics instead of converting every context into a membership interval.",
+      "source_safe_replacement_fact": {
+        "name": "Matteo Monti",
+        "role": "phd_alumnus",
+        "years": [
+          2024
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "degree_completed_year": 2024,
+        "years_basis": "explicit_owned_past_phd_completion_year",
+        "url": "https://people.epfl.ch/rachid.guerraoui?lang=en",
+        "sha256": "dc020f047ce6128e21dfe13f2ed3aecee0ae4d848ec889742e72712e18beb5f3",
+        "quote": "Matteo Monti (2024)",
+        "host_quote": "Past EPFL PhD Students",
+        "original_anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-9000",
+        "interpretation": "Explicit completed EPFL doctoral membership point; no claim of programme start, full programme span, continuing enrolment, or personal-adviser relation beyond the dated degree context."
+      },
+      "relationship_date_status": "explicit_owned_completed_degree_year",
+      "separately_recovered_group_observations_to_preserve": [
+        {
+          "years": [
+            2020
+          ],
+          "source_hash": "67a334501a6e21b6f4b2e26f9a9b6393c35c2d3bc91127d64cb95a534d74b73a",
+          "role_text": "Doctoral Assistant, Student"
+        },
+        {
+          "years": [
+            2021
+          ],
+          "source_hash": "6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40",
+          "role_text": "Doctoral Assistant, Student"
+        },
+        {
+          "years": [
+            2022
+          ],
+          "source_hash": "df4a18375d36284fc6f99d40d04d434646769652fd7da619f11aa7f470a523be",
+          "role_text": "Doctoral Assistant, Student"
+        },
+        {
+          "years": [
+            2023
+          ],
+          "source_hash": "e65a62a6166674829b14a72b60a7fc3a0e1803ee56e87168118271d20f45fc1e",
+          "role_text": "Doctoral Assistant, Student"
+        }
+      ],
+      "original_scope_qualification": "FAIL: owned Guerraoui profile explicitly PastEPFLPhDStudent MatteoMonti(2024), exact local MARC thesis record2024 namesGuerraoui directeurdethèse. Native academic_adviser2026 uses alumni capture year. Preserve independently read2017/2018 EDIC and2020/2021/2022/2023 DCL DoctoralAssistant observations plus completed2024 point; current source marks former member atHESValais, not fresh2026 student."
+    },
+    {
+      "sample_index": 43,
+      "name": "Ronan Boulic | Eray Molla",
+      "pi": "Ronan Boulic",
+      "student": "epfl_person_981c375352054b5c9362",
+      "native_emitted_member_sha256_reference_only": "893bf7edbee0e128f18c7048840f7c978880370645f5eccb133996ed88142216",
+      "native_hash_is_not_a_pre_correction_guard": true,
+      "preserved_r6_failure_fingerprint": "ecd93c46c7aef904:6e10a6ed1bce98b9",
+      "rejected_temporal_claims": {
+        "source_derived_membership_or_adviser_years": [
+          2020,
+          2021,
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "other_episode_policy": "Do not delete independently supported school/student/lab observations, doctoral-thesis adviser facts, or later staff/member episodes. No general exclusion after graduation is inferred. Exact retained native provenance may be observational rather than membership time; split semantics instead of converting every context into a membership interval.",
+      "source_safe_replacement_fact": null,
+      "relationship_date_status": "presentation_year_and_thesis_publication_year_are_distinct_not_resolved_as_same_membership_event",
+      "positive_source_facts_to_preserve": [
+        {
+          "event_kind": "presented_phd_thesis",
+          "stated_year": 2015,
+          "url": "https://web.archive.org/web/20211203014448id_/https://people.epfl.ch/ronan.boulic",
+          "sha256": "a1296e8e3322d1dc052cfa84f4386c04a838312ffee10d942ac9b7c164e75f58",
+          "exact_source_fragments": [
+            "Advisor",
+            "Presented PhD thesis:",
+            "Eray Molla (2015)"
+          ],
+          "interpretation": "Owned advisor profile explicitly dates presentation2015. Preserve as that event, outside target2016–2026 window. Do not silently relabel as formal degree conferral."
+        },
+        {
+          "event_kind": "doctoral_thesis_bibliographic_issue_and_named_director",
+          "stated_issue_year": 2016,
+          "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/128100",
+          "sha256": "d5eb0746b444613e95f56a9ce01b013f0e93a12d93fe63774a17a218a9e736ac",
+          "same_record_fields": {
+            "024": [
+              {
+                "code": "2",
+                "value": "doi"
+              },
+              {
+                "code": "a",
+                "value": "10.5075/epfl-thesis-6789"
+              }
+            ],
+            "245": [
+              {
+                "code": "a",
+                "value": "Precise and Responsive Performance Animation for Embodied Immersive Interactions"
+              }
+            ],
+            "260": [
+              {
+                "code": "a",
+                "value": "Lausanne"
+              },
+              {
+                "code": "b",
+                "value": "EPFL"
+              },
+              {
+                "code": "c",
+                "value": "2016"
+              }
+            ],
+            "269": [
+              {
+                "code": "a",
+                "value": "2016"
+              }
+            ],
+            "502": [
+              {
+                "code": "a",
+                "value": "Prof. Roger Hersch (président) ; Dr Ronan Boulic (directeur de thèse) ; Prof. Mark Pauly, Prof. Taku Komura, Dr Richard Kulpa (rapporteurs)"
+              }
+            ],
+            "700": [
+              {
+                "code": "a",
+                "value": "Molla, Eray"
+              },
+              {
+                "code": "g",
+                "value": "191351"
+              }
+            ]
+          },
+          "interpretation": "Exact MARC260/269 gives bibliographic issue/publication2016 and502 names DrRonanBoulic directeurdethèse. This verifies thesis identity and directorship; source lacks an independently explicit enrolment/active lab membership or formal degree conferral date. Do not convert bibliography year alone into physical lab presence or ongoing enrolment."
+        }
+      ],
+      "held_relationship_years": [
+        2016
+      ],
+      "needed_to_resolve": "An original person-local doctoral enrolment, dated lab/student roster, formal defence/conferral record, or independently sourced degree-event date. MissingJan2016EDIC original d573 is not positive evidence. RecoveredDec2016EDIC e403 does not list Eray, which by itself is not proof of nonmembership earlier2016.",
+      "school_window_qualification": "Do not backfill2016 membership from a2015 presentation or a2016 publication date. If retaining a thesis-director bibliographic event, type it as that provenance; do not silently use it as new programme membership. No new date-sensitive admission approved for this unresolved event in this source-facts artifact."
+    },
+    {
+      "sample_index": 45,
+      "name": "Sabine Süsstrunk | Marjan Shahpaski",
+      "pi": "Sabine Süsstrunk",
+      "student": "epfl_person_e8c6f7aca7062b5803f5",
+      "native_emitted_member_sha256_reference_only": "68c582446b1dab00ce0a21fd4a906a9f7e35185abe2cd9caeaad62d5dc3a4c14",
+      "native_hash_is_not_a_pre_correction_guard": true,
+      "preserved_r6_failure_fingerprint": "ecd93c46c7aef904:9256a80490f8ef5e",
+      "rejected_temporal_claims": {
+        "source_derived_membership_or_adviser_years": [
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "other_episode_policy": "Do not delete independently supported school/student/lab observations, doctoral-thesis adviser facts, or later staff/member episodes. No general exclusion after graduation is inferred. Exact retained native provenance may be observational rather than membership time; split semantics instead of converting every context into a membership interval.",
+      "source_safe_replacement_fact": {
+        "name": "Marjan Shahpaski",
+        "role": "phd_alumnus",
+        "years": [
+          2020
+        ],
+        "relationship": "membership",
+        "alumni": true,
+        "degree_completed_year": 2020,
+        "years_basis": "explicit_owned_past_phd_completion_year",
+        "url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+        "sha256": "2aa8f893a5123765ef5877148f2395d7d0bbc3b02ef7fdb3cf251a2d20ceaff3",
+        "quote": "Marjan Shahpaski (2020)",
+        "host_quote": "Past EPFL PhD Students",
+        "original_anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-10361",
+        "interpretation": "Explicit completed EPFL doctoral membership point; no claim of programme start, full programme span, continuing enrolment, or personal-adviser relation beyond the dated degree context."
+      },
+      "relationship_date_status": "explicit_owned_completed_degree_year",
+      "original_scope_qualification": "FAIL: exact owned Süsstrunk profile explicitly PastEPFLPhDStudent MarjanShahpaski(2020); native academic_adviser2026 is later capture year, not new student/advising date. Original2016/2017 roster/group evidence and actual2020historical degree context remain supported. OAIbab9 exact bytes unavailable; independent proof comes from owned profile, not that unavailable carrier."
+    }
+  ],
+  "original_source_receipts": {
+    "48e835cfcc406a920970a875144907581da5a1949cf0cd5f0d9bb621210e3caa": {
+      "sha256": "48e835cfcc406a920970a875144907581da5a1949cf0cd5f0d9bb621210e3caa",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_url": "https://people.epfl.ch/anastasia.ailamaki?lang=en",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://people.epfl.ch/anastasia.ailamaki?lang=en",
+          "capture_url": "https://people.epfl.ch/anastasia.ailamaki?lang=en",
+          "fetched_at": "2026-10-29T21:57:47Z",
+          "status": 200
+        }
+      ]
+    },
+    "c7cd27f5585a39297afbeb6685396ccc6f73ab6a3b90535756a26e0376ea2116": {
+      "sha256": "c7cd27f5585a39297afbeb6685396ccc6f73ab6a3b90535756a26e0376ea2116",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+      "original_url": "https://people.epfl.ch/martin.vetterli",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://people.epfl.ch/martin.vetterli",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T19:07:58+00:00",
+          "status": 200
+        }
+      ]
+    },
+    "48e404117e472df08b60aa363f8731ca1042b57571d4534b95bbf9b14d9a7ac5": {
+      "sha256": "48e404117e472df08b60aa363f8731ca1042b57571d4534b95bbf9b14d9a7ac5",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+      "original_url": "https://people.epfl.ch/paolo.ienne",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://people.epfl.ch/paolo.ienne",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T19:13:23+00:00",
+          "status": 200
+        }
+      ]
+    },
+    "77f980a48bd8e8c0065522941a18bb607e5793e484bc31ce854aa373345a20db": {
+      "sha256": "77f980a48bd8e8c0065522941a18bb607e5793e484bc31ce854aa373345a20db",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+      "original_url": "https://people.epfl.ch/pascal.frossard",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://people.epfl.ch/pascal.frossard",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T19:08:34+00:00",
+          "status": 200
+        }
+      ]
+    },
+    "dc020f047ce6128e21dfe13f2ed3aecee0ae4d848ec889742e72712e18beb5f3": {
+      "sha256": "dc020f047ce6128e21dfe13f2ed3aecee0ae4d848ec889742e72712e18beb5f3",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_url": "https://people.epfl.ch/rachid.guerraoui?lang=en",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://people.epfl.ch/rachid.guerraoui?lang=en",
+          "capture_url": "https://people.epfl.ch/rachid.guerraoui?lang=en",
+          "fetched_at": "2026-10-29T21:57:20Z",
+          "status": 200
+        }
+      ]
+    },
+    "a1296e8e3322d1dc052cfa84f4386c04a838312ffee10d942ac9b7c164e75f58": {
+      "sha256": "a1296e8e3322d1dc052cfa84f4386c04a838312ffee10d942ac9b7c164e75f58",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/work/student-recall-captures.sqlite",
+      "original_url": "https://web.archive.org/web/20211203014448id_/https://people.epfl.ch/ronan.boulic",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "live",
+          "url": "https://web.archive.org/web/20211203014448id_/https://people.epfl.ch/ronan.boulic",
+          "fetched_at": "2026-11-29T11:41:36",
+          "status": 200
+        }
+      ]
+    },
+    "d5eb0746b444613e95f56a9ce01b013f0e93a12d93fe63774a17a218a9e736ac": {
+      "sha256": "d5eb0746b444613e95f56a9ce01b013f0e93a12d93fe63774a17a218a9e736ac",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/128100",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/128100",
+          "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/128100",
+          "fetched_at": "2026-10-29T22:21:33Z",
+          "status": 200
+        }
+      ]
+    },
+    "2aa8f893a5123765ef5877148f2395d7d0bbc3b02ef7fdb3cf251a2d20ceaff3": {
+      "sha256": "2aa8f893a5123765ef5877148f2395d7d0bbc3b02ef7fdb3cf251a2d20ceaff3",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+          "capture_url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+          "fetched_at": "2026-10-29T21:57:36Z",
+          "status": 200
+        }
+      ]
+    },
+    "67a334501a6e21b6f4b2e26f9a9b6393c35c2d3bc91127d64cb95a534d74b73a": {
+      "sha256": "67a334501a6e21b6f4b2e26f9a9b6393c35c2d3bc91127d64cb95a534d74b73a",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_url": "https://web.archive.org/web/20200922023536id_/https://dcl.epfl.ch/site/people",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://web.archive.org/web/20200922023536id_/https://dcl.epfl.ch/site/people",
+          "capture_url": "https://web.archive.org/web/20200922023536id_/https://dcl.epfl.ch/site/people",
+          "fetched_at": "2026-10-29T21:38:14Z",
+          "status": 200
+        }
+      ]
+    },
+    "6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40": {
+      "sha256": "6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_url": "https://web.archive.org/web/20210120042756id_/https://dcl.epfl.ch/site/people",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://web.archive.org/web/20210120042756id_/https://dcl.epfl.ch/site/people",
+          "capture_url": "https://web.archive.org/web/20210120042756id_/https://dcl.epfl.ch/site/people",
+          "fetched_at": "2026-10-29T21:38:25Z",
+          "status": 200
+        }
+      ]
+    },
+    "df4a18375d36284fc6f99d40d04d434646769652fd7da619f11aa7f470a523be": {
+      "sha256": "df4a18375d36284fc6f99d40d04d434646769652fd7da619f11aa7f470a523be",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+      "original_url": "https://dcl.epfl.ch/site/people",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://dcl.epfl.ch/site/people",
+          "capture_url": "https://web.archive.org/web/20220125144056id_/https://dcl.epfl.ch/site/people",
+          "fetched_at": "2026-10-22T22:24:06+00:00",
+          "status": 200
+        }
+      ]
+    },
+    "e65a62a6166674829b14a72b60a7fc3a0e1803ee56e87168118271d20f45fc1e": {
+      "sha256": "e65a62a6166674829b14a72b60a7fc3a0e1803ee56e87168118271d20f45fc1e",
+      "original_bytes_hash_verified": true,
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_url": "https://web.archive.org/web/20230205114746id_/https://dcl.epfl.ch/site/people",
+      "available": true,
+      "original_capture_receipts": [
+        {
+          "table": "captures",
+          "url": "https://web.archive.org/web/20230205114746id_/https://dcl.epfl.ch/site/people",
+          "capture_url": "https://web.archive.org/web/20230205114746id_/https://dcl.epfl.ch/site/people",
+          "fetched_at": "2026-10-29T21:38:12Z",
+          "status": 200
+        }
+      ]
+    }
+  },
+  "scope": [
+    "This is a finite independent source-facts packet, not approval of an author patch, collector-wide semantic rewrite, pre-correction guard, new admissions, or finalStage6 signoff. Root must freeze exact proposed before/after changes for independent review.",
+    "All eight R6 failures remain failed and unfixed in the signed/private audit until actual repairs. No thresholds, samples, native inputs, canonical stores or prior signed reports changed here.",
+    "Source retrieval/capture dates and bibliographic observations remain provenance. They cannot assert new student/adviser years without a person-local qualifying relationship date.",
+    "Keep each independently qualified PI/student pair and explicit later group/staff observation; completing a degree does not prove all later nonmembership. No cross-lab merge is authorized.",
+    "The7 completed-year facts are directly printed under each owned PI PastEPFLPhDStudents heading, with each name/year in its own captured thesis DOI anchor. These are degree points only, not programme spans or programme starts.",
+    "Legacy missing hashes and unmatched target carriers remain disclosed in signedR6 audit; no new inference relies on them. Eray presentation2015 and thesis bibliographic issue2016 remain separate event facts pending relationship-date resolution."
+  ]
+}
