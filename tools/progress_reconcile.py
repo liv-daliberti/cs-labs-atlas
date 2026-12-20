@@ -205,20 +205,18 @@ def capture(baseline, dataset_path, site, output):
             continue
         before = (source.stat().st_mtime_ns, source.stat().st_size)
         raw = source.read_bytes()
-        report = json.loads(raw)
+        try:
+            report = json.loads(raw)
+        except json.JSONDecodeError:
+            code_sources[sid] = {"status": "invalid_report", "sourceSha256": P.digest(raw), "sourcePath": str(source)}
+            continue
         if report.get("school") != sid:
             raise ValueError("Code report school mismatch")
         native_path = inputs / "hierarchy" / sid / "lab_papers.jsonl.gz"  # route-ok: immutable publication-manifest layout, never canonical data
         native = native_path.read_bytes()
         if P.digest(native) != json.loads((output / "publication-inputs.json").read_bytes())["files"]["hierarchy/" + sid + "/lab_papers.jsonl.gz"]["sha256"]:
             raise ValueError("Native publication paper inventory changed")
-        identities = defaultdict(set)
-        for line in gzip.decompress(native).decode().splitlines():
-            if line:
-                row = json.loads(line)
-                key = row.get("work") or row.get("oa")
-                identities[key].add(identity_digest({k: row.get(k) for k in ("work", "oa", "doi", "title", "year")}))
-        fingerprints = {key: identity_digest(sorted(values)) for key, values in identities.items()}
+        fingerprints = native_fingerprints(native)
         papers = json.loads(gzip.decompress((output / "hierarchy" / (sid + ".json.gz")).read_bytes()))["papers"]
         projected = project_code_report(papers, report, fingerprints)
         projected["sourceSha256"] = P.digest(raw)
@@ -230,7 +228,7 @@ def capture(baseline, dataset_path, site, output):
     write_json(output / "code-sources.json", code_sources)
     files = [{"path": str(p.relative_to(output)), "bytes": p.stat().st_size, "sha256": file_hash(p)}
              for p in sorted(output.rglob("*")) if p.is_file() and p.name not in ("manifest.json", "manifest.sha256")]
-    value = {"schema": "progress-reconciliation-inputs/1", "capturedAt": checkpoint["capturedAt"],
+    value = {"schema": "progress-reconciliation-inputs/1", "capturedAt": checkpoint["capturedAt"], "completedAt": now(),
              "baselineManifestSha256": dataset["baselineManifestSha256"], "files": files,
              "discoverySchools": {sid: info for batch in checkpoint["groups"].values() for sid, info in batch["schools"].items()}}
     write_json(output / "manifest.json", value)
@@ -249,6 +247,20 @@ def compatible(paper, inventory):
 
 def identity_digest(value):
     return P.digest(json.dumps(value, sort_keys=True, ensure_ascii=False).encode())
+
+
+def native_fingerprints(raw):
+    identities = defaultdict(set)
+    # JSONL separators are physical newlines, not Unicode line-separator
+    # characters that can legitimately appear inside a JSON string.
+    with gzip.GzipFile(fileobj=io.BytesIO(raw)) as compressed:
+        with io.TextIOWrapper(compressed, encoding="utf-8") as stream:
+            for line in stream:
+                if line.strip():
+                    row = json.loads(line)
+                    key = row.get("work") or row.get("oa")
+                    identities[key].add(identity_digest({k: row.get(k) for k in ("work", "oa", "doi", "title", "year")}))
+    return {key: identity_digest(sorted(values)) for key, values in identities.items()}
 
 
 def project_code_report(papers, report, fingerprints):
@@ -370,10 +382,13 @@ def newer(left, right):
 
 
 def reconcile(baseline, source_dataset, inputs):
+    P.verify(baseline)
     manifest = P.verify(inputs)
     dataset = json.loads(json.dumps(P.read_json(source_dataset)))
     if manifest["baselineManifestSha256"] != dataset["baselineManifestSha256"]:
         raise ValueError("Reconciliation inputs belong to another baseline")
+    if file_hash(baseline / "manifest.json") != dataset["baselineManifestSha256"]:
+        raise ValueError("Source dataset belongs to another baseline")
     dataset["snapshotId"] = "release-table-gap-20261220.2"
     dataset["context"]["baselineCapturedAt"] = dataset["capturedAt"]
     dataset["capturedAt"] = manifest["capturedAt"]
@@ -406,7 +421,7 @@ def reconcile(baseline, source_dataset, inputs):
             prior = all_positives.get(key)
             if prior and not compatible({"doi": prior["doi"], "y": prior["year"]}, positive):
                 ambiguous.add(key)
-            if not prior or prior["countedAt"] < positive["countedAt"]:
+            if not prior or newer(positive["countedAt"], prior["countedAt"]):
                 all_positives[key] = positive
     for key in ambiguous:
         all_positives.pop(key, None)
@@ -434,6 +449,9 @@ def reconcile(baseline, source_dataset, inputs):
                "Latest frozen inventory projected onto exact published paper keys with DOI/year conflicts held. This is collection coverage, not website reader access.")
         differences = [f for f in ("pis.json", "students.json", "lab_papers.jsonl.gz")
                        if rows[sid].get("source_sha256", {}).get(f) != publication_inputs["hierarchy/" + sid + "/" + f]["sha256"]]
+        if (rows[sid].get("pis"), rows[sid].get("pis_with_papers"), rows[sid].get("pis_with_students"), rows[sid].get("unique_papers")) != (
+                counts["labs"], counts["labsWithPapers"], counts["labs"] - counts["labsWithoutQualifyingStudents"], counts["papers"]):
+            differences.append("scientific_count_mismatch")
         cohorts[sid] = differences
         calculations[sid] = score(rows[sid], published[sid], copy, differences)
         result = calculations[sid]

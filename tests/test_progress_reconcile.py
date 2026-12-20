@@ -4,6 +4,7 @@ import gzip
 import pytest
 
 import progress_reconcile as R
+from test_progress_snapshot import baseline  # noqa: F401 - shared frozen fixture
 
 
 def inventory(papers):
@@ -102,6 +103,16 @@ def test_code_projection_requires_native_identity_and_quoted_public_repository()
     assert not R.project_code_report([paper], report, {"paper1": "identity"})["entries"]
 
 
+def test_native_jsonl_allows_unicode_line_separator_inside_title():
+    record = {"work": "paper", "oa": None, "doi": None, "title": "Title\u2028continues", "year": 2020}
+    raw = gzip.compress(R.P.encoded(record))
+    # encoded() is pretty JSON, so construct the actual one-record JSONL bytes.
+    import json
+    raw = gzip.compress((json.dumps(record, ensure_ascii=False) + "\n").encode())
+    expected = R.identity_digest([R.identity_digest(record)])
+    assert R.native_fingerprints(raw) == {"paper": expected}
+
+
 def test_discovery_capture_preserves_empty_labs_and_checks_counts(tmp_path):
     parent = tmp_path / "original"
     parent.mkdir()
@@ -122,3 +133,54 @@ def test_discovery_capture_preserves_empty_labs_and_checks_counts(tmp_path):
     expected[0]["records"] = 2
     with pytest.raises(ValueError, match="counts differ"):
         R.capture_discovery_group(parent, expected, tmp_path / "invalid")
+
+
+def test_end_to_end_reconciliation_keeps_originals_and_shared_outputs(baseline, tmp_path):
+    source = R.P.build(baseline)
+    dataset_path = tmp_path / "source-dataset.json"
+    dataset_path.write_bytes(R.P.encoded(source))
+    code_path = baseline / "release/paper-code.json.gz"
+    code = {"schools": {}, "works": {}, "semantics": "Exact test review projection."}
+    code_path.write_bytes(gzip.compress(R.P.encoded(code)))
+    for sid in ["mit", "other"]:
+        inv = {"summary": {"school": sid, "counted_at": "2026-12-19T00:00:00Z"},
+               "papers": {sid + "-a": {"status": "downloaded"}, sid + "-b": {"status": "queued"}}}
+        path = baseline / "inventories/copies" / (sid + ".json")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(R.P.encoded(inv))
+    baseline_manifest = R.P.read_json(baseline / "manifest.json")
+    baseline_manifest["files"] = [{"path": str(p.relative_to(baseline)), "bytes": p.stat().st_size, "sha256": R.file_hash(p)}
+                                  for p in baseline.rglob("*") if p.is_file() and p.name not in ("manifest.json", "manifest.sha256", "source-dataset.json")]
+    (baseline / "manifest.json").write_bytes(R.P.encoded(baseline_manifest))
+    (baseline / "manifest.sha256").write_text(R.file_hash(baseline / "manifest.json"))
+    source = R.P.build(baseline)
+    dataset_path.write_bytes(R.P.encoded(source))
+    inputs = tmp_path / "inputs"
+    inputs.mkdir()
+    publication_files = {}
+    for sid in ["mit", "other"]:
+        for name in ["pis.json", "students.json", "lab_papers.jsonl.gz"]:
+            publication_files["hierarchy/" + sid + "/" + name] = {"sha256": "a" * 64}
+        shard = {"labs": [{}, {}], "papers": [{"w": sid + "-a"}, {"w": sid + "-b"}]}
+        path = inputs / "hierarchy" / (sid + ".json.gz")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(gzip.compress(R.P.encoded(shard)))
+    (inputs / "publication-inputs.json").write_bytes(R.P.encoded({"files": publication_files}))
+    manifest = {"baselineManifestSha256": source["baselineManifestSha256"], "capturedAt": "2026-12-20T05:00:00Z", "discoverySchools": {},
+                "files": [{"path": str(p.relative_to(inputs)), "bytes": p.stat().st_size, "sha256": R.file_hash(p)} for p in inputs.rglob("*") if p.is_file()]}
+    (inputs / "manifest.json").write_bytes(R.P.encoded(manifest))
+    (inputs / "manifest.sha256").write_text(R.file_hash(inputs / "manifest.json"))
+    before = dataset_path.read_bytes()
+    dataset, copies, report, scores, codes = R.reconcile(baseline, dataset_path, inputs)
+    assert dataset_path.read_bytes() == before
+    assert copies["schools"]["mit"]["confirmed"] == 1
+    assert dataset["summary"]["suppliedCopyInventories"] == 2
+    assert scores["mit"]["status"] == "withheld"
+    assert all(r["fields"]["Score"]["value"] == "—" for r in dataset["schools"])
+    assert any(i["status"] == "resolved" for i in dataset["ledger"])
+    assert dataset["context"]["releaseReview"]["reviewComplete"] is False
+    output = tmp_path / "views"
+    R.P.render(dataset, output)
+    web = R.P.read_json(output / "school-progress.json")
+    _, md = R.P.markdown_table((output / "school-progress.md").read_text())
+    assert web["rows"] == list(csv.DictReader((output / "school-progress.csv").open())) == md
