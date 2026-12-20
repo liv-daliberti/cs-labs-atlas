@@ -72,9 +72,9 @@ def saved_profiles():
                 facts = []
                 for h in dom.find_all(['h2', 'h3', 'h4']):
                     title = h.get_text(' ', strip=True)
-                    past = bool(re.fullmatch(r'Past EPFL PhD Students(?: \(as co.?director\))?', title, re.I)
+                    past = bool(re.fullmatch(r'Past EPFL PhD Students(?: \(?as co[ -]?director\)?)?', title, re.I)
                                 or (re.search(r'thèses EPFL', title, re.I) and re.search(r'dirig', title, re.I)))
-                    current = bool(re.fullmatch(r'(?:Current )?PhD Students|Doctorant[·.e]*s? actuel[·.le]*s?', title, re.I))
+                    current = bool(re.fullmatch(r'(?:Current )?PhD Students(?: \(?as co[ -]?director\)?)?|Doctorant[·.e]*s? actuel[·.le]*s?', title, re.I))
                     if not (past or current):
                         continue
                     sibling = h.find_next_sibling()
@@ -97,7 +97,7 @@ def saved_profiles():
                     if 'years' not in fact:
                         fact['years'] = [year] if year else []
                 found.setdefault(key, []).append(dict(url=url, capture_url=carrier, sha256=sha,
-                    fetched_at=stamp, capture_year=year, owner_headings=headings, facts=facts,
+                    fetched_at=stamp, capture_year=year, owner_headings=headings, doctoral_headings=[h.get_text(" ",strip=True) for h in dom.find_all(["h2","h3","h4"]) if re.search(r"phd|doctorant|thèses",h.get_text(" ",strip=True),re.I)], facts=facts,
                     original_store=str(path.resolve()), original_table=table))
         con.close()
     return found
