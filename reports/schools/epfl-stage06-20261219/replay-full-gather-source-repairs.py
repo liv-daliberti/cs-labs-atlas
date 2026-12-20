@@ -1,6 +1,5 @@
 """Read-only virtual-input replay through the real census and student gather."""
 import argparse
-import collections
 import copy
 import hashlib
 import json
@@ -132,15 +131,11 @@ def main():
             checks.append(dict(case_id=case['case_id'], person=row['person'], name=row['name'],
                                eligible_student=student_role_ok(row), exact_new_relations_verified=True,
                                source_observations=len(row['relations']), postimage_sha256=digest(row)))
-        probe = json.loads(Path(proposal['input_bindings']['preimage_probe']['path']).read_text())
-        baseline = collections.defaultdict(dict)
-        for r in probe['members']:
-            baseline[r['pi']][r['student']] = copy.deepcopy(r['pre_correction_member'])
-        S.read = lambda path: copy.deepcopy(old_corrections)
-        try:
-            original_corrections(context, baseline)
-        finally:
-            S.read = virtual_read
+        # Raw guard preimages may be reused for unchanged targets across rounds.
+        # Conservation must cover the complete bound current native, including
+        # every membership already admitted after the old preimage capture.
+        baseline_rows = json.loads(Path(proposal['input_bindings']['students']['path']).read_text())
+        baseline = {pi: {row['person']: row for row in records} for pi, records in baseline_rows.items()}
         affected = {(c['correction']['pi'], c['correction']['student']) for c in proposal['correction_cases']}
         for case in proposal['identity_cases']:
             d = case['identity_decision']
@@ -156,7 +151,7 @@ def main():
         drops = sum(c['correction']['action'] == 'drop' for c in proposal['correction_cases'])
         result.update(all_exact_postimages_verified=True, all_new_memberships_verified=len(checks) == len(proposal['new_membership_cases']),
                       new_membership_checks=checks,
-                      counts=dict(raw_preimages=len(probe['members']), baseline_members=sum(map(len, baseline.values())),
+                      counts=dict(raw_preimages=result['actual_pre_correction_member_count'], baseline_members=sum(map(len, baseline.values())),
                                   guarded_corrections=len(proposal['correction_cases']), within_lab_merges=len(identities),
                                   scope_drops=drops, new_people=len(checks), eligible_new_students=sum(c['eligible_student'] for c in checks),
                                   post_correction_members=sum(map(len, groups.values())), unaffected_members_verified_byte_equivalent=unchanged))

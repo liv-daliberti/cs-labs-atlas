@@ -1,0 +1,403 @@
+{
+  "school": "epfl",
+  "scientific_inputs_changed": false,
+  "native_changed": false,
+  "native_round": "R10",
+  "source_pass_complete": true,
+  "source_fact_binding": {
+    "file": "independent-r10-inl-guest-role-source-facts.json",
+    "sha256": "45e8833f2da8d53ec734fe7e538f628c42b50867f4827086d3fa742399db57c4"
+  },
+  "correction_cases": [
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:cong-ding|INL-own-role-episode-repair",
+      "name": "Cong Ding",
+      "baseline_native_member": {
+        "person": "ext:epfl:cong-ding",
+        "name": "Cong Ding",
+        "roles": [
+          "phd",
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/mahsa.shoaran?lang=en",
+                "sha256": "724299788bcc367a88c0d120e39e37916edee3516d1cba34a42f17f9fadd9d0d",
+                "quote": "Past EPFL PhD Students Cong Ding (2024)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2025
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+                "quote": "EPFL Lab Alumni Dr. Uisub Shin PhD student, now at Apple Dr. Cong Ding"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:cong-ding",
+        "name": "Cong Ding",
+        "roles": [
+          "phd",
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/mahsa.shoaran?lang=en",
+                "sha256": "724299788bcc367a88c0d120e39e37916edee3516d1cba34a42f17f9fadd9d0d",
+                "quote": "Past EPFL PhD Students Cong Ding (2024)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2023,
+              2025
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+                "quote": "EPFL Lab Alumni Dr. Uisub Shin PhD student, now at Apple Dr. Cong Ding"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "8a078a5aa66daa682f6981e444f1365e5101e85261312aa6cb310f9f606c1792",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "correction": {
+        "school": "epfl",
+        "pi": "Mahsa Shoaran",
+        "student": "ext:epfl:cong-ding",
+        "action": "replace_relations",
+        "expected_member_sha256": "8a078a5aa66daa682f6981e444f1365e5101e85261312aa6cb310f9f606c1792",
+        "reason": "Separate own2023doctoral current card, existing explicit2024completed-PhD point, and own2025postdoc-section Scientist card. Remove borrowed2023date from the later postdoc episode. Preserve2024role/year/source with a literal own anchor quote replacing its composite heading excerpt. Observation points are not programme boundaries or continuous intervals.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20230606014417id_/https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "15b62f1d96005d01d57fbd3d2be98f294f87b730bb07df6f00599b46ec672718",
+            "quote": "Cong Ding Position Doctoral Assistant"
+          },
+          {
+            "url": "https://people.epfl.ch/mahsa.shoaran?lang=en",
+            "sha256": "724299788bcc367a88c0d120e39e37916edee3516d1cba34a42f17f9fadd9d0d",
+            "quote": "Cong Ding (2024)"
+          },
+          {
+            "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+            "quote": "Cong Ding Position Scientist"
+          }
+        ],
+        "roles": [
+          "phd",
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "phd",
+            "years": [
+              2023
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20230606014417id_/https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "15b62f1d96005d01d57fbd3d2be98f294f87b730bb07df6f00599b46ec672718",
+                "quote": "Cong Ding Position Doctoral Assistant"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/mahsa.shoaran?lang=en",
+                "sha256": "724299788bcc367a88c0d120e39e37916edee3516d1cba34a42f17f9fadd9d0d",
+                "quote": "Cong Ding (2024)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "role": "postdoc",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+                "quote": "Cong Ding Position Scientist"
+              }
+            ]
+          }
+        ],
+        "source_holds": [
+          {
+            "reason": "Retain full original source/before-state provenance; no personal membership year inferred from undated alumni, no continuous programme span, no new identity admission.",
+            "independent_source_fact_report": "independent-r10-inl-guest-role-source-facts.json",
+            "independent_source_fact_sha256": "45e8833f2da8d53ec734fe7e538f628c42b50867f4827086d3fa742399db57c4"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:seokho-yun|INL-own-role-episode-repair",
+      "name": "Seokho Yun",
+      "baseline_native_member": {
+        "person": "ext:epfl:seokho-yun",
+        "name": "Seokho Yun",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+                "quote": "EPFL Lab Alumni Dr. Uisub Shin PhD student, now at Apple Dr. Cong Ding PhD student, now Postdoc at EPFL Dr. Bingzhao Zhu PhD student, now at Yanfu Investments Dr. Laxmeesha Somappa Postdoc, now faculty at IIT Bombay Ruimin Peng Guest PhD student Seokho Yun"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:seokho-yun",
+        "name": "Seokho Yun",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+                "quote": "EPFL Lab Alumni Dr. Uisub Shin PhD student, now at Apple Dr. Cong Ding PhD student, now Postdoc at EPFL Dr. Bingzhao Zhu PhD student, now at Yanfu Investments Dr. Laxmeesha Somappa Postdoc, now faculty at IIT Bombay Ruimin Peng Guest PhD student Seokho Yun"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "340bfe51885ff2aa7af94c0988853691813462bf4ec9565fbac6df40730c42b4",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "correction": {
+        "school": "epfl",
+        "pi": "Mahsa Shoaran",
+        "student": "ext:epfl:seokho-yun",
+        "action": "replace_relations",
+        "expected_member_sha256": "340bfe51885ff2aa7af94c0988853691813462bf4ec9565fbac6df40730c42b4",
+        "reason": "Own dated2025 current student card supplies the EPFL INL observation; the same full-name own alumni row supplies Guest PhD subtype. Canonical visiting membership, without personal advising or a permanent EPFL doctoral programme. Undated alumni capture supplies no2026membership date.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+            "quote": "Seokho Yun"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+            "quote": "Seokho Yun Guest PhD student"
+          }
+        ],
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visiting",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+                "quote": "Seokho Yun"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+                "quote": "Seokho Yun Guest PhD student"
+              }
+            ]
+          }
+        ],
+        "source_holds": [
+          {
+            "reason": "Retain full original source/before-state provenance; no personal membership year inferred from undated alumni, no continuous programme span, no new identity admission.",
+            "independent_source_fact_report": "independent-r10-inl-guest-role-source-facts.json",
+            "independent_source_fact_sha256": "45e8833f2da8d53ec734fe7e538f628c42b50867f4827086d3fa742399db57c4"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:zhongyu-zhao|INL-own-role-episode-repair",
+      "name": "Zhongyu Zhao",
+      "baseline_native_member": {
+        "person": "ext:epfl:zhongyu-zhao",
+        "name": "Zhongyu Zhao",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+                "quote": "EPFL Lab Alumni Dr. Uisub Shin PhD student, now at Apple Dr. Cong Ding PhD student, now Postdoc at EPFL Dr. Bingzhao Zhu PhD student, now at Yanfu Investments Dr. Laxmeesha Somappa Postdoc, now faculty at IIT Bombay Ruimin Peng Guest PhD student Seokho Yun Guest PhD student Zhongyu Zhao"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:zhongyu-zhao",
+        "name": "Zhongyu Zhao",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+                "quote": "EPFL Lab Alumni Dr. Uisub Shin PhD student, now at Apple Dr. Cong Ding PhD student, now Postdoc at EPFL Dr. Bingzhao Zhu PhD student, now at Yanfu Investments Dr. Laxmeesha Somappa Postdoc, now faculty at IIT Bombay Ruimin Peng Guest PhD student Seokho Yun Guest PhD student Zhongyu Zhao"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "41e10512f244e1e46ee692c255e0ec1a75b7c2bbf2c184c7e69bdc35e9cf167c",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "correction": {
+        "school": "epfl",
+        "pi": "Mahsa Shoaran",
+        "student": "ext:epfl:zhongyu-zhao",
+        "action": "replace_relations",
+        "expected_member_sha256": "41e10512f244e1e46ee692c255e0ec1a75b7c2bbf2c184c7e69bdc35e9cf167c",
+        "reason": "Own dated2025 current student card supplies the EPFL INL observation; the same full-name own alumni row supplies Guest PhD subtype. Canonical visiting membership, without personal advising or a permanent EPFL doctoral programme. Undated alumni capture supplies no2026membership date.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+            "quote": "Zhongyu Zhao"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+            "quote": "Zhongyu Zhao Guest PhD student"
+          }
+        ],
+        "roles": [
+          "visiting"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visiting",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+                "quote": "Zhongyu Zhao"
+              },
+              {
+                "url": "https://www.epfl.ch/labs/inl/inl/people/",
+                "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+                "quote": "Zhongyu Zhao Guest PhD student"
+              }
+            ]
+          }
+        ],
+        "source_holds": [
+          {
+            "reason": "Retain full original source/before-state provenance; no personal membership year inferred from undated alumni, no continuous programme span, no new identity admission.",
+            "independent_source_fact_report": "independent-r10-inl-guest-role-source-facts.json",
+            "independent_source_fact_sha256": "45e8833f2da8d53ec734fe7e538f628c42b50867f4827086d3fa742399db57c4"
+          }
+        ]
+      }
+    }
+  ],
+  "new_membership_cases": [],
+  "identity_cases": [],
+  "source_holds": [
+    "2026 Giangiacomo Mercatali is a source-current postdoc lead absent from native39; retained as raw source observation only, no optional new admission or mutation proposed.",
+    "Other unadmitted/undated alumni and mixed-category people retained in complete ledgers; no capture-year admission or automatic identity join.",
+    "Duplicate Adrian Bohnenblust alumni rows preserved as two literal rows, not two people.",
+    "Raw source retrieval of INL home/publications caches was not used as role evidence and no research content/methods were reviewed.",
+    "No immutable audit/report was changed; failedR10precision is still49pass/1unfixedfail and recall draw remains unjudged."
+  ],
+  "qualification": "Exactly three existing INL members from the complete39member source cohort. Reuse unchanged bound preimages; actual current full-gather replay must validate all guards and preserve4909unaffected records before independent exact approval. No scientific application by this draft."
+}
