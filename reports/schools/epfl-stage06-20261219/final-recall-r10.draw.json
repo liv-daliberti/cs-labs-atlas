@@ -1,0 +1,965 @@
+{
+  "schema": 1,
+  "scope_hold_schema": 1,
+  "school": "epfl",
+  "drawn_at": "2026-12-20T17:48:58Z",
+  "drawn_by": "codex-epfl-stage06-20261219",
+  "seed": 225596062,
+  "binds": {
+    "students.json": "30b08aedcd6f86d08b388fb86d717f06697e02b51076fb3fbf881597f305381c",
+    "pis.json": "9a905cc2b3627b5914a2573578427eb3bd61f6b390522161721628d3e47d68fb"
+  },
+  "current_from_year": 2025,
+  "sizes": {
+    "0": 0,
+    "1-2": 6,
+    "3+": 168
+  },
+  "picked": {
+    "0": 0,
+    "1-2": 6,
+    "3+": 24
+  },
+  "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+  "sample": [
+    {
+      "pi": "Amin Shokrollahi",
+      "stratum": "1-2",
+      "candidate_urls": [
+        {
+          "url": "http://algo.epfl.ch/index.php?p=group_members_amin",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.contributor.advisor%3AShokrollahi&dsoType=ITEM&size=100&page=0",
+          "source": "student row source"
+        },
+        {
+          "url": "http://people.epfl.ch/matthias.grossglauser",
+          "source": "student row source"
+        },
+        {
+          "url": "https://web.archive.org/web/20180118042120id_/http://algo.epfl.ch/en/group/members",
+          "source": "student row source"
+        },
+        {
+          "url": "https://people.epfl.ch/amin.shokrollahi",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Jean-Dominique Decotignie",
+      "stratum": "1-2",
+      "candidate_urls": [
+        {
+          "url": "http://lams.epfl.ch",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.contributor.advisor%3A%22Decotignie%2C+Jean-Dominique%22&dsoType=ITEM&size=100&page=0",
+          "source": "student row source"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.contributor.advisor%3ADecotignie&dsoType=ITEM&size=100&page=0",
+          "source": "student row source"
+        },
+        {
+          "url": "https://people.epfl.ch/jean-dominique.decotignie",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Nisheeth Vishnoi",
+      "stratum": "1-2",
+      "candidate_urls": [
+        {
+          "url": "http://tcs.epfl.ch/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?query=dc.contributor.advisor%3AVishnoi&dsoType=ITEM&size=100&page=0",
+          "source": "student row source"
+        },
+        {
+          "url": "https://people.epfl.ch/243446",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Rotem Arnon",
+      "stratum": "1-2",
+      "candidate_urls": [
+        {
+          "url": "https://sites.google.com/view/rotem-arnon",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://sites.google.com/view/rotem-arnon/research/papers",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://people.epfl.ch/rotem.arnon",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/rotem.arnon?lang=en",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Samy Bengio",
+      "stratum": "1-2",
+      "candidate_urls": [
+        {
+          "url": "https://ic.epfl.ch/page8797.html",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://people.epfl.ch/samy.bengio",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/samy.bengio?lang=en",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Yihui Quek",
+      "stratum": "1-2",
+      "candidate_urls": [
+        {
+          "url": "https://search.epfl.ch/?filter=unit&acro=UPQUEK1",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://people.epfl.ch/yihui.quek",
+          "source": "audit students.pages"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Andreas Peter Burg",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://tcl.epfl.ch",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/tcl/page-55969-en-html/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/tcl/page-55975-en-html/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://people.epfl.ch/andreas.burg",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20240302234945id_/https://www.epfl.ch/labs/tcl/page-55969-en-html/",
+          "source": "audit students.pages"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Arjen Lenstra",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "http://lacal.epfl.ch",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://people.epfl.ch/arjen.lenstra",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Assyr Abdulle",
+      "stratum": "3+",
+      "candidate_urls": [],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Carmela Troncoso",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://spring.epfl.ch",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://spring.epfl.ch/team.html",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "http://carmelatroncoso.com/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://people.epfl.ch/carmela.troncoso",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20220522211636id_/https://spring.epfl.ch/team.html",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "http://people.epfl.ch/carmela.troncoso",
+          "source": "student row source"
+        },
+        {
+          "url": "https://web.archive.org/web/20240731030735id_/https://spring.epfl.ch/team.html",
+          "source": "student row source"
+        },
+        {
+          "url": "https://web.archive.org/web/20250512092918id_/https://spring.epfl.ch/team.html",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Christoph Koch",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://data.epfl.ch",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://people.epfl.ch/christoph.koch",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=e99aed6d-5689-43d8-9735-22342e118fbb&size=100&page=0&sort=dc.title%2CASC",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Damir Filipovic",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://www.epfl.ch/labs/csf/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/csf/publications/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://people.epfl.ch/damir.filipovic",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/damir.filipovic?lang=en",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Daniel Kuhn",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://people.epfl.ch/daniel.kuhn?lang=en",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://web.archive.org/web/20210925122255id_/https://people.epfl.ch/daniel.kuhn?lang=en",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20260519064854id_/https://people.epfl.ch/daniel.kuhn?lang=en",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/daniel.kuhn",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Edoardo Charbon",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "http://people.epfl.ch/edoardo.charbon",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "http://aqua.epfl.ch/publications.html",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://web.archive.org/web/20170801042449id_/https://people.epfl.ch/edoardo.charbon",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20220121075510id_/https://people.epfl.ch/edoardo.charbon",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20260623092419id_/https://people.epfl.ch/edoardo.charbon",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/won.ha?lang=fr",
+          "source": "student row source"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/aqua/people/",
+          "source": "student row source"
+        },
+        {
+          "url": "https://people.epfl.ch/edoardo.charbon",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Emmanuel Abbé",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://sma.epfl.ch/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/mds/publications/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "http://people.epfl.ch/emmanuel.abbe",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Francesco Mondada",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://www.epfl.ch/education/phd/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/mobots/people/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://people.epfl.ch/francesco.mondada",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20230930191604id_/https://www.epfl.ch/labs/mobots/people/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/francesco.mondada?lang=en",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Frédéric Kaplan",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://dhlab.epfl.ch",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/dhlab/index-html/page-88053-en-html/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://people.epfl.ch/frederic.kaplan",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/dhlab/index-html/people/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "http://people.epfl.ch/frederic.kaplan?lang=en",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Henry Markram",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://markram-lab.epfl.ch",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/markram-lab/page-76054-en-html/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/markram-lab/page-76053-en-html/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://web.archive.org/web/20191014225619id_/https://www.epfl.ch/labs/markram-lab/page-76054-en-html/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20241102011336id_/https://www.epfl.ch/labs/markram-lab/page-76054-en-html/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20260511015751id_/https://www.epfl.ch/labs/markram-lab/page-76054-en-html/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "http://people.epfl.ch/henry.markram",
+          "source": "student row source"
+        },
+        {
+          "url": "https://people.epfl.ch/henry.markram",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Jean-Marc Odobez",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://people.epfl.ch/jean-marc.odobez?lang=en",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://web.archive.org/web/20201115225648id_/https://people.epfl.ch/jean-marc.odobez?lang=en",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20231204130723id_/https://people.epfl.ch/jean-marc.odobez?lang=en",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20260422022603id_/https://people.epfl.ch/jean-marc.odobez?lang=en",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/jean-marc.odobez",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Mario Paolone",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://www.epfl.ch/research/facilities/hydraulic-machines-platform/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/desl-pwrs/people/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://www.epfl.ch/research/facilities/hydraulic-machines-platform/ptmh/publications-2/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://people.epfl.ch/mario.paolone",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20220708033307id_/https://www.epfl.ch/labs/desl-pwrs/people/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20240415224731id_/https://www.epfl.ch/labs/desl-pwrs/people/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20240809184449id_/https://www.epfl.ch/labs/desl-pwrs/people/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/mario.paolone?lang=en",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Mark Pauly",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://ic.epfl.ch/page10299.html",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/gcm/team/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/gcm/publications/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://web.archive.org/web/20230922223013id_/https://www.epfl.ch/labs/gcm/team/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20240118235436id_/https://www.epfl.ch/labs/gcm/team/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20250113010310id_/https://www.epfl.ch/labs/gcm/team/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/mark.pauly?lang=en",
+          "source": "student row source"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/gcm/team/#content",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Mathieu Salzmann",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://people.epfl.ch/mathieu.salzmann?lang=en",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://web.archive.org/web/20230331001221id_/https://people.epfl.ch/mathieu.salzmann?lang=en",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20250121020106id_/https://people.epfl.ch/mathieu.salzmann?lang=en",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20260807140522id_/https://people.epfl.ch/mathieu.salzmann?lang=en",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/mathieu.salzmann",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Mats Julius Stensrud",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://sma.epfl.ch/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/biostat/biostat-chair-of-biostatistics/members/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/biostat/biostat-chair-of-biostatistics/publications/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://web.archive.org/web/20220708025022id_/https://www.epfl.ch/labs/biostat/biostat-chair-of-biostatistics/members/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20240118224936id_/https://www.epfl.ch/labs/biostat/biostat-chair-of-biostatistics/members/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/mats.stensrud?lang=en",
+          "source": "student row source"
+        },
+        {
+          "url": "https://people.epfl.ch/mats.stensrud",
+          "source": "student row source"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/biostat/biostat-chair-of-biostatistics/members/#content",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Mika Göös",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://theory.epfl.ch/mika/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://people.epfl.ch/mika.goos",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/mika.goos?lang=en",
+          "source": "student row source"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=1c574650-f909-45d2-a7e1-d67fe0f6ba29&size=100&page=0&sort=dc.title%2CASC",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Pearl Pu",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://www.epfl.ch/labs/gr-pu/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/gr-pu/members/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://www.epfl.ch/labs/gr-pu/publications/",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://web.archive.org/web/20240304222743id_/https://www.epfl.ch/labs/gr-pu/members/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20250206170254id_/https://www.epfl.ch/labs/gr-pu/members/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20260213171119id_/https://www.epfl.ch/labs/gr-pu/members/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/pearl.pu",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Philippe Schwaller",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://www.epfl.ch/schools/sb/scgc/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://schwallergroup.github.io/team.html",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://people.epfl.ch/philippe.schwaller",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20240227121728id_/https://schwallergroup.github.io/team.html",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://schwallergroup.github.io/",
+          "source": "pis.json lab.url"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Rachid Guerraoui",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://dcl.epfl.ch/",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://dcl.epfl.ch/site/people",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://web.archive.org/web/20260711112342id_/https://dcl.epfl.ch/site/publications",
+          "source": "audit lab_page.pubs_page"
+        },
+        {
+          "url": "https://people.epfl.ch/rachid.guerraoui",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20181213215318id_/http://dcl.epfl.ch:80/site/People",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20201129100229id_/https://lpd.epfl.ch/site/people",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20220125144056id_/https://dcl.epfl.ch/site/people",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20260121195223id_/https://dcl.epfl.ch/site/people",
+          "source": "audit students.pages"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Thomas Bourgeat",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://vca.epfl.ch",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://vca.epfl.ch/people/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://people.epfl.ch/thomas.bourgeat",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://vca.epfl.ch/people",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/thomas.bourgeat?lang=en",
+          "source": "student row source"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=68d3996f-8996-4498-b3f2-8fb5ae31ceca&size=100&page=0&sort=dc.title%2CASC",
+          "source": "student row source"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=6e89e4f0-ecee-4332-b809-4b44fdf12ce1&size=100&page=0&sort=dc.title%2CASC",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Touradj Ebrahimi",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://people.epfl.ch/touradj.ebrahimi",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://web.archive.org/web/20160104230944id_/http://people.epfl.ch:80/touradj.ebrahimi",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20220709181401id_/http://people.epfl.ch/touradj.ebrahimi/",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://web.archive.org/web/20260713091655id_/https://people.epfl.ch/touradj.ebrahimi",
+          "source": "audit students.pages"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    },
+    {
+      "pi": "Yanina Shkel",
+      "stratum": "3+",
+      "candidate_urls": [
+        {
+          "url": "https://theory.epfl.ch/yanina",
+          "source": "audit lab_page.lab_site"
+        },
+        {
+          "url": "https://theory.epfl.ch/yanina/",
+          "source": "audit lab_page.people_page"
+        },
+        {
+          "url": "https://people.epfl.ch/yanina.shkel",
+          "source": "audit students.pages"
+        },
+        {
+          "url": "https://people.epfl.ch/yanina.shkel?lang=en",
+          "source": "student row source"
+        },
+        {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=b5403da5-2dbf-44dd-81bc-11733ddbca20&size=100&page=0&sort=dc.title%2CASC",
+          "source": "student row source"
+        }
+      ],
+      "verdict": null,
+      "unverifiable_reason": null,
+      "page": null,
+      "listed": [],
+      "notes": ""
+    }
+  ],
+  "filled_by": "",
+  "signoff": {
+    "reviewer": "",
+    "date": "",
+    "note": "a fresh reviewer: not the drawer and not the filler"
+  }
+}
