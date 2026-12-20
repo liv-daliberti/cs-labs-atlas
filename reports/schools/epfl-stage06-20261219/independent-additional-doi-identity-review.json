@@ -1,0 +1,419 @@
+{
+  "schema": "independent-exact-additional-doctoral-identity-review-v1",
+  "reviewer": "codex-epfl-additional-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "reviewed_at_utc": "2026-12-20T06:50:50.091962+00:00",
+  "task": "EPFL-S6-ADDITIONAL-IDENTITIES-INDEPENDENT-1220",
+  "proposal_sha256": "fcbcebda42af912688b7538e5587c5a336528d24085de78f23af72df5aeba190",
+  "proposal_commit": "85523ed60",
+  "decision": "approve_exact_within_lab_identities",
+  "approved_case_ids": [
+    "Katerina Argyraki|epfl_person_6b3b45dc469a2d8f4551|ext:epfl:george-ioannidis",
+    "Jean-Yves Le Boudec|epfl_person_eaec30083836a78809be|epfl_person_c4c8d93194ccae84f3e9"
+  ],
+  "held_case_ids": [],
+  "bindings": {
+    "fresh_post16_identity_probe_sha256": "7389cf3ef739d51efdfb0958e61b70ff2c0e5abc084ed9bebbb7aba13cb37d86",
+    "signed_residual_source_review_sha256": "2ae0da8dfe267c9a4dd0a233e988ba5a5d63cae3b41a28f19f9120b150fd1cf0",
+    "identity_mechanism_file_sha256": "947d6be7c11d894f8abdb463a4f50f5cbb746b8c037775a3eda24882bc1db7b6"
+  },
+  "verification_counts": {
+    "population": 2,
+    "reviewed": 2,
+    "approved": 2,
+    "holds": 0,
+    "schema_errors": 0,
+    "complete_probe_members_before": 3976,
+    "complete_preimage_matches": 4,
+    "exact_merged_postimages_reproduced": 2,
+    "in_memory_merges": 2,
+    "idempotent_second_replay_merges": 0,
+    "members_after_in_memory": 3974,
+    "unchanged_other_members_checked": 3972,
+    "literal_evidence_quotes_checked": 12,
+    "unique_original_source_hashes": 3
+  },
+  "cases": [
+    {
+      "case_id": "Katerina Argyraki|epfl_person_6b3b45dc469a2d8f4551|ext:epfl:george-ioannidis",
+      "population_index": 0,
+      "decision": "approve_exact_same_person_within_this_lab",
+      "approved_decision": {
+        "school": "epfl",
+        "scope": "within_lab",
+        "pi": "Katerina Argyraki",
+        "a": [
+          "epfl_person_6b3b45dc469a2d8f4551",
+          "Georgios Ioannidis"
+        ],
+        "b": [
+          "ext:epfl:george-ioannidis",
+          "George Ioannidis"
+        ],
+        "verdict": "same_person",
+        "canonical_name": "Georgios Ioannidis",
+        "reason": "Exact same doctoral DOI binds the full institutional author name and the owned same-PI doctoral anchor under the alternate name. Preserve both existing source histories, roles and aliases; no global/cross-lab merge or missing-original recovery is asserted.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "quote": "Adding flexibility to multi-tenant networks G. Ioannidis / A. Argyraki (Dir.) Lausanne , EPFL , 2018. Detailed record Full text – View at publisher"
+          },
+          {
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "quote": "https://infoscience.epfl.ch/search?p=Ioannidis++Georgios"
+          },
+          {
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "quote": "https://infoscience.epfl.ch/search?p=Argyraki++Aikaterini"
+          },
+          {
+            "url": "http://people.epfl.ch/katerina.argyraki",
+            "sha256": "7d97b1b878ab24e294b39e806b109718a1ba4a70ba741a2436aa730a14ecb000",
+            "quote": "George Ioannidis (2018)"
+          },
+          {
+            "url": "http://people.epfl.ch/katerina.argyraki",
+            "sha256": "7d97b1b878ab24e294b39e806b109718a1ba4a70ba741a2436aa730a14ecb000",
+            "quote": "Past EPFL PhD Students"
+          },
+          {
+            "url": "http://people.epfl.ch/katerina.argyraki",
+            "sha256": "7d97b1b878ab24e294b39e806b109718a1ba4a70ba741a2436aa730a14ecb000",
+            "quote": "http://dx.doi.org/10.5075/epfl-thesis-8243"
+          }
+        ],
+        "doctoral_doi": "10.5075/epfl-thesis-8243",
+        "source_facts_sha256": "2ae0da8dfe267c9a4dd0a233e988ba5a5d63cae3b41a28f19f9120b150fd1cf0"
+      },
+      "pre_correction_a_sha256": "808ef472779a0b1aacc5755dc03cb8831108ccaa76f8264b65f8932401f7e41e",
+      "pre_correction_b_sha256": "a89f412bcfbe865c2a68bce26732ea15594841f91d4c8c49392f677a9afca6e6",
+      "source_proof": {
+        "institutional_full_author_director_and_DOI_metadata": {
+          "case_index": 7,
+          "pi": "Katerina Argyraki",
+          "student": "epfl_person_6b3b45dc469a2d8f4551",
+          "name": "Georgios Ioannidis",
+          "source_sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+          "source_store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+          "source_url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+          "title": "Adding flexibility to multi-tenant networks",
+          "exact_entry_quote": "Adding flexibility to multi-tenant networks G. Ioannidis / A. Argyraki (Dir.) Lausanne , EPFL , 2018. Detailed record Full text – View at publisher",
+          "original_entry_html": "<div class=\"list-group-item list-group-item-publication\"> <div class=\"row\"> <div class=\"col-md-10\"><h4 class=\"h5 tex2jax_process infoscience_title\">Adding flexibility to multi-tenant networks</h4><span class=\"text-muted small mb-0\"><p class=\"text-muted small mb-2 infoscience_authors\"><a class=\"text-muted infoscience_author\" href=\"https://infoscience.epfl.ch/search?p=Ioannidis++Georgios\" target=\"_blank\">G. Ioannidis</a> / <a class=\"text-muted infoscience_author\" href=\"https://infoscience.epfl.ch/search?p=Argyraki++Aikaterini\" target=\"_blank\">A. Argyraki</a> (Dir.)  </p><span class=\"text-muted small mb-0 infoscience_host\"><span class=\"infoscience_publication_location\">Lausanne</span>, <span class=\"infoscience_publication_institution\">EPFL</span>, <span class=\"infoscience_publication_date\">2018.</span> </span></span> </div><div class=\"col-md-2 text-right mt-4 mt-md-0\"> <p class=\"infoscience_detailed_record_link\"> <a class=\"btn btn-secondary btn-sm\" href=\"//infoscience.epfl.ch/record/234534\" target=\"_blank\">Detailed record</a> <p class=\"text-muted small mb-0\"><a class=\"text-muted\" href=\"//infoscience.epfl.ch/record/234534/files/EPFL_TH8243.pdf\" target=\"_blank\">Full text</a> – <a class=\"text-muted\" href=\"https://dx.doi.org/10.5075/epfl-thesis-8243\" target=\"_blank\">View at publisher</a> </p></p></div> </div></div>",
+          "author_and_adviser_anchor_fields": [
+            {
+              "literal": "G. Ioannidis",
+              "href": "https://infoscience.epfl.ch/search?p=Ioannidis++Georgios",
+              "full_author_or_adviser_name_from_original_query": "Ioannidis  Georgios"
+            },
+            {
+              "literal": "A. Argyraki",
+              "href": "https://infoscience.epfl.ch/search?p=Argyraki++Aikaterini",
+              "full_author_or_adviser_name_from_original_query": "Argyraki  Aikaterini"
+            }
+          ],
+          "institution": "EPFL",
+          "printed_thesis_year": 2018,
+          "doi_links": [
+            "https://dx.doi.org/10.5075/epfl-thesis-8243"
+          ]
+        },
+        "owned_same_DOI_anchor": {
+          "pi": "Katerina Argyraki",
+          "name": "George Ioannidis",
+          "years": [
+            2018
+          ],
+          "role": "phd_alumnus",
+          "quote": "George Ioannidis (2018)",
+          "host_quote": "Past EPFL PhD Students",
+          "anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-8243",
+          "source": {
+            "url": "http://people.epfl.ch/katerina.argyraki",
+            "capture_url": "http://people.epfl.ch/katerina.argyraki",
+            "sha256": "7d97b1b878ab24e294b39e806b109718a1ba4a70ba741a2436aa730a14ecb000",
+            "fetched_at": "2026-10-31T11:11:42+00:00",
+            "capture_year": 2026,
+            "capture_sort": "20261031111142",
+            "owner_headings": [
+              "Online People Directory",
+              "Katerina Argyraki"
+            ],
+            "doctoral_headings": [
+              "Teaching & PhD",
+              "PhD Students",
+              "Past EPFL PhD Students",
+              "Past EPFL PhD Students as codirector"
+            ],
+            "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+            "original_table": "captures"
+          }
+        },
+        "identity_basis": "Exact same doctoral DOI in independently captured institutional full-author record and owned same-PI alternate-name anchor; not first-name similarity or a shared adviser alone."
+      },
+      "literal_evidence_quotes_checked": [
+        {
+          "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+          "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+          "quote": "Adding flexibility to multi-tenant networks G. Ioannidis / A. Argyraki (Dir.) Lausanne , EPFL , 2018. Detailed record Full text – View at publisher",
+          "verification": "literal_rendered_original_DOM"
+        },
+        {
+          "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+          "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+          "quote": "https://infoscience.epfl.ch/search?p=Ioannidis++Georgios",
+          "verification": "literal_original_markup_or_URI"
+        },
+        {
+          "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+          "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+          "quote": "https://infoscience.epfl.ch/search?p=Argyraki++Aikaterini",
+          "verification": "literal_original_markup_or_URI"
+        },
+        {
+          "url": "http://people.epfl.ch/katerina.argyraki",
+          "sha256": "7d97b1b878ab24e294b39e806b109718a1ba4a70ba741a2436aa730a14ecb000",
+          "quote": "George Ioannidis (2018)",
+          "verification": "literal_original_markup_or_URI"
+        },
+        {
+          "url": "http://people.epfl.ch/katerina.argyraki",
+          "sha256": "7d97b1b878ab24e294b39e806b109718a1ba4a70ba741a2436aa730a14ecb000",
+          "quote": "Past EPFL PhD Students",
+          "verification": "literal_original_markup_or_URI"
+        },
+        {
+          "url": "http://people.epfl.ch/katerina.argyraki",
+          "sha256": "7d97b1b878ab24e294b39e806b109718a1ba4a70ba741a2436aa730a14ecb000",
+          "quote": "http://dx.doi.org/10.5075/epfl-thesis-8243",
+          "verification": "literal_original_markup_or_URI"
+        }
+      ],
+      "exact_frozen_preimages_match_post16_identity_probe": true,
+      "exact_predicted_merged_member_reproduced": true,
+      "predicted_merged_member_sha256": "8b4c94308cce21aa4544459dbdd83af632431af6e4baacb847baa6bb1098a14a",
+      "roles_before_a": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "roles_before_b": [
+        "phd"
+      ],
+      "roles_after": [
+        "phd_alumnus",
+        "phd_student",
+        "phd"
+      ],
+      "relations_before_a": 2,
+      "relations_before_b": 1,
+      "relations_after": 3,
+      "all_roles_relations_aliases_scoped_merged_ids_preserved": true
+    },
+    {
+      "case_id": "Jean-Yves Le Boudec|epfl_person_eaec30083836a78809be|epfl_person_c4c8d93194ccae84f3e9",
+      "population_index": 1,
+      "decision": "approve_exact_same_person_within_this_lab",
+      "approved_decision": {
+        "school": "epfl",
+        "scope": "within_lab",
+        "pi": "Jean-Yves Le Boudec",
+        "a": [
+          "epfl_person_eaec30083836a78809be",
+          "Teklemariam Tsegay Tesfay"
+        ],
+        "b": [
+          "epfl_person_c4c8d93194ccae84f3e9",
+          "Tech Tsegay Tesfay"
+        ],
+        "verdict": "same_person",
+        "canonical_name": "Teklemariam Tsegay Tesfay",
+        "reason": "Exact same doctoral DOI binds the full institutional author name and the owned same-PI doctoral anchor under the alternate name. Preserve both existing source histories, roles and aliases; no global/cross-lab merge or missing-original recovery is asserted.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "quote": "Cybersecurity Solutions for Active Power Distribution Networks T. T. Tesfay / J-Y. Le Boudec (Dir.) Lausanne , EPFL , 2017. Detailed record Full text – View at publisher"
+          },
+          {
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "quote": "https://infoscience.epfl.ch/search?p=Tesfay++Teklemariam+Tsegay"
+          },
+          {
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "quote": "https://infoscience.epfl.ch/search?p=Le+Boudec++Jean-Yves"
+          },
+          {
+            "url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+            "sha256": "b91834f8e6dd95abe0919fec4da8f46dd86c982664745f90422ae666104f83f7",
+            "quote": "Tech Tsegay Tesfay"
+          },
+          {
+            "url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+            "sha256": "b91834f8e6dd95abe0919fec4da8f46dd86c982664745f90422ae666104f83f7",
+            "quote": "Past EPFL PhD Students"
+          },
+          {
+            "url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+            "sha256": "b91834f8e6dd95abe0919fec4da8f46dd86c982664745f90422ae666104f83f7",
+            "quote": "http://dx.doi.org/10.5075/epfl-thesis-7484"
+          }
+        ],
+        "doctoral_doi": "10.5075/epfl-thesis-7484",
+        "source_facts_sha256": "2ae0da8dfe267c9a4dd0a233e988ba5a5d63cae3b41a28f19f9120b150fd1cf0"
+      },
+      "pre_correction_a_sha256": "bfd96281ace0b0acb4547e200ae57523233d6acc681beaee103e15890e2a69d9",
+      "pre_correction_b_sha256": "ecd1ffc91415351c5a04b4309f6cbb2d5c0e8f95f326907cda1eb7064ef23e3c",
+      "source_proof": {
+        "institutional_full_author_director_and_DOI_metadata": {
+          "case_index": 5,
+          "pi": "Jean-Yves Le Boudec",
+          "student": "epfl_person_eaec30083836a78809be",
+          "name": "Teklemariam Tsegay Tesfay",
+          "source_sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+          "source_store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+          "source_url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+          "title": "Cybersecurity Solutions for Active Power Distribution Networks",
+          "exact_entry_quote": "Cybersecurity Solutions for Active Power Distribution Networks T. T. Tesfay / J-Y. Le Boudec (Dir.) Lausanne , EPFL , 2017. Detailed record Full text – View at publisher",
+          "original_entry_html": "<div class=\"list-group-item list-group-item-publication\"> <div class=\"row\"> <div class=\"col-md-10\"><h4 class=\"h5 tex2jax_process infoscience_title\">Cybersecurity Solutions for Active Power Distribution Networks</h4><span class=\"text-muted small mb-0\"><p class=\"text-muted small mb-2 infoscience_authors\"><a class=\"text-muted infoscience_author\" href=\"https://infoscience.epfl.ch/search?p=Tesfay++Teklemariam+Tsegay\" target=\"_blank\">T. T. Tesfay</a> / <a class=\"text-muted infoscience_author\" href=\"https://infoscience.epfl.ch/search?p=Le+Boudec++Jean-Yves\" target=\"_blank\">J-Y. Le Boudec</a> (Dir.)  </p><span class=\"text-muted small mb-0 infoscience_host\"><span class=\"infoscience_publication_location\">Lausanne</span>, <span class=\"infoscience_publication_institution\">EPFL</span>, <span class=\"infoscience_publication_date\">2017.</span> </span></span> </div><div class=\"col-md-2 text-right mt-4 mt-md-0\"> <p class=\"infoscience_detailed_record_link\"> <a class=\"btn btn-secondary btn-sm\" href=\"//infoscience.epfl.ch/record/225623\" target=\"_blank\">Detailed record</a> <p class=\"text-muted small mb-0\"><a class=\"text-muted\" href=\"//infoscience.epfl.ch/record/225623/files/EPFL_TH7484.pdf\" target=\"_blank\">Full text</a> – <a class=\"text-muted\" href=\"https://dx.doi.org/10.5075/epfl-thesis-7484\" target=\"_blank\">View at publisher</a> </p></p></div> </div></div>",
+          "author_and_adviser_anchor_fields": [
+            {
+              "literal": "T. T. Tesfay",
+              "href": "https://infoscience.epfl.ch/search?p=Tesfay++Teklemariam+Tsegay",
+              "full_author_or_adviser_name_from_original_query": "Tesfay  Teklemariam Tsegay"
+            },
+            {
+              "literal": "J-Y. Le Boudec",
+              "href": "https://infoscience.epfl.ch/search?p=Le+Boudec++Jean-Yves",
+              "full_author_or_adviser_name_from_original_query": "Le Boudec  Jean-Yves"
+            }
+          ],
+          "institution": "EPFL",
+          "printed_thesis_year": 2017,
+          "doi_links": [
+            "https://dx.doi.org/10.5075/epfl-thesis-7484"
+          ]
+        },
+        "owned_same_DOI_anchor": {
+          "pi": "Jean-Yves Le Boudec",
+          "name": "Tech Tsegay Tesfay",
+          "years": [],
+          "role": "phd_alumnus",
+          "quote": "Tech Tsegay Tesfay",
+          "host_quote": "Past EPFL PhD Students",
+          "anchor_href": "http://dx.doi.org/10.5075/epfl-thesis-7484",
+          "unresolved_date": true,
+          "source": {
+            "url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+            "capture_url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+            "sha256": "b91834f8e6dd95abe0919fec4da8f46dd86c982664745f90422ae666104f83f7",
+            "fetched_at": "2026-10-29T21:38:03Z",
+            "capture_year": 2026,
+            "capture_sort": "20260510230440",
+            "owner_headings": [
+              "Online People Directory",
+              "Jean-Yves Le Boudec"
+            ],
+            "doctoral_headings": [
+              "Teaching & PhD",
+              "Past EPFL PhD Students",
+              "Past EPFL PhD Students as codirector"
+            ],
+            "original_store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+            "original_table": "captures"
+          }
+        },
+        "identity_basis": "Exact same doctoral DOI in independently captured institutional full-author record and owned same-PI alternate-name anchor; not first-name similarity or a shared adviser alone."
+      },
+      "literal_evidence_quotes_checked": [
+        {
+          "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+          "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+          "quote": "Cybersecurity Solutions for Active Power Distribution Networks T. T. Tesfay / J-Y. Le Boudec (Dir.) Lausanne , EPFL , 2017. Detailed record Full text – View at publisher",
+          "verification": "literal_rendered_original_DOM"
+        },
+        {
+          "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+          "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+          "quote": "https://infoscience.epfl.ch/search?p=Tesfay++Teklemariam+Tsegay",
+          "verification": "literal_original_markup_or_URI"
+        },
+        {
+          "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+          "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+          "quote": "https://infoscience.epfl.ch/search?p=Le+Boudec++Jean-Yves",
+          "verification": "literal_original_markup_or_URI"
+        },
+        {
+          "url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+          "sha256": "b91834f8e6dd95abe0919fec4da8f46dd86c982664745f90422ae666104f83f7",
+          "quote": "Tech Tsegay Tesfay",
+          "verification": "literal_original_markup_or_URI"
+        },
+        {
+          "url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+          "sha256": "b91834f8e6dd95abe0919fec4da8f46dd86c982664745f90422ae666104f83f7",
+          "quote": "Past EPFL PhD Students",
+          "verification": "literal_original_markup_or_URI"
+        },
+        {
+          "url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+          "sha256": "b91834f8e6dd95abe0919fec4da8f46dd86c982664745f90422ae666104f83f7",
+          "quote": "http://dx.doi.org/10.5075/epfl-thesis-7484",
+          "verification": "literal_original_markup_or_URI"
+        }
+      ],
+      "exact_frozen_preimages_match_post16_identity_probe": true,
+      "exact_predicted_merged_member_reproduced": true,
+      "predicted_merged_member_sha256": "8147b82fafde7ef755b83a433b2da4ba54f9251df2607e99af21c86e91864972",
+      "roles_before_a": [
+        "phd_alumnus"
+      ],
+      "roles_before_b": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "roles_after": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "relations_before_a": 4,
+      "relations_before_b": 2,
+      "relations_after": 6,
+      "all_roles_relations_aliases_scoped_merged_ids_preserved": true
+    }
+  ],
+  "source_receipts": [
+    {
+      "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+      "exact_original_bytes_verified": true
+    },
+    {
+      "sha256": "7d97b1b878ab24e294b39e806b109718a1ba4a70ba741a2436aa730a14ecb000",
+      "store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "url": "http://people.epfl.ch/katerina.argyraki",
+      "exact_original_bytes_verified": true
+    },
+    {
+      "sha256": "b91834f8e6dd95abe0919fec4da8f46dd86c982664745f90422ae666104f83f7",
+      "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "url": "https://web.archive.org/web/20260510230440id_/https://people.epfl.ch/jean-yves.leboudec",
+      "exact_original_bytes_verified": true
+    }
+  ],
+  "scope_limits": [
+    "Only these two frozen same-PI a/b identities are approved. No global/cross-lab identity or Mina identity is approved.",
+    "All existing roles, source relations, aliases and merged IDs are retained. The approval does not certify inherited capture-derived date claims or silently repair them.",
+    "Original claimed older SCIPER/MARC bytes remain unavailable where previously disclosed; the proof here uses recovered original institutional full-author/adviser URI fields and same-DOI owned anchors. No missing response is claimed restored.",
+    "Refresh the private pre-correction probe again after these two identities before freezing temporal replacement guards. IDs/reference preimages in an identity decision are not runtime whole-member guards.",
+    "No scientific inputs, native files, audit verdicts or canonical evidence-store decisions were changed by this independent review. No final50 audit, recall or Stage6 signoff is claimed."
+  ],
+  "scientific_inputs_changed": false,
+  "canonical_store_changed": false,
+  "audit_verdicts_changed": false
+}
