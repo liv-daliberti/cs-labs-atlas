@@ -18,7 +18,7 @@ The original 1,127-case temporal proposal was rejected before application: its f
 
 The third proposal (`proposed-legacy-temporal-repairs.v3.json`, SHA256 `3f545d152bc0664f1f010d5741d9d250bc562a48ad59aa23da5254a1e9411a44`) contains **1,169 guarded episode replacements and three source-scope holds**. All preparation cases resolve, schema and replay checks pass, and exactly twelve correction decisions differ from v2; the other 1,160 are unchanged. It preserves dated group observations with unproven student periods, quarantines publication-only membership dates, separates institutional issue dates from capture dates, and records conflicting doctoral-year labels explicitly. The full LAMP, Mathis, DSLAB and Brbić source cohorts were inspected, including historical role transitions and current master/intern headings. The expected post-correction population is 3,974 members.
 
-**V3 independent exact review and a new fresh20 are pending. No temporal correction has been recorded, no native package has been promoted, and no final Stage6 signoff has been issued.** The canonical package remains unpromoted; the latest completed private native build remains at R6.
+**V3 was independently approved in commit `1a2cd9f22`: all 1,172 cases and the new fresh20 passed. Slurm 33025872 recorded the exact batch through the evidence-store API and synchronized the managed export; all other-school rows are unchanged.** The application receipt binds the signed approval and before/after integrity-checked store backups. No native package has been promoted and no final Stage6 signoff has been issued. The latest completed private native build remains R6; R7 will rebuild the approved inputs before fresh precision and recall audits.
 
 ## Evidence-store work already recorded
 
