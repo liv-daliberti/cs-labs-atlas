@@ -1,0 +1,1188 @@
+{
+  "school": "berkeley",
+  "auditPassed": false,
+  "schoolStage3Complete": false,
+  "reviewed": 50,
+  "passed": 49,
+  "failed": 1,
+  "pending": 0,
+  "classReworkRequired": false,
+  "counts": {
+    "audit_homes_rows": 213,
+    "audit_homes_sample": 50,
+    "audit_homes_failed": 1,
+    "audit_homes_seed": "e467018bd42a"
+  },
+  "items": [
+    "Ken Goldberg: homes audit failed row Ken Goldberg is not fixed yet (fix it, then record fixed)"
+  ],
+  "openSourceQualityFollowups": {
+    "Alexandre Bayen": "Owned page names joint EECS and CEE professorships; retain CEE as a secondary affiliation without inferring a formal primary tenure line.",
+    "Brian A. Barsky": "Read the owned page Faculty Affiliations list; additional named units are absent from the allocation. Preserve Professor of the Graduate School qualification.",
+    "Bruno Olshausen": "Owned page also names the Helen Wills Neuroscience Institute. Do not infer a formal primary appointment from title order.",
+    "Irene Chen": "CPH precedes EECS on the owned page, but order alone does not establish primary_stated. Review the recorded basis while preserving EECS.",
+    "Jacob Steinhardt": "Owned page states Statistics and EECS; distinguish a source-order reporting choice from an explicitly stated primary appointment.",
+    "Ken Goldberg": "Change the source-contradicted EECS home to the explicitly stated IEOR appointment; preserve explicitly named secondary appointments. The original EECS profile gives the distinction directly.",
+    "Kameshwar Poolla": "Official biography names ME and EECS professorships; EECS is absent from recorded secondary affiliations. Do not infer a formal primary from ordering.",
+    "Nilah Ioannidis": "Named official biography also states a joint appointment in Computational Biology; preserve it separately and do not grant new eligibility from this audit.",
+    "Venkatesan Guruswami": "Owned page also states Professor, Department of Mathematics, absent from recorded secondary affiliations."
+  },
+  "audit": {
+    "school": "berkeley",
+    "cls": "homes",
+    "stage": "3",
+    "drawn_at": "2026-12-20T05:08:47Z",
+    "seed": "e467018bd42a",
+    "n": 50,
+    "worker": "legacy-berkeley-home-allocations (pre-existing inputs; individual author unrecorded)",
+    "population": {
+      "Pieter Abbeel": "a497cf4a5038f3d5",
+      "Rediet Abebe": "4635ab93c5f00572",
+      "Krste Asanović": "3ad3e9ad767bec83",
+      "Jonathan Bachrach": "ac18bcefafe0de70",
+      "Ruzena Bajcsy": "8bf895fca9579854",
+      "Peter Bartlett": "67f90a2979d9b341",
+      "Alexandre Bayen": "338cac5141db8d0d",
+      "Christian Borgs": "5d3f7f466849e057",
+      "Eric Brewer": "2ec0bd15376c8344",
+      "James O'Brien": "5d51e9d39f1fda3a",
+      "Aydin Buluç": "338cac5141db8d0d",
+      "John F. Canny": "30e8cef220b195ec",
+      "Serina Chang": "338cac5141db8d0d",
+      "Sarah Chasins": "72df44a97973cb02",
+      "Irene Chen": "3e1c3c34e92d8612",
+      "Alvin Cheung": "338cac5141db8d0d",
+      "Alessandro Chiesa": "3ad3e9ad767bec83",
+      "Phillip Colella": "5fb597e0879fb428",
+      "Natacha Crooks": "338cac5141db8d0d",
+      "David E. Culler": "c819da9f0ba66c41",
+      "Trevor Darrell": "338cac5141db8d0d",
+      "James Demmel": "36388f7cf5bfb68a",
+      "John DeNero": "04142a53c0b058a9",
+      "Anca Dragan": "ab3381c5ebcdd20c",
+      "Prabal Dutta": "338cac5141db8d0d",
+      "Alexei (Alyosha) Efros": "338cac5141db8d0d",
+      "Hany Farid": "505ae584f0fb90f6",
+      "Christopher Fletcher": "338cac5141db8d0d",
+      "Armando Fox": "338cac5141db8d0d",
+      "Jack Gallant": "ada59c5576cd71bf",
+      "Sanjam Garg": "338cac5141db8d0d",
+      "Laurent El Ghaoui": "3ad3e9ad767bec83",
+      "Ken Goldberg": "16a213891f12245e",
+      "Shafi Goldwasser": "338cac5141db8d0d",
+      "Joseph Gonzalez": "338cac5141db8d0d",
+      "Venkatesan Guruswami": "338cac5141db8d0d",
+      "Nika Haghtalab": "338cac5141db8d0d",
+      "Moritz Hardt": "67f90a2979d9b341",
+      "Björn Hartmann": "338cac5141db8d0d",
+      "Brian Harvey": "338cac5141db8d0d",
+      "Marti Hearst": "586ca0f4afc73941",
+      "Joseph M. Hellerstein": "67f90a2979d9b341",
+      "Nilah Ioannidis": "ba4f6ee2998ff4d0",
+      "Jiantao Jiao": "30e8cef220b195ec",
+      "Michael Jordan": "67f90a2979d9b341",
+      "Anthony D. Joseph": "338cac5141db8d0d",
+      "Angjoo Kanazawa": "338cac5141db8d0d",
+      "Randy H. Katz": "ea05de7862d24094",
+      "Jonathan Ragan-Kelley": "58acb7697eef284d",
+      "Kurt Keutzer": "2ec0bd15376c8344",
+      "Dan Klein": "ed948d0f3c0f89f0",
+      "Aditi Krishnapriyan": "f8ced4725d9e3f29",
+      "John D. Kubiatowicz": "4ce8ad6be082eb8b",
+      "Edward A. Lee": "d84ce55b17bdc0cc",
+      "Jason Lee": "338cac5141db8d0d",
+      "Sergey Levine": "4cd586f0fac56b88",
+      "Jennifer Listgarten": "c80df22ea661ea4f",
+      "Michael Lustig": "338cac5141db8d0d",
+      "Jitendra Malik": "338cac5141db8d0d",
+      "Jelani Nelson": "338cac5141db8d0d",
+      "Ren Ng": "338cac5141db8d0d",
+      "Christos Papadimitriou": "d84ce55b17bdc0cc",
+      "Aditya Parameswaran": "c655f4b152540846",
+      "David A. Patterson": "c709cb47774de8c2",
+      "Eric Paulos": "27e2c3e750fb5c3f",
+      "Vern Paxson": "ea05de7862d24094",
+      "Emma Pierson": "338cac5141db8d0d",
+      "Kristofer Pister": "338cac5141db8d0d",
+      "Raluca Ada Popa": "338cac5141db8d0d",
+      "Prasad Raghavendra": "338cac5141db8d0d",
+      "Kannan Ramchandran": "338cac5141db8d0d",
+      "Satish Rao": "338cac5141db8d0d",
+      "Sylvia Ratnasamy": "338cac5141db8d0d",
+      "Benjamin Recht": "338cac5141db8d0d",
+      "Jaijeet Roychowdhury": "338cac5141db8d0d",
+      "Stuart J. Russell": "338cac5141db8d0d",
+      "Anant Sahai": "338cac5141db8d0d",
+      "Nilou Salehi": "dc1e155259e18e27",
+      "Koushik Sen": "338cac5141db8d0d",
+      "Sanjit A. Seshia": "338cac5141db8d0d",
+      "Sophia Shao": "338cac5141db8d0d",
+      "Scott Shenker": "ea05de7862d24094",
+      "Jonathan Shewchuk": "ad8bb3fdb6867b5d",
+      "Alistair Sinclair": "338cac5141db8d0d",
+      "Dawn Song": "338cac5141db8d0d",
+      "Yun S. Song": "338cac5141db8d0d",
+      "Costas J. Spanos": "3ad3e9ad767bec83",
+      "Jacob Steinhardt": "64bbb2a13c40af81",
+      "Ion Stoica": "338cac5141db8d0d",
+      "Bernd Sturmfels": "3ad3e9ad767bec83",
+      "Avishay Tal": "338cac5141db8d0d",
+      "Claire Tomlin": "338cac5141db8d0d",
+      "Luca Trevisan": "6d6d65a845e54243",
+      "Doug Tygar": "b59608ec029ab21b",
+      "Umesh Vazirani": "338cac5141db8d0d",
+      "David Wagner": "338cac5141db8d0d",
+      "Allon Wagner": "338cac5141db8d0d",
+      "Martin Wainwright": "30e8cef220b195ec",
+      "Laura Waller": "338cac5141db8d0d",
+      "John Wawrzynek": "338cac5141db8d0d",
+      "Max Willsey": "338cac5141db8d0d",
+      "Adam Yala": "369f84df71e7ead7",
+      "Katherine A. Yelick": "338cac5141db8d0d",
+      "Nir Yosef": "3ad3e9ad767bec83",
+      "Bin Yu": "065359dea009e197",
+      "Stella Yu": "ff98792ec9d442fb",
+      "Thomas Griffiths": "b26307a3144ef057",
+      "Matei Zaharia": "8c674d62b4b8c250",
+      "Masayoshi Tomizuka": "eb3cb556f1917b53",
+      "Michael Mahoney": "1b0d16db7d3de144",
+      "Francesco Borrelli": "77e5fb77b5722258",
+      "Javad Lavaei": "b8435b9ee9a96590",
+      "Murat Arcak": "c1b4c9fb91ec9c03",
+      "Borivoje Nikolic": "c1b4c9fb91ec9c03",
+      "Alberto Sangiovanni-Vincentelli": "c1b4c9fb91ec9c03",
+      "Scott Moura": "0172b2a86a985064",
+      "Zuo-Jun Max Shen": "c69715073f881aa5",
+      "Somayeh Sojoudi": "f36df9fd8a8db0b5",
+      "Koushil Sreenath": "106df8524c967935",
+      "S. Shankar Sastry": "f36df9fd8a8db0b5",
+      "Zachary Pardos": "536bde6011d054f4",
+      "Jan M. Rabaey": "68275da876b0d4f7",
+      "Ali Niknejad": "f36df9fd8a8db0b5",
+      "Ali Mesbah": "095d0a524c5aae4f",
+      "Yi Ma": "f5f2cd61b00eca8c",
+      "Elad Alon": "d0d9505841dc39ee",
+      "Lin Lin": "a09303df12ddd67f",
+      "Kameshwar Poolla": "f2233be7bc9ecea7",
+      "Anil Aswani": "11b712d8b7daf70d",
+      "Venkat Anantharam": "c1b4c9fb91ec9c03",
+      "Dorit S. Hochbaum": "b72ba35505209f9e",
+      "Vladimir Stojanovic": "68275da876b0d4f7",
+      "Roberto Horowitz": "e722092e77446e4c",
+      "Thomas Courtade": "c1b4c9fb91ec9c03",
+      "Rikky Muller": "f36df9fd8a8db0b5",
+      "Hannah Stuart": "501a016709fb4eb3",
+      "Avideh Zakhor": "68275da876b0d4f7",
+      "Wesley Holliday": "87f6c94b29d91f55",
+      "Ronald S. Fearing": "f5f2cd61b00eca8c",
+      "Mark Mueller": "34a014745883ce38",
+      "Michel Maharbiz": "5d801133c4ed1b15",
+      "Stavros Tripakis": "2026402e67437f60",
+      "Xin Guo": "d1538ebcfca9086d",
+      "Duncan Callaway": "86410af927d17206",
+      "Alper Atamtürk": "54c3046056a7dc95",
+      "Marta C. González": "91d8aa76ea503fa2",
+      "Bruno Olshausen": "5868fe7eb27487ac",
+      "Negar Mehr": "02577c365035a769",
+      "Chunlei Liu": "f36df9fd8a8db0b5",
+      "Rajan Udwani": "e3ce0222cd63cecf",
+      "Coye Cheshire": "c12d7d66b8582ea4",
+      "Gopala Anumanchipalli": "f36df9fd8a8db0b5",
+      "Lining Yao": "ffe751fa46fed932",
+      "Per-Olof Persson": "6b52be78ef50bb42",
+      "Robert Brayton": "cff66b2c7215152b",
+      "Alexandra von Meier": "5d801133c4ed1b15",
+      "Shmuel Oren": "4916520919382d93",
+      "Alice Agogino": "16d27e1931038ef2",
+      "Joshua Blumenstock": "c12d7d66b8582ea4",
+      "John Chuang": "c12d7d66b8582ea4",
+      "Dor Abrahamson": "fa30ef97c6512a4a",
+      "Paul Grigas": "a2859bf81fcfa178",
+      "Shawn C. Shadden": "798442ed1941346d",
+      "Deirdre Mulligan": "c12d7d66b8582ea4",
+      "Antonio Montalbán": "72d2db2f0572f508",
+      "Jose M. Carmena": "cff66b2c7215152b",
+      "Philip Kaminsky": "e31bec61df9ebc14",
+      "Nikhil Srivastava": "a0042dd88ddf32f7",
+      "Bernhard Boser": "64924a1b1e859a61",
+      "Maggi Kelly": "e5d4579003044f70",
+      "Jun-Chau Chien": "f36df9fd8a8db0b5",
+      "Manxi Wu": "71d400b0309e756b",
+      "Terry Regier": "de2df2434671b05b",
+      "Robert Full": "d1a0d912d32f6ed9",
+      "Ian Holmes": "e2e0f1e84e104148",
+      "Michelle Hoda Wilkerson": "e037c0ca4736a61f",
+      "Ming Gu": "087409ecf0113a78",
+      "Ryan Tibshirani": "5e153b906d849734",
+      "Jenna Burrell": "c12d7d66b8582ea4",
+      "Jon Wilkening": "121246180109382f",
+      "Michael DeWeese": "411db3b09de78315",
+      "Mekhail Anwar": "c1b4c9fb91ec9c03",
+      "Michael Lindsey": "a0042dd88ddf32f7",
+      "Sayeef Salahuddin": "8f71c4169c51978d",
+      "Irfan Siddiqi": "a34e87ecb60fb986",
+      "Song Mei": "9e60659ba1e100e8",
+      "Alp Sipahigil": "11c6534a5a707d1d",
+      "Sagar Karandikar": "dca721860952f6d6",
+      "Giuseppe Loianno": "fe32ff4bc5d014ab",
+      "Guanghan Meng": "70fdf902f8d47f1c",
+      "Zaijun Chen": "e5c8754866956aa3",
+      "Alex Dimakis": "f428f4d9c038022e",
+      "Pierluigi Nuzzo": "9ede9b49ccb53e51",
+      "Lior Pachter": "65b9652103dd62f6",
+      "Elchanan Mossel": "9d57ad0be9bb6783",
+      "Tapan S. Parikh": "b15639b333f2e716",
+      "Anne Collins": "eda8a6b6505b488b",
+      "Brian A. Barsky": "077c80e4553199d7",
+      "Jerome A. Feldman": "077c80e4553199d7",
+      "Daniel Klein": "077c80e4553199d7",
+      "Carlo H. Séquin": "077c80e4553199d7",
+      "Jean Walrand": "077c80e4553199d7",
+      "John Wright": "077c80e4553199d7",
+      "Alane Suhr": "077c80e4553199d7",
+      "Sewon Min": "08fb6f59c3185e8c",
+      "Amy Pavel": "c1f2723877de969d",
+      "George Necula": "b26307a3144ef057",
+      "Niloufar Salehi": "f91edc1f04870b03",
+      "Henry Corrigan-Gibbs": "9d4dacb287550227",
+      "Jennifer Chayes": "6946945c36fbf6cf",
+      "Ahmed Alaa": "28c9485656f6abfe",
+      "David Bamman": "f064db4594a0d11a",
+      "Michael Franklin": "3a2ce930cbf81e63"
+    },
+    "sample": [
+      "Alane Suhr",
+      "Alex Dimakis",
+      "Alexandre Bayen",
+      "Antonio Montalbán",
+      "Avideh Zakhor",
+      "Avishay Tal",
+      "Brian A. Barsky",
+      "Bruno Olshausen",
+      "Costas J. Spanos",
+      "David Wagner",
+      "Deirdre Mulligan",
+      "Eric Brewer",
+      "Henry Corrigan-Gibbs",
+      "Ian Holmes",
+      "Ion Stoica",
+      "Irene Chen",
+      "Jacob Steinhardt",
+      "Jaijeet Roychowdhury",
+      "Jon Wilkening",
+      "Jonathan Bachrach",
+      "Jonathan Shewchuk",
+      "Jose M. Carmena",
+      "Jun-Chau Chien",
+      "Kameshwar Poolla",
+      "Kannan Ramchandran",
+      "Ken Goldberg",
+      "Koushil Sreenath",
+      "Kurt Keutzer",
+      "Laura Waller",
+      "Lior Pachter",
+      "Manxi Wu",
+      "Masayoshi Tomizuka",
+      "Michelle Hoda Wilkerson",
+      "Ming Gu",
+      "Negar Mehr",
+      "Nikhil Srivastava",
+      "Nilah Ioannidis",
+      "Paul Grigas",
+      "Per-Olof Persson",
+      "Philip Kaminsky",
+      "Prabal Dutta",
+      "Rajan Udwani",
+      "Rediet Abebe",
+      "Ren Ng",
+      "Roberto Horowitz",
+      "Ruzena Bajcsy",
+      "Scott Shenker",
+      "Sewon Min",
+      "Stavros Tripakis",
+      "Venkatesan Guruswami"
+    ],
+    "sample_hash": "5d59498605c5354b",
+    "reviewer": "codex-all-schools-s34-1219",
+    "verdicts": [
+      {
+        "name": "Alane Suhr",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://www.alanesuhr.com | SHA-256 9b115b25f3993acbaf6c0206a04ba1b3b1285b27678391ab87631e4820c7ddcf | \"an Assistant Professor at UC Berkeley EECS\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://www.alanesuhr.com",
+          "sha256": "9b115b25f3993acbaf6c0206a04ba1b3b1285b27678391ab87631e4820c7ddcf",
+          "quote": "an Assistant Professor at UC Berkeley EECS",
+          "observed_at": "2026-10-22T02:29:02+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Alex Dimakis",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://people.eecs.berkeley.edu/~alexdimakis/ | SHA-256 0f8d069ecc7679f356de006161977f59c691c083b068aff3e5c0273b890c1346 | \"Professor, EECS Department, UC Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://people.eecs.berkeley.edu/~alexdimakis/",
+          "sha256": "0f8d069ecc7679f356de006161977f59c691c083b068aff3e5c0273b890c1346",
+          "quote": "Professor, EECS Department, UC Berkeley",
+          "observed_at": "2026-10-31T04:16:01+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Alexandre Bayen",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://bayen.berkeley.edu/alex-bayen | SHA-256 b2d46d76e8515c25a4edc551c462abe52cfc9b1c7b926b32c4cf5545f2ed990c | \"Professor of Electrical Engineering and Computer Science , and Civil and Environmental Engineering\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. Separate source-quality follow-up OPEN: Owned page names joint EECS and CEE professorships; retain CEE as a secondary affiliation without inferring a formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://bayen.berkeley.edu/alex-bayen",
+          "sha256": "b2d46d76e8515c25a4edc551c462abe52cfc9b1c7b926b32c4cf5545f2ed990c",
+          "quote": "Professor of Electrical Engineering and Computer Science , and Civil and Environmental Engineering",
+          "observed_at": "2026-10-22T18:51:40+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Antonio Montalbán",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://math.berkeley.edu/~antonio/ | SHA-256 3597e665b1b0bda652916b5abcfbbbbe41b84030f1549e3da41182d73b4f114b | \"Professor of Mathematics.\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://math.berkeley.edu/~antonio/",
+          "sha256": "3597e665b1b0bda652916b5abcfbbbbe41b84030f1549e3da41182d73b4f114b",
+          "quote": "Professor of Mathematics.",
+          "observed_at": "2026-10-31T04:07:30+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Avideh Zakhor",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.eecs.berkeley.edu/~avz | SHA-256 c0f94547e9215d2a67559194408bc53ecd3dadb81dae4713fc2452c6524dcd2f | \"Professor Qualcomm Chair in EECS\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "http://www.eecs.berkeley.edu/~avz",
+          "sha256": "c0f94547e9215d2a67559194408bc53ecd3dadb81dae4713fc2452c6524dcd2f",
+          "quote": "Professor Qualcomm Chair in EECS",
+          "observed_at": "2026-10-31T03:54:50+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Avishay Tal",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.avishaytal.org/ | SHA-256 7050d357149fd70c94044671f41c0798d07c49cd765525bfc57a3ab11484e3cf | \"Associate Professor at the Department of Electrical Engineering and Computer Sciences at UC Berkeley.\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "http://www.avishaytal.org/",
+          "sha256": "7050d357149fd70c94044671f41c0798d07c49cd765525bfc57a3ab11484e3cf",
+          "quote": "Associate Professor at the Department of Electrical Engineering and Computer Sciences at UC Berkeley.",
+          "observed_at": "2026-10-22T19:02:00+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Brian A. Barsky",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://people.eecs.berkeley.edu/~barsky/ | SHA-256 9b3e59707a0bbbf8170766e4e9230370e1670d251c41d241404141366dce7a00 | \"PROFESSOR OF THE GRADUATE SCHOOL\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. Preserve the emeritus/graduate-school qualification; no new active appointment period is inferred. Separate source-quality follow-up OPEN: Read the owned page Faculty Affiliations list; additional named units are absent from the allocation. Preserve Professor of the Graduate School qualification.",
+        "source_evidence": {
+          "url": "https://people.eecs.berkeley.edu/~barsky/",
+          "sha256": "9b3e59707a0bbbf8170766e4e9230370e1670d251c41d241404141366dce7a00",
+          "quote": "PROFESSOR OF THE GRADUATE SCHOOL",
+          "observed_at": "2026-10-22T02:33:59+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Bruno Olshausen",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://redwood.berkeley.edu/bruno | SHA-256 f0d0f5970d5c3142153d28a2f7650107ac0e82e846225ce1e5308d8d41e36137 | \"Professor, Helen Wills Neuroscience Institute\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Separate source-quality follow-up OPEN: Owned page also names the Helen Wills Neuroscience Institute. Do not infer a formal primary appointment from title order.",
+        "source_evidence": {
+          "url": "http://redwood.berkeley.edu/bruno",
+          "sha256": "f0d0f5970d5c3142153d28a2f7650107ac0e82e846225ce1e5308d8d41e36137",
+          "quote": "Professor, Helen Wills Neuroscience Institute",
+          "observed_at": "2026-10-31T03:59:06+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Costas J. Spanos",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.eecs.berkeley.edu/Faculty/Homepages/spanos.html | SHA-256 fe8cbd999c29952616ac996ed45a582c874fb1951c613325f41b6c0697b8e452 | \"Costas J. Spanos Professor Emeritus\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. Preserve the emeritus/graduate-school qualification; no new active appointment period is inferred.",
+        "source_evidence": {
+          "url": "http://www.eecs.berkeley.edu/Faculty/Homepages/spanos.html",
+          "sha256": "fe8cbd999c29952616ac996ed45a582c874fb1951c613325f41b6c0697b8e452",
+          "quote": "Costas J. Spanos Professor Emeritus",
+          "observed_at": "2026-10-31T03:13:13+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "David Wagner",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.cs.berkeley.edu/~daw/ | SHA-256 a99fe426166e7c3b48d958ed30f6b6877716312e560bfac115a0a428565d889b | \"Professor Carl J. Penther Chair in Engineering Computer Science Division\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "http://www.cs.berkeley.edu/~daw/",
+          "sha256": "a99fe426166e7c3b48d958ed30f6b6877716312e560bfac115a0a428565d889b",
+          "quote": "Professor Carl J. Penther Chair in Engineering Computer Science Division",
+          "observed_at": "2026-10-22T18:56:18+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Deirdre Mulligan",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://knightcolumbia.org/authors/deirdre-k-mulligan | SHA-256 fe7597585670d4b29209b9ee96f519da7a91a59fc85b4691975de19d1d7e352e | \"Deirdre K. Mulligan is a professor in the School of Information at the University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://knightcolumbia.org/authors/deirdre-k-mulligan",
+          "sha256": "fe7597585670d4b29209b9ee96f519da7a91a59fc85b4691975de19d1d7e352e",
+          "quote": "Deirdre K. Mulligan is a professor in the School of Information at the University of California, Berkeley",
+          "observed_at": "2026-10-31T04:07:23+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Eric Brewer",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.cs.berkeley.edu/~brewer/ | SHA-256 9803466826ed434abb6bdc840d6b805ecb8a1f36342f4994841da74df2ca968d | \"Professor, Computer Science Division\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. The captured historical appointment/department context is preserved as dated; no continuation to2026 is inferred.",
+        "source_evidence": {
+          "url": "http://www.cs.berkeley.edu/~brewer/",
+          "sha256": "9803466826ed434abb6bdc840d6b805ecb8a1f36342f4994841da74df2ca968d",
+          "quote": "Professor, Computer Science Division",
+          "observed_at": "2026-10-22T18:46:56+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Henry Corrigan-Gibbs",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://people.eecs.berkeley.edu/~henrycg/ | SHA-256 659e43afac7068c3c11269b59db234791dfee52b0bbf6977a0a0c6faa4723897 | \"I am an associate professor in the EECS Department at UC Berkeley.\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://people.eecs.berkeley.edu/~henrycg/",
+          "sha256": "659e43afac7068c3c11269b59db234791dfee52b0bbf6977a0a0c6faa4723897",
+          "quote": "I am an associate professor in the EECS Department at UC Berkeley.",
+          "observed_at": "2026-10-22T02:30:19+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Ian Holmes",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://bioeng.berkeley.edu/people/ian-holmes | SHA-256 0c5f7e90d5c8f839e6ccb1b7d52e762324af87a6922551726aedf4603734b158 | \"2020-present Professor, Department of Bioengineering, University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://bioeng.berkeley.edu/people/ian-holmes",
+          "sha256": "0c5f7e90d5c8f839e6ccb1b7d52e762324af87a6922551726aedf4603734b158",
+          "quote": "2020-present Professor, Department of Bioengineering, University of California, Berkeley",
+          "observed_at": "2026-10-26T22:06:05+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Ion Stoica",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://people.eecs.berkeley.edu/~istoica/ | SHA-256 7016fc16ea140798d12988f4d28bf25abad910843e7701177d5f4b23b42d0496 | \"I am a Professor of Computer Science Division at University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://people.eecs.berkeley.edu/~istoica/",
+          "sha256": "7016fc16ea140798d12988f4d28bf25abad910843e7701177d5f4b23b42d0496",
+          "quote": "I am a Professor of Computer Science Division at University of California, Berkeley",
+          "observed_at": "2026-10-22T21:21:38+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Irene Chen",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://irenechen.net/ | SHA-256 15f8383daed647bdeb6e438fb25466c471a4a5ff6e7818eb702ecc0f709632ac | \"I am an Assistant Professor at UC Berkeley and UCSF in CPH , EECS , and BAIR\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Separate source-quality follow-up OPEN: CPH precedes EECS on the owned page, but order alone does not establish primary_stated. Review the recorded basis while preserving EECS.",
+        "source_evidence": {
+          "url": "https://irenechen.net/",
+          "sha256": "15f8383daed647bdeb6e438fb25466c471a4a5ff6e7818eb702ecc0f709632ac",
+          "quote": "I am an Assistant Professor at UC Berkeley and UCSF in CPH , EECS , and BAIR",
+          "observed_at": "2026-10-22T03:50:47+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Jacob Steinhardt",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://jsteinhardt.stat.berkeley.edu | SHA-256 17db21bd77178039975a3b5e7dfc2a88fb1096846cb0d47210f8e36b35e84586 | \"I am an Associate Professor of Statistics and EECS at UC Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Separate source-quality follow-up OPEN: Owned page states Statistics and EECS; distinguish a source-order reporting choice from an explicitly stated primary appointment.",
+        "source_evidence": {
+          "url": "https://jsteinhardt.stat.berkeley.edu",
+          "sha256": "17db21bd77178039975a3b5e7dfc2a88fb1096846cb0d47210f8e36b35e84586",
+          "quote": "I am an Associate Professor of Statistics and EECS at UC Berkeley",
+          "observed_at": "2026-11-09T01:38:58+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Jaijeet Roychowdhury",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://jaijeet.github.io/jrpages/index.html | SHA-256 f672d9c855312de7806230558e14565f897ed454ae16166835ea186c7135088f | \"Professor EECS Department\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://jaijeet.github.io/jrpages/index.html",
+          "sha256": "f672d9c855312de7806230558e14565f897ed454ae16166835ea186c7135088f",
+          "quote": "Professor EECS Department",
+          "observed_at": "2026-11-07T22:29:03+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Jon Wilkening",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://math.berkeley.edu/~wilken/ | SHA-256 122c2bfbeb534e0944187022c23820627f9b24af3619253c006d9f25a24aa338 | \"Jon Wilkening Professor of Mathematics Department of Mathematics\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "http://math.berkeley.edu/~wilken/",
+          "sha256": "122c2bfbeb534e0944187022c23820627f9b24af3619253c006d9f25a24aa338",
+          "quote": "Jon Wilkening Professor of Mathematics Department of Mathematics",
+          "observed_at": "2026-12-16T07:42:25+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Jonathan Bachrach",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20160104002312id_/http://www.eecs.berkeley.edu/Faculty/Lists/faculty.shtml | SHA-256 84d0e40f39a77bd160474fbe6c59393b440ad5e6d15e9b9ccbd3b86e51ef2161 | \"Jonathan Bachrach Adjunct Assistant Professor\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. The captured historical appointment/department context is preserved as dated; no continuation to2026 is inferred.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20160104002312id_/http://www.eecs.berkeley.edu/Faculty/Lists/faculty.shtml",
+          "sha256": "84d0e40f39a77bd160474fbe6c59393b440ad5e6d15e9b9ccbd3b86e51ef2161",
+          "quote": "Jonathan Bachrach Adjunct Assistant Professor",
+          "observed_at": "2026-10-22T02:41:16+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Jonathan Shewchuk",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.cs.berkeley.edu/~jrs/ | SHA-256 f6eb083d4613448212ceb823fff20b9d23262f1332f0f8aa4369c12a0bcd808c | \"Professor in Computer Science University of California at Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "http://www.cs.berkeley.edu/~jrs/",
+          "sha256": "f6eb083d4613448212ceb823fff20b9d23262f1332f0f8aa4369c12a0bcd808c",
+          "quote": "Professor in Computer Science University of California at Berkeley",
+          "observed_at": "2026-10-22T03:50:56+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Jose M. Carmena",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20160104002312id_/http://www.eecs.berkeley.edu/Faculty/Lists/faculty.shtml | SHA-256 84d0e40f39a77bd160474fbe6c59393b440ad5e6d15e9b9ccbd3b86e51ef2161 | \"Jose M. Carmena Professor\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. The captured historical appointment/department context is preserved as dated; no continuation to2026 is inferred.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20160104002312id_/http://www.eecs.berkeley.edu/Faculty/Lists/faculty.shtml",
+          "sha256": "84d0e40f39a77bd160474fbe6c59393b440ad5e6d15e9b9ccbd3b86e51ef2161",
+          "quote": "Jose M. Carmena Professor",
+          "observed_at": "2026-10-22T02:41:16+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Jun-Chau Chien",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jcchien.html | SHA-256 d1fe7543a16b80a39770d5827629468573d08692d042db5738baa946545623c5 | \"Jun-Chau Chien is an Assistant Professor of Electrical Engineering and Computer Science\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jcchien.html",
+          "sha256": "d1fe7543a16b80a39770d5827629468573d08692d042db5738baa946545623c5",
+          "quote": "Jun-Chau Chien is an Assistant Professor of Electrical Engineering and Computer Science",
+          "observed_at": "2026-10-31T04:09:00+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Kameshwar Poolla",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://www2.eecs.berkeley.edu/Faculty/Homepages/poolla.html | SHA-256 9b23cbaa1ca52d5a7d3ab46a028b9b95d1be017a1e7877eec3705809a6a7fd8e | \"Professor in the Departments of Mechanical Engineering and Electrical Engineering and Computer Sciences\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Separate source-quality follow-up OPEN: Official biography names ME and EECS professorships; EECS is absent from recorded secondary affiliations. Do not infer a formal primary from ordering.",
+        "source_evidence": {
+          "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/poolla.html",
+          "sha256": "9b23cbaa1ca52d5a7d3ab46a028b9b95d1be017a1e7877eec3705809a6a7fd8e",
+          "quote": "Professor in the Departments of Mechanical Engineering and Electrical Engineering and Computer Sciences",
+          "observed_at": "2026-10-31T03:52:25+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Kannan Ramchandran",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html | SHA-256 312d965704376011564910bc238beca8db770af4c6ba7779968979b68b851d95 | \"Kannan Ramchandran Professor\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. Native fetching reused the original cached November10 roster; retain its actual fetched_at and do not relabel it a fresh December20 capture.",
+        "source_evidence": {
+          "url": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+          "sha256": "312d965704376011564910bc238beca8db770af4c6ba7779968979b68b851d95",
+          "quote": "Kannan Ramchandran Professor",
+          "observed_at": "2026-11-10T21:30:52",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Ken Goldberg",
+        "verdict": "fail",
+        "fixed": false,
+        "evidence": "https://www2.eecs.berkeley.edu/Faculty/Homepages/goldberg.html | SHA-256 38ff46c41e5bc6f3c24961c3e486efa8a0e59c2581890a4fe6e74ffa43e3b618 | \"Professor of Industrial Engineering and Operations Research, with secondary appointments in EECS\" | The accepted EECS (CS division) home is contradicted by the official named EECS biography: IEOR is the professorship and EECS is explicitly secondary. This failed row is NOT fixed. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. Separate source-quality follow-up OPEN: Change the source-contradicted EECS home to the explicitly stated IEOR appointment; preserve explicitly named secondary appointments. The original EECS profile gives the distinction directly.",
+        "source_evidence": {
+          "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/goldberg.html",
+          "sha256": "38ff46c41e5bc6f3c24961c3e486efa8a0e59c2581890a4fe6e74ffa43e3b618",
+          "quote": "Professor of Industrial Engineering and Operations Research, with secondary appointments in EECS",
+          "observed_at": "2026-10-22T18:49:13+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Koushil Sreenath",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.me.berkeley.edu:80/people/faculty/koushil-sreenath | SHA-256 a8780613e2542d9ab9426cf366ba4adb33644f8029c8e293113c270f79fd8896 | \"Professor of Mechanical Engineering\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "http://www.me.berkeley.edu:80/people/faculty/koushil-sreenath",
+          "sha256": "a8780613e2542d9ab9426cf366ba4adb33644f8029c8e293113c270f79fd8896",
+          "quote": "Professor of Mechanical Engineering",
+          "observed_at": "2026-10-31T03:47:39+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Kurt Keutzer",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20160104002312id_/http://www.eecs.berkeley.edu/Faculty/Lists/faculty.shtml | SHA-256 84d0e40f39a77bd160474fbe6c59393b440ad5e6d15e9b9ccbd3b86e51ef2161 | \"Kurt Keutzer Professor\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. The captured historical appointment/department context is preserved as dated; no continuation to2026 is inferred.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20160104002312id_/http://www.eecs.berkeley.edu/Faculty/Lists/faculty.shtml",
+          "sha256": "84d0e40f39a77bd160474fbe6c59393b440ad5e6d15e9b9ccbd3b86e51ef2161",
+          "quote": "Kurt Keutzer Professor",
+          "observed_at": "2026-10-22T02:41:16+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Laura Waller",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html | SHA-256 312d965704376011564910bc238beca8db770af4c6ba7779968979b68b851d95 | \"Laura Waller Professor\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. Native fetching reused the original cached November10 roster; retain its actual fetched_at and do not relabel it a fresh December20 capture.",
+        "source_evidence": {
+          "url": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+          "sha256": "312d965704376011564910bc238beca8db770af4c6ba7779968979b68b851d95",
+          "quote": "Laura Waller Professor",
+          "observed_at": "2026-11-10T21:30:52",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Lior Pachter",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://pachterlab.github.io/biography.html | SHA-256 c2c5adf505281dd098c07510ba3eace5dfe60b0c940d1c416aac2bedaa226c50 | \"professor of mathematics and molecular and cellular biology with a joint appointment in computer science\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. The owned biography explicitly says Berkeley until2018 and Caltech from January2017. Preserve the overlap rather than inferring departure from the move. This is historical departmental evidence, not a PI admission or new period decision.",
+        "source_evidence": {
+          "url": "https://pachterlab.github.io/biography.html",
+          "sha256": "c2c5adf505281dd098c07510ba3eace5dfe60b0c940d1c416aac2bedaa226c50",
+          "quote": "professor of mathematics and molecular and cellular biology with a joint appointment in computer science",
+          "observed_at": "2026-12-20T00:17:15",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Manxi Wu",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://sites.google.com/view/manxi-wu/home | SHA-256 20e64f757c9e2787d39cf1be005742f9deb9fc0941062ac8111d71d101934c54 | \"I am an assistant professor of the Civil and Environmental Engineering department at University of California, Berkeley.\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://sites.google.com/view/manxi-wu/home",
+          "sha256": "20e64f757c9e2787d39cf1be005742f9deb9fc0941062ac8111d71d101934c54",
+          "quote": "I am an assistant professor of the Civil and Environmental Engineering department at University of California, Berkeley.",
+          "observed_at": "2026-10-31T04:09:30+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Masayoshi Tomizuka",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://www.me.berkeley.edu:80/people/faculty/masayoshi-tomizuka | SHA-256 892c66d8f27db5d072def06082f3183855fc7e7c9ad6bc655e09eacb1ca0c269 | \"Distinguished Professor of Mechanical Engineering\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "http://www.me.berkeley.edu:80/people/faculty/masayoshi-tomizuka",
+          "sha256": "892c66d8f27db5d072def06082f3183855fc7e7c9ad6bc655e09eacb1ca0c269",
+          "quote": "Distinguished Professor of Mechanical Engineering",
+          "observed_at": "2026-10-31T03:18:57+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Michelle Hoda Wilkerson",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://michellehoda.github.io/ | SHA-256 ddc98dce8462784e94c59e6a9df3b64206f81c384807388f3beaf173609648bc | \"I’m an Associate Professor at the UC Berkeley School of Education\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://michellehoda.github.io/",
+          "sha256": "ddc98dce8462784e94c59e6a9df3b64206f81c384807388f3beaf173609648bc",
+          "quote": "I’m an Associate Professor at the UC Berkeley School of Education",
+          "observed_at": "2026-10-23T13:20:55+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Ming Gu",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://math.berkeley.edu/~mgu/ | SHA-256 f5ab58673064b375952d1bf00b740ff78507445b63d9b0810eb8ceccc305c3f8 | \"Ming Gu 861 Evans Hall Department of Mathematics University of California Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "http://math.berkeley.edu/~mgu/",
+          "sha256": "f5ab58673064b375952d1bf00b740ff78507445b63d9b0810eb8ceccc305c3f8",
+          "quote": "Ming Gu 861 Evans Hall Department of Mathematics University of California Berkeley",
+          "observed_at": "2026-12-16T07:42:22+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Negar Mehr",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://negarmehr.com/ | SHA-256 a58180dacf319563741e3623e0e8492fc6f1f0894e0745ea239deada877f3b26 | \"I am an assistant professor in the Mechanical Engineering Department at the University of California at Berkeley.\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://negarmehr.com/",
+          "sha256": "a58180dacf319563741e3623e0e8492fc6f1f0894e0745ea239deada877f3b26",
+          "quote": "I am an assistant professor in the Mechanical Engineering Department at the University of California at Berkeley.",
+          "observed_at": "2026-10-31T03:59:13+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Nikhil Srivastava",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://math.berkeley.edu/~nikhil/ | SHA-256 12c6fe8e751869cab244782672c6a542360c47b70140bee88c521155367d2c83 | \"Professor of Mathematics\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://math.berkeley.edu/~nikhil/",
+          "sha256": "12c6fe8e751869cab244782672c6a542360c47b70140bee88c521155367d2c83",
+          "quote": "Professor of Mathematics",
+          "observed_at": "2026-11-09T01:42:06+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Nilah Ioannidis",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20260314125949id_/https://vcresearch.berkeley.edu/faculty/nilah-ioannidis | SHA-256 40090924d7e8f6d1e2eda51ac21b2fd429b537a41cf4a8e8b62d76cae94db5f9 | \"Assistant Professor Division of Computer Science (EECS)\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. Separate source-quality follow-up OPEN: Named official biography also states a joint appointment in Computational Biology; preserve it separately and do not grant new eligibility from this audit.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20260314125949id_/https://vcresearch.berkeley.edu/faculty/nilah-ioannidis",
+          "sha256": "40090924d7e8f6d1e2eda51ac21b2fd429b537a41cf4a8e8b62d76cae94db5f9",
+          "quote": "Assistant Professor Division of Computer Science (EECS)",
+          "observed_at": "2026-10-22T03:50:25+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Paul Grigas",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://grigas.ieor.berkeley.edu/ | SHA-256 127e3b0a2f8834041478ad3723b020bb446a593f170496f4d229e234cba27700 | \"Associate Professor Industrial Engineering and Operations Research University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://grigas.ieor.berkeley.edu/",
+          "sha256": "127e3b0a2f8834041478ad3723b020bb446a593f170496f4d229e234cba27700",
+          "quote": "Associate Professor Industrial Engineering and Operations Research University of California, Berkeley",
+          "observed_at": "2026-10-31T04:06:08+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Per-Olof Persson",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://persson.berkeley.edu/ | SHA-256 9fb6282beb631b69f48e511a23e7679017a658103a1a18fa5f0644a93dc6ffa3 | \"Per-Olof Persson Professor Department of Mathematics University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "http://persson.berkeley.edu/",
+          "sha256": "9fb6282beb631b69f48e511a23e7679017a658103a1a18fa5f0644a93dc6ffa3",
+          "quote": "Per-Olof Persson Professor Department of Mathematics University of California, Berkeley",
+          "observed_at": "2026-10-31T04:02:48+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Philip Kaminsky",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "http://kaminsky.ieor.berkeley.edu | SHA-256 ee612aca91153e12f30803ccb54e91a70d247cae8f8239aa6e6fb9f1a256e322 | \"Emeritus Professor of Industrial Engineering and Operations Research University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Preserve the emeritus/graduate-school qualification; no new active appointment period is inferred.",
+        "source_evidence": {
+          "url": "http://kaminsky.ieor.berkeley.edu",
+          "sha256": "ee612aca91153e12f30803ccb54e91a70d247cae8f8239aa6e6fb9f1a256e322",
+          "quote": "Emeritus Professor of Industrial Engineering and Operations Research University of California, Berkeley",
+          "observed_at": "2026-10-31T04:07:41+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Prabal Dutta",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://people.eecs.berkeley.edu/~prabal/ | SHA-256 1c8668661489a53db9118b1373512fd21ce344a1ff61a48c4a89fe4b4328ca15 | \"Prabal Dutta Professor of EECS @ University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://people.eecs.berkeley.edu/~prabal/",
+          "sha256": "1c8668661489a53db9118b1373512fd21ce344a1ff61a48c4a89fe4b4328ca15",
+          "quote": "Prabal Dutta Professor of EECS @ University of California, Berkeley",
+          "observed_at": "2026-10-22T18:53:35+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Rajan Udwani",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://rudwani.ieor.berkeley.edu | SHA-256 14d4a98bf26ddb86e6af31e140e0f745cd116dab7d9e9525f0136285b023012b | \"I am an Assistant Professor in the Industrial Engineering and Operations Research department at UC Berkeley.\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://rudwani.ieor.berkeley.edu",
+          "sha256": "14d4a98bf26ddb86e6af31e140e0f745cd116dab7d9e9525f0136285b023012b",
+          "quote": "I am an Assistant Professor in the Industrial Engineering and Operations Research department at UC Berkeley.",
+          "observed_at": "2026-10-31T03:59:35+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Rediet Abebe",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20210608092617id_/https://www.redietabebe.com/ | SHA-256 15aba302eefb01c7234991421f0c9f5026bb54514f9dc1008f78efdd66cd59a2 | \"Assistant Professor Department of Electrical Engineering and Computer Sciences University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. The captured historical appointment/department context is preserved as dated; no continuation to2026 is inferred.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20210608092617id_/https://www.redietabebe.com/",
+          "sha256": "15aba302eefb01c7234991421f0c9f5026bb54514f9dc1008f78efdd66cd59a2",
+          "quote": "Assistant Professor Department of Electrical Engineering and Computer Sciences University of California, Berkeley",
+          "observed_at": "2026-10-31T03:16:39+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Ren Ng",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yirenng.html | SHA-256 85f73ae02260fed91be3d501cd4df67cea326cc771f66deae1c3b69225cf4521 | \"Ren Ng is a professor in Electrical Engineering and Computer Science at the University of California, Berkeley.\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yirenng.html",
+          "sha256": "85f73ae02260fed91be3d501cd4df67cea326cc771f66deae1c3b69225cf4521",
+          "quote": "Ren Ng is a professor in Electrical Engineering and Computer Science at the University of California, Berkeley.",
+          "observed_at": "2026-10-22T18:55:13+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Roberto Horowitz",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://sites.google.com/berkeley.edu/prof-roberto-horowitz/ | SHA-256 5e4d3b902db4057477f3c18d6a5e9c31ac19f30ef0361e13fa5e224972acfd0e | \"Prof. Roberto Horowitz 5100A Etcheverry Hall Department of Mechanical Engineering University of California, Berkeley\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion.",
+        "source_evidence": {
+          "url": "https://sites.google.com/berkeley.edu/prof-roberto-horowitz/",
+          "sha256": "5e4d3b902db4057477f3c18d6a5e9c31ac19f30ef0361e13fa5e224972acfd0e",
+          "quote": "Prof. Roberto Horowitz 5100A Etcheverry Hall Department of Mechanical Engineering University of California, Berkeley",
+          "observed_at": "2026-10-31T03:53:32+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Ruzena Bajcsy",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20160201092218id_/http://www.eecs.berkeley.edu/~bajcsy/ | SHA-256 8f8f49bd4c72e0e6e57a41aa39bf0a157deeeb7ec537cbdf555ae627f4cc8771 | \"Professor of EECS\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. The captured historical appointment/department context is preserved as dated; no continuation to2026 is inferred.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20160201092218id_/http://www.eecs.berkeley.edu/~bajcsy/",
+          "sha256": "8f8f49bd4c72e0e6e57a41aa39bf0a157deeeb7ec537cbdf555ae627f4cc8771",
+          "quote": "Professor of EECS",
+          "observed_at": "2026-10-22T18:48:17+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Scott Shenker",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20210302054536id_/https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html | SHA-256 1ebca06af25407bacaced171bd42c960ff4078e29696bf8e64e01cb793bbff2c | \"Scott Shenker Professor\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. The captured historical appointment/department context is preserved as dated; no continuation to2026 is inferred.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20210302054536id_/https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+          "sha256": "1ebca06af25407bacaced171bd42c960ff4078e29696bf8e64e01cb793bbff2c",
+          "quote": "Scott Shenker Professor",
+          "observed_at": "2026-10-21T21:36:20",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Sewon Min",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://www.sewonmin.com/ | SHA-256 f496be6258eeb724e01b23fc36d752892dadf064358db64546ccec803faf366c | \"Assistant Professor, UC Berkeley EECS\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line.",
+        "source_evidence": {
+          "url": "https://www.sewonmin.com/",
+          "sha256": "f496be6258eeb724e01b23fc36d752892dadf064358db64546ccec803faf366c",
+          "quote": "Assistant Professor, UC Berkeley EECS",
+          "observed_at": "2026-10-22T02:29:23+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Stavros Tripakis",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://web.archive.org/web/20160104002312id_/http://www.eecs.berkeley.edu/Faculty/Lists/faculty.shtml | SHA-256 84d0e40f39a77bd160474fbe6c59393b440ad5e6d15e9b9ccbd3b86e51ef2161 | \"Stavros Tripakis Adjunct Associate Professor\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. The captured historical appointment/department context is preserved as dated; no continuation to2026 is inferred.",
+        "source_evidence": {
+          "url": "https://web.archive.org/web/20160104002312id_/http://www.eecs.berkeley.edu/Faculty/Lists/faculty.shtml",
+          "sha256": "84d0e40f39a77bd160474fbe6c59393b440ad5e6d15e9b9ccbd3b86e51ef2161",
+          "quote": "Stavros Tripakis Adjunct Associate Professor",
+          "observed_at": "2026-10-22T02:41:16+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      },
+      {
+        "name": "Venkatesan Guruswami",
+        "verdict": "pass",
+        "fixed": false,
+        "evidence": "https://people.eecs.berkeley.edu/~venkatg/ | SHA-256 b18fcbd40bb930f4827cc8430e53cb71b405f9f3488748fdc2936b450599ef52 | \"Chancellor's Professor , Department of EECS\" | Read the named faculty/owned source and institutional department context. No source read establishes a different home. This native home-audit pass applies to the evidence read, not every underlying rank, source version or tenure-line assertion. The exact old allocation version was not found in the bounded local stores; this different original does not certify the missing version. Parent-EECS evidence is not a new certification of the recorded CS/EE division or formal primary tenure line. Separate source-quality follow-up OPEN: Owned page also states Professor, Department of Mathematics, absent from recorded secondary affiliations.",
+        "source_evidence": {
+          "url": "https://people.eecs.berkeley.edu/~venkatg/",
+          "sha256": "b18fcbd40bb930f4827cc8430e53cb71b405f9f3488748fdc2936b450599ef52",
+          "quote": "Chancellor's Professor , Department of EECS",
+          "observed_at": "2026-10-22T02:29:10+00:00",
+          "original_bytes_verified": true
+        },
+        "reviewed_by": "codex-all-schools-s34-1219",
+        "seed": "e467018bd42a",
+        "sample_hash": "5d59498605c5354b"
+      }
+    ],
+    "reviewed_at": "2026-12-20T05:37:14Z"
+  },
+  "qualification": "Actual seeded50/213 independent source review. One source-established wrong home is unfixed, so the audit does not pass. Nine explicit source-quality/secondary-affiliation follow-ups remain; no appointment or eligibility decisions changed.",
+  "applied": true,
+  "beforeBackupSha256": "01e580bbc0d27d5dc15a917b5537bbf6317b9293ebfbce9af55b0952e4aafac3",
+  "afterBackupSha256": "bfef5cc42820f042b537f6931e8e4cd44c14949e315aa1ec3b242055bed29986",
+  "sourceLayerConservation": {
+    "sourceLayersUnchanged": true,
+    "tables": {
+      "frozen": {
+        "layer": {
+          "rows": 35,
+          "sha256": "5c72c2d13c0a1574ae77515907a7d3ab3a31bb1ae67f63e51bf5b2e2d2995425"
+        },
+        "evidence": {
+          "rows": 4110,
+          "sha256": "5e4206e06bfe535afb7b74998f814f5fa0cc6e00925d43df8879ec2fb503f09a"
+        },
+        "write_log": {
+          "rows": 527,
+          "sha256": "988fba9f6db611a00f906471d971f36cc43b0726f228796afa54ef8059e83bce"
+        },
+        "meta_log": {
+          "rows": 1,
+          "sha256": "e9caa881cdfbb5767c372134757afa318dfe409424ad87bdf50bfe8d8e56f89a"
+        },
+        "retract_log": {
+          "absent": true
+        }
+      },
+      "before": {
+        "layer": {
+          "rows": 35,
+          "sha256": "5c72c2d13c0a1574ae77515907a7d3ab3a31bb1ae67f63e51bf5b2e2d2995425"
+        },
+        "evidence": {
+          "rows": 4110,
+          "sha256": "5e4206e06bfe535afb7b74998f814f5fa0cc6e00925d43df8879ec2fb503f09a"
+        },
+        "write_log": {
+          "rows": 527,
+          "sha256": "988fba9f6db611a00f906471d971f36cc43b0726f228796afa54ef8059e83bce"
+        },
+        "meta_log": {
+          "rows": 1,
+          "sha256": "e9caa881cdfbb5767c372134757afa318dfe409424ad87bdf50bfe8d8e56f89a"
+        },
+        "retract_log": {
+          "absent": true
+        }
+      },
+      "after": {
+        "layer": {
+          "rows": 35,
+          "sha256": "5c72c2d13c0a1574ae77515907a7d3ab3a31bb1ae67f63e51bf5b2e2d2995425"
+        },
+        "evidence": {
+          "rows": 4110,
+          "sha256": "5e4206e06bfe535afb7b74998f814f5fa0cc6e00925d43df8879ec2fb503f09a"
+        },
+        "write_log": {
+          "rows": 527,
+          "sha256": "988fba9f6db611a00f906471d971f36cc43b0726f228796afa54ef8059e83bce"
+        },
+        "meta_log": {
+          "rows": 1,
+          "sha256": "e9caa881cdfbb5767c372134757afa318dfe409424ad87bdf50bfe8d8e56f89a"
+        },
+        "retract_log": {
+          "absent": true
+        }
+      }
+    },
+    "preexistingViewFindings": [
+      "hierarchy/berkeley/reviewed/labpage-evidence.json: differs from the berkeley evidence store. berkeley is store-sourced (schools/berkeley.toml [evidence] source = \"store\"): do NOT edit the JSON. Record the decision with `evidence_store.py record berkeley --layer labpage-evidence.json ...`, then `evidence_store.py sync berkeley`."
+    ],
+    "viewFindingsUnchanged": true,
+    "qualification": "Native audit_run is the only changed decision-store table. No source decisions or exported views were synchronized."
+  }
+}
