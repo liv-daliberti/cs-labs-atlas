@@ -9,7 +9,6 @@ import re
 import sqlite3
 import unicodedata
 import zlib
-from pathlib import Path
 from urllib.parse import urlsplit
 
 from bs4 import BeautifulSoup
@@ -58,7 +57,7 @@ def saved_profiles():
                 continue
             cols = {r[1] for r in con.execute('pragma table_info(' + table + ')')}
             url_col = 'url' if 'url' in cols else 'page_url'
-            if 'sha256' not in cols:
+            if not {'sha256', 'status'} <= cols:
                 continue
             for row in con.execute('select * from ' + table + ' where status=200 and ' + url_col + " like '%people.epfl.ch/%'"):
                 r = dict(row); url = r[url_col]; key = profile_key(url); sha = r['sha256']
