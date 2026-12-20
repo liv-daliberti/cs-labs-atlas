@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T10:53:34.521567+00:00",
+  "writtenAt": "2026-12-20T11:07:09.174102+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 25,
-  "unreadRows": 267,
-  "privateProposals": 20,
-  "readRowsWithSourceFollowups": 5,
+  "sourceContextsActuallyRead": 30,
+  "unreadRows": 262,
+  "privateProposals": 26,
+  "readRowsWithSourceFollowups": 4,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -46,14 +46,72 @@
     },
     {
       "name": "Alan Oppenheim",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Alan V. Oppenheim Ford Professor of Engineering , Electrical Engineering and Computer Science (EECS)",
       "notes": "Captured rle.mit.edu/oppenheim is an institutional RLE PI biography/card with global site navigation, not yet proven to be a custom homepage. Inspect actual person-specific outbound links for an eligible owned/group site before accepting its fallback classification; no absence or institutional-profile ownership waiver.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "0b44139eb709cb37",
       "sourceSha256": "0370c750eaf60f9c9105d8106bf3a770e975fd3829f239ad13fe0c6375c071e3",
-      "sourceUrl": "http://www.rle.mit.edu/oppenheim"
+      "sourceUrl": "http://www.rle.mit.edu/oppenheim",
+      "proposedWebsite": {
+        "url": "http://www.rle.mit.edu/dspg",
+        "sha256": "3b3d4e124d4c663f417798da1253833c4f7f1e2d49a70aab938b7e6e31c833cf",
+        "kind": "lab_site",
+        "quote": "DIGITAL SIGNAL PROCESSING GROUP Professor Alan V. Oppenheim",
+        "originalCacheSources": [
+          {
+            "person": "Alan Oppenheim",
+            "sha256": "3b3d4e124d4c663f417798da1253833c4f7f1e2d49a70aab938b7e6e31c833cf",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/sources/3b3d4e124d4c663f417798da1253833c4f7f1e2d49a70aab938b7e6e31c833cf.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://www.rle.mit.edu/dspg",
+              "final_url": "https://dsp-group.mit.edu"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:43:34+00:00",
+            "verifiedOriginalBytes": true
+          },
+          {
+            "person": "Alan Oppenheim",
+            "sha256": "3b3d4e124d4c663f417798da1253833c4f7f1e2d49a70aab938b7e6e31c833cf",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/sources/3b3d4e124d4c663f417798da1253833c4f7f1e2d49a70aab938b7e6e31c833cf.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://www.rle.mit.edu/dspg/",
+              "final_url": "https://dsp-group.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:56:01+00:00",
+            "verifiedOriginalBytes": true
+          },
+          {
+            "person": "Alan Oppenheim",
+            "sha256": "3b3d4e124d4c663f417798da1253833c4f7f1e2d49a70aab938b7e6e31c833cf",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/sources/3b3d4e124d4c663f417798da1253833c4f7f1e2d49a70aab938b7e6e31c833cf.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://dsp-group.mit.edu/",
+              "final_url": "https://dsp-group.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:56:47+00:00",
+            "verifiedOriginalBytes": true
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actually read original-linked eligible cached source and its named ownership context. The current native fetch refusal remains retained; this uses verified October2026 source bytes and makes no current live-access claim. An institutional profile is not retained as the selected homepage.",
+      "officialLinkProof": {
+        "sourceUrl": "http://www.rle.mit.edu/oppenheim",
+        "sourceSha256": "0370c750eaf60f9c9105d8106bf3a770e975fd3829f239ad13fe0c6375c071e3",
+        "anchor": "Digital Signal Processing Group",
+        "href": "http://www.rle.mit.edu/dspg",
+        "actualOriginalHtmlAnchorRead": true
+      }
     },
     {
       "name": "Alberto Rodriguez",
@@ -75,7 +133,15 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "b9d736591886fabd",
       "sourceSha256": "50edc3091213fe79091abc6c8cbf3f7d46cbfa7043537ac0c9a124677dbf7f3a",
-      "sourceUrl": "http://people.csail.mit.edu/madry/"
+      "sourceUrl": "http://people.csail.mit.edu/madry/",
+      "recoveredSourceRead": {
+        "url": "https://madry.mit.edu",
+        "sha256": "dd6327f10b380355be7b24800835b9d9d3223458dbb805f5cbd173d2b5d99e77",
+        "fetched_at": "2026-12-20T05:49:34",
+        "quote": "I am currently on leave from MIT and spending it at OpenAI.",
+        "ownershipConfirmed": true
+      },
+      "remainingSourceFollowup": "Readable actual target recovered through native policy and subject/leave context read. Final selected-URL/kind and official-link/meta-refresh evidence still need careful native authoring; no departure/end date inferred. The original wrapper is not silently replaced by a different response under its old hash."
     },
     {
       "name": "Alessandro Bonatti",
@@ -227,15 +293,59 @@
     },
     {
       "name": "Armando Solar-Lezama",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Armando Solar-Lezama Professor",
       "notes": "Actual selected CSAIL/user/1792 page is an institutional PI profile, not yet an eligible custom homepage. Its verified original has Website href http://people.csail.mit.edu/asolar/ and a Computer-Aided Programming research-group link. Resolve those actual links through existing caches/native permissions; do not call the profile a homepage or assert no website exists.",
       "discoveredWebsite": "http://people.csail.mit.edu/asolar/",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "8cf6980cda2ac0b4",
       "sourceSha256": "2d50783e0abb814893deecd94fbe4633d044c4eea6c1f4cb1d9fd7437e477d5b",
-      "sourceUrl": "http://www.csail.mit.edu/user/1792"
+      "sourceUrl": "http://www.csail.mit.edu/user/1792",
+      "proposedWebsite": {
+        "url": "http://people.csail.mit.edu/asolar/",
+        "sha256": "ba33876b6412e07b78af8b501bd12db598fd93167f57acde0c659e343a6aa228",
+        "kind": "pi_homepage",
+        "quote": "Armando Solar-Lezama Distinguished Professor of Computing MIT Schwarzman College of Computing",
+        "originalCacheSources": [
+          {
+            "person": "Armando Solar-Lezama",
+            "sha256": "ba33876b6412e07b78af8b501bd12db598fd93167f57acde0c659e343a6aa228",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/sources/ba33876b6412e07b78af8b501bd12db598fd93167f57acde0c659e343a6aa228.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/asolar/",
+              "final_url": "https://people.csail.mit.edu/asolar/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:44:08+00:00",
+            "verifiedOriginalBytes": true
+          },
+          {
+            "person": "Armando Solar-Lezama",
+            "sha256": "ba33876b6412e07b78af8b501bd12db598fd93167f57acde0c659e343a6aa228",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/sources/ba33876b6412e07b78af8b501bd12db598fd93167f57acde0c659e343a6aa228.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/asolar/",
+              "final_url": "https://people.csail.mit.edu/asolar/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:44:19+00:00",
+            "verifiedOriginalBytes": true
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actually read original-linked eligible cached source and its named ownership context. The current native fetch refusal remains retained; this uses verified October2026 source bytes and makes no current live-access claim. An institutional profile is not retained as the selected homepage.",
+      "officialLinkProof": {
+        "sourceUrl": "http://www.csail.mit.edu/user/1792",
+        "sourceSha256": "2d50783e0abb814893deecd94fbe4633d044c4eea6c1f4cb1d9fd7437e477d5b",
+        "anchor": "Website",
+        "href": "http://people.csail.mit.edu/asolar/",
+        "actualOriginalHtmlAnchorRead": true
+      }
     },
     {
       "name": "Arvind",
@@ -294,7 +404,69 @@
       "sourceRegisterFingerprint": "2db3df15ee360d0e",
       "sourceSha256": "e818c16bcacde1b37157a9850abd637248a0769dd429808b8fddcab48d0302ef",
       "sourceUrl": "https://www.csail.mit.edu/people?person%5B0%5D=role%3A299"
+    },
+    {
+      "name": "Bart Van Parys",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "notes": "Actually read captured owned vanparys.xyz root f0006227 and student page448d04cb: root identifies senior researcher in CWI Amsterdam stochastics, with no MIT text; own current/former members are listed separately. This supports a current-other-institution qualification, not an MIT departure date or absence of historical MIT website ties. Check the dated source ladder/older MIT link evidence before retaining the stronger pi_left_school_site_moved reason; no fresh ORCID contact.",
+      "additionalSourceEvidence": [
+        {
+          "url": "https://www.vanparys.xyz",
+          "sha256": "f0006227bcc7b29e0c7d09423610985bce7138280c75754f95113770588ab8f0",
+          "quote": "I am a senior researcher in the stochastics group"
+        }
+      ],
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "ae1e6a0fb14ef678",
+      "sourceSha256": "957a3e6f7f080e7080742b66fcc429a1bc173b04000223b5a0048b7182418998",
+      "sourceUrl": "https://catalog.mit.edu/schools/sloan-management/management/"
+    },
+    {
+      "name": "Berthold Horn",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Berthold K.P. Horn Professor of Computer Science and Engineering",
+      "notes": "Actual named academic homepage on people.csail gives MIT/EECS/CSAIL, contact and personal academic navigation. Retain homepage fallback; academic plus hobby links do not constitute a new research-group roster or institution/period decision.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "0e6478acaff0c842",
+      "sourceSha256": "a003be4d660ee447e80e26814072e19b8f0d3d0a4f615745b7cc3639535f07a6",
+      "sourceUrl": "http://people.csail.mit.edu/bkph"
+    },
+    {
+      "name": "Bonnie Berger",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Bonnie Berger is the Simons Professor of Mathematics at MIT and serves as head of Computation and Biology group",
+      "notes": "Actual Home Page names the professor and Computation and Biology leadership. Keep selected personal academic homepage with the linked group/leadership context preserved; no generic group-membership/biography language is treated as a current own-member list or new admission.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "cb0c663624f635ea",
+      "sourceSha256": "d2779ddfbd9b56472df6b095d51c8385067fbd6dc4db7073ff52018ad27aed1c",
+      "sourceUrl": "https://people.csail.mit.edu/bab/"
+    },
+    {
+      "name": "Boris Katz",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Boris Katz is a Principal Research Scientist at the MIT Computer Science and Artificial Intelligence Laboratory and head of the Laboratory's InfoLab Group",
+      "notes": "Actual named Home Page states Principal Research Scientist and InfoLab head, with MIT contact. Keep personal homepage and nonregular role qualification; named group/research claims and CBMM memberships are not new regular professorship, sole ownership of shared collectives or an appointment span.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "88ae4318044f28f3",
+      "sourceSha256": "1ab0d757a957bbad643b09611330aa47c7baaa5ec1b4224c7a37e4fe5a079951",
+      "sourceUrl": "https://people.csail.mit.edu/boris/boris.html"
+    },
+    {
+      "name": "Brian Williams",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Research Group Model-Based Embedded and Robotics Systems Group",
+      "notes": "Actual selected institutional research-group page is explicitly a group page, lists Brian Williams and Eric Timmons as group members, and links the group website. Correct personal-homepage reason to lab_site while retaining shared ownership and source dates; the Last updated2018 label is not a current2026 membership/leadership renewal or a precise employment endpoint.",
+      "listsMembers": true,
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "1d5a233d4f5eeb13",
+      "sourceSha256": "03d3e2f5664b848075828f448db83a07a621868ec3c21ef61ecf9598b9fe3d1b",
+      "sourceUrl": "https://www.csail.mit.edu/research/model-based-embedded-and-robotics-systems-group"
     }
   ],
-  "limitation": "Partial private source-reading notes only. Remaining267 rows are unread; five read rows need more source work. Twenty proposals have no canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
+  "limitation": "Partial private source-reading notes only. Remaining262 rows are unread; four read rows need source or final authoring followups. Twenty-six proposals have no canonical source writes or independent verdicts. Original-linked cached sources retain their actual observation dates and current access refusals. Whole class and fresh independent audit remain open."
 }
