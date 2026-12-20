@@ -88,68 +88,84 @@ def capture(baseline, prior, original_site, site, output, workers=2):
     old_cohorts = P.read_json(baseline.parent / "reconciled/copy-reconciliation.json")["cohortDifferences"]
     changed = [sid for sid, differences in old_cohorts.items() if differences]
     commit = os.environ.get("CS_ATLAS_SNAPSHOT_COMMIT") or subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
-    measurements, jobs = {}, []
-    for sid in changed:
-        checkpoint = output / 'measurements' / (sid + '.json')
-        previous_row = P.read_json(checkpoint) if checkpoint.exists() else None
-        if previous_row and previous_row.get('source_code_commit') == commit and all(
-                Path(previous_row['sources'][name]).is_file() and R.file_hash(Path(previous_row['sources'][name])) == sha
-                for name, sha in previous_row['source_sha256'].items()):
-            measurements[sid] = previous_row
-        else:
-            jobs.append((sid, baseline_rows[sid]['label'], str(output), commit))
-    with ProcessPoolExecutor(max_workers=workers, mp_context=multiprocessing.get_context("fork")) as pool:
-        measurements.update(dict(pool.map(measure_school, jobs)))
     composite = output / "native-inputs"
-    for name, entry in original_manifest["files"].items():
-        if name.startswith(("hierarchy/", "charters/")):
-            copy_checked(old_inputs / name, composite / name, entry["sha256"])
-    shared = json.loads(AP.data("home-departments.json").read_text())
-    homes = [row for row in P.read_json(composite / "hierarchy/home-departments.json") if row.get("school") not in changed]
-    reviews = P.read_json(composite / "hierarchy/zero-paper-review.json")
-    incoming_reviews = P.read_json(AP.data("zero-paper-review.json"))
-    for sid in changed:
-        row = measurements[sid]
-        for name in ("pis.json", "students.json", "report.json", "lab_papers.jsonl.gz", "student_papers.jsonl.gz"):
-            expected = row["source_sha256"].get(name)
-            copy_checked(AP.data(name, sid), composite / "hierarchy" / sid / name, expected)  # route-ok: frozen publication layout
-        local = AP.data("home-departments-school.json", sid)
-        local_rows = P.read_json(local) if local.exists() else []
-        if local.exists():
-            copy_checked(local, composite / 'hierarchy' / sid / 'home-departments.json', row['source_sha256'].get('home-departments-school.json'))  # route-ok: frozen publication layout
-        homes.extend(HOMES.merge_rows(shared, local_rows, sid))
-        copy_checked(AP.SCHOOL_CONFIGS / (sid + ".toml"), composite / "charters" / (sid + ".toml"))
-        for name in ("lab-websites.json", "gap-evidence.json", "publication-holds.json"):
-            source = AP.data(name, sid) if name == 'lab-websites.json' else AP.reviewed_path(name, sid)
-            target = composite / "hierarchy" / sid / name  # route-ok: frozen publication layout
-            if source.exists():
-                copy_checked(source, target, row["source_sha256"].get(name))
-            elif target.exists():
-                target.unlink()
-        reviews[sid] = incoming_reviews.get(sid, {})
-    R.write_json(composite / "hierarchy/home-departments.json", homes)
-    R.write_json(composite / "hierarchy/zero-paper-review.json", reviews)
-    import zero_paper_ledger as zero
-    old_h, old_schools = zero.H, zero.SCHOOLS
-    try:
-        zero.H, zero.SCHOOLS = composite / "hierarchy", list(baseline_rows)
-        # Native diagnosis is read-only outside this captured input directory.
-        import contextlib
-        with open(os.devnull, "w") as sink, contextlib.redirect_stdout(sink):
-            zero.main()
-    finally:
-        zero.H, zero.SCHOOLS = old_h, old_schools
-    files = {str(p.relative_to(composite)): {"bytes": p.stat().st_size, "sha256": R.file_hash(p)} for p in composite.rglob("*") if p.is_file()}
-    native_manifest = {**original_manifest, "publication": "interim-cohorts-20261220.3", "schools": list(baseline_rows),
-                       "refreshedSchools": changed, "retainedInputManifestSha256": R.file_hash(prior / "publication-inputs.json"),
-                       "inProgress": True, "reviewComplete": False, "files": files}
-    for sid in changed:
-        report = P.read_json(composite / 'hierarchy' / sid / 'report.json')  # route-ok: frozen publication layout
-        code = report.get('provenance', {}).get('code', {})
-        if not code.get('commit') or (code.get('dirty') and not code.get('diff_sha256')):
-            raise ValueError('Native source provenance is incomplete: ' + sid)
-        native_manifest['sources'][sid] = {'builtAt': report.get('builtAt'), 'code': code}
-    R.write_json(composite / "MANIFEST.json", native_manifest)
+    if (composite / "MANIFEST.json").exists():
+        native_manifest = P.read_json(composite / "MANIFEST.json")
+        if set(native_manifest.get("refreshedSchools", [])) != set(changed):
+            raise ValueError("Frozen cohort scope changed")
+        for name, entry in native_manifest["files"].items():
+            path = composite / name
+            if path.stat().st_size != entry["bytes"] or R.file_hash(path) != entry["sha256"]:
+                raise ValueError("Frozen native input changed: " + name)
+        measurements = {sid: P.read_json(output / "measurements" / (sid + ".json")) for sid in changed}
+        print(json.dumps({"reusedFrozenNativeCohorts": changed}), flush=True)
+    else:
+        measurements, jobs = {}, []
+        for sid in changed:
+            checkpoint = output / 'measurements' / (sid + '.json')
+            previous_row = P.read_json(checkpoint) if checkpoint.exists() else None
+            if previous_row and previous_row.get('source_code_commit') == commit and all(
+                    Path(previous_row['sources'][name]).is_file() and R.file_hash(Path(previous_row['sources'][name])) == sha
+                    for name, sha in previous_row['source_sha256'].items()):
+                measurements[sid] = previous_row
+            else:
+                jobs.append((sid, baseline_rows[sid]['label'], str(output), commit))
+        with ProcessPoolExecutor(max_workers=workers, mp_context=multiprocessing.get_context("fork")) as pool:
+            measurements.update(dict(pool.map(measure_school, jobs)))
+        composite = output / "native-inputs"
+        for name, entry in original_manifest["files"].items():
+            if name.startswith(("hierarchy/", "charters/")):
+                copy_checked(old_inputs / name, composite / name, entry["sha256"])
+        shared = json.loads(AP.data("home-departments.json").read_text())
+        homes = [row for row in P.read_json(composite / "hierarchy/home-departments.json") if row.get("school") not in changed]
+        reviews = P.read_json(composite / "hierarchy/zero-paper-review.json")
+        incoming_reviews = P.read_json(AP.data("zero-paper-review.json"))
+        for sid in changed:
+            row = measurements[sid]
+            for name in ("pis.json", "students.json", "report.json", "lab_papers.jsonl.gz", "student_papers.jsonl.gz"):
+                expected = row["source_sha256"].get(name)
+                copy_checked(AP.data(name, sid), composite / "hierarchy" / sid / name, expected)  # route-ok: frozen publication layout
+            local = AP.data("home-departments-school.json", sid)
+            local_rows = P.read_json(local) if local.exists() else []
+            if local.exists():
+                copy_checked(local, composite / 'hierarchy' / sid / 'home-departments.json', row['source_sha256'].get('home-departments-school.json'))  # route-ok: frozen publication layout
+            homes.extend(HOMES.merge_rows(shared, local_rows, sid))
+            copy_checked(AP.SCHOOL_CONFIGS / (sid + ".toml"), composite / "charters" / (sid + ".toml"))
+            for name in ("lab-websites.json", "gap-evidence.json", "publication-holds.json"):
+                source = AP.data(name, sid) if name == 'lab-websites.json' else AP.reviewed_path(name, sid)
+                target = composite / "hierarchy" / sid / name  # route-ok: frozen publication layout
+                if source.exists():
+                    copy_checked(source, target, row["source_sha256"].get(name))
+                elif target.exists():
+                    target.unlink()
+            reviews[sid] = incoming_reviews.get(sid, {})
+        R.write_json(composite / "hierarchy/home-departments.json", homes)
+        R.write_json(composite / "hierarchy/zero-paper-review.json", reviews)
+        import zero_paper_ledger as zero
+        old_h, old_schools = zero.H, zero.SCHOOLS
+        try:
+            zero.H, zero.SCHOOLS = composite / "hierarchy", list(baseline_rows)
+            # Native diagnosis is read-only outside this captured input directory.
+            import contextlib
+            with open(os.devnull, "w") as sink, contextlib.redirect_stdout(sink):
+                zero.main()
+        finally:
+            zero.H, zero.SCHOOLS = old_h, old_schools
+        files = {str(p.relative_to(composite)): {"bytes": p.stat().st_size, "sha256": R.file_hash(p)} for p in composite.rglob("*") if p.is_file()}
+        native_manifest = {**original_manifest, "publication": "interim-cohorts-20261220.3", "schools": list(baseline_rows),
+                           "refreshedSchools": changed, "retainedInputManifestSha256": R.file_hash(prior / "publication-inputs.json"),
+                           "inProgress": True, "reviewComplete": False, "files": files}
+        for sid in changed:
+            report = P.read_json(composite / 'hierarchy' / sid / 'report.json')  # route-ok: frozen publication layout
+            code = report.get('provenance', {}).get('code', {})
+            if not code.get('commit') or (code.get('dirty') and not code.get('diff_sha256')):
+                raise ValueError('Native source provenance is incomplete: ' + sid)
+            native_manifest['sources'][sid] = {'builtAt': report.get('builtAt'), 'code': code}
+        R.write_json(composite / "MANIFEST.json", native_manifest)
+    # Scope generation needs every retained public asset, including small
+    # university shards absent from the source archive's large-object chunks.
+    for name, expected in P.read_json(prior / "asset-index.json")["assets"].items():
+        copy_checked(original_site / "atlas" / name, site / "atlas" / name, expected)
     node = Path(getattr(AP, 'NODE', AP.ENV / 'site-node')) / 'bin/node'
     subprocess.run([str(node), str(site / 'scripts/source-atlas-assets.mjs'), 'restore'], cwd=site, check=True)
     data = site / "atlas/data"
