@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T13:33:20.545804+00:00",
+  "writtenAt": "2026-12-20T13:40:33.085995+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 238,
-  "readRowsWithSourceFollowups": 54,
+  "privateProposals": 244,
+  "readRowsWithSourceFollowups": 48,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -502,10 +502,10 @@
     },
     {
       "name": "Bruce Tidor",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "PI Core/Dual Bruce Tidor Professor",
-      "notes": "Actual selected CSAIL/user/801 body is an institutional profile with Related Links Website and a Tidor Lab group lead. It is not a custom homepage. Extract the actual anchor and resolve verified cached owned/group source before replacing it; no profile-card-as-homepage exception.",
+      "notes": "Actual named institutional Tidor Lab group page identifies Research Group Tidor Lab and Members Bruce Tidor within MIT CSAIL; this is a group overview, not the per-person CSAIL card. Actual Website link points to groups.csail.mit.edu/tidor, whose observed final root says Tidor Lab without Bruce full name. Select the named first-party group overview with its actual group heading, retain separate external root link and current mit.edu/tidor native refusal. No personal-homepage classification, missing-name waiver or sole-leader inference.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "c01559052a3e66e5",
       "sourceSha256": "5cc225063f1dc7e619a39a6ee3f8de76e2ad3272ed2d5466a3d414dc351628cc",
@@ -515,7 +515,34 @@
         "url": "http://groups.csail.mit.edu/tidor/",
         "notes": "Actual cached groups.csail/tidor response redirects to tidor.csail and says The Tidor Lab, but this root does not print Bruce full name. Actual named CSAIL card Website href is mit.edu/tidor, a distinct unobserved redirect; its Tidor Lab link is to an institutional research card. Need a real named ownership/link chain; do not equate different hosts/paths."
       },
-      "remainingSourceFollowup": "Actual cached groups.csail/tidor response redirects to tidor.csail and says The Tidor Lab, but this root does not print Bruce full name. Actual named CSAIL card Website href is mit.edu/tidor, a distinct unobserved redirect; its Tidor Lab link is to an institutional research card. Need a real named ownership/link chain; do not equate different hosts/paths."
+      "remainingSourceFollowup": "Actual cached groups.csail/tidor response redirects to tidor.csail and says The Tidor Lab, but this root does not print Bruce full name. Actual named CSAIL card Website href is mit.edu/tidor, a distinct unobserved redirect; its Tidor Lab link is to an institutional research card. Need a real named ownership/link chain; do not equate different hosts/paths.",
+      "initialSourceFollowupNotes": "Actual selected CSAIL/user/801 body is an institutional profile with Related Links Website and a Tidor Lab group lead. It is not a custom homepage. Extract the actual anchor and resolve verified cached owned/group source before replacing it; no profile-card-as-homepage exception.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://www.csail.mit.edu/research/tidor-lab",
+        "sha256": "d650cff83fb2d896e1dbd79574773f13870c73e72d709db31d765affcc4d5c75",
+        "kind": "lab_site",
+        "quote": "Members Bruce Tidor",
+        "originalCacheSources": [
+          {
+            "person": "Bruce Tidor",
+            "target": "https://www.csail.mit.edu/research/tidor-lab",
+            "sha256": "d650cff83fb2d896e1dbd79574773f13870c73e72d709db31d765affcc4d5c75",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-collection/sources/d650cff83fb2d896e1dbd79574773f13870c73e72d709db31d765affcc4d5c75.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://www.csail.mit.edu/research/tidor-lab"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T08:28:33",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual Tidor Lab href in named CSAIL original5cc225063f1d"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original collected/reused through native policy33028246 and read by source author. Private proposal only; full native source/classification authoring, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Caroline Uhler",
@@ -537,7 +564,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "0ee0bfa6890227c5",
       "sourceSha256": "5dd46e4f00e63c80417d1f1620184a326901273f7a9b06f24d35d84d03b0400e",
-      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/urban-studies-planning/"
+      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/urban-studies-planning/",
+      "guardedCollectedFollowupRead": {
+        "sha256": "19a2e1630a83ab97271d9794df681d3f66d96722c78873391a29e99d77d60cc3",
+        "url": "https://dataplusfeminism.mit.edu/",
+        "notes": "Actual guarded original of linked Data+Feminism Lab root is JS-empty except title. Named DUSP profile actually read and links the lab, but title-only root does not satisfy full named source ownership. Use established native JS rendering if permitted or actual linked personal source; do not certify an unread dynamic body."
+      },
+      "remainingSourceFollowup": "Actual guarded original of linked Data+Feminism Lab root is JS-empty except title. Named DUSP profile actually read and links the lab, but title-only root does not satisfy full named source ownership. Use established native JS rendering if permitted or actual linked personal source; do not certify an unread dynamic body."
     },
     {
       "name": "Cathy Wu",
@@ -1258,7 +1291,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "049d1c2f5fe18e2e",
       "sourceSha256": "88215223f121f8b88c51835662d095b13af20e738658612a5870fb08a9fff9fe",
-      "sourceUrl": "https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/"
+      "sourceUrl": "https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/",
+      "guardedCollectedFollowupRead": {
+        "sha256": "5f0da458cc7ba7fc02a7468b86712728f4f2748a06bcad549e9f49d7453b7cdd",
+        "url": "https://eaps.mit.edu/people/faculty/dara-entekhabi/",
+        "notes": "Actual EAPS profile names Entekhabi and explicitly states Primary Appointment Civil and Environmental Engineering. This is a school profile, not an owned homepage or absence proof; actual website/source ladder still required, with primary-vs-EAPS unit distinction retained."
+      },
+      "remainingSourceFollowup": "Actual EAPS profile names Entekhabi and explicitly states Primary Appointment Civil and Environmental Engineering. This is a school profile, not an owned homepage or absence proof; actual website/source ladder still required, with primary-vs-EAPS unit distinction retained."
     },
     {
       "name": "David Clark",
@@ -1754,7 +1793,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "faed64efb3272cc0",
       "sourceSha256": "291e7e9a40eb23f4989bac2315537376a4322008329ce1b1655a13978d141e6d",
-      "sourceUrl": "https://catalog.mit.edu/schools/science/brain-cognitive-sciences/"
+      "sourceUrl": "https://catalog.mit.edu/schools/science/brain-cognitive-sciences/",
+      "guardedCollectedFollowupRead": {
+        "sha256": "016c373e099ff1bb2b735e1c8b784eda794d2e05bfb5b1ff24a8dc194705e6af",
+        "url": "https://imes.mit.edu/people/brown-emery",
+        "notes": "Actual named IMES original identifies MIT HST/ComputationalNeuroscience and other institutional roles, and literally links Neuroscience Statistics Research Lab to http://www.neurostat.mit.edu/. Need named owned lab source before replacing catalog-only absence."
+      },
+      "remainingSourceFollowup": "Actual named IMES original identifies MIT HST/ComputationalNeuroscience and other institutional roles, and literally links Neuroscience Statistics Research Lab to http://www.neurostat.mit.edu/. Need named owned lab source before replacing catalog-only absence."
     },
     {
       "name": "Emilio Frazzoli",
@@ -2300,10 +2345,10 @@
     },
     {
       "name": "Jack Dennis",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "Jack Dennis",
-      "notes": "Actually read the person-specific official CSAIL directory API record: Emeritus, Professor Emeritus, /person/jack-dennis. Public directory name/title identifies him, but does not prove no owned homepage. Need actual profile outbound website and cached source ladder; preserve emeritus qualification and no new active appointment.",
+      "notes": "Actual custom /Users/dennis/biography.htm page names Jack B. Dennis and emeritus MIT professorship. Personal-path precedence applies. Root directory listing is not retained as the named homepage. Historical biography/career statements remain qualified; no current active appointment or mentorship interval is inferred.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "c8f21633ae34fdcf",
       "sourceSha256": "43d0bf47177178089cf64240b0dc935b9ece1edde0dbc17563c0d7fa3fb73e2f",
@@ -2313,7 +2358,38 @@
         "url": "http://csg.csail.mit.edu/Users/dennis/",
         "notes": "Actual cached /Users/dennis directory source is an Apache Index of /Users/dennis containing biography.htm/index.htm, not a readable named Jack Dennis academic homepage. Do not count directory filenames as full owner-name or appointment proof; actual discovered biography/index target remains a source lead."
       },
-      "remainingSourceFollowup": "Actual cached /Users/dennis directory source is an Apache Index of /Users/dennis containing biography.htm/index.htm, not a readable named Jack Dennis academic homepage. Do not count directory filenames as full owner-name or appointment proof; actual discovered biography/index target remains a source lead."
+      "remainingSourceFollowup": "Actual cached /Users/dennis directory source is an Apache Index of /Users/dennis containing biography.htm/index.htm, not a readable named Jack Dennis academic homepage. Do not count directory filenames as full owner-name or appointment proof; actual discovered biography/index target remains a source lead.",
+      "initialSourceFollowupNotes": "Actually read the person-specific official CSAIL directory API record: Emeritus, Professor Emeritus, /person/jack-dennis. Public directory name/title identifies him, but does not prove no owned homepage. Need actual profile outbound website and cached source ladder; preserve emeritus qualification and no new active appointment.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://csg.csail.mit.edu/Users/dennis/biography.htm",
+        "sha256": "cfeb66add742068f776f9a6060313206959e78e34db75f2d7828f0c91d013cb6",
+        "kind": "pi_homepage",
+        "quote": "Jack B. Dennis is Professor of Computer Science and Engineering, Emeritus, at M.I.T.",
+        "originalCacheSources": [
+          {
+            "person": "Jack Dennis",
+            "target": "https://csg.csail.mit.edu/Users/dennis/biography.htm",
+            "sha256": "cfeb66add742068f776f9a6060313206959e78e34db75f2d7828f0c91d013cb6",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-collection/sources/cfeb66add742068f776f9a6060313206959e78e34db75f2d7828f0c91d013cb6.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://csg.csail.mit.edu/Users/dennis/biography.htm"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T08:28:36",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual biography.htm href in saved directory original2dd5db9fe43b"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original collected/reused through native policy33028246 and read by source author. Private proposal only; full native source/classification authoring, source freeze and fresh different-reviewer audit remain required.",
+      "proposedNameFormReview": {
+        "form": "Jack B. Dennis",
+        "why": "Literal custom biography prints canonical given name/surname with middle initial B. and emeritus MIT professorship. No identity rename or owner-name waiver."
+      }
     },
     {
       "name": "Jacob Andreas",
@@ -3345,10 +3421,10 @@
     },
     {
       "name": "Michael Stonebraker",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "PI Core/Dual Michael Stonebraker Adjunct Professor",
-      "notes": "Actual numeric CSAIL/user1547 is an institutional profile with shared Data Systems projects and Stonebraker/Madden leadership. Need actual own/homepage/group href and cached named source before replacement; preserve adjunct and shared leadership without sole-lab or regular-rank inference.",
+      "notes": "Actual MIT Data Systems Group People page names Michael Stonebraker among multiple Faculty and retains Associated/Postdoctoral/Doctoral/Affiliate/Alumni categories. Root actual People link is established. Select named group-owned roster rather than an institutional per-person card or un-named root. Preserve multi-PI/shared group and adjunct qualifications; no sole lab, student-adviser relationship or new admission.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "94e5cb098358e691",
       "sourceSha256": "ddd479f5e76486f5beba2d80c5ac78743606b348728bfca4484c163fdbba2ec0",
@@ -3358,7 +3434,34 @@
         "url": "http://db.lcs.mit.edu/",
         "notes": "Actual stored db.lcs MIT Data Systems Group root does not name Michael Stonebraker in its read ownership context. Literal People href http://db.lcs.mit.edu/people/ needs a named group source; shared DSG identity alone cannot substitute for individual ownership proof."
       },
-      "remainingSourceFollowup": "Actual stored db.lcs MIT Data Systems Group root does not name Michael Stonebraker in its read ownership context. Literal People href http://db.lcs.mit.edu/people/ needs a named group source; shared DSG identity alone cannot substitute for individual ownership proof."
+      "remainingSourceFollowup": "Actual stored db.lcs MIT Data Systems Group root does not name Michael Stonebraker in its read ownership context. Literal People href http://db.lcs.mit.edu/people/ needs a named group source; shared DSG identity alone cannot substitute for individual ownership proof.",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1547 is an institutional profile with shared Data Systems projects and Stonebraker/Madden leadership. Need actual own/homepage/group href and cached named source before replacement; preserve adjunct and shared leadership without sole-lab or regular-rank inference.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "http://db.lcs.mit.edu/people/",
+        "sha256": "214117a13ceca1e87af0324166040dd8be6760888c847dc0f6e09dd542d378dc",
+        "kind": "lab_site",
+        "quote": "Faculty Michael Cafarella Tim Kraska Sam Madden Michael Stonebraker",
+        "originalCacheSources": [
+          {
+            "person": "Michael Stonebraker",
+            "target": "http://db.lcs.mit.edu/people/",
+            "sha256": "214117a13ceca1e87af0324166040dd8be6760888c847dc0f6e09dd542d378dc",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-collection/sources/214117a13ceca1e87af0324166040dd8be6760888c847dc0f6e09dd542d378dc.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "http://db.lcs.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T08:28:53",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual People href in saved group original8202de0615d9"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original collected/reused through native policy33028246 and read by source author. Private proposal only; full native source/classification authoring, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Mina Konakovic Lukovic",
@@ -3509,7 +3612,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "7fdc8e79d3bfc2be",
       "sourceSha256": "2a897a3cd7ec1e759ea369c8061a32f71d782a3782a3c6955fc3e56a829f126a",
-      "sourceUrl": "https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/"
+      "sourceUrl": "https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/",
+      "guardedCollectedFollowupRead": {
+        "sha256": "43194bc1a442583b78b1254c76296d3007b5f33420b5881761ec2e3d5bf62442",
+        "url": "https://aeroastro.mit.edu/people/nancy-leveson/",
+        "notes": "Actual AeroAstro profile original captured with Engineering Systems Lab/Partnership links; need person-specific role block and actual lab-site source before qualified source outcome. Department navigation Communication Lab is not her lab."
+      },
+      "remainingSourceFollowup": "Actual AeroAstro profile original captured with Engineering Systems Lab/Partnership links; need person-specific role block and actual lab-site source before qualified source outcome. Department navigation Communication Lab is not her lab."
     },
     {
       "name": "Nancy Lynch",
@@ -4225,10 +4334,10 @@
     },
     {
       "name": "Rafael Gomez-Bombarelli",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "LEARNING MATTER",
-      "notes": "Actual selected Learning Matter MIT group root has group identity/research but does not print Rafael/Gomez-Bombarelli in its read body. Need actual The Team anchor and named original owner/member context, or eligible owned page, before certifying selected-source ownership. Hostname alone is not a name waiver.",
+      "notes": "Actual own Learning Matter Team page names Rafael Gomez-Bombarelli as Principal Investigator and separates current postdocs/students/visitors/undergrads and alumni, with MIT context. Root The Team anchor and named DMSE Learning Matter Lab link were actually read. Select actual group-owned named roster source; no member admission, period interpolation or sole institute ownership.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "876ac70df6cb55ed",
       "sourceSha256": "aa62f2dbdccd50e7ca48d0b4eddce39d22c7bffe1bd149cad49409344720822b",
@@ -4238,7 +4347,34 @@
         "url": "https://gomezbombarelli.mit.edu/",
         "notes": "Actual Learning Matter group root still lacks Rafael full name, but literal The Team href is https://gomezbombarelli.mit.edu/team/. The named team source remains required; recruiting Rafa alone cannot waive owner-name proof."
       },
-      "remainingSourceFollowup": "Actual Learning Matter group root still lacks Rafael full name, but literal The Team href is https://gomezbombarelli.mit.edu/team/. The named team source remains required; recruiting Rafa alone cannot waive owner-name proof."
+      "remainingSourceFollowup": "Actual Learning Matter group root still lacks Rafael full name, but literal The Team href is https://gomezbombarelli.mit.edu/team/. The named team source remains required; recruiting Rafa alone cannot waive owner-name proof.",
+      "initialSourceFollowupNotes": "Actual selected Learning Matter MIT group root has group identity/research but does not print Rafael/Gomez-Bombarelli in its read body. Need actual The Team anchor and named original owner/member context, or eligible owned page, before certifying selected-source ownership. Hostname alone is not a name waiver.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://gomezbombarelli.mit.edu/team/",
+        "sha256": "62964fd43777b735a76ccdc9b3d773bc1be084f430f1ef5c20add160a4e39155",
+        "kind": "lab_site",
+        "quote": "Principal Investigator Rafael Gómez-Bombarelli",
+        "originalCacheSources": [
+          {
+            "person": "Rafael Gomez-Bombarelli",
+            "target": "https://gomezbombarelli.mit.edu/team/",
+            "sha256": "62964fd43777b735a76ccdc9b3d773bc1be084f430f1ef5c20add160a4e39155",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-collection/sources/62964fd43777b735a76ccdc9b3d773bc1be084f430f1ef5c20add160a4e39155.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://gomezbombarelli.mit.edu/team/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T08:28:43",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual The Team href in saved group originalaa62f2dbdccd"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original collected/reused through native policy33028246 and read by source author. Private proposal only; full native source/classification authoring, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Rahul Mazumder",
@@ -5021,14 +5157,41 @@
     },
     {
       "name": "Sangbae Kim",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Actually read named official MechE catalog faculty entry, explicitly Professor of Mechanical Engineering (On leave). Catalog is not homepage-absence evidence; need actual profile/owned-group links, cached sources and native access ladder before profile_only_no_homepage. Preserve leave qualification without inferring departure or current recruitment.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "notes": "Actual own Biomimetic Robotics Lab People page identifies Sangbae Kim as Professor in Current faculty and gives MIT MechE lab context, with typed current/former students/postdocs/visitors. Select named group-owned roster, preserving the already read on-leave qualification in catalog/profile sources. No student admission, expected-graduation endpoint or current employment inference from directory display alone.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "393bb1ae42ed9331",
       "sourceSha256": "6632d880ab9371af7799be91b51b37d983b863e76a91703da2e9816345588731",
       "sourceUrl": "https://catalog.mit.edu/schools/engineering/mechanical-engineering/",
-      "quote": "Sangbae Kim, PhD Jerry McAfee (1940) Professor in Engineering"
+      "quote": "Sangbae Kim, PhD Jerry McAfee (1940) Professor in Engineering",
+      "initialSourceFollowupNotes": "Actually read named official MechE catalog faculty entry, explicitly Professor of Mechanical Engineering (On leave). Catalog is not homepage-absence evidence; need actual profile/owned-group links, cached sources and native access ladder before profile_only_no_homepage. Preserve leave qualification without inferring departure or current recruitment.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://biomimetics.mit.edu/people/",
+        "sha256": "91f1f34499b27b80f44296ae60b256d8dc596dc9d43549c386fd44d35e7a6104",
+        "kind": "lab_site",
+        "quote": "Current Sangbae Kim Professor",
+        "originalCacheSources": [
+          {
+            "person": "Sangbae Kim",
+            "target": "https://biomimetics.mit.edu/people/",
+            "sha256": "91f1f34499b27b80f44296ae60b256d8dc596dc9d43549c386fd44d35e7a6104",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-collection/sources/91f1f34499b27b80f44296ae60b256d8dc596dc9d43549c386fd44d35e7a6104.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://biomimetics.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T08:28:13",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Exact primary institutional search result; full original still requires review"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original collected/reused through native policy33028246 and read by source author. Private proposal only; full native source/classification authoring, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Sanjay E. Sarma",
@@ -5039,7 +5202,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "7b1f9d43e732c7b4",
       "sourceSha256": "6632d880ab9371af7799be91b51b37d983b863e76a91703da2e9816345588731",
-      "sourceUrl": "https://catalog.mit.edu/schools/engineering/mechanical-engineering/"
+      "sourceUrl": "https://catalog.mit.edu/schools/engineering/mechanical-engineering/",
+      "guardedCollectedFollowupRead": {
+        "sha256": "46d66c075fef73dad76ec8e5e97e0171efbd6b85426a5a9a1df62c5838d7253a",
+        "url": "https://cse.mit.edu/people/sanjay-sarma/",
+        "notes": "Actual named CCSE profile states affiliated PI/ME professorship and an older VP OpenLearning role, and Website href points to a MechE faculty profile. Follow actual second hop; do not treat it as a custom homepage or upgrade affiliated CCSE/dated administrative role."
+      },
+      "remainingSourceFollowup": "Actual named CCSE profile states affiliated PI/ME professorship and an older VP OpenLearning role, and Website href points to a MechE faculty profile. Follow actual second hop; do not treat it as a custom homepage or upgrade affiliated CCSE/dated administrative role."
     },
     {
       "name": "Sara Beery",
@@ -5062,7 +5231,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "e6f8f7875355cb90",
       "sourceSha256": "88215223f121f8b88c51835662d095b13af20e738658612a5870fb08a9fff9fe",
-      "sourceUrl": "https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/"
+      "sourceUrl": "https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/",
+      "guardedCollectedFollowupRead": {
+        "sha256": "cf10cb03befad044ff45338076ab8e3edc827d544beff2f313b5222b09f16b20",
+        "url": "https://resil.mit.edu",
+        "notes": "Actual Resilient Infrastructure Networks Lab root is named as a group/MIT-LIDS but does not print Saurabh Amin full name. CEE RESEARCH WEBSITE literal was read; need actual own People/Current Lab Members source before final owner verification."
+      },
+      "remainingSourceFollowup": "Actual Resilient Infrastructure Networks Lab root is named as a group/MIT-LIDS but does not print Saurabh Amin full name. CEE RESEARCH WEBSITE literal was read; need actual own People/Current Lab Members source before final owner verification."
     },
     {
       "name": "Scott Aaronson",
@@ -5146,10 +5321,10 @@
     },
     {
       "name": "Silvio Micali",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Silvio Micali Professor",
-      "notes": "Actual numeric CSAIL/user994 is an institutional professor card. Need actual Website/own-site href and named eligible cached original before homepage replacement; review limited to identity, MIT EECS faculty context and hosting. No cryptography algorithms, proofs, cryptanalysis, mathematical security or linked research investigated.",
+      "notes": "Actual custom /people/silvio/index.htm homepage prints Silvio Micali and MIT/CSAIL faculty/office context. This exact HTML index link was discovered in the stored Apache directory listing; the listing itself is not named ownership proof. Personal-path priority applies. Review is academic identity/appointment metadata and website ownership only; no cryptographic methods, papers or mathematical foundations assessed.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ba57c6ba6bab84ad",
       "sourceSha256": "ba21dcbcf7e26a848ca7f3063598ba8b9dffb1e721123eab2862301cb8af6cdc",
@@ -5159,7 +5334,34 @@
         "url": "https://people.csail.mit.edu/silvio/",
         "notes": "Actual /people/silvio root is an Apache directory index with Bio Sketch.pdf/CV.pdf/index.htm filenames, not a readable named personal homepage. Actual index.htm is a source lead, not a PI-name or appointment verdict."
       },
-      "remainingSourceFollowup": "Actual /people/silvio root is an Apache directory index with Bio Sketch.pdf/CV.pdf/index.htm filenames, not a readable named personal homepage. Actual index.htm is a source lead, not a PI-name or appointment verdict."
+      "remainingSourceFollowup": "Actual /people/silvio root is an Apache directory index with Bio Sketch.pdf/CV.pdf/index.htm filenames, not a readable named personal homepage. Actual index.htm is a source lead, not a PI-name or appointment verdict.",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user994 is an institutional professor card. Need actual Website/own-site href and named eligible cached original before homepage replacement; review limited to identity, MIT EECS faculty context and hosting. No cryptography algorithms, proofs, cryptanalysis, mathematical security or linked research investigated.",
+      "guardedCollectedSourceActuallyRead": true,
+      "proposedWebsite": {
+        "url": "https://people.csail.mit.edu/silvio/index.htm",
+        "sha256": "f8fbd34d746d150d43dd4a1e343f91e23393ef8d71f863104a8778c68e88ab39",
+        "kind": "pi_homepage",
+        "quote": "Silvio Micali Ford Professor of Engineering CSAIL, MIT",
+        "originalCacheSources": [
+          {
+            "person": "Silvio Micali",
+            "target": "https://people.csail.mit.edu/silvio/index.htm",
+            "sha256": "f8fbd34d746d150d43dd4a1e343f91e23393ef8d71f863104a8778c68e88ab39",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-collection/sources/f8fbd34d746d150d43dd4a1e343f91e23393ef8d71f863104a8778c68e88ab39.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://people.csail.mit.edu/silvio/index.htm"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T08:35:00",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Exact stored original HTML anchor index.htm"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original collected/reused through native policy33028246 and read by source author. Private proposal only; full native source/classification authoring, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Sinan Aral",
@@ -5309,7 +5511,7 @@
         "url": "http://www.rle.mit.edu/esg/",
         "notes": "Actual ESG/emsg root has Electromechanical Systems Group identity and People anchor but no Steven full name in the read context. Need actual People target/named owner; no generic lab-title ownership waiver."
       },
-      "remainingSourceFollowup": "Actual ESG/emsg root has Electromechanical Systems Group identity and People anchor but no Steven full name in the read context. Need actual People target/named owner; no generic lab-title ownership waiver.",
+      "remainingSourceFollowup": "Actually read own ESG/emsg People source. It is alumni story collection and contains no Leeb name in full extracted body. Do not reclassify alumni as current students or use this source as an owner-name waiver. Qualified named shared LEES primary proposal remains separate; own ESG Contact/Place source is a further lead.",
       "initialSourceFollowupNotes": "Actual RLE institutional profile names Steven Leeb/MIT and explicitly links Electromechanical Systems Group and LEES. Need their exact hrefs/named cached originals, or eligible own homepage, before replacing institution card. Group/associate-director roles are not sole-PI collection lab or primary academic unit.",
       "cachedFollowupContextRead": true,
       "proposedWebsite": {
@@ -5343,7 +5545,12 @@
           }
         ]
       },
-      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required."
+      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required.",
+      "guardedCollectedFollowupRead": {
+        "sha256": "26ef13b4e39332951daae6d9ff856900e8ea3c2455a20666cd99a2f74f70d824",
+        "url": "https://emsg.mit.edu/people/",
+        "notes": "Actually read own ESG/emsg People source. It is alumni story collection and contains no Leeb name in full extracted body. Do not reclassify alumni as current students or use this source as an owner-name waiver. Qualified named shared LEES primary proposal remains separate; own ESG Contact/Place source is a further lead."
+      }
     },
     {
       "name": "Suvrit Sra",
@@ -6038,7 +6245,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 54,
+  "sourceFollowupRows": 48,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
