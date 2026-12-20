@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T15:15:29.699530+00:00",
+  "writtenAt": "2026-12-20T15:23:14.109435+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 282,
-  "readRowsWithSourceFollowups": 10,
+  "privateProposals": 288,
+  "readRowsWithSourceFollowups": 4,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -2249,14 +2249,30 @@
     },
     {
       "name": "Emilio Frazzoli",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "returning to MIT as a professor at LIDS from 2006 until 2017.",
-      "notes": "Actual official2018 LIDS article says regular MIT professorship2006–2017 and explicitly also says he is then a visiting MIT professor supervising several graduate students while at nuTonomy/ETH Zurich. Preserve that overlap; regular departure is not end of all MIT association. Need actual linked website/source ladder before moved-site absence decision; no new appointment interval written.",
+      "notes": "Actual ETH IDSC Frazzoli-group-hosted workshop biography names Emilio Frazzoli as ETH professor and former MIT full professor. Record site_at_other_institution bounded to this observed ETH group website, explicitly retaining the workshop2022 content date versus2026 fetch. This dated biography is not upgraded to proof of2026 rank/role continuity. Actual MIT2018 LIDS source separately states regular MIT professorship2006–2017 and then visiting MIT appointment supervising students; retain that overlapping association rather than ending all MIT ties at the regular move. No exact period endpoint or global historical-site absence inferred. The current ETH per-person page was a JS-empty shell, not a named role proof.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "b436d41d26bc2a34",
       "sourceSha256": "1f36e326d402ea8409be83f0e98fd8dc47c8edb6c0edf81174f19e9cb141c39f",
-      "sourceUrl": "https://lidsmag.lids.mit.edu/2018/rules_of_the_road.html"
+      "sourceUrl": "https://lidsmag.lids.mit.edu/2018/rules_of_the_road.html",
+      "initialSourceFollowupNotes": "Actual official2018 LIDS article says regular MIT professorship2006–2017 and explicitly also says he is then a visiting MIT professor supervising several graduate students while at nuTonomy/ETH Zurich. Preserve that overlap; regular departure is not end of all MIT association. Need actual linked website/source ladder before moved-site absence decision; no new appointment interval written.",
+      "proposedReasonCode": "site_at_other_institution",
+      "proposedAbsenceReview": {
+        "reason_code": "site_at_other_institution",
+        "reason": "Actual ETH IDSC Frazzoli-group-hosted workshop biography names Emilio Frazzoli as ETH professor and former MIT full professor. Record site_at_other_institution bounded to this observed ETH group website, explicitly retaining the workshop2022 content date versus2026 fetch. This dated biography is not upgraded to proof of2026 rank/role continuity. Actual MIT2018 LIDS source separately states regular MIT professorship2006–2017 and then visiting MIT appointment supervising students; retain that overlapping association rather than ending all MIT ties at the regular move. No exact period endpoint or global historical-site absence inferred. The current ETH per-person page was a JS-empty shell, not a named role proof.",
+        "sources": [
+          {
+            "url": "https://idsc.ethz.ch/research-frazzoli/workshops/futuremobilitycodesign-itsc22.html",
+            "sha256": "76cde1043dc06d63953668099ef444f8868d84a3115fd0e00216a0ea801a0d6f",
+            "quote": "Emilio Frazzoli is a Professor of Dynamic Systems and Control at ETH Zurich"
+          }
+        ],
+        "MITDepartureDateInferred": false,
+        "globalHistoricalSiteAbsenceClaim": false
+      },
+      "separatePeriodFollowup": "Compare current accepted regular MIT end against actual2018 visiting MIT professorship and student-supervision statement; do not drop that role based on ETH move. No period write performed in this website pass."
     },
     {
       "name": "Eric Klopfer",
@@ -3704,10 +3720,10 @@
     },
     {
       "name": "Leia Stirling",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Stirling, Leia",
-      "notes": "Actual selected-source lead is an HSL bibliography author page with2016 publication, not an appointment or departure biography and not her own lab site. It does not establish pi_left_school_site_moved. Need actual official/owned appointment/site source and native access ladder; a publication author page cannot supply missing departure evidence.",
+      "notes": "Actual named Michigan Robotics institutional profile states the professorship and directly links the lab at stirling.engin.umich.edu. Record bounded site_at_other_institution for this publicly identified Michigan lab location, preserving that owned-lab content returned a native challenge999 and was not read or fetched around. The institutional name/role and outgoing lab link are genuine original evidence; no fabricated lab-member contents, exact MIT departure, end of all association or exhaustive historical-MIT-site absence. The old MIT HSL bibliography-author page proves a dated publication only, not appointment or departure.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f59eb449cc56bce6",
       "sourceSha256": "4fe140e2b07ad98d104798bf8566f5cf7dc9a95f87bfa3218068733c4985fc17",
@@ -3738,7 +3754,48 @@
           "verifiedStoredResponseBytes": true
         }
       ],
-      "remainingSourceFollowup": "Actual Michigan institutional profile names current Robotics/IOE professorship and literal lab URL; owned lab response is native999 challenge, not named ownership evidence. Do not refetch around this challenge; current Michigan appointment source remains readable, MIT departure date not inferred."
+      "remainingSourceFollowup": "Actual Michigan institutional profile names current Robotics/IOE professorship and literal lab URL; owned lab response is native999 challenge, not named ownership evidence. Do not refetch around this challenge; current Michigan appointment source remains readable, MIT departure date not inferred.",
+      "initialSourceFollowupNotes": "Actual selected-source lead is an HSL bibliography author page with2016 publication, not an appointment or departure biography and not her own lab site. It does not establish pi_left_school_site_moved. Need actual official/owned appointment/site source and native access ladder; a publication author page cannot supply missing departure evidence.",
+      "proposedReasonCode": "site_at_other_institution",
+      "proposedAbsenceReview": {
+        "reason_code": "site_at_other_institution",
+        "reason": "Actual named Michigan Robotics institutional profile states the professorship and directly links the lab at stirling.engin.umich.edu. Record bounded site_at_other_institution for this publicly identified Michigan lab location, preserving that owned-lab content returned a native challenge999 and was not read or fetched around. The institutional name/role and outgoing lab link are genuine original evidence; no fabricated lab-member contents, exact MIT departure, end of all association or exhaustive historical-MIT-site absence. The old MIT HSL bibliography-author page proves a dated publication only, not appointment or departure.",
+        "sources": [
+          {
+            "url": "https://robotics.umich.edu/people/faculty/leia-stirling/",
+            "sha256": "4aeaad325c5db62c47e3849daefe71f7a7630c76f97cbe6e1eeda4c7d6b2b9ab",
+            "quote": "Leia Stirling Professor, Robotics and Industrial Operations and Engineering"
+          }
+        ],
+        "MITDepartureDateInferred": false,
+        "globalHistoricalSiteAbsenceClaim": false,
+        "actualLinkedLab": "https://stirling.engin.umich.edu",
+        "ownedLabContentUnreviewedBecauseChallenge": true,
+        "accessReceipt": {
+          "person": "Leia Stirling",
+          "url": "https://stirling.engin.umich.edu",
+          "basis": "Literal Visit Lab Website anchor",
+          "discoverySource": {
+            "source": "4aeaad325c5d"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": true,
+          "standardPolicyObservation": {
+            "host": "stirling.engin.umich.edu",
+            "fetched_at": "2026-12-20T09:58:56",
+            "status": 200,
+            "policyTextSha256": "81de9a8c64bb5b6e29aea9ddb30031807fc3af731ceede9c91e581a9c47b454e"
+          },
+          "result": 999,
+          "sha256": "9c05cf542e106ec132897e29ccbae0dc57cab230679b1917db67c3baf85e3af0",
+          "newRequestAttempted": true,
+          "fetched_at": "2026-12-20T09:58:58",
+          "verifiedStoredResponseBytes": true
+        }
+      }
     },
     {
       "name": "Leslie Kaelbling",
@@ -4418,14 +4475,52 @@
     },
     {
       "name": "Munther Dahleh",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "William A. Coolidge Professor, [AI+D and EE]",
-      "notes": "Actually read named person-specific block past EECS navigation and its Website lead. Institutional card/appointment text does not substantiate host_access_blocked: need actual outbound source and native response/policy receipts before negative decision. No formal primary or period inferred from divisions.",
+      "notes": "Actual named EECS professor card was read; its Website points to an old LIDS path that now resolves to a generic JS-empty directory, not an owned named homepage. The previously recorded own dahleh.mit.edu root was freshly checked by native policy and its robots probe is technically unreachable(-1), so no page request was authorized. Record host_access_blocked as a qualified source-specific unknown-access outcome, not no homepage, explicit Disallow, departure, exhausted archive or institution-directory recast as an own lab. Existing prior DNS failure and deferred archive search remain dated limitations; no new identity, rank, home or appointment interval.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "40950794a13b107b",
       "sourceSha256": "ba925630191787c38d9972593d3a00df6463dea08c591abc8fc4071e056d289f",
-      "sourceUrl": "https://www.eecs.mit.edu/people/munther-dahleh/"
+      "sourceUrl": "https://www.eecs.mit.edu/people/munther-dahleh/",
+      "initialSourceFollowupNotes": "Actually read named person-specific block past EECS navigation and its Website lead. Institutional card/appointment text does not substantiate host_access_blocked: need actual outbound source and native response/policy receipts before negative decision. No formal primary or period inferred from divisions.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual named EECS professor card was read; its Website points to an old LIDS path that now resolves to a generic JS-empty directory, not an owned named homepage. The previously recorded own dahleh.mit.edu root was freshly checked by native policy and its robots probe is technically unreachable(-1), so no page request was authorized. Record host_access_blocked as a qualified source-specific unknown-access outcome, not no homepage, explicit Disallow, departure, exhausted archive or institution-directory recast as an own lab. Existing prior DNS failure and deferred archive search remain dated limitations; no new identity, rank, home or appointment interval.",
+        "sources": [
+          {
+            "url": "https://www.eecs.mit.edu/people/munther-dahleh/",
+            "sha256": "ba925630191787c38d9972593d3a00df6463dea08c591abc8fc4071e056d289f",
+            "quote": "Munther Dahleh"
+          }
+        ],
+        "knownCandidateOwnSite": "https://dahleh.mit.edu/",
+        "accessReceipt": {
+          "person": "Munther Dahleh",
+          "url": "https://dahleh.mit.edu/",
+          "basis": "Exact recorded prior owned lab URL; prior DNS failure is technical unknown, no existing explicit refusal",
+          "discoverySource": null,
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": false,
+          "standardPolicyObservation": {
+            "host": "dahleh.mit.edu",
+            "fetched_at": "2026-12-20T10:19:08",
+            "status": -1,
+            "policyTextSha256": "7e741c5d011aef59534a47c53341eaf4ea84b86670133fe1af3b207e3d13c53a"
+          },
+          "guardHold": "standard_native_policy_gives_no_permission",
+          "result": "native_policy_or_host_refusal",
+          "sha256": null,
+          "newRequestAttempted": true
+        },
+        "accessIsTechnicalUnknown": true,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
+      }
     },
     {
       "name": "Muriel Médard",
@@ -5070,14 +5165,42 @@
     },
     {
       "name": "Philip Harris",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Philip Harris, PhD Associate Professor of Physics",
-      "notes": "Actually read named official Physics catalog faculty entry. Catalog alone cannot establish profile_only_no_homepage; need real faculty/profile outbound links and original owned/group source/source ladder. No rank or eligibility change.",
+      "notes": "Actual MIT LNS office directory names Associate Professor Philip Harris in Particle Physics Collaboration, explicitly with a different named Group Leader Christoph Paus. This is a genuine institution-role source, not a personally owned lab website or proof of sole group leadership. His exact recorded candidate response at web.mit.edu/~pcharris/www/ is a byte-verified original HTTP403 and the host is persisted blocked. The separate Physics faculty host also has an explicit challenge hold; no new profile or alternate host request was made. Record host_access_blocked instead of unsupported profile_only_no_homepage. The candidate403 is access evidence, not positive owner-page proof; no claim every other website or archive was exhausted, no role upgrade or period/adviser change.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "1cd970777422a5cb",
       "sourceSha256": "0d8b7e68ebbe8874facc2562962b62f7625ba16e6a86b668a692561ea01782bd",
-      "sourceUrl": "https://catalog.mit.edu/schools/science/physics/"
+      "sourceUrl": "https://catalog.mit.edu/schools/science/physics/",
+      "initialSourceFollowupNotes": "Actually read named official Physics catalog faculty entry. Catalog alone cannot establish profile_only_no_homepage; need real faculty/profile outbound links and original owned/group source/source ladder. No rank or eligibility change.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual MIT LNS office directory names Associate Professor Philip Harris in Particle Physics Collaboration, explicitly with a different named Group Leader Christoph Paus. This is a genuine institution-role source, not a personally owned lab website or proof of sole group leadership. His exact recorded candidate response at web.mit.edu/~pcharris/www/ is a byte-verified original HTTP403 and the host is persisted blocked. The separate Physics faculty host also has an explicit challenge hold; no new profile or alternate host request was made. Record host_access_blocked instead of unsupported profile_only_no_homepage. The candidate403 is access evidence, not positive owner-page proof; no claim every other website or archive was exhausted, no role upgrade or period/adviser change.",
+        "sources": [
+          {
+            "url": "https://officesdirectory.mit.edu/lab-nuclear-science",
+            "sha256": "9735ad4babd75373cb4ddfa2e1644e65f1c791acba256da97d5052951177fd52",
+            "quote": "Associate Professor Philip Harris"
+          }
+        ],
+        "accessReceipt": {
+          "url": "https://web.mit.edu/~pcharris/www/",
+          "status": 403,
+          "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+          "fetched_at": "2026-12-18T19:12:55",
+          "nativePersistedHostRefusal": {
+            "host": "web.mit.edu",
+            "at": "2026-12-18T19:12:55",
+            "why": "HTTP 403 access refusal at https://web.mit.edu/~pcharris/www/"
+          },
+          "scope": "web.mit.edu host refusal; not a separate request to nitric/www and not a claim that all other PI sites are unavailable"
+        },
+        "noNewRequestsToRefusingHosts": true,
+        "globalSiteAbsenceClaim": false,
+        "newPiGroupOwnershipClaim": false
+      }
     },
     {
       "name": "Philippe Rigollet",
@@ -6269,11 +6392,31 @@
         "url": "https://cse.mit.edu/people/sanjay-sarma/",
         "notes": "Actual named CCSE profile states affiliated PI/ME professorship and an older VP OpenLearning role, and Website href points to a MechE faculty profile. Follow actual second hop; do not treat it as a custom homepage or upgrade affiliated CCSE/dated administrative role."
       },
-      "remainingSourceFollowup": "Read actual MechE faculty biography: explicitly Professor Sanjay Sarma, Mechanical Engineering (On Leave), former Asia School of Business dean and former VP Open Learning. Page has no homepage anchor in scanned site-related labels; new biography wording supersedes stale admin shorthand only as a source note, no period endpoint or website absence yet.",
+      "remainingSourceFollowup": "Actual MMI Website loops to known MechE profile; exact Auto-ID Labs and Mobility Systems Center source links under collection before final qualified website outcome. ILP307policy unknown does not authorize content request.",
       "redirectDestinationSourceRead": {
         "url": "https://meche.mit.edu/people/faculty/sesarma@mit.edu",
         "sha256": "4d82e0418e671d93545ff23cb5facfe4df3bcc8eaa63e7db3076055193e0fcfd",
         "notes": "Read actual MechE faculty biography: explicitly Professor Sanjay Sarma, Mechanical Engineering (On Leave), former Asia School of Business dean and former VP Open Learning. Page has no homepage anchor in scanned site-related labels; new biography wording supersedes stale admin shorthand only as a source note, no period endpoint or website absence yet."
+      },
+      "additionalMmiSourceActuallyRead": {
+        "url": "https://www.mmi.mit.edu/people/sanjay-sarma",
+        "sha256": "1c019eb7b4ec984b5eb4757b4cbeb4fff942ad0ca07da29c50e7e831c8d12cf2",
+        "actualWebsiteAnchor": {
+          "anchor": "Click Here",
+          "href": "http://meche.mit.edu/people/faculty/sesarma%40mit.edu",
+          "destination": "Actual already read MechE institution profile, not personal site"
+        },
+        "actualLabAnchors": [
+          {
+            "anchor": "Auto-ID Labs",
+            "href": "https://www.autoidlabs.org/"
+          },
+          {
+            "anchor": "Mobility Systems Center",
+            "href": "http://energy.mit.edu/msc/about/"
+          }
+        ],
+        "qualification": "Printed header dates VP OpenLearning2013–2022 while older bio repeats present-tenseVP; preserve differing versions/printedendyear, do not reclassify old bio as current office or infer faculty endpoints."
       }
     },
     {
@@ -6343,14 +6486,52 @@
     },
     {
       "name": "Sendhil Mullainathan",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Sendhil Mullainathan Peter de Florez Professor, Professor of EECS; Professor of Economics, Dual Appointment",
-      "notes": "The old EECS profile originalc8a0c803 remains missing, but actually read another genuine original: official faculty roster names Mullainathan and dual EECS/Economics appointment. This supports identity/appointment context only, not homepage absence. Need profile/owned-site source ladder and preserve the missing-version limitation.",
+      "notes": "Actual MIT Economics original names Sendhil Mullainathan and Economics/EECS professorships. Own sendhil.org was discovered as an exact named first-party personal-site result, but native robots returned an unresolved301 and authorized no page request. Record host_access_blocked as a qualified technical policy-unknown outcome, not an explicit AI ban, profile-only/no site or departure. Missing older EECS original and previously recorded no DBLP dump extract/ORCID remain limitations; current institutional original replaces the missing-version identity context only. Do not obtain same protected content by another tool or guess a www alternate.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "87e7ad47088b8e6f",
       "sourceSha256": "d0e60a8832e43dc59bed41bf550ccd4e452be865cc28a697970c893513b33752",
-      "sourceUrl": "https://www.eecs.mit.edu/role/faculty/"
+      "sourceUrl": "https://www.eecs.mit.edu/role/faculty/",
+      "initialSourceFollowupNotes": "The old EECS profile originalc8a0c803 remains missing, but actually read another genuine original: official faculty roster names Mullainathan and dual EECS/Economics appointment. This supports identity/appointment context only, not homepage absence. Need profile/owned-site source ladder and preserve the missing-version limitation.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual MIT Economics original names Sendhil Mullainathan and Economics/EECS professorships. Own sendhil.org was discovered as an exact named first-party personal-site result, but native robots returned an unresolved301 and authorized no page request. Record host_access_blocked as a qualified technical policy-unknown outcome, not an explicit AI ban, profile-only/no site or departure. Missing older EECS original and previously recorded no DBLP dump extract/ORCID remain limitations; current institutional original replaces the missing-version identity context only. Do not obtain same protected content by another tool or guess a www alternate.",
+        "sources": [
+          {
+            "url": "https://economics.mit.edu/people/faculty/sendhil-mullainathan",
+            "sha256": "44bf63fc0bc63497e0522c49336b7963f3658e7ce31ab73b03ecbaf9468d0d5b",
+            "quote": "Sendhil Mullainathan Professor of Economics and Peter de Florez Professor of EECS"
+          }
+        ],
+        "knownCandidateOwnSite": "https://sendhil.org/",
+        "accessReceipt": {
+          "person": "Sendhil Mullainathan",
+          "url": "https://sendhil.org/",
+          "basis": "Exact first-party own-site or institutional profile search discovery2026-12-20; native capture and actual context review required",
+          "discoverySource": null,
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": false,
+          "standardPolicyObservation": {
+            "host": "sendhil.org",
+            "fetched_at": "2026-12-20T09:53:26",
+            "status": 301,
+            "policyTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "guardHold": "standard_native_policy_gives_no_permission",
+          "result": "native_policy_or_host_refusal",
+          "sha256": null,
+          "newRequestAttempted": true
+        },
+        "accessIsTechnicalUnknown": true,
+        "explicitRobotsDisallow": false,
+        "globalSiteAbsenceClaim": false
+      }
     },
     {
       "name": "Sertac Karaman",
@@ -6752,10 +6933,10 @@
     },
     {
       "name": "Takehiko Nagakura",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Takehiko Nagakura Associate Professor",
-      "notes": "Actually read person-specific Architecture profile beyond navigation, identifying Nagakura/MIT computing/design context. Need exact own/group links and original named sources before profile_only_no_homepage; institutional profile is not homepage-absence proof, and research topics do not change scope/eligibility here.",
+      "notes": "Actual named Architecture profile has specific project links on cat2.mit.edu (including Gushikawa Orchid Center and UNBUILT), while the current exact first-party Computation Group discovery publishes a cat2 personal-site lead. The native host has an actual HTTP401/login refusal at UNBUILT sinceDec18, and the later exact takehiko candidate was held without a request. Record host_access_blocked for this known linked host, not a no-homepage/global absence or proof of denied content. Preserve that the separate personal-path discovery has not supplied a readable original; no guessed alternate paths or login workaround used.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "0f5272ee59aac883",
       "sourceSha256": "f09a39e08c01396c2b63ac11114af91373600eb78f30aa8745601cc5fa25173f",
@@ -6779,7 +6960,43 @@
           "newRequestAttempted": true
         }
       ],
-      "remainingSourceFollowup": "Exact published own-site lead cat2.mit.edu/takehiko was not requested because existing cat2 host has actual HTTP401/login refusal. Preserve host access limitation; no alternate path fetch, no global no-homepage assertion."
+      "remainingSourceFollowup": "Exact published own-site lead cat2.mit.edu/takehiko was not requested because existing cat2 host has actual HTTP401/login refusal. Preserve host access limitation; no alternate path fetch, no global no-homepage assertion.",
+      "initialSourceFollowupNotes": "Actually read person-specific Architecture profile beyond navigation, identifying Nagakura/MIT computing/design context. Need exact own/group links and original named sources before profile_only_no_homepage; institutional profile is not homepage-absence proof, and research topics do not change scope/eligibility here.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual named Architecture profile has specific project links on cat2.mit.edu (including Gushikawa Orchid Center and UNBUILT), while the current exact first-party Computation Group discovery publishes a cat2 personal-site lead. The native host has an actual HTTP401/login refusal at UNBUILT sinceDec18, and the later exact takehiko candidate was held without a request. Record host_access_blocked for this known linked host, not a no-homepage/global absence or proof of denied content. Preserve that the separate personal-path discovery has not supplied a readable original; no guessed alternate paths or login workaround used.",
+        "sources": [
+          {
+            "url": "https://architecture.mit.edu/people/takehiko-nagakura",
+            "sha256": "f09a39e08c01396c2b63ac11114af91373600eb78f30aa8745601cc5fa25173f",
+            "quote": "Takehiko Nagakura"
+          }
+        ],
+        "actualLinkedProjectUrls": [
+          "http://cat2.mit.edu/tprc/index.html",
+          "http://cat2.mit.edu/unbuilt/index.html"
+        ],
+        "accessReceipt": {
+          "person": "Takehiko Nagakura",
+          "url": "http://cat2.mit.edu/takehiko",
+          "basis": "Literal faculty website discovery in first-party Computation Group listing; honor existing whole-host/login refusal",
+          "discoverySource": {
+            "source": "primary_computation_group_listing"
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "guardHold": "persisted_host_refusal",
+          "actualPageRequestAuthorized": false,
+          "result": "native_policy_or_host_refusal",
+          "sha256": null,
+          "newRequestAttempted": true
+        },
+        "globalSiteAbsenceClaim": false,
+        "personalPathSourceUncaptured": true
+      }
     },
     {
       "name": "Tamara Broderick",
@@ -7533,7 +7750,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 10,
+  "sourceFollowupRows": 4,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
