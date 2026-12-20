@@ -8,7 +8,6 @@ from urllib.parse import urlsplit
 
 from bs4 import BeautifulSoup
 import atlas_paths as P
-import student_recall as R
 
 BASE=P.SCRATCH/'epfl-stage06-20261219'
 
@@ -53,9 +52,9 @@ def main():
                     if phase and re.search(r'\b(?:former|past|alumni|previous)\b',phase,re.I):continue
                     if re.search('guest.*phd|visiting.*(?:phd|student)',quote,re.I):role='visiting'
                     elif re.search('post.?doc',quote,re.I):role='postdoc'
-                    elif re.search('doctoral assistant|ph\.?d\.? student',quote,re.I):role='phd'
+                    elif re.search(r'doctoral assistant|ph\.?d\.? student',quote,re.I):role='phd'
                     elif re.search('scientist|research assistant|project assistant',quote,re.I):role='research_staff'
-                    elif any(re.fullmatch('ph\.?d\.? students|doctoral students',h,re.I)for h in heads[:1]):role='phd'
+                    elif any(re.fullmatch(r'ph\.?d\.? students|doctoral students',h,re.I)for h in heads[:1]):role='phd'
                     else:continue
                     flat=lambda s:re.sub(r'\s+',' ',s).strip()
                     raw_text=open(saved['text_file']).read()
@@ -65,7 +64,7 @@ def main():
                     else:
                         receipts=[r for r in saved['receipts']if url in [r.get('url'),r.get('page_url'),r.get('capture_url')]]
                         dates=[str(r.get('observed')or r.get('fetched_at')or'')for r in receipts]
-                        dates=[d for d in dates if re.match('20\d\d',d)]
+                        dates=[d for d in dates if re.match(r'20\d\d',d)]
                         if not dates:continue
                         year=int(min(dates)[:4]);date_basis='original_live_capture_receipt'
                     if not 2016<=year<=2026:continue
