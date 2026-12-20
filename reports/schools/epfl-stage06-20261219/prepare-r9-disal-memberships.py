@@ -2,7 +2,6 @@
 import hashlib
 import json
 import os
-import re
 import runpy
 import sqlite3
 from pathlib import Path
