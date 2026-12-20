@@ -36,6 +36,20 @@ def main():
                 if isinstance(sha,str) and re.fullmatch('[0-9a-f]{64}',sha):
                     sources.setdefault(sha,dict(sha256=sha,claims=[],receipts=[]))['claims'].append(
                         dict(pi=row['pi'],student=row['student'],name=row['name'],type=relation['type'],years=relation['years'],source=source))
+    # Re-capture can replace a source hash. The immutable collection retains the
+    # original person-local contexts; recover those exact originals separately.
+    collection=json.loads(gzip.decompress(P.data('collection.json.gz','epfl').read_bytes()))
+    people={p['id']:p for p in collection['people']}
+    for row in inv['rows']:
+        ids=[row['student']]+list((row.get('preimage')or{}).get('pre_correction_member',{}).get('merged')or[])
+        for identity in ids:
+            for context in people.get(identity,{}).get('contexts',[]):
+                for source in context.get('sources')or[]:
+                    sha=source.get('sha256')
+                    if isinstance(sha,str)and re.fullmatch('[0-9a-f]{64}',sha):
+                        sources.setdefault(sha,dict(sha256=sha,claims=[],receipts=[]))['claims'].append(dict(
+                            pi=row['pi'],student=row['student'],name=row['name'],type='original_collection_'+context['type'],
+                            years=context.get('years')or([context['year']]if context.get('year')else[]),source=source))
     raw_dir=BASE/'legacy-source-bytes';raw_dir.mkdir(exist_ok=True)
     text_dir=BASE/'legacy-source-text';text_dir.mkdir(exist_ok=True)
     checked=[]
