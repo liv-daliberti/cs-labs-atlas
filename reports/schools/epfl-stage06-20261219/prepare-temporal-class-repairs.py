@@ -42,7 +42,9 @@ def point(fact):
 
 
 def reviewed_episode(case,fact):
-    obs=case['source_observations'][fact['source_observation_index']];metadata=obs['capture_metadata'];quotes=obs['exact_visible_person_context_quotes']
+    obs=case['source_observations'][fact['source_observation_index']];metadata=obs['capture_metadata'];quotes=obs.get('exact_visible_person_context_quotes')
+    if quotes is None and fact['role']=='thesis_adviser' and obs.get('original_person_local_metadata'):
+        quotes=[metadata['quote']]  # Independently checked person-local JSON doctoral metadata.
     assert quotes and fact['source_sha256']==obs['sha256']
     years=fact['years'];basis=fact['temporal_basis']
     if basis=='printed_interval'and len(years)==2:
