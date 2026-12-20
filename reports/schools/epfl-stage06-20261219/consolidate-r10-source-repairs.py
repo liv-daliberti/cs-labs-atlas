@@ -1,9 +1,10 @@
-"""Freeze exact R10 source repairs and authoritative whole-PI store postimages."""
+"""Freeze exact source repairs against a bound native and authoritative store."""
 import argparse
 import collections
 import copy
 import hashlib
 import json
+import re
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -44,7 +45,11 @@ def main():
     assert output.resolve().parent == REPORT and not output.exists()
     plan = json.loads(plan_path.read_text())
     assert plan['source_pass_complete'] is True
-    assert plan['native_round'] == 'R9' and plan['scientific_mutations_authorized_by_this_plan'] is False
+    baseline_round = plan['native_round']
+    assert re.fullmatch(r'R[0-9]+', baseline_round)
+    target_round = plan.get('target_round', f'R{int(baseline_round[1:]) + 1}')
+    assert re.fullmatch(r'R[0-9]+', target_round) and target_round != baseline_round
+    assert plan['scientific_mutations_authorized_by_this_plan'] is False
     assert plan['native_bindings'] == R.bindings('epfl')
     assert not E.check_view('epfl', root=P.CODE)
     for binding in plan['source_fact_bindings']:
@@ -58,7 +63,8 @@ def main():
         parts[path.name] = part
     native_path = P.data('students.json', 'epfl')
     native = {(pi, r['person']): r for pi, rows in R._students('epfl').items() for r in rows}
-    probe_path = BASE / 'all-member-preimages-r9-repair-inputs.json'
+    probe_path = Path(plan.get('preimage_probe', BASE / 'all-member-preimages-r9-repair-inputs.json'))
+    assert probe_path.resolve().is_relative_to(BASE.resolve())
     probe = json.loads(probe_path.read_text())
     raw = {(r['pi'], r['student']): r for r in probe['members']}
     by_target = collections.defaultdict(list)
@@ -70,7 +76,7 @@ def main():
         for case in part.get('correction_cases', []):
             d = case['correction']
             key = d['pi'], d['student']
-            assert case['R9_native_member'] == native[key]
+            assert case.get('baseline_native_member', case.get('R9_native_member')) == native[key]
             expected_preimage = identity_preimages.get(key, raw[key]['pre_correction_member'])
             assert case['pre_correction_member'] == expected_preimage
             assert d['expected_member_sha256'] == digest(expected_preimage)
@@ -82,7 +88,7 @@ def main():
             assert key not in raw and key not in native
             assert not R.is_recorded(name, [r for (q, _), r in native.items() if q == pi]), (pi, name)
             if key not in additions:
-                additions[key] = dict(case_id=f'{pi}|{sid}|R10-consolidated-new-membership', pi=pi, name=name, expected_new_student_id=sid, memberships=[], proposal_provenance=[])
+                additions[key] = dict(case_id=f'{pi}|{sid}|{target_round}-consolidated-new-membership', pi=pi, name=name, expected_new_student_id=sid, memberships=[], proposal_provenance=[])
             entry = additions[key]
             assert entry['name'] == name
             for membership in case['memberships']:
@@ -122,9 +128,9 @@ def main():
         for _, c in candidates:
             assert c.get('supersedes_evidence_id') == (existing[0][0] if existing else None), key
             assert c['supersedes_existing_correction'] == (existing[0][-1] if existing else None), key
-        case = dict(case_id=f'{key[0]}|{key[1]}|R10-consolidated-correction', name=row['name'], correction=decision, R9_native_member=row, pre_correction_member=pre['pre_correction_member'], expected_member_sha256=pre['expected_member_sha256'], supersedes_evidence_id=existing[0][0] if existing else None, supersedes_existing_correction=existing[0][-1] if existing else None, proposal_provenance=[dict(file=fn, sha256=sha(REPORT / fn), original_case_id=c['case_id']) for fn, c in candidates])
+        case = dict(case_id=f'{key[0]}|{key[1]}|{target_round}-consolidated-correction', name=row['name'], correction=decision, baseline_native_member=row, pre_correction_member=pre['pre_correction_member'], expected_member_sha256=pre['expected_member_sha256'], supersedes_evidence_id=existing[0][0] if existing else None, supersedes_existing_correction=existing[0][-1] if existing else None, proposal_provenance=[dict(file=fn, sha256=sha(REPORT / fn), original_case_id=c['case_id']) for fn, c in candidates])
         if len(candidates) > 1:
-            overlaps.append(dict(target=list(key), original_case_ids=[c['case_id'] for _, c in candidates], complete_R9_relation_preimage=row['relations'], removed_R9_relations=unique(removed), added_relations=unique(added), resolved_relations=relations, qualification='Union of explicit relation-level source repairs against the exact common R9 baseline, never last-writer replacement. Exact independent review must adjudicate all combined source roles/times.'))
+            overlaps.append(dict(target=list(key), original_case_ids=[c['case_id'] for _, c in candidates], complete_baseline_relation_preimage=row['relations'], removed_baseline_relations=unique(removed), added_relations=unique(added), resolved_relations=relations, qualification='Union of explicit relation-level source repairs against the exact common frozen native baseline, never last-writer replacement. Exact independent review must adjudicate all combined source roles/times.'))
         cases.append(case)
     for identity in identities:
         decision = identity['identity_decision']
@@ -141,7 +147,7 @@ def main():
     operations = []
     for pi, students in sorted(groups.items()):
         old = by_pi.get(pi)
-        record = copy.deepcopy(old[-1]) if old else dict(pi=pi, students=[], note='Consolidated source-bound EPFL R10 repair observations; independent exact case approval and application receipt required.')
+        record = copy.deepcopy(old[-1]) if old else dict(pi=pi, students=[], note=f'Consolidated source-bound EPFL {target_round} repair observations; independent exact case approval and application receipt required.')
         old_count = len(record['students'])
         record['students'].extend(copy.deepcopy(students))
         if old:
@@ -181,7 +187,7 @@ def main():
     paths = dict(students=native_path, preimage_probe=probe_path, shared_corrections=E.shared_dir(P.CODE) / 'student-corrections.json', shared_identities=E.shared_dir(P.CODE) / 'student-identity-review.json', few_students=E.school_dir('epfl', P.CODE) / 'few-students-evidence.json')
     all_case_ids = [c['case_id'] for c in identities + cases + list(additions.values())]
     assert len(all_case_ids) == len(set(all_case_ids))
-    payload = dict(school='epfl', author='codex-epfl-stage06-20261219', status='frozen_pending_actual_full_gather_exhaustive_exact_independent_review_and_fresh20', native_round='R9', scientific_inputs_changed=False, native_changed=False, native_job=33028239, plan_binding=dict(path=str(plan_path), sha256=sha(plan_path)), input_bindings={name: dict(path=str(p), sha256=sha(p)) for name, p in paths.items()}, proposal_parts=plan['parts'], independent_source_facts_and_errata=plan['source_fact_bindings'], identity_cases=identities, correction_cases=cases, new_membership_cases=list(additions.values()), all_case_ids=all_case_ids, overlap_resolutions=overlaps, few_students_store_operations=operations, authoritative_evidence_store=str(E.store_path('epfl').resolve()), source_holds=[dict(file=fn, sha256=sha(REPORT / fn), qualification='All literal positive holds, before-window records and unproved identity/role/scope claims retained in immutable linked part; never absence evidence.') for fn in parts], counts=dict(identities=len(identities), guarded_corrections=len(cases), new_people=len(additions), new_source_observations=sum(len(c['memberships']) for c in additions.values()), few_student_store_records=len(operations), few_group_supersedes=sum(op['action'] == 'supersede' for op in operations), preserved_old_few_entries=sum(len(op['before_record']['students']) for op in operations if op['before_record']), overlapping_member_repairs=len(overlaps), all_exact_cases=len(all_case_ids)), qualification='No scientific application or final gate signoff authorized. Every original case/source and held positive fact remains bound. Complete actual full-gather replay must verify all guarded preimages, aliases, exact new roles/years/sources and every unaffected member before exact independent approval. Fresh20 and subsequent new-native fixed50/30 reviews remain mandatory.')
+    payload = dict(school='epfl', author='codex-epfl-stage06-20261219', status='frozen_pending_actual_full_gather_exhaustive_exact_independent_review_and_fresh20', native_round=baseline_round, scientific_inputs_changed=False, native_changed=False, native_job=plan.get('native_job', 33028239), plan_binding=dict(path=str(plan_path), sha256=sha(plan_path)), input_bindings={name: dict(path=str(p), sha256=sha(p)) for name, p in paths.items()}, proposal_parts=plan['parts'], independent_source_facts_and_errata=plan['source_fact_bindings'], identity_cases=identities, correction_cases=cases, new_membership_cases=list(additions.values()), all_case_ids=all_case_ids, overlap_resolutions=overlaps, few_students_store_operations=operations, authoritative_evidence_store=str(E.store_path('epfl').resolve()), source_holds=[dict(file=fn, sha256=sha(REPORT / fn), qualification='All literal positive holds, before-window records and unproved identity/role/scope claims retained in immutable linked part; never absence evidence.') for fn in parts], counts=dict(identities=len(identities), guarded_corrections=len(cases), new_people=len(additions), new_source_observations=sum(len(c['memberships']) for c in additions.values()), few_student_store_records=len(operations), few_group_supersedes=sum(op['action'] == 'supersede' for op in operations), preserved_old_few_entries=sum(len(op['before_record']['students']) for op in operations if op['before_record']), overlapping_member_repairs=len(overlaps), all_exact_cases=len(all_case_ids)), qualification='No scientific application or final gate signoff authorized. Every original case/source and held positive fact remains bound. Complete actual full-gather replay must verify all guarded preimages, aliases, exact new roles/years/sources and every unaffected member before exact independent approval. Fresh20 and subsequent new-native fixed50/30 reviews remain mandatory.')
     output.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + '\n')
     print(json.dumps(dict(counts=payload['counts'], sha256=sha(output))))
 

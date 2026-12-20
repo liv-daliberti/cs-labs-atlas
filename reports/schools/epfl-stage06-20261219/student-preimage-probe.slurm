@@ -42,7 +42,7 @@ from pathlib import Path
 import atlas_paths as P
 from pihier.common import Ctx
 from pihier import census,students
-out=Path(os.environ['EPFL_PROBE_OUT']);assert out.resolve().is_relative_to(P.SCRATCH.resolve())
+out=Path(os.environ['EPFL_PROBE_OUT']);assert out.resolve().is_relative_to(P.SCRATCH.resolve()) and not out.exists(), 'Preserve prior probes'
 ctx=Ctx('epfl',out=P.data('pis.json','epfl').parent)
 census.load(ctx);census.reviewed_inputs(ctx);census.pi_records(ctx);census.index_pis(ctx)
 class Captured(Exception):pass

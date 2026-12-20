@@ -58,12 +58,19 @@ def main():
     assert sha(fresh_path) == fresh_binding['sha256']
     fresh = json.loads(fresh_path.read_text())
     assert fresh['proposal']['sha256'] == proposal_sha and fresh['reviewer'] != proposal['author']
-    assert fresh['sample_result'] == 'pass' and fresh['sample_size'] == 20
-    assert len(fresh['case_verdicts']) == 20 and all(c['verdict'] == 'pass' for c in fresh['case_verdicts'])
+    sample_cases = proposal['new_membership_cases'] or proposal['correction_cases'] + proposal['identity_cases']
+    sample_size = min(20, len(sample_cases))
+    assert sample_size > 0
+    assert fresh['sample_result'] == 'pass' and fresh['sample_size'] == sample_size
+    assert len(fresh['case_verdicts']) == sample_size and all(c['verdict'] == 'pass' for c in fresh['case_verdicts'])
     assert fresh['protocol_bars'] == dict(membership_errors_max=1, role_year_errors_max=2, doubtful_weight=0.5)
-    assert len(fresh['sample_case_ids']) == len(set(fresh['sample_case_ids'])) == 20
-    assert set(fresh['sample_case_ids']).issubset(c['case_id'] for c in proposal['new_membership_cases'])
-    assert sha(Path(fresh['draw_binding']['path'])) == fresh['draw_binding']['sha256']
+    assert len(fresh['sample_case_ids']) == len(set(fresh['sample_case_ids'])) == sample_size
+    assert set(fresh['sample_case_ids']).issubset(c['case_id'] for c in sample_cases)
+    draw_path = Path(fresh['draw_binding']['path'])
+    assert sha(draw_path) == fresh['draw_binding']['sha256']
+    draw = json.loads(draw_path.read_text())
+    assert draw['proposal']['sha256'] == proposal_sha
+    assert draw['sample_size'] == sample_size and fresh['sample_case_ids'] == draw['sample_case_ids']
     replay_binding = review['full_gather_replay_binding']
     replay_path = report / Path(replay_binding.get('file') or replay_binding['path']).name
     assert sha(replay_path) == replay_binding['sha256']
