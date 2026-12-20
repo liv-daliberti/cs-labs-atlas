@@ -1,0 +1,2548 @@
+{
+  "school": "epfl",
+  "author": "codex-epfl-stage06-20261219",
+  "status": "pending_exact_independent_consolidated_review",
+  "scientific_inputs_changed": false,
+  "native_job": 33026033,
+  "students_sha256": "6b2c12d82f60665de35c63ae524d95eab73a7f283f91c25fce90efdeb3a4da5d",
+  "preimage_probe_sha256": "e309002559f13679ecf76c52e2cd179c4ea12a4a9cc8e859fc8496aeb8eefcdc",
+  "corrections_input_sha256": "346639be17f8245aa2c7c7b28661618ad7ff7fc2f2a4d26571114894f9107299",
+  "source_facts": {
+    "file": "independent-laser-school-scope-source-facts.json",
+    "sha256": "0c4c31236743ec146d231bd17b9272cd77e2c7c0c94aef5e6095be71f4d8b884"
+  },
+  "cases": [
+    {
+      "case_id": "Nate Foster|epfl_person_b68a9cc0ab07a1495d26|LASER-school-scope",
+      "name": "Aditya Senthilnathan",
+      "correction": {
+        "school": "epfl",
+        "pi": "Nate Foster",
+        "student": "epfl_person_b68a9cc0ab07a1495d26",
+        "expected_member_sha256": "5208ca21cf23df3661ab0a4f55662d00cdf2b9a0a46ec9aa6b1b0fa36d32aff5",
+        "evidence": [
+          {
+            "url": "https://laser.epfl.ch/pages/people.html",
+            "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+            "quote": "Aditya Senthilnathan PhD Student (Cornell)"
+          },
+          {
+            "url": "https://people.epfl.ch/aditya.senthilnathan",
+            "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+            "quote": "Student , Doctoral program in computer and communication sciences"
+          },
+          {
+            "url": "https://people.epfl.ch/aditya.senthilnathan",
+            "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+            "quote": "External Student , Networked Systems Abstractions Lab"
+          },
+          {
+            "url": "https://people.epfl.ch/aditya.senthilnathan",
+            "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+            "quote": "Aditya Senthilnathan"
+          }
+        ],
+        "source_holds": [
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://natefoster.org/students/",
+                  "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                  "quote": "PhD Students Aditya Senthilnathan"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://people.epfl.ch/aditya.senthilnathan",
+                  "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                  "quote": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          }
+        ],
+        "reason": "Explicit own institutional administrative profile establishes current2026 EDIC student registration and LASER ExternalStudent affiliation despite labcardCornell. Preserve each institution/role distinctly; no unique EPFL degree grant, automatic visiting subtype, continued programme span or EPFL personal-adviser claim from this profile alone.",
+        "action": "replace_relations",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://natefoster.org/students/",
+                "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                "quote": "PhD Students Aditya Senthilnathan"
+              },
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "quote": "Student , Doctoral program in computer and communication sciences"
+              },
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "quote": "External Student , Networked Systems Abstractions Lab"
+              },
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "quote": "Aditya Senthilnathan"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "owned_current_student_listing_with_independently_verified_EPFL_LASER_host_point"
+          },
+          {
+            "type": "researched_membership",
+            "role": "phd",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "quote": "Student , Doctoral program in computer and communication sciences"
+              },
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "quote": "External Student , Networked Systems Abstractions Lab"
+              },
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "quote": "Aditya Senthilnathan"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "degree_conferral_not_asserted": true,
+            "years_basis": "actual_institutional_EDIC_student_registration_and_LASER_external_student_host_point",
+            "source_qualification": "Doctoral programme registration and external lab hosting are explicit. Degree grantor, permanent/visiting subtype and programme start/end are not inferred."
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "epfl_person_b68a9cc0ab07a1495d26",
+        "name": "Aditya Senthilnathan",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://natefoster.org/students/",
+                "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                "quote": "PhD Students Aditya Senthilnathan"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "quote": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "epfl_person_b68a9cc0ab07a1495d26",
+        "name": "Aditya Senthilnathan",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://natefoster.org/students/",
+                "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                "quote": "PhD Students Aditya Senthilnathan"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "quote": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null,
+      "source_facts": {
+        "pi": "Nate Foster",
+        "native_person_id": "epfl_person_b68a9cc0ab07a1495d26",
+        "native_name": "Aditya Senthilnathan",
+        "native_member_fingerprint": "65177dc37b57e6b7",
+        "full_unchanged_native_member": {
+          "person": "epfl_person_b68a9cc0ab07a1495d26",
+          "name": "Aditya Senthilnathan",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://natefoster.org/students/",
+                  "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                  "quote": "PhD Students Aditya Senthilnathan"
+                }
+              ]
+            },
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://people.epfl.ch/aditya.senthilnathan",
+                  "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                  "quote": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab"
+                }
+              ]
+            },
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "b7a0686c1675896d2b22431c4020f58491b808b4ef2e07d64b3c6cfd5c6e125c",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://natefoster.org/students/",
+                  "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                  "quote": "PhD Students Aditya Senthilnathan"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://natefoster.org/students/",
+                  "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                  "quote": "PhD Students Aditya Senthilnathan"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          },
+          {
+            "relation_index": 1,
+            "canonical_relation_sha256": "ce48c568e20bdd141c056b48c75f6f9e00cbeff743e5a560f221e527d389a174",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://people.epfl.ch/aditya.senthilnathan",
+                  "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                  "quote": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://people.epfl.ch/aditya.senthilnathan",
+                  "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                  "quote": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          },
+          {
+            "relation_index": 2,
+            "canonical_relation_sha256": "867a5e92faa7813c7e7c0dfeca296a1c73e7ab18c6d7196a455fb74b8fa4d1fb",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "epfl_person_b68a9cc0ab07a1495d26",
+          "expected_member_sha256": "5208ca21cf23df3661ab0a4f55662d00cdf2b9a0a46ec9aa6b1b0fa36d32aff5",
+          "pre_correction_member": {
+            "person": "epfl_person_b68a9cc0ab07a1495d26",
+            "name": "Aditya Senthilnathan",
+            "roles": [
+              "phd"
+            ],
+            "relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://natefoster.org/students/",
+                    "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                    "quote": "PhD Students Aditya Senthilnathan"
+                  }
+                ]
+              },
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://people.epfl.ch/aditya.senthilnathan",
+                    "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                    "quote": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab"
+                  }
+                ]
+              },
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Aditya Senthilnathan",
+          "literal_role_and_institution": "PhD Student\t(Cornell)",
+          "exact_person_card_quote": "Aditya Senthilnathan PhD Student (Cornell)",
+          "person_URI_anchors": [
+            {
+              "text": "Aditya Senthilnathan",
+              "href": "https://adityasenthilnathan.com/"
+            }
+          ],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [
+          {
+            "source_receipt": {
+              "store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/gap-captures.sqlite",
+              "table": "captures",
+              "matched_URL_pattern": "senthilnathan",
+              "metadata": {
+                "url": "https://people.epfl.ch/aditya.senthilnathan?lang=en",
+                "capture_url": null,
+                "sha256": "0b9061458a699aa278b320cdaa6f739b30dc5927d8840ff545c1c36689e5afa5",
+                "status": 200,
+                "fetched_at": "2026-10-22T02:14:42+00:00",
+                "content_type": "text/html; charset=utf-8",
+                "error": null
+              },
+              "original_bytes_hash_verified": true,
+              "exact_raw_copy": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-laser-source-0b9061458a699aa278b320cdaa6f739b30dc5927d8840ff545c1c36689e5afa5.html"
+            },
+            "canonical_profile_URI": "https://people.epfl.ch/aditya.senthilnathan",
+            "administrative_metadata_text": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne Office : INN 215 EPFL › IC › IINFCOM › LASER Website: https://laser.epfl.ch/ Project Student , Robust Scalable Systems Software Lab EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne Office : INN 215 EPFL › IC › IINFCOM › RS3LAB",
+            "administrative_metadata_only": true
+          },
+          {
+            "source_receipt": {
+              "store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/few-students-captures.sqlite",
+              "table": "captures",
+              "matched_URL_pattern": "senthilnathan",
+              "metadata": {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "capture_url": null,
+                "sha256": "de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf",
+                "status": 200,
+                "fetched_at": "2026-10-22T04:02:59+00:00",
+                "content_type": "text/html; charset=utf-8",
+                "error": null
+              },
+              "original_bytes_hash_verified": true,
+              "exact_raw_copy": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-laser-source-de3427e03f4c46d251445afd338e9df04fa8843f119561114c6267a8dee8a6cf.html"
+            },
+            "canonical_profile_URI": "https://people.epfl.ch/aditya.senthilnathan",
+            "administrative_metadata_text": "Administrative data Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne Office : INN 215 EPFL › IC › IINFCOM › LASER Website: https://laser.epfl.ch/ Project Student , Robust Scalable Systems Software Lab EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne Office : INN 215 EPFL › IC › IINFCOM › RS3LAB",
+            "administrative_metadata_only": true
+          },
+          {
+            "source_receipt": {
+              "store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/work/student-recall-captures.sqlite",
+              "table": "live",
+              "matched_URL_pattern": "senthilnathan",
+              "metadata": {
+                "url": "https://people.epfl.ch/aditya.senthilnathan",
+                "sha256": "46542e3590353ab37c90160c4c6cb04fbc6aa8136659727b9f5c259f64f8578d",
+                "status": 200,
+                "fetched_at": "2026-12-20T07:01:59",
+                "content_type": "text/html; charset=utf-8"
+              },
+              "original_bytes_hash_verified": true,
+              "exact_raw_copy": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-laser-source-46542e3590353ab37c90160c4c6cb04fbc6aa8136659727b9f5c259f64f8578d.html"
+            },
+            "canonical_profile_URI": "https://people.epfl.ch/aditya.senthilnathan",
+            "administrative_metadata_text": "Données administratives Aditya Senthilnathan aditya.senthilnathan@epfl.ch vCard Etudiant , Programme doctoral en informatique et communications EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC Etudiant externe , Laboratoire d'abstractions de systèmes en réseau EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne Office : INN 215 EPFL › IC › IINFCOM › LASER Site web: https://laser.epfl.ch/ Etudiant en projet , Laboratoire de logiciels de systèmes large-échelle robustes EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne Office : INN 215 EPFL › IC › IINFCOM › RS3LAB",
+            "administrative_metadata_only": true
+          }
+        ],
+        "immutable_collection_person_contexts": [
+          {
+            "id": "epfl_person_b68a9cc0ab07a1495d26",
+            "name": "Aditya Senthilnathan",
+            "roles": [
+              "phd_student"
+            ],
+            "departments": [
+              "IC"
+            ],
+            "years": [],
+            "profileUrl": "",
+            "identityStatus": "unresolved",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:05:25.402651+00:00",
+                "sha256": "de88a3883608cf50f07ec99be4aa268530ae532529e35f64cc69a89973bc5962",
+                "quote": ""
+              },
+              {
+                "url": "https://people.epfl.ch/aditya.senthilnathan?lang=en",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:44:52.244420+00:00",
+                "sha256": "f9c614f8862e8951fe95683e087d44aa0452e2d8851c1197385deb9227167077",
+                "quote": ""
+              }
+            ],
+            "contexts": [
+              {
+                "type": "membership_observation",
+                "unit": "epfl_unit_laser",
+                "advisor": "",
+                "year": 2026,
+                "role": "phd_student",
+                "sources": [
+                  {
+                    "kind": "person_profile",
+                    "url": "https://people.epfl.ch/aditya.senthilnathan?lang=en",
+                    "fetched_at": "2026-10-19T03:44:52.244420+00:00",
+                    "sha256": "f9c614f8862e8951fe95683e087d44aa0452e2d8851c1197385deb9227167077",
+                    "capture": null
+                  }
+                ],
+                "period": "unresolved"
+              },
+              {
+                "type": "membership_observation",
+                "unit": "epfl_unit_rs3lab",
+                "advisor": "",
+                "year": 2026,
+                "role": "phd_student",
+                "sources": [
+                  {
+                    "kind": "person_profile",
+                    "url": "https://people.epfl.ch/aditya.senthilnathan?lang=en",
+                    "fetched_at": "2026-10-19T03:44:52.244420+00:00",
+                    "sha256": "f9c614f8862e8951fe95683e087d44aa0452e2d8851c1197385deb9227167077",
+                    "capture": null
+                  }
+                ],
+                "period": "unresolved"
+              }
+            ],
+            "advisersAsListed": []
+          }
+        ],
+        "source_scope_disposition": "positive_EPFL_EDIC_registration_and_LASER_external_student_hosting_preserve_existing_membership",
+        "source_finding": "Explicit own institutional administrative profile establishes current2026 EDIC student registration and LASER ExternalStudent affiliation despite labcardCornell. Preserve each institution/role distinctly; no unique EPFL degree grant, automatic visiting subtype, continued programme span or EPFL personal-adviser claim from this profile alone.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      }
+    },
+    {
+      "case_id": "Nate Foster|epfl_person_557ad61b73d1af2f801f|LASER-school-scope",
+      "name": "Mark Louis Barbone",
+      "correction": {
+        "school": "epfl",
+        "pi": "Nate Foster",
+        "student": "epfl_person_557ad61b73d1af2f801f",
+        "expected_member_sha256": "ed2ec0710e72fef859f23e34be3a006df78a66f5f977aac74ccb30cdcef13e34",
+        "evidence": [
+          {
+            "url": "https://laser.epfl.ch/pages/people.html",
+            "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+            "quote": "Mark Barbone PhD Student (Cornell)"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.barbone?lang=en",
+            "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+            "quote": "Student , Doctoral program in computer and communication sciences"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.barbone?lang=en",
+            "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+            "quote": "External Student , Networked Systems Abstractions Lab"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.barbone?lang=en",
+            "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+            "quote": "Mark Louis Barbone"
+          }
+        ],
+        "source_holds": [
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://natefoster.org/students/",
+                  "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                  "quote": "PhD Students Aditya Senthilnathan Mark Barbone"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          }
+        ],
+        "reason": "Explicit own institutional administrative profile establishes current2026 EDIC student registration and LASER ExternalStudent affiliation despite labcardCornell. Preserve each institution/role distinctly; no unique EPFL degree grant, automatic visiting subtype, continued programme span or EPFL personal-adviser claim from this profile alone.",
+        "action": "replace_relations",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://natefoster.org/students/",
+                "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                "quote": "PhD Students Aditya Senthilnathan Mark Barbone"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+                "quote": "Student , Doctoral program in computer and communication sciences"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+                "quote": "External Student , Networked Systems Abstractions Lab"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+                "quote": "Mark Louis Barbone"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "years_basis": "owned_current_student_listing_with_independently_verified_EPFL_LASER_host_point"
+          },
+          {
+            "type": "researched_membership",
+            "role": "phd",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+                "quote": "Student , Doctoral program in computer and communication sciences"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+                "quote": "External Student , Networked Systems Abstractions Lab"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+                "quote": "Mark Louis Barbone"
+              }
+            ],
+            "programme_span_not_asserted": true,
+            "degree_conferral_not_asserted": true,
+            "years_basis": "actual_institutional_EDIC_student_registration_and_LASER_external_student_host_point",
+            "source_qualification": "Doctoral programme registration and external lab hosting are explicit. Degree grantor, permanent/visiting subtype and programme start/end are not inferred."
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "epfl_person_557ad61b73d1af2f801f",
+        "name": "Mark Louis Barbone",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://natefoster.org/students/",
+                "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                "quote": "PhD Students Aditya Senthilnathan Mark Barbone"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "epfl_person_557ad61b73d1af2f801f",
+        "name": "Mark Louis Barbone",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://natefoster.org/students/",
+                "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                "quote": "PhD Students Aditya Senthilnathan Mark Barbone"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null,
+      "source_facts": {
+        "pi": "Nate Foster",
+        "native_person_id": "epfl_person_557ad61b73d1af2f801f",
+        "native_name": "Mark Louis Barbone",
+        "native_member_fingerprint": "4870b3f991f1f9bb",
+        "full_unchanged_native_member": {
+          "person": "epfl_person_557ad61b73d1af2f801f",
+          "name": "Mark Louis Barbone",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://natefoster.org/students/",
+                  "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                  "quote": "PhD Students Aditya Senthilnathan Mark Barbone"
+                }
+              ]
+            },
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "b9f8c241141253bdca265b7658291d562282e4b78a4ac596eb672b77115fbaa8",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://natefoster.org/students/",
+                  "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                  "quote": "PhD Students Aditya Senthilnathan Mark Barbone"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://natefoster.org/students/",
+                  "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                  "quote": "PhD Students Aditya Senthilnathan Mark Barbone"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          },
+          {
+            "relation_index": 1,
+            "canonical_relation_sha256": "a55d6684551588c3cd0132f34ca9892b52aaee8eea1a19b004a35fe37aa5dab1",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "epfl_person_557ad61b73d1af2f801f",
+          "expected_member_sha256": "ed2ec0710e72fef859f23e34be3a006df78a66f5f977aac74ccb30cdcef13e34",
+          "pre_correction_member": {
+            "person": "epfl_person_557ad61b73d1af2f801f",
+            "name": "Mark Louis Barbone",
+            "roles": [
+              "phd"
+            ],
+            "relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://natefoster.org/students/",
+                    "sha256": "2ed5bf4129de71f1445fb17c7ee33302d649c755cdf0438b6aa60beb1dcda25f",
+                    "quote": "PhD Students Aditya Senthilnathan Mark Barbone"
+                  }
+                ]
+              },
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Mark Barbone",
+          "literal_role_and_institution": "PhD Student\t(Cornell)",
+          "exact_person_card_quote": "Mark Barbone PhD Student (Cornell)",
+          "person_URI_anchors": [
+            {
+              "text": "Mark Barbone",
+              "href": "https://www.cs.cornell.edu/people/mark-barbone"
+            }
+          ],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [
+          {
+            "source_receipt": {
+              "store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/gap-captures.sqlite",
+              "table": "captures",
+              "matched_URL_pattern": "barbone",
+              "metadata": {
+                "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                "capture_url": null,
+                "sha256": "bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75",
+                "status": 200,
+                "fetched_at": "2026-10-22T02:14:40+00:00",
+                "content_type": "text/html; charset=utf-8",
+                "error": null
+              },
+              "original_bytes_hash_verified": true,
+              "exact_raw_copy": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-laser-source-bccb610f3090cf627665533ec5e44dc7062385279ade00f44204224d30d90d75.html"
+            },
+            "canonical_profile_URI": "https://people.epfl.ch/mark.barbone",
+            "administrative_metadata_text": "Administrative data Mark Louis Barbone mark.barbone@epfl.ch vCard Student , Doctoral program in computer and communication sciences EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne EPFL › ETU › EDOC › EDIC External Student , Networked Systems Abstractions Lab EPFL IC IINFCOM LASER INN 238 (Bâtiment INN) Station 14 1015 Lausanne Office : INN 215 EPFL › IC › IINFCOM › LASER Website: https://laser.epfl.ch/",
+            "administrative_metadata_only": true
+          }
+        ],
+        "immutable_collection_person_contexts": [
+          {
+            "id": "epfl_person_557ad61b73d1af2f801f",
+            "name": "Mark Louis Barbone",
+            "roles": [
+              "phd_student"
+            ],
+            "departments": [
+              "IC"
+            ],
+            "years": [],
+            "profileUrl": "",
+            "identityStatus": "unresolved",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:05:25.402651+00:00",
+                "sha256": "de88a3883608cf50f07ec99be4aa268530ae532529e35f64cc69a89973bc5962",
+                "quote": ""
+              },
+              {
+                "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:56:32.289071+00:00",
+                "sha256": "a32ca7d73832cd99afed9b792ce520522111b95e1aa855984ce1ea0f1ff4a192",
+                "quote": ""
+              }
+            ],
+            "contexts": [
+              {
+                "type": "membership_observation",
+                "unit": "epfl_unit_laser",
+                "advisor": "",
+                "year": 2026,
+                "role": "phd_student",
+                "sources": [
+                  {
+                    "kind": "person_profile",
+                    "url": "https://people.epfl.ch/mark.barbone?lang=en",
+                    "fetched_at": "2026-10-19T03:56:32.289071+00:00",
+                    "sha256": "a32ca7d73832cd99afed9b792ce520522111b95e1aa855984ce1ea0f1ff4a192",
+                    "capture": null
+                  }
+                ],
+                "period": "unresolved"
+              }
+            ],
+            "advisersAsListed": []
+          }
+        ],
+        "source_scope_disposition": "positive_EPFL_EDIC_registration_and_LASER_external_student_hosting_preserve_existing_membership",
+        "source_finding": "Explicit own institutional administrative profile establishes current2026 EDIC student registration and LASER ExternalStudent affiliation despite labcardCornell. Preserve each institution/role distinctly; no unique EPFL degree grant, automatic visiting subtype, continued programme span or EPFL personal-adviser claim from this profile alone.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      }
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:guy-amir|LASER-school-scope",
+      "name": "Guy Amir",
+      "correction": {
+        "school": "epfl",
+        "pi": "Nate Foster",
+        "student": "ext:epfl:guy-amir",
+        "expected_member_sha256": "c756b96f5404cc6db01fd531b33e8e1a46d9fe8abfbe0b607e5a007fec417e01",
+        "evidence": [
+          {
+            "url": "https://laser.epfl.ch/pages/people.html",
+            "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+            "quote": "Guy Amir Postdoctoral Researcher (Cornell)"
+          }
+        ],
+        "source_holds": [
+          {
+            "original_relation": {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "source": {
+              "url": "https://laser.epfl.ch/pages/people.html",
+              "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+              "quote": "Guy Amir Postdoctoral Researcher (Cornell)"
+            },
+            "observation_year": 2026,
+            "qualification": "Positive Cornell/group role retained; only active EPFL attribution held pending positive host proof. No universal absence, nonmembership or visiting subtype inferred."
+          }
+        ],
+        "reason": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "action": "drop"
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:guy-amir",
+        "name": "Guy Amir",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:guy-amir",
+        "name": "Guy Amir",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null,
+      "source_facts": {
+        "pi": "Nate Foster",
+        "native_person_id": "ext:epfl:guy-amir",
+        "native_name": "Guy Amir",
+        "native_member_fingerprint": "2afa72308e580fd0",
+        "full_unchanged_native_member": {
+          "person": "ext:epfl:guy-amir",
+          "name": "Guy Amir",
+          "roles": [
+            "postdoc"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "7ab2ba89197a7ce4afe7205a4f6fd00dc12f437094112f5caff2df441a870e26",
+            "full_before_relation": {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "ext:epfl:guy-amir",
+          "expected_member_sha256": "c756b96f5404cc6db01fd531b33e8e1a46d9fe8abfbe0b607e5a007fec417e01",
+          "pre_correction_member": {
+            "person": "ext:epfl:guy-amir",
+            "name": "Guy Amir",
+            "roles": [
+              "postdoc"
+            ],
+            "relations": [
+              {
+                "type": "researched_membership",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "postdoc",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Guy Amir",
+          "literal_role_and_institution": "Postdoctoral Researcher\t(Cornell)",
+          "exact_person_card_quote": "Guy Amir Postdoctoral Researcher (Cornell)",
+          "person_URI_anchors": [
+            {
+              "text": "Guy Amir",
+              "href": "https://guyam2.github.io/"
+            }
+          ],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [],
+        "immutable_collection_person_contexts": [],
+        "source_scope_disposition": "source_scope_hold_EPFL_episode_unproven_in_checked_sources_preserve_Cornell_context",
+        "source_finding": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      }
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:mark-moeller|LASER-school-scope",
+      "name": "Mark Moeller",
+      "correction": {
+        "school": "epfl",
+        "pi": "Nate Foster",
+        "student": "ext:epfl:mark-moeller",
+        "expected_member_sha256": "748ddebbe01c996f456b2eb901f86ed8a9dcdecf54278ccb96c3b16c5d4fcada",
+        "evidence": [
+          {
+            "url": "https://laser.epfl.ch/pages/people.html",
+            "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+            "quote": "Mark Moeller PhD Student (Cornell)"
+          }
+        ],
+        "source_holds": [
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "source": {
+              "url": "https://laser.epfl.ch/pages/people.html",
+              "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+              "quote": "Mark Moeller PhD Student (Cornell)"
+            },
+            "observation_year": 2026,
+            "qualification": "Positive Cornell/group role retained; only active EPFL attribution held pending positive host proof. No universal absence, nonmembership or visiting subtype inferred."
+          }
+        ],
+        "reason": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "action": "drop"
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:mark-moeller",
+        "name": "Mark Moeller",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:mark-moeller",
+        "name": "Mark Moeller",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null,
+      "source_facts": {
+        "pi": "Nate Foster",
+        "native_person_id": "ext:epfl:mark-moeller",
+        "native_name": "Mark Moeller",
+        "native_member_fingerprint": "a820443291022da5",
+        "full_unchanged_native_member": {
+          "person": "ext:epfl:mark-moeller",
+          "name": "Mark Moeller",
+          "roles": [
+            "phd"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "68ea8c29be165ec6e904c9fa1d31b26a0b6d289c9164abc658b144add3486a8e",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "ext:epfl:mark-moeller",
+          "expected_member_sha256": "748ddebbe01c996f456b2eb901f86ed8a9dcdecf54278ccb96c3b16c5d4fcada",
+          "pre_correction_member": {
+            "person": "ext:epfl:mark-moeller",
+            "name": "Mark Moeller",
+            "roles": [
+              "phd"
+            ],
+            "relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "phd",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Mark Moeller",
+          "literal_role_and_institution": "PhD Student\t(Cornell)",
+          "exact_person_card_quote": "Mark Moeller PhD Student (Cornell)",
+          "person_URI_anchors": [
+            {
+              "text": "Mark Moeller",
+              "href": "https://www.cs.cornell.edu/~mdm367/"
+            }
+          ],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [],
+        "immutable_collection_person_contexts": [],
+        "source_scope_disposition": "source_scope_hold_EPFL_episode_unproven_in_checked_sources_preserve_Cornell_context",
+        "source_finding": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      }
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:annabel-baniak|LASER-school-scope",
+      "name": "Annabel Baniak",
+      "correction": {
+        "school": "epfl",
+        "pi": "Nate Foster",
+        "student": "ext:epfl:annabel-baniak",
+        "expected_member_sha256": "868ae28f26dd7f8a714e469e7effc3cb895288ed5eb6f534c5b91332625b3894",
+        "evidence": [
+          {
+            "url": "https://laser.epfl.ch/pages/people.html",
+            "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+            "quote": "Annabel Baniak Masters Student (Cornell)"
+          }
+        ],
+        "source_holds": [
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "masters",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "source": {
+              "url": "https://laser.epfl.ch/pages/people.html",
+              "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+              "quote": "Annabel Baniak Masters Student (Cornell)"
+            },
+            "observation_year": 2026,
+            "qualification": "Positive Cornell/group role retained; only active EPFL attribution held pending positive host proof. No universal absence, nonmembership or visiting subtype inferred."
+          }
+        ],
+        "reason": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "action": "drop"
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:annabel-baniak",
+        "name": "Annabel Baniak",
+        "roles": [
+          "masters"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "masters",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:annabel-baniak",
+        "name": "Annabel Baniak",
+        "roles": [
+          "masters"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "masters",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null,
+      "source_facts": {
+        "pi": "Nate Foster",
+        "native_person_id": "ext:epfl:annabel-baniak",
+        "native_name": "Annabel Baniak",
+        "native_member_fingerprint": "8cd26a8298bcb1d9",
+        "full_unchanged_native_member": {
+          "person": "ext:epfl:annabel-baniak",
+          "name": "Annabel Baniak",
+          "roles": [
+            "masters"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "masters",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "722dd2d6d694b5ddb033fe18471f097a5d6df885473afa7f8b6e4d72ee95dc6e",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "masters",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "ext:epfl:annabel-baniak",
+          "expected_member_sha256": "868ae28f26dd7f8a714e469e7effc3cb895288ed5eb6f534c5b91332625b3894",
+          "pre_correction_member": {
+            "person": "ext:epfl:annabel-baniak",
+            "name": "Annabel Baniak",
+            "roles": [
+              "masters"
+            ],
+            "relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "masters",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Annabel Baniak",
+          "literal_role_and_institution": "Masters Student\t(Cornell)",
+          "exact_person_card_quote": "Annabel Baniak Masters Student (Cornell)",
+          "person_URI_anchors": [
+            {
+              "text": "Annabel Baniak",
+              "href": "https://www.linkedin.com/in/annabel-baniak-b45a77244"
+            }
+          ],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [],
+        "immutable_collection_person_contexts": [],
+        "source_scope_disposition": "source_scope_hold_EPFL_episode_unproven_in_checked_sources_preserve_Cornell_context",
+        "source_finding": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      }
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:tudor-braicu|LASER-school-scope",
+      "name": "Tudor Braicu",
+      "correction": {
+        "school": "epfl",
+        "pi": "Nate Foster",
+        "student": "ext:epfl:tudor-braicu",
+        "expected_member_sha256": "6e644e4b16c6dfc2e70b3ec703e9238ae427a0e92641daf21b79f272db60c080",
+        "evidence": [
+          {
+            "url": "https://laser.epfl.ch/pages/people.html",
+            "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+            "quote": "Tudor Braicu Undergrad Student (Cornell)"
+          }
+        ],
+        "source_holds": [
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "undergraduate",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "source": {
+              "url": "https://laser.epfl.ch/pages/people.html",
+              "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+              "quote": "Tudor Braicu Undergrad Student (Cornell)"
+            },
+            "observation_year": 2026,
+            "qualification": "Positive Cornell/group role retained; only active EPFL attribution held pending positive host proof. No universal absence, nonmembership or visiting subtype inferred."
+          }
+        ],
+        "reason": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "action": "drop"
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:tudor-braicu",
+        "name": "Tudor Braicu",
+        "roles": [
+          "undergraduate"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "undergraduate",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:tudor-braicu",
+        "name": "Tudor Braicu",
+        "roles": [
+          "undergraduate"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "undergraduate",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null,
+      "source_facts": {
+        "pi": "Nate Foster",
+        "native_person_id": "ext:epfl:tudor-braicu",
+        "native_name": "Tudor Braicu",
+        "native_member_fingerprint": "8a67ea88f16730c1",
+        "full_unchanged_native_member": {
+          "person": "ext:epfl:tudor-braicu",
+          "name": "Tudor Braicu",
+          "roles": [
+            "undergraduate"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "undergraduate",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "8660ea9012d66b2a28cc417c9179fff27a9fa663665c519959b508dd7dd6051a",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "undergraduate",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "ext:epfl:tudor-braicu",
+          "expected_member_sha256": "6e644e4b16c6dfc2e70b3ec703e9238ae427a0e92641daf21b79f272db60c080",
+          "pre_correction_member": {
+            "person": "ext:epfl:tudor-braicu",
+            "name": "Tudor Braicu",
+            "roles": [
+              "undergraduate"
+            ],
+            "relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "undergraduate",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Tudor Braicu",
+          "literal_role_and_institution": "Undergrad Student\t(Cornell)",
+          "exact_person_card_quote": "Tudor Braicu Undergrad Student (Cornell)",
+          "person_URI_anchors": [
+            {
+              "text": "Tudor Braicu",
+              "href": "https://www.linkedin.com/in/tudor-braicu"
+            }
+          ],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [],
+        "immutable_collection_person_contexts": [],
+        "source_scope_disposition": "source_scope_hold_EPFL_episode_unproven_in_checked_sources_preserve_Cornell_context",
+        "source_finding": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      }
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:vera-hanjani|LASER-school-scope",
+      "name": "Vera Hanjani",
+      "correction": {
+        "school": "epfl",
+        "pi": "Nate Foster",
+        "student": "ext:epfl:vera-hanjani",
+        "expected_member_sha256": "58c3764b326c17ff4210d961763083800e6e22f7e02bc524d247b8e6ad32c95f",
+        "evidence": [
+          {
+            "url": "https://laser.epfl.ch/pages/people.html",
+            "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+            "quote": "Vera Hanjani Undergrad Student (Cornell)"
+          }
+        ],
+        "source_holds": [
+          {
+            "original_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "undergraduate",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu Undergrad Student (Cornell) Vera Hanjani"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "source": {
+              "url": "https://laser.epfl.ch/pages/people.html",
+              "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+              "quote": "Vera Hanjani Undergrad Student (Cornell)"
+            },
+            "observation_year": 2026,
+            "qualification": "Positive Cornell/group role retained; only active EPFL attribution held pending positive host proof. No universal absence, nonmembership or visiting subtype inferred."
+          }
+        ],
+        "reason": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "action": "drop"
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:vera-hanjani",
+        "name": "Vera Hanjani",
+        "roles": [
+          "undergraduate"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "undergraduate",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu Undergrad Student (Cornell) Vera Hanjani"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:vera-hanjani",
+        "name": "Vera Hanjani",
+        "roles": [
+          "undergraduate"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "undergraduate",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu Undergrad Student (Cornell) Vera Hanjani"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null,
+      "source_facts": {
+        "pi": "Nate Foster",
+        "native_person_id": "ext:epfl:vera-hanjani",
+        "native_name": "Vera Hanjani",
+        "native_member_fingerprint": "e97fa58a4757492d",
+        "full_unchanged_native_member": {
+          "person": "ext:epfl:vera-hanjani",
+          "name": "Vera Hanjani",
+          "roles": [
+            "undergraduate"
+          ],
+          "relations": [
+            {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "undergraduate",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu Undergrad Student (Cornell) Vera Hanjani"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "c55ead57f16fcf60a83f8930ed824630c1491331925b23c1740ba46323d87686",
+            "full_before_relation": {
+              "type": "researched_advising",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "undergraduate",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu Undergrad Student (Cornell) Vera Hanjani"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu Undergrad Student (Cornell) Vera Hanjani"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "ext:epfl:vera-hanjani",
+          "expected_member_sha256": "58c3764b326c17ff4210d961763083800e6e22f7e02bc524d247b8e6ad32c95f",
+          "pre_correction_member": {
+            "person": "ext:epfl:vera-hanjani",
+            "name": "Vera Hanjani",
+            "roles": [
+              "undergraduate"
+            ],
+            "relations": [
+              {
+                "type": "researched_advising",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "undergraduate",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Team Thibault Dardinier Postdoctoral Researcher (EPFL) Sylvie Buchard Administrative Assistant (EPFL) Guy Amir Postdoctoral Researcher (Cornell) Mark Barbone PhD Student (Cornell) Mark Moeller PhD Student (Cornell) Aditya Senthilnathan PhD Student (Cornell) Annabel Baniak Masters Student (Cornell) Tudor Braicu Undergrad Student (Cornell) Vera Hanjani"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Vera Hanjani",
+          "literal_role_and_institution": "Undergrad Student\t(Cornell)",
+          "exact_person_card_quote": "Vera Hanjani Undergrad Student (Cornell)",
+          "person_URI_anchors": [
+            {
+              "text": "Vera Hanjani",
+              "href": "https://www.linkedin.com/in/vera-hanjani"
+            }
+          ],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [],
+        "immutable_collection_person_contexts": [],
+        "source_scope_disposition": "source_scope_hold_EPFL_episode_unproven_in_checked_sources_preserve_Cornell_context",
+        "source_finding": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      }
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:rebecca-liu|LASER-school-scope",
+      "name": "Rebecca Liu",
+      "correction": {
+        "school": "epfl",
+        "pi": "Nate Foster",
+        "student": "ext:epfl:rebecca-liu",
+        "expected_member_sha256": "a4b6c96b8bafe12e259d99bcdf631e4e806f7d1b396519cade884a2a1f7b526f",
+        "evidence": [
+          {
+            "url": "https://laser.epfl.ch/pages/people.html",
+            "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+            "quote": "Rebecca Liu Software Engineer (Cornell)"
+          }
+        ],
+        "source_holds": [
+          {
+            "original_relation": {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "research_staff",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Rebecca Liu Software Engineer"
+                }
+              ]
+            },
+            "qualification": "Retain full source role/adviser/institution provenance; this relation is not by itself proof of an EPFL episode."
+          },
+          {
+            "source": {
+              "url": "https://laser.epfl.ch/pages/people.html",
+              "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+              "quote": "Rebecca Liu Software Engineer (Cornell)"
+            },
+            "observation_year": 2026,
+            "qualification": "Positive Cornell/group role retained; only active EPFL attribution held pending positive host proof. No universal absence, nonmembership or visiting subtype inferred."
+          }
+        ],
+        "reason": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "action": "drop"
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:rebecca-liu",
+        "name": "Rebecca Liu",
+        "roles": [
+          "research_staff"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "research_staff",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Rebecca Liu Software Engineer"
+              }
+            ]
+          }
+        ]
+      },
+      "R8_native_member": {
+        "person": "ext:epfl:rebecca-liu",
+        "name": "Rebecca Liu",
+        "roles": [
+          "research_staff"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "research_staff",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Rebecca Liu Software Engineer"
+              }
+            ]
+          }
+        ]
+      },
+      "supersedes_existing_correction": null,
+      "source_facts": {
+        "pi": "Nate Foster",
+        "native_person_id": "ext:epfl:rebecca-liu",
+        "native_name": "Rebecca Liu",
+        "native_member_fingerprint": "cb18aa8d78e7d1b4",
+        "full_unchanged_native_member": {
+          "person": "ext:epfl:rebecca-liu",
+          "name": "Rebecca Liu",
+          "roles": [
+            "research_staff"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "research_staff",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Rebecca Liu Software Engineer"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "6e039a87e4bbb3b027aaf2ac2e72ca32c510c896bda2e10d7030b81ec6d58308",
+            "full_before_relation": {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "research_staff",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Rebecca Liu Software Engineer"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Rebecca Liu Software Engineer"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "ext:epfl:rebecca-liu",
+          "expected_member_sha256": "a4b6c96b8bafe12e259d99bcdf631e4e806f7d1b396519cade884a2a1f7b526f",
+          "pre_correction_member": {
+            "person": "ext:epfl:rebecca-liu",
+            "name": "Rebecca Liu",
+            "roles": [
+              "research_staff"
+            ],
+            "relations": [
+              {
+                "type": "researched_membership",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "research_staff",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Rebecca Liu Software Engineer"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Rebecca Liu",
+          "literal_role_and_institution": "Software Engineer\t(Cornell)",
+          "exact_person_card_quote": "Rebecca Liu Software Engineer (Cornell)",
+          "person_URI_anchors": [],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [],
+        "immutable_collection_person_contexts": [],
+        "source_scope_disposition": "source_scope_hold_EPFL_episode_unproven_in_checked_sources_preserve_Cornell_context",
+        "source_finding": "Exact own labcard labels this person Cornell. Native/preimage/collection and checked registered institutional URL sources supply no independently verified EPFL hosted episode. Hold the currently asserted EPFLscope scientific claim pending positive proof; preserve full original current-group/Cornell role observation and possible adviser context. This is not an assertion of universal absence, nonmembership or inability to host externally. Missing directory pages/404 do not establish absence, and no forced visiting role follows solely from Cornell.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      }
+    }
+  ],
+  "protected_cases": [
+    {
+      "member": {
+        "person": "ext:epfl:thibault-dardinier",
+        "name": "Thibault Dardinier",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://laser.epfl.ch/pages/people.html",
+                "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                "quote": "Team Thibault Dardinier"
+              }
+            ]
+          }
+        ]
+      },
+      "source_fact": {
+        "pi": "Nate Foster",
+        "native_person_id": "ext:epfl:thibault-dardinier",
+        "native_name": "Thibault Dardinier",
+        "native_member_fingerprint": "453ac3b48b300b98",
+        "full_unchanged_native_member": {
+          "person": "ext:epfl:thibault-dardinier",
+          "name": "Thibault Dardinier",
+          "roles": [
+            "postdoc"
+          ],
+          "relations": [
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_relation_and_source_selectors": [
+          {
+            "relation_index": 0,
+            "canonical_relation_sha256": "ac8ed54baaf0ab7748a3450480a3341871aef1762e780171aa8658a1e8138642",
+            "full_before_relation": {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "source_index": 0,
+                "source": {
+                  "url": "https://laser.epfl.ch/pages/people.html",
+                  "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                  "quote": "Team Thibault Dardinier"
+                },
+                "exact_original_quote_independently_verified": true
+              }
+            ]
+          }
+        ],
+        "frozen_pre_correction_member_binding": {
+          "pi": "Nate Foster",
+          "student": "ext:epfl:thibault-dardinier",
+          "expected_member_sha256": "edf36d8f01fb27559673ae929eb420b1c021f4f350e3c5e379736eff5f747ce2",
+          "pre_correction_member": {
+            "person": "ext:epfl:thibault-dardinier",
+            "name": "Thibault Dardinier",
+            "roles": [
+              "postdoc"
+            ],
+            "relations": [
+              {
+                "type": "researched_membership",
+                "years": [
+                  2026,
+                  2026
+                ],
+                "role": "postdoc",
+                "sources": [
+                  {
+                    "url": "https://laser.epfl.ch/pages/people.html",
+                    "sha256": "98fd90d45ef440f6034593f8882251ac602e0fb5f9ab69befcbbc945b9d7183c",
+                    "quote": "Team Thibault Dardinier"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "own_lab_person_card": {
+          "name": "Thibault Dardinier",
+          "literal_role_and_institution": "Postdoctoral Researcher\t(EPFL)",
+          "exact_person_card_quote": "Thibault Dardinier Postdoctoral Researcher (EPFL)",
+          "person_URI_anchors": [
+            {
+              "text": "Thibault Dardinier",
+              "href": "https://people.epfl.ch/thibault.dardinier"
+            }
+          ],
+          "quote_original_verified": true
+        },
+        "independently_recovered_EPFL_institutional_sources": [
+          {
+            "source_receipt": {
+              "store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/gap-captures.sqlite",
+              "table": "captures",
+              "matched_URL_pattern": "thibault.dardinier",
+              "metadata": {
+                "url": "https://people.epfl.ch/thibault.dardinier?lang=en",
+                "capture_url": null,
+                "sha256": "153c2c3af1a92a542d08736cee6610a3eebc7ad011e27f4ed4844d56cca91253",
+                "status": 200,
+                "fetched_at": "2026-10-22T02:14:28+00:00",
+                "content_type": "text/html; charset=utf-8",
+                "error": null
+              },
+              "original_bytes_hash_verified": true,
+              "exact_raw_copy": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-laser-source-153c2c3af1a92a542d08736cee6610a3eebc7ad011e27f4ed4844d56cca91253.html"
+            },
+            "canonical_profile_URI": "https://people.epfl.ch/thibault.dardinier",
+            "administrative_metadata_text": "Administrative data Thibault Dardinier thibault.dardinier@epfl.ch https://dardinier.me/ vCard Guest , Networked Systems Abstractions Lab EPFL IC IINFCOM LASER INN 231 (Bâtiment INN) Station 14 1015 Lausanne EPFL › IC › IINFCOM › LASER Website: https://laser.epfl.ch/",
+            "administrative_metadata_only": true
+          }
+        ],
+        "immutable_collection_person_contexts": [],
+        "source_scope_disposition": "positive_EPFL_postdoc_lab_episode_preserve",
+        "source_finding": "Own currentlabcard explicitly PostdoctoralResearcher(EPFL) supports postdoc2026. Independent institutional profile says Guest/LASER, a positive hosted appointment; generic administrative Guest is not a contradiction of the specific research postdoc role. This is nonstudent membership.",
+        "role_date_qualifications": {
+          "current_source_observation_year": 2026,
+          "Cornell_label_is_affiliation_not_a_degree_or_start_date": true,
+          "EPFL_degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "visiting_subtype_not_automatically_inferred": true,
+          "scope_hold_is_not_absence": true
+        },
+        "scientific_mutation_approval": false
+      },
+      "qualification": "Explicit own PostdoctoralResearcher(EPFL) and recovered administrative LASER Guest independently support hosting. Preserve the existing postdoc point."
+    }
+  ],
+  "qualification": "All nine existing LASeR members considered individually. Verified institutional hosting survives Cornell labels. The other six source-scoped claims remain positive provenance holds, not absence. New RS3LAB individual-PI assignment remains held under the unresolved multiple-leader context. No scientific mutation or Stage6 signoff."
+}
