@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T14:12:07.124997+00:00",
+  "writtenAt": "2026-12-20T14:32:12.154802+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 249,
-  "readRowsWithSourceFollowups": 43,
+  "privateProposals": 255,
+  "readRowsWithSourceFollowups": 37,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -440,9 +440,9 @@
     },
     {
       "name": "Bart Van Parys",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Actually read captured owned vanparys.xyz root f0006227 and student page448d04cb: root identifies senior researcher in CWI Amsterdam stochastics, with no MIT text; own current/former members are listed separately. This supports a current-other-institution qualification, not an MIT departure date or absence of historical MIT website ties. Check the dated source ladder/older MIT link evidence before retaining the stronger pi_left_school_site_moved reason; no fresh ORCID contact.",
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
+      "notes": "Actual already registered own vanparys.xyz source names Bart Van Parys and explicitly states senior researcher at CWI Amsterdam. Its recorded ORCID researcher URL ties this own site to the existing accepted PI identity. Record site_at_other_institution for this observed current academic website, not pi_left_school_site_moved. No MIT departure date, lack of all historical MIT sites, loss of historical PI eligibility or relationship with the named current/former students is inferred.",
       "additionalSourceEvidence": [
         {
           "url": "https://www.vanparys.xyz",
@@ -453,7 +453,26 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ae1e6a0fb14ef678",
       "sourceSha256": "957a3e6f7f080e7080742b66fcc429a1bc173b04000223b5a0048b7182418998",
-      "sourceUrl": "https://catalog.mit.edu/schools/sloan-management/management/"
+      "sourceUrl": "https://catalog.mit.edu/schools/sloan-management/management/",
+      "initialSourceFollowupNotes": "Actually read captured owned vanparys.xyz root f0006227 and student page448d04cb: root identifies senior researcher in CWI Amsterdam stochastics, with no MIT text; own current/former members are listed separately. This supports a current-other-institution qualification, not an MIT departure date or absence of historical MIT website ties. Check the dated source ladder/older MIT link evidence before retaining the stronger pi_left_school_site_moved reason; no fresh ORCID contact.",
+      "proposedReasonCode": "site_at_other_institution",
+      "quote": "Bart Van Parys",
+      "proposedAbsenceReview": {
+        "reason_code": "site_at_other_institution",
+        "reason": "Actual already registered own vanparys.xyz source names Bart Van Parys and explicitly states senior researcher at CWI Amsterdam. Its recorded ORCID researcher URL ties this own site to the existing accepted PI identity. Record site_at_other_institution for this observed current academic website, not pi_left_school_site_moved. No MIT departure date, lack of all historical MIT sites, loss of historical PI eligibility or relationship with the named current/former students is inferred.",
+        "sources": [
+          {
+            "url": "https://www.vanparys.xyz",
+            "sha256": "f0006227bcc7b29e0c7d09423610985bce7138280c75754f95113770588ab8f0",
+            "quote": "CWI"
+          }
+        ],
+        "currentOwnedSiteContextActuallyRead": true,
+        "existingAcceptedPiIdentityRetained": true,
+        "newIdentityMerge": false,
+        "MITDepartureDateInferred": false,
+        "globalHistoricalSiteAbsenceClaim": false
+      }
     },
     {
       "name": "Berthold Horn",
@@ -1080,25 +1099,71 @@
     },
     {
       "name": "Cynthia Rudin",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Cynthia Rudin Gilbert, Louis, and Edward Lehrman Distinguished Professor of Computer Science",
-      "notes": "Actual personal Duke source names Rudin and Duke departments/Interpretable ML Lab. This establishes current other-institution ownership only, not her MIT departure date or absence of a historical MIT site. Need actual MIT-bound/historical source or qualified source-ladder decision before keeping pi_left_school_site_moved.",
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
+      "quote": "Cynthia Rudin",
+      "notes": "Actual owned Duke personal page names Rudin, Duke professorship/units and Interpretable ML Lab. Full source also explicitly says she previously held positions at MIT, Columbia and NYU. Record qualified current site_at_other_institution rather than an unsupported precise MIT departure or site-dead claim. Preserve current Duke roles versus historical MIT context, and no new appointment interval or student admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "da94e76dcba2d23a",
       "sourceSha256": "0d25dfd1ca6cc7b1ab923f6680412536cba7d2dc02c6e372e457586729dbe310",
-      "sourceUrl": "https://users.cs.duke.edu/~cynthia/"
+      "sourceUrl": "https://users.cs.duke.edu/~cynthia/",
+      "initialSourceFollowupNotes": "Actual personal Duke source names Rudin and Duke departments/Interpretable ML Lab. This establishes current other-institution ownership only, not her MIT departure date or absence of a historical MIT site. Need actual MIT-bound/historical source or qualified source-ladder decision before keeping pi_left_school_site_moved.",
+      "proposedReasonCode": "site_at_other_institution",
+      "proposedAbsenceReview": {
+        "reason_code": "site_at_other_institution",
+        "reason": "Actual owned Duke personal page names Rudin, Duke professorship/units and Interpretable ML Lab. Full source also explicitly says she previously held positions at MIT, Columbia and NYU. Record qualified current site_at_other_institution rather than an unsupported precise MIT departure or site-dead claim. Preserve current Duke roles versus historical MIT context, and no new appointment interval or student admissions.",
+        "sources": [
+          {
+            "url": "https://users.cs.duke.edu/~cynthia/",
+            "sha256": "0d25dfd1ca6cc7b1ab923f6680412536cba7d2dc02c6e372e457586729dbe310",
+            "quote": "PI, Interpretable Machine Learning Lab Duke University"
+          },
+          {
+            "url": "https://users.cs.duke.edu/~cynthia/",
+            "sha256": "0d25dfd1ca6cc7b1ab923f6680412536cba7d2dc02c6e372e457586729dbe310",
+            "quote": "Previously, Prof. Rudin held positions at MIT, Columbia, and NYU."
+          }
+        ],
+        "currentOwnedSiteContextActuallyRead": true,
+        "existingAcceptedPiIdentityRetained": true,
+        "newIdentityMerge": false,
+        "MITDepartureDateInferred": false,
+        "globalHistoricalSiteAbsenceClaim": false
+      }
     },
     {
       "name": "César A. Hidalgo",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Past Member Cesar A. Hidalgo Former Research Scientist",
-      "notes": "Actual MIT Media Lab profile flags Past Member while retaining an older MIT associate-professor/Collective Learning biography. Preserve that historical context. Current external website and source-specific access evidence still need actual original binding before classifying the moved-site fallback; no exact departure date inferred.",
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
+      "quote": "César A. Hidalgo",
+      "notes": "Actual already registered own site names Hidalgo, current Toulouse School of Economics and CCL/IAST plus CIAS/Corvinus Budapest roles and a separate Datawheel business role. Previously read original MIT Media profile expressly flags Past Member. Record qualified current site_at_other_institution, preserving multiple current institutions and the historical MIT biography; no precise departure date, sole-center ownership or global historical-site absence.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "408da165065b1635",
       "sourceSha256": "252457fa3b8ebf88f08adb98839eeeec0b18a71da457a860fa0e932e5c5eedb8",
-      "sourceUrl": "https://www.media.mit.edu/people/hidalgo/overview/"
+      "sourceUrl": "https://www.media.mit.edu/people/hidalgo/overview/",
+      "initialSourceFollowupNotes": "Actual MIT Media Lab profile flags Past Member while retaining an older MIT associate-professor/Collective Learning biography. Preserve that historical context. Current external website and source-specific access evidence still need actual original binding before classifying the moved-site fallback; no exact departure date inferred.",
+      "proposedReasonCode": "site_at_other_institution",
+      "proposedAbsenceReview": {
+        "reason_code": "site_at_other_institution",
+        "reason": "Actual already registered own site names Hidalgo, current Toulouse School of Economics and CCL/IAST plus CIAS/Corvinus Budapest roles and a separate Datawheel business role. Previously read original MIT Media profile expressly flags Past Member. Record qualified current site_at_other_institution, preserving multiple current institutions and the historical MIT biography; no precise departure date, sole-center ownership or global historical-site absence.",
+        "sources": [
+          {
+            "url": "https://cesarhidalgo.com/",
+            "sha256": "c1414c6749fefcadfb3fee73677772aa3c40e583f4b361614130a5651a6d831f",
+            "quote": "Professor, Toulouse School of ECONOMICS"
+          },
+          {
+            "url": "https://www.media.mit.edu/people/hidalgo/overview/",
+            "sha256": "252457fa3b8ebf88f08adb98839eeeec0b18a71da457a860fa0e932e5c5eedb8",
+            "quote": "Past Member"
+          }
+        ],
+        "currentOwnedSiteContextActuallyRead": true,
+        "existingAcceptedPiIdentityRetained": true,
+        "newIdentityMerge": false,
+        "MITDepartureDateInferred": false,
+        "globalHistoricalSiteAbsenceClaim": false
+      }
     },
     {
       "name": "D. Fox Harrell",
@@ -1761,14 +1826,48 @@
     },
     {
       "name": "Edward Gibson",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "The Language Lab at MIT",
-      "notes": "Actual tedlab.mit.edu root identifies an MIT Language Lab/BCS, but read root does not print Edward/Ted Gibson full name. Need actual People link plus cached original named ownership context or existing exact source-backed name-form review before selecting it. Do not certify ownership from hostname, email or Ted abbreviation alone.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Principal Investigator Ted Gibson",
+      "notes": "Actual own TedLab People roster names Principal Investigator Ted Gibson and MIT BCS students. Actual own short biography da8cdbd095ea expressly says Ted (Edward) Gibson with MIT BCS contact context, resolving the name form. Select group-owned People source, not generic institutional card or an un-named root. Student expected-graduation years are not degree endpoints/admission decisions and no interval is expanded.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "eb37ca440d02ef6b",
       "sourceSha256": "e0cbea21d86bd79deb3f3f40d008787e285561b4670a1061fcce0b51345a2d84",
-      "sourceUrl": "https://tedlab.mit.edu/"
+      "sourceUrl": "https://tedlab.mit.edu/",
+      "initialSourceFollowupNotes": "Actual tedlab.mit.edu root identifies an MIT Language Lab/BCS, but read root does not print Edward/Ted Gibson full name. Need actual People link plus cached original named ownership context or existing exact source-backed name-form review before selecting it. Do not certify ownership from hostname, email or Ted abbreviation alone.",
+      "proposedWebsite": {
+        "url": "https://tedlab.mit.edu/people.html",
+        "sha256": "3aeb03c9318373f78fb0b04863dcdd257b5c4e2f90666dc6554cd66e2aafa6f0",
+        "kind": "lab_site",
+        "quote": "Principal Investigator Ted Gibson",
+        "originalCacheSources": [
+          {
+            "person": "Edward Gibson",
+            "target": "https://tedlab.mit.edu/people.html",
+            "sha256": "3aeb03c9318373f78fb0b04863dcdd257b5c4e2f90666dc6554cd66e2aafa6f0",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/followup-source-collection/sources/3aeb03c9318373f78fb0b04863dcdd257b5c4e2f90666dc6554cd66e2aafa6f0.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://tedlab.mit.edu/people.html"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T08:28:46",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual People href in saved group originale0cbea21d86b"
+          }
+        ]
+      },
+      "proposedNameFormReview": {
+        "form": "Ted Gibson",
+        "why": "Actual own short biography explicitly identifies Ted (Edward) Gibson and MIT BCS contact context; same group People page names Ted Gibson as Principal Investigator. Source-bound nickname, no canonical identity rename or missing-name waiver."
+      },
+      "nameFormBindingSource": {
+        "url": "https://tedlab.mit.edu/ted.html",
+        "sha256": "da8cdbd095ead9723b5344c8c2b14b2b738726bb89bc71b966a244f517a6cf7a",
+        "quote": "Ted (Edward) Gibson."
+      }
     },
     {
       "name": "Elchanan Mossel",
@@ -1975,7 +2074,8 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "3e8a7749433cb69b",
       "sourceSha256": "48d3d204d2a3bd10ca1c354b46f0668f3a6e0b603cf7ecb4033bae1b7c972429",
-      "sourceUrl": "https://ethanzuckerman.com/"
+      "sourceUrl": "https://ethanzuckerman.com/",
+      "remainingSourceFollowup": "Actually rechecked full root text: it is a named personal blog with UMass event references, not an explicit current academic appointment statement. Those event references do not prove a UMass professorship or MIT departure. Read actual About Me/academic biography before selecting a current other-institution outcome; earlier shorthand about root affiliation is not relied on."
     },
     {
       "name": "Eytan Modiano",
@@ -3749,10 +3849,10 @@
     },
     {
       "name": "Nancy G. Leveson",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Nancy G. Leveson, PhD Jerome C. Hunsaker Professor",
-      "notes": "Actually read named AeroAstro catalog professor entry. Catalog is not an access-refusal or homepage-absence source; need actual profile/owned website leads and native stored response/policy receipts before accepting host_access_blocked. No departure, emeritus or current rank change.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Nancy Leveson Professor System Safety and Cybersecurity Group",
+      "notes": "Actual own Engineering Systems Laboratory People page names Nancy Leveson as faculty/professor in System Safety and Cybersecurity Group, alongside other faculty and typed staff/student roles. Exact group-root People link and named AeroAstro affiliation links were actually read. Select qualified shared laboratory faculty roster; not a sole Leveson lab, no student-adviser assignment or new admission. Separate PSAS website redirect remains a known lead, not an access-denial or departure inference.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "7fdc8e79d3bfc2be",
       "sourceSha256": "2a897a3cd7ec1e759ea369c8061a32f71d782a3782a3c6955fc3e56a829f126a",
@@ -3762,7 +3862,32 @@
         "url": "https://aeroastro.mit.edu/people/nancy-leveson/",
         "notes": "Actual AeroAstro profile original captured with Engineering Systems Lab/Partnership links; need person-specific role block and actual lab-site source before qualified source outcome. Department navigation Communication Lab is not her lab."
       },
-      "remainingSourceFollowup": "Actual AeroAstro profile original captured with Engineering Systems Lab/Partnership links; need person-specific role block and actual lab-site source before qualified source outcome. Department navigation Communication Lab is not her lab."
+      "remainingSourceFollowup": "Actual AeroAstro profile original captured with Engineering Systems Lab/Partnership links; need person-specific role block and actual lab-site source before qualified source outcome. Department navigation Communication Lab is not her lab.",
+      "initialSourceFollowupNotes": "Actually read named AeroAstro catalog professor entry. Catalog is not an access-refusal or homepage-absence source; need actual profile/owned website leads and native stored response/policy receipts before accepting host_access_blocked. No departure, emeritus or current rank change.",
+      "proposedWebsite": {
+        "url": "https://systems.mit.edu/people/",
+        "sha256": "f46978b52277f8361efe2e7f7211670f190bb9639d0195d6e8abee79ce86d0d7",
+        "kind": "lab_site",
+        "quote": "Nancy Leveson Professor System Safety and Cybersecurity Group",
+        "originalCacheSources": [
+          {
+            "person": "Nancy G. Leveson",
+            "target": "https://systems.mit.edu/people/",
+            "sha256": "f46978b52277f8361efe2e7f7211670f190bb9639d0195d6e8abee79ce86d0d7",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/standard-guard-followups/sources/f46978b52277f8361efe2e7f7211670f190bb9639d0195d6e8abee79ce86d0d7.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://systems.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T09:19:47",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual owner/group HTML next-hop People"
+          }
+        ]
+      }
     },
     {
       "name": "Nancy Lynch",
@@ -5760,14 +5885,32 @@
     },
     {
       "name": "Tauhid Zaman",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Tauhid Zaman | Yale School of Management",
-      "notes": "Actually read named Yale profile context; MIT degrees mentioned in the read biography are educational evidence, not MIT employment or departure proof. Need actual owned/site-profile outbound source ladder and appointment context before pi_left_school_site_moved. Do not turn a different-institution page title into an exact MIT end date.",
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
+      "quote": "Tauhid Zaman",
+      "notes": "Actual already registered owned zlisto source names Zaman and current Yale SoM role. Recorded ORCID/DBLP own-site URLs already bind it to the existing accepted PI identity. Record site_at_other_institution bounded to this observed current Yale website, not pi_left_school_site_moved. MIT degrees in another profile remain educational facts, not evidence of MIT employment or departure dates; no new identity merge or period endpoint.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "e77e7dacb488c31c",
       "sourceSha256": "8756495f377b5fb1514ea4f0183a83f0eabc9bc9d1b72ce8756ab518a7343902",
-      "sourceUrl": "https://som.yale.edu/faculty-research/faculty-directory/tauhid-zaman"
+      "sourceUrl": "https://som.yale.edu/faculty-research/faculty-directory/tauhid-zaman",
+      "initialSourceFollowupNotes": "Actually read named Yale profile context; MIT degrees mentioned in the read biography are educational evidence, not MIT employment or departure proof. Need actual owned/site-profile outbound source ladder and appointment context before pi_left_school_site_moved. Do not turn a different-institution page title into an exact MIT end date.",
+      "proposedReasonCode": "site_at_other_institution",
+      "proposedAbsenceReview": {
+        "reason_code": "site_at_other_institution",
+        "reason": "Actual already registered owned zlisto source names Zaman and current Yale SoM role. Recorded ORCID/DBLP own-site URLs already bind it to the existing accepted PI identity. Record site_at_other_institution bounded to this observed current Yale website, not pi_left_school_site_moved. MIT degrees in another profile remain educational facts, not evidence of MIT employment or departure dates; no new identity merge or period endpoint.",
+        "sources": [
+          {
+            "url": "https://www.zlisto.com/",
+            "sha256": "f3e2a55dba4045f570446afc957776f9e62a5124c07d3ff2c4c3cd1d551003e0",
+            "quote": "Associate Professor of Operations Management at the Yale School of Management."
+          }
+        ],
+        "currentOwnedSiteContextActuallyRead": true,
+        "existingAcceptedPiIdentityRetained": true,
+        "newIdentityMerge": false,
+        "MITDepartureDateInferred": false,
+        "globalHistoricalSiteAbsenceClaim": false
+      }
     },
     {
       "name": "Ted Adelson",
@@ -6418,7 +6561,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 43,
+  "sourceFollowupRows": 37,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
