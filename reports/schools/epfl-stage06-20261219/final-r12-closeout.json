@@ -1,0 +1,360 @@
+{
+  "status": "ready_for_promotion",
+  "phases": [
+    "build",
+    "diagnose",
+    "students"
+  ],
+  "artifacts": {
+    "pis.json": {
+      "bytes": 1176957,
+      "sha256": "9a905cc2b3627b5914a2573578427eb3bd61f6b390522161721628d3e47d68fb",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/pis.json"
+    },
+    "students.json": {
+      "bytes": 10275821,
+      "sha256": "1ba981d39a8d1f37aa5573235da8ba38d415fd421e77b588f121fa87c2e27359",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/students.json"
+    },
+    "lab_papers.jsonl.gz": {
+      "bytes": 2927069,
+      "sha256": "7440b7c103174182b209f1fcbbec96421e0284b667e960aca7f67ad10e8d840d",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/lab_papers.jsonl.gz"
+    },
+    "student_papers.jsonl.gz": {
+      "bytes": 1644702,
+      "sha256": "d13dc8e4cbf482ff8c96413debadbfb256eac7e6ac2055ed15749d849e780796",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/student_papers.jsonl.gz"
+    },
+    "report.json": {
+      "bytes": 334341,
+      "sha256": "fbc84f1a0dd54432723247286130f82b59e1df3f20c192f35ba5c19c29d4a82c",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/report.json"
+    },
+    "home-departments-school.json": {
+      "bytes": 207518,
+      "sha256": "6f4aaea57372af5132e0d9912e38451dc79e35b756f70cabc8c75902f8c53a54",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/home-departments.json"
+    },
+    "link-diagnosis.json": {
+      "bytes": 620316,
+      "sha256": "db238ebdd497c72ba4a36a143c844298ec98cfa7ef1083ed3faac93aa20e6190",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/link-diagnosis.json"
+    },
+    "student-audit-school.json": {
+      "bytes": 194279,
+      "sha256": "c97b5d8fd38b3ae8eed92339f035fb9294f087c983ed4484c2607545fbe18f3d",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/student-audit-school.json"
+    }
+  },
+  "submissions": [
+    {
+      "closeout": "33033170"
+    }
+  ],
+  "native_builds": 1,
+  "phase_names": [
+    "build",
+    "diagnose",
+    "students"
+  ],
+  "job": "33033170",
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 4,
+      "snapshot_works": 148555
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "IC": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 156,
+      "accepted": 63,
+      "not_faculty": 93,
+      "faculty_no_pi_evidence": 4,
+      "unresolved": 1,
+      "faculty_not_computing": 1,
+      "excluded_unresolved": 0,
+      "excluded_unresolved_by_reason": {},
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 180,
+      "homes": 181
+    },
+    "4": {
+      "stage": 4,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "contiguous_listings": 108,
+      "period": 72
+    },
+    "5": {
+      "stage": 5,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "dblp": 101,
+      "dblp+orcid+openalex": 3,
+      "openalex": 18,
+      "dblp+openalex": 4,
+      "orcid+openalex": 54,
+      "anchors_yield_checked": true,
+      "pi_cov_lab_papers_gap": 5,
+      "pi_cov_students_gap": 6,
+      "pi_cov_links_gap": 11
+    },
+    "6": {
+      "stage": 6,
+      "gate": "fail",
+      "open": 1,
+      "items": [
+        "recall record: bound: the build changed since the draw (students.json differ); a rebuild or rule change invalidates the sample: run student_recall.py draw epfl --force and re-check a NEW sample"
+      ],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [
+        "recall record: bound: the build changed since the draw (students.json differ); a rebuild or rule change invalidates the sample: run student_recall.py draw epfl --force and re-check a NEW sample"
+      ],
+      "students": 174,
+      "one_person": 4912,
+      "recall_pis_with_current_phd": 139,
+      "recall_zero_recorded_unreasoned": 0,
+      "recall_r1": null,
+      "recall_u": null,
+      "recall_r2": null,
+      "pi_cov_lab_papers_gap": 5,
+      "pi_cov_students_gap": 6,
+      "pi_cov_links_gap": 11
+    }
+  },
+  "ready_for_reviews": true,
+  "previous_native_products": {
+    "pis.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r12-maintenance-run/native-before/pis.json",
+      "bytes": 1176957,
+      "sha256": "9a905cc2b3627b5914a2573578427eb3bd61f6b390522161721628d3e47d68fb"
+    },
+    "students.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r12-maintenance-run/native-before/students.json",
+      "bytes": 10269317,
+      "sha256": "7c73702ff7072e9bece3e8e3b430865ed28694731e90029051d54f9d22e75f15"
+    },
+    "lab_papers.jsonl.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r12-maintenance-run/native-before/lab_papers.jsonl.gz",
+      "bytes": 2927069,
+      "sha256": "7440b7c103174182b209f1fcbbec96421e0284b667e960aca7f67ad10e8d840d"
+    },
+    "student_papers.jsonl.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r12-maintenance-run/native-before/student_papers.jsonl.gz",
+      "bytes": 1644702,
+      "sha256": "d13dc8e4cbf482ff8c96413debadbfb256eac7e6ac2055ed15749d849e780796"
+    },
+    "report.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r12-maintenance-run/native-before/report.json",
+      "bytes": 334341,
+      "sha256": "59f870f9d63e95337352afdf690e5d6a53612261e4f94bd99dd806d6828db156"
+    },
+    "home-departments-school.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r12-maintenance-run/native-before/home-departments-school.json",
+      "bytes": 207518,
+      "sha256": "6f4aaea57372af5132e0d9912e38451dc79e35b756f70cabc8c75902f8c53a54"
+    },
+    "link-diagnosis.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r12-maintenance-run/native-before/link-diagnosis.json",
+      "bytes": 620316,
+      "sha256": "c239c8f5b701fc88ed9423fc1feaa5b406f1f6f8bdd91f1025b9189b11715a06"
+    },
+    "student-audit-school.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r12-maintenance-run/native-before/student-audit-school.json",
+      "bytes": 194989,
+      "sha256": "3c36fd18515d2791556736d7e731773042b861e548fcf83f9dfc9256a0fa253d"
+    }
+  },
+  "completed": "2026-12-20T20:06:36.001994+00:00",
+  "metrics": {
+    "remaining_requirements": 0,
+    "unresolved_source_classes": 0,
+    "qualified_source_holds": 1,
+    "repair_cases": 7,
+    "native_builds": 1,
+    "elapsed_seconds_since_seal": 4027,
+    "review_status": "ready_for_promotion",
+    "canonical_promoted": false
+  },
+  "slurm": [
+    "33033170",
+    "COMPLETED",
+    "0:0"
+  ],
+  "precision_draw_fingerprint": {
+    "bytes": 306696,
+    "sha256": "71e4888af1998e93f0182b68fdbb8aeaf63b7b8e246eb745f42b4ab73ee98758"
+  },
+  "draw_fingerprint": {
+    "bytes": 28127,
+    "sha256": "25df47ff6542b90aab7202e0882312dedbf12d0c147580c760ccaa562e2b8326"
+  },
+  "final_gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 4,
+      "snapshot_works": 148555
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "IC": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 156,
+      "accepted": 63,
+      "not_faculty": 93,
+      "faculty_no_pi_evidence": 4,
+      "unresolved": 1,
+      "faculty_not_computing": 1,
+      "excluded_unresolved": 0,
+      "excluded_unresolved_by_reason": {},
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 180,
+      "homes": 181
+    },
+    "4": {
+      "stage": 4,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "contiguous_listings": 108,
+      "period": 72
+    },
+    "5": {
+      "stage": 5,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "dblp": 101,
+      "dblp+orcid+openalex": 3,
+      "openalex": 18,
+      "dblp+openalex": 4,
+      "orcid+openalex": 54,
+      "anchors_yield_checked": true,
+      "pi_cov_lab_papers_gap": 5,
+      "pi_cov_students_gap": 6,
+      "pi_cov_links_gap": 11
+    },
+    "6": {
+      "stage": 6,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "students": 174,
+      "one_person": 4912,
+      "recall_pis_with_current_phd": 139,
+      "recall_zero_recorded_unreasoned": 0,
+      "recall_r1": 0.916,
+      "recall_u": 0.2,
+      "recall_r2": 0.901,
+      "pi_cov_lab_papers_gap": 5,
+      "pi_cov_students_gap": 6,
+      "pi_cov_links_gap": 11,
+      "maintenance_precision_audit": {
+        "audit_students_rows": 4912,
+        "audit_students_sample": 50,
+        "audit_students_failed": 0,
+        "audit_students_seed": "621b307a2727abda"
+      }
+    }
+  },
+  "finished": "2026-12-20T21:05:48.745231+00:00"
+}

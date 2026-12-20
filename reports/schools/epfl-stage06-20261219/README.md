@@ -1,3 +1,13 @@
+# EPFL stages 0–6 closeout
+
+The final private R12 candidate passes **all stages 0–6, zero open requirements and no waivers**. Independent precision is **50/50 pass**; signed stratified recall is **R1 0.916, R2 0.901, U 0.20, X 0.109** (449/490 eligible observations). All 41 unmatched observations and four scope uncertainties remain explicit. Final native population: 174 PIs, 4,912 memberships, 4,624 distinct people.
+
+`final-r12-closeout.json` binds the final gates, fixed draws, exact eight native artifact hashes and successful producer 33033170. `native-r12-invariants.json` verifies the seven approved MDS replacements and 4,905 unchanged memberships. `independent-final-students50-r12.json` and `independent-final-recall30-r12.json` contain the separate reviewer’s final source checks. Full repository validation: 10,182 passed, 29 skipped; lint and charters passed. Controlled landing and canonical promotion follow this private acceptance; the final canonical receipt is written to scratch/epfl-stage06-20261219/canonical-promotion-receipt.json. Prior failed rounds remain preserved.
+
+The user explicitly requested starting CMU while EPFL integrates. CMU has a separate worktree and a two-hour bounded run; this does not reopen EPFL’s accepted repair scope.
+
+## Earlier investigation record
+
 # EPFL stages 0–6 (work in progress, 2026-12-19)
 
 The owner requested school-by-school work in table order. EPFL remains first; CMU follows only after EPFL’s stages 0–6 pass fully. The owner authorized a separate review agent for independent source audits.
