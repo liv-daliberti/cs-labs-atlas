@@ -47,11 +47,14 @@ ctx=Ctx('epfl',out=P.data('pis.json','epfl').parent)
 census.load(ctx);census.reviewed_inputs(ctx);census.pi_records(ctx);census.index_pis(ctx)
 class Captured(Exception):pass
 def capture_preimage(context,stu):
- member=stu['Matthieu Wyart']['epfl_person_37d70d8309391b174a00']
- sha=hashlib.sha256(json.dumps(member,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+ rows=[]
+ for pi,group in sorted(stu.items()):
+  for student,member in sorted(group.items()):
+   sha=hashlib.sha256(json.dumps(member,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+   rows.append(dict(pi=pi,student=student,expected_member_sha256=sha,pre_correction_member=member))
  out.parent.mkdir(parents=True,exist_ok=True)
- out.write_text(json.dumps(dict(school='epfl',pi='Matthieu Wyart',student=member['person'],expected_member_sha256=sha,pre_correction_member=member,code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT']),indent=2,ensure_ascii=False)+'\n')
- print(json.dumps(dict(captured_preimage=sha,output=str(out))))
+ out.write_text(json.dumps(dict(school='epfl',members=rows,code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT']),indent=2,ensure_ascii=False)+'\n')
+ print(json.dumps(dict(captured_members=len(rows),output=str(out))))
  raise Captured
 students.corrections=capture_preimage
 try:students.gather(ctx)
