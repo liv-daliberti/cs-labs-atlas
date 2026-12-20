@@ -1,0 +1,40 @@
+{
+  "writtenAt": "2026-12-20T15:33:30.511340+00:00",
+  "acceptedMainCommit": "8eeb1de581b2b9f0f9543e170444e871e6c377d2",
+  "job": "33029396",
+  "actualState": "COMPLETED",
+  "actualExitCode": "0:0",
+  "nativeFullSuite": {
+    "passed": 10155,
+    "skipped": 29,
+    "warnings": 61,
+    "elapsedSeconds": 592.67
+  },
+  "nativeLint": "passed",
+  "nativeCharters": {
+    "passed": 105
+  },
+  "nativeHistorySecretScan": {
+    "files": 6,
+    "findings": 0
+  },
+  "guardedFastForward": true,
+  "landLockReleased": true,
+  "changes": [
+    "person/persons directory roots and indexes do not imply an individual page",
+    "collective People member directories do not imply an individual slug; earlier individual roots keep priority"
+  ],
+  "canonicalScientificInputWrites": 0,
+  "independentScientificVerdicts": 0,
+  "sourceAuthorBranchRebase": {
+    "originalBackupBranch": "archive/mit-source-before-main-rebase-1220",
+    "alreadyIntegratedCodeCommitsSkipped": [
+      "bd3e3ab43",
+      "8332a14ea",
+      "531d93563",
+      "5d994c22f",
+      "5c09127ba"
+    ],
+    "skipQualification": "Last duplicate collective fix differed only in old/new PERSONAL_PATH context; no staged test/report difference remained, and sourcebranch code/test/charter diff against main is empty. All historical source code pins retained."
+  }
+}

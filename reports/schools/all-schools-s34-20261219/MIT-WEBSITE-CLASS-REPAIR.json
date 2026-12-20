@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T15:23:14.109435+00:00",
+  "writtenAt": "2026-12-20T15:33:30.466652+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 288,
-  "readRowsWithSourceFollowups": 4,
+  "privateProposals": 292,
+  "readRowsWithSourceFollowups": 0,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -223,7 +223,7 @@
     {
       "name": "Alex Pentland",
       "outcome": "private_proposal",
-      "selectedKind": null,
+      "selectedKind": "absence",
       "proposedReasonCode": "host_blocked_by_robots",
       "quote": "Alex Pentland, PhD Professor Post-Tenure of Media Arts and Sciences",
       "notes": "Actual catalog names the post-tenure appointment. Separately read native school-captures.sqlite robots row: web.media.mit.edu HTTP200 expressly names OAI/ChatGPT/Claude agents and Disallow: /. Preserve exact-host access restriction with source/date; this is not global absence of an academic homepage, not a retirement/departure endpoint and not permission to fetch an alternate route.",
@@ -231,7 +231,29 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "9aa2338473d0744b",
       "sourceSha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
-      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/"
+      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+      "proposedAbsenceReview": {
+        "reason_code": "host_blocked_by_robots",
+        "reason": "Actual catalog names the post-tenure appointment. Separately read native school-captures.sqlite robots row: web.media.mit.edu HTTP200 expressly names OAI/ChatGPT/Claude agents and Disallow: /. Preserve exact-host access restriction with source/date; this is not global absence of an academic homepage, not a retirement/departure endpoint and not permission to fetch an alternate route.",
+        "sources": [
+          {
+            "url": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+            "sha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+            "quote": "Alex Pentland, PhD Professor Post-Tenure of Media Arts and Sciences"
+          }
+        ],
+        "nativeRobotsPolicyEvidence": {
+          "host": "web.media.mit.edu",
+          "fetched_at": "2026-12-18T18:52:40",
+          "status": 200,
+          "policyTextSha256": "83cad05c62b9843bb80a72ce023cf5fba86a14d167b5b6dfd2628f55b0cb121e",
+          "explicitNamedAiDisallowRoot": true,
+          "originalRawHttpBytesClaimed": false
+        },
+        "noNewRequests": true,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
+      }
     },
     {
       "name": "Alexander Rakhlin",
@@ -4251,14 +4273,61 @@
     },
     {
       "name": "Max Tegmark",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Max Tegmark Professor of Physics, Principal Investigator",
-      "notes": "Actual MIT Kavli institution profile names Tegmark/Physics, but does not itself substantiate site_dead_no_wayback. Need actual Homepage/group href, original site response and source-specific native archive/access ladder before accepting that negative. No global dead-site inference from a profile.",
+      "notes": "Actual named MIT Kavli profile links the Physics faculty profile, whose host has a recorded explicit challenge hold. The exact old personal-homepage discovery was followed only through individually reviewed actual public HTTP/HTTPS/www Locations and final www.space.mit.edu/home/tegmark returned404. That is one confirmed unavailable old URL, not proof every site is dead or that Wayback was exhausted. Record host_access_blocked for the blocked faculty-source ladder/current-site discovery, preserving the old-home404 and unsearched/unknown archive limitation; no alternate Physics route/tool/UA used and no departure or global website-nonexistence claim.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "26e08624d5314d60",
       "sourceSha256": "b1f3caf7a6ee44684075b1bd617806cd484a5bf46ef44cc714c05aea9a3fd5d9",
-      "sourceUrl": "https://www.space.mit.edu/people/max-tegmark/"
+      "sourceUrl": "https://www.space.mit.edu/people/max-tegmark/",
+      "initialSourceFollowupNotes": "Actual MIT Kavli institution profile names Tegmark/Physics, but does not itself substantiate site_dead_no_wayback. Need actual Homepage/group href, original site response and source-specific native archive/access ladder before accepting that negative. No global dead-site inference from a profile.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual named MIT Kavli profile links the Physics faculty profile, whose host has a recorded explicit challenge hold. The exact old personal-homepage discovery was followed only through individually reviewed actual public HTTP/HTTPS/www Locations and final www.space.mit.edu/home/tegmark returned404. That is one confirmed unavailable old URL, not proof every site is dead or that Wayback was exhausted. Record host_access_blocked for the blocked faculty-source ladder/current-site discovery, preserving the old-home404 and unsearched/unknown archive limitation; no alternate Physics route/tool/UA used and no departure or global website-nonexistence claim.",
+        "sources": [
+          {
+            "url": "https://www.space.mit.edu/people/max-tegmark/",
+            "sha256": "b1f3caf7a6ee44684075b1bd617806cd484a5bf46ef44cc714c05aea9a3fd5d9",
+            "quote": "Max Tegmark"
+          }
+        ],
+        "oldOwnedHomepageResponse": {
+          "person": "Max Tegmark",
+          "url": "https://www.space.mit.edu/home/tegmark/",
+          "basis": "Exact observed public Location independently reviewed",
+          "discoverySource": {
+            "url": "https://space.mit.edu/home/tegmark/",
+            "sourceJob": "33029516",
+            "status": 302
+          },
+          "independentVerdicts": 0,
+          "sourceDecisions": 0,
+          "charterHostUse": "live",
+          "policyMode": "native_default_https_robots",
+          "actualPageRequestAuthorized": true,
+          "standardPolicyObservation": {
+            "host": "www.space.mit.edu",
+            "fetched_at": "2026-12-18T18:19:27",
+            "status": 200,
+            "policyTextSha256": "e70fddc9bc64e37d1ac56af071ba19b473bb54d39e7d2cb57fc74e7235e5bb47"
+          },
+          "result": 404,
+          "sha256": "d8531a1ac331414d357ac014ac8813b93c2c0ea1756542ad8bacb6d352ed4891",
+          "newRequestAttempted": true,
+          "fetched_at": "2026-12-18T18:43:40",
+          "verifiedStoredResponseBytes": true
+        },
+        "facultyHostRefusal": {
+          "host": "physics.mit.edu",
+          "at": "2026-12-18T19:16:23",
+          "why": "challenge at https://physics.mit.edu/faculty/max-tegmark/"
+        },
+        "archiveExhaustionClaim": false,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
+      }
     },
     {
       "name": "Mengjia Yan",
@@ -5557,10 +5626,10 @@
     },
     {
       "name": "Ramesh Raskar",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "Ramesh Raskar, PhD Associate Professor of Media Arts and Sciences",
-      "notes": "Actually read named MAS catalog faculty entry with IDSS affiliation. Catalog cannot establish robots blocking or lack of archived source; need actual owned/group links and native provider/policy/access receipts before host_blocked_by_robots. No alternate-route refetch around refusals.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Ramesh Raskar Associate Professor of Media Arts and Sciences",
+      "notes": "Actual Camera Culture People source names Ramesh Raskar as associate professor amid typed current and Past Member graduate/staff roles. Actual permitted public faculty original links Camera Culture group, whose actual People anchor was collected and read. Select group website, not an institution faculty card or denied personal web.media page; personal-host named-AI refusal remains honored with no request. No whole-group student/adviser assignment, new admissions or appointment interval.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "8641f0fed5278c38",
       "sourceSha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
@@ -5595,7 +5664,34 @@
             "status": "redirect_requires_policy_review"
           }
         }
-      ]
+      ],
+      "initialSourceFollowupNotes": "Actually read named MAS catalog faculty entry with IDSS affiliation. Catalog cannot establish robots blocking or lack of archived source; need actual owned/group links and native provider/policy/access receipts before host_blocked_by_robots. No alternate-route refetch around refusals.",
+      "proposedWebsite": {
+        "url": "https://www.media.mit.edu/groups/camera-culture/people/",
+        "sha256": "af497886dbd60b67e3024d33373d4e1d9128231002bfcd35644ee519ee329850",
+        "kind": "lab_site",
+        "quote": "Ramesh Raskar Associate Professor of Media Arts and Sciences",
+        "originalCacheSources": [
+          {
+            "person": "Ramesh Raskar",
+            "target": "https://www.media.mit.edu/groups/camera-culture/people/",
+            "sha256": "af497886dbd60b67e3024d33373d4e1d9128231002bfcd35644ee519ee329850",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/resolved-locations/anchor-followup/sources/af497886dbd60b67e3024d33373d4e1d9128231002bfcd35644ee519ee329850.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://www.media.mit.edu/groups/camera-culture/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T10:28:10",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Actual owned-group People anchor, source-collection only"
+          }
+        ],
+        "groupHeading": "Camera Culture",
+        "listsMembers": true
+      }
     },
     {
       "name": "Randall Davis",
@@ -6379,10 +6475,10 @@
     },
     {
       "name": "Sanjay E. Sarma",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "absence",
       "quote": "Sanjay E. Sarma, PhD Fred Fort Flowers",
-      "notes": "Actually read named MechE catalog professor entry with explicit on-leave qualification. Catalog is not homepage-absence proof; need actual profile/owned-group links and original named sources/source ladder before profile_only_no_homepage. Named chair and leave do not establish new academic unit or departure.",
+      "notes": "Actual MMI profile explicitly has Auto-ID Labs and Mobility Systems Center links; its Website Click Here points back to the already read MechE institution profile. Exact Auto-ID Labs native policy gives no usable permission (technical unknown), and individually reviewed HTTPS Mobility Systems Center destination returned native challenge999. ILP policy307 likewise authorized no profile request. Record bounded host_access_blocked for these known linked group candidates, not false profile-only/no own site, explicit robots Disallow or archive exhaustion. Keep MechE On Leave and its historical admin/AsiaSchool wording separate from MMI dated2013–2022 VP header and older present-tense VP biography; no new current admin role, professorship endpoint, center sole ownership or adviser/student assignment.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "7b1f9d43e732c7b4",
       "sourceSha256": "6632d880ab9371af7799be91b51b37d983b863e76a91703da2e9816345588731",
@@ -6417,6 +6513,76 @@
           }
         ],
         "qualification": "Printed header dates VP OpenLearning2013–2022 while older bio repeats present-tenseVP; preserve differing versions/printedendyear, do not reclassify old bio as current office or infer faculty endpoints."
+      },
+      "initialSourceFollowupNotes": "Actually read named MechE catalog professor entry with explicit on-leave qualification. Catalog is not homepage-absence proof; need actual profile/owned-group links and original named sources/source ladder before profile_only_no_homepage. Named chair and leave do not establish new academic unit or departure.",
+      "proposedReasonCode": "host_access_blocked",
+      "proposedAbsenceReview": {
+        "reason_code": "host_access_blocked",
+        "reason": "Actual MMI profile explicitly has Auto-ID Labs and Mobility Systems Center links; its Website Click Here points back to the already read MechE institution profile. Exact Auto-ID Labs native policy gives no usable permission (technical unknown), and individually reviewed HTTPS Mobility Systems Center destination returned native challenge999. ILP policy307 likewise authorized no profile request. Record bounded host_access_blocked for these known linked group candidates, not false profile-only/no own site, explicit robots Disallow or archive exhaustion. Keep MechE On Leave and its historical admin/AsiaSchool wording separate from MMI dated2013–2022 VP header and older present-tense VP biography; no new current admin role, professorship endpoint, center sole ownership or adviser/student assignment.",
+        "sources": [
+          {
+            "url": "https://www.mmi.mit.edu/people/sanjay-sarma",
+            "sha256": "1c019eb7b4ec984b5eb4757b4cbeb4fff942ad0ca07da29c50e7e831c8d12cf2",
+            "quote": "Sanjay Sarma"
+          }
+        ],
+        "groupAccessReceipts": [
+          {
+            "person": "Sanjay E. Sarma",
+            "url": "https://www.autoidlabs.org/",
+            "basis": "Literal Auto-ID Labs anchor in original1c019eb7b4ec MMIprofile",
+            "discoverySource": {
+              "url": "https://www.mmi.mit.edu/people/sanjay-sarma",
+              "sha256": "1c019eb7b4ec984b5eb4757b4cbeb4fff942ad0ca07da29c50e7e831c8d12cf2",
+              "anchor": "Auto-ID Labs"
+            },
+            "independentVerdicts": 0,
+            "sourceDecisions": 0,
+            "charterHostUse": "live",
+            "policyMode": "native_default_https_robots",
+            "actualPageRequestAuthorized": false,
+            "standardPolicyObservation": {
+              "host": "www.autoidlabs.org",
+              "fetched_at": "2026-12-20T10:22:54",
+              "status": 301,
+              "policyTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "guardHold": "standard_native_policy_gives_no_permission",
+            "result": "native_policy_or_host_refusal",
+            "sha256": null,
+            "newRequestAttempted": true
+          },
+          {
+            "person": "Sanjay E. Sarma",
+            "url": "https://energy.mit.edu/msc/about/",
+            "basis": "Exact actual301 publicLocation manually reviewed from33029669",
+            "discoverySource": {
+              "url": "http://energy.mit.edu/msc/about/",
+              "sourceJob": "33029669",
+              "status": 301
+            },
+            "independentVerdicts": 0,
+            "sourceDecisions": 0,
+            "charterHostUse": "live",
+            "policyMode": "native_default_https_robots",
+            "actualPageRequestAuthorized": true,
+            "standardPolicyObservation": {
+              "host": "energy.mit.edu",
+              "fetched_at": "2026-12-20T10:22:57",
+              "status": 200,
+              "policyTextSha256": "8e8cb58d810473a52cce903be5ffb73d948eef981bbd101cffbf8dc2c02fcf4e"
+            },
+            "result": 999,
+            "sha256": "249b55edfa820febd2e9d255556a6b1f370252fcfb33fafdf57e98a6b5afdbef",
+            "newRequestAttempted": true,
+            "fetched_at": "2026-12-20T10:28:03",
+            "verifiedStoredResponseBytes": true
+          }
+        ],
+        "accessIsMixedTechnicalUnknownAndActualChallenge": true,
+        "explicitRobotsDisallow": false,
+        "globalSiteAbsenceClaim": false,
+        "MITDepartureDateInferred": false
       }
     },
     {
@@ -7406,14 +7572,41 @@
     },
     {
       "name": "Victor Zue",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "quote": "PI Victor Zue Professor Emeritus",
-      "notes": "Actual selected CSAIL/user1522 is an institution card, explicitly Professor Emeritus. Read the separate SLS personal-profile lead: stored HTTP200 redirects to a162-character generic SLS welcome that does not name Zue. It is not an eligible named owned homepage, nor proof of access block/dead site. Need actual owned/member/archived source or qualified final native negative ladder.",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Members Jim Glass Stephanie Seneff Victor Zue",
+      "notes": "Actual CSAIL Spoken Language Systems Group overview names Victor Zue among multiple group members, with distinct Research Group heading and actual Website pointer. It is a shared group website, not a generic per-person card or the older unnamed162-character SLS welcome. Preserve separately observed emeritus status and other group members; no sole group ownership or new current-ladder eligibility/adviser/student/appointment claim.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "43b424e6fd56e067",
       "sourceSha256": "9234f44d2ef2a77988841a182b81848bf76f1f572d3e2c56fa0243e9bcaec028",
-      "sourceUrl": "http://www.csail.mit.edu/user/1522"
+      "sourceUrl": "http://www.csail.mit.edu/user/1522",
+      "initialSourceFollowupNotes": "Actual selected CSAIL/user1522 is an institution card, explicitly Professor Emeritus. Read the separate SLS personal-profile lead: stored HTTP200 redirects to a162-character generic SLS welcome that does not name Zue. It is not an eligible named owned homepage, nor proof of access block/dead site. Need actual owned/member/archived source or qualified final native negative ladder.",
+      "proposedWebsite": {
+        "url": "https://www.csail.mit.edu/research/spoken-language-systems-group",
+        "sha256": "ae64187d9aaf645dd0b9d8bdc29b433646ebdf55fed933a0d0918426cc2b3db5",
+        "kind": "lab_site",
+        "quote": "Members Jim Glass Stephanie Seneff Victor Zue",
+        "originalCacheSources": [
+          {
+            "person": "Victor Zue",
+            "target": "https://www.csail.mit.edu/research/spoken-language-systems-group",
+            "sha256": "ae64187d9aaf645dd0b9d8bdc29b433646ebdf55fed933a0d0918426cc2b3db5",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/resolved-locations/sources/ae64187d9aaf645dd0b9d8bdc29b433646ebdf55fed933a0d0918426cc2b3db5.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://www.csail.mit.edu/research/spoken-language-systems-group"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T10:22:50",
+            "verifiedOriginalBytes": true,
+            "sourceContextActuallyRead": false,
+            "basis": "Exact observed public Location independently reviewed"
+          }
+        ],
+        "groupHeading": "Spoken Language Systems Group",
+        "listsMembers": true
+      }
     },
     {
       "name": "Vikash Mansinghka",
@@ -7750,7 +7943,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 4,
+  "sourceFollowupRows": 0,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
@@ -7768,5 +7961,10 @@
     "sourceRowsStillReviewed": 292,
     "candidateExpectedPiRows": 291,
     "newIdentityMerge": false
-  }
+  },
+  "sourceProposalPassComplete": true,
+  "finalNativeValidationComplete": false,
+  "canonicalSourceRepairApplied": false,
+  "finalSourceFreeze": false,
+  "canonicalPiPopulationAfterExistingAliasReconciliation": 291
 }
