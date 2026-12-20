@@ -3,7 +3,7 @@
 Scientific decisions are never recorded. Replay uses a temporary private fixture.
 Source stage reads exact captured bytes and metadata; no thesis methods/content.
 """
-import argparse,collections,copy,datetime,gzip,hashlib,json,os,re,sqlite3,tempfile,zlib
+import argparse,collections,copy,gzip,hashlib,json,re,sqlite3,tempfile,zlib
 from pathlib import Path
 from types import SimpleNamespace
 from urllib.parse import urlsplit
@@ -226,7 +226,7 @@ def metadata_check():
 
 
 def html_metadata_check():
-    import os,json,gzip,re,hashlib,unicodedata,collections
+    import json,gzip,re,hashlib,unicodedata
     from pathlib import Path
     from urllib.parse import urlsplit,parse_qs
     from bs4 import BeautifulSoup
