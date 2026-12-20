@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T12:01:51.052671+00:00",
+  "writtenAt": "2026-12-20T12:03:48.500367+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 90,
-  "unreadRows": 202,
-  "privateProposals": 65,
-  "readRowsWithSourceFollowups": 25,
+  "sourceContextsActuallyRead": 100,
+  "unreadRows": 192,
+  "privateProposals": 72,
+  "readRowsWithSourceFollowups": 28,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -1420,7 +1420,147 @@
         "form": "Frédo Durand",
         "why": "Actual named personal page uses this two-word form consistently, states the MIT EECS/CSAIL professorship, and the existing official EECS profile lead is /people/fredo-durand/. This qualifies website name matching only; no identity rename or merge."
       }
+    },
+    {
+      "name": "Georgia Perakis",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Georgia Perakis Welcome to my website.",
+      "notes": "Actual shared Sloan custom faculty page names Perakis/MIT and personal welcome/biography, with Students navigation but no actual own roster read and no captured people_page in the register. Shared-host rule does not establish lab ownership from hostname alone. Propose homepage fallback, while retaining student-link and biography leave/administrative qualifications for final source-ladder checks.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "ab9199cc4ba6b7c1",
+      "sourceSha256": "f6f751dad575870c00b8d88d4fb4d8648b73a6fcdbd7c68d0de392b1af95e588",
+      "sourceUrl": "https://mitmgmtfaculty.mit.edu/gperakis/"
+    },
+    {
+      "name": "Gerald Sussman",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Gerald Sussman Professor- Post Tenure",
+      "notes": "Actual numeric CSAIL/user1512 is an institutional profile, not an eligible custom homepage. Need actual Website/own-group anchor and original named personal source before replacing; preserve source-stated post-tenure qualification rather than upgrading active regular appointment.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "ade87abe359baf91",
+      "sourceSha256": "b2ee07405f9370e4a7ce6e56e30190f8d6469a17b6dd34eb976f79af38905692",
+      "sourceUrl": "http://www.csail.mit.edu/user/1512"
+    },
+    {
+      "name": "Gioele Zardini",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Director Prof. Gioele Zardini",
+      "notes": "Actually read Zardini Lab root and its original group-owned People page: named director Gioele Zardini, MIT CEE/LIDS/IDSS roles, and group context. Prefer eligible People page if the root lacks full name; this is a group-owned members source, not a generic institutional faculty card. Student admission/completeness and periods remain unchanged.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "2c231aeee87829a6",
+      "sourceSha256": "1af867e40602075d014da198b1233baddd196ddeef7989b3903a1171bdada031",
+      "sourceUrl": "https://zardini.mit.edu/people/",
+      "proposedWebsite": {
+        "url": "https://zardini.mit.edu/people/",
+        "sha256": "1af867e40602075d014da198b1233baddd196ddeef7989b3903a1171bdada031",
+        "kind": "lab_site",
+        "quote": "Director Prof. Gioele Zardini",
+        "originalCacheSources": [
+          {
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/cs-related-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://zardini.mit.edu/people/",
+              "final_url": "https://zardini.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-27T14:15:08+00:00",
+            "verifiedOriginalBytes": true
+          },
+          {
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://zardini.mit.edu/people/",
+              "final_url": "https://zardini.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T20:13:04+00:00",
+            "verifiedOriginalBytes": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Graham M. Jones",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Graham M. Jones Professor of Anthropology",
+      "notes": "Actual MIT Anthropology faculty profile names Jones and unit, with Biography/Research/Publications/Links sections. Need actual person-specific outbound links/source ladder before concluding no own homepage. No scope/eligibility decision from research description; institutional profile is not recast as custom personal site.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "ad17e094a8521867",
+      "sourceSha256": "3f47afd9a0abdf396801bc42b73470ef315c7bfdef5cda3bd8bd2e7803338e67",
+      "sourceUrl": "https://anthropology.mit.edu/people/faculty/graham-jones"
+    },
+    {
+      "name": "Gregory Wornell",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Signals, Information, and Algorithms Laboratory Professor Gregory W. Wornell",
+      "notes": "Actual RLE/sia source names the laboratory and Professor Gregory W. Wornell, supporting lab-site rather than PI-homepage classification. Middle initial is source-preserved. Only ownership/appointment heading used; no cryptographic, mathematical-hardness or algorithm research/paper-content review performed.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "3830b23d3d2b9e69",
+      "sourceSha256": "936534d0a372618d481171e57ef773e220211afc81350d7394216d0f488b2e7d",
+      "sourceUrl": "http://www.rle.mit.edu/sia"
+    },
+    {
+      "name": "Guy Bresler",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Guy Bresler Professor, EECS MIT",
+      "notes": "Actual /~gbresler personal page names MIT professor and actually lists advisees/alumni with joint-advising qualifications. Personal-path homepage precedence still applies; preserve actual member facts without new admissions or mathematical research investigation.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "f7a36994c208ad2c",
+      "sourceSha256": "9eeb05f2ac1c89a2ad0c9c51b25fd76c50e29402ef60d8ebb66ffe056cf4d6eb",
+      "sourceUrl": "http://www.mit.edu/~gbresler/"
+    },
+    {
+      "name": "H. Harry Asada",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Director H. Harry Asada Ford Professor of Engineering",
+      "notes": "Actual dArbeloff Lab People page lists named director, administrative contact, research staff and graduate students. Group-owned members page is an eligible lab source and differs from an institutional faculty profile; no new academic-home, student-role or period decisions made.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "27a2f4a269b43996",
+      "sourceSha256": "cf17b60c3ff323c79c99570108df1099319b40b26692666251fe97db235698bc",
+      "sourceUrl": "https://darbelofflab.mit.edu/people2/"
+    },
+    {
+      "name": "Hae-Seung Lee",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Hae-Seung Lee – Professor",
+      "notes": "Actual custom named selected researchgroups/hslee request redirects to hslee.mit.edu and names the MIT EECS professor. Retain the selected homepage classification with explicit recorded redirect; source contains own biography, not an actual own roster. A center-director role is not a new academic department or sole-PI group claim.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "85d95fcc5598646d",
+      "sourceSha256": "fcfb7038be51d7248243d89bccd6975b14303cec062c6faadcfa605e266e54f9",
+      "sourceUrl": "http://www-mtl.mit.edu/researchgroups/hslee/"
+    },
+    {
+      "name": "Hal Abelson",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Hal Abelson Professor",
+      "notes": "Actual numeric CSAIL/user1535 institutional profile even explicitly says See personal website. Need its actual href and cached eligible named original before retaining a positive PI homepage; the institution card itself is not the personal site.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "fba1648a6a32bc61",
+      "sourceSha256": "6cedfb54275c72439db4e3773239d973f66c4d7582b77b8bce44703c20d2c9f5",
+      "sourceUrl": "http://www.csail.mit.edu/user/1535"
+    },
+    {
+      "name": "Hamsa Balakrishnan",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Our People Principal Investigator Hamsa Balakrishnan",
+      "notes": "Actual AeroAstro DINaMo group Our People page names principal investigator Hamsa Balakrishnan, postdoctoral associates and graduate students. This is an owned group roster within department hosting, so correct profile_only_no_homepage to lab_site. No new student admission or membership/role completeness asserted.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "da433d2bb83291f4",
+      "sourceSha256": "d838c18016191c437f28ed4b729b6b9af6d1c0b2b33ffa417865deba7ba52b9e",
+      "sourceUrl": "https://aeroastro.mit.edu/dinamo-group/dnm-current/"
     }
   ],
-  "limitation": "Partial private source-reading notes only: 90 of292 contexts read,202 unread,65 private proposals and25 source/final-authoring followups. No canonical source writes or independent verdicts. Source-date, shared-group, other-institution and access qualifications remain explicit; whole class and fresh independent audit remain open."
+  "limitation": "Partial private source-reading notes only: 100 of292 contexts read,192 unread,72 private proposals and28 source/final-authoring followups. No canonical source writes or independent verdicts. Source-date, actual shared-host/member context and access qualifications remain explicit; whole class and fresh independent audit remain open."
 }
