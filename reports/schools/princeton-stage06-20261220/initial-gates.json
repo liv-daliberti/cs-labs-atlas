@@ -1,0 +1,120 @@
+{
+  "0": {
+    "stage": 0,
+    "gate": "pass",
+    "open": 0,
+    "items": [],
+    "waiver": null,
+    "waived_items": [],
+    "unwaived_items": [],
+    "hosts": 25,
+    "snapshot_works": 221408
+  },
+  "1": {
+    "stage": 1,
+    "gate": "pass",
+    "open": 0,
+    "items": [],
+    "waiver": null,
+    "waived_items": [],
+    "unwaived_items": [],
+    "departments": 1,
+    "reviewed_gap_years": 0,
+    "roster_coverage": {
+      "CS": {
+        "partial_or_uncovered": [],
+        "has_roster_source": true
+      }
+    },
+    "roster_years_open": 0,
+    "roster_years_partial": 0
+  },
+  "2": {
+    "stage": 2,
+    "gate": "pass",
+    "open": 0,
+    "items": [],
+    "waiver": null,
+    "waived_items": [],
+    "unwaived_items": [],
+    "candidates": 81,
+    "qualifies": 33,
+    "does_not_qualify": 112,
+    "not_faculty": 24,
+    "accepted": 13,
+    "faculty_no_pi_evidence": 2,
+    "not_at_school_in_window": 2,
+    "census_alias": 2,
+    "faculty_not_computing": 1,
+    "excluded_unresolved": 0,
+    "excluded_unresolved_by_reason": {},
+    "unresolved_roster_source_groups": 0,
+    "unresolved_roster_source_observations": 0
+  },
+  "3": {
+    "stage": 3,
+    "gate": "pass",
+    "open": 0,
+    "items": [],
+    "waiver": null,
+    "waived_items": [],
+    "unwaived_items": [],
+    "pis": 145,
+    "homes": 145
+  },
+  "4": {
+    "stage": 4,
+    "gate": "pass",
+    "open": 0,
+    "items": [],
+    "waiver": null,
+    "waived_items": [],
+    "unwaived_items": [],
+    "contiguous_listings": 98,
+    "period": 47
+  },
+  "5": {
+    "stage": 5,
+    "gate": "pass",
+    "open": 0,
+    "items": [],
+    "waiver": null,
+    "waived_items": [],
+    "unwaived_items": [],
+    "dblp+openalex": 47,
+    "openalex": 48,
+    "dblp+orcid+openalex": 2,
+    "dblp+orcid": 1,
+    "dblp": 3,
+    "orcid+openalex": 44,
+    "anchors_yield_checked": true,
+    "pi_cov_lab_papers_gap": 6,
+    "pi_cov_students_gap": 13,
+    "pi_cov_links_gap": 19
+  },
+  "6": {
+    "stage": 6,
+    "gate": "fail",
+    "open": 2,
+    "items": [
+      "lab-page students acceptance: not accepted (four rounds, the last (seed 81) at 1.5 membership errors (bar: <= 1): previous-school students on mixed pages of PIs who moved in the window (Raphael from Brown)",
+      "recall record: bound: the build changed since the draw (students.json, pis.json differ); a rebuild or rule change invalidates the sample: run student_recall.py draw princeton --force and re-check a NEW sample"
+    ],
+    "waiver": null,
+    "waived_items": [],
+    "unwaived_items": [
+      "lab-page students acceptance: not accepted (four rounds, the last (seed 81) at 1.5 membership errors (bar: <= 1): previous-school students on mixed pages of PIs who moved in the window (Raphael from Brown)",
+      "recall record: bound: the build changed since the draw (students.json, pis.json differ); a rebuild or rule change invalidates the sample: run student_recall.py draw princeton --force and re-check a NEW sample"
+    ],
+    "students": 145,
+    "one_person": 3341,
+    "recall_pis_with_current_phd": 57,
+    "recall_zero_recorded_unreasoned": 0,
+    "recall_r1": null,
+    "recall_u": null,
+    "recall_r2": null,
+    "pi_cov_lab_papers_gap": 6,
+    "pi_cov_students_gap": 13,
+    "pi_cov_links_gap": 19
+  }
+}
