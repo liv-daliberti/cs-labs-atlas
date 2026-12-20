@@ -199,3 +199,27 @@ def test_episode_schema_supports_runtime_validation_contract():
     invalid = copy.deepcopy(d)
     invalid['relations'][0]['sources'][0].pop('quote')
     assert validate([invalid], schema)
+
+
+def test_reviewed_within_lab_identity_keeps_both_degree_and_staff_roles(tmp_path):
+    degree = member('Formal Student Name')
+    degree['person'] = 'original:student'
+    degree['roles'] = ['phd_alumnus']
+    degree['relations'][0].update(role='phd_alumnus', years=[2017])
+    staff = member('Short Student Name')
+    staff['roles'] = ['postdoc', 'phd_alumnus']
+    staff['relations'][0].update(type='researched_membership', role='postdoc')
+    stu = {'One PI': {degree['person']: copy.deepcopy(degree), staff['person']: copy.deepcopy(staff)},
+           'Other PI': {staff['person']: copy.deepcopy(staff)}}
+    other = copy.deepcopy(stu['Other PI'])
+    review = dict(school='example', pi='One PI', scope='within_lab', verdict='same_person',
+                  a=[degree['person'], degree['name']], b=[staff['person'], staff['name']],
+                  reason='Same thesis and primary person pointer, independently verified.')
+    P.data_w('student-identity-review.json', root=tmp_path).write_text(json.dumps([review]))
+    assert students.identity_review(SimpleNamespace(here=tmp_path, school='example'), stu) == 1
+    result = stu['One PI'][degree['person']]
+    assert result['roles'] == ['phd_alumnus', 'postdoc']
+    assert result['relations'] == degree['relations'] + staff['relations']
+    assert result['aliases'] == [staff['name']]
+    assert result['merged'] == [staff['person']]
+    assert stu['Other PI'] == other

@@ -720,6 +720,7 @@ def identity_review(ctx, stu):
             continue
         keep_, drop_ = (a, b) if str(b).startswith('ext:') or not str(a).startswith('ext:') else (b, a)
         k, d = S[keep_], S.pop(drop_)
+        k['roles'] = list(dict.fromkeys(list(k.get('roles') or []) + list(d.get('roles') or [])))
         k['relations'] += d['relations']; k.setdefault('aliases', []).extend([k['name'], d['name']] + list(d.get('aliases') or []))
         k.setdefault('merged', []).extend([d['person']] + list(d.get('merged') or []))
         k['name'] = x.get('canonical_name') or k['name']; k['aliases'] = [s for s in dict.fromkeys(k['aliases']) if s != k['name']]
