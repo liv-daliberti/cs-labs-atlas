@@ -1,0 +1,2141 @@
+{
+  "schema": "independent_scoped_source_facts.v1",
+  "decision": "source_facts_only_no_exact_mutation_approval",
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewer_agent": "/root/epfl_batch_review",
+  "reviewed_on": "2026-12-20T19:40:39.528338+00:00",
+  "school": "epfl",
+  "pi": "Emmanuel Abbé",
+  "native_round": "R11",
+  "scope": "Complete bounded23existing MDSmembers,all5registered roster originals and owned doctoral metadata originals. No optionalschool-wide source sweep,admission or identitychange.",
+  "bindings": {
+    "native": {
+      "students.json": "7c73702ff7072e9bece3e8e3b430865ed28694731e90029051d54f9d22e75f15",
+      "pis.json": "9a905cc2b3627b5914a2573578427eb3bd61f6b390522161721628d3e47d68fb"
+    },
+    "all23_complete_native_rows": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-r11-mds-all23-native-rows.json",
+      "sha256": "88a910535740c6d4bdcb5f261ac95dae79f542757dccf1c369f8d85d2898ab40"
+    },
+    "complete_roster_profile_and_bibliographic_ledgers": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-r11-mds-complete-role-source-ledgers.json",
+      "sha256": "6223eba8d7827e673e2bea5b5fdcea68fa6a393df91dd0b646593092b5ef37cc"
+    },
+    "original_source_receipts": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-r11-mds-original-source-receipts.json",
+      "sha256": "525808009ae6f414d3bb07b968191f8664e88c6086dc35311208289ef997ede7"
+    },
+    "failed_fixed50_report": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/independent-final-students50-r11.json",
+      "sha256": "1ae09f48f7a2ad268c2c1829dbbb469bc8fb8eceb0cd3795248fbc10d595b961"
+    },
+    "native_invariants": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/native-r11-invariants.json",
+      "sha256": "eb2e4655f057dc59a5be452c193816653d6b0a75a090a8b1784ec726b21247f0"
+    }
+  },
+  "counts": {
+    "native_members_reviewed": 23,
+    "bounded_actionable_targets": 7,
+    "other_members_untouched": 16,
+    "roster_original_hashes": 5,
+    "unique_roster_epochs": 4,
+    "raw_roster_observations": 82,
+    "owned_PI_profile_hashes": 2,
+    "typed_institutional_doctoral_items": 3,
+    "normalized_metadata_quote_checks": 98,
+    "quote_check_failures": 0,
+    "all_requested_original_hashes_recovered": 11,
+    "relevant_original_hashes_read": 10,
+    "unused_different_PI_discovery_contexts": 1,
+    "unavailable_originals": 0,
+    "new_memberships_approved": 0,
+    "identity_changes_approved": 0
+  },
+  "ownership_and_time_guards": [
+    "AllMDSrosters directly name Head of Laboratory EmmanuelAbbé,FullProfessor;biographical appointment states joinedEPFL2018,all positive printed episodes start2019or later. No preappointment admission.",
+    "Actual individual live institutional role cards support source-observation points;plain Visitors/Previousmembers names are a historical list whose capture year doesnot supply membership time.",
+    "Same-name dated later episode and postdoc/staff transitions preserved;destination role/nowatEPFLcannot establish ongoing own-group appointment.",
+    "Head/group leader discovery contexts do not authorize new perPI assignments. Source facts concern existing same-lab records only.",
+    "OriginalownedPIcompleted-degree points and doctoral issue events are retained as separate event kinds;neither capture nor issue year becomes a programme span/conferral assertion."
+  ],
+  "actionable_targets": [
+    {
+      "name": "Min Ye",
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_33c88fa08df08b115bd9",
+      "native_index": 9,
+      "native_row_sha256": "36448f78577fa73bd6c43f1bbfd1c8a77bcf5b54fb3303932754d96bb42062dc",
+      "full_native_row": {
+        "person": "epfl_person_33c88fa08df08b115bd9",
+        "name": "Min Ye",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2026
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Visitors Elena Grigorescu, 08.2019 – 02.2020 Nathan Srebro, 09.2020 – 01.2021 Lele Wang, 09 -12.2020 Sampath Kumar Kannan, 06-12-2021 Theodor Jakub Misiakiewicz, 06-09.2022 Enric Boix, 01 – 02. 2022 , 06 – 07.2023 Shayan Talaei, 07 – 10.2022 Min Ye"
+              }
+            ]
+          }
+        ]
+      },
+      "native_relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "fa6b4ceaa81d6e2074f516b88427d5771939878561d942adac8c5cfde89114a4",
+          "role": "visitor",
+          "years": [
+            2021,
+            2026
+          ]
+        }
+      ],
+      "raw_source_record_selectors": [
+        {
+          "layer": "labpage-evidence.json",
+          "group_index": 30,
+          "student_index": 14,
+          "record_sha256": "56da60794127c7df19ffa605626fa589491c44a663d8a476735ba1af59839442"
+        }
+      ],
+      "classification": "positive_historical_association_without_proven_membership_time",
+      "findings": [
+        "All four date versions only provide an undated plain-name historical Visitors association for MinYe. Native2021–2026range has no independently printed person-local dates or current role card in those sources.",
+        "Preserve the positive same-lab historical visitor association and existing identity with years[]/time withheld,not a drop,absence claim or guessed single year. No assertion that a later visit did not occur."
+      ],
+      "source_safe_episode_observations": [
+        {
+          "role": "visitor",
+          "years": [],
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "quote": "Min Ye",
+          "qualification": "Explicit historical Visitors association, date unknown. Capture/archiveyears2021/2023/2025/2026are provenance only,not membership time.",
+          "historical_association_only": true,
+          "membership_time_unproven": true
+        }
+      ],
+      "all_source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 16,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 10,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 9,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 7,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 16,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "approval": "Facts only;exact correction action/schema/preimage and full-gather require separate frozen review."
+    },
+    {
+      "name": "Elena Grigorescu",
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:elena-grigorescu",
+      "native_index": 12,
+      "native_row_sha256": "62ae7b753ca669c707888a885dc2140d470d87914d0900b0899ea3feb0bc3de4",
+      "full_native_row": {
+        "person": "ext:epfl:elena-grigorescu",
+        "name": "Elena Grigorescu",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2019,
+              2025
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Visitors Elena Grigorescu"
+              }
+            ]
+          }
+        ]
+      },
+      "native_relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "dcfa54deec565e0d8b678c21d4c076fe924e7f490daaa3d322cc6a4978a39fae",
+          "role": "visitor",
+          "years": [
+            2019,
+            2025
+          ]
+        }
+      ],
+      "raw_source_record_selectors": [
+        {
+          "layer": "labpage-evidence.json",
+          "group_index": 30,
+          "student_index": 7,
+          "record_sha256": "0446dade38ce64758a76791e567d11d3d231d670cde10fb34db520bfed9608d3"
+        }
+      ],
+      "classification": "source_proven_overextended_visitor_period",
+      "findings": [
+        "Own latest visitor entry prints08.2019–02.2020. Native2019–2025span extends this episode with archive/capture observations, not another independently dated visit.",
+        "2021/2023/2025plain-name Visitors repeats are historical undated associations, not explicit current-role/appointment cards. No universal later-absence claim."
+      ],
+      "source_safe_episode_observations": [
+        {
+          "role": "visitor",
+          "years": [
+            2019,
+            2020
+          ],
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "quote": "Elena Grigorescu, 08.2019 – 02.2020",
+          "qualification": "Explicit own visit period August2019–February2020;preserve literal dates,no inference of any later absence."
+        }
+      ],
+      "all_source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 9,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 9,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 8,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 6,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 9,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "approval": "Facts only;exact correction action/schema/preimage and full-gather require separate frozen review."
+    },
+    {
+      "name": "Nathan Srebro",
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:nathan-srebro",
+      "native_index": 13,
+      "native_row_sha256": "d317f93c7974733a6ab3e467c7a827447d2c20668a6334cd47d859d37dbc9d07",
+      "full_native_row": {
+        "person": "ext:epfl:nathan-srebro",
+        "name": "Nathan Srebro",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2020
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Visitors Elena Grigorescu, 08.2019 – 02.2020 Nathan Srebro"
+              }
+            ]
+          }
+        ]
+      },
+      "native_relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "ee009fb976e3afa75d044733cdbc63d559ec68bbc9fd1cab3c282d9d29f81aca",
+          "role": "visitor",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "raw_source_record_selectors": [
+        {
+          "layer": "labpage-evidence.json",
+          "group_index": 30,
+          "student_index": 8,
+          "record_sha256": "4416c2a00cf319ecdb8a4568349331f707dcfad60fc84419ee66b9dade1d688c"
+        }
+      ],
+      "classification": "source_positive_missing_endpoint_not_false_existing_2020",
+      "findings": [
+        "Native2020is a supported subset,not a source-proven false membership. Own09.2020–01.2021period additionally supports2021."
+      ],
+      "source_safe_episode_observations": [
+        {
+          "role": "visitor",
+          "years": [
+            2020,
+            2021
+          ],
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "quote": "Nathan Srebro, 09.2020 – 01.2021",
+          "qualification": "Explicit own visit period September2020–January2021;2021is a supported missing endpoint,not a capture year."
+        }
+      ],
+      "all_source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 10,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 10,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "approval": "Facts only;exact correction action/schema/preimage and full-gather require separate frozen review."
+    },
+    {
+      "name": "Enric Boix",
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:enric-boix",
+      "native_index": 17,
+      "native_row_sha256": "0e6796e49ccd88abff90901be5c2c916d4b5983cd93ade13bf1d0b7f68e33ca9",
+      "full_native_row": {
+        "person": "ext:epfl:enric-boix",
+        "name": "Enric Boix",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2025
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Visitors Elena Grigorescu, 08.2019 – 02.2020 Nathan Srebro, 09.2020 – 01.2021 Lele Wang, 09 -12.2020 Sampath Kumar Kannan, 06-12-2021 Theodor Jakub Misiakiewicz, 06-09.2022 Enric Boix"
+              }
+            ]
+          }
+        ]
+      },
+      "native_relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "e6210bbc9b662872073d9220b55881d293e16a97ba58aced754187ae531a7ddc",
+          "role": "visitor",
+          "years": [
+            2021,
+            2025
+          ]
+        }
+      ],
+      "raw_source_record_selectors": [
+        {
+          "layer": "labpage-evidence.json",
+          "group_index": 30,
+          "student_index": 12,
+          "record_sha256": "81765af74c59db77cb0234860d03c9a26ad90f6e721f61505fa3e9ea842ff12a"
+        }
+      ],
+      "classification": "source_proven_capture_period_borrowing_with_separate_dated_visits",
+      "findings": [
+        "Own row prints two actual visits:01–02.2022 and06–07.2023. Native2021–25span cannot use repeated undated Visitors lists to date new visits. Preserve the two actual episodes separately,not a continuous2022–23programme/visit."
+      ],
+      "source_safe_episode_observations": [
+        {
+          "role": "visitor",
+          "years": [
+            2022
+          ],
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "quote": "Enric Boix, 01 – 02. 2022 , 06 – 07.2023",
+          "qualification": "First printed episode January–February2022;same own row also prints a distinct2023episode.",
+          "source_period_literal": "01 – 02. 2022"
+        },
+        {
+          "role": "visitor",
+          "years": [
+            2023
+          ],
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "quote": "Enric Boix, 01 – 02. 2022 , 06 – 07.2023",
+          "qualification": "Second printed episode June–July2023;no continuous visit between episodes asserted.",
+          "source_period_literal": "06 – 07.2023"
+        }
+      ],
+      "all_source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 14,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 8,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 7,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 5,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 14,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "approval": "Facts only;exact correction action/schema/preimage and full-gather require separate frozen review."
+    },
+    {
+      "name": "Jan Hazla",
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:jan-hazla",
+      "native_index": 19,
+      "native_row_sha256": "62aacda25514fcd5f0b76151389f53b936cd266ef97983e0ed621fe9c93e2de1",
+      "full_native_row": {
+        "person": "ext:epfl:jan-hazla",
+        "name": "Jan Hazla",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2019,
+              2021
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Previous members Elisabetta Cornacchia, PhD 09.2019 – 07.2023, now Assistant Professor at Bocconi University Ido Nachum, Postdoc 10.2019 – 07.2021, now Assistant Prof. at Haifa University Jan Hazla"
+              }
+            ]
+          }
+        ]
+      },
+      "native_relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "825b0a0c07053d5e2a3eb3c60fca6b8f53bd675d0ff0d7bdfb8058a0faef6aa6",
+          "role": "postdoc",
+          "years": [
+            2019,
+            2021
+          ]
+        }
+      ],
+      "raw_source_record_selectors": [
+        {
+          "layer": "labpage-evidence.json",
+          "group_index": 30,
+          "student_index": 17,
+          "record_sha256": "45594cb9264a9b87d0c8f539d62dbf30d5561e12fc666bcb4f8566fe739fb6aa"
+        }
+      ],
+      "classification": "source_positive_missing_endpoint_not_false_existing_2019_2021",
+      "findings": [
+        "Native2019–2021is compatible but incomplete; own Postdoc10.2019–03.2022period positively adds2022.",
+        "Own2021current Scientist card under mixed Post-docs&Researchstaff lies within printed postdoc period and is preserved as corroboration;2025Previousmembers listing is undated historical,not another2025postdoc."
+      ],
+      "source_safe_episode_observations": [
+        {
+          "role": "postdoc",
+          "years": [
+            2019,
+            2022
+          ],
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "quote": "Jan Hazla, Postdoc 10.2019 – 03.2022, now at AIMS Rwanda, Kigali",
+          "qualification": "Own explicit postdoc October2019–March2022,not destination employment dates."
+        }
+      ],
+      "all_source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 19,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 12,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 19,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "approval": "Facts only;exact correction action/schema/preimage and full-gather require separate frozen review.",
+      "independent_current_card_positives": [
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "source_url": "https://web.archive.org/web/20210301192912id_/https://www.epfl.ch/labs/mds/members/",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "own_quote": "Jan Hazla Position Scientist Office MA C2 543 [email protected] +41 21 693 58 36",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": true
+        }
+      ]
+    },
+    {
+      "name": "Dorina Thanou",
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:dorina-thanou",
+      "native_index": 20,
+      "native_row_sha256": "ed31388cdb553045b60545ce7e76a40943409853f52ade49470be7c681af4bbd",
+      "full_native_row": {
+        "person": "ext:epfl:dorina-thanou",
+        "name": "Dorina Thanou",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2025
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Previous members Elisabetta Cornacchia, PhD 09.2019 – 07.2023, now Assistant Professor at Bocconi University Ido Nachum, Postdoc 10.2019 – 07.2021, now Assistant Prof. at Haifa University Jan Hazla, Postdoc 10.2019 – 03.2022, now at AIMS Rwanda, Kigali Dorina Thanou"
+              }
+            ]
+          }
+        ]
+      },
+      "native_relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "1d55ba122d0eee201887350b873ad417c48ad890555e92b05bd1842683a4b5cf",
+          "role": "postdoc",
+          "years": [
+            2021,
+            2025
+          ]
+        }
+      ],
+      "raw_source_record_selectors": [
+        {
+          "layer": "labpage-evidence.json",
+          "group_index": 30,
+          "student_index": 18,
+          "record_sha256": "a034a4666d422ff9ce720127be96ec93c19fb32c26de28978fb18d6a8f1f00ab"
+        }
+      ],
+      "classification": "separate_postdoc_period_and_positive_later_staff_observation",
+      "findings": [
+        "Own latest Former entry explicitly dates Postdoc04.2021–03.2024. NativePostdoc2021–2025overextends that typed episode.",
+        "Actual2025current own Scientist card under mixed Post-docs&Researchstaff is a separately supported group/staff observation and must survive. That mixed heading/Scientist title does not select a continued postdoc subtype.",
+        "Preserve2023currentScientist observation inside typed postdoc period. Do not infer own-group2026membership from nowatEPFLdestination wording alone."
+      ],
+      "source_safe_episode_observations": [
+        {
+          "role": "postdoc",
+          "years": [
+            2021,
+            2024
+          ],
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "quote": "Dorina Thanou, Postdoc 04.2021 – 03.2024, now at EPFL",
+          "qualification": "Exact own postdoc April2021–March2024;nowatEPFLis destination/institution context,not an independently dated later MDSrole."
+        },
+        {
+          "role": "member",
+          "years": [
+            2025
+          ],
+          "url": "https://web.archive.org/web/20250108134259id_/https://www.epfl.ch/labs/mds/members/",
+          "sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91",
+          "qualification": "Own current2025Scientist in mixed Post-docs&Researchstaff. Generic staff/member observation only;narrow postdoc/student subtype withheld. Prevent this generic later point from borrowing student-paper timing from earlier role.",
+          "source_role_literal": "Scientist",
+          "role_subtype_withheld": true,
+          "student_period_unproven": true,
+          "programme_span_not_asserted": true
+        }
+      ],
+      "all_source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 20,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 20,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "approval": "Facts only;exact correction action/schema/preimage and full-gather require separate frozen review.",
+      "independent_current_card_positives": [
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "source_url": "https://web.archive.org/web/20250108134259id_/https://www.epfl.ch/labs/mds/members/",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "own_quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "source_url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "own_quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        }
+      ]
+    },
+    {
+      "name": "Raphaël Jean Berthier",
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:rapha-l-jean-berthier",
+      "native_index": 21,
+      "native_row_sha256": "0e3cb3467b5f01ae55b5655151c946473eceae2fdd148b2c2bdc80fc5a0f0d94",
+      "full_native_row": {
+        "person": "ext:epfl:rapha-l-jean-berthier",
+        "name": "Raphaël Jean Berthier",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2023
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Previous members Elisabetta Cornacchia, PhD 09.2019 – 07.2023, now Assistant Professor at Bocconi University Ido Nachum, Postdoc 10.2019 – 07.2021, now Assistant Prof. at Haifa University Jan Hazla, Postdoc 10.2019 – 03.2022, now at AIMS Rwanda, Kigali Dorina Thanou, Postdoc 04.2021 – 03.2024, now at EPFL Ortal Senouf, PhD 03.2021 – 09.2025, EPFL-Apple Raphaël Jean Berthier"
+              }
+            ]
+          }
+        ]
+      },
+      "native_relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "dd3f374a750deaf6319823695fbf8286f7c34ee3e3c61a9ba3a9e41ceb2c5bea",
+          "role": "postdoc",
+          "years": [
+            2021,
+            2023
+          ]
+        }
+      ],
+      "raw_source_record_selectors": [
+        {
+          "layer": "labpage-evidence.json",
+          "group_index": 30,
+          "student_index": 20,
+          "record_sha256": "d88be8d663942a051c9b79b4769a7c0ded3c6063f41386f3660518b26bf28e4d"
+        }
+      ],
+      "classification": "source_positive_missing_endpoint_not_false_existing_2021_2023",
+      "findings": [
+        "Native2021–2023is compatible but incomplete; own Postdoc10.2021–01.2024period positively adds2024.",
+        "Actual2023currentScientist card is preserved within that postdoc period;2025Previousmembers plain name is not a new2025postdoc. Inria destination role does not date the MDSepisode."
+      ],
+      "source_safe_episode_observations": [
+        {
+          "role": "postdoc",
+          "years": [
+            2021,
+            2024
+          ],
+          "url": "https://www.epfl.ch/labs/mds/members/",
+          "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "quote": "Raphaël Jean Berthier, Postdoc 10.2021 – 01.2024, now Tenure-track researcher at Inria Sorbonne",
+          "qualification": "Own explicit postdoc October2021–January2024;no date/role borrowed from subsequent Inria appointment."
+        }
+      ],
+      "all_source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 22,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 13,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 22,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "approval": "Facts only;exact correction action/schema/preimage and full-gather require separate frozen review.",
+      "independent_current_card_positives": [
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "source_url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "own_quote": "Raphaël Jean Berthier Position Scientist Office MA C2 553 [email protected] +41 21 693 58 36",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        }
+      ]
+    }
+  ],
+  "all23_member_facts": [
+    {
+      "native_index": 0,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_88d8640e1358d1718230",
+      "name": "Aryo Lotfi Jandaghi",
+      "native_row_sha256": "4371199b7cf5cb1413b78fe0cd53a2085bb8a836de4cf8fad804a8f89f00667a",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "ccba82424d113a226c7f0e8ad9924c2f2247b88683d962cca0aff5f4c17ca00a",
+          "role": "phd",
+          "years": [
+            2022,
+            2025
+          ]
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "07a2942cbe1a1ad55b0357b5b05b91fd3e3bb6b34bdc7fb990438e716c53c465",
+          "role": "phd_alumnus",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "relation_index": 2,
+          "relation_sha256": "255c38c7084c0910e079f8d742c21706e7b26476fbbb671f118e0247a2f9a737",
+          "role": "phd",
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 24,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 4,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 5,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 24,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": [
+        "Current2023full-name and2025short-name cards share people.epfl.ch/aryo.lotfi;owned printedAryoLotfi(2025) thesisDOI11426 matches institutional fullauthorLotfiJandaghiAryo/SCIPER336509. Existing full identity/alias protection retained;no new person/merge."
+      ]
+    },
+    {
+      "native_index": 1,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_872ae7aef0e5b31996bf",
+      "name": "Ortal Yona Senouf",
+      "native_row_sha256": "1ad665565ceb2306e6ddf4e87c3ab1318666343614e51e12bcd408e77fa5e8aa",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "008f77e74cdfed8f462338d99b40abb90a1731b3d4486c36348f028b3be0c01d",
+          "role": "phd",
+          "years": [
+            2021,
+            2026
+          ]
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "4cbda5b465d41d25580689754f72e724a54cfecb6130361f36e9dccf4e592bd4",
+          "role": "phd_alumnus",
+          "years": [
+            2026
+          ]
+        },
+        {
+          "relation_index": 2,
+          "relation_sha256": "05f0834dcfacb932718f87541532a8f44095458eecb17c11a171b5ab9eaa195f",
+          "role": "phd",
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 21,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 6,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 6,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 21,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": [
+        "Owned PI profile explicitly prints PastEPFLPhDStudents as codirector OrtalYonaSenouf(2026),DOI10653. Same-person institutional item explicitly issues2025 with bothFrossard/Abbé directors. Current lab historical row prints PhD03.2021–09.2025. Preserve all source events distinctly;do not assert a unique conferral year or erase the independently owned2026point.",
+        "Native2021–2026aggregate is not reinterpreted as a personal continuous programme from these distinct source events;no forced current2026PhDclaim from an alumni block."
+      ]
+    },
+    {
+      "native_index": 2,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_5b665119ea6008f9164d",
+      "name": "Elisabetta Cornacchia",
+      "native_row_sha256": "db6698f79c0de46e1b613d31b1d7cdb504beb918657acddc44a4fdeaf4f3d5a3",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "afc51878a5d6acfc86d9667796acbf4ff8a9c347313657dab4027e9e592c968c",
+          "role": "phd",
+          "years": [
+            2019,
+            2023
+          ]
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "09a942288dfc21d1ad9e3fc9aa60998b401c421c36ac870679ea7f81c4a0868f",
+          "role": "phd_alumnus",
+          "years": [
+            2023
+          ]
+        },
+        {
+          "relation_index": 2,
+          "relation_sha256": "ec8cb1c5f17ab94fb09b8b60328000c6c8b96a964ae887e53445f444e38f46fd",
+          "role": "phd",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 17,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 11,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 4,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 4,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 17,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 3,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_02cb8b98762de375f185",
+      "name": "Anja Surina",
+      "native_row_sha256": "a54da9ebc7103387564a1504479fa47245d16c555e0806bd1fb5118ddb5a44ce",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "985586f52a9ace03253836233a9dfe760020b5d5ff3b65423e309ad87986d805",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ]
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "648a856bf156bff5b9ec6b0ab337ab07403d05b7cb00e7209c396ee525c58121",
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 7,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 7,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 4,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_5e7f2ab49880fafa6ff4",
+      "name": "Ilia Mahrooghi",
+      "native_row_sha256": "aabc266f421da9f3543ea3da4cd9a1cb0373f2aa19f765e8b6200b9ef67aba84",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "340823b2fed7c2ebbd72fc213097aedb1d080d89097edbc641f558cdfc6118e2",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ]
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "500554fa848494f7e40caebf358c1691f561fdb8406f66cb568172f53a51e652",
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 4,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 4,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 5,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_d7c4e90e9c4d547fab32",
+      "name": "Kirill Brilliantov",
+      "native_row_sha256": "0e3cc4e9a90f19a5ab02123c5fa4789acaab64758206d666bbf907f8d7c4a127",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "d046add2313b47a661af8e172731dcd47b84505342058114aec41a7f4d4e7279",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ]
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "baa53b0642385056ff65d37456f40078a30eb881b39ba9b83568d5cded6f0433",
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 6,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_318957423f66bf552f35",
+      "name": "Vladyslav Shashkov",
+      "native_row_sha256": "f16ca1a6f48c54dff09f563ac6ef1e654699c9be2a62f5d4d0d12b37e56faed8",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "8ef70cbcafe9b6d8ecfe228b328015ef50b02ff705fc8d48d9f4f97f293cddf7",
+          "role": "phd",
+          "years": [
+            2026,
+            2026
+          ]
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "cc5729c69488a053584cc71f2fc19e0f72273a9191004b362bfdae99e421790c",
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 6,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 6,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 7,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_e225b303a25e23197002",
+      "name": "Denys Pushkin",
+      "native_row_sha256": "aaa459fa29785047f14ea4c5986aa7e4a89dda62f5b3ec1a662df57be4f0874a",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "c82d55474aad8008379fc0b1af1c91aa4ef461a6991419ef43d21a03e9fd42a9",
+          "role": "phd",
+          "years": [
+            2025,
+            2026
+          ]
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "addec16efe6bb2d15789ab68c0d5139959f5f5305d691e2ed6703d87f4f4daea",
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 5,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 5,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 5,
+          "kind": "own_current_person_card",
+          "section": "PhD students",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 8,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_0c085e3a8fc142cb4e61",
+      "name": "Etienne Bamas",
+      "native_row_sha256": "31a13af68f172592d54face0329dbb36cbde42f9aae938bf639aa3e03dd9c22b",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "ad2d9063a968d8b74a793949c4644461f7d321481afb521e5de966aa2f3576d0",
+          "role": "postdoc",
+          "years": [
+            2026,
+            2026
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": [
+        "Own current2026card says Scientist under mixed Post-docs&Researchstaff. Nativepostdoc is compatible but this source alone doesnot independently choose the narrow postdoc subtype;this is an unverified typing lead,not a new source-proven error or mandatory mutation."
+      ]
+    },
+    {
+      "native_index": 9,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_33c88fa08df08b115bd9",
+      "name": "Min Ye",
+      "native_row_sha256": "36448f78577fa73bd6c43f1bbfd1c8a77bcf5b54fb3303932754d96bb42062dc",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "fa6b4ceaa81d6e2074f516b88427d5771939878561d942adac8c5cfde89114a4",
+          "role": "visitor",
+          "years": [
+            2021,
+            2026
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 16,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 10,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 9,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 7,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 16,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "positive_historical_association_without_proven_membership_time",
+      "qualifications": [
+        "All four date versions only provide an undated plain-name historical Visitors association for MinYe. Native2021–2026range has no independently printed person-local dates or current role card in those sources.",
+        "Preserve the positive same-lab historical visitor association and existing identity with years[]/time withheld,not a drop,absence claim or guessed single year. No assertion that a later visit did not occur."
+      ]
+    },
+    {
+      "native_index": 10,
+      "pi": "Emmanuel Abbé",
+      "person": "epfl_person_630cd2e4dc29ab37d103",
+      "name": "Ido Nachum",
+      "native_row_sha256": "e865482fd0c26c1d90dff5678e423479fb0912b26694762e688f2002bbdff271",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "1b5aa5fafd9a8b014d5fb5f968ff645367eb6ab21e18d911be7b1a6ef3f27a6a",
+          "role": "postdoc",
+          "years": [
+            2019,
+            2021
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 18,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 18,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 11,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:colin-peter-sandon",
+      "name": "Colin Peter Sandon",
+      "native_row_sha256": "13b065826a34079065e2b4163dd047b0dbc6b61d3cd5954aa4b5a1ddc912e39a",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "1e94ff9cb3a1c72695c74c1d013080847c255d039f36f90cbe9d77397267c283",
+          "role": "member",
+          "years": [
+            2025,
+            2026
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 1,
+          "kind": "own_current_person_card",
+          "section": "Group Leader",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 1,
+          "kind": "own_current_person_card",
+          "section": "Group Leader",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 1,
+          "kind": "own_current_person_card",
+          "section": "Group Leader",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": true
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": [
+        "Own2025and2026current GroupLeader cards support genericmember observations. GroupLeader label is not a student/PhDclaim or authority to assign new people wholesale to any leader."
+      ]
+    },
+    {
+      "native_index": 12,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:elena-grigorescu",
+      "name": "Elena Grigorescu",
+      "native_row_sha256": "62ae7b753ca669c707888a885dc2140d470d87914d0900b0899ea3feb0bc3de4",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "dcfa54deec565e0d8b678c21d4c076fe924e7f490daaa3d322cc6a4978a39fae",
+          "role": "visitor",
+          "years": [
+            2019,
+            2025
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 9,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 9,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 8,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 6,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 9,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "source_proven_overextended_visitor_period",
+      "qualifications": [
+        "Own latest visitor entry prints08.2019–02.2020. Native2019–2025span extends this episode with archive/capture observations, not another independently dated visit.",
+        "2021/2023/2025plain-name Visitors repeats are historical undated associations, not explicit current-role/appointment cards. No universal later-absence claim."
+      ]
+    },
+    {
+      "native_index": 13,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:nathan-srebro",
+      "name": "Nathan Srebro",
+      "native_row_sha256": "d317f93c7974733a6ab3e467c7a827447d2c20668a6334cd47d859d37dbc9d07",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "ee009fb976e3afa75d044733cdbc63d559ec68bbc9fd1cab3c282d9d29f81aca",
+          "role": "visitor",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 10,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 10,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "source_positive_missing_endpoint_not_false_existing_2020",
+      "qualifications": [
+        "Native2020is a supported subset,not a source-proven false membership. Own09.2020–01.2021period additionally supports2021."
+      ]
+    },
+    {
+      "native_index": 14,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:lele-wang",
+      "name": "Lele Wang",
+      "native_row_sha256": "60145e2190908a549722650d0b7211ada4d230ae5e3e2fa61b87b102aa8f73c2",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "df618456c0a2d446d776dcf49753315e96186f5e23ff27ed92639612135ac421",
+          "role": "visitor",
+          "years": [
+            2020,
+            2020
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 11,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 11,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 15,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:sampath-kumar-kannan",
+      "name": "Sampath Kumar Kannan",
+      "native_row_sha256": "45015202e8f065b6809b734a78549766aa6a0a2fa8d4082bd4a9bd745189b9f8",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "73ad7b32e4669af5ad9981e39fbd7b115e09681c669d88280e49771fc4843583",
+          "role": "visitor",
+          "years": [
+            2021,
+            2021
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 12,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 12,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 16,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:theodor-jakub-misiakiewicz",
+      "name": "Theodor Jakub Misiakiewicz",
+      "native_row_sha256": "8cc2ef495232c1af71bd917314786ac8c95679f3054adbb378b5b59ea9030a00",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "c546c4bf638f883c7bf364d28e8a64b0032ffcc8c975a3fcf2394c633d361c3d",
+          "role": "visitor",
+          "years": [
+            2022,
+            2022
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 13,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 13,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 17,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:enric-boix",
+      "name": "Enric Boix",
+      "native_row_sha256": "0e6796e49ccd88abff90901be5c2c916d4b5983cd93ade13bf1d0b7f68e33ca9",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "e6210bbc9b662872073d9220b55881d293e16a97ba58aced754187ae531a7ddc",
+          "role": "visitor",
+          "years": [
+            2021,
+            2025
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 14,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 8,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 7,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 5,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 14,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "source_proven_capture_period_borrowing_with_separate_dated_visits",
+      "qualifications": [
+        "Own row prints two actual visits:01–02.2022 and06–07.2023. Native2021–25span cannot use repeated undated Visitors lists to date new visits. Preserve the two actual episodes separately,not a continuous2022–23programme/visit."
+      ]
+    },
+    {
+      "native_index": 18,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:shayan-talaei",
+      "name": "Shayan Talaei",
+      "native_row_sha256": "f06fccd84a0a46409e1a41a899fac7c8bc2ce75d7ff396856e075273d4ea9536",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "778e9397df1881871d25a9d82aee28fda75c9d34ffc956d5e2236fa6da39af9e",
+          "role": "visitor",
+          "years": [
+            2022,
+            2022
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 15,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 15,
+          "kind": "historical_list_entry",
+          "section": "Visitors",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    },
+    {
+      "native_index": 19,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:jan-hazla",
+      "name": "Jan Hazla",
+      "native_row_sha256": "62aacda25514fcd5f0b76151389f53b936cd266ef97983e0ed621fe9c93e2de1",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "825b0a0c07053d5e2a3eb3c60fca6b8f53bd675d0ff0d7bdfb8058a0faef6aa6",
+          "role": "postdoc",
+          "years": [
+            2019,
+            2021
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 19,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 12,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2021,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 19,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "source_positive_missing_endpoint_not_false_existing_2019_2021",
+      "qualifications": [
+        "Native2019–2021is compatible but incomplete; own Postdoc10.2019–03.2022period positively adds2022.",
+        "Own2021current Scientist card under mixed Post-docs&Researchstaff lies within printed postdoc period and is preserved as corroboration;2025Previousmembers listing is undated historical,not another2025postdoc."
+      ]
+    },
+    {
+      "native_index": 20,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:dorina-thanou",
+      "name": "Dorina Thanou",
+      "native_row_sha256": "ed31388cdb553045b60545ce7e76a40943409853f52ade49470be7c681af4bbd",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "1d55ba122d0eee201887350b873ad417c48ad890555e92b05bd1842683a4b5cf",
+          "role": "postdoc",
+          "years": [
+            2021,
+            2025
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 20,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 3,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 20,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "separate_postdoc_period_and_positive_later_staff_observation",
+      "qualifications": [
+        "Own latest Former entry explicitly dates Postdoc04.2021–03.2024. NativePostdoc2021–2025overextends that typed episode.",
+        "Actual2025current own Scientist card under mixed Post-docs&Researchstaff is a separately supported group/staff observation and must survive. That mixed heading/Scientist title does not select a continued postdoc subtype.",
+        "Preserve2023currentScientist observation inside typed postdoc period. Do not infer own-group2026membership from nowatEPFLdestination wording alone."
+      ]
+    },
+    {
+      "native_index": 21,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:rapha-l-jean-berthier",
+      "name": "Raphaël Jean Berthier",
+      "native_row_sha256": "0e3cb3467b5f01ae55b5655151c946473eceae2fdd148b2c2bdc80fc5a0f0d94",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "dd3f374a750deaf6319823695fbf8286f7c34ee3e3c61a9ba3a9e41ceb2c5bea",
+          "role": "postdoc",
+          "years": [
+            2021,
+            2023
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 22,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 13,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2023,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 22,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "source_positive_missing_endpoint_not_false_existing_2021_2023",
+      "qualifications": [
+        "Native2021–2023is compatible but incomplete; own Postdoc10.2021–01.2024period positively adds2024.",
+        "Actual2023currentScientist card is preserved within that postdoc period;2025Previousmembers plain name is not a new2025postdoc. Inria destination role does not date the MDSepisode."
+      ]
+    },
+    {
+      "native_index": 22,
+      "pi": "Emmanuel Abbé",
+      "person": "ext:epfl:xiaowu-sun",
+      "name": "Xiaowu Sun",
+      "native_row_sha256": "c900b57eb9b047f062954975057c0c7573312bbf53f77b54371d1365be3743a3",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "444dee231f3342afe1f8cfc5fa320ce9fa9dacdbb5ccec9817d7de515dc7856a",
+          "role": "postdoc",
+          "years": [
+            2023,
+            2025
+          ]
+        }
+      ],
+      "source_observation_refs": [
+        {
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+          "observation_index": 23,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        },
+        {
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+          "observation_index": 2,
+          "kind": "own_current_person_card",
+          "section": "Post-docs & Research staff",
+          "observation_or_capture_year": 2025,
+          "capture_year_is_membership_time": true
+        },
+        {
+          "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+          "observation_index": 23,
+          "kind": "historical_list_entry",
+          "section": "Previous members",
+          "observation_or_capture_year": 2026,
+          "capture_year_is_membership_time": false
+        }
+      ],
+      "factual_disposition": "preserve_existing_source_supported_episode_and_identity",
+      "qualifications": []
+    }
+  ],
+  "protected_independent_doctoral_event_notes": [
+    {
+      "name": "Ortal Yona Senouf",
+      "owned_profile_year": 2026,
+      "formal_issue_year": 2025,
+      "lab_period_literal": "PhD 03.2021 – 09.2025",
+      "qualification": "Retain explicit different source-event years and co-directorship;no unique degree/conferral date or missing2026claim is inferred."
+    },
+    {
+      "name": "Aryo Lotfi Jandaghi",
+      "owned_profile_year": 2025,
+      "formal_issue_year": 2025,
+      "lab_period_literal": "PhD 06.2022 – 08.2025",
+      "qualification": "Short sourceAryoLotfi and full formal author are existing protected same-labidentity;no newjoin."
+    },
+    {
+      "name": "Elisabetta Cornacchia",
+      "owned_profile_year": 2023,
+      "formal_issue_year": 2023,
+      "lab_period_literal": "PhD 09.2019 – 07.2023",
+      "qualification": "Independent current2021/2023DoctoralAssistant observations and completed/issue2023facts preserved."
+    }
+  ],
+  "not_error_leads": [
+    {
+      "name": "Etienne Bamas",
+      "native_role": "postdoc",
+      "own_literal_role": "Scientist",
+      "section": "Post-docs & Research staff",
+      "qualification": "Compatible possible postdoc but narrow subtype not independently typed by body alone;missing proof is not a source-proven contradiction. No optional repair proposed."
+    }
+  ],
+  "source_coverage": [
+    {
+      "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+      "source_url": "https://www.epfl.ch/labs/mds/members/",
+      "observation_year": 2026,
+      "role_observations": 25
+    },
+    {
+      "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+      "source_url": "https://web.archive.org/web/20250108134259id_/https://www.epfl.ch/labs/mds/members/",
+      "observation_year": 2025,
+      "role_observations": 14
+    },
+    {
+      "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+      "source_url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+      "observation_year": 2023,
+      "role_observations": 10
+    },
+    {
+      "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+      "source_url": "https://web.archive.org/web/20210301192912id_/https://www.epfl.ch/labs/mds/members/",
+      "observation_year": 2021,
+      "role_observations": 8
+    },
+    {
+      "source_sha256": "1360d01bd3905b17095c51287c49241887017ee9299cace0c3e55a6a948113ae",
+      "source_url": "https://www.epfl.ch/labs/mds/members/#content",
+      "observation_year": 2026,
+      "role_observations": 25
+    }
+  ],
+  "unused_source_contexts": [
+    {
+      "url": "https://people.epfl.ch/pascal.frossard?lang=en",
+      "sha256": "34f7e4a3f0f6aaa25175418b1e9c02abef310be70e7a9e50c4747d4791637d9d",
+      "qualification": "Discovered under PI researchbindings but different ownedperson/profile;notused for MDSownership or memberadmission."
+    }
+  ],
+  "method_limitations": [
+    "Metadata only:institutional personname/URI/role/unit/date and formaldoctoral author/director/identifier/issue fields. No scientific methods,fullthesis/PDFtext,protected-emaildecoding,images/face matching.",
+    "Nathan,JanandRaphaël have source-positive omitted endpoints,not proven false existing membership subsets. MinYehas positive undated association without a supported current/interval date;no universal absence.",
+    "This signed source-fact batch approves no exact mutation or finalprecision/recallpass;all7later exact postimages need independent review and actualgather."
+  ],
+  "scientific_mutations": false,
+  "native_mutations": false,
+  "audit_mutations": false,
+  "recall_mutations": false,
+  "final_stage6_signoff": false
+}
