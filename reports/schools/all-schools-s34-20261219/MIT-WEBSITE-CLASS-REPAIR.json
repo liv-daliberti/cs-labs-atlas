@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T13:06:30.828355+00:00",
+  "writtenAt": "2026-12-20T13:14:00.474548+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 291,
-  "unreadRows": 1,
-  "privateProposals": 226,
-  "readRowsWithSourceFollowups": 65,
+  "sourceContextsActuallyRead": 292,
+  "unreadRows": 0,
+  "privateProposals": 232,
+  "readRowsWithSourceFollowups": 60,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -20,7 +20,12 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "a95a5190095cf101",
       "sourceSha256": "070347cdf9583bc7f14c325b6ec63fc22d4c3058ac63daee397e1de1b7530e14",
-      "sourceUrl": "https://www.eecs.mit.edu/people/adam-belay/"
+      "sourceUrl": "https://www.eecs.mit.edu/people/adam-belay/",
+      "additionalCandidateContextRead": {
+        "sha256": "8f2869bcc68e117ba61f9afc547fba03217f61d9b3d4613224c20563cc37d89d",
+        "url": "https://people.csail.mit.edu/abelay/",
+        "notes": "Actual stored /abelay original is an empty Apache directory index, not an owner-named academic homepage. No professor/departure/robots inference from index or removed CSAIL redirect."
+      }
     },
     {
       "name": "Adam Chlipala",
@@ -597,13 +602,94 @@
     },
     {
       "name": "Cheng Zhi (Anna) Huang",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Actual EECS profile source names shared Music and Theater Arts/EECS Associate Professor appointment. A prior single web search and no outbound link on one CSAIL card do not establish no owned homepage/group. Read the actual MTA/department-profile link chain and existing caches before accepting profile_only_no_homepage; no new rank, shared-appointment interval or identity alias is inferred.",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "notes": "Actual named custom external homepage explicitly states Fall2024 MIT faculty start and shared EECS/Music and Theater Arts position; retains University of Montreal adjunct and prior Google roles. Custom external root with no own lab heading/current roster supports pi_homepage; no precise interval or new rank/identity decision.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "45addb46dcbb4ce1",
       "sourceSha256": "72bcd5a13c25379637eeca3c38e4e1da3a07edd43a2a367e74f0ee61300578c4",
-      "sourceUrl": "https://www.eecs.mit.edu/people/cheng-zhi-anna-huang/"
+      "sourceUrl": "https://www.eecs.mit.edu/people/cheng-zhi-anna-huang/",
+      "initialSourceFollowupNotes": "Actual EECS profile source names shared Music and Theater Arts/EECS Associate Professor appointment. A prior single web search and no outbound link on one CSAIL card do not establish no owned homepage/group. Read the actual MTA/department-profile link chain and existing caches before accepting profile_only_no_homepage; no new rank, shared-appointment interval or identity alias is inferred.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "https://czhuang.github.io/",
+        "sha256": "c802ae5e4819b7dfa4f53f457f5c8eeef5524627cc71b3613ecc998b9f9ab805",
+        "kind": "pi_homepage",
+        "quote": "Cheng-Zhi Anna Huang 黃成之",
+        "originalCacheSources": [
+          {
+            "sha256": "c802ae5e4819b7dfa4f53f457f5c8eeef5524627cc71b3613ecc998b9f9ab805",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/c802ae5e4819b7dfa4f53f457f5c8eeef5524627cc71b3613ecc998b9f9ab805.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/few-students-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://czhuang.github.io/",
+              "final_url": "https://czhuang.github.io/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T02:14:57+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://czhuang.github.io/"
+            ],
+            "persons": [
+              "Cheng Zhi (Anna) Huang"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "c802ae5e4819b7dfa4f53f457f5c8eeef5524627cc71b3613ecc998b9f9ab805",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/c802ae5e4819b7dfa4f53f457f5c8eeef5524627cc71b3613ecc998b9f9ab805.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/gap-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://czhuang.github.io/",
+              "final_url": "https://czhuang.github.io/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T02:14:57+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://czhuang.github.io/"
+            ],
+            "persons": [
+              "Cheng Zhi (Anna) Huang"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "c802ae5e4819b7dfa4f53f457f5c8eeef5524627cc71b3613ecc998b9f9ab805",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/c802ae5e4819b7dfa4f53f457f5c8eeef5524627cc71b3613ecc998b9f9ab805.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://czhuang.github.io/",
+              "final_url": "https://czhuang.github.io/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T02:14:57+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://czhuang.github.io/"
+            ],
+            "persons": [
+              "Cheng Zhi (Anna) Huang"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required.",
+      "proposedNameFormReview": {
+        "form": "Cheng-Zhi Anna Huang",
+        "why": "Literal owned homepage names Cheng-Zhi Anna Huang and states same shared MIT EECS/MTA faculty position as the named official profile; preserves Anna and the hyphenated given name without canonical identity changes."
+      }
     },
     {
       "name": "Christina Delimitrou",
@@ -1065,7 +1151,12 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "a03a88117158f1d2",
       "sourceSha256": "24db3cd37d4828a0f80e447ca7aeb9d306f9d2bae78a8a3cd9b6deeb6bb46e6f",
-      "sourceUrl": "https://www.csail.mit.edu/person/daniel-weitzner"
+      "sourceUrl": "https://www.csail.mit.edu/person/daniel-weitzner",
+      "additionalCandidateContextRead": {
+        "sha256": "5ebcc9a33ad86a2453e5f08ae66776f55f09f92f5ba89e010fb355a9f9a12995",
+        "url": "https://dig.csail.mit.edu/",
+        "notes": "Actual DIG root states it is led by Tim Berners-Lee and Lalana Kagal. Do not attribute sole DIG leadership to Weitzner or use this root as his owned personal source. Its actual People link is a further lead only."
+      }
     },
     {
       "name": "Daniela Rus",
@@ -1788,7 +1879,12 @@
         ]
       },
       "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
-      "cachedCandidateContextRead": true
+      "cachedCandidateContextRead": true,
+      "proposedNameFormReview": {
+        "form": "Gerald Jay Sussman",
+        "why": "Literal custom /users/gjs homepage prints Gerald Jay Sussman, the canonical given name and surname plus written-out middle name, and an MIT-domain named academic title. No identity rename or owner-name waiver."
+      },
+      "nativePreviewFollowup": "First native25 preview33028184 failed strict full-name matching for this literal middle-name form. Explicit source-bound name_form_review required; initial failure retained."
     },
     {
       "name": "Gioele Zardini",
@@ -2208,14 +2304,48 @@
     },
     {
       "name": "Jeffrey Lang",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Laboratory for Electromagnetic and Electronic Systems LEES",
-      "notes": "Actual LEES group root establishes an MIT laboratory but does not print Jeffrey Lang in the read root. Need actual People link/cache with named ownership or an eligible own profile/site before certifying selected-source ownership; LEES collective/multi-leader status cannot create a solely owned Lang lab.",
+      "notes": "Actual group-owned LEES People roster names Jeffrey Lang among many Principal Investigators and explicitly gives MIT/RLE context. This replaces the un-named group root with actual named roster source. Preserve collective/multiple-PI character; not a sole Lang lab or proof that listed people are Lang advisees.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "b9e4884220d6c957",
       "sourceSha256": "c550d812de327b0f83c4503b6425b49738ffa8fd808c83d10b864307bf4b590e",
-      "sourceUrl": "http://www.rle.mit.edu/lees"
+      "sourceUrl": "http://www.rle.mit.edu/lees",
+      "initialSourceFollowupNotes": "Actual LEES group root establishes an MIT laboratory but does not print Jeffrey Lang in the read root. Need actual People link/cache with named ownership or an eligible own profile/site before certifying selected-source ownership; LEES collective/multi-leader status cannot create a solely owned Lang lab.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "https://lees-rle.mit.edu/people/",
+        "sha256": "39d5d26a46b2158b343d1b387f07f5c0e2702bcd8ece39005dfeda2476ff7a75",
+        "kind": "lab_site",
+        "quote": "Principal Investigators Chathan Cooke Thomas Heldt John Kassakian James Kirtley Jeffrey Lang",
+        "originalCacheSources": [
+          {
+            "sha256": "39d5d26a46b2158b343d1b387f07f5c0e2702bcd8ece39005dfeda2476ff7a75",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/39d5d26a46b2158b343d1b387f07f5c0e2702bcd8ece39005dfeda2476ff7a75.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://lees-rle.mit.edu/people/",
+              "final_url": "https://lees-rle.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-11-25T04:36:59+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://lees-rle.mit.edu/people/"
+            ],
+            "persons": [
+              "Jeffrey Lang",
+              "Steven Leeb"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Jim Glass",
@@ -2666,7 +2796,12 @@
         ]
       },
       "sourceFollowupResolution": "Named cached original actually read by source author. Proposed website remains private and requires native validation, full source freeze and fresh different-reviewer audit.",
-      "cachedCandidateContextRead": true
+      "cachedCandidateContextRead": true,
+      "proposedNameFormReview": {
+        "form": "Leslie Pack Kaelbling",
+        "why": "Literal custom personal homepage prints Leslie Pack Kaelbling with MIT EECS professorship, the canonical given name and surname plus written-out middle name. Official CSAIL profile links this own page; no identity rename or owner-name waiver."
+      },
+      "nativePreviewFollowup": "First native25 preview33028184 failed strict full-name matching for this literal middle-name form. Explicit source-bound name_form_review required; initial failure retained."
     },
     {
       "name": "Li-Shiuan Peh",
@@ -3991,14 +4126,47 @@
     },
     {
       "name": "Rajeev Ram",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Clarence J. LeBel Professor in Electrical Engineering and Computer Science",
-      "notes": "Actually read named person-specific appointment/Website block beyond EECS navigation. Need actual outbound href and original named owned/group page before profile_only_no_homepage; school institution card is not homepage-absence proof. No new academic-home/rank/period decision.",
+      "notes": "Actual RLE/sclaser capture redirects to sclaser.mit.edu and explicitly names Rajeev Ram and his Physical Optics and Electronics Group, with MIT copyright and Team link. Group heading supports lab_site. Preserve actual observed URLs/dates; no team-member admission or source interval expansion.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "06e4321905b64260",
       "sourceSha256": "dd8bb6368356486ed20fedf24849ef24ca03bb970ac893c5166a8326b29f02c4",
-      "sourceUrl": "https://www.eecs.mit.edu/people/rajeev-ram/"
+      "sourceUrl": "https://www.eecs.mit.edu/people/rajeev-ram/",
+      "initialSourceFollowupNotes": "Actually read named person-specific appointment/Website block beyond EECS navigation. Need actual outbound href and original named owned/group page before profile_only_no_homepage; school institution card is not homepage-absence proof. No new academic-home/rank/period decision.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "http://www.rle.mit.edu/sclaser",
+        "sha256": "1bfcde4848533897af331229c14083af5ddac167bd219cbc28773e85fb767484",
+        "kind": "lab_site",
+        "quote": "Physical Optics and Electronics Group Prof. Rajeev Ram",
+        "originalCacheSources": [
+          {
+            "sha256": "1bfcde4848533897af331229c14083af5ddac167bd219cbc28773e85fb767484",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/1bfcde4848533897af331229c14083af5ddac167bd219cbc28773e85fb767484.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://www.rle.mit.edu/sclaser",
+              "final_url": "https://sclaser.mit.edu"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:46:34+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://www.rle.mit.edu/sclaser"
+            ],
+            "persons": [
+              "Rajeev Ram"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Ramesh Raskar",
@@ -4286,10 +4454,10 @@
     },
     {
       "name": "Ruth Rosenholtz",
-      "outcome": "followup_pending",
-      "selectedKind": null,
-      "notes": "Required person-specific profile original53da381a is missing; the available official directory JSON was inspected and does not contain Rosenholtz at all. No named person-specific original has been read for this case, so sourceContextActuallyRead stays FALSE and this row remains in unread count. Missing directory name is not departure, robots refusal, no website or eligible absence proof.",
-      "sourceContextActuallyRead": false,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "notes": "Actual saved original April21,2026 Persci People roster names Rosenholtz as faculty in Perceptual Science Group at MIT, with other faculty/scientists/affiliates and member categories. This recovers a genuine named academic context, while original CSAIL profile53da381a remains missing. Select qualified archived group-owned people source; never call it a current live response, sole-Rosenholtz lab, uninterrupted appointment or admitted student roster.",
+      "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "9c4bf3b442d1372c",
       "sourceSha256": "43d0bf47177178089cf64240b0dc935b9ece1edde0dbc17563c0d7fa3fb73e2f",
       "sourceUrl": "https://www.csail.mit.edu/api-proxy/angular-solr?_api_proxy_uri=people&q=*%3A*&rows=216&start=0&fq%5B%5D=ss_name%3A%22Principal%20Investigators%22%20OR%20ss_name%3A%22Core%2FDual%22%20OR%20ss_name%3A%22Associates%22%20OR%20ss_name%3A%22Emeritus%22",
@@ -4305,7 +4473,72 @@
           "leadKind": "person_website_review",
           "targetBound": false
         }
-      ]
+      ],
+      "initialSourceFollowupNotes": "Required person-specific profile original53da381a is missing; the available official directory JSON was inspected and does not contain Rosenholtz at all. No named person-specific original has been read for this case, so sourceContextActuallyRead stays FALSE and this row remains in unread count. Missing directory name is not departure, robots refusal, no website or eligible absence proof.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "https://persci.mit.edu/people/",
+        "sha256": "c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3",
+        "kind": "lab_site",
+        "quote": "Faculty Edward Adelson Ruth Rosenholtz",
+        "originalCacheSources": [
+          {
+            "sha256": "c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/few-students-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://persci.mit.edu/people/",
+              "capture_url": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/",
+              "final_url": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T02:14:36+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://persci.mit.edu/people"
+            ],
+            "persons": [
+              "Ruth Rosenholtz",
+              "Ted Adelson"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/gap-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://persci.mit.edu/people/",
+              "capture_url": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/",
+              "final_url": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T02:14:36+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://persci.mit.edu/people"
+            ],
+            "persons": [
+              "Ruth Rosenholtz",
+              "Ted Adelson"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ],
+        "archivedObservation": {
+          "captureUrl": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/",
+          "captureYear": 2026,
+          "currentLiveAccessClaim": false,
+          "fetchedAt": "2026-10-22T02:14:36+00:00"
+        }
+      },
+      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Ryan Williams",
@@ -4727,10 +4960,10 @@
     },
     {
       "name": "Steven Leeb",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Group Websites Electromechanical Systems Group",
-      "notes": "Actual RLE institutional profile names Steven Leeb/MIT and explicitly links Electromechanical Systems Group and LEES. Need their exact hrefs/named cached originals, or eligible own homepage, before replacing institution card. Group/associate-director roles are not sole-PI collection lab or primary academic unit.",
+      "notes": "Actual group-owned LEES People roster names Leeb as one of many Principal Investigators at MIT/RLE. Select qualified named shared-group website, not a sole-owned LEES lab or ESG student roster. The independently discovered ESG/emsg People source remains a further site lead; its unread members are not admitted.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ec6a31898d3d0548",
       "sourceSha256": "6f35909eda79e00281bb5350aa51964e51aaaf1ccfef653a1b9471d32d51421d",
@@ -4740,7 +4973,41 @@
         "url": "http://www.rle.mit.edu/esg/",
         "notes": "Actual ESG/emsg root has Electromechanical Systems Group identity and People anchor but no Steven full name in the read context. Need actual People target/named owner; no generic lab-title ownership waiver."
       },
-      "remainingSourceFollowup": "Actual ESG/emsg root has Electromechanical Systems Group identity and People anchor but no Steven full name in the read context. Need actual People target/named owner; no generic lab-title ownership waiver."
+      "remainingSourceFollowup": "Actual ESG/emsg root has Electromechanical Systems Group identity and People anchor but no Steven full name in the read context. Need actual People target/named owner; no generic lab-title ownership waiver.",
+      "initialSourceFollowupNotes": "Actual RLE institutional profile names Steven Leeb/MIT and explicitly links Electromechanical Systems Group and LEES. Need their exact hrefs/named cached originals, or eligible own homepage, before replacing institution card. Group/associate-director roles are not sole-PI collection lab or primary academic unit.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "https://lees-rle.mit.edu/people/",
+        "sha256": "39d5d26a46b2158b343d1b387f07f5c0e2702bcd8ece39005dfeda2476ff7a75",
+        "kind": "lab_site",
+        "quote": "Jeffrey Lang Steven Leeb David Otten",
+        "originalCacheSources": [
+          {
+            "sha256": "39d5d26a46b2158b343d1b387f07f5c0e2702bcd8ece39005dfeda2476ff7a75",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/39d5d26a46b2158b343d1b387f07f5c0e2702bcd8ece39005dfeda2476ff7a75.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://lees-rle.mit.edu/people/",
+              "final_url": "https://lees-rle.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-11-25T04:36:59+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://lees-rle.mit.edu/people/"
+            ],
+            "persons": [
+              "Jeffrey Lang",
+              "Steven Leeb"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required."
     },
     {
       "name": "Suvrit Sra",
@@ -4788,14 +5055,83 @@
     },
     {
       "name": "Ted Adelson",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "PI Core/Dual Ted Adelson Professor",
-      "notes": "Actual CSAIL/person/ted-adelson institution card identifies Edward/Ted Adelson at MIT. Card is not host-access-refusal evidence; need actual Website/own group source anchors and native source-specific responses before host_access_blocked. Preserve actual published name form without identity merge/renaming.",
+      "notes": "Actual saved original April21,2026 Persci People roster names Edward Adelson as faculty and also Edward H. Adelson in footer, with Ruth Rosenholtz and other staff/affiliates. Institutional card previously read connects Ted/Edward naming. Group-owned people source supports historical qualified shared website, not current live access, sole faculty leadership, a new identity or member admission.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "265fc3da46ac749a",
       "sourceSha256": "5c454fcfc92a2f0ea392cf2ea82075c1055dbb37df27715222c8e8d9ad9af1f6",
-      "sourceUrl": "https://www.csail.mit.edu/person/ted-adelson"
+      "sourceUrl": "https://www.csail.mit.edu/person/ted-adelson",
+      "initialSourceFollowupNotes": "Actual CSAIL/person/ted-adelson institution card identifies Edward/Ted Adelson at MIT. Card is not host-access-refusal evidence; need actual Website/own group source anchors and native source-specific responses before host_access_blocked. Preserve actual published name form without identity merge/renaming.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "https://persci.mit.edu/people/",
+        "sha256": "c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3",
+        "kind": "lab_site",
+        "quote": "Faculty Edward Adelson Ruth Rosenholtz",
+        "originalCacheSources": [
+          {
+            "sha256": "c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/few-students-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://persci.mit.edu/people/",
+              "capture_url": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/",
+              "final_url": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T02:14:36+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://persci.mit.edu/people"
+            ],
+            "persons": [
+              "Ruth Rosenholtz",
+              "Ted Adelson"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/c54d83379c15900763730581d11aee50b47f35d73658b3ffcbe5cc234aebcfe3.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/gap-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://persci.mit.edu/people/",
+              "capture_url": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/",
+              "final_url": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T02:14:36+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://persci.mit.edu/people"
+            ],
+            "persons": [
+              "Ruth Rosenholtz",
+              "Ted Adelson"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ],
+        "archivedObservation": {
+          "captureUrl": "https://web.archive.org/web/20260421185758id_/https://persci.mit.edu/people/",
+          "captureYear": 2026,
+          "currentLiveAccessClaim": false,
+          "fetchedAt": "2026-10-22T02:14:36+00:00"
+        }
+      },
+      "sourceFollowupResolution": "Actual named original context read by source author, with capture-year/current-access limits retained. Private proposal only; native validation, source freeze and fresh different-reviewer audit remain required.",
+      "proposedNameFormReview": {
+        "form": "Edward H. Adelson",
+        "why": "Own group faculty roster prints Edward Adelson and Edward H. Adelson; previously read named institutional Ted Adelson card identifies Edward/Ted Adelson at MIT. This is source-bound name-form review, not a canonical identity rename or missing-name waiver."
+      }
     },
     {
       "name": "Tess Smidt",
@@ -5295,11 +5631,11 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 66,
-  "unreadRowsWithSourceFollowups": 1,
+  "sourceFollowupRows": 60,
+  "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
-  "allNamedContextsRead": false,
-  "allSourceContextsActuallyRead": false,
+  "allNamedContextsRead": true,
+  "allSourceContextsActuallyRead": true,
   "wholeClassReworkComplete": false,
   "nativeSourceValidationPassed": false,
   "freshIndependentReviewRequired": true,
