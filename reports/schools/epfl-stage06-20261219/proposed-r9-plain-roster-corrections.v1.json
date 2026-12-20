@@ -1,0 +1,3753 @@
+{
+  "school": "epfl",
+  "author": "codex-epfl-stage06-20261219",
+  "status": "frozen_pending_exhaustive_exact_independent_review_not_approved",
+  "input_bindings": {
+    "independent_source_facts": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/independent-r9-dlab-aimm-csft-source-facts.json",
+      "sha256": "d64b54d081d0d5a01057bb1f5ed5de6f162742d6c17471d627d4ba0028158f31"
+    },
+    "native": {
+      "students.json": "4c2c309f64f5c886c7224a3ca48b5ed95e5a06817d12f78d94d3f4023ab88b1d",
+      "pis.json": "32bc8390fef997a51a9eb1cb7ed92f03b895d9b8de91df4789f514a7bc693ce4"
+    }
+  },
+  "correction_cases": [
+    {
+      "case_id": "Robert West|ext:epfl:jiheng-wei|R9-plain-role-date",
+      "name": "Jiheng Wei",
+      "correction": {
+        "school": "epfl",
+        "pi": "Robert West",
+        "student": "ext:epfl:jiheng-wei",
+        "action": "replace_relations",
+        "expected_member_sha256": "3aab30617b6cb31ab3265244b40f56615ca649c9a3050d04561ff00866539346",
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "intern",
+            "years": [
+              2023
+            ],
+            "sources": [
+              {
+                "url": "https://dlab.epfl.ch/people",
+                "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                "quote": "Jiheng Wei (Université Paris-Dauphine)"
+              },
+              {
+                "url": "https://dlab.epfl.ch/people",
+                "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                "quote": "Interns"
+              },
+              {
+                "url": "https://dlab.epfl.ch/people",
+                "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                "quote": "Until 2023"
+              }
+            ],
+            "source_role_literal": "Interns",
+            "source_time_literal": "Until 2023",
+            "years_basis": "source_printed_person_local_episode_or_actual_current_original_point",
+            "programme_span_not_asserted": true,
+            "degree_conferral_not_asserted": true
+          },
+          {
+            "type": "researched_membership",
+            "role": "masters",
+            "years": [
+              2022
+            ],
+            "sources": [
+              {
+                "url": "https://dlab.epfl.ch/people",
+                "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                "quote": "Jiheng Wei"
+              },
+              {
+                "url": "https://dlab.epfl.ch/people",
+                "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                "quote": "MS thesis students"
+              },
+              {
+                "url": "https://dlab.epfl.ch/people",
+                "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                "quote": "Until 2022"
+              }
+            ],
+            "source_role_literal": "MS thesis students",
+            "source_time_literal": "Until 2022",
+            "years_basis": "source_printed_person_local_episode_or_actual_current_original_point",
+            "programme_span_not_asserted": true,
+            "degree_conferral_not_asserted": true
+          }
+        ],
+        "roles": [
+          "intern",
+          "masters"
+        ],
+        "reason": "R9 asserts intern2022–23. The full DLAB roster places Jiheng Wei under MS thesis students Until2022 and Interns Until2023; July2022 original also has a current MS-thesis card. An internship start in2022 is not separately established by those different role/endpoints. Preserve masters2022 and intern endpoint2023 separately, without claiming an internship could never have overlapped some part of2022. Preserve source-positive lab episodes and literal roles without conferral, programme transition or personal-adviser inference.",
+        "evidence": [
+          {
+            "url": "https://dlab.epfl.ch/people",
+            "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+            "quote": "Jiheng Wei (Université Paris-Dauphine)"
+          },
+          {
+            "url": "https://dlab.epfl.ch/people",
+            "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+            "quote": "Interns"
+          },
+          {
+            "url": "https://dlab.epfl.ch/people",
+            "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+            "quote": "Until 2023"
+          },
+          {
+            "url": "https://dlab.epfl.ch/people",
+            "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+            "quote": "Jiheng Wei"
+          },
+          {
+            "url": "https://dlab.epfl.ch/people",
+            "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+            "quote": "MS thesis students"
+          },
+          {
+            "url": "https://dlab.epfl.ch/people",
+            "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+            "quote": "Until 2022"
+          }
+        ],
+        "source_holds": [
+          {
+            "held_relation": {
+              "type": "researched_membership",
+              "years": [
+                2022,
+                2023
+              ],
+              "role": "intern",
+              "sources": [
+                {
+                  "url": "https://dlab.epfl.ch/people",
+                  "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                  "quote": "Interns Jiheng Wei"
+                }
+              ]
+            },
+            "reason": "Superseded interpretation; frozen full original and independent source findings remain provenance."
+          }
+        ]
+      },
+      "R9_native_member": {
+        "person": "ext:epfl:jiheng-wei",
+        "name": "Jiheng Wei",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2022,
+              2023
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://dlab.epfl.ch/people",
+                "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                "quote": "Interns Jiheng Wei"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:jiheng-wei",
+        "name": "Jiheng Wei",
+        "roles": [
+          "intern"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2022,
+              2023
+            ],
+            "role": "intern",
+            "sources": [
+              {
+                "url": "https://dlab.epfl.ch/people",
+                "sha256": "e78c74bf5fef1b3083c26794d791cc773eea2a735dc5a9429724de8fbe29437f",
+                "quote": "Interns Jiheng Wei"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "3aab30617b6cb31ab3265244b40f56615ca649c9a3050d04561ff00866539346",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "source_finding_ids": [
+        "R9-PLAIN-001"
+      ]
+    },
+    {
+      "case_id": "Charlotte Bunne|epfl_person_1c22ac1e9b2f030101c9|R9-plain-role-date",
+      "name": "Benedikt Von Querfurth",
+      "correction": {
+        "school": "epfl",
+        "pi": "Charlotte Bunne",
+        "student": "epfl_person_1c22ac1e9b2f030101c9",
+        "action": "replace_relations",
+        "expected_member_sha256": "f8d1abce7993efb895b6fc2296cb2242fe41dd93b391f673e46a700558d5c4c0",
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "masters",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "Benedikt von Querfurth Master Student"
+              },
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "Master Student"
+              },
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "PhD and Master Students"
+              }
+            ],
+            "source_role_literal": "Master Student",
+            "source_time_literal": "PhD and Master Students",
+            "years_basis": "source_printed_person_local_episode_or_actual_current_original_point",
+            "programme_span_not_asserted": false,
+            "degree_conferral_not_asserted": true
+          },
+          {
+            "type": "researched_membership",
+            "role": "phd",
+            "years": [
+              2026
+            ],
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Benedikt von Querfurth Doctoral Student"
+              },
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Doctoral Student"
+              },
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Doctoral Students"
+              }
+            ],
+            "source_role_literal": "Doctoral Student",
+            "source_time_literal": "Doctoral Students",
+            "years_basis": "source_printed_person_local_episode_or_actual_current_original_point",
+            "programme_span_not_asserted": false,
+            "degree_conferral_not_asserted": true
+          }
+        ],
+        "roles": [
+          "masters",
+          "phd"
+        ],
+        "reason": "Jan21,2025 current card explicitly says Benedikt von Querfurth / Master Student under mixed PhD and Master Students. Both2026 originals explicitly say Doctoral Student. R9 PhD2025–26 does not preserve the actual2025 masters observation; no PhD2025 observation is proven here. This does not establish that a later-in2025 doctoral start was impossible. Preserve source-positive lab episodes and literal roles without conferral, programme transition or personal-adviser inference.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "Benedikt von Querfurth Master Student"
+          },
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "Master Student"
+          },
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "PhD and Master Students"
+          },
+          {
+            "url": "https://aimm.epfl.ch/group/",
+            "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+            "quote": "Benedikt von Querfurth Doctoral Student"
+          },
+          {
+            "url": "https://aimm.epfl.ch/group/",
+            "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+            "quote": "Doctoral Student"
+          },
+          {
+            "url": "https://aimm.epfl.ch/group/",
+            "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+            "quote": "Doctoral Students"
+          }
+        ],
+        "source_holds": [
+          {
+            "held_relation": {
+              "type": "researched_advising",
+              "years": [
+                2025,
+                2026
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://aimm.epfl.ch/group/",
+                  "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                  "quote": "Doctoral Students Johann Wenckstern Doctoral Student Home Linkedin Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Benedikt von Querfurth"
+                }
+              ]
+            },
+            "reason": "Superseded interpretation; frozen full original and independent source findings remain provenance."
+          }
+        ]
+      },
+      "R9_native_member": {
+        "person": "epfl_person_1c22ac1e9b2f030101c9",
+        "name": "Benedikt Von Querfurth",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Doctoral Students Johann Wenckstern Doctoral Student Home Linkedin Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Benedikt von Querfurth"
+              }
+            ]
+          }
+        ],
+        "corrections": [
+          {
+            "action": "replace_relations",
+            "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+            "evidence": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Doctoral Students Johann Wenckstern Doctoral Student Home Linkedin Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Benedikt von Querfurth"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "epfl_person_1c22ac1e9b2f030101c9",
+        "name": "Benedikt Von Querfurth",
+        "roles": [
+          "phd_student",
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "source_advising_context",
+            "years": [],
+            "role": null,
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:05:25.402651+00:00",
+                "sha256": "de88a3883608cf50f07ec99be4aa268530ae532529e35f64cc69a89973bc5962",
+                "quote": ""
+              },
+              {
+                "url": "https://people.epfl.ch/charlotte.bunne?lang=en",
+                "kind": "dept_sweep_ic",
+                "date": "2026-10-19T03:38:53.978540+00:00",
+                "sha256": "ec4c9181e38256c32d9931aed265c39242d88db42e2417af05abdca32029435c",
+                "quote": ""
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "academic_adviser",
+            "years": [
+              2026
+            ],
+            "role": null,
+            "sources": [
+              {
+                "kind": "faculty_profile",
+                "url": "https://people.epfl.ch/charlotte.bunne?lang=en",
+                "fetched_at": "2026-10-19T03:38:53.978540+00:00",
+                "sha256": "ec4c9181e38256c32d9931aed265c39242d88db42e2417af05abdca32029435c",
+                "capture": null
+              }
+            ],
+            "work": null
+          },
+          {
+            "type": "direct_lab_membership",
+            "years": [],
+            "role": "phd_student",
+            "sources": [
+              {
+                "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+                "kind": "Infoscience direct student-unit relationship",
+                "date": "2026-10-19T03:18:10.630089+00:00",
+                "sha256": "09e4c47b275cb7e168bc9da880cca7ee9d5ce180630435e8d393f3891737c038",
+                "captureStatus": "original_response_not_retained",
+                "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/ac2482295f2edefb07b54ebed6fa9bf4ef2fab78da2b9173940c71eda620d670.json",
+                "extractedSha256": "ac2482295f2edefb07b54ebed6fa9bf4ef2fab78da2b9173940c71eda620d670",
+                "extractedKind": "source-specific parsed observation"
+              }
+            ]
+          },
+          {
+            "type": "direct_lab_membership",
+            "years": [],
+            "role": "phd_student",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/benedikt.edlervonquerfurth?lang=en",
+                "kind": "person_profile",
+                "date": "2026-10-19T03:47:55.804920+00:00",
+                "sha256": "32cb68499d8209ee23ed254d69dfebae928a249b8137975fe831b605b0775d40",
+                "captureStatus": "original_response_rehashed",
+                "capture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/32cb68499d8209ee23ed254d69dfebae928a249b8137975fe831b605b0775d40.html",
+                "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/4a1c62a7ccfe43864f8c1a2889c2382dd7b3e08e2db7d5ed26db0ca93b9bffe6.json",
+                "extractedSha256": "4a1c62a7ccfe43864f8c1a2889c2382dd7b3e08e2db7d5ed26db0ca93b9bffe6",
+                "extractedKind": "source-specific parsed observation"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Doctoral Students Johann Wenckstern Doctoral Student Home Linkedin Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Benedikt von Querfurth"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "f8d1abce7993efb895b6fc2296cb2242fe41dd93b391f673e46a700558d5c4c0",
+      "supersedes_evidence_id": 2877,
+      "supersedes_existing_correction": {
+        "school": "epfl",
+        "pi": "Charlotte Bunne",
+        "student": "epfl_person_1c22ac1e9b2f030101c9",
+        "action": "replace_relations",
+        "expected_member_sha256": "f8d1abce7993efb895b6fc2296cb2242fe41dd93b391f673e46a700558d5c4c0",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2026
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Doctoral Students Johann Wenckstern Doctoral Student Home Linkedin Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Benedikt von Querfurth"
+              }
+            ]
+          }
+        ],
+        "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+        "evidence": [
+          {
+            "url": "https://aimm.epfl.ch/group/",
+            "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+            "quote": "Doctoral Students Johann Wenckstern Doctoral Student Home Linkedin Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Benedikt von Querfurth"
+          }
+        ],
+        "case_id": "Charlotte Bunne|epfl_person_1c22ac1e9b2f030101c9",
+        "proposal_sha256": "3f545d152bc0664f1f010d5741d9d250bc562a48ad59aa23da5254a1e9411a44",
+        "independent_review_sha256": "cd420544bd320e14cf69c983b47cf1e08d2ffc5c748ae0cba60426205116bd16",
+        "reviewed_by": "codex-epfl-exact-temporal-v3-review-20261220",
+        "reviewed_on": "2026-12-20"
+      },
+      "source_finding_ids": [
+        "R9-PLAIN-002"
+      ]
+    },
+    {
+      "case_id": "Charlotte Bunne|epfl_person_b61a45ad99142ce92755|R9-plain-role-date",
+      "name": "Siba Smarak Panigrahi",
+      "correction": {
+        "school": "epfl",
+        "pi": "Charlotte Bunne",
+        "student": "epfl_person_b61a45ad99142ce92755",
+        "action": "replace_relations",
+        "expected_member_sha256": "058efb60adc4245ab317c1d84682eb7d8d2c589a1e171dac921c51d64f55856d",
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "student",
+            "years": [
+              2024
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+                "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+                "quote": "Siba Smarak Panigrahi Rotation Student"
+              },
+              {
+                "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+                "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+                "quote": "Rotation Student"
+              },
+              {
+                "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+                "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+                "quote": "Graduate Students"
+              }
+            ],
+            "source_role_literal": "Rotation Student",
+            "source_time_literal": "Graduate Students",
+            "years_basis": "source_printed_person_local_episode_or_actual_current_original_point",
+            "programme_span_not_asserted": false,
+            "degree_conferral_not_asserted": true
+          }
+        ],
+        "roles": [
+          "student"
+        ],
+        "reason": "Nov7,2024 own card says Siba Smarak Panigrahi / Rotation Student under Graduate Students. R9 labels that source PhD2024. Rotation plus a broad graduate heading does not independently establish degree level; no contradictory universal degree claim is made. Preserve source-positive lab episodes and literal roles without conferral, programme transition or personal-adviser inference.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+            "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+            "quote": "Siba Smarak Panigrahi Rotation Student"
+          },
+          {
+            "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+            "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+            "quote": "Rotation Student"
+          },
+          {
+            "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+            "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+            "quote": "Graduate Students"
+          }
+        ],
+        "source_holds": [
+          {
+            "held_relation": {
+              "type": "researched_advising",
+              "years": [
+                2024,
+                2024
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+                  "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+                  "quote": "Graduate Students We are computer scientists, biologists, engineers, mathematicians, machine learners, and more with the common goal of developing machine learning tools for molecular medicine. Johann Wenckstern Doctoral Student Twitter Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Siba Smarak Panigrahi"
+                }
+              ]
+            },
+            "reason": "Superseded interpretation; frozen full original and independent source findings remain provenance."
+          }
+        ]
+      },
+      "R9_native_member": {
+        "person": "epfl_person_b61a45ad99142ce92755",
+        "name": "Siba Smarak Panigrahi",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+                "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+                "quote": "Graduate Students We are computer scientists, biologists, engineers, mathematicians, machine learners, and more with the common goal of developing machine learning tools for molecular medicine. Johann Wenckstern Doctoral Student Twitter Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Siba Smarak Panigrahi"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "epfl_person_b61a45ad99142ce92755",
+        "name": "Siba Smarak Panigrahi",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20241107221323id_/https://aimm.epfl.ch/group/",
+                "sha256": "63406f5288cd0cb3d01b102977de3288887cb60cd7941b35467817b55cb618a4",
+                "quote": "Graduate Students We are computer scientists, biologists, engineers, mathematicians, machine learners, and more with the common goal of developing machine learning tools for molecular medicine. Johann Wenckstern Doctoral Student Twitter Envelope Eeshaan Jain Doctoral Student Home Linkedin Envelope Siba Smarak Panigrahi"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "058efb60adc4245ab317c1d84682eb7d8d2c589a1e171dac921c51d64f55856d",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "source_finding_ids": [
+        "R9-PLAIN-003"
+      ]
+    },
+    {
+      "case_id": "Charlotte Bunne|ext:epfl:kiril-vasilev|R9-plain-role-date",
+      "name": "Kiril Vasilev",
+      "correction": {
+        "school": "epfl",
+        "pi": "Charlotte Bunne",
+        "student": "ext:epfl:kiril-vasilev",
+        "action": "replace_relations",
+        "expected_member_sha256": "caab730af49cc21edccd5ea28f274eee394e9cf803af5662a06a67ee3817cfab",
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "masters",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "Kiril Vasilev Master Student"
+              },
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "Master Student"
+              },
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "PhD and Master Students"
+              }
+            ],
+            "source_role_literal": "Master Student",
+            "source_time_literal": "PhD and Master Students",
+            "years_basis": "source_printed_person_local_episode_or_actual_current_original_point",
+            "programme_span_not_asserted": false,
+            "degree_conferral_not_asserted": true
+          }
+        ],
+        "roles": [
+          "masters"
+        ],
+        "reason": "The2026 primary cites undated alumni and cannot itself date2025. Independent Jan21,2025 original has an explicit current Master Student card. Preserve that positive EPFL lab-host point even though an undated alumni label names a foreign home institution; rebind the actual dated proof rather than delete membership. Preserve source-positive lab episodes and literal roles without conferral, programme transition or personal-adviser inference.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "Kiril Vasilev Master Student"
+          },
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "Master Student"
+          },
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "PhD and Master Students"
+          }
+        ],
+        "source_holds": [
+          {
+            "held_relation": {
+              "type": "researched_advising",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "masters",
+              "sources": [
+                {
+                  "url": "https://aimm.epfl.ch/group/",
+                  "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                  "quote": "Alumni Syrine Noamen , Master student, EPFL Yexiang Cheng , Research scholar, EPFL Maddalena Detti , Master student, EPFL Shlesh Gholap , Summer@EPFL student, IIT Bombay Kiril Vasilev"
+                }
+              ]
+            },
+            "reason": "Superseded interpretation; frozen full original and independent source findings remain provenance."
+          }
+        ]
+      },
+      "R9_native_member": {
+        "person": "ext:epfl:kiril-vasilev",
+        "name": "Kiril Vasilev",
+        "roles": [
+          "masters"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "masters",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Alumni Syrine Noamen , Master student, EPFL Yexiang Cheng , Research scholar, EPFL Maddalena Detti , Master student, EPFL Shlesh Gholap , Summer@EPFL student, IIT Bombay Kiril Vasilev"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:kiril-vasilev",
+        "name": "Kiril Vasilev",
+        "roles": [
+          "masters"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "masters",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Alumni Syrine Noamen , Master student, EPFL Yexiang Cheng , Research scholar, EPFL Maddalena Detti , Master student, EPFL Shlesh Gholap , Summer@EPFL student, IIT Bombay Kiril Vasilev"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "caab730af49cc21edccd5ea28f274eee394e9cf803af5662a06a67ee3817cfab",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "source_finding_ids": [
+        "R9-PLAIN-005"
+      ]
+    },
+    {
+      "case_id": "Charlotte Bunne|ext:epfl:maria-vittoria-impagliazzo|R9-plain-role-date",
+      "name": "Maria Vittoria Impagliazzo",
+      "correction": {
+        "school": "epfl",
+        "pi": "Charlotte Bunne",
+        "student": "ext:epfl:maria-vittoria-impagliazzo",
+        "action": "replace_relations",
+        "expected_member_sha256": "dc87717b2339b5302eb385a9bfaa58b0751d7e3ae88ea7eab0a2fcae4e2110e7",
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "masters",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "Maria Vittoria Impagliazzo Master Student"
+              },
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "Master Student"
+              },
+              {
+                "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+                "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+                "quote": "PhD and Master Students"
+              }
+            ],
+            "source_role_literal": "Master Student",
+            "source_time_literal": "PhD and Master Students",
+            "years_basis": "source_printed_person_local_episode_or_actual_current_original_point",
+            "programme_span_not_asserted": false,
+            "degree_conferral_not_asserted": true
+          }
+        ],
+        "roles": [
+          "masters"
+        ],
+        "reason": "The2026 primary cites undated alumni and cannot itself date2025. Independent Jan21,2025 original has an explicit current Master Student card. Preserve that positive EPFL lab-host point even though an undated alumni label names a foreign home institution; rebind the actual dated proof rather than delete membership. Preserve source-positive lab episodes and literal roles without conferral, programme transition or personal-adviser inference.",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "Maria Vittoria Impagliazzo Master Student"
+          },
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "Master Student"
+          },
+          {
+            "url": "https://web.archive.org/web/20250121143909id_/https://aimm.epfl.ch/group/",
+            "sha256": "57af0cd533555be219abee5f8e3c011261e594cbebdf7f13b2db8165ad11479a",
+            "quote": "PhD and Master Students"
+          }
+        ],
+        "source_holds": [
+          {
+            "held_relation": {
+              "type": "researched_advising",
+              "years": [
+                2025,
+                2025
+              ],
+              "role": "masters",
+              "sources": [
+                {
+                  "url": "https://aimm.epfl.ch/group/",
+                  "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                  "quote": "Alumni Syrine Noamen , Master student, EPFL Yexiang Cheng , Research scholar, EPFL Maddalena Detti , Master student, EPFL Shlesh Gholap , Summer@EPFL student, IIT Bombay Kiril Vasilev , Master student, ETH Zurich Maria Vittoria Impagliazzo"
+                }
+              ]
+            },
+            "reason": "Superseded interpretation; frozen full original and independent source findings remain provenance."
+          }
+        ]
+      },
+      "R9_native_member": {
+        "person": "ext:epfl:maria-vittoria-impagliazzo",
+        "name": "Maria Vittoria Impagliazzo",
+        "roles": [
+          "masters"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "masters",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Alumni Syrine Noamen , Master student, EPFL Yexiang Cheng , Research scholar, EPFL Maddalena Detti , Master student, EPFL Shlesh Gholap , Summer@EPFL student, IIT Bombay Kiril Vasilev , Master student, ETH Zurich Maria Vittoria Impagliazzo"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:maria-vittoria-impagliazzo",
+        "name": "Maria Vittoria Impagliazzo",
+        "roles": [
+          "masters"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2025,
+              2025
+            ],
+            "role": "masters",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "Alumni Syrine Noamen , Master student, EPFL Yexiang Cheng , Research scholar, EPFL Maddalena Detti , Master student, EPFL Shlesh Gholap , Summer@EPFL student, IIT Bombay Kiril Vasilev , Master student, ETH Zurich Maria Vittoria Impagliazzo"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "dc87717b2339b5302eb385a9bfaa58b0751d7e3ae88ea7eab0a2fcae4e2110e7",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "source_finding_ids": [
+        "R9-PLAIN-006"
+      ]
+    },
+    {
+      "case_id": "Clément Hongler|ext:epfl:arthur-ulysse-jacot-guillarmod|R9-plain-role-date",
+      "name": "Arthur Ulysse Jacot-Guillarmod",
+      "correction": {
+        "school": "epfl",
+        "pi": "Clément Hongler",
+        "student": "ext:epfl:arthur-ulysse-jacot-guillarmod",
+        "action": "replace_relations",
+        "expected_member_sha256": "8ccafadc091aa807103309f6395af7cb61cc668cd3cd8a534357368374cd9a50",
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2018,
+              2022
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/clement.hongler",
+                "sha256": "4264ac6906212b8b9210b0ea592c5af83853001d64d3b48d1070640bc65bfbd4",
+                "quote": "Past EPFL PhD Students Amire Bendjeddou (2025) , Evgenii Golikov (2025) , Arthur Ulysse Jacot-Guillarmod (2022)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "role": "masters",
+            "years": [
+              2017
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+                "quote": "Arthur Jacot (2017)"
+              },
+              {
+                "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+                "quote": "Master Alumni"
+              },
+              {
+                "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+                "quote": "At CSFT"
+              }
+            ],
+            "source_role_literal": "Master Alumni",
+            "source_time_literal": "At CSFT",
+            "years_basis": "source_printed_person_local_episode_or_actual_current_original_point",
+            "programme_span_not_asserted": false,
+            "degree_conferral_not_asserted": true
+          }
+        ],
+        "roles": [
+          "phd",
+          "masters"
+        ],
+        "reason": "R9 retains a legitimate PhD2018–22 relation and also an unsupported PhD2017–22 relation. Complete owned rosters explicitly put Arthur Jacot under AtCSFT Master Alumni2017 and PhD Alumni2018–22; homepage news explicitly says Arthur Jacot-Guillarmod joined as PhD student September2018. Existing approved aliases protect the identity. Preserve source-positive lab episodes and literal roles without conferral, programme transition or personal-adviser inference.",
+        "evidence": [
+          {
+            "url": "https://people.epfl.ch/clement.hongler",
+            "sha256": "4264ac6906212b8b9210b0ea592c5af83853001d64d3b48d1070640bc65bfbd4",
+            "quote": "Past EPFL PhD Students Amire Bendjeddou (2025) , Evgenii Golikov (2025) , Arthur Ulysse Jacot-Guillarmod (2022)"
+          },
+          {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Arthur Jacot (2017)"
+          },
+          {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Master Alumni"
+          },
+          {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "At CSFT"
+          }
+        ],
+        "source_holds": [
+          {
+            "held_relation": {
+              "type": "researched_advising",
+              "years": [
+                2017,
+                2022
+              ],
+              "role": "phd",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/csft/members/",
+                  "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                  "quote": "PhD Alumni Amire Bendjeddou (2023-2025) Evgenii Golikov (2021-2025) Berfin Simsek (2019-2023) Arthur Jacot"
+                }
+              ]
+            },
+            "reason": "Superseded interpretation; frozen full original and independent source findings remain provenance."
+          }
+        ]
+      },
+      "R9_native_member": {
+        "person": "ext:epfl:arthur-ulysse-jacot-guillarmod",
+        "name": "Arthur Ulysse Jacot-Guillarmod",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2018,
+              2022
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/clement.hongler",
+                "sha256": "4264ac6906212b8b9210b0ea592c5af83853001d64d3b48d1070640bc65bfbd4",
+                "quote": "Past EPFL PhD Students Amire Bendjeddou (2025) , Evgenii Golikov (2025) , Arthur Ulysse Jacot-Guillarmod (2022)"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2017,
+              2022
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "PhD Alumni Amire Bendjeddou (2023-2025) Evgenii Golikov (2021-2025) Berfin Simsek (2019-2023) Arthur Jacot"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "Arthur Jacot"
+        ],
+        "merged": [
+          "ext:epfl:arthur-jacot"
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:arthur-ulysse-jacot-guillarmod",
+        "name": "Arthur Ulysse Jacot-Guillarmod",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2018,
+              2022
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/clement.hongler",
+                "sha256": "4264ac6906212b8b9210b0ea592c5af83853001d64d3b48d1070640bc65bfbd4",
+                "quote": "Past EPFL PhD Students Amire Bendjeddou (2025) , Evgenii Golikov (2025) , Arthur Ulysse Jacot-Guillarmod (2022)"
+              }
+            ]
+          },
+          {
+            "type": "researched_advising",
+            "years": [
+              2017,
+              2022
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "PhD Alumni Amire Bendjeddou (2023-2025) Evgenii Golikov (2021-2025) Berfin Simsek (2019-2023) Arthur Jacot"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "Arthur Jacot"
+        ],
+        "merged": [
+          "ext:epfl:arthur-jacot"
+        ]
+      },
+      "expected_member_sha256": "8ccafadc091aa807103309f6395af7cb61cc668cd3cd8a534357368374cd9a50",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "source_finding_ids": [
+        "R9-PLAIN-007"
+      ]
+    },
+    {
+      "case_id": "Clément Hongler|ext:epfl:maxime-savoy|R9-plain-role-date",
+      "name": "Maxime Savoy",
+      "correction": {
+        "school": "epfl",
+        "pi": "Clément Hongler",
+        "student": "ext:epfl:maxime-savoy",
+        "action": "replace_relations",
+        "expected_member_sha256": "a4403bf74d1d106cebea53dbf7b82d2da110d9df374d7c46f90d50b988cb0d63",
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2022
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Post-Doc Alumni François Ged (2020-2024) Maxime Savoy (2021-2022)"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "postdoc"
+        ],
+        "reason": "R9 has valid postdoc2021–22 and a second postdoc2016–22. Complete owned rosters print postdoc2021–22, homepage news joins Chair May2021;2016 is separately an exchange with S.Benoist at MIT. Do not convert that foreign exchange date into local postdoc timing. Preserve source-positive lab episodes and literal roles without conferral, programme transition or personal-adviser inference.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Post-Doc Alumni François Ged (2020-2024) Maxime Savoy (2021-2022)"
+          }
+        ],
+        "source_holds": [
+          {
+            "held_relation": {
+              "type": "researched_membership",
+              "years": [
+                2016,
+                2022
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://www.epfl.ch/labs/csft/members/",
+                  "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                  "quote": "Post-Doc Alumni François Ged (2020-2024) Maxime Savoy"
+                }
+              ]
+            },
+            "reason": "Superseded interpretation; frozen full original and independent source findings remain provenance."
+          },
+          {
+            "source_observation": {
+              "observation_id": "Clément Hongler:03ea60d333ec:43",
+              "pi": "Clément Hongler",
+              "name": "Maxime Savoy",
+              "literal_person_quote": "Maxime Savoy (with S. Benoist at MIT, 2016)",
+              "literal_role_or_heading": "Exchanges",
+              "section": "Exchanges",
+              "current_or_former": "former",
+              "source_observation_years": [
+                2016
+              ],
+              "source": {
+                "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+                "quote": "Maxime Savoy (with S. Benoist at MIT, 2016)"
+              },
+              "role_heading_source": {
+                "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+                "quote": "Exchanges"
+              },
+              "time_or_section_source": {
+                "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+                "quote": "Exchanges"
+              },
+              "source_links": [],
+              "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+              "same_PI_R9_candidates": [
+                {
+                  "person": "ext:epfl:maxime-savoy",
+                  "name": "Maxime Savoy"
+                }
+              ],
+              "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+              "original_role_time_and_person_quotes_verified": true,
+              "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+              "source_safe_membership_years_or_printed_interval": [],
+              "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+              "conferral_not_inferred": true,
+              "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+            },
+            "reason": "Separate external exchange context does not date local postdoc."
+          },
+          {
+            "source_observation": {
+              "observation_id": "Clément Hongler:62f27ce0e1f6:45",
+              "pi": "Clément Hongler",
+              "name": "Maxime Savoy",
+              "literal_person_quote": "Maxime Savoy (with S. Benoist at MIT, 2016)",
+              "literal_role_or_heading": "Exchanges",
+              "section": "Exchanges",
+              "current_or_former": "former",
+              "source_observation_years": [
+                2016
+              ],
+              "source": {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Maxime Savoy (with S. Benoist at MIT, 2016)"
+              },
+              "role_heading_source": {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges"
+              },
+              "time_or_section_source": {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges"
+              },
+              "source_links": [],
+              "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+              "same_PI_R9_candidates": [
+                {
+                  "person": "ext:epfl:maxime-savoy",
+                  "name": "Maxime Savoy"
+                }
+              ],
+              "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+              "original_role_time_and_person_quotes_verified": true,
+              "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+              "source_safe_membership_years_or_printed_interval": [],
+              "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+              "conferral_not_inferred": true,
+              "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+            },
+            "reason": "Separate external exchange context does not date local postdoc."
+          },
+          {
+            "source_observation": {
+              "observation_id": "Clément Hongler:2a2d887fbd86:45",
+              "pi": "Clément Hongler",
+              "name": "Maxime Savoy",
+              "literal_person_quote": "Maxime Savoy (with S. Benoist at MIT, 2016)",
+              "literal_role_or_heading": "Exchanges",
+              "section": "Exchanges",
+              "current_or_former": "former",
+              "source_observation_years": [
+                2016
+              ],
+              "source": {
+                "url": "https://www.epfl.ch/labs/csft/members/#content",
+                "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+                "quote": "Maxime Savoy (with S. Benoist at MIT, 2016)"
+              },
+              "role_heading_source": {
+                "url": "https://www.epfl.ch/labs/csft/members/#content",
+                "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+                "quote": "Exchanges"
+              },
+              "time_or_section_source": {
+                "url": "https://www.epfl.ch/labs/csft/members/#content",
+                "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+                "quote": "Exchanges"
+              },
+              "source_links": [],
+              "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+              "same_PI_R9_candidates": [
+                {
+                  "person": "ext:epfl:maxime-savoy",
+                  "name": "Maxime Savoy"
+                }
+              ],
+              "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+              "original_role_time_and_person_quotes_verified": true,
+              "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+              "source_safe_membership_years_or_printed_interval": [],
+              "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+              "conferral_not_inferred": true,
+              "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+            },
+            "reason": "Separate external exchange context does not date local postdoc."
+          },
+          {
+            "source_observation": {
+              "observation_id": "Clément Hongler:bdb752cebfe9:30",
+              "pi": "Clément Hongler",
+              "name": "Maxime Savoy",
+              "literal_person_quote": "Maxime Savoy (with S. Benoist at MIT, 2016)",
+              "literal_role_or_heading": "Exchanges",
+              "section": "Exchanges",
+              "current_or_former": "former",
+              "source_observation_years": [
+                2016
+              ],
+              "source": {
+                "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+                "quote": "Maxime Savoy (with S. Benoist at MIT, 2016)"
+              },
+              "role_heading_source": {
+                "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+                "quote": "Exchanges"
+              },
+              "time_or_section_source": {
+                "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+                "quote": "Exchanges"
+              },
+              "source_links": [],
+              "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+              "same_PI_R9_candidates": [
+                {
+                  "person": "ext:epfl:maxime-savoy",
+                  "name": "Maxime Savoy"
+                }
+              ],
+              "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+              "original_role_time_and_person_quotes_verified": true,
+              "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+              "source_safe_membership_years_or_printed_interval": [],
+              "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+              "conferral_not_inferred": true,
+              "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+            },
+            "reason": "Separate external exchange context does not date local postdoc."
+          },
+          {
+            "source_observation": {
+              "observation_id": "Clément Hongler:93a1631da6ac:37",
+              "pi": "Clément Hongler",
+              "name": "Maxime Savoy",
+              "literal_person_quote": "Maxime Savoy (with S. Benoist at MIT, 2016)",
+              "literal_role_or_heading": "Exchanges",
+              "section": "Exchanges",
+              "current_or_former": "former",
+              "source_observation_years": [
+                2016
+              ],
+              "source": {
+                "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+                "quote": "Maxime Savoy (with S. Benoist at MIT, 2016)"
+              },
+              "role_heading_source": {
+                "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+                "quote": "Exchanges"
+              },
+              "time_or_section_source": {
+                "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+                "quote": "Exchanges"
+              },
+              "source_links": [],
+              "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+              "same_PI_R9_candidates": [
+                {
+                  "person": "ext:epfl:maxime-savoy",
+                  "name": "Maxime Savoy"
+                }
+              ],
+              "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+              "original_role_time_and_person_quotes_verified": true,
+              "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+              "source_safe_membership_years_or_printed_interval": [],
+              "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+              "conferral_not_inferred": true,
+              "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+            },
+            "reason": "Separate external exchange context does not date local postdoc."
+          }
+        ]
+      },
+      "R9_native_member": {
+        "person": "ext:epfl:maxime-savoy",
+        "name": "Maxime Savoy",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2022
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Post-Doc Alumni François Ged (2020-2024) Maxime Savoy (2021-2022)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2016,
+              2022
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Post-Doc Alumni François Ged (2020-2024) Maxime Savoy"
+              }
+            ]
+          }
+        ]
+      },
+      "pre_correction_member": {
+        "person": "ext:epfl:maxime-savoy",
+        "name": "Maxime Savoy",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2022
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Post-Doc Alumni François Ged (2020-2024) Maxime Savoy (2021-2022)"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2016,
+              2022
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Post-Doc Alumni François Ged (2020-2024) Maxime Savoy"
+              }
+            ]
+          }
+        ]
+      },
+      "expected_member_sha256": "a4403bf74d1d106cebea53dbf7b82d2da110d9df374d7c46f90d50b988cb0d63",
+      "supersedes_evidence_id": null,
+      "supersedes_existing_correction": null,
+      "source_finding_ids": [
+        "R9-PLAIN-008"
+      ]
+    }
+  ],
+  "qualified_uncompiled_findings": [
+    {
+      "finding_id": "R9-PLAIN-004",
+      "pi": "Charlotte Bunne",
+      "person": "epfl_person_c8c67ae5471fa070d14b",
+      "kind": "source_proven_institutional_unit_role_misclassification",
+      "facts": "R9 has an undated direct_lab_membership rolephd_student plus explicit2026 postdoc. Exact recoveredb246 institutional response names Klein,Lukas Alexander as AIMM Postdoctoral Researcher, startDate2026-02-12, EPFL email. c177/4b6 explicitly show Lukas Klein PostDoc with Andreas Wicki, University Hospital Zurich. Exact EPFL email matches card contact, positively binding short/full names. Preserve positive EPFL AIMM postdoc hosting and the cohost; no doctoral period follows from this unit relation.",
+      "recommendation": "Qualify/correct the unsupported undated PhD role on its own exact record; preserve2026 Postdoc and metadata start separately. Do not drop as foreign-only.",
+      "source_observations": [
+        {
+          "observation_id": "Charlotte Bunne:c1773a66d69f:2",
+          "pi": "Charlotte Bunne",
+          "name": "Lukas Klein",
+          "literal_person_quote": "Lukas Klein PostDoc with Andreas Wicki University Hospital Zurich",
+          "literal_role_or_heading": "PostDoc with Andreas Wicki University Hospital Zurich",
+          "section": "PostDocs",
+          "current_or_former": "current",
+          "source_observation_years": [
+            2026
+          ],
+          "source": {
+            "url": "https://aimm.epfl.ch/group/",
+            "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+            "quote": "Lukas Klein PostDoc with Andreas Wicki University Hospital Zurich"
+          },
+          "role_heading_source": {
+            "url": "https://aimm.epfl.ch/group/",
+            "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+            "quote": "PostDoc with Andreas Wicki University Hospital Zurich"
+          },
+          "time_or_section_source": {
+            "url": "https://aimm.epfl.ch/group/",
+            "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+            "quote": "PostDocs"
+          },
+          "source_links": [
+            {
+              "name": "Home",
+              "href": "https://lukaskln.github.io"
+            },
+            {
+              "name": "Linkedin",
+              "href": "https://www.linkedin.com/in/lukasklein1/"
+            },
+            {
+              "name": "Envelope",
+              "href": "mailto:lukas.klein@epfl.ch"
+            }
+          ],
+          "same_PI_R9_identity_disposition": "protect_compatible_existing_identity_requires_positive_source_binding",
+          "same_PI_R9_candidates": [
+            {
+              "person": "epfl_person_c8c67ae5471fa070d14b",
+              "name": "Lukas Alexander Klein"
+            }
+          ],
+          "qualification": "Literal scoped role/date source observation only; no programme start/conferral or personal adviser inferred.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "postdoc",
+          "school_and_lab_scope": "owned_current_EPFL_AIMM_host_observation_cohost_and_degree_home_distinct",
+          "source_safe_membership_point_years": [
+            2026
+          ],
+          "degree_institution_not_inferred_from_lab_membership": true
+        },
+        {
+          "observation_id": "Charlotte Bunne:4b6a292e7568:1",
+          "pi": "Charlotte Bunne",
+          "name": "Lukas Klein",
+          "literal_person_quote": "Lukas Klein PostDoc with Andreas Wicki University Hospital Zurich",
+          "literal_role_or_heading": "PostDoc with Andreas Wicki University Hospital Zurich",
+          "section": "PostDocs",
+          "current_or_former": "current",
+          "source_observation_years": [
+            2026
+          ],
+          "source": {
+            "url": "https://aimm.epfl.ch/group/#content",
+            "sha256": "4b6a292e75685ecbb70423002e935f2ea61803afcdf380810697630cf91593da",
+            "quote": "Lukas Klein PostDoc with Andreas Wicki University Hospital Zurich"
+          },
+          "role_heading_source": {
+            "url": "https://aimm.epfl.ch/group/#content",
+            "sha256": "4b6a292e75685ecbb70423002e935f2ea61803afcdf380810697630cf91593da",
+            "quote": "PostDoc with Andreas Wicki University Hospital Zurich"
+          },
+          "time_or_section_source": {
+            "url": "https://aimm.epfl.ch/group/#content",
+            "sha256": "4b6a292e75685ecbb70423002e935f2ea61803afcdf380810697630cf91593da",
+            "quote": "PostDocs"
+          },
+          "source_links": [
+            {
+              "name": "Home",
+              "href": "https://lukaskln.github.io"
+            },
+            {
+              "name": "Linkedin",
+              "href": "https://www.linkedin.com/in/lukasklein1/"
+            },
+            {
+              "name": "Envelope",
+              "href": "mailto:lukas.klein@epfl.ch"
+            }
+          ],
+          "same_PI_R9_identity_disposition": "protect_compatible_existing_identity_requires_positive_source_binding",
+          "same_PI_R9_candidates": [
+            {
+              "person": "epfl_person_c8c67ae5471fa070d14b",
+              "name": "Lukas Alexander Klein"
+            }
+          ],
+          "qualification": "Literal scoped role/date source observation only; no programme start/conferral or personal adviser inferred.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "postdoc",
+          "school_and_lab_scope": "owned_current_EPFL_AIMM_host_observation_cohost_and_degree_home_distinct",
+          "source_safe_membership_point_years": [
+            2026
+          ],
+          "degree_institution_not_inferred_from_lab_membership": true
+        }
+      ],
+      "native_full_row": {
+        "person": "epfl_person_c8c67ae5471fa070d14b",
+        "name": "Lukas Alexander Klein",
+        "roles": [
+          "phd_student",
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "direct_lab_membership",
+            "years": [],
+            "role": "phd_student",
+            "sources": [
+              {
+                "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+                "kind": "Infoscience direct student-unit relationship",
+                "date": "2026-10-19T03:18:10.630089+00:00",
+                "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+                "captureStatus": "original_response_not_retained",
+                "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/5689fe0fd3b91b2e44880f930752089496c5e24b62a58c07935748c0127161ae.json",
+                "extractedSha256": "5689fe0fd3b91b2e44880f930752089496c5e24b62a58c07935748c0127161ae",
+                "extractedKind": "source-specific parsed observation",
+                "original_sha256": "09e4c47b275cb7e168bc9da880cca7ee9d5ce180630435e8d393f3891737c038",
+                "quote": "\"https://people.epfl.ch/lukas.klein\", \"language\" : null, \"authority\" : null, \"confidence\" : -1, \"place\" : 0 } ], \"oairecerif.person.affiliation\" : [ { \"value\" : \"AIMM\",",
+                "capture_url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+                "names_pi": true,
+                "recaptured": {
+                  "observed": "2026-10-29",
+                  "method": "api",
+                  "matches_original": false
+                }
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "PostDocs Linus Bleistein EPFL AI Center PostDoctoral Fellow with Bart Deplancke Home Linkedin Envelope Lukas Klein"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "3accfc06400a521cf845fa9d2b742890ac07b00ff08e61cd9899cae2305d9c9a",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "2b3a51b9a306373331dd15244c333e7bc31ae37b382fb84cdaf861b978799ca7",
+          "relation": {
+            "type": "direct_lab_membership",
+            "years": [],
+            "role": "phd_student",
+            "sources": [
+              {
+                "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+                "kind": "Infoscience direct student-unit relationship",
+                "date": "2026-10-19T03:18:10.630089+00:00",
+                "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+                "captureStatus": "original_response_not_retained",
+                "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/5689fe0fd3b91b2e44880f930752089496c5e24b62a58c07935748c0127161ae.json",
+                "extractedSha256": "5689fe0fd3b91b2e44880f930752089496c5e24b62a58c07935748c0127161ae",
+                "extractedKind": "source-specific parsed observation",
+                "original_sha256": "09e4c47b275cb7e168bc9da880cca7ee9d5ce180630435e8d393f3891737c038",
+                "quote": "\"https://people.epfl.ch/lukas.klein\", \"language\" : null, \"authority\" : null, \"confidence\" : -1, \"place\" : 0 } ], \"oairecerif.person.affiliation\" : [ { \"value\" : \"AIMM\",",
+                "capture_url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+                "names_pi": true,
+                "recaptured": {
+                  "observed": "2026-10-29",
+                  "method": "api",
+                  "matches_original": false
+                }
+              }
+            ]
+          }
+        },
+        {
+          "relation_index": 1,
+          "relation_sha256": "ec001cc7a5e400e265687644337952c0b3cab14e313adce708c7623150c364d2",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2026,
+              2026
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://aimm.epfl.ch/group/",
+                "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                "quote": "PostDocs Linus Bleistein EPFL AI Center PostDoctoral Fellow with Bart Deplancke Home Linkedin Envelope Lukas Klein"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false,
+      "institutional_metadata_receipt": {
+        "pi": "Charlotte Bunne",
+        "person": "epfl_person_c8c67ae5471fa070d14b",
+        "name": "Lukas Alexander Klein",
+        "R9_full_native_row": {
+          "person": "epfl_person_c8c67ae5471fa070d14b",
+          "name": "Lukas Alexander Klein",
+          "roles": [
+            "phd_student",
+            "postdoc"
+          ],
+          "relations": [
+            {
+              "type": "direct_lab_membership",
+              "years": [],
+              "role": "phd_student",
+              "sources": [
+                {
+                  "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+                  "kind": "Infoscience direct student-unit relationship",
+                  "date": "2026-10-19T03:18:10.630089+00:00",
+                  "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+                  "captureStatus": "original_response_not_retained",
+                  "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/5689fe0fd3b91b2e44880f930752089496c5e24b62a58c07935748c0127161ae.json",
+                  "extractedSha256": "5689fe0fd3b91b2e44880f930752089496c5e24b62a58c07935748c0127161ae",
+                  "extractedKind": "source-specific parsed observation",
+                  "original_sha256": "09e4c47b275cb7e168bc9da880cca7ee9d5ce180630435e8d393f3891737c038",
+                  "quote": "\"https://people.epfl.ch/lukas.klein\", \"language\" : null, \"authority\" : null, \"confidence\" : -1, \"place\" : 0 } ], \"oairecerif.person.affiliation\" : [ { \"value\" : \"AIMM\",",
+                  "capture_url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+                  "names_pi": true,
+                  "recaptured": {
+                    "observed": "2026-10-29",
+                    "method": "api",
+                    "matches_original": false
+                  }
+                }
+              ]
+            },
+            {
+              "type": "researched_membership",
+              "years": [
+                2026,
+                2026
+              ],
+              "role": "postdoc",
+              "sources": [
+                {
+                  "url": "https://aimm.epfl.ch/group/",
+                  "sha256": "c1773a66d69fc786b7c096311ca75050d348acfb1665f2555c671d9ed9597281",
+                  "quote": "PostDocs Linus Bleistein EPFL AI Center PostDoctoral Fellow with Bart Deplancke Home Linkedin Envelope Lukas Klein"
+                }
+              ]
+            }
+          ]
+        },
+        "source_original_receipt": {
+          "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+          "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+          "raw_path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/legacy-source-bytes/b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+          "previously_recovered_original_bytes": true
+        },
+        "verified_response_sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+        "response_person_record_json_path": "$._embedded.searchResult._embedded.objects[3]._embedded.indexableObject",
+        "response_person_record_id": "24a3b4db-81ab-4d5a-8ca3-3777d7f7c9e7",
+        "selected_institutional_role_unit_date_metadata": {
+          "dc.title": [
+            {
+              "value": "Klein, Lukas Alexander",
+              "language": null,
+              "authority": null,
+              "confidence": -1,
+              "place": 0
+            }
+          ],
+          "oairecerif.affiliation.endDate": [
+            {
+              "value": "#PLACEHOLDER_PARENT_METADATA_VALUE#",
+              "language": null,
+              "authority": null,
+              "confidence": -1,
+              "place": 0
+            }
+          ],
+          "oairecerif.affiliation.role": [
+            {
+              "value": "Postdoctoral Researcher",
+              "language": null,
+              "authority": null,
+              "confidence": -1,
+              "place": 0
+            }
+          ],
+          "oairecerif.affiliation.startDate": [
+            {
+              "value": "2026-02-12",
+              "language": null,
+              "authority": null,
+              "confidence": -1,
+              "place": 0
+            }
+          ],
+          "oairecerif.person.affiliation": [
+            {
+              "value": "AIMM",
+              "language": null,
+              "authority": "34b5062b-8107-4992-ad6d-ba44c4170dc9",
+              "confidence": 600,
+              "place": 0
+            }
+          ],
+          "person.affiliation.name": [
+            {
+              "value": "AIMM",
+              "language": null,
+              "authority": "34b5062b-8107-4992-ad6d-ba44c4170dc9",
+              "confidence": 600,
+              "place": 0
+            }
+          ],
+          "person.email": [
+            {
+              "value": "lukas.klein@epfl.ch",
+              "language": null,
+              "authority": null,
+              "confidence": -1,
+              "place": 0
+            }
+          ],
+          "person.familyName": [
+            {
+              "value": "Klein",
+              "language": null,
+              "authority": null,
+              "confidence": -1,
+              "place": 0
+            }
+          ],
+          "person.givenName": [
+            {
+              "value": "Lukas Alexander",
+              "language": null,
+              "authority": null,
+              "confidence": -1,
+              "place": 0
+            }
+          ]
+        },
+        "literal_source_proofs": [
+          {
+            "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+            "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+            "quote": "\"dc.title\" : [ {\n                  \"value\" : \"Klein, Lukas Alexander\""
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+            "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+            "quote": "\"oairecerif.affiliation.role\" : [ {\n                  \"value\" : \"Postdoctoral Researcher\""
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+            "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+            "quote": "\"oairecerif.affiliation.startDate\" : [ {\n                  \"value\" : \"2026-02-12\""
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+            "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+            "quote": "\"oairecerif.person.affiliation\" : [ {\n                  \"value\" : \"AIMM\""
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/api/discover/search/objects?configuration=RELATION.OrgUnit.people&scope=34b5062b-8107-4992-ad6d-ba44c4170dc9&size=100&page=0&sort=dc.title%2CASC",
+            "sha256": "b246016550d552aa9bf074ca8b0b75b241b36074a5df0b479c406725db99d732",
+            "quote": "\"person.email\" : [ {\n                  \"value\" : \"lukas.klein@epfl.ch\""
+          }
+        ],
+        "old_native_original_sha256_not_claimed_recovered": "09e4c47b275cb7e168bc9da880cca7ee9d5ce180630435e8d393f3891737c038",
+        "recapture_provenance": {
+          "observed": "2026-10-29",
+          "method": "api",
+          "matches_original": false
+        },
+        "source_safe_facts": "Exact recovered institutional response names this person AIMM Postdoctoral Researcher with startDate2026-02-12 and EPFL email. No doctoral status follows from the unit association; explicit current AIMM roster PostDoc with University Hospital Zurich cohost is positive EPFL hosting, not erased by the cohost. Do not invent a prior PhD episode from parsed direct-unit role.",
+        "scientific_mutations": 0
+      },
+      "short_full_identity_binding": {
+        "institutional_full_name": "Klein, Lukas Alexander",
+        "institutional_email": "lukas.klein@epfl.ch",
+        "own_AIMM_short_name": "Lukas Klein",
+        "own_AIMM_card_contact": "mailto:lukas.klein@epfl.ch",
+        "binding_kind": "same_exact_EPFL_person_email_in_original_sources_not_name_similarity"
+      }
+    },
+    {
+      "finding_id": "R9-PLAIN-009",
+      "pi": "Clément Hongler",
+      "person": "ext:epfl:camille-montalcini",
+      "kind": "exchange_destination_does_not_establish_inbound_PI_hosting",
+      "facts": "This existing visitor record is sourced to the Exchanges block. Its own printed destination is another named PI/lab or foreign university. Earlier versions nest Exchanges within Master Alumni, whereas2026 uses a separate h3. That preserves an exchange/programme association; it does not establish that Hongler hosted an inbound EPFL visit or a campus membership period at that date. No absence/nonmembership assertion is made.",
+      "recommendation": "Retain complete source-positive exchange history/destination; independently resolve research-lab host scope before a precise active local PI role/date assertion or any source-scope hold. Do not assign another EPFL lab wholesale to Hongler.",
+      "source_observations": [
+        {
+          "observation_id": "Clément Hongler:03ea60d333ec:44",
+          "pi": "Clément Hongler",
+          "name": "Camille Montalcini",
+          "literal_person_quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:camille-montalcini",
+              "name": "Camille Montalcini"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:62f27ce0e1f6:46",
+          "pi": "Clément Hongler",
+          "name": "Camille Montalcini",
+          "literal_person_quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:camille-montalcini",
+              "name": "Camille Montalcini"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:2a2d887fbd86:46",
+          "pi": "Clément Hongler",
+          "name": "Camille Montalcini",
+          "literal_person_quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:camille-montalcini",
+              "name": "Camille Montalcini"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:bdb752cebfe9:31",
+          "pi": "Clément Hongler",
+          "name": "Camille Montalcini",
+          "literal_person_quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:camille-montalcini",
+              "name": "Camille Montalcini"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:93a1631da6ac:38",
+          "pi": "Clément Hongler",
+          "name": "Camille Montalcini",
+          "literal_person_quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Camille Montalcini (with E. Abbé at Princeton, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:camille-montalcini",
+              "name": "Camille Montalcini"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        }
+      ],
+      "native_full_row": {
+        "person": "ext:epfl:camille-montalcini",
+        "name": "Camille Montalcini",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2016,
+              2016
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "64e51404f73b88192d5af4753ad114f4d11cbbfaf7c8f28619a61c45897f323c",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "80cda1bec47b24ac00e9983241383c6a1a37b3f7ff78d612e01246c60d190010",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2016,
+              2016
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false
+    },
+    {
+      "finding_id": "R9-PLAIN-010",
+      "pi": "Clément Hongler",
+      "person": "ext:epfl:marcel-hildebrandt",
+      "kind": "exchange_destination_does_not_establish_inbound_PI_hosting",
+      "facts": "This existing visitor record is sourced to the Exchanges block. Its own printed destination is another named PI/lab or foreign university. Earlier versions nest Exchanges within Master Alumni, whereas2026 uses a separate h3. That preserves an exchange/programme association; it does not establish that Hongler hosted an inbound EPFL visit or a campus membership period at that date. No absence/nonmembership assertion is made.",
+      "recommendation": "Retain complete source-positive exchange history/destination; independently resolve research-lab host scope before a precise active local PI role/date assertion or any source-scope hold. Do not assign another EPFL lab wholesale to Hongler.",
+      "source_observations": [
+        {
+          "observation_id": "Clément Hongler:03ea60d333ec:45",
+          "pi": "Clément Hongler",
+          "name": "Marcel Hildebrandt",
+          "literal_person_quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:marcel-hildebrandt",
+              "name": "Marcel Hildebrandt"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:62f27ce0e1f6:47",
+          "pi": "Clément Hongler",
+          "name": "Marcel Hildebrandt",
+          "literal_person_quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:marcel-hildebrandt",
+              "name": "Marcel Hildebrandt"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:2a2d887fbd86:47",
+          "pi": "Clément Hongler",
+          "name": "Marcel Hildebrandt",
+          "literal_person_quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:marcel-hildebrandt",
+              "name": "Marcel Hildebrandt"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:bdb752cebfe9:32",
+          "pi": "Clément Hongler",
+          "name": "Marcel Hildebrandt",
+          "literal_person_quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:marcel-hildebrandt",
+              "name": "Marcel Hildebrandt"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:93a1631da6ac:39",
+          "pi": "Clément Hongler",
+          "name": "Marcel Hildebrandt",
+          "literal_person_quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2016
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Marcel Hildebrandt (in Jensen Lab at EPFL, 2016)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:marcel-hildebrandt",
+              "name": "Marcel Hildebrandt"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        }
+      ],
+      "native_full_row": {
+        "person": "ext:epfl:marcel-hildebrandt",
+        "name": "Marcel Hildebrandt",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2016,
+              2016
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "3e7cfad8dedcfc51ec456dd02ff8305e52fbd1c842007f99d370ff6d4717fc26",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "accbee319704c48067db2655eeb976b5cfcc614979956d1bfe4d79c797d72be0",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2016,
+              2016
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false
+    },
+    {
+      "finding_id": "R9-PLAIN-011",
+      "pi": "Clément Hongler",
+      "person": "ext:epfl:elliott-betrand",
+      "kind": "exchange_destination_does_not_establish_inbound_PI_hosting",
+      "facts": "This existing visitor record is sourced to the Exchanges block. Its own printed destination is another named PI/lab or foreign university. Earlier versions nest Exchanges within Master Alumni, whereas2026 uses a separate h3. That preserves an exchange/programme association; it does not establish that Hongler hosted an inbound EPFL visit or a campus membership period at that date. No absence/nonmembership assertion is made.",
+      "recommendation": "Retain complete source-positive exchange history/destination; independently resolve research-lab host scope before a precise active local PI role/date assertion or any source-scope hold. Do not assign another EPFL lab wholesale to Hongler.",
+      "source_observations": [
+        {
+          "observation_id": "Clément Hongler:03ea60d333ec:46",
+          "pi": "Clément Hongler",
+          "name": "Elliott Betrand",
+          "literal_person_quote": "Elliott Betrand (in LDS lab at EPFL, 2020)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2020
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Elliott Betrand (in LDS lab at EPFL, 2020)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:elliott-betrand",
+              "name": "Elliott Betrand"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:62f27ce0e1f6:48",
+          "pi": "Clément Hongler",
+          "name": "Elliott Betrand",
+          "literal_person_quote": "Elliott Betrand (in LDS lab at EPFL, 2020)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2020
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Elliott Betrand (in LDS lab at EPFL, 2020)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:elliott-betrand",
+              "name": "Elliott Betrand"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:2a2d887fbd86:48",
+          "pi": "Clément Hongler",
+          "name": "Elliott Betrand",
+          "literal_person_quote": "Elliott Betrand (in LDS lab at EPFL, 2020)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2020
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Elliott Betrand (in LDS lab at EPFL, 2020)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:elliott-betrand",
+              "name": "Elliott Betrand"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:bdb752cebfe9:33",
+          "pi": "Clément Hongler",
+          "name": "Elliott Betrand",
+          "literal_person_quote": "Elliott Betrand (in LDS lab at EPFL, 2020)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2020
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Elliott Betrand (in LDS lab at EPFL, 2020)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:elliott-betrand",
+              "name": "Elliott Betrand"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:93a1631da6ac:40",
+          "pi": "Clément Hongler",
+          "name": "Elliott Betrand",
+          "literal_person_quote": "Elliott Betrand (in LDS lab at EPFL, 2020)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2020
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Elliott Betrand (in LDS lab at EPFL, 2020)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:elliott-betrand",
+              "name": "Elliott Betrand"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        }
+      ],
+      "native_full_row": {
+        "person": "ext:epfl:elliott-betrand",
+        "name": "Elliott Betrand",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2020,
+              2020
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "92b74c45e9c7be5d138c2b0ddd988c6324463d7eec09f0f618b9f26971342d26",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "6084466e77c432f82bc7f95c128f3f7f7804a034008276af8ca6e782297cc9bd",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2020,
+              2020
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false
+    },
+    {
+      "finding_id": "R9-PLAIN-012",
+      "pi": "Clément Hongler",
+      "person": "ext:epfl:anne-sophie-van-de-velde",
+      "kind": "exchange_destination_does_not_establish_inbound_PI_hosting",
+      "facts": "This existing visitor record is sourced to the Exchanges block. Its own printed destination is another named PI/lab or foreign university. Earlier versions nest Exchanges within Master Alumni, whereas2026 uses a separate h3. That preserves an exchange/programme association; it does not establish that Hongler hosted an inbound EPFL visit or a campus membership period at that date. No absence/nonmembership assertion is made.",
+      "recommendation": "Retain complete source-positive exchange history/destination; independently resolve research-lab host scope before a precise active local PI role/date assertion or any source-scope hold. Do not assign another EPFL lab wholesale to Hongler.",
+      "source_observations": [
+        {
+          "observation_id": "Clément Hongler:03ea60d333ec:47",
+          "pi": "Clément Hongler",
+          "name": "Anne-Sophie Van de Velde",
+          "literal_person_quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:anne-sophie-van-de-velde",
+              "name": "Anne-Sophie Van de Velde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:62f27ce0e1f6:49",
+          "pi": "Clément Hongler",
+          "name": "Anne-Sophie Van de Velde",
+          "literal_person_quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:anne-sophie-van-de-velde",
+              "name": "Anne-Sophie Van de Velde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:2a2d887fbd86:49",
+          "pi": "Clément Hongler",
+          "name": "Anne-Sophie Van de Velde",
+          "literal_person_quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:anne-sophie-van-de-velde",
+              "name": "Anne-Sophie Van de Velde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:bdb752cebfe9:34",
+          "pi": "Clément Hongler",
+          "name": "Anne-Sophie Van de Velde",
+          "literal_person_quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:anne-sophie-van-de-velde",
+              "name": "Anne-Sophie Van de Velde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:93a1631da6ac:41",
+          "pi": "Clément Hongler",
+          "name": "Anne-Sophie Van de Velde",
+          "literal_person_quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:anne-sophie-van-de-velde",
+              "name": "Anne-Sophie Van de Velde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        }
+      ],
+      "native_full_row": {
+        "person": "ext:epfl:anne-sophie-van-de-velde",
+        "name": "Anne-Sophie Van de Velde",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2021
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand (in LDS lab at EPFL, 2020) Anne-Sophie Van de Velde"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "b7cc2f1b5138bd89fe59401656246642d098c150949112403546f13beff0efa4",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "b7b23de06424ea2a05149ba9f5d63b6e16652c413c881f140b04f2c8e6d8d1ff",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2021
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand (in LDS lab at EPFL, 2020) Anne-Sophie Van de Velde"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false
+    },
+    {
+      "finding_id": "R9-PLAIN-013",
+      "pi": "Clément Hongler",
+      "person": "ext:epfl:jules-maire",
+      "kind": "exchange_destination_does_not_establish_inbound_PI_hosting",
+      "facts": "This existing visitor record is sourced to the Exchanges block. Its own printed destination is another named PI/lab or foreign university. Earlier versions nest Exchanges within Master Alumni, whereas2026 uses a separate h3. That preserves an exchange/programme association; it does not establish that Hongler hosted an inbound EPFL visit or a campus membership period at that date. No absence/nonmembership assertion is made.",
+      "recommendation": "Retain complete source-positive exchange history/destination; independently resolve research-lab host scope before a precise active local PI role/date assertion or any source-scope hold. Do not assign another EPFL lab wholesale to Hongler.",
+      "source_observations": [
+        {
+          "observation_id": "Clément Hongler:03ea60d333ec:48",
+          "pi": "Clément Hongler",
+          "name": "Jules Maire",
+          "literal_person_quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jules-maire",
+              "name": "Jules Maire"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:62f27ce0e1f6:50",
+          "pi": "Clément Hongler",
+          "name": "Jules Maire",
+          "literal_person_quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jules-maire",
+              "name": "Jules Maire"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:2a2d887fbd86:50",
+          "pi": "Clément Hongler",
+          "name": "Jules Maire",
+          "literal_person_quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jules-maire",
+              "name": "Jules Maire"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:bdb752cebfe9:35",
+          "pi": "Clément Hongler",
+          "name": "Jules Maire",
+          "literal_person_quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jules-maire",
+              "name": "Jules Maire"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:93a1631da6ac:42",
+          "pi": "Clément Hongler",
+          "name": "Jules Maire",
+          "literal_person_quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2021
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jules-maire",
+              "name": "Jules Maire"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        }
+      ],
+      "native_full_row": {
+        "person": "ext:epfl:jules-maire",
+        "name": "Jules Maire",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2021
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand (in LDS lab at EPFL, 2020) Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021) Jules Maire"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "ae7a8478b735dabd5cd6f6ab2cba17513b884ef129805c429d0c8ea6af313619",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "b54d164bea50066567860797c0ee885e0715ef98859eda741bd07abc8593116a",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2021,
+              2021
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand (in LDS lab at EPFL, 2020) Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021) Jules Maire"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false
+    },
+    {
+      "finding_id": "R9-PLAIN-014",
+      "pi": "Clément Hongler",
+      "person": "ext:epfl:jimmy-wilde",
+      "kind": "exchange_destination_does_not_establish_inbound_PI_hosting",
+      "facts": "This existing visitor record is sourced to the Exchanges block. Its own printed destination is another named PI/lab or foreign university. Earlier versions nest Exchanges within Master Alumni, whereas2026 uses a separate h3. That preserves an exchange/programme association; it does not establish that Hongler hosted an inbound EPFL visit or a campus membership period at that date. No absence/nonmembership assertion is made.",
+      "recommendation": "Retain complete source-positive exchange history/destination; independently resolve research-lab host scope before a precise active local PI role/date assertion or any source-scope hold. Do not assign another EPFL lab wholesale to Hongler.",
+      "source_observations": [
+        {
+          "observation_id": "Clément Hongler:03ea60d333ec:49",
+          "pi": "Clément Hongler",
+          "name": "Jimmy Wilde",
+          "literal_person_quote": "Jimmy Wilde (at UCL, 2022)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2022
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Jimmy Wilde (at UCL, 2022)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jimmy-wilde",
+              "name": "Jimmy Wilde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:62f27ce0e1f6:51",
+          "pi": "Clément Hongler",
+          "name": "Jimmy Wilde",
+          "literal_person_quote": "Jimmy Wilde (at UCL, 2022)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2022
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Jimmy Wilde (at UCL, 2022)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jimmy-wilde",
+              "name": "Jimmy Wilde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:2a2d887fbd86:51",
+          "pi": "Clément Hongler",
+          "name": "Jimmy Wilde",
+          "literal_person_quote": "Jimmy Wilde (at UCL, 2022)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2022
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Jimmy Wilde (at UCL, 2022)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jimmy-wilde",
+              "name": "Jimmy Wilde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:93a1631da6ac:43",
+          "pi": "Clément Hongler",
+          "name": "Jimmy Wilde",
+          "literal_person_quote": "Jimmy Wilde (at UCL, 2022)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2022
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Jimmy Wilde (at UCL, 2022)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20240204134334id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "93a1631da6aced15ec62cb2943541c520483e9a8c97ea2a5ec8da60634a3417c",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:jimmy-wilde",
+              "name": "Jimmy Wilde"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        }
+      ],
+      "native_full_row": {
+        "person": "ext:epfl:jimmy-wilde",
+        "name": "Jimmy Wilde",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2022,
+              2022
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand (in LDS lab at EPFL, 2020) Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021) Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021) Jimmy Wilde"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "c7cf5a3edd064de3becbf8fc343710d1599b0b5ddc160979093b3f7c46f363a4",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "72d374e998541f4e7a92d68da76221b593046fa3e89c4ab4093488b58abf355b",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2022,
+              2022
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand (in LDS lab at EPFL, 2020) Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021) Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021) Jimmy Wilde"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false
+    },
+    {
+      "finding_id": "R9-PLAIN-015",
+      "pi": "Clément Hongler",
+      "person": "ext:epfl:l-on-d-ligny",
+      "kind": "exchange_destination_does_not_establish_inbound_PI_hosting",
+      "facts": "This existing visitor record is sourced to the Exchanges block. Its own printed destination is another named PI/lab or foreign university. Earlier versions nest Exchanges within Master Alumni, whereas2026 uses a separate h3. That preserves an exchange/programme association; it does not establish that Hongler hosted an inbound EPFL visit or a campus membership period at that date. No absence/nonmembership assertion is made.",
+      "recommendation": "Retain complete source-positive exchange history/destination; independently resolve research-lab host scope before a precise active local PI role/date assertion or any source-scope hold. Do not assign another EPFL lab wholesale to Hongler.",
+      "source_observations": [
+        {
+          "observation_id": "Clément Hongler:03ea60d333ec:50",
+          "pi": "Clément Hongler",
+          "name": "Léon Déligny",
+          "literal_person_quote": "Léon Déligny (in CVLab at EPFL, 2024)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2024
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Léon Déligny (in CVLab at EPFL, 2024)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20250118193526id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "03ea60d333ecc9ca603d14f9f7ebd38bea3d90e10a70b8e622ce2750e475a8f3",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:l-on-d-ligny",
+              "name": "Léon Déligny"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:62f27ce0e1f6:52",
+          "pi": "Clément Hongler",
+          "name": "Léon Déligny",
+          "literal_person_quote": "Léon Déligny (in CVLab at EPFL, 2024)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2024
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Léon Déligny (in CVLab at EPFL, 2024)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/",
+            "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:l-on-d-ligny",
+              "name": "Léon Déligny"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        },
+        {
+          "observation_id": "Clément Hongler:2a2d887fbd86:52",
+          "pi": "Clément Hongler",
+          "name": "Léon Déligny",
+          "literal_person_quote": "Léon Déligny (in CVLab at EPFL, 2024)",
+          "literal_role_or_heading": "Exchanges",
+          "section": "Exchanges",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2024
+          ],
+          "source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Léon Déligny (in CVLab at EPFL, 2024)"
+          },
+          "role_heading_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "time_or_section_source": {
+            "url": "https://www.epfl.ch/labs/csft/members/#content",
+            "sha256": "2a2d887fbd8636abe6bb3c3739114c91d38328defd673d447329af3f503f7c8e",
+            "quote": "Exchanges"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:l-on-d-ligny",
+              "name": "Léon Déligny"
+            }
+          ],
+          "qualification": "Literal exchange programme association with explicitly printed destination/other-PI host, not proof of an inbound CSFT/Hongler EPFL lab episode or degree. Preserve dates and destination; independently verify any local PI/student episode. No absence claim.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "external_or_other_PI_exchange_association_only",
+          "source_safe_membership_years_or_printed_interval": [],
+          "school_and_lab_scope": "printed_destination_is_not_local_Hongler_host_proof",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": true
+        }
+      ],
+      "native_full_row": {
+        "person": "ext:epfl:l-on-d-ligny",
+        "name": "Léon Déligny",
+        "roles": [
+          "visitor"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand (in LDS lab at EPFL, 2020) Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021) Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021) Jimmy Wilde (at UCL, 2022) Léon Déligny"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "c75275a0d997473c429c625a3779615cc162bd838e06e28f15f797adf1cc4699",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "d27cbfe023b52e9c108000c13aa41ba83de13e3d0062cfff252ecb5583d3089b",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2024,
+              2024
+            ],
+            "role": "visitor",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/csft/members/",
+                "sha256": "62f27ce0e1f6e68813a1d50bca5a1780d89952350b654e3935dd20af64878ddd",
+                "quote": "Exchanges Maxime Savoy (with S. Benoist at MIT, 2016) Camille Montalcini (with E. Abbé at Princeton, 2016) Marcel Hildebrandt (in Jensen Lab at EPFL, 2016) Elliott Betrand (in LDS lab at EPFL, 2020) Anne-Sophie Van de Velde (in MLO Lab at EPFL, 2021) Jules Maire (with Antoine Joux at CISPA Helmholtz Center for Information Security, 2021) Jimmy Wilde (at UCL, 2022) Léon Déligny"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false
+    },
+    {
+      "finding_id": "R9-PLAIN-016",
+      "pi": "Clément Hongler",
+      "person": "ext:epfl:julien-fageot",
+      "kind": "historical_alumni_episode_must_survive_latest_omission",
+      "facts": "July2022 original explicitly lists Julien Fageot(2017–2018) as Post-Doc Alumni. Removal from later alumni rosters is not evidence that the historical episode did not occur. R9 already retains the source-positive2017–18 postdoc.",
+      "recommendation": "Preserve this existing episode; no current2026 or student role inferred.",
+      "source_observations": [
+        {
+          "observation_id": "Clément Hongler:bdb752cebfe9:10",
+          "pi": "Clément Hongler",
+          "name": "Julien Fageot",
+          "literal_person_quote": "Julien Fageot (2017-2018)",
+          "literal_role_or_heading": "Post-Doc Alumni",
+          "section": "Post-Doc Alumni",
+          "current_or_former": "former",
+          "source_observation_years": [
+            2017,
+            2018
+          ],
+          "source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Julien Fageot (2017-2018)"
+          },
+          "role_heading_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Post-Doc Alumni"
+          },
+          "time_or_section_source": {
+            "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+            "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+            "quote": "Post-Doc Alumni"
+          },
+          "source_links": [],
+          "same_PI_R9_identity_disposition": "exact_normalized_native_or_existing_alias",
+          "same_PI_R9_candidates": [
+            {
+              "person": "ext:epfl:julien-fageot",
+              "name": "Julien Fageot"
+            }
+          ],
+          "qualification": "Literal scoped role/date source observation only; no programme start/conferral or personal adviser inferred.",
+          "original_role_time_and_person_quotes_verified": true,
+          "canonical_role_lead": "postdoc",
+          "source_safe_membership_years_or_printed_interval": [
+            2017,
+            2018
+          ],
+          "school_and_lab_scope": "owned_local_CSFT_role_episode",
+          "conferral_not_inferred": true,
+          "exchanges_not_projected_to_EPFL_campus_or_inbound_visiting_dates": false
+        }
+      ],
+      "native_full_row": {
+        "person": "ext:epfl:julien-fageot",
+        "name": "Julien Fageot",
+        "roles": [
+          "postdoc"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2017,
+              2018
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+                "quote": "Post-Doc Alumni Julien Fageot"
+              }
+            ]
+          }
+        ]
+      },
+      "native_full_row_sha256": "3ebaad60fd6b067a3bc2c98ec67b907125dc339e8d9c744c2842e32152659792",
+      "relation_selectors": [
+        {
+          "relation_index": 0,
+          "relation_sha256": "e0e7f67697e67c600c83c592b44fd5ad007a2a89777f99dfbba7f85d4770a5a9",
+          "relation": {
+            "type": "researched_membership",
+            "years": [
+              2017,
+              2018
+            ],
+            "role": "postdoc",
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20220705153758id_/https://www.epfl.ch/labs/csft/members/",
+                "sha256": "bdb752cebfe921f98f25b4042200a83938f3102dd116e7b4887891055c18ea5c",
+                "quote": "Post-Doc Alumni Julien Fageot"
+              }
+            ]
+          }
+        }
+      ],
+      "scientific_mutation_approved": false
+    }
+  ],
+  "scientific_inputs_changed": false,
+  "native_changed": false
+}
