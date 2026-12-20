@@ -786,6 +786,10 @@ def corrections(ctx, stu):
         if 'expected_member_sha256' not in decision or not isinstance(relations, list) or not relations:
             raise ValueError('student correction replace_relations requires a guard and nonempty relations')
         for relation in relations:
+            if (isinstance(relation, dict) and 'student_period_unproven' in relation
+                    and (type(relation['student_period_unproven']) is not bool
+                         or relation['student_period_unproven'] and relation.get('role') != 'member')):
+                raise ValueError('student correction replace_relations needs a boolean generic-member student-period hold')
             if (not isinstance(relation, dict) or not isinstance(relation.get('type'), str)
                     or not re.fullmatch(r'(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)', relation['type'])
                     or not isinstance(relation.get('years'), list) or not relation['years']

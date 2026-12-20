@@ -48,3 +48,27 @@ def test_legacy_unlabelled_relations_keep_their_window():
     person['relations'] = [dict(years=[2017])]
     assert links.near_relation(person, 2018)
     assert not links.near_relation(person, 2026)
+
+
+def test_contested_doctoral_title_preserves_group_observation_without_extending_student_period():
+    person = dict(name='Dan Member', roles=['phd_alumnus', 'member'], relations=[
+        dict(role='phd_alumnus', years=[2020], sources=[]),
+        dict(role='member', years=[2026], student_period_unproven=True, sources=[dict(
+            quote='Dan Member Doctoral Assistant', url='https://example.edu/team', sha256='1' * 64)]),
+    ])
+    assert links.student_relation_years(person) == [2020]
+    assert links.near_relation(person, 2021)
+    assert not links.near_relation(person, 2026)
+    assert person['relations'][1]['years'] == [2026]
+
+
+def test_only_unproven_student_period_does_not_become_an_unrestricted_window():
+    person = dict(name='Dan Member', roles=['member'], relations=[
+        dict(role='member', years=[2026], student_period_unproven=True, sources=[]),
+    ])
+    assert not links.near_relation(person, 2026)
+    assert not links.near_relation(person, 2020)
+
+
+def test_legacy_undated_relation_keeps_its_existing_contract():
+    assert links.near_relation(dict(roles=['phd'], relations=[dict(role='phd', years=[])]), 2026)

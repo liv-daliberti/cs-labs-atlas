@@ -154,8 +154,35 @@
          }
         ]
        }
+      },
+      "student_period_unproven": {
+       "description": "A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing.",
+       "type": "boolean"
       }
-     }
+     },
+     "allOf": [
+      {
+       "anyOf": [
+        {
+         "properties": {
+          "student_period_unproven": {
+           "const": false
+          }
+         }
+        },
+        {
+         "required": [
+          "role"
+         ],
+         "properties": {
+          "role": {
+           "const": "member"
+          }
+         }
+        }
+       ]
+      }
+     ]
     }
    },
    "roles": {

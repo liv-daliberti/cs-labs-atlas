@@ -223,3 +223,15 @@ def test_reviewed_within_lab_identity_keeps_both_degree_and_staff_roles(tmp_path
     assert result['aliases'] == [staff['name']]
     assert result['merged'] == [staff['person']]
     assert stu['Other PI'] == other
+
+
+@pytest.mark.parametrize('flag,role', [('yes', 'member'), (True, 'phd')])
+def test_student_period_hold_requires_explicit_generic_membership(tmp_path, flag, role):
+    row = member()
+    relations = copy.deepcopy(row['relations'])
+    relations[0].update(student_period_unproven=flag, role=role)
+    d = dict(decision(row), action='replace_relations', relations=relations)
+    stu = {'One PI': {row['person']: copy.deepcopy(row)}}
+    with pytest.raises(ValueError, match='student-period hold'):
+        apply(tmp_path, stu, [d])
+    assert stu['One PI'][row['person']] == row

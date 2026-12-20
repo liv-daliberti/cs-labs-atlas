@@ -91,7 +91,7 @@ def pi_is_adviser(s, pi_names):
 
 def student_relation_years(s):
     """Later dated staff/postdoc episodes do not extend a student's date window."""
-    relations = s.get('relations') or []
+    relations = [rel for rel in s.get('relations') or [] if not rel.get('student_period_unproven')]
     if any(rel.get('role') for rel in relations):
         relations = [rel for rel in relations if
                      (not rel.get('role') and student_role_ok(s)) or
@@ -102,6 +102,8 @@ def student_relation_years(s):
 def near_relation(s, year):
     """The paper's year is within three years of the student's recorded advising or membership (no years: any)."""
     ys = student_relation_years(s)
+    if not ys and any(rel.get('student_period_unproven') for rel in s.get('relations') or []):
+        return False
     return not ys or not year or min(ys) - 3 <= int(year) <= max(ys) + 3
 
 
