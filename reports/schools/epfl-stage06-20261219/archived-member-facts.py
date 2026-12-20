@@ -43,7 +43,7 @@ def main():
                     if not exact_profile and not any(norm(label)==norm(n)for n in names):continue
                     card=anchor.find_parent('tr')
                     if card is None:
-                        card=next((p for p in anchor.parents if p.name=='div' and set(p.get('class')or[])&{'pers_bloc','txt_bloc','person','person-card','card'}),None)
+                        card=next((p for p in anchor.parents if p.name=='div' and set(p.get('class')or[])&{'pers_bloc','txt_bloc','person','person-card','card','contact-list-row'}),None)
                     if card is None:continue
                     quote=card.get_text(' ',strip=True)
                     if len(quote)>800:continue
