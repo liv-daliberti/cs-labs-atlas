@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "school": "cmu",
+  "decision": "approve_exact_work_identity_scope",
+  "proposal_sha256": "f86cf7408cf1ea398ce31b0b0fdade56a6331b7f31058fc922b0f56204351efe",
+  "proposal_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/proposed-two-identity-repairs.v1.json",
+    "sha256": "f86cf7408cf1ea398ce31b0b0fdade56a6331b7f31058fc922b0f56204351efe"
+  },
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewed_on": "2026-12-20T23:50:26.470200+00:00",
+  "author": "codex-epfl-stage06-20261219",
+  "reviewer_distinct_from_author": true,
+  "approved_case_ids": [
+    "identity:Irene Kaplow",
+    "identity:Richard Scheines"
+  ],
+  "held_case_ids": [],
+  "rejected_case_ids": [],
+  "open_issues": [],
+  "verdicts": [
+    {
+      "case_id": "identity:Irene Kaplow",
+      "pi": "Irene Kaplow",
+      "decision": "approve_exact_work_identity_scope",
+      "scope_author_id": "https://openalex.org/A5010714171",
+      "approved_exact_work_ids": [
+        "https://openalex.org/W4401873179",
+        "https://openalex.org/W4409292568",
+        "https://openalex.org/W4416071043"
+      ],
+      "source_supported": true,
+      "open_issues": []
+    },
+    {
+      "case_id": "identity:Richard Scheines",
+      "pi": "Richard Scheines",
+      "decision": "approve_exact_work_identity_scope",
+      "scope_author_id": "https://openalex.org/A5073733316",
+      "approved_exact_work_ids": [
+        "https://openalex.org/W2565116207",
+        "https://openalex.org/W2581227110",
+        "https://openalex.org/W2893369157"
+      ],
+      "source_supported": true,
+      "open_issues": []
+    }
+  ],
+  "final_after_bindings": {
+    "Irene Kaplow": {
+      "openalex": [
+        "https://openalex.org/A5010714171"
+      ],
+      "openalex_work_scope": {
+        "https://openalex.org/A5010714171": [
+          "https://openalex.org/W4401873179",
+          "https://openalex.org/W4409292568",
+          "https://openalex.org/W4416071043"
+        ]
+      },
+      "reviewer": "codex-epfl-v2-recall-review-20261220",
+      "reviewed_on": "2026-12-20T23:50:26.470200+00:00",
+      "identity_review": {
+        "author": "codex-epfl-stage06-20261219",
+        "decision": "approved_exact_work_identity_scope",
+        "evidence": [
+          {
+            "url": "https://labs.bio.cmu.edu/kaplow/people",
+            "sha256": "25a5d2f8ceebbac8e291725163a949ef6c86531a21f5feb0de665f05c1ab1973",
+            "quote": "Irene Kaplow Principal Investigator Assistant Professor, Carnegie Mellon University",
+            "original_path": "/n/fs/resemble/homogenizing-science/schools/cmu/raw/source-evidence/25a5d2f8ceebbac8e291725163a949ef6c86531a21f5feb0de665f05c1ab1973.html"
+          }
+        ],
+        "bibliographic_source_packet": {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/zero-yield-candidate-author-metadata.json",
+          "sha256": "ac399767bf4043f6a53a26d321207bfd5ea1c8da2f20ac760788fce9c6bd60c4"
+        },
+        "rationale": "Exact full given/family name compatible with the named CMU faculty source, and these individual author bylines explicitly name CMU; exact source units/coauthors are preserved for independent review. No entire author cluster or inherited ORCID is approved.",
+        "date_scope": "Publication dates, PI appointment eligibility, genres, duplicates and affiliation still pass the existing native filters. Richard repository re-deposits dated2018 are outside this approval."
+      }
+    },
+    "Richard Scheines": {
+      "openalex": [
+        "https://openalex.org/A5073733316"
+      ],
+      "openalex_work_scope": {
+        "https://openalex.org/A5073733316": [
+          "https://openalex.org/W2565116207",
+          "https://openalex.org/W2581227110",
+          "https://openalex.org/W2893369157"
+        ]
+      },
+      "reviewer": "codex-epfl-v2-recall-review-20261220",
+      "reviewed_on": "2026-12-20T23:50:26.470200+00:00",
+      "identity_review": {
+        "author": "codex-epfl-stage06-20261219",
+        "decision": "approved_exact_work_identity_scope",
+        "evidence": [
+          {
+            "url": "https://www.cmu.edu/dietrich/philosophy/people/faculty/scheines.html",
+            "sha256": "93ba177b24e95e11a7778ab96b406031d93e737f6c18519ad99cd9f1044737be",
+            "quote": "Richard Scheines",
+            "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/cmu/originals/93ba177b24e95e11a7778ab96b406031d93e737f6c18519ad99cd9f1044737be.original"
+          }
+        ],
+        "bibliographic_source_packet": {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/zero-yield-candidate-author-metadata.json",
+          "sha256": "ac399767bf4043f6a53a26d321207bfd5ea1c8da2f20ac760788fce9c6bd60c4"
+        },
+        "rationale": "Exact full given/family name compatible with the named CMU faculty source, and these individual author bylines explicitly name CMU; exact source units/coauthors are preserved for independent review. No entire author cluster or inherited ORCID is approved.",
+        "date_scope": "Publication dates, PI appointment eligibility, genres, duplicates and affiliation still pass the existing native filters. Richard repository re-deposits dated2018 are outside this approval."
+      }
+    }
+  },
+  "independent_source_and_projection_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/independent-two-identity-projection.v1.json",
+    "sha256": "2e16db586b84e72d03e2a51d6317e0e465df9afc09456fb2145ac1ca986fe4b5"
+  },
+  "metadata_packet_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/zero-yield-candidate-author-metadata.json",
+    "sha256": "ac399767bf4043f6a53a26d321207bfd5ea1c8da2f20ac760788fce9c6bd60c4"
+  },
+  "counts": {
+    "pis": 2,
+    "exact_works": 6,
+    "entire_author_clusters_approved": 0,
+    "new_ORCIDs_or_aliases": 0
+  },
+  "code_bindings": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/tools/census_overrides.py",
+      "sha256": "9be33533f5c1326f619634ca13866ef71f8f14f003eddbd349734084884958c1"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/tools/pihier/identity.py",
+      "sha256": "2852ac91bd30f1bcadd54cef20ea89912cb0bcc171137a8e1b3a593d66079cba"
+    }
+  ],
+  "checks": {
+    "six_parent_JSON_hashes_and_literal_author_local_metadata": true,
+    "two_saved_faculty_original_hashes_and_named_CMU_metadata": true,
+    "all_current_per_PI_effective_override_preimages": true,
+    "all_unrelated_override_fields_conserved_by_actual_bind": true,
+    "exact_scope_positives_and_all_other_packet_candidate_negatives": true,
+    "scope_failclosed_and_wrong_author_controls": true,
+    "routine_finalization_only": true
+  },
+  "limitations": [
+    "Normalized cached OpenAlex bibliographic author/affiliation records were inspected; no publisher fulltext, methods or independent ORCID-ownership proof was read.",
+    "Approval concerns these six authorship identities only. Existing downstream publication/appointment/genre/affiliation filters decide paper admission; no2018 re-deposit dates are approved as original publication dates.",
+    "Existing home-evidence/basis fields in the frozen before overrides are conserved, not recertified by this identity review."
+  ],
+  "scientific_store_native_draw_or_audit_writes": false,
+  "focused_existing_scope_tests": {
+    "command": "PYTHONPATH=tools ../../env/atlas/bin/python -m pytest -q tests/test_reviewed_author_work_scope.py",
+    "passed": 14,
+    "failed": 0
+  }
+}
