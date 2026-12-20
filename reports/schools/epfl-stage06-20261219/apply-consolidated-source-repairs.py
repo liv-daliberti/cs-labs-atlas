@@ -70,6 +70,15 @@ def main():
     replay = json.loads(replay_path.read_text())
     assert replay['proposal']['sha256'] == proposal_sha and not replay['issues']
     assert replay['all_exact_postimages_verified'] and replay['all_new_memberships_verified']
+    independent_binding = review['independent_full_gather_replay_binding']
+    independent_path = Path(independent_binding['path'])
+    assert sha(independent_path) == independent_binding['sha256']
+    independent = json.loads(independent_path.read_text())
+    assert independent['reviewer'] != proposal['author']
+    assert independent['proposal']['sha256'] == proposal_sha and not independent['issues']
+    assert independent['exact_new_relation_role_year_source_assertions'] is True
+    assert independent['all_exact_postimages_verified'] and independent['all_new_memberships_verified']
+    assert independent['counts'] == replay['counts']
     for binding in proposal['proposal_parts']:
         assert sha(report / binding['file']) == binding['sha256']
     for binding in proposal['independent_source_facts_and_errata']:
