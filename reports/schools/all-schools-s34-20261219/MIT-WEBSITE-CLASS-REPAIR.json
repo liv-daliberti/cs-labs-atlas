@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T13:16:20.499671+00:00",
+  "writtenAt": "2026-12-20T13:21:23.706080+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 236,
-  "readRowsWithSourceFollowups": 56,
+  "privateProposals": 238,
+  "readRowsWithSourceFollowups": 54,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -131,10 +131,10 @@
     },
     {
       "name": "Aleksander Mądry",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
       "quote": "Homepage: Aleksander Mądry",
-      "notes": "Verified original50edc309 text contains only the named homepage title. Actual HTML metadata redirects to https://madry.mit.edu; this target is not present in bounded MIT capture caches. Do not certify wrapper/redirect title as a readable full website or infer a group from it; target requires ordinary native permission/source collection. No requests or access bypass performed.",
+      "notes": "Actual native-recovered madry.mit.edu page names Aleksander Madry, MIT EECS professorship/CSAIL, and expressly states leave at OpenAI. Use actual observed meta-refresh target and its own original SHA, not obsolete PHP/title-wrapper bytes. Native dedicated-MIT-host rule gives lab_site without inventing a lab heading, member roster or group URL. Preserve on-leave qualification and no employment-end/period expansion.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "b9d736591886fabd",
       "sourceSha256": "50edc3091213fe79091abc6c8cbf3f7d46cbfa7043537ac0c9a124677dbf7f3a",
@@ -146,7 +146,30 @@
         "quote": "I am currently on leave from MIT and spending it at OpenAI.",
         "ownershipConfirmed": true
       },
-      "remainingSourceFollowup": "Readable actual target recovered through native policy and subject/leave context read. Final selected-URL/kind and official-link/meta-refresh evidence still need careful native authoring; no departure/end date inferred. The original wrapper is not silently replaced by a different response under its old hash."
+      "remainingSourceFollowup": "Readable actual target recovered through native policy and subject/leave context read. Final selected-URL/kind and official-link/meta-refresh evidence still need careful native authoring; no departure/end date inferred. The original wrapper is not silently replaced by a different response under its old hash.",
+      "initialSourceFollowupNotes": "Verified original50edc309 text contains only the named homepage title. Actual HTML metadata redirects to https://madry.mit.edu; this target is not present in bounded MIT capture caches. Do not certify wrapper/redirect title as a readable full website or infer a group from it; target requires ordinary native permission/source collection. No requests or access bypass performed.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "https://madry.mit.edu",
+        "sha256": "dd6327f10b380355be7b24800835b9d9d3223458dbb805f5cbd173d2b5d99e77",
+        "kind": "lab_site",
+        "quote": "I am currently on leave from MIT and spending it at OpenAI.",
+        "originalCacheSources": [
+          {
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://madry.mit.edu"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T05:49:34",
+            "verifiedOriginalBytes": true,
+            "sha256": "dd6327f10b380355be7b24800835b9d9d3223458dbb805f5cbd173d2b5d99e77",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/sources/dd6327f10b380355be7b24800835b9d9d3223458dbb805f5cbd173d2b5d99e77.txt"
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual source already recovered through native policy33027182 and named identity/leave context read; actual wrapper metadata target preserved. Private author proposal only, no new access or native full-school approval."
     },
     {
       "name": "Alessandro Bonatti",
@@ -1144,10 +1167,10 @@
     },
     {
       "name": "Daniel Weitzner",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Daniel Weitzner Senior Research Scientist",
-      "notes": "Actual CSAIL profile identifies the named senior research scientist, and its actual Website anchor points to internetpolicy.mit.edu/daniel-weitzner/. No eligible cached original matched that target in the school caches. Need source-specific access receipts/ownership source before preserving host_access_blocked; generic absence/robots/departure inference is unsupported.",
+      "notes": "Actual named custom /People/Weitzner.html academic homepage states MIT CSAIL group affiliation, teaching and personal CV/bio/research links, distinct from a generic W3C staff card. Source content is old (e.g.Fall2007 teaching); retain as an older MIT-linked personal page without certifying the old DIG Director role as current, sole leadership, rank or appointment interval. Current read DIG root names other leaders; current CSAIL Website points separately to internetpolicy.mit.edu and that newer source remains a lead. Personal-path precedence applies.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "a03a88117158f1d2",
       "sourceSha256": "24db3cd37d4828a0f80e447ca7aeb9d306f9d2bae78a8a3cd9b6deeb6bb46e6f",
@@ -1156,7 +1179,44 @@
         "sha256": "5ebcc9a33ad86a2453e5f08ae66776f55f09f92f5ba89e010fb355a9f9a12995",
         "url": "https://dig.csail.mit.edu/",
         "notes": "Actual DIG root states it is led by Tim Berners-Lee and Lalana Kagal. Do not attribute sole DIG leadership to Weitzner or use this root as his owned personal source. Its actual People link is a further lead only."
-      }
+      },
+      "initialSourceFollowupNotes": "Actual CSAIL profile identifies the named senior research scientist, and its actual Website anchor points to internetpolicy.mit.edu/daniel-weitzner/. No eligible cached original matched that target in the school caches. Need source-specific access receipts/ownership source before preserving host_access_blocked; generic absence/robots/departure inference is unsupported.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "http://www.w3.org/People/Weitzner.html",
+        "sha256": "e1c456bf6d3605bd61e3d7c7112e50de9f73ad1562229c995fe843b0e64f53cf",
+        "kind": "pi_homepage",
+        "quote": "Daniel J. Weitzner",
+        "originalCacheSources": [
+          {
+            "sha256": "e1c456bf6d3605bd61e3d7c7112e50de9f73ad1562229c995fe843b0e64f53cf",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/e1c456bf6d3605bd61e3d7c7112e50de9f73ad1562229c995fe843b0e64f53cf.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://www.w3.org/People/Weitzner.html",
+              "final_url": "https://www.w3.org/People/Weitzner.html"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:32:37+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://www.w3.org/People/Weitzner.html"
+            ],
+            "persons": [
+              "Daniel Weitzner"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "proposedNameFormReview": {
+        "form": "Daniel J. Weitzner",
+        "why": "Literal custom personal page names canonical given name and surname with middle initial J., with explicit MIT teaching/group context; no canonical identity rename or owner-name waiver."
+      },
+      "sourceFollowupResolution": "Actual original custom page identity/school context read, with obsolete-role qualification retained. Private author proposal only; full native/source-ladder validation and fresh independent review remain required."
     },
     {
       "name": "Daniela Rus",
@@ -5458,7 +5518,12 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f5783a82a63f0e29",
       "sourceSha256": "2a4f7949c5ed3fb81cd927d5b50911955d8e6069e0af26c4a99daf9625da4cc4",
-      "sourceUrl": "https://cbmm.mit.edu/about/people/poggio"
+      "sourceUrl": "https://cbmm.mit.edu/about/people/poggio",
+      "additionalCandidateContextRead": {
+        "sha256": "c55f363b953ac141ee081cb5eec325ba6d220a89d7a6ee08e53e26ebf4394987",
+        "url": "https://mcgovern.mit.edu/profile/tomaso-poggio/",
+        "notes": "Actual named McGovern original says Emeritus Investigator/Eugene McDermott Professor Emeritus, and links lab website to CBMM. Older CBMM biography uses different active-role wording. Preserve source-version qualifications, investigate final own/group linkage, and record any appointment/home followup separately without silently upgrading or changing current scientific fields."
+      }
     },
     {
       "name": "Tommi Jaakkola",
@@ -5846,7 +5911,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 56,
+  "sourceFollowupRows": 54,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
