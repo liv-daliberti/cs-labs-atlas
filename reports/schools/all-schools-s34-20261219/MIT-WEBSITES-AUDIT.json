@@ -1,0 +1,134 @@
+{
+  "school": "mit",
+  "auditClass": "websites",
+  "sourceAuthorLineage": "mit-website-sweep-authors-e675551cd-ae96ab1d3",
+  "independentReviewer": "codex-all-schools-s34-1219",
+  "seed": "f30e8861cad8",
+  "sampleHash": "60787f05a2a2012d",
+  "population": 292,
+  "sample": 50,
+  "recordedSourceFailures": 3,
+  "recordedPasses": 0,
+  "pendingVerdicts": 47,
+  "failureScope": "Selected-page kind/reason classification; URLs identify the named owner/group.",
+  "sourceFindings": [
+    {
+      "name": "Brian Williams",
+      "selectedUrl": "https://www.csail.mit.edu/research/model-based-embedded-and-robotics-systems-group",
+      "sha256": "03d3e2f5664b848075828f448db83a07a621868ec3c21ef61ecf9598b9fe3d1b",
+      "quotes": [
+        "Research Group Model-Based Embedded and Robotics Systems Group",
+        "Related Links Website Members Brian Williams Eric Timmons"
+      ],
+      "sourceCopies": [
+        {
+          "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "urls": {
+            "url": "https://www.csail.mit.edu/research/model-based-embedded-and-robotics-systems-group",
+            "final_url": "https://www.csail.mit.edu/research/model-based-embedded-and-robotics-systems-group"
+          },
+          "status": 200,
+          "fetched_at": "2026-10-30T19:32:39+00:00",
+          "verifiedOriginalBytes": true
+        }
+      ],
+      "oldReasonCode": "pi_homepage_only_no_lab_site",
+      "finding": "Owned lab/group page incorrectly classified as personal homepage",
+      "proposedReasonCode": "lab_site",
+      "identityOrAppointmentFinding": false
+    },
+    {
+      "name": "David Gifford",
+      "selectedUrl": "https://gifford-lab.github.io/team/",
+      "sha256": "b72105ad56a35feca2d5dad7df8f878251b8cdf563d7819890928e6724d65df8",
+      "quotes": [
+        "Team Gifford Laboratory @ MIT",
+        "Team Principal Investigator David Gifford",
+        "Group Members Zheng Dai"
+      ],
+      "sourceCopies": [
+        {
+          "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "urls": {
+            "url": "https://cgs.csail.mit.edu/team/#top-of-page",
+            "final_url": "https://cgs.csail.mit.edu/team/#top-of-page"
+          },
+          "status": 200,
+          "fetched_at": "2026-10-30T19:19:17+00:00",
+          "verifiedOriginalBytes": true
+        },
+        {
+          "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "table": "captures",
+          "urls": {
+            "url": "https://gifford-lab.github.io/team/",
+            "final_url": "https://cgs.csail.mit.edu/team/"
+          },
+          "status": 200,
+          "fetched_at": "2026-10-22T18:42:05+00:00",
+          "verifiedOriginalBytes": true
+        },
+        {
+          "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "table": "captures",
+          "urls": {
+            "url": "https://cgs.csail.mit.edu/team/",
+            "final_url": "https://cgs.csail.mit.edu/team/"
+          },
+          "status": 200,
+          "fetched_at": "2026-10-22T18:42:08+00:00",
+          "verifiedOriginalBytes": true
+        }
+      ],
+      "oldReasonCode": "pi_homepage_only_no_lab_site",
+      "finding": "Owned lab/group page incorrectly classified as personal homepage",
+      "proposedReasonCode": "lab_site",
+      "identityOrAppointmentFinding": false
+    },
+    {
+      "name": "Dirk Englund",
+      "selectedUrl": "http://www.rle.mit.edu/qp/",
+      "sha256": "831f681af87a390e03f10812d7e893b72d21068bbf292038f583e0a306ff03d7",
+      "quotes": [
+        "QPAI — Quantum Photonics & AI Group | MIT",
+        "Team PI DE Dirk Englund PI MEMBER Research Scientists"
+      ],
+      "sourceCopies": [
+        {
+          "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "table": "captures",
+          "urls": {
+            "url": "http://www.rle.mit.edu/qp/",
+            "final_url": "https://qp.mit.edu/"
+          },
+          "status": 200,
+          "fetched_at": "2026-10-30T19:34:10+00:00",
+          "verifiedOriginalBytes": true
+        },
+        {
+          "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "table": "captures",
+          "urls": {
+            "url": "https://www.rle.mit.edu/qp/",
+            "final_url": "https://qp.mit.edu/"
+          },
+          "status": 200,
+          "fetched_at": "2026-10-22T21:57:14+00:00",
+          "verifiedOriginalBytes": true
+        }
+      ],
+      "oldReasonCode": "pi_homepage_only_no_lab_site",
+      "finding": "Owned lab/group page incorrectly classified as personal homepage",
+      "proposedReasonCode": "lab_site",
+      "identityOrAppointmentFinding": false
+    }
+  ],
+  "samplePreserved": true,
+  "sourceRegisterUnchanged": true,
+  "canonicalSourceCorrections": 0,
+  "wholeClassReworkRequired": true,
+  "next": "Rework all292 source contexts, preserve this failed audit, then draw a fresh independent50 after source freeze.",
+  "limitation": "This is a partial independent audit with three proven errors, not a pass. Other47 verdicts remain pending. Sources from other reviewed rows are reading notes only and do not become automatic passes. No PI, rank, identity, appointment-period, student or publication claims changed."
+}
