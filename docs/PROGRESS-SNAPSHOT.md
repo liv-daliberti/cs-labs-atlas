@@ -91,3 +91,68 @@ and mutable research-report generator remain unchanged until the later UI and
 release-integration steps. This avoids publishing unreconciled measurements or
 overwriting another session's table edits. Deploy only through `docs/PUBLISHING.md`
 in the Site checkout after the remaining release-gap steps are complete.
+
+## Steps 4–6: reconcile against the frozen publication cohort
+
+`tools/progress_reconcile.py capture` adds a separately versioned input manifest
+without changing the baseline. The capture reads published school shards bound by
+their asset hashes and the publication receipt's original input manifest. For the
+43 discovery exports named by the frozen table, it checks lab counts, nonempty lab
+counts and record totals against the original per-lab indexes and citation lists.
+It streams citation metadata into per-school gzip downloads and retains an index
+of every lab, including empty ones. Candidate status is explicit. Local paths,
+reviewer names, raw listing quotations and full-paper bytes are excluded from
+these downloads. Source files are checked for changes during capture. Completed
+batch checkpoints permit resuming after a mechanical interruption.
+
+For code-count differences, the capture reads the native per-paper review reports,
+recomputes identity fingerprints from the immutable publication paper packages,
+and retains only outcomes passing the existing publisher's identity, date,
+repository-relationship and quoted-source proof checks. Summary counts alone do
+not promote code links. Held outcomes remain in the reconciliation evidence.
+
+Run capture as a pinned, restartable Slurm job with explicit CPU, memory and time
+limits, using `paths.sh` and `tools/job_code_snapshot.sh`. Run `sbatch --test-only`
+before submission. The input/output arguments are:
+
+```sh
+"$CS_ATLAS_PY" tools/progress_reconcile.py capture \
+  --baseline "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/baseline" \
+  --dataset "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/candidate/progress-snapshot.json" \
+  --site "$CS_ATLAS_ROOT/site-release-closeout-20261220/.sites-checkout" \
+  --output "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/reconciliation-inputs"
+```
+
+Once capture completes, derive the new candidate using only frozen inputs:
+
+```sh
+"$CS_ATLAS_PY" tools/progress_reconcile.py reconcile \
+  --baseline "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/baseline" \
+  --dataset "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/candidate/progress-snapshot.json" \
+  --inputs "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/reconciliation-inputs" \
+  --output "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/reconciled"
+```
+
+The copy projection matches every current eligible paper to the frozen inventory
+by exact work key, or an explicit unique OpenAlex identifier when an inventory
+uses a different key. DOI-only, title and fuzzy joins do not qualify. Bibliographic
+conflicts, ambiguous identifiers and unobserved papers stay held/unknown. Negative
+or unconfirmed outcomes are never interpreted as proof that no copy exists.
+Per-school percentages describe that school's inventory at its recorded date;
+the shared positive-copy index is a union of compatible observations and grants
+no additional reader access. All 105 source inventories can be supplied without
+claiming that their paper cohorts are complete.
+
+PI/student/paper counts describe the published package rather than mixing in a
+different research cohort. Code counts are recomputed from the exact per-paper
+review index used for links. Scores use the established 30/20/20/20/10 weights
+only when PI, student and paper package hashes agree and required components are
+available. Inconsistent cohorts or partial copy inventories retain withheld
+scores, with reasons. Gate/home review dates and provisional-score qualifications
+remain explicit. Recomputing a score does not complete an independent review.
+
+Resolved ledger rows retain their original conflicting observations and add the
+selection rationale. Unresolved scores, held reviews and incomplete inventories
+remain open alongside the UI and audit work reserved for steps 7–10. The new
+download metadata and local copy/code projections are covered by `outputs.json`.
+This command never publishes or changes canonical native data or the shared table.

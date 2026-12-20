@@ -208,7 +208,7 @@ def capture(baseline, dataset_path, site, output):
         report = json.loads(raw)
         if report.get("school") != sid:
             raise ValueError("Code report school mismatch")
-        native_path = inputs / "hierarchy" / sid / "lab_papers.jsonl.gz"
+        native_path = inputs / "hierarchy" / sid / "lab_papers.jsonl.gz"  # route-ok: immutable publication-manifest layout, never canonical data
         native = native_path.read_bytes()
         if P.digest(native) != json.loads((output / "publication-inputs.json").read_bytes())["files"]["hierarchy/" + sid + "/lab_papers.jsonl.gz"]["sha256"]:
             raise ValueError("Native publication paper inventory changed")
@@ -375,6 +375,8 @@ def reconcile(baseline, source_dataset, inputs):
     if manifest["baselineManifestSha256"] != dataset["baselineManifestSha256"]:
         raise ValueError("Reconciliation inputs belong to another baseline")
     dataset["snapshotId"] = "release-table-gap-20261220.2"
+    dataset["context"]["baselineCapturedAt"] = dataset["capturedAt"]
+    dataset["capturedAt"] = manifest["capturedAt"]
     dataset["context"]["reconciliationInputsSha256"] = file_hash(inputs / "manifest.json")
     rows = P.keyed(P.read_json(baseline / "table/snapshot-ranked.json")["rows"], "school")
     published = P.keyed(P.read_json(baseline / "release/hierarchy-index.json")["schools"], "id")
@@ -470,6 +472,10 @@ def reconcile(baseline, source_dataset, inputs):
     for sid, result in calculations.items():
         if result["status"] == "withheld" and not any(i["school"] == sid and i["field"] == "Score" and i["status"] == "open" for i in dataset["ledger"]):
             dataset["ledger"].append(P.issue(sid, "Score", "score_withheld", [], "; ".join(result["reasons"])))
+        copy = copy_results[sid]
+        if copy["coverage"] == "partial":
+            dataset["ledger"].append(P.issue(sid, "Copy inventory coverage", "copy_inventory_partial", [],
+                                            f"Retain {copy['unobserved']} unobserved papers and {copy['identityConflicts']} identity conflicts; inspect held records before making completeness claims."))
     copy_report = {"schools": copy_projection["schools"], "cohortDifferences": cohorts,
                    "heldIdentityConflicts": {sid: next(r for r in dataset["schools"] if r["school"] == sid)["fields"]["Copies"]["resolution"]["details"]["held"] for sid in published},
                    "heldCodeReviews": held_code_reviews}
@@ -481,10 +487,17 @@ def reconcile(baseline, source_dataset, inputs):
     dataset["context"]["discoveryExports"] = manifest["discoverySchools"]
     dataset["context"]["scoreCalculations"] = calculations
     dataset["context"]["copyReconciliation"] = copy_report
+    dataset["schools"].sort(key=lambda r: (calculations[r["school"]]["value"] is None,
+                                           -(calculations[r["school"]]["value"] or 0), r["label"]))
+    for rank, record in enumerate(dataset["schools"], 1):
+        select(record["fields"]["#"], rank, "score-components.json", {"rank": rank},
+               "Ranked by reconciled score; withheld scores follow ranked schools alphabetically. Historical ranks remain in observations.")
     old_summary = dataset["summary"]
     open_items = [i for i in dataset["ledger"] if i["status"] == "open"]
     dataset["summary"] = {**old_summary, "openItems": len(open_items), "resolvedItems": sum(i["status"] == "resolved" for i in dataset["ledger"]),
                           "byKind": dict(Counter(i["kind"] for i in open_items)), "suppliedCopyInventories": len(copy_projection["schools"]),
+                          "baselineFieldMismatches": old_summary["fieldMismatches"],
+                          "fieldMismatches": {c: sum(r["fields"][c]["status"] == "unresolved" for r in dataset["schools"]) for c in dataset["columns"]},
                           "scoresRecomputed": sum(r["value"] is not None for r in calculations.values()),
                           "scoresWithheld": sum(r["value"] is None for r in calculations.values())}
     code["reconciliationInputsSha256"] = file_hash(inputs / "manifest.json")
