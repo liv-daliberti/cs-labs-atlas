@@ -62,7 +62,7 @@ def add_unique(relations,relation):
 
 
 def main():
-    inv=load('legacy-date-class-inventory.json');probe=load('all-member-preimages-after-18-identities.json')
+    inv=load('legacy-date-class-inventory.json');probe=load('all-member-preimages-final-repair-inputs.json')
     native=json.loads(P.data('students.json','epfl').read_text())
     synthetic={pi:{r['person']:copy.deepcopy(r)for r in group}for pi,group in native.items()}
     assert students.identity_review(SimpleNamespace(here=Path(P.CODE),school='epfl'),synthetic)==18
@@ -97,15 +97,17 @@ def main():
         roster[resolve[fact['pi'],fact['student']]].extend(fact['episodes'])
     # Extra reviewed facts and explicit scope holds are added only after source review.
     extra_path=BASE/'reviewed-temporal-supplement.json';extra=json.loads(extra_path.read_text())if extra_path.exists()else dict(facts=[],holds=[],replace_pages=[])
-    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json']:
+    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json','reviewed-retained-cohort-supplement.json']:
         rework_path=BASE/name
         if rework_path.exists():
             rework=json.loads(rework_path.read_text())
-            for key in ['facts','holds','replace_pages','annotations','remove_source_hashes']:extra.setdefault(key,[]).extend(rework.get(key,[]))
+            for key in ['facts','holds','replace_pages','annotations','remove_source_hashes','remove_relation_hashes']:extra.setdefault(key,[]).extend(rework.get(key,[]))
     for key in ['facts','holds','replace_pages','annotations']:
         affected.update(resolve[item['pi'],item['student']]for item in extra.get(key,[]))
     removed_hashes=collections.defaultdict(set)
     for item in extra.get('remove_source_hashes',[]):removed_hashes[resolve[item['pi'],item['student']]].add(item['sha256'])
+    removed_relations=collections.defaultdict(set)
+    for item in extra.get('remove_relation_hashes',[]):removed_relations[resolve[item['pi'],item['student']]].add(item['relation_sha256'])
     additions=collections.defaultdict(list);holds={};extra_pages=collections.defaultdict(set);annotations=collections.defaultdict(list)
     for fact in extra['facts']:additions[resolve[fact['pi'],fact['student']]].append(fact['relation'])
     for hold in extra['holds']:holds[resolve[hold['pi'],hold['student']]]=hold
@@ -124,11 +126,15 @@ def main():
             blocked.update(page_key(s.get('capture_url')or s['url'])for r in case['before_native_later_episodes']for s in r['sources'])
             case_holds.extend(case['held_or_rejected_claims'])
         relations=[]
+        matched_removals=set()
         for relation in native_member['relations']:
+            if digest(relation)in removed_relations[target]:
+                matched_removals.add(digest(relation));continue
             if relation['type']in LEGACY or not relation['years']:continue
             if any(s['sha256']in removed_hashes[target]for s in relation['sources']):continue
             if any(page_key(s.get('capture_url')or s['url'])in blocked for s in relation['sources']):continue
             add_unique(relations,relation)
+        assert matched_removals==removed_relations[target],(target,removed_relations[target]-matched_removals)
         for fact in facts:add_unique(relations,point(fact))
         # Prefer the richest explicit named-author event deterministically, retaining
         # issue year as metadata when an owned doctoral year dates the adviser fact.
@@ -195,7 +201,7 @@ def main():
     assert context.n['student_corrections_replace_relations']==sum(d['action']=='replace_relations'for d in decisions)
     out=REPORT/'proposed-legacy-temporal-repairs.draft.json'
     out.write_text(json.dumps(dict(school='epfl',author='codex-epfl-stage06-20261219',status='draft_source_review_pending_no_scientific_application',
-        preimage_probe_sha256=hashlib.sha256((BASE/'all-member-preimages-after-18-identities.json').read_bytes()).hexdigest(),
+        preimage_probe_sha256=hashlib.sha256((BASE/'all-member-preimages-final-repair-inputs.json').read_bytes()).hexdigest(),
         cases=cases,pending_cases=pending,withheld_postdegree_role_claims=withheld,
         validation=dict(schema_errors=0,unique_targets=True,in_memory_guarded_replacements=context.n['student_corrections_replace_relations'],
                         in_memory_guarded_drops=context.n['student_corrections_drop'],affected_members=len(affected))),indent=2,ensure_ascii=False)+'\n')
