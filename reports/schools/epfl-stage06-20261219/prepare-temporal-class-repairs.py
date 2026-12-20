@@ -62,10 +62,10 @@ def add_unique(relations,relation):
 
 
 def main():
-    inv=load('legacy-date-class-inventory.json');probe=load('all-member-preimages-after-identities.json')
+    inv=load('legacy-date-class-inventory.json');probe=load('all-member-preimages-after-18-identities.json')
     native=json.loads(P.data('students.json','epfl').read_text())
     synthetic={pi:{r['person']:copy.deepcopy(r)for r in group}for pi,group in native.items()}
-    assert students.identity_review(SimpleNamespace(here=Path(P.CODE),school='epfl'),synthetic)==16
+    assert students.identity_review(SimpleNamespace(here=Path(P.CODE),school='epfl'),synthetic)==18
     pre={(r['pi'],r['student']):r for r in probe['members']};resolve={}
     for (pi,pid),row in pre.items():
         for identity in [pid,row['pre_correction_member']['person']]+list(row['pre_correction_member'].get('merged')or[]):resolve[pi,identity]=(pi,pid)
@@ -97,9 +97,10 @@ def main():
         roster[resolve[fact['pi'],fact['student']]].extend(fact['episodes'])
     # Extra reviewed facts and explicit scope holds are added only after source review.
     extra_path=BASE/'reviewed-temporal-supplement.json';extra=json.loads(extra_path.read_text())if extra_path.exists()else dict(facts=[],holds=[],replace_pages=[])
-    additions=collections.defaultdict(list);holds={};extra_pages=collections.defaultdict(set)
+    additions=collections.defaultdict(list);holds={};extra_pages=collections.defaultdict(set);annotations=collections.defaultdict(list)
     for fact in extra['facts']:additions[resolve[fact['pi'],fact['student']]].append(fact['relation'])
     for hold in extra['holds']:holds[resolve[hold['pi'],hold['student']]]=hold
+    for annotation in extra.get('annotations',[]):annotations[resolve[annotation['pi'],annotation['student']]].append(annotation)
     for item in extra['replace_pages']:extra_pages[resolve[item['pi'],item['student']]].update(page_key(u)for u in item['urls'])
     cases=[];pending=[];withheld=[]
     for target in sorted(affected):
@@ -157,6 +158,19 @@ def main():
             correction=dict(school='epfl',pi=pi,student=pid,action='replace_relations',expected_member_sha256=expected,roles=roles,relations=relations,
                 reason='Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.',
                 evidence=[s for r in relations for s in r['sources']][:4])
+        if case_holds:
+            correction['reason']+=' Held source claims: '+' '.join(case_holds)
+            for reviewed_case in specials[target]:
+                for observation in reviewed_case['source_observations']:
+                    source=observation['capture_metadata']
+                    for quote in observation.get('exact_visible_person_context_quotes')or[source.get('quote','')]:
+                        if quote:
+                            evidence=dict(url=source.get('capture_url')or source['url'],sha256=observation['sha256'],quote=quote)
+                            if evidence not in correction['evidence']:correction['evidence'].append(evidence)
+        for annotation in annotations[target]:
+            correction['reason']+=' '+annotation['reason_append']
+            correction.setdefault('evidence',[]).extend(annotation['evidence'])
+            case_holds.append(annotation['reason_append'])
         cases.append(dict(case_id=f'{pi}|{pid}',name=before['name'],correction=correction,pre_correction_member=before,
             previous_native_member=native_member,source_claims_held=case_holds,
             removed_legacy_observations_preserved_in_before=True))
@@ -171,7 +185,7 @@ def main():
     assert context.n['student_corrections_replace_relations']==sum(d['action']=='replace_relations'for d in decisions)
     out=REPORT/'proposed-legacy-temporal-repairs.draft.json'
     out.write_text(json.dumps(dict(school='epfl',author='codex-epfl-stage06-20261219',status='draft_source_review_pending_no_scientific_application',
-        preimage_probe_sha256=hashlib.sha256((BASE/'all-member-preimages-after-identities.json').read_bytes()).hexdigest(),
+        preimage_probe_sha256=hashlib.sha256((BASE/'all-member-preimages-after-18-identities.json').read_bytes()).hexdigest(),
         cases=cases,pending_cases=pending,withheld_postdegree_role_claims=withheld,
         validation=dict(schema_errors=0,unique_targets=True,in_memory_guarded_replacements=context.n['student_corrections_replace_relations'],
                         in_memory_guarded_drops=context.n['student_corrections_drop'],affected_members=len(affected))),indent=2,ensure_ascii=False)+'\n')

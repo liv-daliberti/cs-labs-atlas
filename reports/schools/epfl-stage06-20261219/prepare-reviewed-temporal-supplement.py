@@ -62,7 +62,7 @@ for name,year,prefix in current_generic:
         sources=[source(metadata.get('capture_url')or metadata['url'],observation['sha256'],q)for q in quotes]))
 
 # Correctly retain the additional current DCL observation found during source review.
-z=bridge['zablotchi_card_review'];print('ZABLOTCHI_FIELDS',list(z))
+assert bridge['zablotchi_card_review']
 # The exact person row is separately verified in the signed bridge review.
 sha='6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40'
 inv=json.loads((BASE/'legacy-date-class-inventory.json').read_text());row=next(r for r in inv['rows']if r['pi']=='Rachid Guerraoui'and r['name']=='Mihail Igor Zablotchi')
