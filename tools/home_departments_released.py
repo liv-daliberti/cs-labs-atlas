@@ -80,7 +80,7 @@ def courtesy_units(x, units):
 def build(rows, centers, computing, overrides, aliases=None, staff_ranks=(), courtesy=False):
     out, seen = [], set()
     for x in rows:
-        if not x.get('is_pi') or x['name'] in seen:
+        if not x.get('is_pi') or (overrides.get(x['name']) or {}).get('exclude') or x['name'] in seen:
             continue
         seen.add(x['name'])
         raw = list(dict.fromkeys(x.get('departments') or []))

@@ -294,7 +294,8 @@ def seed_reviewed_native_homes(rows, existing_pis, reviewed, school):
     emitted = {row['name'] for row in rows}
     for pi in existing_pis:
         name = pi['pi']
-        if name not in emitted and (reviewed.get(name) or {}).get('home_department'):
+        decision = reviewed.get(name) or {}
+        if name not in emitted and decision.get('home_department') and not decision.get('exclude'):
             rows.append(dict(school=school, name=name, home_department=None, also=[],
                              no_academic_department=False, status='hold', evidence=None,
                              note='Reviewed home for an existing native PI key'))

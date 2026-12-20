@@ -5,6 +5,8 @@ reviewed raw gather supplies target postimages; final-stage differences stay
 visible for source review.
 """
 import argparse
+import copy
+import datetime
 import hashlib
 import json
 from pathlib import Path
@@ -84,12 +86,28 @@ def main():
     identity_keys = ('pi', 'personIds', 'names', 'rank', 'title', 'periods')
     old_identity = [{k: row.get(k) for k in identity_keys} for row in before_pis]
     new_identity = [{k: row.get(k) for k in identity_keys} for row in after_pis]
-    if old_identity != new_identity:
+    evaluation_dates = []
+    normalized_new = copy.deepcopy(new_identity)
+    for old, new in zip(old_identity, normalized_new):
+        if old['pi'] != new['pi'] or len(old.get('periods') or []) != len(new.get('periods') or []):
+            continue
+        for prior_period, current_period in zip(old.get('periods') or [], new.get('periods') or []):
+            without_date = lambda row: {k: v for k, v in row.items() if k != 'asof'}
+            if (str(prior_period.get('id', '')).startswith('listing_bridge_')
+                    and without_date(prior_period) == without_date(current_period)
+                    and prior_period.get('asof') != current_period.get('asof')
+                    and current_period.get('asof') == datetime.date.today().isoformat()):
+                evaluation_dates.append(dict(pi=old['pi'], period=prior_period['id'],
+                                             before=prior_period.get('asof'), after=current_period['asof'],
+                                             source_dates_bounds_evidence_unchanged=True))
+                current_period['asof'] = prior_period.get('asof')
+    if old_identity != normalized_new:
         issues.append(dict(issue='PI identity/rank/period roster changed'))
     report = dict(school='cmu', producer_commit=read(args.run_dir / 'inputs.json')['code_commit'],
                   proposal_sha256=sha(args.proposal), preview_sha256=sha(args.preview),
                   baseline_members=len(prior), final_members=len(current), baseline_pis=len(before_pis), final_pis=len(after_pis),
-                  pi_identities_ranks_periods_unchanged=old_identity == new_identity,
+                  pi_identities_ranks_source_periods_unchanged=old_identity == normalized_new,
+                  derived_period_evaluation_date_changes=evaluation_dates,
                   native_overlap_members=len(targets), outside_differences=outside,
                   targeted_final_stage_differences=target_differences,
                   retained_proposal_final_stage_differences=missing_proposals,
