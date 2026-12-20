@@ -138,10 +138,8 @@
   "zhiyong luo",
   "卢宇彤",
   "操晓春",
-  "肖侬",
   "胡天江",
   "胡希平",
-  "薛磊",
   "谢晓华"
  ],
  "source_exists": true,
@@ -149,98 +147,78 @@
  "review_status": "generated; student admissions require separate review",
  "labs": [
   {
-   "pi": "薛磊",
+   "pi": "Lei Xue",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.sysu.edu.cn/news/info/2331/1217381.htm: ok.",
-   "audited_at": "2026-12-20T01:49:08+00:00",
+   "reason": "no homepage or lab site at any source checked",
+   "audited_at": "2026-12-20T01:49:46+00:00",
    "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://www.sysu.edu.cn/news/info/2331/1217381.htm",
-     "at": "2026-12-20T01:48:54+00:00",
-     "result": "ok",
-     "sha256": "a81dfc3e5a24ebcba21fa5f96863f87c32ecad80154100d00e7446255ddd3f5f",
-     "retained_source": "school-captures.sqlite:live",
-     "source_url": "https://www.sysu.edu.cn/news/info/2331/1217381.htm"
-    },
     {
      "source": "dblp_person_url",
      "url": null,
-     "at": "2026-12-20T01:49:08+00:00",
+     "at": "2026-12-20T01:49:46+00:00",
      "result": "no_dblp_person"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-12-20T01:49:08+00:00",
+     "at": "2026-12-20T01:49:46+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-12-20T01:49:08+00:00",
+     "at": "2026-12-20T01:49:46+00:00",
      "result": "no_homepage_field_in_schema"
     }
    ],
-   "places_checked": [
-    "department_listing:ok"
-   ],
-   "checked_at": "2026-12-20T01:48:54+00:00",
+   "places_checked": [],
+   "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "pending",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "evidence_gaps": [
+    "no_dated_source_check",
+    "absence_reason_not_supported"
+   ]
   },
   {
-   "pi": "肖侬",
+   "pi": "Nong Xiao",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.sysu.edu.cn/news/info/2161/1295951.htm: ok.",
-   "audited_at": "2026-12-20T01:49:08+00:00",
+   "reason": "no homepage or lab site at any source checked",
+   "audited_at": "2026-12-20T01:49:47+00:00",
    "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://www.sysu.edu.cn/news/info/2161/1295951.htm",
-     "at": "2026-12-20T01:48:54+00:00",
-     "result": "ok",
-     "sha256": "6c8fd132df5bde2f4b7e1e9e79c9b1031471bfef5909fb50f2de574bf0afa200",
-     "retained_source": "school-captures.sqlite:live",
-     "source_url": "https://www.sysu.edu.cn/news/info/2161/1295951.htm"
-    },
     {
      "source": "dblp_person_url",
      "url": null,
-     "at": "2026-12-20T01:49:08+00:00",
+     "at": "2026-12-20T01:49:47+00:00",
      "result": "no_dblp_person"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-12-20T01:49:08+00:00",
+     "at": "2026-12-20T01:49:47+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-12-20T01:49:08+00:00",
+     "at": "2026-12-20T01:49:47+00:00",
      "result": "no_homepage_field_in_schema"
     }
    ],
-   "places_checked": [
-    "department_listing:ok"
-   ],
-   "checked_at": "2026-12-20T01:48:54+00:00",
+   "places_checked": [],
+   "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "pending",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "evidence_gaps": [
+    "no_dated_source_check",
+    "absence_reason_not_supported"
+   ]
   },
   {
    "pi": "卢宇彤",
@@ -4524,43 +4502,6 @@
    ]
   },
   {
-   "pi": "Lei Xue",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
-   "audited_at": "2026-12-20T01:49:46+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T01:49:46+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T01:49:46+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T01:49:46+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [],
-   "checked_at": null,
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
-  },
-  {
    "pi": "Li Wang",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
@@ -4731,43 +4672,6 @@
      "source": "openalex_author",
      "url": null,
      "at": "2026-12-20T01:49:42+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [],
-   "checked_at": null,
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
-  },
-  {
-   "pi": "Nong Xiao",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
-   "audited_at": "2026-12-20T01:49:47+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T01:49:47+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T01:49:47+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T01:49:47+00:00",
      "result": "no_homepage_field_in_schema"
     }
    ],
