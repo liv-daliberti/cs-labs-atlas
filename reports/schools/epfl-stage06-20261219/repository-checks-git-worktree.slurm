@@ -23,13 +23,20 @@ git read-tree "$CS_ATLAS_SNAPSHOT_COMMIT"
 mkdir "$EPFL_REPO_CHECK_RUN"
 printf '%s\n' "$CS_ATLAS_SNAPSHOT_COMMIT" > "$EPFL_REPO_CHECK_RUN/code.commit"
 check_overall=0
-for check in test lint charters; do
+for check in preflight focused test lint charters; do
     set +e
-    bin/atlas "$check" > "$EPFL_REPO_CHECK_RUN/$check.log" 2>&1
+    case "$check" in
+        preflight) bin/atlas closeout preflight epfl --tests > "$EPFL_REPO_CHECK_RUN/$check.log" 2>&1 ;;
+        focused) bin/atlas test tests/test_school_closeout.py tests/test_closeout_audit_refresh.py tests/test_slurm_snapshot.py tests/test_route_school_paths.py tests/test_schemas.py tests/test_visiting.py > "$EPFL_REPO_CHECK_RUN/$check.log" 2>&1 ;;
+        *) bin/atlas "$check" > "$EPFL_REPO_CHECK_RUN/$check.log" 2>&1 ;;
+    esac
     check_status=$?
     set -e
     printf '%s\n' "$check_status" > "$EPFL_REPO_CHECK_RUN/$check.exit"
-    if [ "$check_status" -ne 0 ]; then check_overall=1; fi
+    if [ "$check_status" -ne 0 ]; then
+        check_overall=1
+        if [ "$check" = preflight ] || [ "$check" = focused ]; then exit "$check_status"; fi
+    fi
 done
 printf '%s\n' done > "$EPFL_REPO_CHECK_RUN/worker.done"
 exit "$check_overall"

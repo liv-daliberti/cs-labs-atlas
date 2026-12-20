@@ -151,7 +151,9 @@ def render_stages(board):
         lines += ['', f"Next: stage {row['stage']} — {row['action']}", row['check']]
         lines += ['- ' + finding for finding in row['findings'][:8]]
     else:
-        lines += ['', 'All research stages pass on this data root.']
+        message = ('All requested stages pass on this data root.' if board.get('requested_through') is not None
+                   else 'All research stages pass on this data root.')
+        lines += ['', message]
     lines += ['', board['publication_note']]
     return '\n'.join(lines)
 
