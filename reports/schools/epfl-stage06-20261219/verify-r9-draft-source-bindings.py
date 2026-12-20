@@ -23,6 +23,7 @@ PARTS = [
     'proposed-r9-complete-biorob-project-memberships.v2.json',
     'proposed-r9-mario-formal-thesis-identity.v1.json',
     'proposed-r9-complete-direct-unit-repairs.v1.json',
+    'proposed-r9-protected-existing-roster-episodes.v1.json',
 ]
 
 

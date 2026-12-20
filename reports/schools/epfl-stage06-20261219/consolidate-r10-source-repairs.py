@@ -152,7 +152,23 @@ def main():
     for c in additions.values():
         fixture[c['pi']][c['expected_new_student_id']] = dict(person=c['expected_new_student_id'], name=c['name'], roles=list(dict.fromkeys(m['student']['role'] for m in c['memberships'])), relations=[dict(type='researched_membership', role=m['student']['role'], years=m['student']['years'], sources=S.researched_sources(m['student']) + S.reviewed_additional_sources(m['student'])) for m in c['memberships']], identityScope='lab')
     ctx = SimpleNamespace(pis=[dict(pi=pi) for pi in fixture], n=collections.defaultdict(int), initials_merges=[])
-    assert S.merge_within_lab(ctx, fixture) == 0, 'New proposals collide after established name normalization; protect identity before freezing.'
+    fixture_before = copy.deepcopy(fixture)
+    merge_count = S.merge_within_lab(ctx, fixture)
+    if merge_count:
+        collisions = []
+        for pi, members in fixture.items():
+            for sid, member in members.items():
+                if member.get('merged'):
+                    ids = [sid] + member['merged']
+                    collisions.append(dict(pi=pi, survivor=member, original_new_members=[fixture_before[pi][i] for i in ids], new_case_ids=[additions[pi, i]['case_id'] for i in ids]))
+        diagnostic = BASE / (plan_path.stem + '.new-name-collision-diagnostic.json')
+        value = dict(plan_binding=dict(path=str(plan_path), sha256=sha(plan_path)), status='stopped_before_consolidated_proposal_no_scientific_or_native_writes', merge_count=merge_count, collisions=collisions, builder_name_match_counters=dict(ctx.n), builder_initials_merges=ctx.initials_merges, qualification='Established automatic name matching is not a scientific identity verdict. Preserve original source cases; resolve/protect each candidate before freezing a consolidated proposal.')
+        if diagnostic.exists():
+            assert json.loads(diagnostic.read_text()) == value
+        else:
+            diagnostic.write_text(json.dumps(value, indent=2, ensure_ascii=False) + '\n')
+        print(json.dumps(dict(stopped_name_collisions=merge_count, diagnostic=str(diagnostic), sha256=sha(diagnostic))), flush=True)
+    assert merge_count == 0, 'New proposals collide after established name normalization; protect identity before freezing.'
     for c in additions.values():
         actual = fixture[c['pi']][c['expected_new_student_id']]
         c['expected_native_name'] = actual['name']
