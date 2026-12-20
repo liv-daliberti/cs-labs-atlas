@@ -8,7 +8,17 @@
 set -euo pipefail
 : "${SNAPSHOT_REPO:?}"
 : "${CMU_DIAG_OUT:?}"
-export CS_ATLAS_CODE=/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/candidate
+: "${CMU_CANDIDATE_ROOT:?}"
+export CS_ATLAS_CODE="$CMU_CANDIDATE_ROOT"
+export CS_ATLAS_WORK="$CS_ATLAS_CODE"
+export CS_ATLAS_HIERARCHY="$CS_ATLAS_CODE/hierarchy"
+export CS_ATLAS_CENSUS="$CS_ATLAS_CODE/census"
+export CS_ATLAS_PERIODS="$CS_ATLAS_CODE/periods"
+export CS_ATLAS_LISTINGS="$CS_ATLAS_CODE/listings"
+export CS_ATLAS_CAPTURES="$CS_ATLAS_CODE/captures"
+export CS_ATLAS_SCHOOLS_TREE="$CS_ATLAS_CODE/school-data"
+export CS_ATLAS_DATA_LAYOUT=school
+export CS_ATLAS_SCHOOL_CONFIGS="$SNAPSHOT_REPO/schools"
 . "$CS_ATLAS_CODE/paths.sh"
 . "$SNAPSHOT_REPO/tools/job_code_snapshot.sh"
 cd "$CS_ATLAS_SNAPSHOT"
