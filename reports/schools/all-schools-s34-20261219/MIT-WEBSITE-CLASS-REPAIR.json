@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T10:39:38.107169+00:00",
+  "writtenAt": "2026-12-20T10:42:20.896119+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 15,
-  "unreadRows": 277,
-  "privateProposals": 12,
-  "readRowsWithSourceFollowups": 3,
+  "sourceContextsActuallyRead": 20,
+  "unreadRows": 272,
+  "privateProposals": 16,
+  "readRowsWithSourceFollowups": 4,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -179,7 +179,64 @@
       "sourceRegisterFingerprint": "a7fc5ddb871ab892",
       "sourceSha256": "0fccb59be0cff8e648e3c032ccb38291da1d671b3e9861fba44bcb1001722ff7",
       "sourceUrl": "https://www.mit.edu/~abobu/"
+    },
+    {
+      "name": "Andrew Lo",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Director, MIT Laboratory for Financial Engineering",
+      "notes": "Actual named owned alo.mit.edu site explicitly identifies Lo, MIT Sloan professorship and laboratory directorship, with Students navigation and own-student framing. Retain native dedicated-host lab classification; do not treat every institute affiliation as an individual lab or infer appointment/student completeness.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "5a6e9763d3bfd9c3",
+      "sourceSha256": "6367795562357e9e98741cfe3517fd7231c2fb53668be2ac1b726f76dad3d953",
+      "sourceUrl": "https://alo.mit.edu/"
+    },
+    {
+      "name": "Ankur Moitra",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Ankur Moitra's Homepage",
+      "notes": "Actual captured source is his named academic homepage on the shared people.csail host; generic Theory of Computation/ML/Statistics memberships and research-group navigation are not themselves proof of an own lab heading or actual own roster in this source. Correct the selected-page lab label to personal fallback while retaining named affiliations and linked group leads. No global absence claim.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "60db033cecb66c31",
+      "sourceSha256": "e6a28fe8b4c479b52cfde0b896774ec8c637b97519208436a82deaf96927b27b",
+      "sourceUrl": "http://people.csail.mit.edu/moitra/"
+    },
+    {
+      "name": "Antonio Torralba",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Antonio Torralba Lab Members Research News Datasets Publications Gallery",
+      "notes": "Actual torralbalab source identifies MIT/CSAIL/EECS, owner and named Lab Members with grad-student/postdoc labels. Selected nonpersonal lab path and actual own roster support lab-site classification. Preserve AI+D administrative role separately; website coverage supplies no student admission or publication-completeness verdict.",
+      "listsMembers": true,
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "bd41586d5e7dd277",
+      "sourceSha256": "2c09686a3d124a7dd0ae82e54fc5d1f4931f32ecaa60f53cce54591f70be6fa1",
+      "sourceUrl": "https://groups.csail.mit.edu/vision/torralbalab/"
+    },
+    {
+      "name": "Aram W. Harrow",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Aram Harrow Professor of Physics Center for Theoretical Physics",
+      "notes": "Actual named MIT/~aram academic homepage has own current/former PhD roster and academic contact/history. Native personal-path precedence keeps PI-homepage classification even with actual members. Recruiting for2027 does not establish a2026 new member or an employment interval.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "67ddacc7cedec9ae",
+      "sourceSha256": "0fe465ae1ad5f8dbc192cde64e9904da2719bcbb86309f0eeb4ed34adea7b1a9",
+      "sourceUrl": "http://www.mit.edu/~aram/"
+    },
+    {
+      "name": "Armando Solar-Lezama",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Armando Solar-Lezama Professor",
+      "notes": "Actual selected CSAIL/user/1792 page is an institutional PI profile, not yet an eligible custom homepage. Its verified original has Website href http://people.csail.mit.edu/asolar/ and a Computer-Aided Programming research-group link. Resolve those actual links through existing caches/native permissions; do not call the profile a homepage or assert no website exists.",
+      "discoveredWebsite": "http://people.csail.mit.edu/asolar/",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "8cf6980cda2ac0b4",
+      "sourceSha256": "2d50783e0abb814893deecd94fbe4633d044c4eea6c1f4cb1d9fd7437e477d5b",
+      "sourceUrl": "http://www.csail.mit.edu/user/1792"
     }
   ],
-  "limitation": "Initial private source-reading notes only. Remaining277 rows are unread; three read rows need more source work. Twelve proposals have no canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
+  "limitation": "Initial private source-reading notes only. Remaining272 rows are unread; four read rows need more source work. Sixteen proposals have no canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
 }
