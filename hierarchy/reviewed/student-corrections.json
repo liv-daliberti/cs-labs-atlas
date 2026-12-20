@@ -161358,5 +161358,203 @@
     "reviewed_by": "codex-epfl-v2-recall-review-20261220",
     "reviewed_on": "2026-12-20T17:26:02.196028+00:00",
     "case_id": "Yusuf Leblebici|ext:epfl:duygu-kostak|R10-consolidated-correction"
+  },
+  {
+    "school": "epfl",
+    "pi": "Mahsa Shoaran",
+    "student": "ext:epfl:cong-ding",
+    "action": "replace_relations",
+    "expected_member_sha256": "8a078a5aa66daa682f6981e444f1365e5101e85261312aa6cb310f9f606c1792",
+    "reason": "Separate own2023doctoral current card, existing explicit2024completed-PhD point, and own2025postdoc-section Scientist card. Remove borrowed2023date from the later postdoc episode. Preserve2024role/year/source with a literal own anchor quote replacing its composite heading excerpt. Observation points are not programme boundaries or continuous intervals.",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20230606014417id_/https://www.epfl.ch/labs/inl/inl/people/",
+        "sha256": "15b62f1d96005d01d57fbd3d2be98f294f87b730bb07df6f00599b46ec672718",
+        "quote": "Cong Ding Position Doctoral Assistant"
+      },
+      {
+        "url": "https://people.epfl.ch/mahsa.shoaran?lang=en",
+        "sha256": "724299788bcc367a88c0d120e39e37916edee3516d1cba34a42f17f9fadd9d0d",
+        "quote": "Cong Ding (2024)"
+      },
+      {
+        "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+        "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+        "quote": "Cong Ding Position Scientist"
+      }
+    ],
+    "relations": [
+      {
+        "type": "researched_membership",
+        "role": "phd",
+        "years": [
+          2023
+        ],
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20230606014417id_/https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "15b62f1d96005d01d57fbd3d2be98f294f87b730bb07df6f00599b46ec672718",
+            "quote": "Cong Ding Position Doctoral Assistant"
+          }
+        ]
+      },
+      {
+        "type": "researched_advising",
+        "years": [
+          2024,
+          2024
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://people.epfl.ch/mahsa.shoaran?lang=en",
+            "sha256": "724299788bcc367a88c0d120e39e37916edee3516d1cba34a42f17f9fadd9d0d",
+            "quote": "Cong Ding (2024)"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "role": "postdoc",
+        "years": [
+          2025
+        ],
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+            "quote": "Cong Ding Position Scientist"
+          }
+        ]
+      }
+    ],
+    "roles": [
+      "phd",
+      "postdoc"
+    ],
+    "source_holds": [
+      {
+        "reason": "Retain full original source/before-state provenance; no personal membership year inferred from undated alumni, no continuous programme span, no new identity admission.",
+        "independent_source_fact_report": "independent-r10-inl-guest-role-source-facts.json",
+        "independent_source_fact_sha256": "45e8833f2da8d53ec734fe7e538f628c42b50867f4827086d3fa742399db57c4"
+      }
+    ],
+    "proposal_sha256": "bee26fbddbb7a15557a6099d40992b3aa378b594f4df2871629b5957db4b5b9d",
+    "independent_review_sha256": "2401e9d74d0699e3a7fcfd4a5a81844ff8a57a489a44a3217f17855b6e28eca8",
+    "reviewed_by": "codex-epfl-v2-recall-review-20261220",
+    "reviewed_on": "2026-12-20T18:33:33.766030+00:00",
+    "case_id": "Mahsa Shoaran|ext:epfl:cong-ding|R11-consolidated-correction"
+  },
+  {
+    "school": "epfl",
+    "pi": "Mahsa Shoaran",
+    "student": "ext:epfl:seokho-yun",
+    "action": "replace_relations",
+    "expected_member_sha256": "340bfe51885ff2aa7af94c0988853691813462bf4ec9565fbac6df40730c42b4",
+    "reason": "Own dated2025 current student card supplies the EPFL INL observation; the same full-name own alumni row supplies Guest PhD subtype. Canonical visiting membership, without personal advising or a permanent EPFL doctoral programme. Undated alumni capture supplies no2026membership date.",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+        "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+        "quote": "Seokho Yun"
+      },
+      {
+        "url": "https://www.epfl.ch/labs/inl/inl/people/",
+        "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+        "quote": "Seokho Yun Guest PhD student"
+      }
+    ],
+    "relations": [
+      {
+        "type": "researched_membership",
+        "role": "visiting",
+        "years": [
+          2025
+        ],
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+            "quote": "Seokho Yun"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+            "quote": "Seokho Yun Guest PhD student"
+          }
+        ]
+      }
+    ],
+    "roles": [
+      "visiting"
+    ],
+    "source_holds": [
+      {
+        "reason": "Retain full original source/before-state provenance; no personal membership year inferred from undated alumni, no continuous programme span, no new identity admission.",
+        "independent_source_fact_report": "independent-r10-inl-guest-role-source-facts.json",
+        "independent_source_fact_sha256": "45e8833f2da8d53ec734fe7e538f628c42b50867f4827086d3fa742399db57c4"
+      }
+    ],
+    "proposal_sha256": "bee26fbddbb7a15557a6099d40992b3aa378b594f4df2871629b5957db4b5b9d",
+    "independent_review_sha256": "2401e9d74d0699e3a7fcfd4a5a81844ff8a57a489a44a3217f17855b6e28eca8",
+    "reviewed_by": "codex-epfl-v2-recall-review-20261220",
+    "reviewed_on": "2026-12-20T18:33:33.766030+00:00",
+    "case_id": "Mahsa Shoaran|ext:epfl:seokho-yun|R11-consolidated-correction"
+  },
+  {
+    "school": "epfl",
+    "pi": "Mahsa Shoaran",
+    "student": "ext:epfl:zhongyu-zhao",
+    "action": "replace_relations",
+    "expected_member_sha256": "41e10512f244e1e46ee692c255e0ec1a75b7c2bbf2c184c7e69bdc35e9cf167c",
+    "reason": "Own dated2025 current student card supplies the EPFL INL observation; the same full-name own alumni row supplies Guest PhD subtype. Canonical visiting membership, without personal advising or a permanent EPFL doctoral programme. Undated alumni capture supplies no2026membership date.",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+        "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+        "quote": "Zhongyu Zhao"
+      },
+      {
+        "url": "https://www.epfl.ch/labs/inl/inl/people/",
+        "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+        "quote": "Zhongyu Zhao Guest PhD student"
+      }
+    ],
+    "relations": [
+      {
+        "type": "researched_membership",
+        "role": "visiting",
+        "years": [
+          2025
+        ],
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+            "quote": "Zhongyu Zhao"
+          },
+          {
+            "url": "https://www.epfl.ch/labs/inl/inl/people/",
+            "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+            "quote": "Zhongyu Zhao Guest PhD student"
+          }
+        ]
+      }
+    ],
+    "roles": [
+      "visiting"
+    ],
+    "source_holds": [
+      {
+        "reason": "Retain full original source/before-state provenance; no personal membership year inferred from undated alumni, no continuous programme span, no new identity admission.",
+        "independent_source_fact_report": "independent-r10-inl-guest-role-source-facts.json",
+        "independent_source_fact_sha256": "45e8833f2da8d53ec734fe7e538f628c42b50867f4827086d3fa742399db57c4"
+      }
+    ],
+    "proposal_sha256": "bee26fbddbb7a15557a6099d40992b3aa378b594f4df2871629b5957db4b5b9d",
+    "independent_review_sha256": "2401e9d74d0699e3a7fcfd4a5a81844ff8a57a489a44a3217f17855b6e28eca8",
+    "reviewed_by": "codex-epfl-v2-recall-review-20261220",
+    "reviewed_on": "2026-12-20T18:33:33.766030+00:00",
+    "case_id": "Mahsa Shoaran|ext:epfl:zhongyu-zhao|R11-consolidated-correction"
   }
 ]

@@ -9,6 +9,13 @@ set -euo pipefail
 : "${EPFL_REPO_CHECK_DATA_ROOT:?existing canonical data root required}"
 : "${EPFL_REPO_CHECK_RUN:?new report directory required}"
 : "${SNAPSHOT_REPO:?committed code source required}"
+# GNU tac and simulated snapshot tests also need writable temporary space.
+# Keep it outside the atlas-code prefix used by the extraction-fallback test.
+check_temp=$(mktemp -d "/dev/shm/atlas-test-tmp-${USER}-${SLURM_JOB_ID}.XXXXXX")
+export TMPDIR="$check_temp"
+trap 'if declare -F snapshot_remove >/dev/null; then snapshot_remove; fi; rm -rf -- "$check_temp"' EXIT
+printf 'temporary space probe\n' > "$TMPDIR/.write-probe"
+rm "$TMPDIR/.write-probe"
 export CS_ATLAS_CODE="$EPFL_REPO_CHECK_DATA_ROOT"
 . "$SNAPSHOT_REPO/paths.sh"
 . "$SNAPSHOT_REPO/tools/job_code_snapshot.sh"
@@ -27,7 +34,7 @@ for check in preflight focused test lint charters; do
     set +e
     case "$check" in
         preflight) bin/atlas closeout preflight epfl --tests > "$EPFL_REPO_CHECK_RUN/$check.log" 2>&1 ;;
-        focused) bin/atlas test tests/test_school_closeout.py tests/test_closeout_audit_refresh.py tests/test_slurm_snapshot.py tests/test_route_school_paths.py tests/test_schemas.py tests/test_visiting.py > "$EPFL_REPO_CHECK_RUN/$check.log" 2>&1 ;;
+        focused) bin/atlas test tests/test_build_order.py tests/test_job_code_snapshot.py tests/test_school_closeout.py tests/test_closeout_audit_refresh.py tests/test_slurm_snapshot.py tests/test_route_school_paths.py tests/test_schemas.py tests/test_visiting.py > "$EPFL_REPO_CHECK_RUN/$check.log" 2>&1 ;;
         *) bin/atlas "$check" > "$EPFL_REPO_CHECK_RUN/$check.log" 2>&1 ;;
     esac
     check_status=$?

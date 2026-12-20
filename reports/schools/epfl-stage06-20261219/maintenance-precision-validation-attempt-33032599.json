@@ -1,0 +1,46 @@
+{
+  "job": 33032599,
+  "producer": "7ab797df62470787695b917d06449f10ef8403ac",
+  "focused_passes": 168,
+  "full_tests": {
+    "passed": 10164,
+    "failed": 3,
+    "skipped": 29
+  },
+  "checks": [
+    {
+      "check": "preflight",
+      "exit_code": 0,
+      "file": "maintenance-precision-33032599.preflight.log",
+      "sha256": "ccbae171f5364b0c6e6c47c20e5cfeb04b837afbdd6c24e740597e4547e6e7d9"
+    },
+    {
+      "check": "focused",
+      "exit_code": 0,
+      "file": "maintenance-precision-33032599.focused.log",
+      "sha256": "eb3c13b6ba12a82a2508ffa135f795ebe08b3f86a66b99b5a20ae6c52aa44650"
+    },
+    {
+      "check": "test",
+      "exit_code": 1,
+      "file": "maintenance-precision-33032599.test.log",
+      "sha256": "c27c67db4841ae7672dd69fbba94d473a010ea5b7a8cffd1d6b683af6ab4b570"
+    },
+    {
+      "check": "lint",
+      "exit_code": 1,
+      "file": "maintenance-precision-33032599.lint.log",
+      "sha256": "ca86a5cbc91e0effc10c4fb114f886b750e36e98261e0f4d2b75fec7f264eba1"
+    },
+    {
+      "check": "charters",
+      "exit_code": 0,
+      "file": "maintenance-precision-33032599.charters.log",
+      "sha256": "5a51d136555cf301b1fc77647967d74e70363c812224c108334d192740c049fa"
+    }
+  ],
+  "cause": "Node /tmp was full. GNU tac could not create a temporary file, producing empty build orders in two tests; Python temp fallback selected the atlas-code directory and accidentally matched the fake-tar fallback test success prefix. No threshold or scientific failure was waived.",
+  "repair": "Use an isolated writable job-owned /dev/shm/atlas-test-tmp directory as TMPDIR before immutable code extraction and tests. Preserve source snapshot/index guards; rerun affected tests and full suite.",
+  "scientific_inputs_changed_by_validation": false,
+  "canonical_promoted": false
+}
