@@ -1064,7 +1064,7 @@ def attach_stored_captures(school, doc):
     return doc
 
 LAB_WORDS = re.compile(r'\b(lab|labs|laboratory|group|research group|team|centre|center|institute|institut|chair|professorship|lehrstuhl|seminar)\b', re.I)
-PERSONAL_PATH = re.compile(r'/(?:~|(?:people|users)/(?!index\.|$)[^/]|person/|persons/|personal/|profile|staff/|bio\b)', re.I)   # directory roots/indexes can be group pages; /people/<slug> and /Users/<slug> are personal
+PERSONAL_PATH = re.compile(r'/(?:~|(?:people|users|persons?)/(?!index\.|$)[^/]|personal/|profile|staff/|bio\b)', re.I)   # directory roots/indexes can be group pages; an individual slug is personal
 GENERIC_HOST_LABELS = {'www', 'people', 'pages', 'web', 'sites', 'home', 'homepages', 'blog', 'faculty', 'mitmgmtfaculty', 'voices', 'en', 'de'}
 
 

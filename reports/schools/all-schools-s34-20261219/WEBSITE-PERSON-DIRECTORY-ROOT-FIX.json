@@ -1,0 +1,30 @@
+{
+  "writtenAt": "2026-12-20T15:10:11.328237+00:00",
+  "sourceAuthor": "codex-all-schools-s34-1219",
+  "actualCase": {
+    "url": "https://education.mit.edu/person/",
+    "sha256": "9c08dfc99a4ebd9632009e7b20eedef90755b7f0836a79d566d33ea7a9e1b8e6",
+    "sourceJob": "33028931",
+    "title": "People – MIT Scheller Teacher Education Program",
+    "ownerQuote": "Eric Klopfer Professor and Director of STEP/TEA",
+    "qualification": "Actual whole team directory, not an individual biography. No new own lab/adviser/member/appointment admissions."
+  },
+  "change": "Apply the existing people/users directory-root and directory-index exception equally to person/persons. An individual slug remains personal, including an earlier individual slug before a nested group/member path. Group heading or real member list/dedicated-host rules still determine a lab_site; an empty generic directory is not automatically a lab.",
+  "baselineRegression": {
+    "command": "python -m pytest tests/test_lab_websites.py -k team_directory_root -q",
+    "exitCode": 1,
+    "failed": 5,
+    "passed": 3
+  },
+  "after": {
+    "command": "python -m pytest tests/test_lab_websites.py -q",
+    "exitCode": 0,
+    "passed": 77,
+    "scope": "Entire native website test file, with 8 regression cases; ruff targeted and git diff --check pass."
+  },
+  "canonicalWrites": 0,
+  "independentScientificVerdicts": 0,
+  "fullIntegrationComplete": false,
+  "newOwnerNameWaivers": false,
+  "newVerificationBypass": false
+}

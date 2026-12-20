@@ -6,6 +6,24 @@ import pytest
 import lab_websites as W
 
 
+@pytest.mark.parametrize('path, expected', [
+    ('/person/', 'lab_site'),
+    ('/PERSON/', 'lab_site'),
+    ('/person/index.html', 'lab_site'),
+    ('/persons/', 'lab_site'),
+    ('/persons/index.htm', 'lab_site'),
+    ('/person/ada/', 'pi_homepage'),
+    ('/persons/ada', 'pi_homepage'),
+    ('/person/ada/people/', 'pi_homepage'),
+])
+def test_team_directory_root_is_not_an_individual_person_page(path, expected):
+    """STEP's actual /person/ endpoint is its whole team, including its director."""
+    url = 'https://education.mit.edu' + path
+    assert W.site_kind(url, 'Our Team', domains=('mit.edu',), lists_members=True) == expected
+    review = dict(url=url, note='group heading: Our Team; lists members: True')
+    assert W.reviewed_site_kind(review, domains=('mit.edu',)) == expected
+
+
 @pytest.mark.parametrize('destination', ['https://expired.example/', 'https://other-university.edu/ada'])
 def test_redirect_without_school_tie_cannot_assert_pi_departure(tmp_path, monkeypatch, destination):
     import hashlib
