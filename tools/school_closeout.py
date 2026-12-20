@@ -1,13 +1,14 @@
 """One reusable school closeout: repairs -> sealed inputs -> native job -> reviews.
 
 atlas closeout stages SCHOOL [--json]
-atlas closeout plan SCHOOL
+atlas closeout plan SCHOOL [--through 6]
+atlas closeout preflight SCHOOL [--tests]
 atlas closeout research SCHOOL [--previous FILE] [--out FILE] [--json]
 atlas closeout research SCHOOL --previous FILE --reviews FILE --out FILE
 atlas closeout research-batch SCHOOL [--previous FILE] [--batch-size 20] [--out FILE]
-atlas closeout seal SCHOOL --run-dir DIR --repairs FILE
+atlas closeout seal SCHOOL [--through 6] --run-dir DIR --repairs FILE
 atlas closeout submit SCHOOL --run-dir DIR
-atlas closeout status|certify|draw SCHOOL --run-dir DIR
+atlas closeout status|certify|draw|finish SCHOOL --run-dir DIR
 
 Uses the existing builder, audits, gates and recall rules. Never accepts a
 review, changes a threshold, publishes, or repairs scientific inputs itself.
@@ -21,6 +22,8 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import shutil
+import sqlite3
 import subprocess
 import sys
 
@@ -100,7 +103,7 @@ def code_commit():
         ['git', '-C', str(CODE), 'rev-parse', 'HEAD'], text=True).strip()
 
 
-def stage_board(school, evaluate=None):
+def stage_board(school, evaluate=None, through=None):
     """All current gates, explicit prerequisites, and one next eligible stage.
 
     This evaluates the selected data root; it never substitutes recorded main
@@ -109,13 +112,14 @@ def stage_board(school, evaluate=None):
     import stage_gate as G
     evaluate = evaluate or G.evaluate
     results = {}
-    for stage in STAGES:
+    selected = {n: value for n, value in STAGES.items() if through is None or n <= through}
+    for stage in selected:
         try:
             results[stage] = evaluate(school, str(stage))
         except (OSError, ValueError, KeyError) as exc:
             results[stage] = dict(gate='unmeasured', items=[str(exc)])
     complete, rows = set(), []
-    for stage, (label, requires, action) in STAGES.items():
+    for stage, (label, requires, action) in selected.items():
         result = results[stage]
         waiting = [n for n in requires if n not in complete]
         if result.get('gate') in ('pass', 'waived') and not waiting:
@@ -129,6 +133,8 @@ def stage_board(school, evaluate=None):
     eligible = [r for r in rows if r['stage'] not in complete and not r['blocked_by']]
     return dict(school=school, data_root=str(P.CODE), hierarchy=str(P.HIERARCHY), code_commit=code_commit(),
                 stages=rows, next_stage=eligible[0]['stage'] if eligible else None,
+                requested_through=through,
+                requested_ready=all(r['gate'] == 'pass' and not r['findings'] for r in rows),
                 native_ready=all(n in complete for n in GATES),
                 research_ready=all(n in complete for n in range(10)),
                 publication_note='Stage 10 is the formal research release. A separately verified interim website snapshot is a distinct milestone.')
@@ -161,6 +167,57 @@ def source_preflight(school, evaluate=None):
         except (OSError, ValueError, KeyError) as exc:
             results[str(stage)] = dict(stage=stage, gate='fail', items=['Gate evaluation failed: ' + str(exc)])
     return results
+
+
+def environment_preflight(school, tests=False):
+    """Find missing build inputs and test prerequisites before spending a job."""
+    from pihier import preflight
+    findings = [f'{path}: {why}' for path, why in preflight.problems(school)]
+    if tests:
+        import data_dictionary
+        git = subprocess.run(['git', '-C', str(CODE), 'rev-parse', '--is-inside-work-tree'],
+                             capture_output=True, text=True)
+        if git.returncode or git.stdout.strip() != 'true':
+            findings.append('Tests need a real Git checkout; a code archive has no tracked-file index.')
+        if (CODE / 'docs/DATA-DICTIONARY.md').read_text() != data_dictionary.render(CODE / 'schemas'):
+            findings.append('Generated data dictionary differs from the schemas; regenerate it before the suite.')
+        # This is ignored data for a tracked source toolkit, not per-school data.
+        relative = Path('hierarchy/labpage-tools-epfl-berkeley/name_lexicon.json')
+        if not any((root / relative).is_file() for root in (CODE, Path(P.CODE))):
+            findings.append('Name lexicon missing from both code and data roots; restore the existing data fallback.')
+    return dict(school=school, code_root=str(CODE), data_root=str(P.CODE),
+                test_prerequisites_checked=tests, findings=findings, ready=not findings)
+
+
+def private_stage06_outputs(school):
+    """Released-school maintenance must never build through canonical symlinks."""
+    root = Path(P.CODE).resolve()
+    if not root.is_relative_to(Path(P.SCRATCH).resolve()):
+        raise ValueError('Stages0-6 closeout requires a private candidate under scratch')
+    names = OUTPUTS['build'] + OUTPUTS['diagnose'] + OUTPUTS['students'] + ('student-recall-check.json', 'audit-students.json')
+    paths = [Path(P.data(name, school)) for name in names] + [Path(P.data('student-audit.json'))]
+    if any(not path.resolve().is_relative_to(root) for path in paths):
+        raise ValueError('Stages0-6 outputs must all resolve inside the private candidate')
+
+
+def outcome_metrics(seal, state):
+    """Count remaining work and native executions, never report volume."""
+    cases = seal.get('repairs', {}).get('cases', [])
+    unresolved = {case.get('source_family') or case.get('binding', {}).get('url') or case['id']
+                  for case in cases if case.get('status') != 'resolved'}
+    gates = state.get('final_gates') or state.get('gates', {})
+    remaining = sum(max(len(g.get('unwaived_items', g.get('items', []))), int(g.get('gate') != 'pass'),
+                        g.get('open') or 0) for g in gates.values()) if gates else None
+    started = seal.get('created')
+    elapsed = None
+    if started:
+        elapsed = max(0, int((datetime.datetime.fromisoformat(state.get('finished') or now())
+                              - datetime.datetime.fromisoformat(started)).total_seconds()))
+    return dict(remaining_requirements=remaining, unresolved_source_classes=len(unresolved),
+                qualified_source_holds=sum(case.get('decision') == 'hold' or case.get('disposition') == 'held' for case in cases),
+                repair_cases=len(cases), native_builds=state.get('native_builds', 0),
+                elapsed_seconds_since_seal=elapsed,
+                review_status=state['status'], canonical_promoted=False)
 
 
 def input_specs(school):
@@ -233,10 +290,14 @@ def repair_cases(path, school):
     return board
 
 
-def seal_run(school, directory, repairs):
+def seal_run(school, directory, repairs, through=None):
     import school_config as S
     from pihier import preflight
-    if S.get(school).get('status') != 'onboarding':
+    if through not in (None, 6):
+        raise ValueError('Native closeout supports the existing research scope or explicit --through 6')
+    if through == 6:
+        private_stage06_outputs(school)
+    elif S.get(school).get('status') != 'onboarding':
         raise ValueError('Closeout writes only onboarding schools')
     preflight.check(school)
     sources = source_preflight(school)
@@ -257,10 +318,11 @@ def seal_run(school, directory, repairs):
     inputs = {name: dict(spec, fingerprint=fingerprint(name, spec['content'])) for name, spec in specs.items()}
     seal = dict(schema=1, school=school, code_commit=code_commit(), created=now(), data_root=str(P.CODE),
                 hierarchy=str(P.HIERARCHY), school_configs=str(P.SCHOOL_CONFIGS), inputs=inputs, repairs=board,
-                charter=fingerprint(P.SCHOOL_CONFIGS / (school + '.toml')), source_preflight=sources)
+                charter=fingerprint(P.SCHOOL_CONFIGS / (school + '.toml')), source_preflight=sources,
+                through=through, scope_frozen=True)
     Path(directory).mkdir(parents=True)
     write(Path(directory) / 'inputs.json', seal)
-    write(Path(directory) / 'state.json', dict(status='sealed', phases=[], artifacts={}, submissions=[]))
+    write(Path(directory) / 'state.json', dict(status='sealed', phases=[], artifacts={}, submissions=[], native_builds=0))
     return seal
 
 
@@ -368,7 +430,7 @@ def capture_outputs(school, phase):
 
 def resume_index(state):
     """Restart at the producer of a changed output, preserving earlier work."""
-    names = list(OUTPUTS)
+    names = state.get('phase_names', list(OUTPUTS))
     done = state['phases']
     start = len(done)
     # Some later phases update an earlier product (ledger attaches copies data).
@@ -385,6 +447,10 @@ def worker(school, directory, run=subprocess.run, evaluate=None):
     directory = Path(directory)
     seal = validate_seal(school, directory)
     state = read(directory / 'state.json')
+    stage06 = seal.get('through') == 6
+    if stage06:
+        private_stage06_outputs(school)
+        state['phase_names'] = ['build', 'diagnose', 'students']
     sources = source_preflight(school, evaluate)
     if any(result.get('gate') not in ('pass', 'waived') for result in sources.values()):
         state.update(status='preflight_failed', gates=sources, ready_for_reviews=False,
@@ -393,10 +459,35 @@ def worker(school, directory, run=subprocess.run, evaluate=None):
         return state
     start = resume_index(state)
     state['phases'] = state['phases'][:start]
+    state.pop('final_gates', None)
+    state.pop('finished', None)
     state.update(status='running', job=os.environ.get('SLURM_JOB_ID'), gates={}, ready_for_reviews=False)
     write(directory / 'state.json', state)
-    for name, argv in phases(school)[start:]:
+    selected = [(name, argv) for name, argv in phases(school) if name in state.get('phase_names', OUTPUTS)]
+    for name, argv in selected[start:]:
         validate_seal(school, directory)
+        if name == 'build':
+            if stage06 and not (directory / 'native-before').exists():
+                history = directory / 'native-before'
+                temporary = directory / '.native-before.part'
+                if temporary.exists():
+                    raise ValueError('Incomplete native preservation exists; inspect it before resuming')
+                temporary.mkdir()
+                preserved = {}
+                for product in dict.fromkeys(OUTPUTS['build'] + OUTPUTS['diagnose'] + OUTPUTS['students']):
+                    source = Path(P.data(product, school))
+                    if source.is_file():
+                        target = temporary / product
+                        shutil.copy2(source, target)
+                        if fingerprint(source) != fingerprint(target):
+                            raise ValueError('Native product changed during preservation: ' + product)
+                        preserved[product] = dict(path=str(history / product), **fingerprint(target))
+                write(temporary / 'products.json', preserved)
+                temporary.rename(history)
+            if stage06:
+                state['previous_native_products'] = read(directory / 'native-before/products.json')
+            state['native_builds'] = state.get('native_builds', 0) + 1
+            write(directory / 'state.json', state)
         with (directory / (name + '.log')).open('a') as log:
             result = run(argv, stdout=log, stderr=subprocess.STDOUT, cwd=str(P.CODE))
         if result.returncode:
@@ -416,7 +507,7 @@ def worker(school, directory, run=subprocess.run, evaluate=None):
     # Collect ALL gate findings on this one build instead of discovering a new
     # gate only after each expensive rebuild. Human review gates stay separate.
     state['gates'] = dict(sources)
-    for stage in GATES:
+    for stage in (range(7) if stage06 else GATES):
         if stage in SOURCE_GATES:
             continue
         try:
@@ -424,8 +515,11 @@ def worker(school, directory, run=subprocess.run, evaluate=None):
         except (OSError, ValueError, KeyError) as exc:
             state['gates'][str(stage)] = dict(stage=stage, gate='fail', items=['Gate evaluation failed: ' + str(exc)])
     validate_seal(school, directory)
-    state.update(status='awaiting_completion' if all(g['gate'] in ('pass', 'waived') for g in state['gates'].values()) else 'gate_failed',
+    prerequisites = [state['gates'][str(n)] for n in range(6)] if stage06 else list(state['gates'].values())
+    passed = all(g.get('gate') == 'pass' and not g.get('open') and not g.get('waived_items') for g in prerequisites) if stage06 else all(g['gate'] in ('pass', 'waived') for g in prerequisites)
+    state.update(status='awaiting_completion' if passed else 'gate_failed',
                  completed=now())
+    state['metrics'] = outcome_metrics(seal, state)
     write(directory / 'state.json', state)
     return state
 
@@ -434,7 +528,7 @@ def certify(school, directory, run=subprocess.run):
     validate_seal(school, directory)
     directory = Path(directory)
     state = read(directory / 'state.json')
-    if state['status'] not in ('awaiting_completion', 'review_ready') or resume_index(state) != len(OUTPUTS):
+    if state['status'] not in ('awaiting_completion', 'review_ready') or resume_index(state) != len(state.get('phase_names', OUTPUTS)):
         raise ValueError('Native outputs/gates are incomplete or changed; inspect state.json')
     job = state.get('job')
     if not job or not str(job).isdigit():
@@ -466,14 +560,16 @@ def submission_available(state, run=subprocess.run):
 def draw_once(school, directory, drawn_by):
     import student_recall as R
     directory = Path(directory)
-    validate_seal(school, directory)
+    seal = validate_seal(school, directory)
     state = read(directory / 'state.json')
-    if not state.get('ready_for_reviews') or resume_index(state) != len(OUTPUTS):
+    if not state.get('ready_for_reviews') or resume_index(state) != len(state.get('phase_names', OUTPUTS)):
         raise ValueError('Certify the completed native job before drawing the review')
     original = directory / 'draw-original.json'
     if original.exists():
         if fingerprint(original) != state.get('draw_fingerprint'):
             raise ValueError('Original review draw changed; restore the preserved draw before resuming')
+        if seal.get('through') == 6 and fingerprint(directory / 'precision-original.json') != state.get('precision_draw_fingerprint'):
+            raise ValueError('Original precision draw changed; restore it before resuming')
         return read(original)  # resume the same draw; never rotate its sample
     worksheet = Path(P.data_w('student-recall-check.json', school))
     if worksheet.exists():
@@ -484,6 +580,30 @@ def draw_once(school, directory, drawn_by):
         if worksheet.is_symlink():
             worksheet.unlink()
             worksheet.write_bytes(prior)
+    if seal.get('through') == 6:
+        import evidence_store as E
+        import stage_audit as A
+        if E.source_of(school) == 'store':
+            store = E.store_path(school).resolve()
+            if not os.environ.get('CS_ATLAS_EVIDENCE_DIR') or not store.is_relative_to(Path(P.SCRATCH).resolve()):
+                raise ValueError('Draw maintenance audits in a private evidence-store copy under scratch')
+            backup = directory / 'private-audit-before-draw.sqlite'
+            if not backup.exists():
+                with sqlite3.connect(store.as_uri() + '?mode=ro', uri=True) as src, sqlite3.connect(backup) as dst:
+                    src.backup(dst)
+                    if dst.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
+                        raise ValueError('Private audit backup failed its integrity check')
+        population = {key: value[0] for key, value in A.population(school, 'students').items()}
+        seed = hashlib.sha256(json.dumps(population, sort_keys=True).encode()).hexdigest()[:16]
+        precision = A.draw(school, 'students', worker=drawn_by, n=50, seed=seed)
+        if precision.get('verdicts') or precision.get('reviewer'):
+            raise ValueError('A judged precision draw already exists on this population; resume that review')
+        precision_path = directory / 'precision-original.json'
+        if precision_path.exists() and read(precision_path) != precision:
+            raise ValueError('A different precision draw already exists; preserve it')
+        write(precision_path, precision)
+        state['precision_draw_fingerprint'] = fingerprint(precision_path)
+        write(directory / 'state.json', state)
     record = R.draw(school, drawn_by=drawn_by)
     write(original, record)
     state['draw_fingerprint'] = fingerprint(original)
@@ -491,9 +611,28 @@ def draw_once(school, directory, drawn_by):
     return record
 
 
+def finish_stage06(school, directory, evaluate=None):
+    """Check fresh existing audit gates; this never accepts reviews or promotes."""
+    import stage_gate
+    seal = validate_seal(school, directory)
+    state = read(Path(directory) / 'state.json')
+    if seal.get('through') != 6 or not state.get('ready_for_reviews') or resume_index(state) != len(state.get('phase_names', OUTPUTS)):
+        raise ValueError('Finish requires a certified stages0-6 candidate with unchanged outputs')
+    evaluate = evaluate or stage_gate.evaluate
+    state['final_gates'] = {str(n): evaluate(school, str(n)) for n in range(7)}
+    passed = all(g.get('gate') == 'pass' and not g.get('open') and not g.get('waived_items') and not g.get('waiver')
+                 for g in state['final_gates'].values())
+    state.update(status='ready_for_promotion' if passed else 'review_failed')
+    if passed:
+        state['finished'] = now()
+    state['metrics'] = outcome_metrics(seal, state)
+    write(Path(directory) / 'state.json', state)
+    return state
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['stages', 'plan', 'research', 'research-batch', 'seal', 'submit', 'worker', 'status', 'certify', 'draw', 'fork-audits'])
+    parser.add_argument('command', choices=['stages', 'plan', 'preflight', 'research', 'research-batch', 'seal', 'submit', 'worker', 'status', 'certify', 'draw', 'finish', 'fork-audits'])
     parser.add_argument('school')
     parser.add_argument('--run-dir', type=Path)
     parser.add_argument('--repairs', type=Path)
@@ -504,6 +643,8 @@ def main(argv=None):
     parser.add_argument('--reviews', type=Path, help='Explicit whole-source decisions with exact current case bindings and receipt hashes')
     parser.add_argument('--batch-size', type=int, default=20, help='Maximum distinct sources in a research batch')
     parser.add_argument('--from-run', type=Path, help='Completed parent for a strictly audit-only refresh')
+    parser.add_argument('--through', type=int, choices=[6], help='Private stages0-6 maintenance, including released schools; no copies/ledger work')
+    parser.add_argument('--tests', action='store_true', help='Also preflight Git metadata, schema documentation and existing name lexicon')
     args = parser.parse_args(argv)
     try:
         if args.reviews and args.command != 'research':
@@ -526,19 +667,24 @@ def main(argv=None):
                   else research_plan.render(board))
             return 0
         if args.command == 'stages':
-            board = stage_board(args.school)
+            board = stage_board(args.school, through=args.through)
             print(json.dumps(board, indent=2) if args.json else render_stages(board))
             return 0
+        if args.command == 'preflight':
+            result = environment_preflight(args.school, tests=args.tests)
+            print(json.dumps(result, indent=2))
+            return 0 if result['ready'] else 1
         if args.command == 'plan':
             print(json.dumps(dict(school=args.school, data_root=str(P.CODE), code_commit=code_commit(),
-                                  phases=[dict(name=n, argv=a) for n, a in phases(args.school)], gates=GATES,
+                                  phases=[dict(name=n, argv=a) for n, a in phases(args.school) if args.through != 6 or n in ('build', 'diagnose', 'students')],
+                                  gates=list(range(7)) if args.through == 6 else GATES,
                                   source_preflight=source_preflight(args.school),
                                   reviews='After certification: one fixed recall draw; fresh independent review; then existing accuracy workflow.'), indent=2))
             return 0
         if not args.run_dir or (args.command == 'seal' and not args.repairs):
             parser.error('--run-dir is required; seal also requires --repairs')
         if args.command == 'seal':
-            result = seal_run(args.school, args.run_dir, args.repairs)
+            result = seal_run(args.school, args.run_dir, args.repairs, through=args.through)
         elif args.command == 'fork-audits':
             if not args.from_run:
                 parser.error('fork-audits requires --from-run')
@@ -547,7 +693,8 @@ def main(argv=None):
             with locked(args.run_dir):
                 if args.command == 'status':
                     seal = read(args.run_dir / 'inputs.json')
-                    result = dict(read(args.run_dir / 'state.json'), changed_inputs=changed_inputs(seal))
+                    state = read(args.run_dir / 'state.json')
+                    result = dict(state, changed_inputs=changed_inputs(seal), metrics=outcome_metrics(seal, state))
                 elif args.command == 'submit':
                     import atlas_pipeline as AP
                     seal = validate_seal(args.school, args.run_dir)
@@ -566,10 +713,12 @@ def main(argv=None):
                     result = worker(args.school, args.run_dir)
                 elif args.command == 'certify':
                     result = certify(args.school, args.run_dir)
+                elif args.command == 'finish':
+                    result = finish_stage06(args.school, args.run_dir)
                 else:
                     result = draw_once(args.school, args.run_dir, args.drawn_by)
         print(json.dumps(result, indent=2, ensure_ascii=False))
-        return 1 if result.get('status') in ('phase_failed', 'gate_failed', 'preflight_failed') else 0
+        return 1 if result.get('status') in ('phase_failed', 'gate_failed', 'preflight_failed', 'review_failed') else 0
     except (ValueError, OSError, KeyError, subprocess.CalledProcessError) as exc:
         print('Closeout stopped: ' + str(exc), file=sys.stderr)
         return 1

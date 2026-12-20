@@ -6,20 +6,20 @@
 #SBATCH --time=00:50:00
 #SBATCH --exclude=node302,node014,node805,node808
 set -euo pipefail
-: "${EPFL_REPO_CHECK_CODE:?detached committed test worktree required}"
 : "${EPFL_REPO_CHECK_DATA_ROOT:?existing canonical data root required}"
 : "${EPFL_REPO_CHECK_RUN:?new report directory required}"
-: "${CS_ATLAS_SNAPSHOT_COMMIT:?exact code pin required}"
-cd "$EPFL_REPO_CHECK_CODE"
-test "$(git rev-parse HEAD)" = "$CS_ATLAS_SNAPSHOT_COMMIT"
-git diff --quiet
-git diff --cached --quiet
+: "${SNAPSHOT_REPO:?committed code source required}"
 export CS_ATLAS_CODE="$EPFL_REPO_CHECK_DATA_ROOT"
-export CS_ATLAS_TOOLS="$EPFL_REPO_CHECK_CODE/tools"
-export CS_ATLAS_TESTS="$EPFL_REPO_CHECK_CODE/tests"
-export CS_ATLAS_VENDOR="$EPFL_REPO_CHECK_CODE/vendor"
-export CS_ATLAS_SCHOOL_CONFIGS="$EPFL_REPO_CHECK_CODE/schools"
-. "$EPFL_REPO_CHECK_CODE/paths.sh"
+. "$SNAPSHOT_REPO/paths.sh"
+. "$SNAPSHOT_REPO/tools/job_code_snapshot.sh"
+cd "$CS_ATLAS_SNAPSHOT"
+# Tests that enumerate tracked files need a real index. Reuse immutable Git
+# objects read-only; creating this local index copies no working-tree files.
+git init -q
+snapshot_objects=$(git -C "$SNAPSHOT_REPO" rev-parse --path-format=absolute --git-path objects)
+printf '%s\n' "$snapshot_objects" > .git/objects/info/alternates
+git update-ref --no-deref HEAD "$CS_ATLAS_SNAPSHOT_COMMIT"
+git read-tree "$CS_ATLAS_SNAPSHOT_COMMIT"
 mkdir "$EPFL_REPO_CHECK_RUN"
 printf '%s\n' "$CS_ATLAS_SNAPSHOT_COMMIT" > "$EPFL_REPO_CHECK_RUN/code.commit"
 check_overall=0

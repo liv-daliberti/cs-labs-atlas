@@ -321,3 +321,128 @@ def test_stage_three_homes_are_frozen_before_build_and_recorded_as_artifacts(cas
     with pytest.raises(ValueError, match='Inputs changed'):
         C.worker('u', case.out, run=case.run, evaluate=passing)
     assert case.calls == []
+
+
+def test_stage06_board_measures_only_requested_gates():
+    seen = []
+
+    def measured(school, stage):
+        seen.append(int(stage))
+        return passing(school, stage)
+
+    board = C.stage_board('u', measured, through=6)
+    assert seen == list(range(7))
+    assert board['requested_ready']
+    assert not board['research_ready']
+
+
+def test_stage06_worker_preserves_native_skips_downstream_work_and_requires_fresh_reviews(case, monkeypatch):
+    monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
+    case.seal['through'] = 6
+    old_students = b'{"old":[]}'
+    (case.data / 'students.json').write_bytes(old_students)
+    C.write(case.out / 'inputs.json', case.seal)
+
+    def pending_review(school, stage):
+        return dict(gate='fail' if stage == '6' else 'pass', open=2 if stage == '6' else 0,
+                    items=['Fresh precision and recall required'] if stage == '6' else [])
+
+    state = C.worker('u', case.out, run=case.run, evaluate=pending_review)
+    assert case.calls == ['build', 'diagnose', 'students']
+    assert (case.out / 'native-before/students.json').read_bytes() == old_students
+    assert state['native_builds'] == 1
+    assert state['status'] == 'awaiting_completion'
+    assert state['gates']['6']['gate'] == 'fail'
+    C.certify('u', case.out, run=terminal())
+    failed = C.finish_stage06('u', case.out, pending_review)
+    assert failed['status'] == 'review_failed'
+    assert failed['metrics']['remaining_requirements'] == 2
+    completed = C.finish_stage06('u', case.out, passing)
+    assert completed['status'] == 'ready_for_promotion'
+    assert completed['metrics']['remaining_requirements'] == 0
+    assert not completed['metrics']['canonical_promoted']
+    assert case.calls == ['build', 'diagnose', 'students']
+
+
+def test_stage06_cannot_build_through_a_canonical_output_symlink(tmp_path, monkeypatch):
+    data = tmp_path / 'private'
+    data.mkdir()
+    canonical = tmp_path / 'canonical'
+    canonical.mkdir()
+    (data / 'students.json').symlink_to(canonical / 'students.json')
+    monkeypatch.setattr(C.P, 'CODE', data)
+    monkeypatch.setattr(C.P, 'SCRATCH', tmp_path)
+    monkeypatch.setattr(C.P, 'data', lambda name, *args: data / name)
+    with pytest.raises(ValueError, match='all resolve inside'):
+        C.private_stage06_outputs('u')
+    assert not list(canonical.iterdir())
+
+
+def test_stage06_finish_refuses_authorized_waivers_instead_of_calling_them_passes(case, monkeypatch):
+    monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
+    case.seal['through'] = 6
+    C.write(case.out / 'inputs.json', case.seal)
+    C.worker('u', case.out, run=case.run, evaluate=passing)
+    C.certify('u', case.out, run=terminal())
+
+    def waived(school, stage):
+        return dict(gate='waived' if stage == '4' else 'pass', open=0, items=[])
+
+    assert C.finish_stage06('u', case.out, waived)['status'] == 'review_failed'
+
+
+def test_stage06_seal_accepts_a_released_school_only_in_private_target_scope(tmp_path, monkeypatch):
+    import school_config as S
+    from pihier import preflight
+    data = tmp_path / 'private'
+    data.mkdir()
+    monkeypatch.setattr(C.P, 'CODE', data)
+    monkeypatch.setattr(C.P, 'SCRATCH', tmp_path)
+    monkeypatch.setattr(C.P, 'data', lambda name, *args: data / name)
+    monkeypatch.setattr(S, 'get', lambda school: {'status': 'released'})
+    monkeypatch.setattr(preflight, 'check', lambda school: None)
+    monkeypatch.setattr(C, 'source_preflight', lambda school: {'0': {'gate': 'pass'}, '1': {'gate': 'pass'}})
+    monkeypatch.setattr(C, 'repair_cases', lambda *args: {'school': 'u', 'cases': []})
+    monkeypatch.setattr(C, 'input_specs', lambda school: {})
+    monkeypatch.setattr(C.subprocess, 'check_output', lambda *args, **kwargs: '')
+    monkeypatch.setattr(C, 'code_commit', lambda: 'a' * 40)
+    with pytest.raises(ValueError, match='only onboarding'):
+        C.seal_run('u', tmp_path / 'default', tmp_path / 'repairs.json')
+    seal = C.seal_run('u', tmp_path / 'scoped', tmp_path / 'repairs.json', through=6)
+    assert seal['through'] == 6 and seal['scope_frozen']
+
+
+def test_environment_preflight_catches_the_three_expensive_suite_setup_failures(tmp_path, monkeypatch):
+    import data_dictionary
+    from pihier import preflight
+    code = tmp_path / 'code'
+    (code / 'docs').mkdir(parents=True)
+    (code / 'docs/DATA-DICTIONARY.md').write_text('stale')
+    monkeypatch.setattr(C, 'CODE', code)
+    monkeypatch.setattr(C.P, 'CODE', tmp_path / 'data')
+    monkeypatch.setattr(preflight, 'problems', lambda school: [])
+    monkeypatch.setattr(C.subprocess, 'run', lambda *args, **kwargs: SimpleNamespace(returncode=128, stdout=''))
+    monkeypatch.setattr(data_dictionary, 'render', lambda schemas: 'current')
+    result = C.environment_preflight('u', tests=True)
+    assert not result['ready']
+    assert len(result['findings']) == 3
+    assert any('Git checkout' in value for value in result['findings'])
+    assert any('dictionary' in value for value in result['findings'])
+    assert any('lexicon' in value for value in result['findings'])
+
+
+def test_stage06_draw_refuses_to_write_a_canonical_audit_store(case, monkeypatch):
+    import evidence_store as E
+    import stage_audit as A
+    monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
+    case.seal['through'] = 6
+    C.write(case.out / 'inputs.json', case.seal)
+    C.worker('u', case.out, run=case.run, evaluate=passing)
+    C.certify('u', case.out, run=terminal())
+    monkeypatch.delenv('CS_ATLAS_EVIDENCE_DIR', raising=False)
+    monkeypatch.setattr(E, 'source_of', lambda school: 'store')
+    monkeypatch.setattr(E, 'store_path', lambda school: case.data / 'canonical-evidence.sqlite')
+    monkeypatch.setattr(A, 'draw', lambda *args, **kwargs: pytest.fail('Must not draw into canonical evidence'))
+    with pytest.raises(ValueError, match='private evidence-store copy'):
+        C.draw_once('u', case.out, 'preparer')
+    assert not (case.out / 'draw-original.json').exists()

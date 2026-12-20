@@ -928,6 +928,16 @@ batch, one native run, and one fixed review draw per resulting build.
 
 ### Work in two passes
 
+For school-by-school stages0–6 work, including released schools, use the private
+`atlas closeout seal --through 6` maintenance path described in
+[RUNBOOK.md](RUNBOOK.md#school-by-school-stages-06-maintenance). Diagnose all
+requested gates first, batch each source-family cause, preflight the environment,
+then freeze one candidate through fixed independent audits. Track remaining
+requirements, unresolved source classes, build attempts and elapsed time. Advance
+only after canonical stages0–6 pass with zero open items and no waivers and the
+school’s table observation is refreshed. Optional discoveries remain in a later
+backlog; genuine correctness findings reopen the affected source class.
+
 During the collection/repair pass, finish the source population or source-format
 batch before drawing final recall or accuracy samples. An error in dates,
 roles, school scope, or a template is a reason to inspect all matching rows,

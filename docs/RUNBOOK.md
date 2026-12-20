@@ -275,6 +275,68 @@ and the existing candidate before submitting another expensive chain: code and
 raw stores may have changed separately. After the final build, keep the existing
 fresh sample, independent review and accuracy requirements.
 
+### School-by-school stages 0–6 maintenance
+
+Finish one school before advancing to the next. Use the existing gate definitions;
+completion means every requested gate passes with zero open items and no waivers.
+Released schools use an explicit private maintenance scope; the default research
+closeout retains its onboarding restriction.
+
+1. Run `atlas closeout stages SCHOOL --through 6 --json` against the actual
+   candidate. Collect every failing requirement before repairing. Group the
+   investigated cases by underlying cause and source family in the repair board;
+   use `cause` and `source_family` labels where available. Inventory complete
+   current and dated rosters across the known affected class, rather than fixing
+   only a sampled person. Retain uncertain identities and positive scope holds.
+2. Run `atlas closeout preflight SCHOOL` before a build. Before the full test
+   suite, run `atlas closeout preflight SCHOOL --tests` with that test job's code
+   and data roots: it checks Git metadata, generated schema documentation and the
+   existing ignored name-lexicon fallback as well as required builder inputs.
+   A node-local source archive needs its own real Git index for repository tests;
+   native jobs continue to use the ordinary immutable code snapshot.
+3. Finish the finite source-family batch and independent scientific review.
+   Apply exact approved decisions through the evidence-store API, synchronize
+   the private managed views, and commit the inputs. Each repair-board case must
+   be resolved with a hash-bound receipt. A researched hold can be an explicit
+   disposition; it never establishes absence or authorizes an unsupported claim.
+4. Freeze the candidate with the sequence below. Native work for this scope runs
+   only build, diagnosis and student audit; copies and availability are outside
+   stages 0–6. Earlier native files are preserved before replacement. Source
+   inputs and receipt hashes must remain unchanged through the run. Keep optional
+   discoveries in a separate later backlog; a genuine correctness error preserves
+   the failed candidate and reopens the whole affected source class.
+5. Certify the exact successful Slurm job, then draw the fixed independent
+   precision50 and stratified recall30. For store-sourced schools, set
+   `CS_ATLAS_EVIDENCE_DIR` to the private audit-store copy under scratch only for
+   audit operations. Never use that override to record scientific repairs.
+   Existing draw files and private audit history are preserved; a repeat resumes
+   the original draws. Reuse unchanged source facts, never old final verdicts.
+6. Independently judge the samples using the existing audit tools, then run
+   `finish`. A failing audit remains a failure and starts a new finite repair
+   batch. Passing candidate gates produce `ready_for_promotion`, not publication.
+   Complete controlled landing and promote the exact verified native/audit
+   package, recheck canonical gates0–6, then refresh only that school's table
+   observations while preserving other schools and downstream measurements.
+
+```sh
+bin/atlas closeout seal SCHOOL --through 6 --run-dir RUN --repairs BOARD
+bin/atlas closeout submit SCHOOL --run-dir RUN
+bin/atlas closeout status SCHOOL --run-dir RUN
+bin/atlas closeout certify SCHOOL --run-dir RUN
+# Audit operations use the private audit store for store-sourced schools.
+bin/atlas closeout draw SCHOOL --run-dir RUN
+# Complete independent precision50 and recall30 judgments before finishing.
+bin/atlas closeout finish SCHOOL --run-dir RUN
+```
+
+`status` reports remaining measured requirements (unknown before measurement),
+unresolved source families on the frozen repair board, qualified source holds,
+native build attempts and elapsed seconds since sealing. It does not count
+reports or commits as completed work. Stage6 remains measured and visible while
+waiting for its fresh audits; stages0–5 must pass before certification permits
+those draws. The maintenance path never accepts a review, lowers a bar, merges
+people, records scientific decisions, promotes files or edits a progress table.
+
 `atlas closeout plan <school>` includes the current source preflight. Stages 0
 (charter, access and snapshot) and 1 (historical faculty sources) must pass, or
 carry an existing owner-authorized gate exception, before sealing or running the
