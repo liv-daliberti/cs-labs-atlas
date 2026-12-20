@@ -76,7 +76,10 @@ def main():
                 assert rel['years'] == student['years'] and rel['role'] == student['role']
                 assert rel['sources'] == S.researched_sources(student) + S.reviewed_additional_sources(student) + S.reviewed_additional_sources(dict(additional_sources=student.get('alias_evidence', [])))
             eligible = student_role_ok(row)
-            assert eligible or (case['pi'] == 'Clément Pit-Claudel' and case['name'] == 'Arnaud Daby-Seesaram')
+            unresolved = all(m['student'].get('student_status_unresolved') is True
+                             and m['student'].get('reason_code') == 'hosted_predoctoral_degree_and_student_status_unproven'
+                             for m in case['memberships'])
+            assert eligible or unresolved, case['case_id']
             additions.append(dict(case_id=case['case_id'], person=row['person'], eligible_student=eligible,
                                   postimage_sha256=digest(row), source_observations=len(row['relations'])))
 

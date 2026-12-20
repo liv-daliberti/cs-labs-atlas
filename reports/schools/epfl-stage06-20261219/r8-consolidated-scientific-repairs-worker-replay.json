@@ -1,0 +1,3739 @@
+{
+  "school": "epfl",
+  "author": "codex-epfl-stage06-20261219",
+  "proposal": {
+    "file": "proposed-r8-consolidated-scientific-repairs.json",
+    "sha256": "97abb661da6da2e0e09360559477cb04b762bd1bdb64d9ad7971939116c4fe33"
+  },
+  "method": "Actual pihier.students.identity_review then researched(new rows only, real school decisions) then combined corrections, entirely in memory over the3981-row immutable preimage probe.",
+  "scientific_inputs_changed": false,
+  "native_written": false,
+  "independent_approval": false,
+  "counts": {
+    "raw_preimages": 3981,
+    "baseline_members": 3979,
+    "within_lab_merges": 2,
+    "guarded_corrections": 186,
+    "scope_drops": 11,
+    "new_people": 397,
+    "eligible_new_students": 396,
+    "post_correction_members": 4363,
+    "unaffected_members_verified_byte_equivalent": 3791
+  },
+  "all_exact_postimages_verified": true,
+  "all_new_memberships_verified": true,
+  "new_membership_checks": [
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:rudy-peterson-lab-e78e93dd69a141474117|consolidated-new-membership",
+      "person": "ext:epfl:rudy-peterson-lab-e78e93dd69a141474117",
+      "eligible_student": true,
+      "postimage_sha256": "ebf2065960da435ca1d9573ace93916ae45bbfbd7888a6ef42122ad1e1aafe52",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:dario-halilovic-lab-f4561bf9fc3ee052c30d|consolidated-new-membership",
+      "person": "ext:epfl:dario-halilovic-lab-f4561bf9fc3ee052c30d",
+      "eligible_student": true,
+      "postimage_sha256": "21cf67de1e55b5cae55b1a3a5a94664444f86ec5e4d5b5c93c2a48cb3908868c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:tsung-han-liu-lab-d1513aefebc58a3697f4|consolidated-new-membership",
+      "person": "ext:epfl:tsung-han-liu-lab-d1513aefebc58a3697f4",
+      "eligible_student": true,
+      "postimage_sha256": "a3ed0c937a342584b10f0ccfbfd37e2799ed82925790de93b340059f3dc091b6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:r-my-berguerand-lab-dd6cb9689cbcaf3d03f4|consolidated-new-membership",
+      "person": "ext:epfl:r-my-berguerand-lab-dd6cb9689cbcaf3d03f4",
+      "eligible_student": true,
+      "postimage_sha256": "50c182582b0b9743efe402eb38c4b2c57c55476d0411c159f11d9fc5de86fd7d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:tymur-tytarenko-lab-5723b72f574718c5a302|consolidated-new-membership",
+      "person": "ext:epfl:tymur-tytarenko-lab-5723b72f574718c5a302",
+      "eligible_student": true,
+      "postimage_sha256": "861b401d0d4cd35166f64cfc0e9c3abb5306b9b43260aa59e8a9765ec14afc89",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:simon-desmaison-lab-0ef84a0bf8b21670f85a|consolidated-new-membership",
+      "person": "ext:epfl:simon-desmaison-lab-0ef84a0bf8b21670f85a",
+      "eligible_student": true,
+      "postimage_sha256": "831dd23a909e4811758dda4ba79a5eb7536a27705b5ec614621feca52126181d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:charlie-mangano-lab-5b43e3aa6b2fa9895358|consolidated-new-membership",
+      "person": "ext:epfl:charlie-mangano-lab-5b43e3aa6b2fa9895358",
+      "eligible_student": true,
+      "postimage_sha256": "8fd5aea555b5fa5db31aff3abc91b79e33c7adb739dce334297274866cbf0749",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:hyunsoo-lee-lab-232b566edbef7d9744dd|consolidated-new-membership",
+      "person": "ext:epfl:hyunsoo-lee-lab-232b566edbef7d9744dd",
+      "eligible_student": true,
+      "postimage_sha256": "fe2d6f5b08eefa7939471e3c614849822f624ab3e695e1f3a507ddf35e5b9d75",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:christophe-gyurgyik-lab-f35b7a5e1af03e212b11|consolidated-new-membership",
+      "person": "ext:epfl:christophe-gyurgyik-lab-f35b7a5e1af03e212b11",
+      "eligible_student": true,
+      "postimage_sha256": "e309e7587614640eaa99897a25992a7e1262a06a6aa92e0926d88d5df0a3315c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:valentin-schneeberger-lab-418c1673f810ec2fb38b|consolidated-new-membership",
+      "person": "ext:epfl:valentin-schneeberger-lab-418c1673f810ec2fb38b",
+      "eligible_student": true,
+      "postimage_sha256": "17ea5fc2b85bd609c0c5575aef33448190b009140b6d3353828c558f448e6a80",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:keegan-perry-lab-cd3e4e1be2a3022ac77a|consolidated-new-membership",
+      "person": "ext:epfl:keegan-perry-lab-cd3e4e1be2a3022ac77a",
+      "eligible_student": true,
+      "postimage_sha256": "d03e71b6425838f3ac6a07629e99fed84405ac5450f1a11ea0f0c23f3042ef95",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:rayhaneh-einollahi-lab-3a166e6f433a9e5da608|consolidated-new-membership",
+      "person": "ext:epfl:rayhaneh-einollahi-lab-3a166e6f433a9e5da608",
+      "eligible_student": true,
+      "postimage_sha256": "e4784d0a086cfb4b4f7683ecbfd002b8e47204bda37f7a6aebeb7e94b53990df",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:marie-picard-lab-5bbef7504fff9eafad12|consolidated-new-membership",
+      "person": "ext:epfl:marie-picard-lab-5bbef7504fff9eafad12",
+      "eligible_student": true,
+      "postimage_sha256": "d0c2a50516882b80ee91f09a7e4ab2cbd57209ab45faf764d458f717547c508d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:raadhes-chandaluru-lab-3b5fdfaa19b33456318d|consolidated-new-membership",
+      "person": "ext:epfl:raadhes-chandaluru-lab-3b5fdfaa19b33456318d",
+      "eligible_student": true,
+      "postimage_sha256": "7dee171436035b13a1d3a404bced69170dc20ac9a827b28cb93d0dd51623c559",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:juliette-ponsonnet-lab-7730e1a48cdd96efbbda|consolidated-new-membership",
+      "person": "ext:epfl:juliette-ponsonnet-lab-7730e1a48cdd96efbbda",
+      "eligible_student": true,
+      "postimage_sha256": "26cfa15e56a64838b2fa54f154a8e5d1f312ba3be845aae1b15388a920aea7d7",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:sidonie-bouthors-lab-ca159a71085dae1ccf93|consolidated-new-membership",
+      "person": "ext:epfl:sidonie-bouthors-lab-ca159a71085dae1ccf93",
+      "eligible_student": true,
+      "postimage_sha256": "1573e96aa3ba55d882089dcb33fc78fd16f92b946c75f4ae132d30a9f27ec156",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:roman-batut-lab-efc5244d7f6935f4a87c|consolidated-new-membership",
+      "person": "ext:epfl:roman-batut-lab-efc5244d7f6935f4a87c",
+      "eligible_student": true,
+      "postimage_sha256": "1423b7f7708abb282aad51fc4b5f6b6480d0977769b672e51a19be57362211fc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:tristan-cendan-lab-56f63caed9c6a8809511|consolidated-new-membership",
+      "person": "ext:epfl:tristan-cendan-lab-56f63caed9c6a8809511",
+      "eligible_student": true,
+      "postimage_sha256": "22cd0dd8e7aed52816e4766e1400e7b04e495eecbf62d9088d5f6c0c0c10271f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:nora-hinderling-lab-3beb52f4276ecaa6368b|consolidated-new-membership",
+      "person": "ext:epfl:nora-hinderling-lab-3beb52f4276ecaa6368b",
+      "eligible_student": true,
+      "postimage_sha256": "ab1d317e62e7f12aa71d24c9fefe4a8808f6c804806105a0e4f75fc0e764e940",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:france-lu-lab-87e70673014e5d0bfa89|consolidated-new-membership",
+      "person": "ext:epfl:france-lu-lab-87e70673014e5d0bfa89",
+      "eligible_student": true,
+      "postimage_sha256": "c0cb636721abcfe9c38435d48e26d42db4d1ab8064d5462dd52377c34db8ea19",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:julian-marmier-lab-fa29237b47de4307e821|consolidated-new-membership",
+      "person": "ext:epfl:julian-marmier-lab-fa29237b47de4307e821",
+      "eligible_student": true,
+      "postimage_sha256": "b3314f2c189ddb354db67e65236e5408c2deb25ae35a769100d872bf9721ab95",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:lilian-noe-lab-0fe7d0b936e5e36c6fea|consolidated-new-membership",
+      "person": "ext:epfl:lilian-noe-lab-0fe7d0b936e5e36c6fea",
+      "eligible_student": true,
+      "postimage_sha256": "a9da77ee6781c415e2eb2515170b528ee6896924b2ae210ea589774825de3175",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:mathilde-peruzzo-lab-9fa2965f0d424d03a57f|consolidated-new-membership",
+      "person": "ext:epfl:mathilde-peruzzo-lab-9fa2965f0d424d03a57f",
+      "eligible_student": true,
+      "postimage_sha256": "1d722dd87470eeb50dc9ae6b4f7c6722a50d8a9355191025a9c1240100ec71b0",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:cassien-roth-lab-5a4c6f3fa86638b635da|consolidated-new-membership",
+      "person": "ext:epfl:cassien-roth-lab-5a4c6f3fa86638b635da",
+      "eligible_student": true,
+      "postimage_sha256": "4d11a9ad8c67bd2e7595ebb16145728ce412dead1dd3defa8c010d717611bafe",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:ender-sari-lab-2aa6d37665869e7df6e3|consolidated-new-membership",
+      "person": "ext:epfl:ender-sari-lab-2aa6d37665869e7df6e3",
+      "eligible_student": true,
+      "postimage_sha256": "58e47250a4ddcb7f6b664a409eec1a5a524319e62347ec16765fed9dd0577bfa",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:paolo-soravia-lab-a578ad19922f97363fdb|consolidated-new-membership",
+      "person": "ext:epfl:paolo-soravia-lab-a578ad19922f97363fdb",
+      "eligible_student": true,
+      "postimage_sha256": "17cd0b28f30f9b12bd699642e3dfbc92a85af84959c57dd88970019ea6bad82c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:kelvin-kappeler-lab-3813a4f0824dc9f6d2b5|consolidated-new-membership",
+      "person": "ext:epfl:kelvin-kappeler-lab-3813a4f0824dc9f6d2b5",
+      "eligible_student": true,
+      "postimage_sha256": "dc503941093befbc1e98073b27100b304c306dea9b5b07caf43dda7ffad57feb",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:guillaume-carraux-lab-b0e561bccdff617f53c9|consolidated-new-membership",
+      "person": "ext:epfl:guillaume-carraux-lab-b0e561bccdff617f53c9",
+      "eligible_student": true,
+      "postimage_sha256": "baf0374019fddcbbb13f3771ff7ad30d5285ad526d9e88a4bd8e4127afced1f1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:th-o-hollender-lab-02e83ab023cae70d691d|consolidated-new-membership",
+      "person": "ext:epfl:th-o-hollender-lab-02e83ab023cae70d691d",
+      "eligible_student": true,
+      "postimage_sha256": "0a3dbfd0320ed152b989138407257378a19ff355ea34d7b20bf5d659a0f8267e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:emily-kobler-lab-9dd6f2128d701867cafb|consolidated-new-membership",
+      "person": "ext:epfl:emily-kobler-lab-9dd6f2128d701867cafb",
+      "eligible_student": true,
+      "postimage_sha256": "c177bd3e5877c02ef875c0ff33dacc012c6c2017fff22b37ff5976d2f3e13e4d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:ariel-agathe-pelayo-lab-df2e5d41fd2e709e43f8|consolidated-new-membership",
+      "person": "ext:epfl:ariel-agathe-pelayo-lab-df2e5d41fd2e709e43f8",
+      "eligible_student": true,
+      "postimage_sha256": "c662bd980e917bd631d7b62c4924cbded3186438f1261bfca28f214442c5bd9d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:charlotte-vadori-lab-db4d231866d460695664|consolidated-new-membership",
+      "person": "ext:epfl:charlotte-vadori-lab-db4d231866d460695664",
+      "eligible_student": true,
+      "postimage_sha256": "41d9e9c5e2d120c173b4b4de522249fcdd0cba743d62e22acd65f55b79b6b987",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:arthur-chalard-lab-68381cf3834ed7fe753b|consolidated-new-membership",
+      "person": "ext:epfl:arthur-chalard-lab-68381cf3834ed7fe753b",
+      "eligible_student": true,
+      "postimage_sha256": "e307957e3cb2ea3af619a5854d6e071b9d8fee98bfe38e55abe3a25e1e1e3c8f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:quentin-corradi-lab-3c7312f9f88583c098af|consolidated-new-membership",
+      "person": "ext:epfl:quentin-corradi-lab-3c7312f9f88583c098af",
+      "eligible_student": true,
+      "postimage_sha256": "085abf23db6a747b0e9164f890724aa596fabc2ba254b050bb076e0832295eab",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:dylan-vairoli-lab-2c0ad7e9d8c1a5229766|consolidated-new-membership",
+      "person": "ext:epfl:dylan-vairoli-lab-2c0ad7e9d8c1a5229766",
+      "eligible_student": true,
+      "postimage_sha256": "272fe2899aa7b24903eaa12648bb53f86ae228a38f7d964fad0c9e0c94ca2ff8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:eug-ne-flesselle-lab-403269955a427373e37a|consolidated-new-membership",
+      "person": "ext:epfl:eug-ne-flesselle-lab-403269955a427373e37a",
+      "eligible_student": true,
+      "postimage_sha256": "4550d9f69ca0235577420c33362f02a4824bb522adf94974e4bfa9044cb1a8c9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:robin-h-nni-lab-22e65e60c72aefd01a43|consolidated-new-membership",
+      "person": "ext:epfl:robin-h-nni-lab-22e65e60c72aefd01a43",
+      "eligible_student": true,
+      "postimage_sha256": "b06b77677d7ba7526b4b8496128dc6b9a1e34df86e5f83b013e687d3e1e17402",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:flavien-jaquerod-lab-9f4beeda3931cd79917d|consolidated-new-membership",
+      "person": "ext:epfl:flavien-jaquerod-lab-9f4beeda3931cd79917d",
+      "eligible_student": true,
+      "postimage_sha256": "397f812369a43690604c4c1d8d721d71f4c557f945fa5a2480adef4fcd9300f6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:alexander-m-ller-lab-92b5e3c2afb6f4168c98|consolidated-new-membership",
+      "person": "ext:epfl:alexander-m-ller-lab-92b5e3c2afb6f4168c98",
+      "eligible_student": true,
+      "postimage_sha256": "e98fa11962df7b75b62ecf866e03c90b4c8c974ed9119d63b6a1b02a8ebcaf9e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:fran-ois-th-ron-lab-98b60563adaa868d8915|consolidated-new-membership",
+      "person": "ext:epfl:fran-ois-th-ron-lab-98b60563adaa868d8915",
+      "eligible_student": true,
+      "postimage_sha256": "227f2d336dedd72aa235cc7f51a608fd8fe0117d0952f7f6aa0bbdd41e56cf95",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:leonard-wilhelm-lab-2a3fe53f67b150f8375e|consolidated-new-membership",
+      "person": "ext:epfl:leonard-wilhelm-lab-2a3fe53f67b150f8375e",
+      "eligible_student": true,
+      "postimage_sha256": "f07f4f823c9a68e58a24eda2d6859c5e7f3cc51330bd5ebe51c34a45f714a6d8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:lars-waldvogel-lab-eee4e287b0565011e7ea|consolidated-new-membership",
+      "person": "ext:epfl:lars-waldvogel-lab-eee4e287b0565011e7ea",
+      "eligible_student": true,
+      "postimage_sha256": "6fd2025139bb0b74c6964c01b1686fe5d0d39c14c444acb039bedb8f09d63e6f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:valentin-aebi-lab-0f8a9a8995a85d945304|consolidated-new-membership",
+      "person": "ext:epfl:valentin-aebi-lab-0f8a9a8995a85d945304",
+      "eligible_student": true,
+      "postimage_sha256": "075c2548aa9da0a67ddf46a20b0b12a63dd8db46f458fa611b08c09b9de5233c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:bastien-jolidon-lab-53d692a62fe4fab44e2f|consolidated-new-membership",
+      "person": "ext:epfl:bastien-jolidon-lab-53d692a62fe4fab44e2f",
+      "eligible_student": true,
+      "postimage_sha256": "c23ae50a85167488f0c236404423b6efd9a705e23a9609e4bad71c910b017dc6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:william-kwan-lab-d4130c8b28fd650f4753|consolidated-new-membership",
+      "person": "ext:epfl:william-kwan-lab-d4130c8b28fd650f4753",
+      "eligible_student": true,
+      "postimage_sha256": "2d5097b9fda96c90e18e558179f2edac1ef4ce1f760484ec3b00ed545fc817b1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:lucie-mermod-lab-25ded3f95c5befe7027c|consolidated-new-membership",
+      "person": "ext:epfl:lucie-mermod-lab-25ded3f95c5befe7027c",
+      "eligible_student": true,
+      "postimage_sha256": "1d83ff9d90c5d0114c0ad7533d12aa10d88674b8f0b6191d1a7790972ffe3e23",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:kevin-solmssen-lab-06cb44011b3859d29b19|consolidated-new-membership",
+      "person": "ext:epfl:kevin-solmssen-lab-06cb44011b3859d29b19",
+      "eligible_student": true,
+      "postimage_sha256": "0e252d84845271b4a4fe351d19acee551771f1a0c6b670e89f634418dc3972b3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:basil-l-contovounesios-lab-d731758f0c6ba439942a|consolidated-new-membership",
+      "person": "ext:epfl:basil-l-contovounesios-lab-d731758f0c6ba439942a",
+      "eligible_student": true,
+      "postimage_sha256": "92d1c22f0c20e3da3431e622a812776c55b81fba7c8513d356dcf3bf7da4f2ec",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:martin-crettol-lab-0d7a5979f5e9256bd307|consolidated-new-membership",
+      "person": "ext:epfl:martin-crettol-lab-0d7a5979f5e9256bd307",
+      "eligible_student": true,
+      "postimage_sha256": "8114d7601cee2a20ecbb408f148e2232bbd70fec9a4733e44fe1289027239fe6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:l-o-wolff-lab-c86571afb2183a6d5aee|consolidated-new-membership",
+      "person": "ext:epfl:l-o-wolff-lab-c86571afb2183a6d5aee",
+      "eligible_student": true,
+      "postimage_sha256": "3c128e6c9cdf588776ba5659fdd73d2e19dea90605af1ac4df70105eae889be7",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:erwan-serandour-lab-63892e17007b8d409637|consolidated-new-membership",
+      "person": "ext:epfl:erwan-serandour-lab-63892e17007b8d409637",
+      "eligible_student": true,
+      "postimage_sha256": "03ef033acc4a106f110c5598727acb725bacbe42002fff67694191ea2108911a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:lucien-bart-lab-5ae52b4c7238935f4af2|consolidated-new-membership",
+      "person": "ext:epfl:lucien-bart-lab-5ae52b4c7238935f4af2",
+      "eligible_student": true,
+      "postimage_sha256": "f2f1c5afd1904aeb7af29ac66512fcc041a44d9f77d1aca6a3e3a7581316ee2c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:erik-giorgis-lab-a7e791cd3648dfe13fff|consolidated-new-membership",
+      "person": "ext:epfl:erik-giorgis-lab-a7e791cd3648dfe13fff",
+      "eligible_student": true,
+      "postimage_sha256": "1ac94176a7776c5123c96051a4fa103eed22f1e4e04b5454975835d9def7576c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:matthieu-baty-lab-1b96abcb3410de7bcfdc|consolidated-new-membership",
+      "person": "ext:epfl:matthieu-baty-lab-1b96abcb3410de7bcfdc",
+      "eligible_student": true,
+      "postimage_sha256": "ed983a593148216f57bf278840a43fbbb3c34f99c9d690ecb6d362bc6882c31f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:baptiste-lambert-lab-bb848cff23201389297e|consolidated-new-membership",
+      "person": "ext:epfl:baptiste-lambert-lab-bb848cff23201389297e",
+      "eligible_student": true,
+      "postimage_sha256": "65c35552254bc4aae3173ae2e4c3665f872ad36ec942598a8d0514054f28d145",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:shengyu-huang-lab-47b07841f8784d7ada63|consolidated-new-membership",
+      "person": "ext:epfl:shengyu-huang-lab-47b07841f8784d7ada63",
+      "eligible_student": true,
+      "postimage_sha256": "9b489f01f659b214d2d8f4077efdfee052f25927acd20b5c92dd34c9d9b55133",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:thomas-houhou-lab-503fa84a27cae48560c2|consolidated-new-membership",
+      "person": "ext:epfl:thomas-houhou-lab-503fa84a27cae48560c2",
+      "eligible_student": true,
+      "postimage_sha256": "ea0a8a4473a0537f7e6a23b9dedb64cbf01f0850fb64ba2446a7faf814a456fc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Clément Pit-Claudel|ext:epfl:arnaud-daby-seesaram-lab-e3d4afc3c17e172ebe48|consolidated-new-membership",
+      "person": "ext:epfl:arnaud-daby-seesaram-lab-e3d4afc3c17e172ebe48",
+      "eligible_student": false,
+      "postimage_sha256": "e5675bf68618759b8629e7937be7eef8766cc3374e7d7b2345b2f27863128d85",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anastasia Ailamaki|ext:epfl:marcel-weisgut-lab-a0d44e8f293da4e87804|consolidated-new-membership",
+      "person": "ext:epfl:marcel-weisgut-lab-a0d44e8f293da4e87804",
+      "eligible_student": true,
+      "postimage_sha256": "b20851242ed2191dd1271607fee1decd4f7775f66ba8320d847f229fd0e68b72",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:alexander-dittrich-lab-3b2317936206384c7a3d|consolidated-new-membership",
+      "person": "ext:epfl:alexander-dittrich-lab-3b2317936206384c7a3d",
+      "eligible_student": true,
+      "postimage_sha256": "34f398b5c2260e4b216f8aeb22b26d1a850f9b08d68b594c7ac67caedf09c158",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:alexander-ertl-lab-0195f1bc6045acca91e3|consolidated-new-membership",
+      "person": "ext:epfl:alexander-ertl-lab-0195f1bc6045acca91e3",
+      "eligible_student": true,
+      "postimage_sha256": "c979f3acac7bac436fedacafa82e1995cdc80ea24d5eee30aa7ab6e6439fce91",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:andrea-vicari-lab-93acf1a691384fd31782|consolidated-new-membership",
+      "person": "ext:epfl:andrea-vicari-lab-93acf1a691384fd31782",
+      "eligible_student": true,
+      "postimage_sha256": "ef3e7bb9c27ba80cde915e473e7eb0e312f79adb2619f7a5efe64566fccdf525",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:benjamin-jarvis-lab-13038dcdf16221640dc9|consolidated-new-membership",
+      "person": "ext:epfl:benjamin-jarvis-lab-13038dcdf16221640dc9",
+      "eligible_student": true,
+      "postimage_sha256": "68e816deb6b6281830248eeea273f0bf11248e199c8664f92457a0cf32af88c7",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:emilien-ghazal-lab-52a02ce78f0e67e1c6c4|consolidated-new-membership",
+      "person": "ext:epfl:emilien-ghazal-lab-52a02ce78f0e67e1c6c4",
+      "eligible_student": true,
+      "postimage_sha256": "e9abb84a68375277c15b67748281496f2b7da49ecd027be01c7c867e097387d8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:erikas-simanaitis-lab-e943a1244be8efcd157a|consolidated-new-membership",
+      "person": "ext:epfl:erikas-simanaitis-lab-e943a1244be8efcd157a",
+      "eligible_student": true,
+      "postimage_sha256": "09979ba0e85e007ebfd7ef136f8237656a8c64985ecf009ce1a267a2112fe133",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:hongze-wang-lab-259cb19e60a2e561b578|consolidated-new-membership",
+      "person": "ext:epfl:hongze-wang-lab-259cb19e60a2e561b578",
+      "eligible_student": true,
+      "postimage_sha256": "d98397e309df256030bf59e4b83eba4b8b4b4fa5d36ea47690404c945ee8bbe8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:jack-zeng-lab-2b0e9b5e6f108105f579|consolidated-new-membership",
+      "person": "ext:epfl:jack-zeng-lab-2b0e9b5e6f108105f579",
+      "eligible_student": true,
+      "postimage_sha256": "4e562be94195c3cd780480ef2f5131068c83aacaacaea5ac5a9cd0cea1a414e9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:julius-wanner-lab-7693d1579d00826b342a|consolidated-new-membership",
+      "person": "ext:epfl:julius-wanner-lab-7693d1579d00826b342a",
+      "eligible_student": true,
+      "postimage_sha256": "d414d0efb9eca54bd5949a05d89e09fdff1f611e1efd08ae56c2b426d0015b96",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:ruihan-jia-lab-8fc4ce2ecb08338da9f0|consolidated-new-membership",
+      "person": "ext:epfl:ruihan-jia-lab-8fc4ce2ecb08338da9f0",
+      "eligible_student": true,
+      "postimage_sha256": "ece673caefb4b765319dacfcffc1d5a98e4ea8911c4a15159b2d896382ec2efc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:saad-hussain-lab-1e6f3a50d3d58bda5f9d|consolidated-new-membership",
+      "person": "ext:epfl:saad-hussain-lab-1e6f3a50d3d58bda5f9d",
+      "eligible_student": true,
+      "postimage_sha256": "00d3f0c551973326770057ff29dcbf16a38bb1eb4c92c9828bde74961c828fbe",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:simon-jeger-lab-3d38c754353e703ebd4e|consolidated-new-membership",
+      "person": "ext:epfl:simon-jeger-lab-3d38c754353e703ebd4e",
+      "eligible_student": true,
+      "postimage_sha256": "749c2dd243006ae32455267e4ff5e016c6f0f891324686bc86941a88367bf727",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Dario Floreano|ext:epfl:yu-mikawa-lab-4c7e1d106d3a84cd440e|consolidated-new-membership",
+      "person": "ext:epfl:yu-mikawa-lab-4c7e1d106d3a84cd440e",
+      "eligible_student": true,
+      "postimage_sha256": "86b24dbf194fcbe8b5e76948bd24d811e40a3194b822d6b86de4ae78737a161c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Fabio Nobile|ext:epfl:eliott-van-dieren-lab-f91c0639d558301ac2bb|consolidated-new-membership",
+      "person": "ext:epfl:eliott-van-dieren-lab-f91c0639d558301ac2bb",
+      "eligible_student": true,
+      "postimage_sha256": "9da49f89145921569539e5afd84ab9650e13ba769ac1e68a1b1193b7aa612713",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Fabio Nobile|ext:epfl:fabio-zoccolan-lab-e6812b8ecdd8d5d85034|consolidated-new-membership",
+      "person": "ext:epfl:fabio-zoccolan-lab-e6812b8ecdd8d5d85034",
+      "eligible_student": true,
+      "postimage_sha256": "fbf324b4e92ca978420f31a1bac523e7c30198eb6b4605d01eb1905ad5a1c6b0",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Fabio Nobile|ext:epfl:francesca-bettinelli-lab-937f8b587aaa2ce3e048|consolidated-new-membership",
+      "person": "ext:epfl:francesca-bettinelli-lab-937f8b587aaa2ce3e048",
+      "eligible_student": true,
+      "postimage_sha256": "46db945cf18873481d8d53843f284742d8fba5b98ec71da229a8e0dabc936f83",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Fabio Nobile|ext:epfl:giacomo-mossinelli-lab-253e8f26f0eb913a0da9|consolidated-new-membership",
+      "person": "ext:epfl:giacomo-mossinelli-lab-253e8f26f0eb913a0da9",
+      "eligible_student": true,
+      "postimage_sha256": "675a56d552a0cca69a367c12ade85e7e74937c84bad97879ec9a4fc1266547a6",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Fabio Nobile|ext:epfl:matteo-raviola-lab-019082c3b84f8a90118c|consolidated-new-membership",
+      "person": "ext:epfl:matteo-raviola-lab-019082c3b84f8a90118c",
+      "eligible_student": true,
+      "postimage_sha256": "71abfeb2560e46fa2b03787743aa7f2ec0c305b4f86ce4dc3deaf053fdd98972",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Fabio Nobile|ext:epfl:no-stauffer-lab-15b71c292f8aca147595|consolidated-new-membership",
+      "person": "ext:epfl:no-stauffer-lab-15b71c292f8aca147595",
+      "eligible_student": true,
+      "postimage_sha256": "3479c9369ceac6de21b75ed25f9658f2264980a2eb1ce486c36e3e4429796229",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Fabio Nobile|ext:epfl:riccardo-saporiti-lab-1a613bcdfd846fd95320|consolidated-new-membership",
+      "person": "ext:epfl:riccardo-saporiti-lab-1a613bcdfd846fd95320",
+      "eligible_student": true,
+      "postimage_sha256": "d4131fdfa78c86539cdfefffeeb67270f69181b0553f0c1d5ed146fd16f03c34",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Fabio Nobile|ext:epfl:veronica-montanaro-lab-0cd04b4522a5a27812ab|consolidated-new-membership",
+      "person": "ext:epfl:veronica-montanaro-lab-0cd04b4522a5a27812ab",
+      "eligible_student": true,
+      "postimage_sha256": "56886996aadf1da67c281b619429ec150718db3ed5c6f048d4068ae048fadcfd",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Florent Krzakala|ext:epfl:eymeric-dorian-despujols-lab-16f3c44ed4f06a67ba41|consolidated-new-membership",
+      "person": "ext:epfl:eymeric-dorian-despujols-lab-16f3c44ed4f06a67ba41",
+      "eligible_student": true,
+      "postimage_sha256": "32978248d85b9b3ed5ff3be390cfc67f309dd2048b9dd12b75731ec93ee35dfc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Henry Markram|ext:epfl:davide-bella-lab-2c3e88ea7b2b931dba75|consolidated-new-membership",
+      "person": "ext:epfl:davide-bella-lab-2c3e88ea7b2b931dba75",
+      "eligible_student": true,
+      "postimage_sha256": "07b36b579cfc7c5b21b092cec88814eae2443d30d5369803efc879dd9da0a017",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Jamie Paik|ext:epfl:wenchao-yue-lab-fa4544c4807dc20e7416|consolidated-new-membership",
+      "person": "ext:epfl:wenchao-yue-lab-fa4544c4807dc20e7416",
+      "eligible_student": true,
+      "postimage_sha256": "84bf6cfbe40428b6c422f9e205bd7f9ff8af3df1ff51aa7a5e49eb798f5f69ff",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:blanche-elisa-marie-doussaud-lab-9fab2545c29cea5c024d|consolidated-new-membership",
+      "person": "ext:epfl:blanche-elisa-marie-doussaud-lab-9fab2545c29cea5c024d",
+      "eligible_student": true,
+      "postimage_sha256": "96242baf9fad324a8754484147dfa9f36e99944e0f38b745e02ca65feb4310d9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:bogdana-kolic-lab-e9733c0ed1ed9dab1c2c|consolidated-new-membership",
+      "person": "ext:epfl:bogdana-kolic-lab-e9733c0ed1ed9dab1c2c",
+      "eligible_student": true,
+      "postimage_sha256": "a0e9889c943c19910228a550d62c69676d1a47dafc489b50069b919fa5f33dd9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:ender-saribay-lab-030574fc22ca3ea8b5a0|consolidated-new-membership",
+      "person": "ext:epfl:ender-saribay-lab-030574fc22ca3ea8b5a0",
+      "eligible_student": true,
+      "postimage_sha256": "c4e68ba6ed710d99fcbef75a4f874e358ebcb65b4d58df5399a53027cf40a382",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:hassen-ben-chaabane-lab-b8d54060ad1eac74d5e3|consolidated-new-membership",
+      "person": "ext:epfl:hassen-ben-chaabane-lab-b8d54060ad1eac74d5e3",
+      "eligible_student": true,
+      "postimage_sha256": "06c0a5f0ac1914bdee51532bcfab4d847cb4c5c7f1c15645b83667d6715d5806",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:kian-bahadori-lab-08e866bd64ae11446a03|consolidated-new-membership",
+      "person": "ext:epfl:kian-bahadori-lab-08e866bd64ae11446a03",
+      "eligible_student": true,
+      "postimage_sha256": "fa770910f1733fc17a5e48fa5453307a148b6a440ce0fd4662ec6340d403629b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:olivier-andr-tissot-daguette-lab-74dc7fe5be84592d76ae|consolidated-new-membership",
+      "person": "ext:epfl:olivier-andr-tissot-daguette-lab-74dc7fe5be84592d76ae",
+      "eligible_student": true,
+      "postimage_sha256": "4cd9816513f5adb005d1332714c4c9b98d9a11aac60b80ce6d61c428b8224076",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:wahb-saaidi-lab-d10051270489748c2eea|consolidated-new-membership",
+      "person": "ext:epfl:wahb-saaidi-lab-d10051270489748c2eea",
+      "eligible_student": true,
+      "postimage_sha256": "c5233ebb8d2c51bf1a7be5d7761f3c8a4100315caec8284ccb314990cb0b7237",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:zoi-koukouve-lab-03419101e855ef240a2f|consolidated-new-membership",
+      "person": "ext:epfl:zoi-koukouve-lab-03419101e855ef240a2f",
+      "eligible_student": true,
+      "postimage_sha256": "648f2d188c99733efc0c685f8f9797245f00899db7fd3514f8d7976845a0dfb7",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Lenka Zdeborová|ext:epfl:elias-louis-lancelot-ben-rhouma-lab-949895d221441f583f2b|consolidated-new-membership",
+      "person": "ext:epfl:elias-louis-lancelot-ben-rhouma-lab-949895d221441f583f2b",
+      "eligible_student": true,
+      "postimage_sha256": "d7611d50c2b0ca09bd1f75b0f8cf63a3ce6763a64756d119beae712a4901300d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Lenka Zdeborová|ext:epfl:haotian-gu-lab-f69611a97b1ef6c617bd|consolidated-new-membership",
+      "person": "ext:epfl:haotian-gu-lab-f69611a97b1ef6c617bd",
+      "eligible_student": true,
+      "postimage_sha256": "d646eba2918666b78795ed086e1b6888b48e475c4fbb1fe330f411a68f30458e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Lenka Zdeborová|ext:epfl:jawad-chemaou-lab-92fad7c9de1723561701|consolidated-new-membership",
+      "person": "ext:epfl:jawad-chemaou-lab-92fad7c9de1723561701",
+      "eligible_student": true,
+      "postimage_sha256": "f75588f8ad278c7bd7b43febcb095a80a1a5af00a6d0ec725c1ca41654ad0788",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Lenka Zdeborová|ext:epfl:jorge-andres-medina-moreira-lab-f38838efe9c37d4a256d|consolidated-new-membership",
+      "person": "ext:epfl:jorge-andres-medina-moreira-lab-f38838efe9c37d4a256d",
+      "eligible_student": true,
+      "postimage_sha256": "5ff43b2b2d9bc09316696abd710b2cee70f9dbd6184279907b7173308777271d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Lenka Zdeborová|ext:epfl:l-o-catteau-lab-4930f57dc8ee2bdd76d0|consolidated-new-membership",
+      "person": "ext:epfl:l-o-catteau-lab-4930f57dc8ee2bdd76d0",
+      "eligible_student": true,
+      "postimage_sha256": "52129fadd9aa6c6d173b5f610e81e137eb93ee979b2fff117cf6e88c893bdbd7",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Lenka Zdeborová|ext:epfl:mattea-busato-lab-ca48768622e6527191ff|consolidated-new-membership",
+      "person": "ext:epfl:mattea-busato-lab-ca48768622e6527191ff",
+      "eligible_student": true,
+      "postimage_sha256": "8d85a7f7a957b19d9da4204eb7e89baeb8fc0764d5eb8bdc1bdbf13b334416f9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Lenka Zdeborová|ext:epfl:yao-an-yang-lab-fb1191a733105003926b|consolidated-new-membership",
+      "person": "ext:epfl:yao-an-yang-lab-fb1191a733105003926b",
+      "eligible_student": true,
+      "postimage_sha256": "c13b145b5d2ebabff010bf3bf8152ed31d03dbc2364f17fb8cbbc90da86922cc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Lenka Zdeborová|ext:epfl:zihan-yu-lab-b8725bb5a795ae9310ef|consolidated-new-membership",
+      "person": "ext:epfl:zihan-yu-lab-b8725bb5a795ae9310ef",
+      "eligible_student": true,
+      "postimage_sha256": "671c417eaa6bcf71c81f9c5f1fd4fd1b56cb8a1a794977af224e7a30ce47d168",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:imane-oujja-lab-8a85690262f8e04cae4e|consolidated-new-membership",
+      "person": "ext:epfl:imane-oujja-lab-8a85690262f8e04cae4e",
+      "eligible_student": true,
+      "postimage_sha256": "e19d32b389d8c9ab1e56c0f602d78aeb331cf51912fa14144a491f544254593c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:luca-civilla-lab-10b240877f78d51badb2|consolidated-new-membership",
+      "person": "ext:epfl:luca-civilla-lab-10b240877f78d51badb2",
+      "eligible_student": true,
+      "postimage_sha256": "2d0fa934cadec38f3ab4262599166e323948f453db3bdf525896ebe3987b3dfd",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:maxime-pierre-claude-garambois-lab-8c257db52d4537e8d8d1|consolidated-new-membership",
+      "person": "ext:epfl:maxime-pierre-claude-garambois-lab-8c257db52d4537e8d8d1",
+      "eligible_student": true,
+      "postimage_sha256": "ebfa6d3168060bfae4ed740b6b823e1504e28748fece48ea69b45fdf6d1464dc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:rami-aschkar-lab-016e4bab5f819a5cc30a|consolidated-new-membership",
+      "person": "ext:epfl:rami-aschkar-lab-016e4bab5f819a5cc30a",
+      "eligible_student": true,
+      "postimage_sha256": "2eba9b354065484a1742780dc4b356e7e533b715b946cc19b4787f696ce77d4b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:rokas-bertasius-lab-ccdc0ce29f5a11f8fb15|consolidated-new-membership",
+      "person": "ext:epfl:rokas-bertasius-lab-ccdc0ce29f5a11f8fb15",
+      "eligible_student": true,
+      "postimage_sha256": "0fe35a4b1fb640b15363fe609f61e8e56eaf511251cfe19baeb8b65a05342c82",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:xavier-erwan-souhan-magbi-lab-a48f0432035f1f7996c3|consolidated-new-membership",
+      "person": "ext:epfl:xavier-erwan-souhan-magbi-lab-a48f0432035f1f7996c3",
+      "eligible_student": true,
+      "postimage_sha256": "6087ea5facb41ad2b1e1f5e7c619fd1555955725509fe57382208961bfeb55ee",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:yuyang-chen-lab-2baae07df912934804c9|consolidated-new-membership",
+      "person": "ext:epfl:yuyang-chen-lab-2baae07df912934804c9",
+      "eligible_student": true,
+      "postimage_sha256": "570394cdabee5571573b5927fa8a564b2d9a8745ee7d1a0a7abaa8fbe3afd59b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Martin Schrimpf|ext:epfl:abtin-mogharabin-lab-82aa8c2d17a454df5259|consolidated-new-membership",
+      "person": "ext:epfl:abtin-mogharabin-lab-82aa8c2d17a454df5259",
+      "eligible_student": true,
+      "postimage_sha256": "d73c240ad8729b6356356d2e0fd48ad298e79db91a44753d39d21738d0164aa9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Martin Schrimpf|ext:epfl:charles-arthur-a-stockman-lab-1c47d87d9dc128791e3a|consolidated-new-membership",
+      "person": "ext:epfl:charles-arthur-a-stockman-lab-1c47d87d9dc128791e3a",
+      "eligible_student": true,
+      "postimage_sha256": "19ced1fa275eede3ee13f9664cb64428f842298648fcb3dbacd6e9ea8653767d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Martin Schrimpf|ext:epfl:josephine-wang-lab-6f899b93239a7b171a70|consolidated-new-membership",
+      "person": "ext:epfl:josephine-wang-lab-6f899b93239a7b171a70",
+      "eligible_student": true,
+      "postimage_sha256": "56041263314b3108b3e1e337e7e64a8497d61b73b0d5b0a134de0480cc515a13",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Martin Schrimpf|ext:epfl:max-luca-pio-conti-lab-6669cbf4945ccdadac19|consolidated-new-membership",
+      "person": "ext:epfl:max-luca-pio-conti-lab-6669cbf4945ccdadac19",
+      "eligible_student": true,
+      "postimage_sha256": "fc3c863043a900f118e130e0a35a47e982a0f6117af4dda72e9559c2a27be071",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Martin Schrimpf|ext:epfl:urban-sirca-lab-24cdba2f7aa20a1b7ec4|consolidated-new-membership",
+      "person": "ext:epfl:urban-sirca-lab-24cdba2f7aa20a1b7ec4",
+      "eligible_student": true,
+      "postimage_sha256": "2d432b8243b23c92644c6af7bb283b2fb7987745f10e744b3034ed33bb3b5b9b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:myl-ne-berruyer-lab-b6e3cbf23003c2cdb928|consolidated-new-membership",
+      "person": "ext:epfl:myl-ne-berruyer-lab-b6e3cbf23003c2cdb928",
+      "eligible_student": true,
+      "postimage_sha256": "fa75abcc800fc392871ca6cc1b246ac4f0e9b662701011bde0d4ee502dd1fbb9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:niccol-venturini-degli-esposti-lab-76730a5bdfb68132523b|consolidated-new-membership",
+      "person": "ext:epfl:niccol-venturini-degli-esposti-lab-76730a5bdfb68132523b",
+      "eligible_student": true,
+      "postimage_sha256": "b64b0c620d42c16d684cc2046593f96eaf464e580a23eee4944e4cfa36ac024a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Olga Fink|ext:epfl:raoof-zare-moayedi-lab-903cf0f4e4f428858448|consolidated-new-membership",
+      "person": "ext:epfl:raoof-zare-moayedi-lab-903cf0f4e4f428858448",
+      "eligible_student": true,
+      "postimage_sha256": "4a7e594e4488ab34ec3359abed45350f013433c7b383c0a4d565e0df39aa62ad",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Paolo Ienne|ext:epfl:bradley-alex-may-lab-4e9424cb7c711ab2456d|consolidated-new-membership",
+      "person": "ext:epfl:bradley-alex-may-lab-4e9424cb7c711ab2456d",
+      "eligible_student": true,
+      "postimage_sha256": "4427fd6fd26a5370f1bfc4bb44039b2dec7cc9e794db95d3ebb8d46b4e2af7a8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Paolo Ienne|ext:epfl:rayen-zayati-lab-799566ae30d66a585e9f|consolidated-new-membership",
+      "person": "ext:epfl:rayen-zayati-lab-799566ae30d66a585e9f",
+      "eligible_student": true,
+      "postimage_sha256": "ddc7a82cb05fddb08930155f4b59d33d065bb9846876e1e3dafdeeaccaf703a1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:anastasia-tamara-nadine-ganshof-van-der-meersch-lab-5da9ced6ca4824bf2a01|consolidated-new-membership",
+      "person": "ext:epfl:anastasia-tamara-nadine-ganshof-van-der-meersch-lab-5da9ced6ca4824bf2a01",
+      "eligible_student": true,
+      "postimage_sha256": "08bea858ae8cd5a03e1cb096d6a40a31ac6cee97e73349f4589dd61a6270e136",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:balthazar-paul-h-andriessen-lab-7ec9cbbf3103825dd709|consolidated-new-membership",
+      "person": "ext:epfl:balthazar-paul-h-andriessen-lab-7ec9cbbf3103825dd709",
+      "eligible_student": true,
+      "postimage_sha256": "078050954adec818dcf5b2627c9a534b02da7584c0428b31fe616ca27ca8e27a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:giovanni-pomati-lab-55c2a10a702cc74247f2|consolidated-new-membership",
+      "person": "ext:epfl:giovanni-pomati-lab-55c2a10a702cc74247f2",
+      "eligible_student": true,
+      "postimage_sha256": "365661cdee9124b69d7e3674c9831895aae0438bf9c72f52ffede2a9835d3a2d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:haocong-li-lab-54293ec9096c74964609|consolidated-new-membership",
+      "person": "ext:epfl:haocong-li-lab-54293ec9096c74964609",
+      "eligible_student": true,
+      "postimage_sha256": "b8b71a798e258cf748a975608b55764c39e19efa35ffcb7fc072726a35b76819",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:joelle-assy-lab-e997f856452d04e82f15|consolidated-new-membership",
+      "person": "ext:epfl:joelle-assy-lab-e997f856452d04e82f15",
+      "eligible_student": true,
+      "postimage_sha256": "f716626e2c7e5dd6e0895e4dee78594522ae73ec82f916c2abf7b53cba6baa41",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:margherita-morlacchi-lab-2c829a57333964f85a1c|consolidated-new-membership",
+      "person": "ext:epfl:margherita-morlacchi-lab-2c829a57333964f85a1c",
+      "eligible_student": true,
+      "postimage_sha256": "97b6fe353d8e8765700737fb91a49455ba17a3c9df24ebba3a5bc935ec32fff0",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:maria-yuffa-meshcheryakova-lab-4dd19258f519079ef42b|consolidated-new-membership",
+      "person": "ext:epfl:maria-yuffa-meshcheryakova-lab-4dd19258f519079ef42b",
+      "eligible_student": true,
+      "postimage_sha256": "9e4d8b148a7e9101ce3ac96dfdae6a7360a4f604ce8a0f5b9a1299cea9ee518c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:roger-baiges-trilla-lab-73ab168c8ba379ccd39f|consolidated-new-membership",
+      "person": "ext:epfl:roger-baiges-trilla-lab-73ab168c8ba379ccd39f",
+      "eligible_student": true,
+      "postimage_sha256": "7b33b46b0114e88749da9176e3227fd381b98bce206787e8d1ab1ae2f7619c15",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yavar-yeganeh-lab-4ed181b41ae602cfb8fc|consolidated-new-membership",
+      "person": "ext:epfl:yavar-yeganeh-lab-4ed181b41ae602cfb8fc",
+      "eligible_student": true,
+      "postimage_sha256": "e56390ad650e18ad7bfb4434c36fd7b3c56863f4f3d433ff859bb0447345e079",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pierre Vandergheynst|ext:epfl:aurore-ruobing-zhang-lab-e842eeb7a029f1ff8f68|consolidated-new-membership",
+      "person": "ext:epfl:aurore-ruobing-zhang-lab-e842eeb7a029f1ff8f68",
+      "eligible_student": true,
+      "postimage_sha256": "5465220092137233b1e5935cd80a66939c6a1bb8d34440cdf91f715bea56887d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pierre Vandergheynst|ext:epfl:chaoqi-xu-lab-934273263bdc8f820a9f|consolidated-new-membership",
+      "person": "ext:epfl:chaoqi-xu-lab-934273263bdc8f820a9f",
+      "eligible_student": true,
+      "postimage_sha256": "6c04a431a66de0cf187fd86be8419d33c6a7e49122e9e563454a1c38fe618322",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pierre Vandergheynst|ext:epfl:guillaume-paul-spahr-lab-42ac61184dfeda7dc3f6|consolidated-new-membership",
+      "person": "ext:epfl:guillaume-paul-spahr-lab-42ac61184dfeda7dc3f6",
+      "eligible_student": true,
+      "postimage_sha256": "0a8059d45d4021fdd3b4fdccfd9039cef83c47b2478c7bcd419004d14a41feda",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pierre Vandergheynst|ext:epfl:nathan-nicolas-mutin-lab-e9a15b448e14e5cb425c|consolidated-new-membership",
+      "person": "ext:epfl:nathan-nicolas-mutin-lab-e9a15b448e14e5cb425c",
+      "eligible_student": true,
+      "postimage_sha256": "8d36ed06e35d57d08376b709be35dc7768932458ea42e0737944c9b96dc967c4",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pierre Vandergheynst|ext:epfl:sajal-chaurasia-lab-ed611875b2e9e39b1a72|consolidated-new-membership",
+      "person": "ext:epfl:sajal-chaurasia-lab-ed611875b2e9e39b1a72",
+      "eligible_student": true,
+      "postimage_sha256": "9e076bb514d5ddcfb8645f0f011d530bb393f5f0488e86d7a375a60f51992081",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:eloise-habek-lab-295095f9aa8ed61188fd|consolidated-new-membership",
+      "person": "ext:epfl:eloise-habek-lab-295095f9aa8ed61188fd",
+      "eligible_student": true,
+      "postimage_sha256": "b7d7abcfa78b79a492b0ea6f3925d3f44e9f8922c761cd23ed07a48ff296a377",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:lennox-victor-ruffiner-lab-67770e7aec8925b65e30|consolidated-new-membership",
+      "person": "ext:epfl:lennox-victor-ruffiner-lab-67770e7aec8925b65e30",
+      "eligible_student": true,
+      "postimage_sha256": "7480fbd97516fc0fff69a58e5d0f3d883e8b7efef36b0ab22ef66d9ed26f48ab",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:rayane-taouaf-lab-267bacbbf9b2b81d8532|consolidated-new-membership",
+      "person": "ext:epfl:rayane-taouaf-lab-267bacbbf9b2b81d8532",
+      "eligible_student": true,
+      "postimage_sha256": "f8adcb3a283ca56ac8235e85d48dcf9a2e7c1799b5bf9f701a997e3d9fc33da5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:rim-abkari-lab-412d12b28803627802ce|consolidated-new-membership",
+      "person": "ext:epfl:rim-abkari-lab-412d12b28803627802ce",
+      "eligible_student": true,
+      "postimage_sha256": "21ee81a0448925380c3527fa1084edf603db0698da493ee1cdb1716b3d686d21",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:sreeyutha-ratala-lab-af8497807d71df48ba29|consolidated-new-membership",
+      "person": "ext:epfl:sreeyutha-ratala-lab-af8497807d71df48ba29",
+      "eligible_student": true,
+      "postimage_sha256": "3a051a6567613954bd7f1a2190c98d997352d1e655d890551fd1e3297cf71c0e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:sa-l-fenollosa-lab-79e3e11c1f90014fb33c|consolidated-new-membership",
+      "person": "ext:epfl:sa-l-fenollosa-lab-79e3e11c1f90014fb33c",
+      "eligible_student": true,
+      "postimage_sha256": "a4c4f2ab884d1cb99e17b18ed10b2daddd47bdf4a8662d19b39b8caae4c2f988",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:bj-rn-rathgeber-lab-a5e201123cc97db65abb|consolidated-new-membership",
+      "person": "ext:epfl:bj-rn-rathgeber-lab-a5e201123cc97db65abb",
+      "eligible_student": true,
+      "postimage_sha256": "bea0b24086131d77364041337447236724a6783f10d20a89c98d1d1c00501077",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:fabio-marchetti-lab-33b336a49bbe6d734961|consolidated-new-membership",
+      "person": "ext:epfl:fabio-marchetti-lab-33b336a49bbe6d734961",
+      "eligible_student": true,
+      "postimage_sha256": "ee9f35141863dc3f0b06c496c46fdd11d258a923ab0f35437693566dd764090b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:jieyu-zhao-lab-a5d2f2fe199b845b6f23|consolidated-new-membership",
+      "person": "ext:epfl:jieyu-zhao-lab-a5d2f2fe199b845b6f23",
+      "eligible_student": true,
+      "postimage_sha256": "80403fa22389000c9b884fcbeace268f981a70bb6f161a09c8a80ac8fa12d2e5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:luca-prunotto-lab-08f0f10c0d0111ec30e7|consolidated-new-membership",
+      "person": "ext:epfl:luca-prunotto-lab-08f0f10c0d0111ec30e7",
+      "eligible_student": true,
+      "postimage_sha256": "bce46662ecf644d746180343210763e0d321442c4784ee87e9d1092969023486",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:ismail-essaidi-lab-d44c532371f4c53627da|consolidated-new-membership",
+      "person": "ext:epfl:ismail-essaidi-lab-d44c532371f4c53627da",
+      "eligible_student": true,
+      "postimage_sha256": "2c78449bd69470a3ed0bada3a2a2b0c0644d8c4df89cd31f470073ce34e5749f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:florian-mathieu-tr-mouille-lab-e03197e6272fe79b6435|consolidated-new-membership",
+      "person": "ext:epfl:florian-mathieu-tr-mouille-lab-e03197e6272fe79b6435",
+      "eligible_student": true,
+      "postimage_sha256": "edc334f7a54c5b11dc902372896fc32f14be6b9f38c54bd2289c3bf98bc94ef1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:n-stor-lomba-lomba-lab-67c7db3065ef9d66edb8|consolidated-new-membership",
+      "person": "ext:epfl:n-stor-lomba-lomba-lab-67c7db3065ef9d66edb8",
+      "eligible_student": true,
+      "postimage_sha256": "3de1788f2f0c89ea2a0155b901d9bd9eb11b895d2c6388a5fdc0c01c33165986",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:ram-n-fern-ndez-casta-n-lab-7e383d4754606f258993|consolidated-new-membership",
+      "person": "ext:epfl:ram-n-fern-ndez-casta-n-lab-7e383d4754606f258993",
+      "eligible_student": true,
+      "postimage_sha256": "d6acdca8500097b5acbc0e3497c09a382d4c12b72ecb63de124a1e28f3b1d135",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:robin-bochatay-lab-cd3d217d3d4095c002d9|consolidated-new-membership",
+      "person": "ext:epfl:robin-bochatay-lab-cd3d217d3d4095c002d9",
+      "eligible_student": true,
+      "postimage_sha256": "293cf3d63f61b9e9949064f2acd0a7125766d5b9cff588b84d5ade2a7eb17dc1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:camilla-de-zan-lab-067b9b0291f8255c2a42|consolidated-new-membership",
+      "person": "ext:epfl:camilla-de-zan-lab-067b9b0291f8255c2a42",
+      "eligible_student": true,
+      "postimage_sha256": "ca99f3dc9f99f8a1eb82f5a6519fff4b77fbb1727e1236bbd8754ee15e4c3109",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:haoxin-sun-lab-6e376969a180bb6ac7b8|consolidated-new-membership",
+      "person": "ext:epfl:haoxin-sun-lab-6e376969a180bb6ac7b8",
+      "eligible_student": true,
+      "postimage_sha256": "78ec690c26860179de00de81241323ae388ffc9b163f1fdc6132420aeaadd90e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:cyril-golaz-lab-5e33c8805925c29c596f|consolidated-new-membership",
+      "person": "ext:epfl:cyril-golaz-lab-5e33c8805925c29c596f",
+      "eligible_student": true,
+      "postimage_sha256": "d85263de539bdab71a3b8c5cae7412bc07eb69d1b02f42a0ba83444a97211c82",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:jeremy-weill-lab-2ed18daf206cd58c949f|consolidated-new-membership",
+      "person": "ext:epfl:jeremy-weill-lab-2ed18daf206cd58c949f",
+      "eligible_student": true,
+      "postimage_sha256": "22d356d45b3230b1679f24a9192ec8fa2ac9e9cff520ffc1540e7c3d01c1fc32",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:franck-khayat-lab-bd7e78b8ddaf4c181aa3|consolidated-new-membership",
+      "person": "ext:epfl:franck-khayat-lab-bd7e78b8ddaf4c181aa3",
+      "eligible_student": true,
+      "postimage_sha256": "fdae7b02077f499e318104a4668c55d52bf35d48d1391ef6a4d8d7b4574bfd39",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:nicola-gallucci-lab-e8ca9aa0220b7a86778c|consolidated-new-membership",
+      "person": "ext:epfl:nicola-gallucci-lab-e8ca9aa0220b7a86778c",
+      "eligible_student": true,
+      "postimage_sha256": "f5bb492806accdd8a32ca74fd0987e56c1ff1741da4a5a14b8c3d3b9c0a338f9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:anzhelika-kochetkova-lab-67cdf5db1d7adbb00df9|consolidated-new-membership",
+      "person": "ext:epfl:anzhelika-kochetkova-lab-67cdf5db1d7adbb00df9",
+      "eligible_student": true,
+      "postimage_sha256": "a4dba58b1b866f50cc04586a16ecdf23f597fe0ef2fb5ca289306aaddf29f9e9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:sama-abuzahra-lab-1b3878be5ab3440bf055|consolidated-new-membership",
+      "person": "ext:epfl:sama-abuzahra-lab-1b3878be5ab3440bf055",
+      "eligible_student": true,
+      "postimage_sha256": "982688f1d98b2bcb416df8452ce6b1cf10d92787614198bdfeaeeea466695d8b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:andrea-tarabay-lab-0f9a3ac5215b7348be2b|consolidated-new-membership",
+      "person": "ext:epfl:andrea-tarabay-lab-0f9a3ac5215b7348be2b",
+      "eligible_student": true,
+      "postimage_sha256": "f29cc8e2f4c1d02d14190a930e6f692a0d575362b32ebcfaa5faca2959ee416b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:joelle-achkar-lab-a5cd1ac353dc8881bb16|consolidated-new-membership",
+      "person": "ext:epfl:joelle-achkar-lab-a5cd1ac353dc8881bb16",
+      "eligible_student": true,
+      "postimage_sha256": "c56c9963689b5d89a23e45beb0750ab7d97aae5a3b5f2df77b28a6a4ffc33d43",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:payam-taebi-lab-4824004fc531baaa75b4|consolidated-new-membership",
+      "person": "ext:epfl:payam-taebi-lab-4824004fc531baaa75b4",
+      "eligible_student": true,
+      "postimage_sha256": "017f2b68f9691718a35b422fcad5323bd77bfc67f9dde9ea8e0672cb2391d7bd",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:sabhya-khurana-lab-d568737f76a3009f0cba|consolidated-new-membership",
+      "person": "ext:epfl:sabhya-khurana-lab-d568737f76a3009f0cba",
+      "eligible_student": true,
+      "postimage_sha256": "ad16a928c515bbdbc793107e5ceb05ffc010087897a909b16b371f923cd9100e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:samin-beheshti-zavareh-lab-3d6d5e292f794dd08fd5|consolidated-new-membership",
+      "person": "ext:epfl:samin-beheshti-zavareh-lab-3d6d5e292f794dd08fd5",
+      "eligible_student": true,
+      "postimage_sha256": "9177abd8446ab32cff702bb4120d0171f6e21531c5433943c56ed746dba6c91b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:swathi-narashiman-lab-f1f621278388ce62a045|consolidated-new-membership",
+      "person": "ext:epfl:swathi-narashiman-lab-f1f621278388ce62a045",
+      "eligible_student": true,
+      "postimage_sha256": "030a10ab95f3491377ddc6ac5a0a615b6fd55bd6a3faafa4beee80ed54d61070",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:chagari-koushal-kumar-reddy-lab-d2d41014c362c0e9c4ef|consolidated-new-membership",
+      "person": "ext:epfl:chagari-koushal-kumar-reddy-lab-d2d41014c362c0e9c4ef",
+      "eligible_student": true,
+      "postimage_sha256": "a774f507af83c1656a70deb6e59718485925b375ca3b4fd7f524b0c6922a89d4",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:charchit-gupta-lab-d90117e1c60f92a4b57e|consolidated-new-membership",
+      "person": "ext:epfl:charchit-gupta-lab-d90117e1c60f92a4b57e",
+      "eligible_student": true,
+      "postimage_sha256": "2134ca0f3f54d4079cb69cf44fd4485fda94ea4854b84326e3c49bf3ee15ca47",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:dhairya-jigar-shah-lab-ea0688284e7ab2e038e3|consolidated-new-membership",
+      "person": "ext:epfl:dhairya-jigar-shah-lab-ea0688284e7ab2e038e3",
+      "eligible_student": true,
+      "postimage_sha256": "89db3cbcd0f5f25f5dc3a3fbe528dc661d6587db04bac870cfc2023c46bcae96",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Haitham Al Hassanieh|ext:epfl:yiduo-hao-lab-308e74ed42db52b596da|consolidated-new-membership",
+      "person": "ext:epfl:yiduo-hao-lab-308e74ed42db52b596da",
+      "eligible_student": true,
+      "postimage_sha256": "f753d4ebf85ffaea1026eff9bdd654276709240f9513efb9a121e5686f9bb70b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Jean-Philippe Thiran|ext:epfl:anna-auria-lab-a1b3fd574bed22f061e5|consolidated-new-membership",
+      "person": "ext:epfl:anna-auria-lab-a1b3fd574bed22f061e5",
+      "eligible_student": true,
+      "postimage_sha256": "dfdda4b6adc0ac32968a6b654af7446c23330c85e472c2e98b9a1b54d6315a21",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:siebe-geurts-lab-f07065b1cf17a2443f26|consolidated-new-membership",
+      "person": "ext:epfl:siebe-geurts-lab-f07065b1cf17a2443f26",
+      "eligible_student": true,
+      "postimage_sha256": "7ac84f41dcf714fd805d898d9af8c364c1ea6097bb47ebde4c32d97cde772f5a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:no-la-remond-derbez-lab-36981ea9b7f75e09b461|consolidated-new-membership",
+      "person": "ext:epfl:no-la-remond-derbez-lab-36981ea9b7f75e09b461",
+      "eligible_student": true,
+      "postimage_sha256": "65463456bdc84524d1f1f038661fb554e86885d796487a796fe01dfe1020dad6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Stefana Parascho|ext:epfl:maria-maqueo-lab-096ff0b8f0a8747dc927|consolidated-new-membership",
+      "person": "ext:epfl:maria-maqueo-lab-096ff0b8f0a8747dc927",
+      "eligible_student": true,
+      "postimage_sha256": "fef2235502460bb8bd9af10123d85ec6032abe53b1a001b098471f3e541b6fd9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Stefana Parascho|ext:epfl:patricio-casanova-lab-11b15d54feda239cffd8|consolidated-new-membership",
+      "person": "ext:epfl:patricio-casanova-lab-11b15d54feda239cffd8",
+      "eligible_student": true,
+      "postimage_sha256": "3769c20ff05e654021f3d0436c65c39db75360cb046b814a257b157a6ff178d8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Thomas Bourgeat|ext:epfl:giorgio-ajmone-lab-86f5f16dd54283edf37f|consolidated-new-membership",
+      "person": "ext:epfl:giorgio-ajmone-lab-86f5f16dd54283edf37f",
+      "eligible_student": true,
+      "postimage_sha256": "74a5393ea4819ed0dfbc523ec15669eaca88a745d49157137e7a5367e53f27f5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Thomas Bourgeat|ext:epfl:emily-kobler-lab-bb974ffbf4f440898008|consolidated-new-membership",
+      "person": "ext:epfl:emily-kobler-lab-bb974ffbf4f440898008",
+      "eligible_student": true,
+      "postimage_sha256": "1fba735ccfff5bca37efaf7e755bb9452f0f86188683a0c7c9779fe318bc1689",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Thomas Bourgeat|ext:epfl:myriam-ben-sayah-lab-cef3ca508b2b701639c4|consolidated-new-membership",
+      "person": "ext:epfl:myriam-ben-sayah-lab-cef3ca508b2b701639c4",
+      "eligible_student": true,
+      "postimage_sha256": "8b98f3566fd8730894c6ba7e053033ad0f51d02ad3704c5c0099bcd92e84e360",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Annalisa Buffa|ext:epfl:gonzalo-bonilla-moreno-lab-05b79c8cc153dda946ec|consolidated-new-membership",
+      "person": "ext:epfl:gonzalo-bonilla-moreno-lab-05b79c8cc153dda946ec",
+      "eligible_student": true,
+      "postimage_sha256": "a59bc8ae83847a89e120e87ab70b0f8299ec7ff2506d353e0d9176bc6e9ce83b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Annalisa Buffa|ext:epfl:ting-lin-lab-6decdfd078eee10fd4e5|consolidated-new-membership",
+      "person": "ext:epfl:ting-lin-lab-6decdfd078eee10fd4e5",
+      "eligible_student": true,
+      "postimage_sha256": "c5d629cd1cdcfaff9420edcf3da84d1faefeefa771d051089bd52fe2cd315efd",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:alexa-lowe-lab-c25ccf541a9c2ca6994d|consolidated-new-membership",
+      "person": "ext:epfl:alexa-lowe-lab-c25ccf541a9c2ca6994d",
+      "eligible_student": true,
+      "postimage_sha256": "b1007461f8434d9aad1b40b4db01fe413c7274f646ff120ae2cdf28ca660d509",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:carla-vila-lab-63c75dd4264ce8cbfee3|consolidated-new-membership",
+      "person": "ext:epfl:carla-vila-lab-63c75dd4264ce8cbfee3",
+      "eligible_student": true,
+      "postimage_sha256": "09c4ac99b377876db5acf5b4ac59c38562ef1fc24245e6fdf7ec0a295a3c2725",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:fanny-lasne-lab-f483e49a73f391d49bde|consolidated-new-membership",
+      "person": "ext:epfl:fanny-lasne-lab-f483e49a73f391d49bde",
+      "eligible_student": true,
+      "postimage_sha256": "7930075ba483fdcfd67f1201a3dd45a032ff774e75eff59ef82fb3853c9a45e5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:franklin-tranie-lab-c19331c5860cb901d5f4|consolidated-new-membership",
+      "person": "ext:epfl:franklin-tranie-lab-c19331c5860cb901d5f4",
+      "eligible_student": true,
+      "postimage_sha256": "359f8d9334af0b4ddd62846d0bd22c3ac482a8f2eaf189dd1da456b45f91f6e7",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:igor-pavlovic-lab-d3f39c0ddbc5cd99f11e|consolidated-new-membership",
+      "person": "ext:epfl:igor-pavlovic-lab-d3f39c0ddbc5cd99f11e",
+      "eligible_student": true,
+      "postimage_sha256": "5969a1064010127836ae470f8913a6e9b65626397bd02be1bae6630a5950a753",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:matisse-van-schalkwijk-lab-88c85b9d1f5a19b6a137|consolidated-new-membership",
+      "person": "ext:epfl:matisse-van-schalkwijk-lab-88c85b9d1f5a19b6a137",
+      "eligible_student": true,
+      "postimage_sha256": "b2e1318deb0f9389fb1146d2f8e160f1f67350070c8cc7119279da78f58cf342",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:ruthvik-tunuguntla-lab-5b2ad295a75566500a4f|consolidated-new-membership",
+      "person": "ext:epfl:ruthvik-tunuguntla-lab-5b2ad295a75566500a4f",
+      "eligible_student": true,
+      "postimage_sha256": "367e785a6dbaac367858b2fbd3190d60d8c776807b5006bda9a21210e77e9400",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:tom-jurien-lab-39c2b231955432622255|consolidated-new-membership",
+      "person": "ext:epfl:tom-jurien-lab-39c2b231955432622255",
+      "eligible_student": true,
+      "postimage_sha256": "4c205f7b93112b62b0165462e15383b2c724e4f936ae08a91af3772d1f527daa",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:viacheslav-surkov-lab-3622cd952afd0b0bd380|consolidated-new-membership",
+      "person": "ext:epfl:viacheslav-surkov-lab-3622cd952afd0b0bd380",
+      "eligible_student": true,
+      "postimage_sha256": "1eeb54f190e7a6c9f74ff6684880db717fa8ce656296dbab6c204ae9c988b035",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:zacharie-perego-lab-2b06c18b2a4d786d1daf|consolidated-new-membership",
+      "person": "ext:epfl:zacharie-perego-lab-2b06c18b2a4d786d1daf",
+      "eligible_student": true,
+      "postimage_sha256": "fa4ac9914f564df40109e28b5e4e5ecc747d4065f6b938784d59f20c845ea7b3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|ext:epfl:zimu-zhao-lab-c94d2353105b88e1e4c2|consolidated-new-membership",
+      "person": "ext:epfl:zimu-zhao-lab-c94d2353105b88e1e4c2",
+      "eligible_student": true,
+      "postimage_sha256": "339fbfda61b21b0bd5f0ee9b679ab3e8e6a6750153c40f570a1dcd6c23244fab",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Aude Billard|ext:epfl:alberto-giunti-lab-d0487180b7ea2590c2dc|consolidated-new-membership",
+      "person": "ext:epfl:alberto-giunti-lab-d0487180b7ea2590c2dc",
+      "eligible_student": true,
+      "postimage_sha256": "5a1e97430e52ce6f8a05a9bee31f4ec59e8bb98ef14c0d70592f4fe7218e07be",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Aude Billard|ext:epfl:ines-malfettone-lab-40019c8e83737c54eb16|consolidated-new-membership",
+      "person": "ext:epfl:ines-malfettone-lab-40019c8e83737c54eb16",
+      "eligible_student": true,
+      "postimage_sha256": "396f008390ac38e7b7662cdd1a4dd75ec17f58d17debb3a0568587ff8e1e7b0c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Aude Billard|ext:epfl:natacha-c-line-jeannot-lab-c8694128f28b4cf819e1|consolidated-new-membership",
+      "person": "ext:epfl:natacha-c-line-jeannot-lab-c8694128f28b4cf819e1",
+      "eligible_student": true,
+      "postimage_sha256": "b0e6e46de16c5201935cfc397658edc80b94515688a9aca457e15b86e4a4a83a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Aude Billard|ext:epfl:shreya-bollimuntha-lab-9342394c4db0899050af|consolidated-new-membership",
+      "person": "ext:epfl:shreya-bollimuntha-lab-9342394c4db0899050af",
+      "eligible_student": true,
+      "postimage_sha256": "d1c3ddb957fc61027969ce4044d15449054380988ad7ba73c0c47157db2c5a79",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Drazen Dujic|ext:epfl:mathis-andr-jean-claude-deneux-lab-3ff8898d444cc0a5f7ff|consolidated-new-membership",
+      "person": "ext:epfl:mathis-andr-jean-claude-deneux-lab-3ff8898d444cc0a5f7ff",
+      "eligible_student": true,
+      "postimage_sha256": "321a2320d03bdefb292ad281028f90fa0e89a8f905318f048a19339d825ee0ef",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Drazen Dujic|ext:epfl:pablo-mora-moreno-lab-2edbe7f6e7302ced8016|consolidated-new-membership",
+      "person": "ext:epfl:pablo-mora-moreno-lab-2edbe7f6e7302ced8016",
+      "eligible_student": true,
+      "postimage_sha256": "3150e063629325b48b0e654707a5620fa899d2a39a0305338874b780b4dbd567",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Drazen Dujic|ext:epfl:shunsaku-nomoto-lab-1fe82bb56b0950402542|consolidated-new-membership",
+      "person": "ext:epfl:shunsaku-nomoto-lab-1fe82bb56b0950402542",
+      "eligible_student": true,
+      "postimage_sha256": "f58898fa43f1b08a07cc2699b25019ceb73b62a7038e38e42b02f3d2016fb4c4",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Drazen Dujic|ext:epfl:takumi-iwamoto-lab-869b76f637b58541235a|consolidated-new-membership",
+      "person": "ext:epfl:takumi-iwamoto-lab-869b76f637b58541235a",
+      "eligible_student": true,
+      "postimage_sha256": "396749aa8edb1bb64cbae467d872f67b5e663bf7c58e02a10073887c449091a6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Drazen Dujic|ext:epfl:tobias-schulte-lab-7e938f46b86169760939|consolidated-new-membership",
+      "person": "ext:epfl:tobias-schulte-lab-7e938f46b86169760939",
+      "eligible_student": true,
+      "postimage_sha256": "1fd7abee1824be83e77d6fc21e12fd065dd598c6519985810a8010a62c025bb5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Drazen Dujic|ext:epfl:zhiyuan-wang-lab-af8da1bbc3a112f36d33|consolidated-new-membership",
+      "person": "ext:epfl:zhiyuan-wang-lab-af8da1bbc3a112f36d33",
+      "eligible_student": true,
+      "postimage_sha256": "1e58548b4c117e79f3e7533b4e3869f241c0e6f45baaa16182ebbec1d0a4bf0c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Drazen Dujic|ext:epfl:ziliang-wu-lab-fff23ec9bbadf2e86200|consolidated-new-membership",
+      "person": "ext:epfl:ziliang-wu-lab-fff23ec9bbadf2e86200",
+      "eligible_student": true,
+      "postimage_sha256": "30b42cc8730decb0eff386c3e209b27f9932c29d8ca3589cc959749a340c23ca",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:alexandre-germain-philippe-domenech-lab-42649c395473320eb2ff|consolidated-new-membership",
+      "person": "ext:epfl:alexandre-germain-philippe-domenech-lab-42649c395473320eb2ff",
+      "eligible_student": true,
+      "postimage_sha256": "f3c948c824f046da64c0400603b52fcd93d19a9743ba73f47861186b69dda3ab",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:aryan-pandey-lab-50de957555f51cc3e89d|consolidated-new-membership",
+      "person": "ext:epfl:aryan-pandey-lab-50de957555f51cc3e89d",
+      "eligible_student": true,
+      "postimage_sha256": "a618527d0851531c06d1a3384a22b01611cf69bd6a5a53cbabcfcdd825595cb8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:batuhan-keskin-lab-36c7213176b736766ac9|consolidated-new-membership",
+      "person": "ext:epfl:batuhan-keskin-lab-36c7213176b736766ac9",
+      "eligible_student": true,
+      "postimage_sha256": "61d34a258fda4f05ba2adab4347e1f6cc23e584b7e0f5137d0e11431cfd187db",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:cyril-de-vaucleroy-lab-650f991329e8728e7ac2|consolidated-new-membership",
+      "person": "ext:epfl:cyril-de-vaucleroy-lab-650f991329e8728e7ac2",
+      "eligible_student": true,
+      "postimage_sha256": "a9528a8aabf5245f7376cb70938c390b1aed543298003c12e56950df58210de0",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:jiangbo-hu-lab-01c7f257a286a6b8bdfa|consolidated-new-membership",
+      "person": "ext:epfl:jiangbo-hu-lab-01c7f257a286a6b8bdfa",
+      "eligible_student": true,
+      "postimage_sha256": "767f861bad36a30a030799d3364be27c3cc88ece8d2ad24b35021395b146351d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:kodai-kaneyasu-lab-bef63968f620b477b1fe|consolidated-new-membership",
+      "person": "ext:epfl:kodai-kaneyasu-lab-bef63968f620b477b1fe",
+      "eligible_student": true,
+      "postimage_sha256": "afbbfa13b2467526a1c38e238c7dc80546032f7a5b3a3114e283474f17ae71c2",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:prabhleen-singh-lab-e19e86db701008451687|consolidated-new-membership",
+      "person": "ext:epfl:prabhleen-singh-lab-e19e86db701008451687",
+      "eligible_student": true,
+      "postimage_sha256": "afc5152a2d2fe9c2f0d73c906d24e3e63dc496a9562c87bd9045050552ef35d5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:qiao-huang-lab-e42d7bc7fb035dbfe5f3|consolidated-new-membership",
+      "person": "ext:epfl:qiao-huang-lab-e42d7bc7fb035dbfe5f3",
+      "eligible_student": true,
+      "postimage_sha256": "1d3cc1a37aafff07dce0fd0bb908e5784b028ac65155725a4631f7c8efa33c33",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:samuele-bisi-lab-300c81e9a2785dfbad2d|consolidated-new-membership",
+      "person": "ext:epfl:samuele-bisi-lab-300c81e9a2785dfbad2d",
+      "eligible_student": true,
+      "postimage_sha256": "f0306f43ac3031e211287066400b73045bd258aaa8fd2c8baf16f73f3c66d2cb",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:suraj-bhimrao-gaikwad-lab-3bbc5153aabf3b93a8f2|consolidated-new-membership",
+      "person": "ext:epfl:suraj-bhimrao-gaikwad-lab-3bbc5153aabf3b93a8f2",
+      "eligible_student": true,
+      "postimage_sha256": "a1a771980f9e4f8a664e6ec147794bd5c355bf5b6e76c2e947ab65f6c8778b7b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:vladimir-pesic-lab-d2bfd73dbb0cb5d97c50|consolidated-new-membership",
+      "person": "ext:epfl:vladimir-pesic-lab-d2bfd73dbb0cb5d97c50",
+      "eligible_student": true,
+      "postimage_sha256": "80e7cdf2803312d2e7943ae73c61716d4b4366918c7d182ed6fe858156915750",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Edoardo Charbon|ext:epfl:yating-zou-lab-3ece12bc290c043254b1|consolidated-new-membership",
+      "person": "ext:epfl:yating-zou-lab-3ece12bc290c043254b1",
+      "eligible_student": true,
+      "postimage_sha256": "4a474f2e64e0155b2fca0268b34fe51125d8b5cfa2176e2ffdc8c83b7a603cde",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:aryo-lotfi-lab-23bc1eb76fd0d2c774ea|consolidated-new-membership",
+      "person": "ext:epfl:aryo-lotfi-lab-23bc1eb76fd0d2c774ea",
+      "eligible_student": true,
+      "postimage_sha256": "881a0b02949062e10a6f51af83fed040e2f0d76ed44193b8b597bbb0397e1023",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:daniele-martinelli-lab-5a24efc61c67595e9083|consolidated-new-membership",
+      "person": "ext:epfl:daniele-martinelli-lab-5a24efc61c67595e9083",
+      "eligible_student": true,
+      "postimage_sha256": "f94ee828bf94ebf5d41f626975f99762f4144d5a7525f1f52ad7e4040d386425",
+      "source_observations": 3
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:daniele-ravasio-lab-ede465ede0c8dda99014|consolidated-new-membership",
+      "person": "ext:epfl:daniele-ravasio-lab-ede465ede0c8dda99014",
+      "eligible_student": true,
+      "postimage_sha256": "c3d865f48b6f868e5f6b28ade9f3611496a0c77b19ee7bd1eac0772a44e80d34",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:gianluca-giacomelli-lab-c5511cb7065717610273|consolidated-new-membership",
+      "person": "ext:epfl:gianluca-giacomelli-lab-c5511cb7065717610273",
+      "eligible_student": true,
+      "postimage_sha256": "a05c82e3e80e8b5ef7cef0c5d544db41c33de408b62eb80b4c9b95036ec96d57",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:jakob-nyl-f-lab-0627db0b9d3639c39eb3|consolidated-new-membership",
+      "person": "ext:epfl:jakob-nyl-f-lab-0627db0b9d3639c39eb3",
+      "eligible_student": true,
+      "postimage_sha256": "19f73d396673b354211b7be35a6f1ea02d292e2d33ad9c7d6116cfa7ab423d07",
+      "source_observations": 3
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:julien-pallage-lab-9f8ba92e74a359a825c9|consolidated-new-membership",
+      "person": "ext:epfl:julien-pallage-lab-9f8ba92e74a359a825c9",
+      "eligible_student": true,
+      "postimage_sha256": "9dc136bd3d2e210448a66e970abed1e00fe52cd305a4e960ced7c65d44741e16",
+      "source_observations": 3
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:laura-meroi-lab-8704026a07def0f403d1|consolidated-new-membership",
+      "person": "ext:epfl:laura-meroi-lab-8704026a07def0f403d1",
+      "eligible_student": true,
+      "postimage_sha256": "0c339fbb03f39e4db9c634ee8b06b0ec62d557e592954b227fa445d6af1259a4",
+      "source_observations": 3
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:nicolas-l-o-pierre-kirsch-lab-634da7fabe678a475c41|consolidated-new-membership",
+      "person": "ext:epfl:nicolas-l-o-pierre-kirsch-lab-634da7fabe678a475c41",
+      "eligible_student": true,
+      "postimage_sha256": "a2c5263db798b2072f8ec998bd24dbc375f0d43f027e0ea04b19b6f3b79b0f23",
+      "source_observations": 3
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:riccardo-cescon-lab-1c3df0a018ee0f6e7050|consolidated-new-membership",
+      "person": "ext:epfl:riccardo-cescon-lab-1c3df0a018ee0f6e7050",
+      "eligible_student": true,
+      "postimage_sha256": "f04f1df4d1962cc2e367a54c08c18add80749edabe845e6a2a85257deddaf699",
+      "source_observations": 3
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:sabri-el-amrani-lab-6757ac737e3e86031b3e|consolidated-new-membership",
+      "person": "ext:epfl:sabri-el-amrani-lab-6757ac737e3e86031b3e",
+      "eligible_student": true,
+      "postimage_sha256": "e44a374654adb114d1a378fed50c4bc2c20442ee0f0745d802d38d57163c9403",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:simone-baratto-lab-981618721e17481e5f61|consolidated-new-membership",
+      "person": "ext:epfl:simone-baratto-lab-981618721e17481e5f61",
+      "eligible_student": true,
+      "postimage_sha256": "18d85da74e3a6bf569a902d08c2c3b0d9e86dbd6d46782b82c12bf64cbc8dc47",
+      "source_observations": 3
+    },
+    {
+      "case_id": "Giancarlo Ferrari-Trecate|ext:epfl:sucheth-shenoy-lab-8fa7750a358adca85ea8|consolidated-new-membership",
+      "person": "ext:epfl:sucheth-shenoy-lab-8fa7750a358adca85ea8",
+      "eligible_student": true,
+      "postimage_sha256": "edb95087c0b2b6d32e980c1353612ee8c818d45cc31a3b46b6bdd5a1307f1893",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:ruimin-peng-lab-24ac6557c746eec5ae9c|consolidated-new-membership",
+      "person": "ext:epfl:ruimin-peng-lab-24ac6557c746eec5ae9c",
+      "eligible_student": true,
+      "postimage_sha256": "ac64ef7f0ca96f61a8c5078f1ee66ce4dc7df76d9a0dd052970bfa7ecbe99693",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:hang-hesper-yin-lab-e005322104771fb6d696|consolidated-new-membership",
+      "person": "ext:epfl:hang-hesper-yin-lab-e005322104771fb6d696",
+      "eligible_student": true,
+      "postimage_sha256": "c6f286c91eae2e1cd5d49860a8b34cc43134004644ef5e7df8e164c0c0549da9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:aavash-subedi-lab-6932403cc857533184e6|consolidated-new-membership",
+      "person": "ext:epfl:aavash-subedi-lab-6932403cc857533184e6",
+      "eligible_student": true,
+      "postimage_sha256": "7965658031e97e86a1e373750ae55c2e7924cdd9e51db37d4a8f0eaede5af6db",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ahmet-arda-atalik-lab-0a3e0b69d6fd6b388cf6|consolidated-new-membership",
+      "person": "ext:epfl:ahmet-arda-atalik-lab-0a3e0b69d6fd6b388cf6",
+      "eligible_student": true,
+      "postimage_sha256": "b0a39726af77baf92db395825b2815f7d91d0741101e03c47fc3fe87ad2f5f95",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:aitor-ganuza-lab-2e3e884c1b475c454e72|consolidated-new-membership",
+      "person": "ext:epfl:aitor-ganuza-lab-2e3e884c1b475c454e72",
+      "eligible_student": true,
+      "postimage_sha256": "f36af6f2257e16cca1714b2eb7b429753f2ae7f7580338d1dd8e87a5157e1430",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:alexandre-cionca-lab-802eebac36956137512d|consolidated-new-membership",
+      "person": "ext:epfl:alexandre-cionca-lab-802eebac36956137512d",
+      "eligible_student": true,
+      "postimage_sha256": "706006bae52b4119c04445bba7e2b50a7ef0c86d482ac354041d5d3b2930607d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:alexandre-clivaz-lab-33ff38d8bd6cea3a548c|consolidated-new-membership",
+      "person": "ext:epfl:alexandre-clivaz-lab-33ff38d8bd6cea3a548c",
+      "eligible_student": true,
+      "postimage_sha256": "0bbd113be369f8a5a6f08729eb8558b675a6af57582fb624f69049275ce6f084",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:alexandru-placinta-lab-23fa9e53c033002053c7|consolidated-new-membership",
+      "person": "ext:epfl:alexandru-placinta-lab-23fa9e53c033002053c7",
+      "eligible_student": true,
+      "postimage_sha256": "0e60a67f58bbd7cffc2e7dc4c7c7a455f6b83bc264adb9adb75ec9abe53e4d60",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ali-dadras-lab-ca8899498853af68e3a8|consolidated-new-membership",
+      "person": "ext:epfl:ali-dadras-lab-ca8899498853af68e3a8",
+      "eligible_student": true,
+      "postimage_sha256": "235b6e667dbdc9830e251c9305d8ad9cffb3d61bc699108563f8ee0411cd8686",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:alireza-abdollahpour-lab-c61009fd96bbf02a5ffb|consolidated-new-membership",
+      "person": "ext:epfl:alireza-abdollahpour-lab-c61009fd96bbf02a5ffb",
+      "eligible_student": true,
+      "postimage_sha256": "0d9d81adadbc4949b3e8ec08a78380cdedd58a5b6f246a7563922ae984be473b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:amirhossein-dabiri-lab-91db2b12604d2dd9f8fb|consolidated-new-membership",
+      "person": "ext:epfl:amirhossein-dabiri-lab-91db2b12604d2dd9f8fb",
+      "eligible_student": true,
+      "postimage_sha256": "4b5d83d5c1d428a0d8a2f1204dd3f999aaf74a8efe9267f156dac56754e0184f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:andjela-todorovic-lab-51fef4601350987552a7|consolidated-new-membership",
+      "person": "ext:epfl:andjela-todorovic-lab-51fef4601350987552a7",
+      "eligible_student": true,
+      "postimage_sha256": "cbcd2f329a0f12baaf5af2c1fb0a1dfb101466963d85f6d938ee65ae5fea53b7",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:andrea-oliveri-lab-41d5edd25ceb3affa46c|consolidated-new-membership",
+      "person": "ext:epfl:andrea-oliveri-lab-41d5edd25ceb3affa46c",
+      "eligible_student": true,
+      "postimage_sha256": "c6d911e7f2091edb8a4455b873ad3b366d8b55549f5a95d8968b3696cc7f151c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:angana-mondal-lab-c27eabe8fc542f2c13b5|consolidated-new-membership",
+      "person": "ext:epfl:angana-mondal-lab-c27eabe8fc542f2c13b5",
+      "eligible_student": true,
+      "postimage_sha256": "f728040454d766efc6bc77feadc97354922411270ae71ebaa1783165e5ea6452",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:antoine-siraudin-lab-9f6952df86c3b787aba6|consolidated-new-membership",
+      "person": "ext:epfl:antoine-siraudin-lab-9f6952df86c3b787aba6",
+      "eligible_student": true,
+      "postimage_sha256": "910204b198d10e6623785e843b8e123205a3eef9c8944ea609dadd875c9fcde1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:armand-boschin-lab-00a29ff281f44d0a9334|consolidated-new-membership",
+      "person": "ext:epfl:armand-boschin-lab-00a29ff281f44d0a9334",
+      "eligible_student": true,
+      "postimage_sha256": "639b681ca2603cc38df3130e3da96338ab211fbce388e65f3673c26f6775ee0a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:arnaud-dhaene-lab-925b43f4c7d41f85930e|consolidated-new-membership",
+      "person": "ext:epfl:arnaud-dhaene-lab-925b43f4c7d41f85930e",
+      "eligible_student": true,
+      "postimage_sha256": "6205062118db31b3f2f5808cf764fb7fac287ea4c843bfaa9f41f2cbae4b6ec5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:arthur-p-re-lab-d40bf93c925ea67f580b|consolidated-new-membership",
+      "person": "ext:epfl:arthur-p-re-lab-d40bf93c925ea67f580b",
+      "eligible_student": true,
+      "postimage_sha256": "c473e790273171ab0611ba986f1abf5d41660853eb9ffc62cd1800ae2fbf6b19",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:auguste-baum-lab-79492d09e8c9d42a2a7b|consolidated-new-membership",
+      "person": "ext:epfl:auguste-baum-lab-79492d09e8c9d42a2a7b",
+      "eligible_student": true,
+      "postimage_sha256": "1681d435fea9657b09229fdb82e13c3dbda374d7c76a03098c7fe473adf98f8e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ben-mahdi-lab-76c4cb8c1767f0a63126|consolidated-new-membership",
+      "person": "ext:epfl:ben-mahdi-lab-76c4cb8c1767f0a63126",
+      "eligible_student": true,
+      "postimage_sha256": "c4482990ac358d9bcd725062622eb25d2933acb23f86233d69b1590bcd54a618",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:benjamin-schloesing-lab-103f2471fd111b2264b6|consolidated-new-membership",
+      "person": "ext:epfl:benjamin-schloesing-lab-103f2471fd111b2264b6",
+      "eligible_student": true,
+      "postimage_sha256": "1fae4fdc6464e1d750c5806a8a521987e6f3ab911e2bcba89f98511c7d513f42",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:bohan-wang-lab-e619d8a553d61ee3ee05|consolidated-new-membership",
+      "person": "ext:epfl:bohan-wang-lab-e619d8a553d61ee3ee05",
+      "eligible_student": true,
+      "postimage_sha256": "9baf446cd1ab0042dd35715744fe9ba2aebae0457bf7e4be69641f4b1e9e08fe",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:carl-hatoum-lab-da66bada455992ac63df|consolidated-new-membership",
+      "person": "ext:epfl:carl-hatoum-lab-da66bada455992ac63df",
+      "eligible_student": true,
+      "postimage_sha256": "aeb89b060dd0526842c20970e71a958280dc78336346e9a11391f9e5b72f66fd",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:caroline-moraes-lab-5b6ae024e759098c7c01|consolidated-new-membership",
+      "person": "ext:epfl:caroline-moraes-lab-5b6ae024e759098c7c01",
+      "eligible_student": true,
+      "postimage_sha256": "290aa149a7146da8ef60c724b0664cc1f7335127bc24edb2e1e8dba40b1cd5db",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:cem-ates-musluoglu-lab-39367ed7cb27db475e29|consolidated-new-membership",
+      "person": "ext:epfl:cem-ates-musluoglu-lab-39367ed7cb27db475e29",
+      "eligible_student": true,
+      "postimage_sha256": "ae3a0fda6a124cb6202cd29bcde392137f6d92da4f58642f2e2551bff15ef434",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:cesar-descalzo-lab-712079f5de1e7285c6fb|consolidated-new-membership",
+      "person": "ext:epfl:cesar-descalzo-lab-712079f5de1e7285c6fb",
+      "eligible_student": true,
+      "postimage_sha256": "faa47e35eb5ec71fdc69afe9f353c4454114e98bf0313f8fccdafccfe399018f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:charilaos-zisou-lab-de9201e1442d81b4ce07|consolidated-new-membership",
+      "person": "ext:epfl:charilaos-zisou-lab-de9201e1442d81b4ce07",
+      "eligible_student": true,
+      "postimage_sha256": "a1e6d23c1d429427bbdadb6eb2ddd9c93b52fcbc60470a2192f05db2dbf3d1fa",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:christian-abbet-lab-4c0fb177c0a11eb2c5fc|consolidated-new-membership",
+      "person": "ext:epfl:christian-abbet-lab-4c0fb177c0a11eb2c5fc",
+      "eligible_student": true,
+      "postimage_sha256": "4fa58ba37d81f90d8bfa72ac2a5ce0c30d086408772402c37211cdbbde0144ad",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:christos-nikolaou-lab-82d32ff41abdcb3c3e4d|consolidated-new-membership",
+      "person": "ext:epfl:christos-nikolaou-lab-82d32ff41abdcb3c3e4d",
+      "eligible_student": true,
+      "postimage_sha256": "6b2dfc924c69c82d337caba2f9aedf14b95a3bb739d2fd2829b1e5f7f26510a4",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:clo-roy-lab-ac3fab2942baddda8505|consolidated-new-membership",
+      "person": "ext:epfl:clo-roy-lab-ac3fab2942baddda8505",
+      "eligible_student": true,
+      "postimage_sha256": "fa42755c05e3d391e04b66bdce9bd69050629618ce7d6916c91c3e815426dc8b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:cl-ment-barbier-lab-3124fac1b9efd02d78fc|consolidated-new-membership",
+      "person": "ext:epfl:cl-ment-barbier-lab-3124fac1b9efd02d78fc",
+      "eligible_student": true,
+      "postimage_sha256": "15ccf3a02302f1d560ab4c177867bc1753b0486d409e6d2387971f6662b17b98",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:cristina-gava-lab-87aee435d48079860711|consolidated-new-membership",
+      "person": "ext:epfl:cristina-gava-lab-87aee435d48079860711",
+      "eligible_student": true,
+      "postimage_sha256": "8fec54c3b09cd049b18bebe52f7d439dccdeacecbd1ad760ddec6632307881bc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:cyrille-pittet-lab-e10e252f9803355e7022|consolidated-new-membership",
+      "person": "ext:epfl:cyrille-pittet-lab-e10e252f9803355e7022",
+      "eligible_student": true,
+      "postimage_sha256": "ece9e186df6f4e9634c493320017bb57eac6bdc9f9528a20477f684bf6d48f63",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:damien-bertrand-lab-9bfe3548873b44a85a02|consolidated-new-membership",
+      "person": "ext:epfl:damien-bertrand-lab-9bfe3548873b44a85a02",
+      "eligible_student": true,
+      "postimage_sha256": "c93cad2264f4c37ff89c82567a2e958064b5a5a36fdd5b20b919a66aa8aadaf3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:daniel-morales-brotons-lab-d5c0ae188e43cef8ce98|consolidated-new-membership",
+      "person": "ext:epfl:daniel-morales-brotons-lab-d5c0ae188e43cef8ce98",
+      "eligible_student": true,
+      "postimage_sha256": "afcaf39b01468ba1d978879ae66904e022aa73cfe96c0bee2a7304e72893e814",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:david-berg-s-llad-lab-ec5e2d0a51d6bd7cc006|consolidated-new-membership",
+      "person": "ext:epfl:david-berg-s-llad-lab-ec5e2d0a51d6bd7cc006",
+      "eligible_student": true,
+      "postimage_sha256": "651b492787ed4142e1df366a3c390c94101e1e26c7eeea47734859e6e7f78dab",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:decroux-jean-claude-gilles-lab-17ad1010454e28b78ed8|consolidated-new-membership",
+      "person": "ext:epfl:decroux-jean-claude-gilles-lab-17ad1010454e28b78ed8",
+      "eligible_student": true,
+      "postimage_sha256": "6a23ef3e5237f95a6026d3238e3f938b3d29830f6a1ff0e588e1b4150c4def2a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:deng-zhantao-lab-1ba570aeed44479da3e1|consolidated-new-membership",
+      "person": "ext:epfl:deng-zhantao-lab-1ba570aeed44479da3e1",
+      "eligible_student": true,
+      "postimage_sha256": "588bab406da6ef0713922e36e8773b926e15c9237a66722f1cfa2f7e397d2ecc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:deniz-ira-lab-72efe096ce4562b70f0c|consolidated-new-membership",
+      "person": "ext:epfl:deniz-ira-lab-72efe096ce4562b70f0c",
+      "eligible_student": true,
+      "postimage_sha256": "fed9cc8a3ae5e99ab015727e293e3c0ff0d3978a1658ea27917ebbd25b3ec55d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:deniz-mercadier-lab-b26608203c7d50468a48|consolidated-new-membership",
+      "person": "ext:epfl:deniz-mercadier-lab-b26608203c7d50468a48",
+      "eligible_student": true,
+      "postimage_sha256": "a52e6cd6aa1ce256f00216e806cc3a718494fe86ea02d3aa2691eea6c0ea41e4",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:dion-tzamarias-lab-d1af76d776fa4f25ecd2|consolidated-new-membership",
+      "person": "ext:epfl:dion-tzamarias-lab-d1af76d776fa4f25ecd2",
+      "eligible_student": true,
+      "postimage_sha256": "5d358d72dfe0c9fbf7dfa15cda5692ec118d3aef16f5bd4e98311ebe0a2bca56",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:donggyun-park-lab-c336d6984a500b404abe|consolidated-new-membership",
+      "person": "ext:epfl:donggyun-park-lab-c336d6984a500b404abe",
+      "eligible_student": true,
+      "postimage_sha256": "a1db8263b34399fe23a449632c49c143355bad7e2278a30e601f2d7de66ace91",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:duan-yingxuan-lab-cd244d3d5aa46c78551e|consolidated-new-membership",
+      "person": "ext:epfl:duan-yingxuan-lab-cd244d3d5aa46c78551e",
+      "eligible_student": true,
+      "postimage_sha256": "bbe4f305cae77a05a7e08c945f77370907c4970b9b2f25b564b573219f1adbab",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ekaterina-sedykh-lab-a200f87934d4d5727c64|consolidated-new-membership",
+      "person": "ext:epfl:ekaterina-sedykh-lab-a200f87934d4d5727c64",
+      "eligible_student": true,
+      "postimage_sha256": "264b64646bf29a5e0c1e0a1976d1e499cfb1be656b32b58be0fb6ef1ab34ee9c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:elliott-pinel-lab-8a48b3102aebc21af3e0|consolidated-new-membership",
+      "person": "ext:epfl:elliott-pinel-lab-8a48b3102aebc21af3e0",
+      "eligible_student": true,
+      "postimage_sha256": "520969754c9922e4c74c6c6de2fcb4ba669aee1a2c618b18bc73208e7c93474d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:eray-demirtas-lab-71280534c4e37afed2bf|consolidated-new-membership",
+      "person": "ext:epfl:eray-demirtas-lab-71280534c4e37afed2bf",
+      "eligible_student": true,
+      "postimage_sha256": "83bca5308423bdd8ef6305160924865680b4d1906b072e9694422d38d5c5efab",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:eren-akbiyik-lab-b091c05b705a99796df9|consolidated-new-membership",
+      "person": "ext:epfl:eren-akbiyik-lab-b091c05b705a99796df9",
+      "eligible_student": true,
+      "postimage_sha256": "5e0f16dd02b503f211e4d5bcc81c8d8a859f0da173c8def8f3ce22eee2e5561b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:eric-bezzam-lab-f540a9b0ac01e20028da|consolidated-new-membership",
+      "person": "ext:epfl:eric-bezzam-lab-f540a9b0ac01e20028da",
+      "eligible_student": true,
+      "postimage_sha256": "b311648c08ebd952074580c986f3c40e9ab49015566520af4bbdf1b3d03f1795",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:etienne-pot-lab-6b0f1c7b4661d11728d3|consolidated-new-membership",
+      "person": "ext:epfl:etienne-pot-lab-6b0f1c7b4661d11728d3",
+      "eligible_student": true,
+      "postimage_sha256": "4dce040c5482a8c0aa155294a8c7e91fa264970aa0290b8b4030a6154ce99f1a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:fabien-cr-pon-lab-60f2f170c21b7040d464|consolidated-new-membership",
+      "person": "ext:epfl:fabien-cr-pon-lab-60f2f170c21b7040d464",
+      "eligible_student": true,
+      "postimage_sha256": "73f9fa44f84724c0303c65927a7a5b70d2fd1aa2f2712e32b548df1c0ddb045e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:francisco-ferrari-lab-8903d676c9f894df3e96|consolidated-new-membership",
+      "person": "ext:epfl:francisco-ferrari-lab-8903d676c9f894df3e96",
+      "eligible_student": true,
+      "postimage_sha256": "ed0efc7f9d08d245bec3cd25d68b6fbccc00737e31cc0f926fb79c3faeaaa90f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ga-tan-ramet-lab-ee8372dedf9efc5b1f75|consolidated-new-membership",
+      "person": "ext:epfl:ga-tan-ramet-lab-ee8372dedf9efc5b1f75",
+      "eligible_student": true,
+      "postimage_sha256": "e8cda3dde92c9104bd0bf48b16e541cd62efc63c8fbef55c607c8562d271cc53",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:giulia-fracastoro-lab-ecc00232815a6938ec85|consolidated-new-membership",
+      "person": "ext:epfl:giulia-fracastoro-lab-ecc00232815a6938ec85",
+      "eligible_student": true,
+      "postimage_sha256": "1aa5ddd83819170b72ea932c31fb19ad31d5ad91017afccd2dcd0f2db7fe014d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:gizem-y-ce-lab-da141c8c3d9f93b0bb58|consolidated-new-membership",
+      "person": "ext:epfl:gizem-y-ce-lab-da141c8c3d9f93b0bb58",
+      "eligible_student": true,
+      "postimage_sha256": "6b32111209f13b9673a92fc2a9eca869c059615294d7c46a081e4afff219524c",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:hadi-hammoud-lab-5c8566a037f09c80c3c6|consolidated-new-membership",
+      "person": "ext:epfl:hadi-hammoud-lab-5c8566a037f09c80c3c6",
+      "eligible_student": true,
+      "postimage_sha256": "b6dfd09f82d94829f4ac80fd3acf5f33832ffa8ebf91bf67ffcc66907e034ee8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:haziq-bin-razali-lab-f47b527122066d8de5a2|consolidated-new-membership",
+      "person": "ext:epfl:haziq-bin-razali-lab-f47b527122066d8de5a2",
+      "eligible_student": true,
+      "postimage_sha256": "cec889e43090067673dcd48b7b8ff41a21e8dbe294a29137544f9b458eac032c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:hector-parmantier-lab-dd5eff4d0cb69d2a913a|consolidated-new-membership",
+      "person": "ext:epfl:hector-parmantier-lab-dd5eff4d0cb69d2a913a",
+      "eligible_student": true,
+      "postimage_sha256": "af59e2969430cf99b911cc3a96abbb239bc162c016c6c7495269b94378175fb2",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:henrik-slund-lab-7cba820979f8b7d9dad7|consolidated-new-membership",
+      "person": "ext:epfl:henrik-slund-lab-7cba820979f8b7d9dad7",
+      "eligible_student": true,
+      "postimage_sha256": "3dbd7de3ff34d6a3966280534a8a5e71832c5dbeeb1a397a66549741ec938fa3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:hiroki-hayakawa-lab-046e881f153c04004948|consolidated-new-membership",
+      "person": "ext:epfl:hiroki-hayakawa-lab-046e881f153c04004948",
+      "eligible_student": true,
+      "postimage_sha256": "af545a6d847355014170bc69daa62b389de0fb1036ad2f5e98ffd1b624788811",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:hossein-darvishi-lab-c22317d7f940aac1ae35|consolidated-new-membership",
+      "person": "ext:epfl:hossein-darvishi-lab-c22317d7f940aac1ae35",
+      "eligible_student": true,
+      "postimage_sha256": "fa3d02f12ae4242e502076786e76de0f6ac54fbdb0c33a4ff9e2aebc72362471",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:idil-kanpolat-lab-ba68b0fd184cc5022f80|consolidated-new-membership",
+      "person": "ext:epfl:idil-kanpolat-lab-ba68b0fd184cc5022f80",
+      "eligible_student": true,
+      "postimage_sha256": "bbe7465ed08675e4c6c5623554d6db81fde42cce381a5319d2d3db7f17ba2127",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ilaria-ricchi-lab-0b726ff300bc4df2785e|consolidated-new-membership",
+      "person": "ext:epfl:ilaria-ricchi-lab-0b726ff300bc4df2785e",
+      "eligible_student": true,
+      "postimage_sha256": "5ad158c224e6094f22475560a31225fd7fe572c583a308c9e569dcb35c88cc8a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ismail-nejjar-lab-21fea9c5830ea38e587e|consolidated-new-membership",
+      "person": "ext:epfl:ismail-nejjar-lab-21fea9c5830ea38e587e",
+      "eligible_student": true,
+      "postimage_sha256": "807449237cb142a19cc042b5f550c34cb79e61aeb39cec83d47abf2332346ad5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:itamar-franco-salazar-reque-lab-ced1c507bf214127f397|consolidated-new-membership",
+      "person": "ext:epfl:itamar-franco-salazar-reque-lab-ced1c507bf214127f397",
+      "eligible_student": true,
+      "postimage_sha256": "2f3dd432a826c02addbeb454bc05b09ce2b4ec0e05991e931f50c2d8cdeb6146",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ivan-daniel-sievering-lab-00717c63a9df851e377d|consolidated-new-membership",
+      "person": "ext:epfl:ivan-daniel-sievering-lab-00717c63a9df851e377d",
+      "eligible_student": true,
+      "postimage_sha256": "71004184f532294a9feb164f54098a4255ee4868ba41636810a178bbcfc147a2",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ivana-munjas-lab-e9b5542fc9138d39e1cf|consolidated-new-membership",
+      "person": "ext:epfl:ivana-munjas-lab-e9b5542fc9138d39e1cf",
+      "eligible_student": true,
+      "postimage_sha256": "b0f6719b1abf0784fcde2a2c2916139043b81be901d987c8e975a47e27843cf3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:jacob-bamberger-lab-a6d55b7738337d8b35c5|consolidated-new-membership",
+      "person": "ext:epfl:jacob-bamberger-lab-a6d55b7738337d8b35c5",
+      "eligible_student": true,
+      "postimage_sha256": "90c150cbee95212330eca1d781448fc249e46e04498b09d19876cbc5d020928c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:jakub-gwizdala-lab-009429f732113476ecfd|consolidated-new-membership",
+      "person": "ext:epfl:jakub-gwizdala-lab-009429f732113476ecfd",
+      "eligible_student": true,
+      "postimage_sha256": "1cc7f480448bed1a0019e65f5cef9cf90a220a680ef34023f4e560c391ceba59",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:johannes-r-ther-lab-435e4d75906b2497743d|consolidated-new-membership",
+      "person": "ext:epfl:johannes-r-ther-lab-435e4d75906b2497743d",
+      "eligible_student": true,
+      "postimage_sha256": "876d617af1e8488561e284fb0f6b30ceba728c573c6e0011a7def1c3fcf4c4a3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:jonatan-bonjour-lab-84cb1843e07a9bd18150|consolidated-new-membership",
+      "person": "ext:epfl:jonatan-bonjour-lab-84cb1843e07a9bd18150",
+      "eligible_student": true,
+      "postimage_sha256": "ca268dfe083f71fd6cf0d9ec37303f9b36e07fac5bce8cc3e1a72783e974e23e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:jo-l-fonseca-lab-1d9aa017634bfed5d5bb|consolidated-new-membership",
+      "person": "ext:epfl:jo-l-fonseca-lab-1d9aa017634bfed5d5bb",
+      "eligible_student": true,
+      "postimage_sha256": "8d817521a18141b156b13d1d1ef82518619a00a948026e9f1630748e693ae9a7",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:julien-heitmann-lab-d349c339c915b51c8103|consolidated-new-membership",
+      "person": "ext:epfl:julien-heitmann-lab-d349c339c915b51c8103",
+      "eligible_student": true,
+      "postimage_sha256": "7eca9a22af3ee407d1fc1bdc03ca5f50d861a4bdd8c44269d6595d2c4f9ff050",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:junbo-yin-lab-9e0fd6a07cfa1ac60f61|consolidated-new-membership",
+      "person": "ext:epfl:junbo-yin-lab-9e0fd6a07cfa1ac60f61",
+      "eligible_student": true,
+      "postimage_sha256": "bb1561579ef35c13c6e8219a5376c80172a968da96a86365e5bb711125a013b6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:jungmin-kwon-lab-a9c43d888ac6f296d2eb|consolidated-new-membership",
+      "person": "ext:epfl:jungmin-kwon-lab-a9c43d888ac6f296d2eb",
+      "eligible_student": true,
+      "postimage_sha256": "9dbfdde547f6bb0e492c597c13efb42c345e0a8a27a7ec6a3f2b3b9c66e341ad",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:justinas-sukaitis-lab-71f10cd614723e65c9b8|consolidated-new-membership",
+      "person": "ext:epfl:justinas-sukaitis-lab-71f10cd614723e65c9b8",
+      "eligible_student": true,
+      "postimage_sha256": "27fb24f508b08b69d5d7047d146445c37bf2a8616899415810c23253d1d29ee3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:karim-hadidane-lab-452eb858791cacba1fc8|consolidated-new-membership",
+      "person": "ext:epfl:karim-hadidane-lab-452eb858791cacba1fc8",
+      "eligible_student": true,
+      "postimage_sha256": "ea43854ecb073ef5c4ee89e97de6c412a74f6a9950357e79b2c6278742a5d58e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:keshav-singh-lab-0298b9aebd9ab13b7aa5|consolidated-new-membership",
+      "person": "ext:epfl:keshav-singh-lab-0298b9aebd9ab13b7aa5",
+      "eligible_student": true,
+      "postimage_sha256": "207ce323aa1374aeff507ca4b4b11bcc9724936ef25707939f8db91aabeecfc8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:kim-kanghyeon-lab-0c4fccde5304fe3350c7|consolidated-new-membership",
+      "person": "ext:epfl:kim-kanghyeon-lab-0c4fccde5304fe3350c7",
+      "eligible_student": true,
+      "postimage_sha256": "e951c625d8e91fa0bf104b94a370ef177c8e15ced3ddc8898c97681cc38d5a9c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:kiran-bacsa-lab-8438ecca092ed36cce66|consolidated-new-membership",
+      "person": "ext:epfl:kiran-bacsa-lab-8438ecca092ed36cce66",
+      "eligible_student": true,
+      "postimage_sha256": "83e208b5e4facc0142af42256d57cf8bd4dfc51f6c24f3d3bc70dae6717212d4",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:laurynas-lopata-lab-186dfd947183ed0f6ddb|consolidated-new-membership",
+      "person": "ext:epfl:laurynas-lopata-lab-186dfd947183ed0f6ddb",
+      "eligible_student": true,
+      "postimage_sha256": "6376b12cd32d4758586cba9e54a57e70710e1c5ef86cc5853c6582f4f3a0bc3a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:li-guo-lab-443ba5de10f5c0fbab02|consolidated-new-membership",
+      "person": "ext:epfl:li-guo-lab-443ba5de10f5c0fbab02",
+      "eligible_student": true,
+      "postimage_sha256": "f72eb4eadc1bd0c47e378a243c3b2bf1a30a1f2174633d01da9c1ebe9cc932db",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ljupche-milosheski-lab-786345ece679a8ace95a|consolidated-new-membership",
+      "person": "ext:epfl:ljupche-milosheski-lab-786345ece679a8ace95a",
+      "eligible_student": true,
+      "postimage_sha256": "eff69e605283e559e0aeb800489881cfb184f32170e66a1ee51b504e1c6dada0",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:louis-seguy-lab-6f17bb51542be015b3c6|consolidated-new-membership",
+      "person": "ext:epfl:louis-seguy-lab-6f17bb51542be015b3c6",
+      "eligible_student": true,
+      "postimage_sha256": "e02dca6fdf5e74abf43c9ad2db70535b7dd916c990a4cf827668ec242f789518",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:lo-c-busson-lab-7a8847bf9f7fa9f19ec9|consolidated-new-membership",
+      "person": "ext:epfl:lo-c-busson-lab-7a8847bf9f7fa9f19ec9",
+      "eligible_student": true,
+      "postimage_sha256": "3617d1ec3a0f93ca1e7e345aae7fc20a9e2b407e690e7cf5f8259a7345834909",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:maja-stamenkovic-lab-b89e37d834215507e703|consolidated-new-membership",
+      "person": "ext:epfl:maja-stamenkovic-lab-b89e37d834215507e703",
+      "eligible_student": true,
+      "postimage_sha256": "0702c5dfceaba5b5d256ac3be8b7077d19ce720e403686325808a05375c62369",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:manuel-faysse-lab-5e043cc547020fa03145|consolidated-new-membership",
+      "person": "ext:epfl:manuel-faysse-lab-5e043cc547020fa03145",
+      "eligible_student": true,
+      "postimage_sha256": "3fa04f2b68dd5e73a4640790b39436e5032bec68ba9c8c4f148d69334280b2ed",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:marcele-kuhfuss-lab-18e238abe0347d0f5fe9|consolidated-new-membership",
+      "person": "ext:epfl:marcele-kuhfuss-lab-18e238abe0347d0f5fe9",
+      "eligible_student": true,
+      "postimage_sha256": "a370169e4bea6785ff45c9fc777db567d3363650e302e5f0ed549afed0bf48b9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:marco-zoveralli-lab-34a8cb8b21209bf7fcda|consolidated-new-membership",
+      "person": "ext:epfl:marco-zoveralli-lab-34a8cb8b21209bf7fcda",
+      "eligible_student": true,
+      "postimage_sha256": "e950741a2b12e24d0c7b47fd2275a124858f047b4f947117ba77e48ef68cb016",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mariam-hakobyan-lab-27b19dd11f1aee5dc079|consolidated-new-membership",
+      "person": "ext:epfl:mariam-hakobyan-lab-27b19dd11f1aee5dc079",
+      "eligible_student": true,
+      "postimage_sha256": "9e65307d8d8f371037f617f4fccf21f1e49bdebab69ee6ddd3f80e085a3833ef",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mariia-vidmuk-lab-b7ebd837b22168e2df61|consolidated-new-membership",
+      "person": "ext:epfl:mariia-vidmuk-lab-b7ebd837b22168e2df61",
+      "eligible_student": true,
+      "postimage_sha256": "cea9d5986d35367473a933d7cd15e90a5b6f9d9c212b3baa08d7951fe731279a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:marija-lazaroska-lab-546fdd036140cfae0593|consolidated-new-membership",
+      "person": "ext:epfl:marija-lazaroska-lab-546fdd036140cfae0593",
+      "eligible_student": true,
+      "postimage_sha256": "3157f0f54045898b485f512f52e601117ac99ff5e06e21e703b06299702c335c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:marijn-van-der-meer-lab-86a3147ae57bbe9f11b0|consolidated-new-membership",
+      "person": "ext:epfl:marijn-van-der-meer-lab-86a3147ae57bbe9f11b0",
+      "eligible_student": true,
+      "postimage_sha256": "d2cc858f6d206156f98c7e607a57b28115cf4c3e2b8df894e881e6e1fe3ee166",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:martin-beaussart-lab-5f37ba0eb2868574c568|consolidated-new-membership",
+      "person": "ext:epfl:martin-beaussart-lab-5f37ba0eb2868574c568",
+      "eligible_student": true,
+      "postimage_sha256": "e05817f679eb9bcdd60018ffe56e61788b56a24f7014a2712c2c9e6116872ae5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mathieu-masouy-lab-35461aa70d09447229f0|consolidated-new-membership",
+      "person": "ext:epfl:mathieu-masouy-lab-35461aa70d09447229f0",
+      "eligible_student": true,
+      "postimage_sha256": "b21805cfe6b8422ec36d771e1cf1fd87484e41354c89fa89998d4b5ddcad21ce",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mathieu-ruch-lab-9e5c867e2b0a33d157f8|consolidated-new-membership",
+      "person": "ext:epfl:mathieu-ruch-lab-9e5c867e2b0a33d157f8",
+      "eligible_student": true,
+      "postimage_sha256": "83e3186e1545982d991e6f7eef0b73ce424c4074688af9216eb1dda446d9e1cc",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:matthias-minder-lab-3d25417a06d405da9972|consolidated-new-membership",
+      "person": "ext:epfl:matthias-minder-lab-3d25417a06d405da9972",
+      "eligible_student": true,
+      "postimage_sha256": "228b7ce8a41519b3eb1f430640a4fbfe55ccd7a46bb65249ade18a903472f1f0",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:matthias-zeller-lab-c4f9bde063fa4d02d984|consolidated-new-membership",
+      "person": "ext:epfl:matthias-zeller-lab-c4f9bde063fa4d02d984",
+      "eligible_student": true,
+      "postimage_sha256": "0248de66231f8129a3278e30ad7786e6f995a1c05eb87f8f764d65cd73d42380",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:matthieu-cotting-lab-0ccd735d224046f6939f|consolidated-new-membership",
+      "person": "ext:epfl:matthieu-cotting-lab-0ccd735d224046f6939f",
+      "eligible_student": true,
+      "postimage_sha256": "ffbf686705d7fd59e05fd6606fc06494403f30de607f84957dabce86a0577b40",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:medya-tekes-mizrakli-lab-86d302ab74fa9573721f|consolidated-new-membership",
+      "person": "ext:epfl:medya-tekes-mizrakli-lab-86d302ab74fa9573721f",
+      "eligible_student": true,
+      "postimage_sha256": "efdb5374744e1881bb0c9f8bba2534a15279e0c6b46a5a0a10680c0d34672117",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:melika-behjati-lab-8bac4fd500f7e7e22950|consolidated-new-membership",
+      "person": "ext:epfl:melika-behjati-lab-8bac4fd500f7e7e22950",
+      "eligible_student": true,
+      "postimage_sha256": "933364341a2590a4a59a345df1787ab491021757ccef1f25870b1a640508effa",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:melika-honarmand-lab-0ce3831bf60a3aaad9ff|consolidated-new-membership",
+      "person": "ext:epfl:melika-honarmand-lab-0ce3831bf60a3aaad9ff",
+      "eligible_student": true,
+      "postimage_sha256": "75f09f75e9d29d50d8941baf42e37c6716d4ad9d3e8c300ed8aa3c842fd2fca6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:meng-zhao-lab-e9f536111d5ca13d1eae|consolidated-new-membership",
+      "person": "ext:epfl:meng-zhao-lab-e9f536111d5ca13d1eae",
+      "eligible_student": true,
+      "postimage_sha256": "8c9e82d47b1149a75f2ee8901779842dbfafa83f969feb3583fdc7b8f0f15814",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mert-soydin-lab-26ff7b580a11b7db7a2c|consolidated-new-membership",
+      "person": "ext:epfl:mert-soydin-lab-26ff7b580a11b7db7a2c",
+      "eligible_student": true,
+      "postimage_sha256": "be741ec3bb5bb8c3a05e65dfc3464bb9bde4bf0974f520fac7b54227022e62fe",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mingxing-xu-lab-8bfaa5b840d7966a64ea|consolidated-new-membership",
+      "person": "ext:epfl:mingxing-xu-lab-8bfaa5b840d7966a64ea",
+      "eligible_student": true,
+      "postimage_sha256": "2d0182f73b97e3fb29216f6e061dae36a6b86e1d67f083b511350c043900e37a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mira-rizkallah-lab-0b1c8bbd7aa25f7f7e8c|consolidated-new-membership",
+      "person": "ext:epfl:mira-rizkallah-lab-0b1c8bbd7aa25f7f7e8c",
+      "eligible_student": true,
+      "postimage_sha256": "265055748dc6b86c40cf78a15b96c295ec0d52eb5b146250c4e9cc46ce36658f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:nagham-osman-lab-b14792201e0089be5288|consolidated-new-membership",
+      "person": "ext:epfl:nagham-osman-lab-b14792201e0089be5288",
+      "eligible_student": true,
+      "postimage_sha256": "225cc92ee44ce4505a7cb5f4ea675e66848ccd33e68c1b16dd40305c37eae869",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:nata-a-kr-o-lab-f31dae9c6aba9581fb8b|consolidated-new-membership",
+      "person": "ext:epfl:nata-a-kr-o-lab-f31dae9c6aba9581fb8b",
+      "eligible_student": true,
+      "postimage_sha256": "c7cff94627b16f53993cf312c8ce8389f5b0f6e781c233de16474ab84de41a6d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:nawel-naas-lab-13fd91262ea10aeb7843|consolidated-new-membership",
+      "person": "ext:epfl:nawel-naas-lab-13fd91262ea10aeb7843",
+      "eligible_student": true,
+      "postimage_sha256": "aedaa7f82084cc876b67a75e81e3640d19c171bef359489c76cb64b1f55c9b87",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:nelson-antunes-lab-526c868833ebeef623ae|consolidated-new-membership",
+      "person": "ext:epfl:nelson-antunes-lab-526c868833ebeef623ae",
+      "eligible_student": true,
+      "postimage_sha256": "1f4b8ae762fea699f2564047fcb72108ab467fde4eb9bad7854d15a8d6d97a9e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:nicolas-buisson-lab-3e79ed589ab8be28cdf5|consolidated-new-membership",
+      "person": "ext:epfl:nicolas-buisson-lab-3e79ed589ab8be28cdf5",
+      "eligible_student": true,
+      "postimage_sha256": "8871459d65ff7a7004cfe1aa0c6caf6b3dea0498ae77bed232deb03682d757be",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:nicolas-masserey-lab-0567480477432b24a91d|consolidated-new-membership",
+      "person": "ext:epfl:nicolas-masserey-lab-0567480477432b24a91d",
+      "eligible_student": true,
+      "postimage_sha256": "f488fdfd232220973cf62a4ca77453c293930d0a80b1999966480d2511c5f5d3",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:omar-raita-lab-c223325ad9e57cc1574c|consolidated-new-membership",
+      "person": "ext:epfl:omar-raita-lab-c223325ad9e57cc1574c",
+      "eligible_student": true,
+      "postimage_sha256": "9e75a916302886f1b43de381e4b40270d0adae04385dd2bf2dd04b648d4961da",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:orest-gkini-lab-f8160dc7d0c13e1ddf89|consolidated-new-membership",
+      "person": "ext:epfl:orest-gkini-lab-f8160dc7d0c13e1ddf89",
+      "eligible_student": true,
+      "postimage_sha256": "fabc17eef950c3b4210fad59a6ff2667e2c926e72dc065e8c5fa570e0fa70984",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:paul-krzakala-lab-e239ace186d837942450|consolidated-new-membership",
+      "person": "ext:epfl:paul-krzakala-lab-e239ace186d837942450",
+      "eligible_student": true,
+      "postimage_sha256": "54013c1e072458a5cbe205e074dcf63365eccb86f116e49ee674bd1fe622224d",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:paul-mansat-lab-32d56ebf179f8b83d0aa|consolidated-new-membership",
+      "person": "ext:epfl:paul-mansat-lab-32d56ebf179f8b83d0aa",
+      "eligible_student": true,
+      "postimage_sha256": "b232cd258fe91aa78dbec55371bf89a7c580858bcc13321647c8ac7a3790075a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:paul-henri-pinart-lab-e3521e2cfaaeca5d0f91|consolidated-new-membership",
+      "person": "ext:epfl:paul-henri-pinart-lab-e3521e2cfaaeca5d0f91",
+      "eligible_student": true,
+      "postimage_sha256": "5531008b331d0e5594f335ffea20a3f18fb66f36128b455894aa87312e5e9e34",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:pengkang-guo-lab-51b2d28c4cf12bac6885|consolidated-new-membership",
+      "person": "ext:epfl:pengkang-guo-lab-51b2d28c4cf12bac6885",
+      "eligible_student": true,
+      "postimage_sha256": "a075136d9010038ac6b6a2622a8a706bdce8e7b3382694d460ba5196a749dbe9",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:pierre-vuillecard-lab-a93c06a9694b6bc7c7d5|consolidated-new-membership",
+      "person": "ext:epfl:pierre-vuillecard-lab-a93c06a9694b6bc7c7d5",
+      "eligible_student": true,
+      "postimage_sha256": "f56a690561c22c44f3e5d0ad3f6a6060dd0b87e6d94e7f1e49331630efc5b9cb",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:pietro-carta-lab-57472bc9d787d2dd91e9|consolidated-new-membership",
+      "person": "ext:epfl:pietro-carta-lab-57472bc9d787d2dd91e9",
+      "eligible_student": true,
+      "postimage_sha256": "12644cbd53409dbe2fcc6f0cca3026731ca3bf8c3f98965de4f762f9f5660553",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:ptashanna-thiraux-lab-c1c8afab4d47becff060|consolidated-new-membership",
+      "person": "ext:epfl:ptashanna-thiraux-lab-c1c8afab4d47becff060",
+      "eligible_student": true,
+      "postimage_sha256": "d237ef243a2c070e99e15f8cd25f8d90b35359f76e51dd0528b04676396c50f5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:qianqian-qiao-lab-db8109ff5e08f9df472b|consolidated-new-membership",
+      "person": "ext:epfl:qianqian-qiao-lab-db8109ff5e08f9df472b",
+      "eligible_student": true,
+      "postimage_sha256": "6a2ae155c6df700523ab8510b60e1b24d133933bc8b030c3bc54c15a61274f0e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:qin-yang-lab-f924d29336e6f9a3d685|consolidated-new-membership",
+      "person": "ext:epfl:qin-yang-lab-f924d29336e6f9a3d685",
+      "eligible_student": true,
+      "postimage_sha256": "ac3ef79ba1e008da56c2e9dbb200899e8f01be753276a03198a10bcb134713af",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:qinyue-zheng-lab-b13e26db6a4bbdc4d74f|consolidated-new-membership",
+      "person": "ext:epfl:qinyue-zheng-lab-b13e26db6a4bbdc4d74f",
+      "eligible_student": true,
+      "postimage_sha256": "132ed0d886c9ceafdd3e87b8082ef6d49171b2d1e36e1c83111b67a0aaf303c6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:raphael-marietan-lab-cc83f53f78fcd8080d03|consolidated-new-membership",
+      "person": "ext:epfl:raphael-marietan-lab-cc83f53f78fcd8080d03",
+      "eligible_student": true,
+      "postimage_sha256": "51f1d0f75ce21bf7778270d51d23c2a798311fab1906e9b35c17007a4d100df5",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:rastislav-kovac-lab-5f2a452ee0edff5b6a5a|consolidated-new-membership",
+      "person": "ext:epfl:rastislav-kovac-lab-5f2a452ee0edff5b6a5a",
+      "eligible_student": true,
+      "postimage_sha256": "96204a876b53d1ca7079d2534bfab117e4944e0f8ca8bf1bcd60ffd726119ffb",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:romain-leteurtre-lab-4c237d1b87c63851628a|consolidated-new-membership",
+      "person": "ext:epfl:romain-leteurtre-lab-4c237d1b87c63851628a",
+      "eligible_student": true,
+      "postimage_sha256": "4b2c71f03ee1fc866123ccde27dc618e100de4a39b0808717e22612359f3b9b3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:rosa-cozzani-lab-a0ea49248c1840ede274|consolidated-new-membership",
+      "person": "ext:epfl:rosa-cozzani-lab-a0ea49248c1840ede274",
+      "eligible_student": true,
+      "postimage_sha256": "201dba6272cf81e17f236dc217dda984bd942487bbb3d94dd9e871162c955dbd",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:rui-ma-lab-955aace04dd7e08ededb|consolidated-new-membership",
+      "person": "ext:epfl:rui-ma-lab-955aace04dd7e08ededb",
+      "eligible_student": true,
+      "postimage_sha256": "8fcc58a8cf34ebf057aace8d96c561afc27a6e138a41c4794b57b3a0c200b15e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:runke-zhou-lab-de9ca94c9b3e715ccb86|consolidated-new-membership",
+      "person": "ext:epfl:runke-zhou-lab-de9ca94c9b3e715ccb86",
+      "eligible_student": true,
+      "postimage_sha256": "994dd83a19c86ef4a6ba4b75a5f935f7301ca9255731e02c63dbde7ba8785212",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:saleh-bagher-salimi-lab-896b16a485436bec1599|consolidated-new-membership",
+      "person": "ext:epfl:saleh-bagher-salimi-lab-896b16a485436bec1599",
+      "eligible_student": true,
+      "postimage_sha256": "28ab194de7af7fd46d9015ee12160fd10f597b7bd41692b1506f25693bdfa6b1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:samuel-beuret-lab-17f8c06e0ae1d11f58f4|consolidated-new-membership",
+      "person": "ext:epfl:samuel-beuret-lab-17f8c06e0ae1d11f58f4",
+      "eligible_student": true,
+      "postimage_sha256": "f6edb280ef26af7b7cd1dc937ca5c1f8cf627674c4b5c018c33d1ef55fe2459d",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:santiago-gallego-lab-2973cd039dae0704d900|consolidated-new-membership",
+      "person": "ext:epfl:santiago-gallego-lab-2973cd039dae0704d900",
+      "eligible_student": true,
+      "postimage_sha256": "2bba0297258ad08ca1bc4eea3045f7e4b50e2e8c8862d4a469657a5a73aa5a99",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:semion-sidorenko-lab-82029789f04e9dbaa18d|consolidated-new-membership",
+      "person": "ext:epfl:semion-sidorenko-lab-82029789f04e9dbaa18d",
+      "eligible_student": true,
+      "postimage_sha256": "ddec96c46790029aa2425a472123c2df5aa61676decfba73b32f8d478b861456",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:sephora-madjiheurem-lab-0903a215888259696c0a|consolidated-new-membership",
+      "person": "ext:epfl:sephora-madjiheurem-lab-0903a215888259696c0a",
+      "eligible_student": true,
+      "postimage_sha256": "af8f39f0f4d835704355bb0e08b1d323125bc99170c7df21f9cede1181a464d9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:shengzhao-lei-lab-7711a9c4d9031fc4450d|consolidated-new-membership",
+      "person": "ext:epfl:shengzhao-lei-lab-7711a9c4d9031fc4450d",
+      "eligible_student": true,
+      "postimage_sha256": "2d6791584a8a807aed8fe250ba37701ab915737c1e8482ed4309ee1612fcd5db",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:silvia-rossi-lab-e15103c38055b64ba5ef|consolidated-new-membership",
+      "person": "ext:epfl:silvia-rossi-lab-e15103c38055b64ba5ef",
+      "eligible_student": true,
+      "postimage_sha256": "e737887a8f256853c2d0a91fc2bc209747291ecdde63bec961bd42ffc98e56f1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:silvio-zanoli-lab-d9643c0f7b107d4b15bc|consolidated-new-membership",
+      "person": "ext:epfl:silvio-zanoli-lab-d9643c0f7b107d4b15bc",
+      "eligible_student": true,
+      "postimage_sha256": "1cf06bf646015417b1203ef3822369e8e4b231c0613de307f3bed9ddfe54e9fe",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:simon-halstensen-lab-566bbaae714be4104454|consolidated-new-membership",
+      "person": "ext:epfl:simon-halstensen-lab-566bbaae714be4104454",
+      "eligible_student": true,
+      "postimage_sha256": "0a4ee826196ce3bdbc00ce4fe5830515445e24b3558adb4ba5319cf6f4589e6f",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:simona-petravic-lab-fa0a0e97394f402e819e|consolidated-new-membership",
+      "person": "ext:epfl:simona-petravic-lab-fa0a0e97394f402e819e",
+      "eligible_student": true,
+      "postimage_sha256": "a29a763c464f322ef6a3e05d26038887e309d9ce38efc1ad3e37a0f1934469ce",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:sitian-li-lab-17250a9c93374115f318|consolidated-new-membership",
+      "person": "ext:epfl:sitian-li-lab-17250a9c93374115f318",
+      "eligible_student": true,
+      "postimage_sha256": "311c81d5b8abc3097b231866c5b7e62e97390a4d1d60d511ffd82203504d9636",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:sofija-petrovic-lab-db4626f4f3b1c1388beb|consolidated-new-membership",
+      "person": "ext:epfl:sofija-petrovic-lab-db4626f4f3b1c1388beb",
+      "eligible_student": true,
+      "postimage_sha256": "79350e85067973079b889898ee33ef638d54fc3a6f816f45e151f1469f55b4d9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:sohyeong-kim-lab-94e1c4bc1cd3b5b0510e|consolidated-new-membership",
+      "person": "ext:epfl:sohyeong-kim-lab-94e1c4bc1cd3b5b0510e",
+      "eligible_student": true,
+      "postimage_sha256": "b3a8b9d61353a40069095ad21eae8fb51552aa3759a46a69618e596595ecde33",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:souhail-asmi-lab-b6d7fb7187665b81a651|consolidated-new-membership",
+      "person": "ext:epfl:souhail-asmi-lab-b6d7fb7187665b81a651",
+      "eligible_student": true,
+      "postimage_sha256": "360d3d836e97c91e8ed985e8bf8f080103300527f81cb3a862f167183e4475c0",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:theofilos-belmpas-lab-24fa39f03516088260b5|consolidated-new-membership",
+      "person": "ext:epfl:theofilos-belmpas-lab-24fa39f03516088260b5",
+      "eligible_student": true,
+      "postimage_sha256": "79fb350f3298b06cfc234dd8f2733fafe48b6d452620cf493ab8318d5701148a",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:tom-bordin-lab-487ae5b94961d8635654|consolidated-new-membership",
+      "person": "ext:epfl:tom-bordin-lab-487ae5b94961d8635654",
+      "eligible_student": true,
+      "postimage_sha256": "d5641ba02a7094f6f9383e8cc54dca66b10eef09100e5a9b1c1bb05c74ca1ec9",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:tomas-oliveira-ferraz-ribas-pacheco-lab-329e5e78391a98b9cc22|consolidated-new-membership",
+      "person": "ext:epfl:tomas-oliveira-ferraz-ribas-pacheco-lab-329e5e78391a98b9cc22",
+      "eligible_student": true,
+      "postimage_sha256": "f55e9d7d101c358818c04369f4fdeb36951d5eb2d1223186384e7a77c7008169",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:uddhava-monney-lab-b0092f3eefc4bb72ea0c|consolidated-new-membership",
+      "person": "ext:epfl:uddhava-monney-lab-b0092f3eefc4bb72ea0c",
+      "eligible_student": true,
+      "postimage_sha256": "bdd40fe90a106985a07fe517cb88101b7bc2a50b012f61d4f3bceeb7e3e70b20",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:val-rie-costa-lab-5e215b95a8bb2960e716|consolidated-new-membership",
+      "person": "ext:epfl:val-rie-costa-lab-5e215b95a8bb2960e716",
+      "eligible_student": true,
+      "postimage_sha256": "a9200796c677284f96c7568d46dea5bea39ab26a6c33fa11081b4ad020565863",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:vincent-ballet-lab-f38a21b52a50f19d0812|consolidated-new-membership",
+      "person": "ext:epfl:vincent-ballet-lab-f38a21b52a50f19d0812",
+      "eligible_student": true,
+      "postimage_sha256": "38b6d88eb1ea1523fa379290861bf906be4b086eeb9b28c8b14e8ebe9afabde6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:virgile-hernicot-lab-1c7225c0f3eba1d9d47a|consolidated-new-membership",
+      "person": "ext:epfl:virgile-hernicot-lab-1c7225c0f3eba1d9d47a",
+      "eligible_student": true,
+      "postimage_sha256": "3dc8187ddda51becc407d8d635e54551eac6b8668923cd331a83d168351e2519",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:wei-jiang-lab-5abae07ff4e055b41fd5|consolidated-new-membership",
+      "person": "ext:epfl:wei-jiang-lab-5abae07ff4e055b41fd5",
+      "eligible_student": true,
+      "postimage_sha256": "fbc17e7d0ba3a79dece0c0637c2f5057a420296ad1243a6d9e7ce965160f28b3",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:weibo-zhao-lab-ed60edab633473ea6ade|consolidated-new-membership",
+      "person": "ext:epfl:weibo-zhao-lab-ed60edab633473ea6ade",
+      "eligible_student": true,
+      "postimage_sha256": "9bea087226925e18eac98f915b22d51713d336ab78f5a47977c713330e5e5ef1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:wenqi-shu-quartier-dit-maire-lab-a8452d2408e7cec8b41b|consolidated-new-membership",
+      "person": "ext:epfl:wenqi-shu-quartier-dit-maire-lab-a8452d2408e7cec8b41b",
+      "eligible_student": true,
+      "postimage_sha256": "11207ce5c441467f78d6daeda13c39dbbbe8620f67812c39391cce6949c6a8f9",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:wenxin-pan-lab-fe05f7be3ee19bc74cc8|consolidated-new-membership",
+      "person": "ext:epfl:wenxin-pan-lab-fe05f7be3ee19bc74cc8",
+      "eligible_student": true,
+      "postimage_sha256": "843b4eef1bce744eafdf8a1c5e4130d194d2320b7c0f16f994ab6984b0ac99e1",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:xavier-corbillon-lab-ff5fb205747c2c407065|consolidated-new-membership",
+      "person": "ext:epfl:xavier-corbillon-lab-ff5fb205747c2c407065",
+      "eligible_student": true,
+      "postimage_sha256": "71daffc2bdf43778ce14610c9dfc6351fc01ef123f52fdb1318cade5688eb322",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:xing-gao-lab-a64f12177f375956a086|consolidated-new-membership",
+      "person": "ext:epfl:xing-gao-lab-a64f12177f375956a086",
+      "eligible_student": true,
+      "postimage_sha256": "b9bc52283473b18bb139828eec0364c2de48fa1602a994f3c363472d60ddb134",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yann-mentha-lab-7870b01157e6a5f22044|consolidated-new-membership",
+      "person": "ext:epfl:yann-mentha-lab-7870b01157e6a5f22044",
+      "eligible_student": true,
+      "postimage_sha256": "afdbd20acbd380a8b293545651d3c035460c2446b062df07a2739173074b8c20",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yeuk-ling-ricky-wan-lab-85667e8f8c9dfc004596|consolidated-new-membership",
+      "person": "ext:epfl:yeuk-ling-ricky-wan-lab-85667e8f8c9dfc004596",
+      "eligible_student": true,
+      "postimage_sha256": "0da9e602fa8032d6f32b56b9176c4518bf54c7386dff3dd5be889736f3d367be",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yinan-zhang-lab-12698a85987d269e1812|consolidated-new-membership",
+      "person": "ext:epfl:yinan-zhang-lab-12698a85987d269e1812",
+      "eligible_student": true,
+      "postimage_sha256": "2bd143255f056874312d791235f92fd62c8c19dffdcae38f29e2768ca9c2eb09",
+      "source_observations": 3
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yiren-zhou-lab-be7b2c4a27f0654c1255|consolidated-new-membership",
+      "person": "ext:epfl:yiren-zhou-lab-be7b2c4a27f0654c1255",
+      "eligible_student": true,
+      "postimage_sha256": "6ecc261f6c0d9a5d7b68123cd7d37665b02fdc3a63a60677bc5ce34d0f71d782",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:youssef-boughizane-lab-90a503e4f35c3a53a3b7|consolidated-new-membership",
+      "person": "ext:epfl:youssef-boughizane-lab-90a503e4f35c3a53a3b7",
+      "eligible_student": true,
+      "postimage_sha256": "20fe6ebfb01b366839c5af2c91823df665602135cc4da7cd1b66f3c9a5bf76b8",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:youssef-janjar-lab-2f0464eda2574ed018cd|consolidated-new-membership",
+      "person": "ext:epfl:youssef-janjar-lab-2f0464eda2574ed018cd",
+      "eligible_student": true,
+      "postimage_sha256": "0364e300eea2ebb36ca311647be676b278af62637fc366d34fb7d712e9a75133",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yuan-yao-lab-73c5a4149c1d49093914|consolidated-new-membership",
+      "person": "ext:epfl:yuan-yao-lab-73c5a4149c1d49093914",
+      "eligible_student": true,
+      "postimage_sha256": "86ce961e28bb49c65b812df7dda17cccc231c46a6aa3c37c6b16a0be16a0566c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yuelei-li-lab-85307b23836da651cc5a|consolidated-new-membership",
+      "person": "ext:epfl:yuelei-li-lab-85307b23836da651cc5a",
+      "eligible_student": true,
+      "postimage_sha256": "4fc305b1482e99038ebc365745e41983e6745da647ed3cf46770b255236169ee",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yuhan-xie-lab-967a85c975c4c5edc15c|consolidated-new-membership",
+      "person": "ext:epfl:yuhan-xie-lab-967a85c975c4c5edc15c",
+      "eligible_student": true,
+      "postimage_sha256": "5ffaacfb5ef4af5a5b7449abccc00c85c1de9f2a78b5e5e1834e261be7f36096",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yujia-liu-lab-9c73d880ed059d901220|consolidated-new-membership",
+      "person": "ext:epfl:yujia-liu-lab-9c73d880ed059d901220",
+      "eligible_student": true,
+      "postimage_sha256": "fc888226e598a47f9e07b708616a1f7bac0efbe97669e5e44474bd1b25783af6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yunshu-ouyang-lab-5ee6f294207282e86c2f|consolidated-new-membership",
+      "person": "ext:epfl:yunshu-ouyang-lab-5ee6f294207282e86c2f",
+      "eligible_student": true,
+      "postimage_sha256": "1630fe761000064dd43b7d6773ed7bc1135505eb699c3ab33cffe2a772b81619",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yunus-inan-lab-60ca9faf5cb0d283f6d1|consolidated-new-membership",
+      "person": "ext:epfl:yunus-inan-lab-60ca9faf5cb0d283f6d1",
+      "eligible_student": true,
+      "postimage_sha256": "24c6511afb1791ee4ad75d150cfb20b339c48baf4ab169e753f64ce8758e8d68",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:yves-rychener-lab-f70d7e31631287b7b691|consolidated-new-membership",
+      "person": "ext:epfl:yves-rychener-lab-f70d7e31631287b7b691",
+      "eligible_student": true,
+      "postimage_sha256": "96ad08ce339209daf080a17461daff8d19ca7f2eafa7047ff224784cab62ca2b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:zahra-farsijani-lab-f4eaf4264862b724f990|consolidated-new-membership",
+      "person": "ext:epfl:zahra-farsijani-lab-f4eaf4264862b724f990",
+      "eligible_student": true,
+      "postimage_sha256": "49872bd56778571adc16018e67a806e47656cfac0e5ede57dc9fe884d6b069cf",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:zhongqi-shi-lab-36da692afb6dc7c204ba|consolidated-new-membership",
+      "person": "ext:epfl:zhongqi-shi-lab-36da692afb6dc7c204ba",
+      "eligible_student": true,
+      "postimage_sha256": "da64d55f3337d012434a347122c9da542ac75f2975439e801063d171bec7dc6b",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:burak-hasircioglu-lab-617f46b0eaf2c7cb0e1b|consolidated-new-membership",
+      "person": "ext:epfl:burak-hasircioglu-lab-617f46b0eaf2c7cb0e1b",
+      "eligible_student": true,
+      "postimage_sha256": "8ad95166f3bf7cc5d78519d6b1703d6eae3acd20098f044bfd655f52a29cd07e",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:fares-zenaidi-lab-d62c21ddd046bde35969|consolidated-new-membership",
+      "person": "ext:epfl:fares-zenaidi-lab-d62c21ddd046bde35969",
+      "eligible_student": true,
+      "postimage_sha256": "97672b7e0e1aead98e0c37625660df158cf5463f2f7263f42f3e0e5d225e0a8c",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:ismail-bensouda-lab-d0b46257c64c74056988|consolidated-new-membership",
+      "person": "ext:epfl:ismail-bensouda-lab-d0b46257c64c74056988",
+      "eligible_student": true,
+      "postimage_sha256": "d9a31922e554dfeb7102090887e34ced1c2f6a5da374f194236f934ab23fd0e6",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:miguel-ferreira-lab-7ca5e4650dbbecad19e4|consolidated-new-membership",
+      "person": "ext:epfl:miguel-ferreira-lab-7ca5e4650dbbecad19e4",
+      "eligible_student": true,
+      "postimage_sha256": "0dd37f4451712561fa698a09635863d9c9294bd14601dcb3ae1d9e727bb46595",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:pierre-quinton-lab-8562a1c1fbe6e2cb23c2|consolidated-new-membership",
+      "person": "ext:epfl:pierre-quinton-lab-8562a1c1fbe6e2cb23c2",
+      "eligible_student": true,
+      "postimage_sha256": "7db192e752fc9a15872b20b42a846bac02045e4164b7225b90416bb1b46269af",
+      "source_observations": 1
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:reka-inovan-lab-d9ef37a6fc63a47d6c98|consolidated-new-membership",
+      "person": "ext:epfl:reka-inovan-lab-d9ef37a6fc63a47d6c98",
+      "eligible_student": true,
+      "postimage_sha256": "734fc1bb81452258c8a24fe1808b9c50355e7fe4067d139e016dcf9813647af6",
+      "source_observations": 2
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:rohan-ramchandra-pote-lab-25a10a9eeb613d744e5e|consolidated-new-membership",
+      "person": "ext:epfl:rohan-ramchandra-pote-lab-25a10a9eeb613d744e5e",
+      "eligible_student": true,
+      "postimage_sha256": "b260f81be3c7a701a225cb8cc3fb8be8c1def5b152badd1a83c83d781397b42e",
+      "source_observations": 1
+    }
+  ],
+  "correction_checks": [
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:ainur-zhaikhan|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a777c1101891d0d7ffec9f8215e73e92139cffe2fd3a0f70520f6f3b1ad9767b"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:bicheng-ying|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:chung-kai-yu|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:haoyuan-cai|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "c99fc80ec4294e750c7d4973fa17cc43d2c5102d432fee7713462889ca2e0af5"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:hawraa-salami|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:lucas-cassano|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "16e57f8be2d4b34a630a96eda553601440e10e26ba9af3d1ab42153dc4abd27b"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:malek-khammassi|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "24df64254361d96f6aff40bdc98795159a742f11c78d034938e50a63c5cc5c21"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:ping-hu|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "b021f873d74dcc4c1669d6326226eeaf4de99c039838695805447f8cc02be603"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:ricardo-merched|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a018da236ff83dffde2990b5e9a6f29fd64c697e234d84e64d7a65c9341149bd"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:stefan-vlaski|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "4de86928be7296373793a13b7758396b8cdf3d1c136d088268c8a9d8661ad1c1"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:valentina-shumovskaia|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "1c96bf501d31249172094fd56bb584ff59b438001e149cd1a60bdbc56a3f0496"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:virginia-bordignon|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "6152cbcd58298b3631e30b73fb1866efefacfc24b2e740d4948bbde7bd474184"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:visa-koivunen|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9f59bcba815a073fb2b309cd8b12311b59dab6953bbb151a26d51b34b066b9be"
+    },
+    {
+      "case_id": "Ali H. Sayed|ext:epfl:ying-cao|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "c9d43bd4cad7bf90f0f4908dc8196578cc1284292f82cc0d5fecd45cab391973"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:aadhit-manish-manke|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "140df6cb931fcc3855b63612b432af2d6cff3d8c06ea03a86985c90c05a8d337"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:andreas-toftegaard-kristensen|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "06e326006e09261bf760946473b8d1c10969f9afac6acc0354eea9a21fc2dfdb"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:antonin-louis-ambroise-vollard|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "23d62ef9176f393654163fde66d590d6d52fff9ed471bd9912ce7e23c34ff0de"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:christoph-thomas-m-ller|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "d478c88d6cad321edc1aeabb751be0eee38f0bbcaeaa210a2d605c5de37ea81d"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:cl-ment-renaud-jean-chon|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "2dec18a3b0fde91410eb0a944c060167a160f126b9f9f9469c1a4f94604283cb"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:corinne-fogarty-draper|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "29231c23876a8f0551f8825a7cd171c875fc538f7c361d459e9064fca160cb33"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:huiyu-feng|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "82e3798e78177b87eb10b6d7bbedc83207f9b85124ac208d75a0c28c37d2cf2a"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:joachim-tobias-tapparel|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "7621362ae5dec87ea1a89c41c0c68bdec6e24c040b012e073d9fe69806051647"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:julius-theodor-thiemeyer|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "b6f0f01b4468e5dbeecac619bd91e029c1ec1e0849c8ab24784c923dd38d8b4d"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:leslie-xu|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a1f4f9554dc5faac473aeafed3328168999111aca3f5d8bb194a73d2b6a95b14"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:michel-cancalon|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "f8493188247f144413dbb574f27e9d51017a3bd449a56249e1a35af4e4b2c06b"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:paolo-rubino|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "5a861e7bdce6c83f3708ea8c148a9a44b063a89ac2658fcaca91d21f728bd190"
+    },
+    {
+      "case_id": "Andreas Peter Burg|ext:epfl:yuqing-ren|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "2041c49320b989a339848df0e3856685391f0fb1a0b0988db27f2d4d9f539f47"
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:alireza-danaei|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "5657828dfce8ef87fe993e7aba78c2692f50bf58a9993d8987500c24b200e9c8"
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:elias-mir|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a3999a67d6e041e1ab107cb528222de2dd8dc30e6fcb3d5271a9a58ed7f67112"
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:ioannis-dorkofikis|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a383c4329ca84f8668ea87d2c4d178f1cd4752b66f57dafd7f10cea65ee8adfb"
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:samuel-boite|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:simone-palazzotto|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "37f980d9b1038d822f6d31b941e7d4314ff1f9e2d48bd240e25b1676eb6036fa"
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:tiago-oliveira-marques|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "03b93b8077f9ed5d7da207e8738007f2f6305d8624c83adaeaf19c1318c023a1"
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:yifan-zhou|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "f9ac7d0ac8e23c3baa6b6cd2f80bbe4190dd2f52d85f7cfc414f4fcf26678968"
+    },
+    {
+      "case_id": "Andrés Cristi|ext:epfl:yilin-kong|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "972bca04e0a45dbf71808cf844ee7f47d8f6b05be5d9f22bef1557e2df55f8ef"
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|epfl_person_0cbb9f3d31a4daec7465|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "82bd8928260e79a5c36f7541f22d985167c6eb3bdc6175d1ac2375be9a5702a3"
+    },
+    {
+      "case_id": "Anne-Marie Kermarrec|epfl_person_7058dc075d39d242e366|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "aae8a59a6c5ceeae2fe94fbff91494f5c14f8e71bd66014ed0832c5fcad5fe66"
+    },
+    {
+      "case_id": "Bryan Ford|epfl_person_51c58287f0c1182766b7|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a2fd2818a90d9983cbaa110e11ee94e57e11b384c5d40fe069744e7bd90be607"
+    },
+    {
+      "case_id": "Bryan Ford|epfl_person_e485433022458f268d4b|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "189e7bb3b6e1b949a917bbf32d1f0fa0087d76322457d5b4267a58a0c3e04420"
+    },
+    {
+      "case_id": "Caglar Gulcehre|epfl_person_repair_ae9b12ce433aa002bdb8|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a0aa6a92f923bd9f696ffb0ced0930ec49fa59d9ce337b53e206b065c5ac304b"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:andr-a-serge-alfredo-miele|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a624e095af58743980fc3c2e53b5b14aa314230b2c754049713da70b144804c1"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:daniil-likhobaba|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "c5784a26546b84a040ace443e377e5b1d2b4ce2e79808ffce1d1228bce890289"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:emanuele-nevali|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "40b8cb03190b54d2c07a708abd9b6c32257b0bec772a4a37dd89ebb1d86f8c35"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:huong-lan-tran|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "25a0a617b3a8a36bb6a476cf0f02052f2c33051d6a4e33e631ca6e70fffd4d8a"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:ivan-pavlov|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "02174c1e87cea47848b0a571056af13cf1873dcb8e754ac8e2a3ccc4aaf04128"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:juan-garcia-giraldo|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "0f01b6b2c13b150f4f950c2d5cd55e694091f20d2f77a77158c8acb0c3af5177"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:lars-quaedvlieg|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "ea6d84f232b17003dbdfd46a786b263c533e5a834c0c0529a7498434c0f9e90a"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:maksim-vasilev|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "51a3f193273de138a1add0987a6bce1ef6240f7a1e27589ae13da791beb1e20c"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:matteo-santelmo|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "62469be538cf163d2f64be5d35a2ef57de0033d0baf31e026f082b8c994e5801"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:mikhail-gorbunov|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "1327d652921970e31176b3245fe69c2da5ca742063d763be5bd36aac193d4404"
+    },
+    {
+      "case_id": "Caglar Gulcehre|ext:epfl:semen-matrenok|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "33aa2e016f5f194736a78c468766a5e0fa9dc6d2a4bd9683c2a983b0aff9a253"
+    },
+    {
+      "case_id": "Devis Tuia|ext:epfl:camille-anne-marie-claudine-pittet|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "1c619a0a826dd47fe3d57f99b0b6d1c782be5639171609e61470abd25b8b7247"
+    },
+    {
+      "case_id": "Devis Tuia|ext:epfl:filip-dorm|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "4b2bf514cabdceb585073f494c1a605b5e20320f5c91e97d99ba1a92e0eb36e6"
+    },
+    {
+      "case_id": "Devis Tuia|ext:epfl:viktor-domazetoski|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "b9953fcfa489d69b6804b9a68a453d0b07f83a2ece4a97d93a656a948692cacb"
+    },
+    {
+      "case_id": "Florent Krzakala|ext:epfl:jeanne-sybille-espil|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9f898ce0f491b58dbcdf55aa0a3ac86c4c451769324309399b5f6b80584bdce7"
+    },
+    {
+      "case_id": "Florent Krzakala|ext:epfl:taliesin-perez|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "f74b059a1c8c0dd57d21384e1e68b77e30f29e28577bd32c3df727084e601e1a"
+    },
+    {
+      "case_id": "Florent Krzakala|ext:epfl:victor-maxime-vikram-ollivier|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "d3dfb044d4ca2ff71ee762dcfbe1f4e3646aeb59c6329a086d86a030eefc9017"
+    },
+    {
+      "case_id": "Florent Krzakala|ext:epfl:yanfan-chen|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "56e81fc587ab8bd1704cd2a293aa9f3e1a2e5481acb51782e2ac38fcac2b05b5"
+    },
+    {
+      "case_id": "George Candea|ext:epfl:lucian-mogosanu-lab-90388c9f9b266af01843|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "793434212f3ffed058fa3c04c90cdc06aa83feef616a98efabb2451fd16bfb70"
+    },
+    {
+      "case_id": "Giuseppe Carleo|ext:epfl:andreas-raikos|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "3eeaa981a0bb313e33fac81737ef9b5be1248fd3cf0746f1741974cbdcdd83bd"
+    },
+    {
+      "case_id": "Giuseppe Carleo|ext:epfl:clemens-giuliani|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "3d25b54388f0edc5ff9d22341aa0db52aea07ad4fb66cced72baedca03499a71"
+    },
+    {
+      "case_id": "Giuseppe Carleo|ext:epfl:gian-gentinetta|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "41d7837038db2037cec3a90fcbac95e081a08b8964164a732c8929e31fc43524"
+    },
+    {
+      "case_id": "Giuseppe Carleo|ext:epfl:samuele-piccinelli|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "83828393851baee23cfc9542813356bb64b5d279782b4d05abe164ee534f5583"
+    },
+    {
+      "case_id": "Jeffrey Huang|epfl_person_d8c7bf273d24b696d42e|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "2fd6158fd04a5c0f64d8d177adbe8099381e6ee7a3136b7c0e14349fa4f7b514"
+    },
+    {
+      "case_id": "Jeffrey Huang|ext:epfl:ugo-jean-mario-balducci|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "045ca463cb979b8bdb6fb9f9af7d2fd9bd43b0356f3eb254fd34f8ed005da550"
+    },
+    {
+      "case_id": "Karl Aberer|ext:epfl:nicolas-almerge|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a6fdb0e57a31df1683683361f44757a2e655b9ccc4fa767340e5192c28906cad"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:alexandre-dunoyer-de-segonzac|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "877b7ea8caa1f1f991217ac9255c49acdc0d0b1cc1a18e9f9b3d70f063094947"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:amir-bouchaoui|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "10e43cfc3ccee0815367ae105d2275e275656503700f1667431c3d9f178cdfc7"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:damien-maier|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "fab02e6b2f1bd8c7dd373a0d3b4109b47a52ccb88a631517eb842b9888369fda"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:elie-numa-louis-bruno|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "045db9e3d8b8b597d2080ce34fbbfeaa4055977971ada58cba51f661aa197048"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:georges-azzi|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "c5a859abfa7d630b4237c0ff34f459a99bb4e205af30bd1ff813202915b411da"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:gersende-patricia-fran-oise-marie-kerjan|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9dfdc9aca74178282593cd5380f9d1124a07bb62732a9f6d09e6d7c5e7db45d8"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:iman-ahmed-mohamed-abdelhalim-attia|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "896f363b000168a55cdb6d13b27ee3519247e93188367a2985c01761c9577833"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:luca-prunotto|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9c5805d8e417b576c4e1be8dadb9b3ff1eb87d21cc373b12a293dd04a7096e22"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:mateus-vital-nabholz|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "3058d92fa668e7e23ea8623e4f9558121df19bf5f0e92f0ac03c09366a4ef5ca"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:maxime-nicolas-joseph-busz|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9452f8e7097df6f6e454af3ffd58ef85188a188468c5446223041b08f4a278f6"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:mihai-indreias|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "c994ce61a595147a9f39f8e34db7d894460cc259e8aa383da1622bd5d0fb55ef"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:mohamed-abbes|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "04f332a61eda04a16c00aad1fa291a4091defc1d408a20f4e2f4b50af5580348"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:nahuel-arthur-della-valle|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "6573f70419ed82c08bb855262cc07a51a360d5ceb478d52811a3bc2ff3ba95b2"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:petr-s-cho|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "7e53acb870e6f9662d9ad5e1af5f08f7b7079ba12057af931e9f589652c1dee8"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:yaman-ben-fraj|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "722aa7ab674045bd5f7802824b25cb2c462865843bbe4db03e5e39ba6d4a897d"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:yasser-bennani|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "d2177c81459f9cfd1cb2e4f5f2eb5ec9645964ad1ba0142b3b58551cd8fc25bc"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:youssef-barrima|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "07db36a4ab5d4966102e82df9d5df42405a92b7878210b458e1e28d89a8c7b16"
+    },
+    {
+      "case_id": "Katerina Argyraki|ext:epfl:zahra-mobli|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "c2410e7ca5a9f0e4e3d8c2613bce6b48fc5da07bb0a7e6a1da858ea90458a549"
+    },
+    {
+      "case_id": "Ken Holstein|ext:epfl:yuanhao-zhang-lab-ecd3c893493ca8e23a61|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9e291f01acdaf1e928e70bb5b581925ccb0a0ccd3b308e89c882f241b2a50b30"
+    },
+    {
+      "case_id": "Mark Pauly|epfl_person_0073f946241fc3b7f7c3|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "4687d34e88cfabad2db2a1e8cc4dc600eadd23f8cad0a0c5b1c75e4dcb48a2bc"
+    },
+    {
+      "case_id": "Mark Pauly|epfl_person_78c80aba921e517a2524|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "6c8d19070bb9e7ddf6d330e73397d04a6123b01bc842635e2934521d27b0443e"
+    },
+    {
+      "case_id": "Mark Pauly|epfl_person_8d046c969f7b8e169fae|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "5ecb3ec37a6b30220d9238017b659b99b85fc67d51cbe3e7b4144dac10df0a52"
+    },
+    {
+      "case_id": "Mark Pauly|epfl_person_a1be45dafaf5065a9140|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a57bcdf5c256ade816f916ccabdd8ace468b2954d392103d017989c7b1528d3e"
+    },
+    {
+      "case_id": "Mark Pauly|epfl_person_d4d222854f53f92feeea|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "452f86b2b8d58ac9a70f49b2d90ffddbdf06bed479c9be2530559ab43c75ec5d"
+    },
+    {
+      "case_id": "Mark Pauly|epfl_person_e78b0c94b35cd8b307e3|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "882255c15b573fde840eb7e1d6834fbe2fa7f654c01291f97efce27f960dcd50"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:anna-goncharova|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "857eb60a37dc5ce3216b77f5015e403c1fb27b0d9863afb5eea910a8367f8d41"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:filip-goc|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "992b5ee2bdefc812a474667d9f39919dc76ba63a5841c3a46c1e3060d2c33637"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:florin-isvoranu|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "819f5b786772883c0e028fb678660030657f5b8762a8c34261721718699aab0d"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:jae-yoon-cha|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "7b3810738fad16c71c3a08ad7b23cc50a2457a146ecb5bde2ec8715be428af46"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:janet-qian|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "699964100f0b37f0d65cc05262f7c8c7456752a4de8f71ddb608fc70645c6eee"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:jean-jouve|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "e48b20ce4a5ccbc228d4dfdfcd8b33732016f7ace92e62caa1f9baaef8cea49e"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:jie-pan|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "1d4d23d7b39438ff25dc1bfd1d95b50d82c1d25ebbf5bce15ac4838e729e86f9"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:jos-antonio-fernandez-fernandez|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "e8cbf795b737f64d9b5c505e47f7075a7b4ad6c01a5f472f2e34e12057fd56b6"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:lana-yang-maccini|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "aedc90943cebb7470fd80391c2a6dd23e5ae2672efd167118e9f6759eb3b4a13"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:lei-shu|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "60fe656f89c92c7fe1cca00babd6995a9c6905defca4a1c8227b516ef0144c0f"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:liane-makatura|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "adc93073baddf6a18e4174c54a4a0f3cfb7f4e5553dbe2296d2b05396b1e1693"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:oliver-gross|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "cbb1c66437591529c726a86c64839ded68dbe6c368a1ff1b80383ba8555b61eb"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:seiichi-suzuki|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "ee17298e387ff0a38be8a1f1bb6d68f88a4cc63d87104abdc2ca0b78895acec9"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:xiaofei-wang|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "53ed2a74e7c9dba0d64536a78800dc2b76599b94c280c3aa05859fefb7e3acc8"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:yuanpeng-liu|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "e887cf0526206b9356a1d132efdc1c43beb30973d5124253ef1cc9c87ab30f27"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:yuwei-xiao|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "ebb531e28c0dabdf7d32876cd6ded92065c76fde80a7338dd6eae8316f4e657f"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:ziyu-alice-wei|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "06d7f8a2d3a7ec9e18e9fc7b5c9e07d3dfadbfdcaefba79cf535cdb30c2c4e6e"
+    },
+    {
+      "case_id": "Mark Pauly|ext:epfl:zo-marschner|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "5ac761f34c15846e89378d2bcd8f28f961f9c249aeacd00904f357017bb4378b"
+    },
+    {
+      "case_id": "Martin Schrimpf|epfl_person_e3e6f74faba53ccbf82f|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "60164537446d873f3b9e7b9f6c464b718187ab92fb53862359bd6be1b68d0d20"
+    },
+    {
+      "case_id": "Martin Schrimpf|epfl_person_ef47b56575cf4835e45c|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "42054a56b2a8c9a4d141cd21d9b778bbd9bd917f1565b952628bb9fd77134fc5"
+    },
+    {
+      "case_id": "Martin Schrimpf|ext:epfl:anastasiia-petrovych|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "36f6751ad911faea6c6a3f24815fc16dd3c72e949107bf81c3edf102f8a351d5"
+    },
+    {
+      "case_id": "Martin Schrimpf|ext:epfl:boyang-hu|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "bb025468c8c5f4c96bd3541ffee6b8875d83ad25c8ec37aae222b67efd465782"
+    },
+    {
+      "case_id": "Martin Schrimpf|ext:epfl:changlan-chen|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "d15d4524a2d64064bd83d16ebc30d290ab1c926a8c2d40c7c560a58335834e70"
+    },
+    {
+      "case_id": "Mats Julius Stensrud|ext:epfl:amit-sawant|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "1a03d98daa1b3523ccf2be4478bbc0ad5a9a7368d0e994b35a7d89931aac242d"
+    },
+    {
+      "case_id": "Michael C. Gastpar|epfl_person_b810337018e4eeed513f|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "d36ed6d0ea84a933f33dc0835f7f1d8819d4fba2bd209537fbb12538bce7f9c8"
+    },
+    {
+      "case_id": "Michael C. Gastpar|ext:epfl:zhijie-ren|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Nate Foster|epfl_person_557ad61b73d1af2f801f|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "4d257ad99b10f558c3844326ce8c6627f8703a4c0745ed7bc8f594c407ac2bcf"
+    },
+    {
+      "case_id": "Nate Foster|epfl_person_b68a9cc0ab07a1495d26|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "702d6c3675c54108560609f97b6606041cf5760dbb5a9078c4bb3fa06935070c"
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:annabel-baniak|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:guy-amir|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:mark-moeller|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:rebecca-liu|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:tudor-braicu|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Nate Foster|ext:epfl:vera-hanjani|consolidated-correction",
+      "action": "drop",
+      "postimage_sha256": null
+    },
+    {
+      "case_id": "Negar Kiyavash|epfl_person_2d4064cee7c842487143|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "bafc5405537778ae249ce73c095666d4f67f7fcf4c02bac07a14fac201c8a05f"
+    },
+    {
+      "case_id": "Negar Kiyavash|epfl_person_59e56bda40ff5bfda861|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "21ad4e945b4e8a5b1399a86019444614f9e08e0660b69a3255c6c4953ea03a31"
+    },
+    {
+      "case_id": "Negar Kiyavash|epfl_person_8a322ac18ac3fb161161|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9835a822cd3050f9c038d15280e4562742347d0a4217a10da59b65592483da83"
+    },
+    {
+      "case_id": "Nicolas Flammarion|epfl_person_e255591622fadcd7f33f|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "583675654028bed28e044bf6a5353bb983833f654f4e64bf2d29005dcc027a11"
+    },
+    {
+      "case_id": "Nicolas Flammarion|ext:epfl:gabriel-agerholm-ruge|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "e7e6b3f767bdb9faf9929fb48292b458c74a48021a64059d4ae1b915586ed57c"
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:chiara-billi|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "5e45d727deb5a7df1624b2360ccecb8fcd88d3cd914f94bd28b67a94f3a5fe19"
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:clara-irina-hamousz|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "f490ac5168a5540aac7cde06069d2fcd599c341a48b453b8d20e83d4bef06a40"
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:marie-romane-jaquier|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "72ba8865ac69bffcefd5bd0e04a8358f91c3e8ea79d2521cdf2442c2bd853a17"
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:nathan-fran-ois-jean-pierre-herv-muller|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9fa8e79eb857af738b2c3a885a0d0c902cbf75cc2e2fae167b7fdc69a2ecd7fd"
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:ngel-hern-ndez-alonso|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "8816145ff79801036bc04b9d3727d2d88787fe5f539acf61528f1842336c9ec9"
+    },
+    {
+      "case_id": "Olaf Blanke|ext:epfl:raphaelle-hartwig|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "23f3262affa87d1aeb8b7ae0e9bd8a435ce59a931a0b08211a000de9f6c821e7"
+    },
+    {
+      "case_id": "Olga Fink|ext:epfl:david-leko|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "eb94a999dc3a4999853b57f8f2f92c0f2ac8a68af27316d4b0d9485bb1824b0e"
+    },
+    {
+      "case_id": "Olga Fink|ext:epfl:hugo-sarah-kamann-walter|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "0e6666928f9a5b7dd5e765340eda39b6f769fcd3117079a392f3038d762c647e"
+    },
+    {
+      "case_id": "Olga Fink|ext:epfl:igor-kuznetsov|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "be6196dfdd73fc0da4cd9df6984038f545b654a9eb1d64be929d3a5e194360bf"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_01d57698dba4c36e0216|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "985250cf445b19ad5f3f05db4dd40a7b0b7a4dbb577a99bad52928d069f6ae72"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_0311a370548cb964603a|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "87f42266f0d594de49b2fa4a959c0289b5d3531e7026e51b99d765a37efd8ecc"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_098320dadbf380b8cbb2|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "05c19dda3ced8e4d88152580827a409d0a21346ed688b7bd13050f8ba7d7c10e"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_2c3b6e3eb2582fa650fa|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "7dff7de18b7bd98dd366fc1c982ced8114af1d887250bafc35899cac6cb70786"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_388a5939ec000862096d|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "c51bceb78becdb09732123420b19b0a78e4f51e339c6ae663fc8f7a41b140a27"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_64f6311a3074bb9d3fc8|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "31c7ffa9e8b150025dc22666f37637f5834a8a06f24de8fbe96b6b4a3e55f42f"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_764bfaac1ba092615a6a|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "3ec4c9acf0eb5220f8419279e9d2cf71ce734e556c533d2477a6dc41c7297813"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_f3c8e21ece3357748c06|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "2bf5755890e4bf2ec119038ec656d5db1b5fc7e7f1612cbbdae527af8c9f43cc"
+    },
+    {
+      "case_id": "Pascal Frossard|epfl_person_ff775de9f42c2a6429a0|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "98dc7556066a754bfb4b0ee861cc727d208d8891082fc975df04db654ca271d9"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:arun-venkitaraman|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "dce4560e3672c1db723c564fc5ace1c4f59b6d2a4bb7a1589388f911529baf86"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:bastien-pasdeloup|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "76f217ac15839469699e03b073c35c80653acff19be52064460f5018f2430fb8"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:can-kanbak|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "3d989684a0cadf2da3ccbd1d9cdc90e96164cfc7532cd23c5b82798ca4e48699"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:chenglin-li|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "2e0ed37bacdbb9cfbeb701100ebec980d764ef428024067d0a60a8277d7c4a5a"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:francesca-de-simone|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "259566885a5f9687dab4ae01b2ed311e129ba02059fe98a6a93a582e1f0700fe"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:giuseppe-cocco|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "dd1ebab064623c413f1d393b1365a624a66bb892592313d08224d2a12e902002"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:isabel-haasler|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "39766c2b463d8167cf2b8116c2af65f4f1a924efe6e0454b1670485c9a1a95af"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:kazuma-miyai|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "90c03f615fadda033e13307b2d0888fb047b469de9b130f2c457692479349f4b"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:laura-toni|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a2bb2821ef66cf697a862dffe390dd98c4becd521927ac48262cf4e2eccda371"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mariana-vargas-vieyra|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "1e21c4625eff79b913b8bff3ec9f16355aa6972a0c6c8fe3a67dd4be32e145f5"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:mireille-el-gheche|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "43e7ad21f0ef3450839e0450bbca1bcf8b3a526f1587127f03acf0c5a4c6bdbf"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:roberto-gerson-de-albuquerque-azevedo|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "4589e40b0a4ce13357c3b0d882a090fd21c01dc432f618bdeeca4b9b23331ebc"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:thibault-s-journ|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "e8d6d3f8b6ecd60bb960d66d5d638b4458f42a130ce5f9019560dc2f27e31276"
+    },
+    {
+      "case_id": "Pascal Frossard|ext:epfl:xue-zhang|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "57bc5662cffb558b976cc5f6976f686934e7ec831af257665f67e17ed59e4e29"
+    },
+    {
+      "case_id": "Philippe Schwaller|ext:epfl:juliette-fenogli-lab-2d0a2df5eb7c6c5f2275|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "5dd502c3ef2dde71dfe7bfd02b43222f02ec017bd8e6fa6befe31a4062ddecd5"
+    },
+    {
+      "case_id": "Philippe Schwaller|ext:epfl:junwu-chen|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "6d1e2a63305f6a7909c4b71b9ea9064068aff50d0d89a8471c89317b24156f11"
+    },
+    {
+      "case_id": "Sarah Irene Brutton Kenderdine|ext:epfl:maria-antonia-antonella-ramogida|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "f897a074a22486ab5adcf3cb04e2b701db1051bbd4eec49b2918b1403c9f4f7f"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:adrien-shun-pierre-vauthey|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "883d80bc39a10df083eb20a00fef17380449826bbf4aaf3ab056dadda5bf9835"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:alejandro-stadlin|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "e0b5f50ce7a16f23f98eded559334cb54fed71b6997d88bf2b49d1e7e1ef9ece"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:aleksandr-alekseev|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a5359076b3784ee5dd05ef646d0b94021009bf25fc1f31d65a28d3b211bdaa47"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:arne-frederik-stramka|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "9fe0727e8edaeb1a0628dd497e84c02c00f1f1e01eb9b5199be56722bf4bfa8d"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:aybars-yazici|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "cedff557921bd49858017a8278af0cb51763e56921c6ab3a51485a51bad18b48"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:bojan-lazarevski|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "dae7fe80785b6b9722fce4ba389848576e238efa33da239c99815236f6d6be09"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:can-kirimca|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "e054f824aa7248e38cd26928f4bfacd51e9010a4f43f265cfa1b78031b7a7b31"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:francesco-michel-virgile-romain-saint-supery|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a67bde1bf49e57abb7c6ad5a18e0f3d7d282e4882e1a3bc624be229a81a3572c"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:huong-lan-tran|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "e770b6a6b771b42c49d9804f18d75ff4316a51116ade2b8ab74d648ed086a324"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:j-r-my-pierre-emmanuel-chaverot|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "0d18f526b5641c2f499df8512d421d33680e3a1724ff907582d365e9be30cb19"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:krish-chawla|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "7c055707266bfc6a74086d9cc21791dc7afcf8476debe77bae4ed0b004ac7982"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:maryam-harakat|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "c83e7448c782de71a6c2a4db80851b0103567f7e5261fa33f07db68869b748b0"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:maximilien-marie-charles-gridel|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "ad5eae69b01523a6edc6394550c6182125c9fa61997f8ad7a2047e33b9c533fa"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:mohamed-chafai-el-alaoui|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "23a5392f1dd12010c19403258d0a7a4067b8c51be91abe1dbfbee354a3f783e3"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:mohamed-othmane-idrissi-oudghiri|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "6d450666ac227b97e635d5efe8e0761c6bf70c9fe64ae418bc4cce30641b04cd"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:riccardo-alfonso-cerrone|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "a03d23961e3908580c3f8058b1a80c3a87e83ef40493a1cbc5097d9c80431bc4"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:yannis-laaroussi|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "28494e391ade30f4cf391de5f2bbb503089d98a6c240776719f60d45408c13e1"
+    },
+    {
+      "case_id": "Tanja Käser|ext:epfl:yasmin-chaimaa-ben-rahhal|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "64dbda9cd3ef81ad9f025a2ad9aa6537a36fc246c3fc644cdf9be2067da5aa77"
+    },
+    {
+      "case_id": "Volkan Cevher|epfl_person_5109328032b8209a8b45|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "acea96213a677ad67fa2a5a11b4c42c5ea425a5b9f1fbef87075010c7230bb5e"
+    },
+    {
+      "case_id": "Volkan Cevher|epfl_person_e0e5f92675f33650545c|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "f516d85e9e47d2c90d6be44d7630621fb09cffc16ef87882e94c9c64c79ccbfa"
+    },
+    {
+      "case_id": "Volkan Cevher|ext:epfl:viktor-kovalchuk|consolidated-correction",
+      "action": "replace_relations",
+      "postimage_sha256": "7ecc3662187bfcd52d368c4e9384a09ea341c8d28ebb8b63347dde03c33e02e9"
+    }
+  ],
+  "issues": []
+}
