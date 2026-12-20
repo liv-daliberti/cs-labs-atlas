@@ -1,0 +1,775 @@
+{
+  "school": "epfl",
+  "scope": "stages0-6 private verification for released school; source receipts already independently approved",
+  "producer_commit": "d4977aa4c064eacc2834be7d3504933521695f91",
+  "inputs": {
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/census-faculty.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 557511,
+        "sha256": "182ea25bc13eac938e89a4f780f91966d6365233f016f492be4ac83bb4783922"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/census-faculty-hierarchy.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/collection.json.gz": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 10714860,
+        "sha256": "f3d5224cd86e44520004ac1cdefe54c7da64852da3fd550bf6c80f3be0a77637"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/listings/derived/listings.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 1302613,
+        "sha256": "f2334b807806be9be1c107641866157ce3f4bf99974aed589d81a2959434d086"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/listings/derived/coverage.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 36549,
+        "sha256": "305b9d14fbfa1145c0a0189904a24f09f52b51bdee869dec84b446e8d78f5bfa"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/work/dblp-recovered.jsonl.gz": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 90854,
+        "sha256": "c282153123bbd42fca81f97ca595127a857aa27b0aa191b801edf872fdd534fb"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/work/labpage-recovered.jsonl.gz": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 16984,
+        "sha256": "387f598c68df48606dba3cb5b10144cb2df9f1af72b767b8d1b0f6475d64d7fa"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/work/labpage-pubs.jsonl.gz": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 300672,
+        "sha256": "c48d878a4ae3b5943204e212a1eafe78de3716629b7f11d6efc27ceb92ae1a97"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/hosts.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 1560,
+        "sha256": "5e4ec34ab05ce4bef8d20f0ef2178d7921f7d56de9cff927d18c59a87d87911c"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/openalex-sweep.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 61140992,
+        "modified_ns": 1795071098039070000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/openalex-sweep.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/openalex-sweep.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/pi-works.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 45826048,
+        "modified_ns": 1795071098243494000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/pi-works.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/pi-works.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/dblp_pubs.json.gz": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/relation-captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 134848512,
+        "modified_ns": 1793313509586841000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/relation-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/relation-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/pubs-pages.sqlite": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/pubs-pages.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/pubs-pages.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/gap-captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 1847296,
+        "modified_ns": 1792636016653598000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/gap-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/gap-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/few-students-captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 1056768,
+        "modified_ns": 1792686054142536000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/few-students-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/few-students-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/thesis-captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 25464832,
+        "modified_ns": 1793113853659184000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/thesis-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/thesis-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/cs-related-captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 123420672,
+        "modified_ns": 1793053055414100000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/cs-related-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/cs-related-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 29786112,
+        "modified_ns": 1792721856565275000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 19505152,
+        "modified_ns": 1797456574891912000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 3813376,
+        "modified_ns": 1796947587229667000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/listings/raw/captures.sqlite": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 93855744,
+        "modified_ns": 1797735053976640000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/listings/raw/captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/listings/raw/captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/bulletin-listing-sources.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/live-listing-sources.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/dated-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/release-corrections.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 682048,
+        "sha256": "f432d1712ef1324bdb4bc1c8f5bc677203e2d99713f6b3f042d5f7285bcc31e3"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/gap-evidence.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 111675,
+        "sha256": "00de395ebe7bfa3567d627edb8ca69b74ee984e78807f002115bfbff0061df12"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/few-students-evidence.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 422375,
+        "sha256": "3ed1af647ca4e4b53d2f2d80c41395dc2ce09c1f850b69c0cfe9fa148e64d7f9"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/undated-capture-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/surname-adviser-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/thesis-evidence.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 982200,
+        "sha256": "4894ce0037780b1d79ba4b2b9ef85b3016f9e7ccc7fdd6b6aad544ac4ba4fdc7"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/roster-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/group-source-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/defense-adviser-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/thesis-committee-chair-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/department-directory-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/thesis-held-years-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/labpage-evidence.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 4017390,
+        "sha256": "30642a6c2ef46d7a17c1b36a870001859a02ad9830719a8842403ffbef5b2f98"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/extra-lab-pages.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/student-decisions.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 12295,
+        "sha256": "26abea17caef0143e386c64ef14b33476623bfe7324505a029bd5a3de6d63d30"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/cv-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/wikidata-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/lab-coverage-reasons.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/publisher-publications.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/recovery-source-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/labpage-additions.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 167194,
+        "sha256": "6210f9064239adb3d5fb665d190d49d771840cd387e7eadbed70c5140cd3da6d"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/labpage-acceptance.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 1482,
+        "sha256": "74facd340764f77177d53d552bfd07ecce7630cc0b8eabb66ddb3678404b67e8"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/lab-websites.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 2107562,
+        "sha256": "44472fcc476b8877367c1e23c6aebf4f64694d7796669280ac4be367bc9c003c"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/host-alias-rule.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/person-websites.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/profile-links.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/person-website-review.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 754424,
+        "sha256": "d14d661d780bdebe25ecd446ad36c1e2e9dbff8ead0bb774b372100996a1c3a0"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/lab-websites-sweep.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/relation-evidence.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 2666494,
+        "sha256": "648e62ea84e9102b17dcc5f52f0c36fe6205a960b455d9696b553519fac06a37"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/pi-publication-lists.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/cs-related-review.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 240380,
+        "sha256": "6ab751a9888a6d1536e04a6a97195da5cd337b346d1686122ed1bc5cd498348c"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/excluded-unresolved-audit.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/audit-homes.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/audit-websites.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/audit-identity.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/audit-students.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/missing-pi-review.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 58291,
+        "sha256": "dcfa38ef689d15966d19c9f9234bbabd71a66aadb2de26340cb929df6fb6f84b"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/openalex-identity-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/census-overrides-school.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 130163,
+        "sha256": "f6bfc37760266ed02f59f4af51f7d844fd778c19d0b78235c06f260bf3519bb3"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/identity-bindings-school.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/post-snapshot-works.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/person-urls.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/census-additions.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 367765,
+        "sha256": "fc7f56b805b02b4dc6193370bd47498473fe5a2dc737f0c337e8ae4b7952c2d1"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/paper-claim-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/publication-date-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/publication-page-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/student-link-exclusions.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/paper-title-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/paper-source-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/member-paper-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/student-authorship-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/cs-related-hand.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/cs-related-source-exclusions.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/census-name-aliases.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/profile-romanization.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/faculty-periods.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 9876,
+        "sha256": "3e336b690572824725025c9d0172dd9e1fc04dd6c9ebcee9adfd457832b58649"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/census-overrides.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 1557735,
+        "sha256": "33bc4f68536741d7c91a01a7bef8b215b430344d9cfd132482f294dffa50236a"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/student-corrections.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 6261531,
+        "sha256": "346639be17f8245aa2c7c7b28661618ad7ff7fc2f2a4d26571114894f9107299"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/student-identity-review.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 321712,
+        "sha256": "db739db62c675dec5b504521c9f1b9064a42716638bdfcac5662f6559785b0a8"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/student-name-candidates.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 24827,
+        "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/home-departments.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 2310699,
+        "sha256": "d9b46f8599df4b51656eb781178ea4797ebd6e25300715f91517f608449e1262"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/chain-reasons.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 59420,
+        "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/zero-paper-review.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 39227,
+        "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/cs-venues.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 84479,
+        "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/nicknames": {
+      "content": true,
+      "fingerprint": {
+        "kind": "directory",
+        "modified_ns": 1797735997407773000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/dblp-dump-persons-school.json.gz": {
+      "content": false,
+      "fingerprint": {
+        "bytes": 8297742,
+        "modified_ns": 1795194930850882000
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/dblp-dump-pages-school.json.gz": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/pi-basis-evidence.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 1731,
+        "sha256": "8591e9216acbcbc4018e551dad54c8194c1b31e2eb53b647d3e46b4f945c25ba"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/defense-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/directory-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/gap-year-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/profile-year-evidence.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/home-department-decisions.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 14628,
+        "sha256": "e69497e3b6655aa7fd02272e0fc05c3a89a4bc75f9615713d3be7c2a54b41fb8"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/labpage-input.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 74084,
+        "sha256": "bb2b9a88b5ee6ddb84eebd2b9ef78d6c916006408d68f40d9d63c0b7b9dfa2b0"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-discovery.jsonl": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 944841,
+        "sha256": "47a3cf1a1fa8821887ad53fdb68a9cb799baf49f70f467dbd3ab2725039dc4f1"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-discovery.done.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-history.jsonl": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/labpage-handcheck.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 3921,
+        "sha256": "522e4b41c6e1f7ef1ba0e93edb0b70ad82880e1ba3a98b8538ac76d1a0044bf5"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/gate-exceptions.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/labpage-departure-review.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 2883,
+        "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/tobagi-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/status-packages.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 10833,
+        "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/listings-input.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 17862,
+        "sha256": "bfe82612e6559cc6bd26c063cdfc6f2686d87ea81ad5fcd19f784d0493718149"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/hierarchy/reviewed/reader/link-verdicts.jsonl": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 1139286,
+        "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/few-students-input.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 8456,
+        "sha256": "8fce00dc94ab29b25a6f1daffc57fcb70f430458b87e1395a778d363bee4c90b"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/gap-input.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 23056,
+        "sha256": "5de5375b8685479f8a92c3874bb016b3562d1c299ec2fb9c3b977ccd0d646c25"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/cs-related-home-departments.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 35445,
+        "sha256": "c9e2ce5a4490bd7142a359c4fa8415de8240a01907aa6c31de675a73091fa536"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/departures-20261031.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/catalog-listing-sources.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/historical-source-review.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/faculty-directory-identity-matches.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/home-department-rules.json": {
+      "content": true,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/reviewed/missed-labs-review.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 360584,
+        "sha256": "6b635af488149e7b85ab666fa6d8a58dab8546289fa1e0c8e3219ab6151f52bd"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/listings/raw/catalog-captures.sqlite": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/listings/raw/catalog-captures.sqlite-journal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/listings/raw/catalog-captures.sqlite-wal": {
+      "content": false,
+      "fingerprint": null
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/home-departments.json": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 207518,
+        "sha256": "6f4aaea57372af5132e0d9912e38451dc79e35b756f70cabc8c75902f8c53a54"
+      }
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/schools/epfl.toml": {
+      "content": true,
+      "fingerprint": {
+        "bytes": 10460,
+        "sha256": "02bf45bb0d8a5e60219ec1f4f4a5e98be3099b73a598b5dd5130dc5b864ed971"
+      }
+    }
+  }
+}

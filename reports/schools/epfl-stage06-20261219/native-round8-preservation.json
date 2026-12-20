@@ -1,0 +1,168 @@
+{
+  "school": "epfl",
+  "job": 33026033,
+  "code_commit": "d4977aa4c064eacc2834be7d3504933521695f91",
+  "status": "fixed_fresh_precision50_48pass_2unfixed_failures_recall_source_work_incomplete",
+  "pis": 174,
+  "pairs": 3979,
+  "products": [
+    {
+      "name": "pis.json",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/audit-history/native-round8/pis.json",
+      "sha256": "a7b2c4b95c56e3c0f3b9894ba6ab890d75ad93ace503ff7cd6b7541f2d3c38b9",
+      "bytes": 1176945
+    },
+    {
+      "name": "students.json",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/audit-history/native-round8/students.json",
+      "sha256": "6b2c12d82f60665de35c63ae524d95eab73a7f283f91c25fce90efdeb3a4da5d",
+      "bytes": 7859661
+    },
+    {
+      "name": "report.json",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/audit-history/native-round8/report.json",
+      "sha256": "9f60f840a4b1eea20a2e5f0b0838b6194ed729664633f6af2d80af9d563396d5",
+      "bytes": 334518
+    },
+    {
+      "name": "lab_papers.jsonl.gz",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/audit-history/native-round8/lab_papers.jsonl.gz",
+      "sha256": "7440b7c103174182b209f1fcbbec96421e0284b667e960aca7f67ad10e8d840d",
+      "bytes": 2927069
+    },
+    {
+      "name": "student_papers.jsonl.gz",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/audit-history/native-round8/student_papers.jsonl.gz",
+      "sha256": "8b49fb28d208ec66e5550eae4307311fda0798cc8a85458a73cfbc367012199a",
+      "bytes": 1623694
+    },
+    {
+      "name": "private-audit-evidence.sqlite",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/audit-history/native-round8/private-audit-evidence.sqlite",
+      "sha256": "e20695f87682d4375c572e0eb63c5740f5b039d8601520557f743bc87c7b72ef",
+      "bytes": 16412672
+    }
+  ],
+  "unchanged_previous_native_members": 3974,
+  "verified_current_correction_postimages": 1172,
+  "verified_new_memberships": 4,
+  "source_input_fingerprints_unchanged": 147,
+  "gates": [
+    {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 4,
+      "snapshot_works": 148555
+    },
+    {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "IC": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0
+    },
+    {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 156,
+      "accepted": 63,
+      "not_faculty": 93,
+      "faculty_no_pi_evidence": 4,
+      "unresolved": 1,
+      "faculty_not_computing": 1,
+      "excluded_unresolved": 0,
+      "excluded_unresolved_by_reason": {},
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 180,
+      "homes": 181
+    },
+    {
+      "stage": 4,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "contiguous_listings": 108,
+      "period": 72
+    },
+    {
+      "stage": 5,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "dblp": 101,
+      "dblp+orcid+openalex": 3,
+      "openalex": 18,
+      "dblp+openalex": 4,
+      "orcid+openalex": 54,
+      "anchors_yield_checked": true,
+      "pi_cov_lab_papers_gap": 5,
+      "pi_cov_students_gap": 5,
+      "pi_cov_links_gap": 10
+    },
+    {
+      "stage": 6,
+      "gate": "fail",
+      "open": 1,
+      "items": [
+        "recall record: bound: the build changed since the draw (students.json, pis.json differ); a rebuild or rule change invalidates the sample: run student_recall.py draw epfl --force and re-check a NEW sample"
+      ],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [
+        "recall record: bound: the build changed since the draw (students.json, pis.json differ); a rebuild or rule change invalidates the sample: run student_recall.py draw epfl --force and re-check a NEW sample"
+      ],
+      "students": 174,
+      "one_person": 3979,
+      "recall_pis_with_current_phd": 157,
+      "recall_zero_recorded_unreasoned": 0,
+      "recall_r1": null,
+      "recall_u": null,
+      "recall_r2": null,
+      "pi_cov_lab_papers_gap": 5,
+      "pi_cov_students_gap": 5,
+      "pi_cov_links_gap": 10
+    }
+  ],
+  "canonical_promoted": false,
+  "precision_review_sha256": "8543d220392170b41fffa03182e5020b566b3c5d08f5ab0028ff607e2d1f07ac",
+  "precision_sample_hash": "4e815f3ab6ca70bd",
+  "private_audit_run_id": 10
+}
