@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T13:14:00.474548+00:00",
+  "writtenAt": "2026-12-20T13:16:20.499671+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
-  "privateProposals": 232,
-  "readRowsWithSourceFollowups": 60,
+  "privateProposals": 236,
+  "readRowsWithSourceFollowups": 56,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -3236,7 +3236,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "94e5cb098358e691",
       "sourceSha256": "ddd479f5e76486f5beba2d80c5ac78743606b348728bfca4484c163fdbba2ec0",
-      "sourceUrl": "http://www.csail.mit.edu/user/1547"
+      "sourceUrl": "http://www.csail.mit.edu/user/1547",
+      "additionalCandidateContextRead": {
+        "sha256": "8202de0615d962ba63f6c4e13216a319d0531d1861c3742c50910418d53ea2d8",
+        "url": "http://db.lcs.mit.edu/",
+        "notes": "Actual stored db.lcs MIT Data Systems Group root does not name Michael Stonebraker in its read ownership context. Literal People href http://db.lcs.mit.edu/people/ needs a named group source; shared DSG identity alone cannot substitute for individual ownership proof."
+      },
+      "remainingSourceFollowup": "Actual stored db.lcs MIT Data Systems Group root does not name Michael Stonebraker in its read ownership context. Literal People href http://db.lcs.mit.edu/people/ needs a named group source; shared DSG identity alone cannot substitute for individual ownership proof."
     },
     {
       "name": "Mina Konakovic Lukovic",
@@ -4311,14 +4317,47 @@
     },
     {
       "name": "Robert Morris",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Robert Morris Professor",
-      "notes": "Actual numeric CSAIL/user972 institution card names Morris/MIT and Related Links Website. Need actual href and original named owned source before replacing card, retaining PDOS/shared project context without sole-lab or group-member completeness claims.",
+      "notes": "Actual named personal homepage at observed pdos.csail/~rtm to nil.lcs.mit.edu/rtm response explicitly identifies MIT CSAIL and PDOS membership. Use observed requested personal-path URL and preserve final redirect metadata; personal-path priority. No solo PDOS leadership, current-rank upgrade or period expansion.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "85c6bb37ecafb621",
       "sourceSha256": "f52ba0a75f0dfe60ed936f45d8ba8a6b485eb89bf7fad3980bd8d6cd00bcf94b",
-      "sourceUrl": "http://www.csail.mit.edu/user/972"
+      "sourceUrl": "http://www.csail.mit.edu/user/972",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user972 institution card names Morris/MIT and Related Links Website. Need actual href and original named owned source before replacing card, retaining PDOS/shared project context without sole-lab or group-member completeness claims.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "https://pdos.csail.mit.edu/~rtm/",
+        "sha256": "bb0a593b08839de98e39fb13adb6fe164a05ef5e260453025665812df9b06e93",
+        "kind": "pi_homepage",
+        "quote": "Robert Morris",
+        "originalCacheSources": [
+          {
+            "sha256": "bb0a593b08839de98e39fb13adb6fe164a05ef5e260453025665812df9b06e93",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/bb0a593b08839de98e39fb13adb6fe164a05ef5e260453025665812df9b06e93.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://pdos.csail.mit.edu/~rtm/",
+              "final_url": "http://nil.lcs.mit.edu/rtm/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:43:26+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "https://pdos.csail.mit.edu/~rtm/"
+            ],
+            "persons": [
+              "Robert Morris"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original source identity/appointment context read. Private author proposal, not native full validation or fresh independent verdict."
     },
     {
       "name": "Roger Levy",
@@ -4355,25 +4394,140 @@
     },
     {
       "name": "Ronald Rivest",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Ronald L. Rivest Institute Professor",
-      "notes": "Actual numeric CSAIL/user1294 is an institution PI card rather than owned homepage. Need exact Website/own-site anchor and named cached original. Review limited to name, Institute Professor/EECS/CSAIL appointment and site hosting; no cryptographic algorithms, cryptanalysis, research papers or mathematical security investigated.",
+      "notes": "Actual named custom homepage at observed theory/~rivest to people.csail/rivest redirect states Institute Professor at MIT and EECS/CSAIL membership. Personal-path priority despite linked group/student pages. Review is limited to academic identity/appointment metadata and site ownership, with no cryptographic methods or mathematical-foundations work.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "1b4fb9242d531550",
       "sourceSha256": "836748a78d5cb061465ae503238deccc18ffcfba0e63ca0019fcbc0f28142371",
-      "sourceUrl": "http://www.csail.mit.edu/user/1294"
+      "sourceUrl": "http://www.csail.mit.edu/user/1294",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user1294 is an institution PI card rather than owned homepage. Need exact Website/own-site anchor and named cached original. Review limited to name, Institute Professor/EECS/CSAIL appointment and site hosting; no cryptographic algorithms, cryptanalysis, research papers or mathematical security investigated.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "http://theory.lcs.mit.edu/~rivest/",
+        "sha256": "18d1f7b2a05437ab2f1b37cbbfd9579e479928300bd8b7a66b5104348a575c93",
+        "kind": "pi_homepage",
+        "quote": "Ronald L. Rivest",
+        "originalCacheSources": [
+          {
+            "sha256": "18d1f7b2a05437ab2f1b37cbbfd9579e479928300bd8b7a66b5104348a575c93",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/18d1f7b2a05437ab2f1b37cbbfd9579e479928300bd8b7a66b5104348a575c93.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://theory.lcs.mit.edu/~rivest/",
+              "final_url": "https://people.csail.mit.edu/rivest/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:24:03+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://theory.lcs.mit.edu/~rivest/"
+            ],
+            "persons": [
+              "Ronald Rivest"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "18d1f7b2a05437ab2f1b37cbbfd9579e479928300bd8b7a66b5104348a575c93",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/18d1f7b2a05437ab2f1b37cbbfd9579e479928300bd8b7a66b5104348a575c93.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://theory.csail.mit.edu/~rivest",
+              "final_url": "https://people.csail.mit.edu/rivest/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:44:00+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://theory.csail.mit.edu/~rivest"
+            ],
+            "persons": [
+              "Ronald Rivest"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original source identity/appointment context read. Private author proposal, not native full validation or fresh independent verdict.",
+      "proposedNameFormReview": {
+        "form": "Ronald L. Rivest",
+        "why": "Literal owned custom homepage prints canonical given name and surname with middle initial L., and states Institute Professor at MIT. Same official-profile-linked person, with no canonical identity rename or absent-name waiver."
+      }
     },
     {
       "name": "Ronitt Rubinfeld",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Ronitt Rubinfeld Professor",
-      "notes": "Actual numeric CSAIL/user896 institution card identifies Rubinfeld/MIT EECS/CSAIL. Need actual Website/own-group href and named cached owned original before homepage replacement; historical Cornell/NEC/prior academic roles remain dated, with no mathematical/algorithm/hardness investigation.",
+      "notes": "Actual named custom personal source at observed theory.csail/~ronitt to people.csail/ronitt redirect explicitly states MIT EECS professorship. Personal-path priority applies over current/former student lists and co-advising; no student admission, research result, algorithms or mathematical-hardness judgment.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "a968d1f44dbfe981",
       "sourceSha256": "8866f24f2906ec0b6026ee8adeebe5de77e859adcd9608b7d68885a4acd366e1",
-      "sourceUrl": "http://www.csail.mit.edu/user/896"
+      "sourceUrl": "http://www.csail.mit.edu/user/896",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user896 institution card identifies Rubinfeld/MIT EECS/CSAIL. Need actual Website/own-group href and named cached owned original before homepage replacement; historical Cornell/NEC/prior academic roles remain dated, with no mathematical/algorithm/hardness investigation.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "http://theory.csail.mit.edu/~ronitt/",
+        "sha256": "4d733121ca0ddf16bb2098cb917cf5331d6faba280edf221bce67d10bd649dfd",
+        "kind": "pi_homepage",
+        "quote": "Ronitt Rubinfeld Edwin Sibley Webster Professor of Electrical Engineering and Computer Science at the Massachusetts Institute of Technology",
+        "originalCacheSources": [
+          {
+            "sha256": "4d733121ca0ddf16bb2098cb917cf5331d6faba280edf221bce67d10bd649dfd",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/4d733121ca0ddf16bb2098cb917cf5331d6faba280edf221bce67d10bd649dfd.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://theory.csail.mit.edu/~ronitt/",
+              "final_url": "https://people.csail.mit.edu/ronitt/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:24:08+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/ronitt/",
+              "http://theory.csail.mit.edu/~ronitt/"
+            ],
+            "persons": [
+              "Ronitt Rubinfeld"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "4d733121ca0ddf16bb2098cb917cf5331d6faba280edf221bce67d10bd649dfd",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/4d733121ca0ddf16bb2098cb917cf5331d6faba280edf221bce67d10bd649dfd.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/ronitt/",
+              "final_url": "https://people.csail.mit.edu/ronitt/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:43:53+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/ronitt/"
+            ],
+            "persons": [
+              "Ronitt Rubinfeld"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original source identity/appointment context read. Private author proposal, not native full validation or fresh independent verdict."
     },
     {
       "name": "Rosalind Picard",
@@ -4878,7 +5032,13 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "ba57c6ba6bab84ad",
       "sourceSha256": "ba21dcbcf7e26a848ca7f3063598ba8b9dffb1e721123eab2862301cb8af6cdc",
-      "sourceUrl": "http://www.csail.mit.edu/user/994"
+      "sourceUrl": "http://www.csail.mit.edu/user/994",
+      "additionalCandidateContextRead": {
+        "sha256": "e119d43dcc746484a2d01b7977a480a515815c1c720ae58b0c8a9d8136f85ad5",
+        "url": "https://people.csail.mit.edu/silvio/",
+        "notes": "Actual /people/silvio root is an Apache directory index with Bio Sketch.pdf/CV.pdf/index.htm filenames, not a readable named personal homepage. Actual index.htm is a source lead, not a PI-name or appointment verdict."
+      },
+      "remainingSourceFollowup": "Actual /people/silvio root is an Apache directory index with Bio Sketch.pdf/CV.pdf/index.htm filenames, not a readable named personal homepage. Actual index.htm is a source lead, not a PI-name or appointment verdict."
     },
     {
       "name": "Sinan Aral",
@@ -4904,14 +5064,69 @@
     },
     {
       "name": "Srini Devadas",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "PI Core/Dual Srini Devadas Professor",
-      "notes": "Actual numeric CSAIL/user792 is an institutional PI card. Need exact Website/owned-group href and eligible named cached original before homepage replacement. Only identity, MIT EECS faculty/appointment metadata and site hosting used, no security attacks, cryptographic weakness or linked research investigated.",
+      "notes": "Actual custom /people/devadas source names Srini Devadas, MIT EECS professorship and CSAIL group membership. Personal-path priority. Only faculty identity, school appointment metadata and website ownership are reviewed; no cryptographic methods, security foundations, papers or research findings are assessed.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "1cc65c9ab045fc6a",
       "sourceSha256": "5014c2c71c062d0e9c3f3e7312c1085ba4d655238e8ae23cf8b391f9092728b8",
-      "sourceUrl": "http://www.csail.mit.edu/user/792"
+      "sourceUrl": "http://www.csail.mit.edu/user/792",
+      "initialSourceFollowupNotes": "Actual numeric CSAIL/user792 is an institutional PI card. Need exact Website/owned-group href and eligible named cached original before homepage replacement. Only identity, MIT EECS faculty/appointment metadata and site hosting used, no security attacks, cryptographic weakness or linked research investigated.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "http://people.csail.mit.edu/devadas",
+        "sha256": "c188e00f78825c2af94f3d4fef99707d36ebad27d45536df3afd4951f6357e2b",
+        "kind": "pi_homepage",
+        "quote": "Srini Devadas",
+        "originalCacheSources": [
+          {
+            "sha256": "c188e00f78825c2af94f3d4fef99707d36ebad27d45536df3afd4951f6357e2b",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/c188e00f78825c2af94f3d4fef99707d36ebad27d45536df3afd4951f6357e2b.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://people.csail.mit.edu/devadas",
+              "final_url": "https://people.csail.mit.edu/devadas/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T18:41:45+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/devadas"
+            ],
+            "persons": [
+              "Srini Devadas"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "c188e00f78825c2af94f3d4fef99707d36ebad27d45536df3afd4951f6357e2b",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/c188e00f78825c2af94f3d4fef99707d36ebad27d45536df3afd4951f6357e2b.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "https://people.csail.mit.edu/devadas/",
+              "final_url": "https://people.csail.mit.edu/devadas/"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-22T21:55:39+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://people.csail.mit.edu/devadas"
+            ],
+            "persons": [
+              "Srini Devadas"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      },
+      "sourceFollowupResolution": "Actual named original source identity/appointment context read. Private author proposal, not native full validation or fresh independent verdict."
     },
     {
       "name": "Stefanie Jegelka",
@@ -5631,7 +5846,7 @@
   "limitation": "Every292 row attempted;291 named source contexts actually read. Ruth Rosenholtz still lacks a named original and remains unread. 201 private proposals and91 followup rows (90 named contexts read,1 missing). No source freeze, canonical website writes, native source-validation pass or independent verdicts. Whole-class repair and fresh different-reviewer audit remain open.",
   "sourceRowsAttempted": 292,
   "unprocessedRows": 0,
-  "sourceFollowupRows": 60,
+  "sourceFollowupRows": 56,
   "unreadRowsWithSourceFollowups": 0,
   "allRowsAttempted": true,
   "allNamedContextsRead": true,
