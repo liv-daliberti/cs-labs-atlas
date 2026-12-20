@@ -1,0 +1,217 @@
+{
+  "acceptedCommit": "56908c8e15c7c9539e6a86dcddf849955b64acb0",
+  "verifiedAcceptedAt": "2026-12-20T08:11:22.527502+00:00",
+  "fullValidation": {
+    "slurmJob": "33025124",
+    "passed": 10127,
+    "skipped": 29,
+    "warnings": 61,
+    "seconds": 730.26,
+    "lint": true,
+    "charters": 105,
+    "historySecretScan": true,
+    "nativeFastForward": true,
+    "pushed": false
+  },
+  "allSchoolSnapshot": {
+    "job": "33025366",
+    "measuredAt": "2026-12-20T08:03:45.947945+00:00",
+    "nativeStage3Pass": 88,
+    "nativeStage4Pass": 105,
+    "gateAndCurrentIndependentAudits": 81,
+    "remaining": 24,
+    "errors": [],
+    "concurrentChanges": []
+  },
+  "affectedSchools": {
+    "mit": {
+      "gates": {
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 291,
+          "homes": 298
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 128,
+          "period": 163
+        }
+      },
+      "independentAudits": {
+        "homes": {
+          "items": [
+            "homes audit stale: 6 rows added/changed and 0 removed since the draw (Collin Stultz...); redraw and re-review"
+          ],
+          "counts": {
+            "audit_homes_rows": 298,
+            "audit_homes_sample": 50,
+            "audit_homes_failed": 0,
+            "audit_homes_seed": "c0c69d0b54cc"
+          },
+          "worker": "legacy-mit-home-allocations (pre-existing inputs; individual author unrecorded)",
+          "reviewer": "codex-all-schools-s34-1219",
+          "reviewed_at": "2026-12-20T04:58:04Z",
+          "sample_hash": "9fc47797b9fb57a8"
+        },
+        "websites": {
+          "items": [
+            "websites audit missing: 292 rows (stage_audit.py draw mit websites, review the page with a fresh independent reviewer, record)"
+          ],
+          "counts": {
+            "audit_websites_rows": 292
+          },
+          "worker": null,
+          "reviewer": null,
+          "reviewed_at": null,
+          "sample_hash": null
+        }
+      }
+    },
+    "stanford": {
+      "gates": {
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 241,
+          "homes": 245
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 102,
+          "period": 139
+        }
+      },
+      "independentAudits": {
+        "homes": {
+          "items": [
+            "homes audit: verdicts do not cover exactly the drawn sample"
+          ],
+          "counts": {
+            "audit_homes_rows": 245,
+            "audit_homes_sample": 50,
+            "audit_homes_failed": 5,
+            "audit_homes_seed": "0f58d1f52996"
+          },
+          "worker": "legacy-stanford-home-allocations (pre-existing inputs; individual author unrecorded)",
+          "reviewer": "codex-all-schools-s34-1219",
+          "reviewed_at": "2026-12-20T06:37:06Z",
+          "sample_hash": "0d0dbef1ea1ca188"
+        },
+        "websites": {
+          "items": [],
+          "counts": {
+            "audit_websites_rows": 241,
+            "audit_websites_sample": 50,
+            "audit_websites_failed": 2,
+            "audit_websites_seed": "3c7fdbed369c"
+          },
+          "worker": "codex-stanford-stage3-source-20261216",
+          "reviewer": "codex-all-schools-s34-1219",
+          "reviewed_at": "2026-12-20T07:12:42Z",
+          "sample_hash": "8207f4c519c21bc7"
+        }
+      }
+    },
+    "oxford": {
+      "gates": {
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 177,
+          "homes": 177
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "contiguous_listings": 158,
+          "period": 19
+        }
+      },
+      "independentAudits": {
+        "homes": {
+          "items": [],
+          "counts": {
+            "audit_homes_rows": 177,
+            "audit_homes_sample": 50,
+            "audit_homes_failed": 0,
+            "audit_homes_seed": "1ba9ef23ad14"
+          },
+          "worker": "legacy-oxford-home-allocations (pre-existing inputs; individual author unrecorded)",
+          "reviewer": "codex-all-schools-s34-1219",
+          "reviewed_at": "2026-12-20T03:13:38Z",
+          "sample_hash": "8d553e076ae0ae8c"
+        },
+        "websites": {
+          "items": [],
+          "counts": {
+            "audit_websites_rows": 177,
+            "audit_websites_sample": 50,
+            "audit_websites_failed": 0,
+            "audit_websites_seed": "a035d602cc7a"
+          },
+          "worker": "codex-oxford-web-author-1219",
+          "reviewer": "codex-all-schools-s34-1219",
+          "reviewed_at": "2026-12-20T07:32:03Z",
+          "sample_hash": "3a34878c7eafb092"
+        }
+      }
+    }
+  },
+  "mitCanonicalHomeRefresh": {
+    "acceptedCommit": "56908c8e15c7c9539e6a86dcddf849955b64acb0",
+    "target": "/n/fs/resemble/homogenizing-science/schools/mit/derived/home-departments.json",
+    "beforeSha256": "7cd8e0c1b9bd75c85d95bed9daf3730a39178bc654ab57ad0f2ae8722daa880a",
+    "afterSha256": "5138929b2c25c6baeaa0652faa7172018d968323ecf1514cc1230965cd44bdde",
+    "changedNames": [
+      "Collin Stultz",
+      "Connor Wilson Coley",
+      "David Gifford",
+      "Fadel Adib",
+      "H. Harry Asada",
+      "Martin Wainwright"
+    ],
+    "unchangedOtherRows": 292,
+    "totalRows": 298,
+    "method": "Native apply_reviewed_homes on accepted six home-only overrides; conserve unrelated generated records. No census/PI/period changes.",
+    "currentIndependentHomesAuditRequired": true
+  },
+  "preservedLimits": [
+    "All-school goal remains active; native gate counts do not waive source-quality holds.",
+    "Stanford native website audit retains2 historical failed verdicts, both fixed; it is not rewritten as50 original source passes.",
+    "MIT fresh home audit must be independent of root author. Stanford245/CMU496 home source reworks remain open.",
+    "No faculty-period, identity, roster, paper or public-site mutation in this integration beyond the explicitly reported source/home corrections. Website remains releasedv86."
+  ]
+}

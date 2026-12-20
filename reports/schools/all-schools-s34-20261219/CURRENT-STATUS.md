@@ -1,24 +1,26 @@
 # Current accepted Stage 3 and 4 status
 
-Measured 2026-12-20T06:47:02.679618+00:00; code `2bcf175a4a072dd807e6d94dc54ed843869dca23`; Slurm33024548.
+Measured 2026-12-20T08:03:45.947945+00:00; code `56908c8e15c7c9539e6a86dcddf849955b64acb0`; Slurm33025366.
 
-All105 schools pass the native Stage4 gate.87 pass the native Stage3 gate;80 have both a passing Stage3 gate and current independent homes/websites audits.25 still lack this combined gate/audit coverage. These measurements do not establish full source-quality completion; known source corrections remain open.
+All105 schools pass the native Stage4 gate.88 pass the native Stage3 gate;81 have both passing Stage3 and current independent homes/websites audits.24 still lack this combined coverage. These are bounded gate/audit measurements, not a new source-quality review of every historical claim. Known source follow-ups remain open.
+
+Oxford now passes Stages3/4 and both independent audits after all177 website contexts were reworked and the final independent50-person website sample found0 source-established errors. Qualified shared, historical, emeritus and access-limited sources remain explicit. The original five-failure audit is preserved.
 
 | School | Stage3 gate | Stage4 gate | Homes audit open | Website audit open | Gate and current audit coverage |
 | --- | --- | --- | ---: | ---: | --- |
 | princeton | pass | pass | 0 | 0 | pass |
 | cmu | pass | pass | 1 | 0 | open |
 | epfl | pass | pass | 1 | 0 | open |
-| mit | pass | pass | 0 | 1 | open |
+| mit | pass | pass | 1 | 1 | open |
 | berkeley | pass | pass | 1 | 0 | open |
-| stanford | pass | pass | 1 | 1 | open |
+| stanford | pass | pass | 1 | 0 | open |
 | michigan | pass | pass | 0 | 0 | pass |
 | uchicago | pass | pass | 1 | 0 | open |
 | gatech | pass | pass | 0 | 0 | pass |
 | harvard | pass | pass | 0 | 0 | pass |
 | jhu | pass | pass | 1 | 0 | open |
 | washu | pass | pass | 0 | 0 | pass |
-| oxford | fail | pass | 0 | 1 | open |
+| oxford | pass | pass | 0 | 0 | pass |
 | cambridge | pass | pass | 0 | 0 | pass |
 | toronto | pass | pass | 0 | 0 | pass |
 | uwashington | pass | pass | 0 | 0 | pass |
@@ -112,8 +114,8 @@ All105 schools pass the native Stage4 gate.87 pass the native Stage3 gate;80 hav
 | ucl | fail | pass | 1 | 0 | open |
 | umn | pass | pass | 0 | 0 | pass |
 
-Source review holds include CMU homes (3 failures; whole496-row rework), Stanford homes (5 failures; whole245-row rework), Berkeley homes (Ken Goldberg), Chicago homes (Anand Bhattad current versus historical role), Hopkins homes (Paul Nagy pending), MIT joint-unit/source corrections, and Oxford full website-class rework. Stanford website review is underway and has found a celebration page incorrectly selected as a homepage. Passing gate counts do not waive any of these holds.
+CMU homes still require whole496-row source rework after3 proven wrong homes. Stanford homes require whole245-row rework after5 failures; source corpus has originals for all245, but only15 new authoring contexts are read and proposed privately so far. No Stanford home-class completion is claimed.
 
-The lower Stage3 gate count reflects Oxford’s explicitly pending source case after correction; it is not treated as a completed school. Its existing failed website audit remains open until whole-class rework and a fresh independent sample.
+MIT six home-only source corrections are accepted and generated:298 rows,292 otherwise unchanged. This correctly makes its old home audit stale for6 rows; a different reviewer must perform the fresh current-population audit. Its website audit remains missing. Stanford website audit is now current:48 source passes and2 source errors repaired, with retained source leads still qualified. Berkeley, Chicago and Hopkins home/source follow-ups remain open; see their reports.
 
-Observed reviewed-input checks found zero errors and zero concurrent changes. Store-backed audit documents were read without writes. The16 active reviewed-directory routes remain intact. This snapshot does not freeze all raw data or shared stores. Original baseline reports are preserved.
+Input monitoring observed zero errors and zero concurrent reviewed-input changes. Store-backed audit reads made no table changes. The16 active reviewed-directory routes remain intact. Source inputs are committed-main snapshots; generated/raw data and stores are observed live, not globally frozen. Original baselines are preserved.
