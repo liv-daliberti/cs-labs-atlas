@@ -619,6 +619,16 @@ def test_shared_sloan_faculty_host_requires_own_group_evidence():
                        domains=['mit.edu'], lists_members=True) == 'pi_homepage'
 
 
+def test_individual_university_user_directory_has_personal_path_precedence():
+    import lab_websites as W
+    assert W.site_kind('https://csg.csail.mit.edu/Users/arvind/', 'Research Group',
+                       domains=['mit.edu'], lists_members=True) == 'pi_homepage'
+    assert W.site_kind('https://csg.csail.mit.edu/Users/', 'Research Group',
+                       domains=['mit.edu'], lists_members=True) == 'lab_site'
+    assert W.site_kind('https://csg.csail.mit.edu/Users/index.html', 'Research Group',
+                       domains=['mit.edu'], lists_members=True) == 'lab_site'
+
+
 def test_faculty_cms_individual_research_output_is_not_a_homepage():
     import lab_websites as W
     assert 'selected_url_is_research_output' in W.selection_gaps('https://shi.buaa.edu.cn/wangzulin/en/lwcg/188339/content/22553.htm')
