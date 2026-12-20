@@ -41,10 +41,10 @@ def main():
     assert len(review['approved_case_ids']) == len(proposal['cases'])
     schema = json.loads((ROOT / 'schemas/student-corrections.schema.json').read_text())
     assert not validate([c['correction'] for c in proposal['cases']], schema)
-    probe = BASE / 'all-member-preimages-final-repair-inputs.json'
+    probe = BASE / 'all-member-preimages-final-repair-inputs-r2.json'
     assert sha(probe) == proposal['preimage_probe_sha256']
     identity_input = E.shared_dir(ROOT) / 'student-identity-review.json'
-    identity_receipt = json.loads((BASE / 'managed-inputs-final-repair-inputs.json').read_text())
+    identity_receipt = json.loads((BASE / 'managed-inputs-final-repair-inputs-r2.json').read_text())
     assert sha(identity_input) == identity_receipt['identity_sha256']
     assert sha(E.school_dir('epfl',ROOT)/'few-students-evidence.json') == identity_receipt['few_students_sha256']
     shared = E.shared_dir(ROOT) / 'student-corrections.json'

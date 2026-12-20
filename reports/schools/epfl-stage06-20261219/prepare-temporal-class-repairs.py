@@ -62,7 +62,7 @@ def add_unique(relations,relation):
 
 
 def main():
-    inv=load('legacy-date-class-inventory.json');probe=load('all-member-preimages-final-repair-inputs.json')
+    inv=load('legacy-date-class-inventory.json');probe=load('all-member-preimages-final-repair-inputs-r2.json')
     native=json.loads(P.data('students.json','epfl').read_text())
     synthetic={pi:{r['person']:copy.deepcopy(r)for r in group}for pi,group in native.items()}
     assert students.identity_review(SimpleNamespace(here=Path(P.CODE),school='epfl'),synthetic)==18
@@ -212,7 +212,7 @@ def main():
     assert context.n['student_corrections_replace_relations']==sum(d['action']=='replace_relations'for d in decisions)
     out=REPORT/'proposed-legacy-temporal-repairs.draft.json'
     out.write_text(json.dumps(dict(school='epfl',author='codex-epfl-stage06-20261219',status='draft_source_review_pending_no_scientific_application',
-        preimage_probe_sha256=hashlib.sha256((BASE/'all-member-preimages-final-repair-inputs.json').read_bytes()).hexdigest(),
+        preimage_probe_sha256=hashlib.sha256((BASE/'all-member-preimages-final-repair-inputs-r2.json').read_bytes()).hexdigest(),
         cases=cases,pending_cases=pending,withheld_postdegree_role_claims=withheld,
         validation=dict(schema_errors=0,unique_targets=True,in_memory_guarded_replacements=context.n['student_corrections_replace_relations'],
                         in_memory_guarded_drops=context.n['student_corrections_drop'],affected_members=len(affected))),indent=2,ensure_ascii=False)+'\n')
