@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T12:35:12.396546+00:00",
+  "writtenAt": "2026-12-20T12:38:14.360611+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 259,
-  "unreadRows": 33,
-  "privateProposals": 177,
-  "readRowsWithSourceFollowups": 82,
+  "sourceContextsActuallyRead": 269,
+  "unreadRows": 23,
+  "privateProposals": 183,
+  "readRowsWithSourceFollowups": 86,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -3559,11 +3559,145 @@
       "sourceRegisterFingerprint": "a883f8c4420deca9",
       "sourceSha256": "ea3f8a160bb8e9334a90f15106cb365db07e11f7a3ba4a1353ee1d5b95c0a0e1",
       "sourceUrl": "http://people.csail.mit.edu/tbroderick"
+    },
+    {
+      "name": "Tauhid Zaman",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Tauhid Zaman | Yale School of Management",
+      "notes": "Actually read named Yale profile context; MIT degrees mentioned in the read biography are educational evidence, not MIT employment or departure proof. Need actual owned/site-profile outbound source ladder and appointment context before pi_left_school_site_moved. Do not turn a different-institution page title into an exact MIT end date.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "e77e7dacb488c31c",
+      "sourceSha256": "8756495f377b5fb1514ea4f0183a83f0eabc9bc9d1b72ce8756ab518a7343902",
+      "sourceUrl": "https://som.yale.edu/faculty-research/faculty-directory/tauhid-zaman"
+    },
+    {
+      "name": "Ted Adelson",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Ted Adelson Professor",
+      "notes": "Actual CSAIL/person/ted-adelson institution card identifies Edward/Ted Adelson at MIT. Card is not host-access-refusal evidence; need actual Website/own group source anchors and native source-specific responses before host_access_blocked. Preserve actual published name form without identity merge/renaming.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "265fc3da46ac749a",
+      "sourceSha256": "5c454fcfc92a2f0ea392cf2ea82075c1055dbb37df27715222c8e8d9ad9af1f6",
+      "sourceUrl": "https://www.csail.mit.edu/person/ted-adelson"
+    },
+    {
+      "name": "Tess Smidt",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Associate Professor MIT Department of Electrical Engineering and Computer Science",
+      "notes": "Actual short external blondegeek.github.io named personal root identifies Tess E. Smidt/MIT EECS/RLE and Atomic Architects PI role. Group title is a named role/link rather than an actual own roster in this short body; homepage fallback supported. No appointment departure inferred from personal travel announcements.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "10099ea424b4582b",
+      "sourceSha256": "8d21b0d5777eb806fa5c2a34fabee08bea5cee87e4ab8cff3e5aa062314386ca",
+      "sourceUrl": "https://blondegeek.github.io/"
+    },
+    {
+      "name": "Themistoklis P. Sapsis",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "SAND Lab – Prof. Themis Sapsis, MIT",
+      "notes": "Actual newly recovered native SAND Lab root names Prof. Themis Sapsis/MIT and Stochastic Analysis and Nonlinear Dynamics Lab. Own-group/dedicated host supports lab_site; current December body differs from unavailable old96a9 hash, so preserve changed-version limitation. Native name-form Themis Sapsis required; no rank, date or member admission.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "46f4c12f0bc29c53",
+      "sourceSha256": "6229ad9ec116a73b906ab262bffddd15cb74adbcae2bfa8b88b5b991d087f0d2",
+      "sourceUrl": "https://sandlab.mit.edu/",
+      "changedOriginalSourceBinding": {
+        "person": "Themistoklis P. Sapsis",
+        "sha256": "6229ad9ec116a73b906ab262bffddd15cb74adbcae2bfa8b88b5b991d087f0d2",
+        "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/sources/6229ad9ec116a73b906ab262bffddd15cb74adbcae2bfa8b88b5b991d087f0d2.txt",
+        "target": "https://sandlab.mit.edu/",
+        "oldClaimedSha256": "96a9c4236da4793a1296fc871dfc05eb0ea6731493715fdc88439a0686391d77",
+        "oldHashMatched": false,
+        "originals": [
+          {
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/school-captures.sqlite",
+            "table": "live",
+            "urls": {
+              "url": "https://sandlab.mit.edu/"
+            },
+            "status": 200,
+            "fetched_at": "2026-12-20T05:49:24",
+            "verifiedOriginalBytes": true
+          }
+        ]
+      },
+      "proposedNameFormReview": {
+        "form": "Themis Sapsis",
+        "why": "Actual SAND Lab original prominently prints Prof. Themis Sapsis, MIT; the existing MechE Sapsis faculty lead binds this person. Source name form only, not identity rename/merge or owner waiver."
+      }
+    },
+    {
+      "name": "Thodoris Lykouris",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "I am an Assistant Professor at the MIT Sloan School of Management",
+      "notes": "Actual shared Sloan custom faculty root names Lykouris/MIT, personal biography and Students navigation. Mentor Eva Tardos and academic OM group are not an owned member roster/lab heading. Shared-host rule supports homepage instead of lab_site, with real Students lead retained for final source/classification validation.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "406ec55988813c7b",
+      "sourceSha256": "c38813ede16fc96e201427a98da8a2417ea8bf9ad50dfb4469fea4337b511520",
+      "sourceUrl": "https://mitmgmtfaculty.mit.edu/tlykouris/"
+    },
+    {
+      "name": "Thomas Magnanti",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Thomas Magnanti Institute Professor",
+      "notes": "Actually read named CSAIL institution card as well as EECS profile lead. Neither faculty card proves absence of an own homepage; need actual outbound href/cached eligible site/source ladder. Institute Professor title preserved without inventing an active ordinary department or new primary appointment.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "6b89643d4d2f296c",
+      "sourceSha256": "99df3388e7d3b7740b04224b7a3fceea9ef59fa66c1a7f62fc0d5def922695c1",
+      "sourceUrl": "https://www.csail.mit.edu/person/thomas-magnanti"
+    },
+    {
+      "name": "Thomas W. Malone",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Thomas W. Malone is the Patrick J. McGovern Professor of Management",
+      "notes": "Actual custom ccs.mit.edu/malone source names MIT Sloan professor and founding center/initiative roles. Native dedicated-school-host rule supports lab_site for this non-personal-pattern URL. Center/initiative remains collective, not a new solely owned PI lab or academic department; founding title is not current directorship interval proof.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "61d2c7aa21847893",
+      "sourceSha256": "3cb8d70bdb1bada3978ab6d5fe36400116afbeafa517b146c98f53d04374d884",
+      "sourceUrl": "http://ccs.mit.edu/malone/"
+    },
+    {
+      "name": "Tim Berners-Lee",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Tim Berners-Lee Contents See also Short biography",
+      "notes": "Actual owned W3C /People/Berners-Lee source names Berners-Lee with MIT-CSAIL research link and separate W3C founder/emeritus-director role. Personal-path homepage precedence applies; W3C emeritus status is not transferred to MIT academic rank, and current consultancy/company roles do not establish MIT departure.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "3fec5135a99eafd7",
+      "sourceSha256": "de9b61fc69aa9357ecafd46634b779e30750b29bdb91263d1b627b97b1e33bba",
+      "sourceUrl": "https://www.w3.org/People/Berners-Lee/"
+    },
+    {
+      "name": "Tim Kraska",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Prof. Tim Kraska Massachusetts Institute of Technology",
+      "notes": "Actual people.csail.mit.edu/kraska personal source names MIT EECS/CSAIL professor and shared DSAIL/consortium roles, explicitly former AWS applied-science director. Personal-path homepage precedence applies; current2026 recruitment is not admitted students/roster completeness, and prior industry role remains historical.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "2bb0ab05ee1bc47f",
+      "sourceSha256": "a94f5df01abcad81592acd94755ac1260fda2bad0d65c5db83e01c0d30150108",
+      "sourceUrl": "http://people.csail.mit.edu/kraska/"
+    },
+    {
+      "name": "Tomaso Poggio",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Tomaso Poggio Co-Director, Research Module Co-Leader",
+      "notes": "Actual selected CBMM center root is not a PI homepage. Read the stored person-specific CBMM profile: Poggio is co-director/module co-leader and MIT BCS professor with CSAIL/McGovern affiliations. Need actual own homepage/CBCL-group link and eligible named original before replacement. Center/co-leader role is not a solely owned lab or primary department.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "f5783a82a63f0e29",
+      "sourceSha256": "2a4f7949c5ed3fb81cd927d5b50911955d8e6069e0af26c4a99daf9625da4cc4",
+      "sourceUrl": "https://cbmm.mit.edu/about/people/poggio"
     }
   ],
-  "limitation": "Partial private notes: 259 of292 named contexts read,33 unread including missing Ruth original;260 attempted,32 untouched. 177 proposals,83 followup rows (82 read,1 missing named source). Final native validation and fresh independent review open; no canonical website writes or independent verdicts.",
-  "sourceRowsAttempted": 260,
-  "unprocessedRows": 32,
-  "sourceFollowupRows": 83,
+  "limitation": "Partial private notes: 269 of292 named contexts read,23 unread including missing Ruth original;270 attempted,22 untouched. 183 proposals,87 followup rows (86 read,1 missing named source). Final native validation and fresh independent review open; no canonical website writes or independent verdicts.",
+  "sourceRowsAttempted": 270,
+  "unprocessedRows": 22,
+  "sourceFollowupRows": 87,
   "unreadRowsWithSourceFollowups": 1
 }
