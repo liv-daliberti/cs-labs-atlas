@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T12:12:28.719081+00:00",
+  "writtenAt": "2026-12-20T12:14:59.514414+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 160,
-  "unreadRows": 132,
-  "privateProposals": 116,
-  "readRowsWithSourceFollowups": 44,
+  "sourceContextsActuallyRead": 170,
+  "unreadRows": 122,
+  "privateProposals": 123,
+  "readRowsWithSourceFollowups": 47,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -2311,7 +2311,121 @@
       "sourceUrl": "http://humnetlab.berkeley.edu/index.php/people/",
       "proposedReasonCode": "site_at_other_institution",
       "finalNativeSourceLadderValidationPending": true
+    },
+    {
+      "name": "Martin Rinard",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Martin Rinard Professor",
+      "notes": "Actual numeric CSAIL/user724 institution card names Rinard and multiple shared center/group contexts. Need actual personal/group href and original named source before homepage selection; generic group/center leadership snippets are not a sole-owned lab or custom PI site.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "8d6a37cb1e8c82ef",
+      "sourceSha256": "3fb95b3f66d02194921c372ccf60a75ab9b554ff3d357a70a77a32e426166dc6",
+      "sourceUrl": "http://www.csail.mit.edu/user/724"
+    },
+    {
+      "name": "Martin Wainwright",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Martin Wainwright Ford Professor EECS and Mathematics",
+      "notes": "Actual external custom wainwrigwork.github.io page names Wainwright/MIT and joint EECS/Math with LIDS/SDSC/IDSS. It has Group navigation but no actual own roster in this short root; homepage fallback supported, no explicit formal primary inferred from order.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "942bc72ca631ac45",
+      "sourceSha256": "6971583ae6a279324ff0d84abf801368551ef9c570b2d4142b18a6c93a2fb704",
+      "sourceUrl": "https://wainwrigwork.github.io"
+    },
+    {
+      "name": "Marzyeh Ghassemi",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "The “Healthy ML” group at MIT, led by Dr. Marzyeh Ghassemi",
+      "notes": "Actual selected external marzyehghassemi.com source is headed Healthy ML and explicitly identifies owned MIT group and Ghassemi. Own-group heading/leadership supports lab_site rather than personal homepage; no member/paper completeness or current interval inferred from research/news text.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "49ff8911fee64005",
+      "sourceSha256": "393a684fcbd19d32358917ee43edc7ecc1bb9fde86290fafad8bf39b13aaa7af",
+      "sourceUrl": "http://www.marzyehghassemi.com"
+    },
+    {
+      "name": "Max M. Shulaker",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Professor Max Shulaker began as Assistant Professor",
+      "notes": "Actual RLE institution profile has broken person-ID messages but retains a named MIT faculty paragraph and NOVELS group-leadership claim. Need actual group-site anchor/source before profile_only_no_homepage. Broken widget is not evidence of departure or absence; historical assistant-professor start is not a current rank upgrade.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "c4f76555a7286d41",
+      "sourceSha256": "2ee45e864f8f22bfa22af4da170a8b95973875616483a2198c1b16f46ddc0dce",
+      "sourceUrl": "https://www.rle.mit.edu/people/max-m-shulaker/"
+    },
+    {
+      "name": "Max Tegmark",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Max Tegmark Professor of Physics, Principal Investigator",
+      "notes": "Actual MIT Kavli institution profile names Tegmark/Physics, but does not itself substantiate site_dead_no_wayback. Need actual Homepage/group href, original site response and source-specific native archive/access ladder before accepting that negative. No global dead-site inference from a profile.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "26e08624d5314d60",
+      "sourceSha256": "b1f3caf7a6ee44684075b1bd617806cd484a5bf46ef44cc714c05aea9a3fd5d9",
+      "sourceUrl": "https://www.space.mit.edu/people/max-tegmark/"
+    },
+    {
+      "name": "Mengjia Yan",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Mengjia Yan Assistant Professor, MIT EECS",
+      "notes": "Actual people.csail.mit.edu/mengjia named personal source identifies MIT EECS/CSAIL and recruitment text. Personal-path homepage precedence applies; recruitment is not an actual roster or new student admission. Only identity/appointment/site metadata used, no security attack/cryptanalysis work.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "87121c3d40d57f33",
+      "sourceSha256": "fd84947d187c7678e2d6a394ecf1b9795f491e2e13e62252ad4f964bfac7a490",
+      "sourceUrl": "http://people.csail.mit.edu/mengjia/"
+    },
+    {
+      "name": "Michael Cafarella",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Mike Cafarella Principal Research Scientist MIT CSAIL",
+      "notes": "Actual people.csail.mit.edu/michjc personal source uses Michael/Mike Cafarella, names MIT principal research scientist and real students/postdocs, with Michigan2010–2020 explicitly historical. Personal-path precedence applies despite actual own members; no rank upgrade or Michigan/MIT current-role conflation.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "18ab5102db7e648e",
+      "sourceSha256": "9393339ec4e799208fe67266a49de31b9b306f6d8778e5bc7685362514904db2",
+      "sourceUrl": "https://people.csail.mit.edu/michjc/"
+    },
+    {
+      "name": "Michael Carbin",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Michael Carbin Associate Professor Massachusetts Institute of Technology",
+      "notes": "Actual people.csail.mit.edu/mcarbin personal source names MIT EECS/CSAIL and Programming Systems Group head, with genuine current graduate/postdoc/undergraduate/alumni lists and co-advisers. Personal-path homepage precedence applies while preserving member facts without automatic admissions.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "c5fb3ec195d7845e",
+      "sourceSha256": "faf5499937d16e1e5ff0130ee39a34e97b0e4fd223ba0c1ac4cd5fc964f77db6",
+      "sourceUrl": "http://people.csail.mit.edu/mcarbin/"
+    },
+    {
+      "name": "Michael Goemans",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Michel Goemans Home Bio Publications Teaching Students RSA Professor of Mathematics",
+      "notes": "Actual math/~goemans personal source consistently uses Michel Goemans and MIT mathematics professorship. Preserve actual two-word page name form via native name_form_review instead of claiming Michael is printed. Named RSA chair is an academic title here; no cryptographic or mathematical research investigated, and no identity rename/merge.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "ee8622aab6878b55",
+      "sourceSha256": "29bc3b2cd0c5a7d5540f2901f912cdecc05f6b0e0831c9f0247c871896a47848",
+      "sourceUrl": "http://math.mit.edu/~goemans/",
+      "proposedNameFormReview": {
+        "form": "Michel Goemans",
+        "why": "Actual named personal math/~goemans page consistently uses this two-word form, identifies MIT Mathematics, and matches the existing native website binding. Website form only, no faculty identity rename/merge or owner name waiver."
+      }
+    },
+    {
+      "name": "Michael Sipser",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Michael Sipser Donner Professor of Mathematics Massachusetts Institute of Technology",
+      "notes": "Actual math/~sipser personal source identifies MIT mathematics professor/CSAIL and historical chair/dean terms. Personal-path homepage supported; historical administrative periods are not current tenure-line proof. Only appointment/identity text used, no computational-hardness/mathematical research or algorithms investigated.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "0e0d3114b48db797",
+      "sourceSha256": "75f15361293b582605731039e82ebb068758ee5153bb36924c85b9d48f6dcc1a",
+      "sourceUrl": "https://math.mit.edu/~sipser/index.html"
     }
   ],
-  "limitation": "Partial private source-reading notes only: 160 of292 contexts read,132 unread,116 private proposals and44 source/final-authoring followups. Proposals still need final native source-ladder/classification validation. No canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
+  "limitation": "Partial private source-reading notes only: 170 of292 contexts read,122 unread,123 private proposals and47 source/final-authoring followups. Proposals still need final native source-ladder/classification validation. No canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
 }
