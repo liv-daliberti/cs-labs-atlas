@@ -1,0 +1,84 @@
+{
+  "status": "rework_required_partial_audit",
+  "sample": 50,
+  "failures": 5,
+  "pendingVerdicts": 45,
+  "maxFailures": 2,
+  "note": "Source-proven failures already exceed the class error limit. No pass verdict was manufactured for the remaining rows; repair the class and obtain a fresh independent review.",
+  "findings": [
+    "websites audit: verdicts do not cover exactly the drawn sample"
+  ],
+  "counts": {
+    "audit_websites_rows": 177,
+    "audit_websites_sample": 50,
+    "audit_websites_failed": 5,
+    "audit_websites_seed": "6747bc0a02be"
+  },
+  "failuresDetail": [
+    {
+      "name": "Aleks Kissinger",
+      "verdict": "fail",
+      "fixed": false,
+      "evidence": "https://www.cs.ox.ac.uk/people/aleks.kissinger/theses.html | SHA-256 a694f63b480f99067f097d74a2e197684aab6a70fa415f54c5e77de1b9b6e904 | \"The following is a list of masters and DPhil/PhD theses written or supervised by members of the Quantum Group.\" | The selected page is a shared group thesis index, not this PI's homepage. Its occurrence of the PI as a 2011 DPhil author cannot establish ownership of a lab site.",
+      "source_evidence": {
+        "url": "https://www.cs.ox.ac.uk/people/aleks.kissinger/theses.html",
+        "sha256": "a694f63b480f99067f097d74a2e197684aab6a70fa415f54c5e77de1b9b6e904",
+        "quote": "The following is a list of masters and DPhil/PhD theses written or supervised by members of the Quantum Group.",
+        "original_bytes_verified": true
+      },
+      "reason": "The selected page is a shared group thesis index, not this PI's homepage. Its occurrence of the PI as a 2011 DPhil author cannot establish ownership of a lab site."
+    },
+    {
+      "name": "Anthony W. Lin",
+      "verdict": "fail",
+      "fixed": false,
+      "evidence": "https://anthonywlin.github.io/ | SHA-256 d6a8f2e2d0a437db4862e4981383bd7959bcebef2a1a1ea5a96180ae542e7717 | \"Full Professor (W3) in Formal Artificial Intelligence at TU Munich and Max-Planck Fellow at Max-Planck Institute for Software Systems\" | The selected current site describes work at TU Munich/Max-Planck and lists the Oxford post only as 2016-2019. It cannot be accepted as the Oxford lab site; preserve the person identity and search an eligible historical version or record the move.",
+      "source_evidence": {
+        "url": "https://anthonywlin.github.io/",
+        "sha256": "d6a8f2e2d0a437db4862e4981383bd7959bcebef2a1a1ea5a96180ae542e7717",
+        "quote": "Full Professor (W3) in Formal Artificial Intelligence at TU Munich and Max-Planck Fellow at Max-Planck Institute for Software Systems",
+        "original_bytes_verified": true
+      },
+      "reason": "The selected current site describes work at TU Munich/Max-Planck and lists the Oxford post only as 2016-2019. It cannot be accepted as the Oxford lab site; preserve the person identity and search an eligible historical version or record the move."
+    },
+    {
+      "name": "Matt Kusner",
+      "verdict": "fail",
+      "fixed": false,
+      "evidence": "http://mkusner.github.io/ | SHA-256 d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb | \"I am an Associate Professor at École Polytechnique de Montréal\" | The selected current homepage describes the Montreal/Mila appointment and explicitly calls Oxford a former post. A school-profile link does not make this version an Oxford lab homepage.",
+      "source_evidence": {
+        "url": "http://mkusner.github.io/",
+        "sha256": "d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb",
+        "quote": "I am an Associate Professor at École Polytechnique de Montréal",
+        "original_bytes_verified": true
+      },
+      "reason": "The selected current homepage describes the Montreal/Mila appointment and explicitly calls Oxford a former post. A school-profile link does not make this version an Oxford lab homepage."
+    },
+    {
+      "name": "Natalia Ares",
+      "verdict": "fail",
+      "fixed": false,
+      "evidence": "https://web.archive.org/web/20211013131117id_/https://www.st-annes.ox.ac.uk/cpt_people/ares-dr-natalia/ | SHA-256 a29a7195e3155b103b734b783d7f79a0d69dc07030faf921a23e536abd524e47 | \"Website/social media accounts: www.natalia-ares.com\" | The selected page is the St Anne's institutional person profile and itself identifies a separate personal website. It is incorrectly classified as a captured PI homepage fallback.",
+      "source_evidence": {
+        "url": "https://web.archive.org/web/20211013131117id_/https://www.st-annes.ox.ac.uk/cpt_people/ares-dr-natalia/",
+        "sha256": "a29a7195e3155b103b734b783d7f79a0d69dc07030faf921a23e536abd524e47",
+        "quote": "Website/social media accounts: www.natalia-ares.com",
+        "original_bytes_verified": true
+      },
+      "reason": "The selected page is the St Anne's institutional person profile and itself identifies a separate personal website. It is incorrectly classified as a captured PI homepage fallback."
+    },
+    {
+      "name": "Sadie Creese",
+      "verdict": "fail",
+      "fixed": false,
+      "evidence": "http://www.cs.ox.ac.uk/sadie.creese/ | SHA-256 de5a596ccf99e323651034b81cc4ac0e1c9229aec8b949817ccfda8e76fa478c | \"Home About Us People Faculty Sadie Creese\" | The selected URL resolves to the institutional faculty profile (the captured footer identifies /sadie.creese/index.html). A profile is not a PI/lab homepage under the lab-page standard.",
+      "source_evidence": {
+        "url": "http://www.cs.ox.ac.uk/sadie.creese/",
+        "sha256": "de5a596ccf99e323651034b81cc4ac0e1c9229aec8b949817ccfda8e76fa478c",
+        "quote": "Home About Us People Faculty Sadie Creese",
+        "original_bytes_verified": true
+      },
+      "reason": "The selected URL resolves to the institutional faculty profile (the captured footer identifies /sadie.creese/index.html). A profile is not a PI/lab homepage under the lab-page standard."
+    }
+  ]
+}
