@@ -1,0 +1,972 @@
+{
+  "schema": 1,
+  "school": "epfl",
+  "pi": "Philippe Schwaller",
+  "scope": "Targeted full source review of inherited precision cases and two individually hosted visiting members; not final50 audit",
+  "decision": "approve_targeted_corrective_actions",
+  "reviewer": "codex-epfl-schwaller-precision-review-20261219",
+  "reviewer_agent": "/root/epfl_batch_review",
+  "reviewed_on": "2026-12-19",
+  "reviewed_at_utc": "2026-12-20T03:24:01.487102+00:00",
+  "independence": {
+    "reviewer_did_not_author_inherited_records_or_worker_repairs": true,
+    "canonical_data_modified": false,
+    "author_files_modified": false
+  },
+  "bindings": {
+    "native_students_sha256": "4d59ff429186352224ff7454e8c94398502a827088000687d2e340b463916971",
+    "reviewed_labpage_evidence_sha256": "47d896cc83bc365c65c50290b826742c95763928b908eed846bfa704298c89f5"
+  },
+  "summary": {
+    "interface_contaminated_names": 8,
+    "masters_role_date_corrections": 1,
+    "source_bound_alias_consolidations": 1,
+    "individually_supported_visiting_memberships": 2,
+    "original_source_versions": 4
+  },
+  "corrective_cases": [
+    {
+      "case_id": "SCHWALLER-INTERFACE-0",
+      "decision": "approve_exact_corrective_action",
+      "action": "canonicalize_interface_contaminated_name_and_consolidate_with_existing_real_identity",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/21",
+        "pi": "Philippe Schwaller",
+        "name": "Note Susanna Di Vita",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "native_person": "ext:epfl:note-susanna-di-vita"
+      },
+      "before": {
+        "name": "Note Susanna Di Vita",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "PhD Students › Salomé M. A. Guilbert",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Susanna Di Vita Since June 2026 External PhD",
+        "other_sources": [
+          {
+            "url": "https://people.epfl.ch/philippe.schwaller",
+            "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+            "quote": "PhD Students Sandro Agostini , Daniel Paul Armstrong , Junwu Chen , Gabriel Gibberd , Salomé Guilbert , Anna Kelmanson , Sarina Nicole Kopf , Amin Mansouri , Cassandra Lynn Masschelein , Bohdan Naida , Rebecca Manuela Neeser , Théo Alain Neukomm , Nguyen Xuan Vu Nguyen , Víctor Sabanza Gil , Saumya Saumya , Rémi Michel Maxime Schlama , David Ming Segura , Wing Pong Sin , Thibaud Thomas Xeykeo Southiratn , Paulo Filipe Valverde Das Neves , Susanna Di Vita",
+            "name_as_written": "Susanna Di Vita",
+            "role": "phd",
+            "years": [
+              2026,
+              2026
+            ]
+          }
+        ],
+        "already_held": true,
+        "held_name": "Susanna Di Vita",
+        "match": "subset",
+        "aliases": [
+          "Note Susanna Di Vita"
+        ]
+      },
+      "after": {
+        "name": "Susanna Di Vita",
+        "role": "phd",
+        "years": [
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "PhD Students › Salomé M. A. Guilbert",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Susanna Di Vita Since June 2026 External PhD with SecureCell",
+        "other_sources": [
+          {
+            "url": "https://people.epfl.ch/philippe.schwaller",
+            "sha256": "264bc5503f95d18c732b1d76f7ba73188f796330514e9864157c123a8e26e76d",
+            "quote": "PhD Students Sandro Agostini , Daniel Paul Armstrong , Junwu Chen , Gabriel Gibberd , Salomé Guilbert , Anna Kelmanson , Sarina Nicole Kopf , Amin Mansouri , Cassandra Lynn Masschelein , Bohdan Naida , Rebecca Manuela Neeser , Théo Alain Neukomm , Nguyen Xuan Vu Nguyen , Víctor Sabanza Gil , Saumya Saumya , Rémi Michel Maxime Schlama , David Ming Segura , Wing Pong Sin , Thibaud Thomas Xeykeo Southiratn , Paulo Filipe Valverde Das Neves , Susanna Di Vita",
+            "name_as_written": "Susanna Di Vita",
+            "role": "phd",
+            "years": [
+              2026,
+              2026
+            ]
+          }
+        ],
+        "already_held": true,
+        "held_name": "Susanna Di Vita",
+        "match": "exact",
+        "aliases": [],
+        "relationship": "membership",
+        "note": "Original screen-reader-only Note is an interface label. Retain this membership on the existing real-name identity; neither a separate prefixed person nor a Note-prefixed alias is valid."
+      },
+      "target_existing_name": "Susanna Di Vita",
+      "target_existing_person": "epfl_person_55a047f20c6206d8a307",
+      "source": {
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "heading": "PhD Students",
+        "verbatim_card_quote": "Note Susanna Di Vita Since June 2026 External PhD with SecureCell",
+        "interface_span_html": "<span class=\"screen-reader-only\">Note</span>",
+        "original_title": "Note Susanna Di Vita",
+        "title_after_removing_only_interface_span": "Susanna Di Vita"
+      },
+      "judgment": "One physical original card encodes screen-reader Note separately from the human name. Preserve the existing real-name membership and all supported roles; transfer the explicit intern role onto the retained person where necessary.",
+      "expected_after_build": {
+        "prefixed_person_absent": true,
+        "real_person_preserved": true,
+        "membership_role": "phd",
+        "membership_years": [
+          2026
+        ]
+      }
+    },
+    {
+      "case_id": "SCHWALLER-INTERFACE-1",
+      "decision": "approve_exact_corrective_action",
+      "action": "canonicalize_interface_contaminated_name_and_consolidate_with_existing_real_identity",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/26",
+        "pi": "Philippe Schwaller",
+        "name": "Note Duc Dat Dang",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "native_person": "ext:epfl:note-duc-dat-dang"
+      },
+      "before": {
+        "name": "Note Duc Dat Dang",
+        "role": "intern",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Interns Note Duc Dat Dang",
+        "already_held": true,
+        "held_name": "Duc Dat Dang",
+        "match": "subset",
+        "aliases": [
+          "Note Duc Dat Dang"
+        ]
+      },
+      "after": {
+        "name": "Duc Dat Dang",
+        "role": "intern",
+        "years": [
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Duc Dat Dang Since February 2026",
+        "already_held": true,
+        "held_name": "Duc Dat Dang",
+        "match": "exact",
+        "aliases": [],
+        "relationship": "membership",
+        "note": "Original screen-reader-only Note is an interface label. Retain this membership on the existing real-name identity; neither a separate prefixed person nor a Note-prefixed alias is valid."
+      },
+      "target_existing_name": "Duc Dat Dang",
+      "target_existing_person": "ext:epfl:duc-dat-dang",
+      "source": {
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "heading": "Interns",
+        "verbatim_card_quote": "Note Duc Dat Dang Since February 2026",
+        "interface_span_html": "<span class=\"screen-reader-only\">Note</span>",
+        "original_title": "Note Duc Dat Dang",
+        "title_after_removing_only_interface_span": "Duc Dat Dang"
+      },
+      "judgment": "One physical original card encodes screen-reader Note separately from the human name. Preserve the existing real-name membership and all supported roles; transfer the explicit intern role onto the retained person where necessary.",
+      "expected_after_build": {
+        "prefixed_person_absent": true,
+        "real_person_preserved": true,
+        "membership_role": "intern",
+        "membership_years": [
+          2026
+        ]
+      }
+    },
+    {
+      "case_id": "SCHWALLER-INTERFACE-2",
+      "decision": "approve_exact_corrective_action",
+      "action": "canonicalize_interface_contaminated_name_and_consolidate_with_existing_real_identity",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/27",
+        "pi": "Philippe Schwaller",
+        "name": "Note Artiom Hrynov",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "native_person": "ext:epfl:note-artiom-hrynov"
+      },
+      "before": {
+        "name": "Note Artiom Hrynov",
+        "role": "intern",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Interns Note Duc Dat Dang Since February 2026 Note Artiom Hrynov",
+        "already_held": true,
+        "held_name": "Artiom Hrynov",
+        "match": "subset",
+        "aliases": [
+          "Note Artiom Hrynov"
+        ]
+      },
+      "after": {
+        "name": "Artiom Hrynov",
+        "role": "intern",
+        "years": [
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Artiom Hrynov Since July 2026",
+        "already_held": true,
+        "held_name": "Artiom Hrynov",
+        "match": "exact",
+        "aliases": [],
+        "relationship": "membership",
+        "note": "Original screen-reader-only Note is an interface label. Retain this membership on the existing real-name identity; neither a separate prefixed person nor a Note-prefixed alias is valid."
+      },
+      "target_existing_name": "Artiom Hrynov",
+      "target_existing_person": "ext:epfl:artiom-hrynov",
+      "source": {
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "heading": "Interns",
+        "verbatim_card_quote": "Note Artiom Hrynov Since July 2026",
+        "interface_span_html": "<span class=\"screen-reader-only\">Note</span>",
+        "original_title": "Note Artiom Hrynov",
+        "title_after_removing_only_interface_span": "Artiom Hrynov"
+      },
+      "judgment": "One physical original card encodes screen-reader Note separately from the human name. Preserve the existing real-name membership and all supported roles; transfer the explicit intern role onto the retained person where necessary.",
+      "expected_after_build": {
+        "prefixed_person_absent": true,
+        "real_person_preserved": true,
+        "membership_role": "intern",
+        "membership_years": [
+          2026
+        ]
+      }
+    },
+    {
+      "case_id": "SCHWALLER-INTERFACE-3",
+      "decision": "approve_exact_corrective_action",
+      "action": "canonicalize_interface_contaminated_name_and_consolidate_with_existing_real_identity",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/28",
+        "pi": "Philippe Schwaller",
+        "name": "Note Octavian Susanu",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "native_person": "ext:epfl:note-octavian-susanu"
+      },
+      "before": {
+        "name": "Note Octavian Susanu",
+        "role": "intern",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Interns Note Duc Dat Dang Since February 2026 Note Artiom Hrynov Since July 2026 Note Octavian Susanu",
+        "already_held": true,
+        "held_name": "Octavian Susanu",
+        "match": "subset",
+        "aliases": [
+          "Note Octavian Susanu"
+        ]
+      },
+      "after": {
+        "name": "Octavian Susanu",
+        "role": "intern",
+        "years": [
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Octavian Susanu Since July 2026",
+        "already_held": true,
+        "held_name": "Octavian Susanu",
+        "match": "exact",
+        "aliases": [],
+        "relationship": "membership",
+        "note": "Original screen-reader-only Note is an interface label. Retain this membership on the existing real-name identity; neither a separate prefixed person nor a Note-prefixed alias is valid."
+      },
+      "target_existing_name": "Octavian Susanu",
+      "target_existing_person": "ext:epfl:octavian-susanu",
+      "source": {
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "heading": "Interns",
+        "verbatim_card_quote": "Note Octavian Susanu Since July 2026",
+        "interface_span_html": "<span class=\"screen-reader-only\">Note</span>",
+        "original_title": "Note Octavian Susanu",
+        "title_after_removing_only_interface_span": "Octavian Susanu"
+      },
+      "judgment": "One physical original card encodes screen-reader Note separately from the human name. Preserve the existing real-name membership and all supported roles; transfer the explicit intern role onto the retained person where necessary.",
+      "expected_after_build": {
+        "prefixed_person_absent": true,
+        "real_person_preserved": true,
+        "membership_role": "intern",
+        "membership_years": [
+          2026
+        ]
+      }
+    },
+    {
+      "case_id": "SCHWALLER-INTERFACE-4",
+      "decision": "approve_exact_corrective_action",
+      "action": "canonicalize_interface_contaminated_name_and_consolidate_with_existing_real_identity",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/29",
+        "pi": "Philippe Schwaller",
+        "name": "Note Louis Vasseur",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "native_person": "ext:epfl:note-louis-vasseur"
+      },
+      "before": {
+        "name": "Note Louis Vasseur",
+        "role": "intern",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Interns Note Duc Dat Dang Since February 2026 Note Artiom Hrynov Since July 2026 Note Octavian Susanu Since July 2026 Note Louis Vasseur",
+        "already_held": true,
+        "held_name": "Louis Vasseur",
+        "match": "subset",
+        "aliases": [
+          "Note Louis Vasseur"
+        ]
+      },
+      "after": {
+        "name": "Louis Vasseur",
+        "role": "intern",
+        "years": [
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Louis Vasseur Since July 2026",
+        "already_held": true,
+        "held_name": "Louis Vasseur",
+        "match": "exact",
+        "aliases": [],
+        "relationship": "membership",
+        "note": "Original screen-reader-only Note is an interface label. Retain this membership on the existing real-name identity; neither a separate prefixed person nor a Note-prefixed alias is valid."
+      },
+      "target_existing_name": "Louis Vasseur",
+      "target_existing_person": "ext:epfl:louis-vasseur",
+      "source": {
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "heading": "Interns",
+        "verbatim_card_quote": "Note Louis Vasseur Since July 2026",
+        "interface_span_html": "<span class=\"screen-reader-only\">Note</span>",
+        "original_title": "Note Louis Vasseur",
+        "title_after_removing_only_interface_span": "Louis Vasseur"
+      },
+      "judgment": "One physical original card encodes screen-reader Note separately from the human name. Preserve the existing real-name membership and all supported roles; transfer the explicit intern role onto the retained person where necessary.",
+      "expected_after_build": {
+        "prefixed_person_absent": true,
+        "real_person_preserved": true,
+        "membership_role": "intern",
+        "membership_years": [
+          2026
+        ]
+      }
+    },
+    {
+      "case_id": "SCHWALLER-INTERFACE-5",
+      "decision": "approve_exact_corrective_action",
+      "action": "canonicalize_interface_contaminated_name_and_consolidate_with_existing_real_identity",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/30",
+        "pi": "Philippe Schwaller",
+        "name": "Note Marc Al Hachem",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "native_person": "ext:epfl:note-marc-al-hachem"
+      },
+      "before": {
+        "name": "Note Marc Al Hachem",
+        "role": "intern",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Interns Note Duc Dat Dang Since February 2026 Note Artiom Hrynov Since July 2026 Note Octavian Susanu Since July 2026 Note Louis Vasseur Since July 2026 Note Marc Al Hachem",
+        "already_held": true,
+        "held_name": "Marc Al Hachem",
+        "match": "subset",
+        "aliases": [
+          "Note Marc Al Hachem"
+        ]
+      },
+      "after": {
+        "name": "Marc Al Hachem",
+        "role": "intern",
+        "years": [
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Marc Al Hachem Since September 2026",
+        "already_held": true,
+        "held_name": "Marc Al Hachem",
+        "match": "exact",
+        "aliases": [],
+        "relationship": "membership",
+        "note": "Original screen-reader-only Note is an interface label. Retain this membership on the existing real-name identity; neither a separate prefixed person nor a Note-prefixed alias is valid."
+      },
+      "target_existing_name": "Marc Al Hachem",
+      "target_existing_person": "ext:epfl:marc-al-hachem",
+      "source": {
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "heading": "Interns",
+        "verbatim_card_quote": "Note Marc Al Hachem Since September 2026",
+        "interface_span_html": "<span class=\"screen-reader-only\">Note</span>",
+        "original_title": "Note Marc Al Hachem",
+        "title_after_removing_only_interface_span": "Marc Al Hachem"
+      },
+      "judgment": "One physical original card encodes screen-reader Note separately from the human name. Preserve the existing real-name membership and all supported roles; transfer the explicit intern role onto the retained person where necessary.",
+      "expected_after_build": {
+        "prefixed_person_absent": true,
+        "real_person_preserved": true,
+        "membership_role": "intern",
+        "membership_years": [
+          2026
+        ]
+      }
+    },
+    {
+      "case_id": "SCHWALLER-INTERFACE-6",
+      "decision": "approve_exact_corrective_action",
+      "action": "canonicalize_interface_contaminated_name_and_consolidate_with_existing_real_identity",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/31",
+        "pi": "Philippe Schwaller",
+        "name": "Note Aurélie Bechinger",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "native_person": "ext:epfl:note-aur-lie-bechinger"
+      },
+      "before": {
+        "name": "Note Aurélie Bechinger",
+        "role": "intern",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Interns Note Duc Dat Dang Since February 2026 Note Artiom Hrynov Since July 2026 Note Octavian Susanu Since July 2026 Note Louis Vasseur Since July 2026 Note Marc Al Hachem Since September 2026 Note Aurélie Bechinger",
+        "already_held": true,
+        "held_name": "Aurélie Bechinger",
+        "match": "subset",
+        "aliases": [
+          "Note Aurélie Bechinger"
+        ]
+      },
+      "after": {
+        "name": "Aurélie Bechinger",
+        "role": "intern",
+        "years": [
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Aurélie Bechinger Since September 2026",
+        "already_held": true,
+        "held_name": "Aurélie Bechinger",
+        "match": "exact",
+        "aliases": [],
+        "relationship": "membership",
+        "note": "Original screen-reader-only Note is an interface label. Retain this membership on the existing real-name identity; neither a separate prefixed person nor a Note-prefixed alias is valid."
+      },
+      "target_existing_name": "Aurélie Bechinger",
+      "target_existing_person": "ext:epfl:aur-lie-bechinger",
+      "source": {
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "heading": "Interns",
+        "verbatim_card_quote": "Note Aurélie Bechinger Since September 2026",
+        "interface_span_html": "<span class=\"screen-reader-only\">Note</span>",
+        "original_title": "Note Aurélie Bechinger",
+        "title_after_removing_only_interface_span": "Aurélie Bechinger"
+      },
+      "judgment": "One physical original card encodes screen-reader Note separately from the human name. Preserve the existing real-name membership and all supported roles; transfer the explicit intern role onto the retained person where necessary.",
+      "expected_after_build": {
+        "prefixed_person_absent": true,
+        "real_person_preserved": true,
+        "membership_role": "intern",
+        "membership_years": [
+          2026
+        ]
+      }
+    },
+    {
+      "case_id": "SCHWALLER-INTERFACE-7",
+      "decision": "approve_exact_corrective_action",
+      "action": "canonicalize_interface_contaminated_name_and_consolidate_with_existing_real_identity",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/32",
+        "pi": "Philippe Schwaller",
+        "name": "Note Gabrielė Strodomskytė",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "native_person": "ext:epfl:note-gabriel-strodomskyt"
+      },
+      "before": {
+        "name": "Note Gabrielė Strodomskytė",
+        "role": "intern",
+        "years": [
+          2026,
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Interns Note Duc Dat Dang Since February 2026 Note Artiom Hrynov Since July 2026 Note Octavian Susanu Since July 2026 Note Louis Vasseur Since July 2026 Note Marc Al Hachem Since September 2026 Note Aurélie Bechinger Since September 2026 Note Gabrielė Strodomskytė",
+        "already_held": true,
+        "held_name": "Gabrielė Strodomskytė",
+        "match": "subset",
+        "aliases": [
+          "Note Gabrielė Strodomskytė"
+        ]
+      },
+      "after": {
+        "name": "Gabrielė Strodomskytė",
+        "role": "intern",
+        "years": [
+          2026
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Interns",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "quote": "Note Gabrielė Strodomskytė Since September 2026",
+        "already_held": true,
+        "held_name": "Gabrielė Strodomskytė",
+        "match": "exact",
+        "aliases": [],
+        "relationship": "membership",
+        "note": "Original screen-reader-only Note is an interface label. Retain this membership on the existing real-name identity; neither a separate prefixed person nor a Note-prefixed alias is valid."
+      },
+      "target_existing_name": "Gabrielė Strodomskytė",
+      "target_existing_person": "ext:epfl:gabriel-strodomskyt",
+      "source": {
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+        "heading": "Interns",
+        "verbatim_card_quote": "Note Gabrielė Strodomskytė Since September 2026",
+        "interface_span_html": "<span class=\"screen-reader-only\">Note</span>",
+        "original_title": "Note Gabrielė Strodomskytė",
+        "title_after_removing_only_interface_span": "Gabrielė Strodomskytė"
+      },
+      "judgment": "One physical original card encodes screen-reader Note separately from the human name. Preserve the existing real-name membership and all supported roles; transfer the explicit intern role onto the retained person where necessary.",
+      "expected_after_build": {
+        "prefixed_person_absent": true,
+        "real_person_preserved": true,
+        "membership_role": "intern",
+        "membership_years": [
+          2026
+        ]
+      }
+    },
+    {
+      "case_id": "SCHWALLER-SACHA-ROLE-DATES",
+      "decision": "approve_exact_corrective_action",
+      "action": "correct_role_and_relationship_dates_in_primary_and_other_sources",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/65",
+        "pi": "Philippe Schwaller",
+        "name": "Sacha Raffaud",
+        "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+        "native_person": "ext:epfl:sacha-raffaud"
+      },
+      "before": {
+        "name": "Sacha Raffaud",
+        "role": "phd",
+        "years": [
+          2024,
+          2025
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Team › PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "capture_url": "https://web.archive.org/web/20240227121728id_/https://schwallergroup.github.io/team.html",
+        "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+        "quote": "Sacha Raffaud May 2023 - August 2023 Master",
+        "note": "listed in the 2024 Wayback capture of the page",
+        "other_sources": [
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "capture_url": "https://web.archive.org/web/20250319081248id_/https://schwallergroup.github.io/team.html",
+            "sha256": "93cde7895ced06e36e1355e5c6f9faf4b409fdd34226c390812910c755c7ec0c",
+            "quote": "Sacha Raffaud May 2023 - August 2023 Master",
+            "name_as_written": "Sacha Raffaud",
+            "role": "phd",
+            "years": [
+              2025,
+              2025
+            ]
+          }
+        ],
+        "already_held": false,
+        "aliases": []
+      },
+      "after": {
+        "name": "Sacha Raffaud",
+        "role": "masters",
+        "years": [
+          2023
+        ],
+        "years_basis": "stated_in_entry",
+        "alumni": true,
+        "section": "Team › PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "capture_url": "https://web.archive.org/web/20240227121728id_/https://schwallergroup.github.io/team.html",
+        "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+        "quote": "Sacha Raffaud May 2023 - August 2023 Master’s thesis",
+        "note": "Historical master’s-thesis membership May–August2023. The2024 and2025 captures both describe that completed period; no PhD role, membership in2024/2025, current degree or degree completion is inferred.",
+        "other_sources": [
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "capture_url": "https://web.archive.org/web/20250319081248id_/https://schwallergroup.github.io/team.html",
+            "sha256": "93cde7895ced06e36e1355e5c6f9faf4b409fdd34226c390812910c755c7ec0c",
+            "quote": "Sacha Raffaud May 2023 - August 2023 Master’s thesis",
+            "name_as_written": "Sacha Raffaud",
+            "role": "masters",
+            "years": [
+              2023
+            ],
+            "years_basis": "stated_in_entry"
+          }
+        ],
+        "already_held": false,
+        "aliases": [],
+        "relationship": "membership"
+      },
+      "source_receipts": [
+        {
+          "url": "https://web.archive.org/web/20240227121728id_/https://schwallergroup.github.io/team.html",
+          "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+          "verbatim_quote": "Sacha Raffaud May 2023 - August 2023 Master’s thesis",
+          "role": "masters",
+          "relationship_start": "2023-05",
+          "relationship_end": "2023-08",
+          "relationship_years": [
+            2023
+          ]
+        },
+        {
+          "url": "https://web.archive.org/web/20250319081248id_/https://schwallergroup.github.io/team.html",
+          "sha256": "93cde7895ced06e36e1355e5c6f9faf4b409fdd34226c390812910c755c7ec0c",
+          "verbatim_quote": "Sacha Raffaud May 2023 - August 2023 Master’s thesis",
+          "role": "masters",
+          "relationship_start": "2023-05",
+          "relationship_end": "2023-08",
+          "relationship_years": [
+            2023
+          ]
+        }
+      ],
+      "judgment": "The own card explicitly says Master’s thesis and May2023–August2023. Entry-specific role/date evidence overrides the collector’s broad PhD section and later capture dates.",
+      "expected_after_build": {
+        "retained_person": "ext:epfl:sacha-raffaud",
+        "role": "masters",
+        "membership_years": [
+          2023
+        ],
+        "unsupported_phd_role_absent": true,
+        "unsupported_2024_2025_membership_years_absent": true
+      }
+    },
+    {
+      "case_id": "SCHWALLER-JOSHUA-ALIAS",
+      "decision": "approve_exact_corrective_action",
+      "action": "source_bound_same_lab_alias_and_duplicate_consolidation",
+      "selector": {
+        "file": "labpage-evidence.json",
+        "json_pointer": "/87/students/64",
+        "pi": "Philippe Schwaller",
+        "name": "Joshua Sin",
+        "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+        "native_person": "ext:epfl:joshua-sin"
+      },
+      "before": {
+        "name": "Joshua Sin",
+        "role": "phd",
+        "years": [
+          2024,
+          2025
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Team › PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "capture_url": "https://web.archive.org/web/20240227121728id_/https://schwallergroup.github.io/team.html",
+        "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+        "quote": "PhD Students Bojana Ranković Started in March 2022 MSc in Computer Science, EPFL BSc in Computer Science, University of Belgrade — — Oliver Schilter Started in April 2022 (based at IBM Research) MSc and BSc in Chemistry and Chemical Engineering, ETHZ — — Andres CM Bran Started in August 2022 BSc in Chemistry and Chemical Engineering from Universidad de Antioquia, Medellin — — Junwu Chen Started in August 2022 MSc in Chemical Engineering from University of Chinese Academy of Sciences, Beijing — — Jeff Guo Started in September 2022 AstraZeneca Grad Program MRes, Imperial College London and BSc, McGill University — — Víctor Sabanza Gil Started in October 2022 Joint with LPDC MSc in Complex Systems Chemistry, Université de Strasbourg (France) BSc in Chemistry, Universidad de La Rioja (Spain) — — Paulo Neves Started in January 2023 (with Janssen Pharmaceuticals) BSc and MSc in Physics Engineering, NOVA School of Science and Technology — — Rebecca Neeser Started in April 2023 Joint with LPDI BSc and Msc in Pharmaceutical Sciences from ETH Zurich and master thesis at MIT — — Sarina Kopf Started in August 2023 Joint with Prof. Nevado (UZH) Fulbright Scholar (EPFL) BSc in Biological Chemistry from Grinnell College (US) — — Daniel Armstrong Started in September 2023 MSc Information Technology, Glasgow MChem from University of St. Andrews Amazon Alexa Prize 2nd Place Joshua Sin",
+        "note": "listed in the 2024 Wayback capture of the page",
+        "other_sources": [
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "capture_url": "https://web.archive.org/web/20250319081248id_/https://schwallergroup.github.io/team.html",
+            "sha256": "93cde7895ced06e36e1355e5c6f9faf4b409fdd34226c390812910c755c7ec0c",
+            "quote": "PhD Students Bojana Ranković Started in March 2022 MSc in Computer Science, EPFL BSc in Computer Science, University of Belgrade — — Oliver Schilter Started in April 2022 (based at IBM Research) MSc and BSc in Chemistry and Chemical Engineering, ETHZ — — Andres CM Bran Started in August 2022 BSc in Chemistry and Chemical Engineering from Universidad de Antioquia, Medellin — — Junwu Chen Started in August 2022 MSc in Chemical Engineering from University of Chinese Academy of Sciences, Beijing — — Jeff Guo Started in September 2022 AstraZeneca Grad Program MRes, Imperial College London and BSc, McGill University — — Víctor Sabanza Gil Started in October 2022 Joint with LPDC MSc in Complex Systems Chemistry, Université de Strasbourg (France) BSc in Chemistry, Universidad de La Rioja (Spain) — — Paulo Neves Started in January 2023 (with Janssen Pharmaceuticals) BSc and MSc in Physics Engineering, NOVA School of Science and Technology — — Rebecca Neeser Started in April 2023 Joint with LPDI BSc and Msc in Pharmaceutical Sciences from ETH Zurich and master thesis at MIT — — Sarina Kopf Started in August 2023 Joint with Prof. Nevado (UZH) Fulbright Scholar (EPFL) BSc in Biological Chemistry from Grinnell College (US) — — Daniel Armstrong Started in September 2023 MSc Information Technology, Glasgow MChem from University of St. Andrews Amazon Alexa Prize 2nd Place Joshua Sin",
+            "name_as_written": "Joshua Sin",
+            "role": "phd",
+            "years": [
+              2025,
+              2025
+            ]
+          }
+        ],
+        "already_held": false,
+        "aliases": []
+      },
+      "after": {
+        "name": "Wing Pong Sin",
+        "role": "phd",
+        "years": [
+          2024,
+          2025
+        ],
+        "years_basis": "capture_date",
+        "alumni": false,
+        "section": "Team › PhD Students",
+        "url": "https://schwallergroup.github.io/team.html",
+        "capture_url": "https://web.archive.org/web/20240227121728id_/https://schwallergroup.github.io/team.html",
+        "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+        "quote": "PhD Students Bojana Ranković Started in March 2022 MSc in Computer Science, EPFL BSc in Computer Science, University of Belgrade — — Oliver Schilter Started in April 2022 (based at IBM Research) MSc and BSc in Chemistry and Chemical Engineering, ETHZ — — Andres CM Bran Started in August 2022 BSc in Chemistry and Chemical Engineering from Universidad de Antioquia, Medellin — — Junwu Chen Started in August 2022 MSc in Chemical Engineering from University of Chinese Academy of Sciences, Beijing — — Jeff Guo Started in September 2022 AstraZeneca Grad Program MRes, Imperial College London and BSc, McGill University — — Víctor Sabanza Gil Started in October 2022 Joint with LPDC MSc in Complex Systems Chemistry, Université de Strasbourg (France) BSc in Chemistry, Universidad de La Rioja (Spain) — — Paulo Neves Started in January 2023 (with Janssen Pharmaceuticals) BSc and MSc in Physics Engineering, NOVA School of Science and Technology — — Rebecca Neeser Started in April 2023 Joint with LPDI BSc and Msc in Pharmaceutical Sciences from ETH Zurich and master thesis at MIT — — Sarina Kopf Started in August 2023 Joint with Prof. Nevado (UZH) Fulbright Scholar (EPFL) BSc in Biological Chemistry from Grinnell College (US) — — Daniel Armstrong Started in September 2023 MSc Information Technology, Glasgow MChem from University of St. Andrews Amazon Alexa Prize 2nd Place Joshua Sin",
+        "note": "Direct original combined-name card Wing Pong(Joshua)Sin binds Joshua Sin to the existing same-lab canonical Wing Pong Sin; preserve the separately verified2024/2025 observations and existing2026 membership.",
+        "other_sources": [
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "capture_url": "https://web.archive.org/web/20250319081248id_/https://schwallergroup.github.io/team.html",
+            "sha256": "93cde7895ced06e36e1355e5c6f9faf4b409fdd34226c390812910c755c7ec0c",
+            "quote": "PhD Students Bojana Ranković Started in March 2022 MSc in Computer Science, EPFL BSc in Computer Science, University of Belgrade — — Oliver Schilter Started in April 2022 (based at IBM Research) MSc and BSc in Chemistry and Chemical Engineering, ETHZ — — Andres CM Bran Started in August 2022 BSc in Chemistry and Chemical Engineering from Universidad de Antioquia, Medellin — — Junwu Chen Started in August 2022 MSc in Chemical Engineering from University of Chinese Academy of Sciences, Beijing — — Jeff Guo Started in September 2022 AstraZeneca Grad Program MRes, Imperial College London and BSc, McGill University — — Víctor Sabanza Gil Started in October 2022 Joint with LPDC MSc in Complex Systems Chemistry, Université de Strasbourg (France) BSc in Chemistry, Universidad de La Rioja (Spain) — — Paulo Neves Started in January 2023 (with Janssen Pharmaceuticals) BSc and MSc in Physics Engineering, NOVA School of Science and Technology — — Rebecca Neeser Started in April 2023 Joint with LPDI BSc and Msc in Pharmaceutical Sciences from ETH Zurich and master thesis at MIT — — Sarina Kopf Started in August 2023 Joint with Prof. Nevado (UZH) Fulbright Scholar (EPFL) BSc in Biological Chemistry from Grinnell College (US) — — Daniel Armstrong Started in September 2023 MSc Information Technology, Glasgow MChem from University of St. Andrews Amazon Alexa Prize 2nd Place Joshua Sin",
+            "name_as_written": "Joshua Sin",
+            "role": "phd",
+            "years": [
+              2025,
+              2025
+            ]
+          }
+        ],
+        "already_held": true,
+        "aliases": [],
+        "relationship": "membership",
+        "reviewed_aliases": [
+          "Joshua Sin"
+        ],
+        "held_name": "Wing Pong Sin",
+        "match": "source_bound_alias",
+        "alias_evidence": [
+          {
+            "url": "https://schwallergroup.github.io/team.html",
+            "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+            "quote": "Wing Pong (Joshua) Sin Since October 2023 External PhD with Roche"
+          }
+        ]
+      },
+      "target_existing_name": "Wing Pong Sin",
+      "target_existing_person": "ext:epfl:wing-pong-sin",
+      "identity_binding": {
+        "kind": "explicit_combined_name_on_one_owned_card",
+        "url": "https://schwallergroup.github.io/team.html",
+        "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+        "section_id": "wing-pong-joshua-sin",
+        "literal_name": "Wing Pong (Joshua) Sin",
+        "quote": "Wing Pong (Joshua) Sin Since October 2023 External PhD with Roche"
+      },
+      "historical_source_receipts": [
+        {
+          "url": "https://web.archive.org/web/20240227121728id_/https://schwallergroup.github.io/team.html",
+          "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+          "quote": "Joshua Sin Started in October 2023 (with Roche) MChem from University of Oxford — —",
+          "current_role": "phd",
+          "capture_observation_year": 2024
+        },
+        {
+          "url": "https://web.archive.org/web/20250319081248id_/https://schwallergroup.github.io/team.html",
+          "sha256": "93cde7895ced06e36e1355e5c6f9faf4b409fdd34226c390812910c755c7ec0c",
+          "quote": "Joshua Sin Started in October 2023 (with Roche) MChem from University of Oxford — —",
+          "current_role": "phd",
+          "capture_observation_year": 2025
+        }
+      ],
+      "judgment": "The direct original combined-name card establishes the alias; matching historical dates alone do not. The separately hashed2025 original independently supports the2025 observation. Consolidate within this PI lab only.",
+      "expected_after_build": {
+        "canonical_name": "Wing Pong Sin",
+        "canonical_person": "ext:epfl:wing-pong-sin",
+        "aliases_include": [
+          "Joshua Sin"
+        ],
+        "separate_joshua_person_absent": true,
+        "historical_observation_years_retained": [
+          2024,
+          2025
+        ],
+        "existing_2026_membership_preserved": true
+      }
+    }
+  ],
+  "approved_case_ids": [
+    "SCHWALLER-INTERFACE-0",
+    "SCHWALLER-INTERFACE-1",
+    "SCHWALLER-INTERFACE-2",
+    "SCHWALLER-INTERFACE-3",
+    "SCHWALLER-INTERFACE-4",
+    "SCHWALLER-INTERFACE-5",
+    "SCHWALLER-INTERFACE-6",
+    "SCHWALLER-INTERFACE-7",
+    "SCHWALLER-SACHA-ROLE-DATES",
+    "SCHWALLER-JOSHUA-ALIAS"
+  ],
+  "individually_supported_visiting_memberships": [
+    {
+      "pi": "Philippe Schwaller",
+      "name": "Taddäus Strunden",
+      "role": "visiting",
+      "years": [
+        2026
+      ],
+      "relationship": "membership",
+      "url": "https://schwallergroup.github.io/team.html",
+      "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+      "quote": "Note Taddäus Strunden Since July 2026 From ETH Zürich",
+      "role_heading": "Visiting PhD Students",
+      "heading_quote": "Visiting PhD Students",
+      "source_degree_institution": "ETH Zürich",
+      "note": "Individually named hosted visiting doctoral student observed2026; screen-reader Note is excluded from the person name. No EPFL PhD degree or personal advising is asserted. Preserve other lab/school memberships separately."
+    },
+    {
+      "pi": "Philippe Schwaller",
+      "name": "Luca Ruvo",
+      "role": "visiting",
+      "years": [
+        2026
+      ],
+      "relationship": "membership",
+      "url": "https://schwallergroup.github.io/team.html",
+      "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+      "quote": "Note Luca Ruvo Since September 2026 From Vall d’Hebron Institute of Oncology (VHIO)",
+      "role_heading": "Visiting PhD Students",
+      "heading_quote": "Visiting PhD Students",
+      "source_degree_institution": "Vall d’Hebron Institute of Oncology (VHIO)",
+      "note": "Individually named hosted visiting doctoral student observed2026; screen-reader Note is excluded from the person name. No EPFL PhD degree or personal advising is asserted. Preserve other lab/school memberships separately."
+    }
+  ],
+  "source_receipts": [
+    {
+      "cache": "/n/fs/resemble/homogenizing-science/schools/epfl/work/student-recall-captures.sqlite",
+      "table": "live",
+      "url": "https://schwallergroup.github.io/team.html",
+      "capture_url": "https://schwallergroup.github.io/team.html",
+      "stored_fetched_at": "2026-11-29T11:34:08",
+      "http_status": 200,
+      "sha256": "b8310d812d91c4a859f70c3a8c98f9ebf1d58137b710e8f6287a58ce267aa7d4",
+      "original_hash_verified": true,
+      "original_byte_count": 65368
+    },
+    {
+      "cache": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+      "table": "captures",
+      "url": "https://schwallergroup.github.io/team.html",
+      "capture_url": null,
+      "stored_fetched_at": "2026-10-22T16:19:38+00:00",
+      "http_status": 200,
+      "sha256": "1de3ca671ebfe1b13a73d7cbc5f877a671b72ad9407059ba92896193b015c71c",
+      "original_hash_verified": true,
+      "original_byte_count": 57671
+    },
+    {
+      "cache": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+      "table": "captures",
+      "url": "https://schwallergroup.github.io/team.html",
+      "capture_url": "https://web.archive.org/web/20240227121728id_/https://schwallergroup.github.io/team.html",
+      "stored_fetched_at": "2026-10-22T21:58:32+00:00",
+      "http_status": 200,
+      "sha256": "8a2f9e5d512a961ff346e355d96e6577b60be41b2daa6dd85f9745b920818247",
+      "original_hash_verified": true,
+      "original_byte_count": 51902
+    },
+    {
+      "cache": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+      "table": "captures",
+      "url": "https://schwallergroup.github.io/team.html",
+      "capture_url": "https://web.archive.org/web/20250319081248id_/https://schwallergroup.github.io/team.html",
+      "stored_fetched_at": "2026-10-22T21:58:56+00:00",
+      "http_status": 200,
+      "sha256": "93cde7895ced06e36e1355e5c6f9faf4b409fdd34226c390812910c755c7ec0c",
+      "original_hash_verified": true,
+      "original_byte_count": 53530
+    }
+  ],
+  "qualifications": [
+    "Apply exact reviewed facts through the authoritative evidence store; preserve all original source bytes/hashes and before records in history.",
+    "Interface labels are not aliases. Canonicalization retains real memberships and explicit intern roles; no relationship is discarded merely because its extracted name contained an interface label.",
+    "Correct all Sacha primary and other_sources PhD/2024–2025 metadata together; the sourced master’s-thesis period is May–August2023 only.",
+    "The Joshua nickname is directly established on one original combined-name card. No other same-name or cross-lab/global merge is approved.",
+    "Visiting doctoral status and home institutions establish hosted rolevisiting in2026, not an EPFL degree or personal advising.",
+    "Verify named person selectors, counts, role/year corrections and alias consolidation after rebuilding, before fresh final samples. This review is not final recall, student50 or Stage6 signoff."
+  ]
+}
