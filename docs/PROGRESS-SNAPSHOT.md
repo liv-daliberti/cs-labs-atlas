@@ -176,3 +176,49 @@ This checks the frozen input and output hashes, schema, JSON/CSV/Markdown agreem
 exact per-paper code counts, copy denominators, score rounding bounds, all-lab and
 per-school bibliography counts, public download fields and preserved independent
 review state. It does not replace the later browser and release-pipeline checks.
+
+## Repair withheld cohorts without mixing package versions
+
+`tools/progress_cohorts.py` captures the current native packages for the twelve
+schools whose v87 package hashes differ from the measured research table. It uses
+the existing read-only `stage_gate` evaluations and native progress measurement,
+then the existing Site hierarchy builder, scope builder and asset packer. The
+other 93 rendered school shards must remain byte-identical. Discovery exports,
+reader admission and the earlier verified snapshot remain separate and intact.
+
+The capture is a restartable pinned Slurm job. Completed measurements can be reused
+with the same source commit and unchanged source hashes. A completed, checksummed
+native input manifest resumes the projection directly without remeasuring or
+rereading mutable science inputs. Retained public assets are restored by their
+original asset hashes before scope generation; this includes small university
+shards that are absent from the source archive's large-object chunks.
+
+```sh
+"$CS_ATLAS_PY" tools/progress_cohorts.py \
+  --baseline "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/baseline" \
+  --prior "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/reconciliation-inputs" \
+  --original-site "$CS_ATLAS_ROOT/site-release-closeout-20261220/.sites-checkout" \
+  --site "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/cohort-site" \
+  --output "$CS_ATLAS_ROOT/reports/schools/release-table-gap-20261220/cohort-inputs"
+```
+
+Run `progress_reconcile.py reconcile` and `verify` against `cohort-inputs` into a
+new `cohort-repaired` directory. Its native metrics and source hashes replace only
+the named cohorts. Original observations stay available for comparison; fresh gate
+evaluations can still fail and never constitute new independent audit decisions.
+
+Two scoring/identity distinctions matter:
+
+- A known empty eligible-paper set is not a missing observation. Following the
+  native report's scoring policy, it earns zero copy completion credit and a
+  provisional score. This makes no claim that a university produced no papers.
+- A quality-confirmed copy matched by exact work/OpenAlex key and the same
+  nonempty normalized DOI may have a different version year. Keep the accepted
+  paper date and copy-version date separately. A shared copy index retains the
+  observed version years instead of arbitrarily selecting one publication year.
+  Conflicting DOIs and unanchored year differences remain held. This copy-only
+  rule does not alter paper attribution, appointment dates or code fingerprints.
+
+The manifest identifies the projection as provisional and incomplete. A numerical
+score is not a completed school, a new research release, or authorization to host
+additional full papers. Deployment remains a later workflow step.

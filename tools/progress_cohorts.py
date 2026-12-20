@@ -74,6 +74,31 @@ def copy_checked(source, target, expected=None):
     return {"bytes": len(raw), "sha256": digest}
 
 
+def align_department_colors(colors, hierarchies, changed):
+    """Review presentation labels only; retain all other schools and group choices."""
+    computing = {'Computer Science and Technology', 'Cyber Science and Engineering',
+                 'Artificial Intelligence and Automation', 'Software Engineering'}
+    other = {'Electronic Information and Communications', 'Mechanical Science and Engineering',
+             'Electrical and Electronic Engineering', 'Physics', 'Integrated Circuits', 'Mathematics and Statistics',
+             'Medicine and Health Management', 'Naval Architecture and Ocean Engineering',
+             'Optical and Electronic Information', 'Aerospace Engineering', 'Civil and Hydraulic Engineering',
+             'Foreign Languages', 'Life Science and Technology', 'Management', 'State Key Laboratory of Coal Combustion', 'Tongji Hospital'}
+    for sid in changed:
+        names = {d['name'] for d in hierarchies[sid]['departments']}
+        original = colors['schools'][sid]['departments']
+        missing = names - set(original)
+        if missing and (sid != 'hust' or not missing.issubset(computing | other)):
+            raise ValueError('Unreviewed department presentation labels: ' + sid + ': ' + repr(sorted(missing)))
+        selected = {name: row for name, row in original.items() if name in names}
+        for name in missing:
+            selected[name] = {'group': 'field' if name in computing else 'department',
+                              'basis': 'Named computing home' if name in computing else 'Named home in another discipline; computing-related PI does not change its home field'}
+        colors['schools'][sid]['departments'] = selected
+    colors['cohortPresentationReview'] = {'snapshot': 'release-table-gap-20261220.3',
+        'scope': 'Display labels only; remove retired labels and classify the explicitly named HUST homes. No appointment, membership or paper-attribution inference.'}
+    return colors
+
+
 def capture(baseline, prior, original_site, site, output, workers=2):
     started = R.now()
     P.verify(baseline)
@@ -165,7 +190,10 @@ def capture(baseline, prior, original_site, site, output, workers=2):
     # Scope generation needs every retained public asset, including small
     # university shards absent from the source archive's large-object chunks.
     for name, expected in P.read_json(prior / "asset-index.json")["assets"].items():
-        copy_checked(original_site / "atlas" / name, site / "atlas" / name, expected)
+        target = site / 'atlas' / name
+        if target.is_file() and R.file_hash(target) == expected:
+            continue
+        copy_checked(original_site / "atlas" / name, target, expected)
     node = Path(getattr(AP, 'NODE', AP.ENV / 'site-node')) / 'bin/node'
     subprocess.run([str(node), str(site / 'scripts/source-atlas-assets.mjs'), 'restore'], cwd=site, check=True)
     data = site / "atlas/data"
@@ -184,6 +212,9 @@ def capture(baseline, prior, original_site, site, output, workers=2):
     env = {**os.environ, "ATLAS_INTERIM_MANIFEST": str(composite / "MANIFEST.json"), 'ATLAS_RELEASES_DIR': str(AP.RELEASES),
            "PYTHONPATH": str(site / "scripts") + os.pathsep + str(Path(__file__).resolve().parent)}
     subprocess.run([sys.executable, str(site / "scripts/build-cs-hierarchy.py"), *changed], cwd=site, env=env, check=True)
+    palette = site / 'scripts/department-map-colors.json'
+    hierarchy_data = {sid: json.loads(gzip.decompress((data / 'cs-hierarchy' / (sid + '.json.gz')).read_bytes())) for sid in changed}
+    R.write_json(palette, align_department_colors(P.read_json(palette), hierarchy_data, changed))
     subprocess.run([sys.executable, str(site / 'scripts/build-cs-scope.py')], cwd=site, env=env, check=True)
     subprocess.run([str(node), str(site / 'scripts/source-atlas-assets.mjs'), 'pack'], cwd=site, env=env, check=True)
     # Every unaffected school shard remains exactly the earlier verified bytes.

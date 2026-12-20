@@ -41,3 +41,17 @@ def test_copy_capture_refuses_a_changed_source_and_preserves_original(tmp_path):
     with pytest.raises(ValueError, match='differs from its receipt'):
         C.copy_checked(source, target, '0' * 64)
     assert target.read_bytes() == b'original'
+
+
+def test_presentation_review_retires_unused_labels_without_changing_other_schools():
+    colors = {'schools': {'imperial': {'departments': {'Computing': {'group': 'field'}, 'Retired': {'group': 'unclassified'}}},
+                          'hust': {'departments': {}}, 'other': {'departments': {'Keep': {'group': 'department'}}}}}
+    h = {'imperial': {'departments': [{'name': 'Computing'}]}, 'hust': {'departments': [{'name': 'Computer Science and Technology'}, {'name': 'Medicine and Health Management'}]}}
+    result = C.align_department_colors(colors, h, ['imperial', 'hust'])
+    assert set(result['schools']['imperial']['departments']) == {'Computing'}
+    assert result['schools']['hust']['departments']['Computer Science and Technology']['group'] == 'field'
+    assert result['schools']['hust']['departments']['Medicine and Health Management']['group'] == 'department'
+    assert result['schools']['other']['departments'] == {'Keep': {'group': 'department'}}
+    h['hust']['departments'].append({'name': 'Unknown discipline'})
+    with pytest.raises(ValueError, match='Unreviewed department'):
+        C.align_department_colors(colors, h, ['hust'])
