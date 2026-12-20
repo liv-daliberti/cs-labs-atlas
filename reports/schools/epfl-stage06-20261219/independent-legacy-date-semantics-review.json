@@ -1,0 +1,2550 @@
+{
+  "schema": "independent-legacy-date-semantics-review-v1",
+  "school": "epfl",
+  "reviewer": "codex-epfl-legacy-date-semantics-20261220",
+  "reviewed_on": "2026-12-20",
+  "reviewed_at_utc": "2026-12-20T05:20:51.431154+00:00",
+  "task": "EPFL-S6-LEGACY-DATE-SEMANTICS-REVIEW-1220",
+  "decision": "source_and_builder_semantics_findings_only_no_patch_approval",
+  "bindings": {
+    "audited_producer_commit": "079d9a05c001e000d3d544f6090aabdf25ac805d",
+    "sample_hash": "ecd93c46c7aef904",
+    "students_sha256": "6bcb76d87f26c8aeaffa5ba0993ed89c350ec5c0948424f051203ce337b60d36",
+    "pis_sha256": "84e786fae74e90b5a1fe79753a6db4d7811e0a9d7e774868b81b6460c6a6236b",
+    "raw_collection_file": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/derived/collection.json.gz",
+    "raw_collection_sha256": "f3d5224cd86e44520004ac1cdefe54c7da64852da3fd550bf6c80f3be0a77637",
+    "failed_audit_file": "independent-final-students50-r6.json",
+    "failed_audit_sha256": "fb60544a0c270b7f6889bf442dbe4de6de6157db81d0c752311e2ac92abad4db",
+    "eight_case_facts_file": "independent-r6-failure-replacement-facts.json",
+    "eight_case_facts_sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+    "inspected_code": {
+      "tools/pihier/students.py": {
+        "sha256": "7b505ebad4d51e81fa1b830086c8f9ba19e9ceb8cd675ab36619d48480ba16db",
+        "producer_commit": "079d9a05c001e000d3d544f6090aabdf25ac805d",
+        "inspected_functions": [
+          {
+            "name": "apply_relation_evidence",
+            "line": 204,
+            "end_line": 246
+          },
+          {
+            "name": "drop_hashless_sources",
+            "line": 311,
+            "end_line": 336
+          },
+          {
+            "name": "from_contexts",
+            "line": 339,
+            "end_line": 376
+          },
+          {
+            "name": "corrections",
+            "line": 774,
+            "end_line": 830
+          },
+          {
+            "name": "gather",
+            "line": 833,
+            "end_line": 888
+          }
+        ]
+      },
+      "tools/pihier/common.py": {
+        "sha256": "271a4b20dce79006d9398643e4405c5eb27d86b68c1d7fd43b0624cc1e25333f",
+        "producer_commit": "079d9a05c001e000d3d544f6090aabdf25ac805d",
+        "inspected_functions": [
+          {
+            "name": "source_year",
+            "line": 45,
+            "end_line": 61
+          },
+          {
+            "name": "best_sources",
+            "line": 205,
+            "end_line": 214
+          }
+        ]
+      },
+      "tools/pihier/identity.py": {
+        "sha256": "2852ac91bd30f1bcadd54cef20ea89912cb0bcc171137a8e1b3a593d66079cba",
+        "producer_commit": "079d9a05c001e000d3d544f6090aabdf25ac805d",
+        "inspected_functions": [
+          {
+            "name": "adviser_source_claims",
+            "line": 40,
+            "end_line": 150
+          },
+          {
+            "name": "adviser_anchor_basis",
+            "line": 162,
+            "end_line": 206
+          }
+        ]
+      },
+      "tools/pihier/links.py": {
+        "sha256": "09c591e201904de4e90f6514d234bd8564ae372973775b959b17859cbf15bbb4",
+        "producer_commit": "079d9a05c001e000d3d544f6090aabdf25ac805d",
+        "inspected_functions": [
+          {
+            "name": "student_relation_years",
+            "line": 92,
+            "end_line": 99
+          },
+          {
+            "name": "near_relation",
+            "line": 102,
+            "end_line": 105
+          }
+        ]
+      }
+    }
+  },
+  "structural_inventory_only": {
+    "legacy_member_pairs": 1129,
+    "member_pairs_with_academic_adviser2026": 1128,
+    "PIs_with_academic_adviser2026": 113,
+    "academic_adviser_relations": 2475,
+    "academic_adviser_relations_dated2026": 2018,
+    "qualification": "These are independently recomputed counts, not independent source judgments or authorization to alter all1129 records."
+  },
+  "builder_findings": [
+    {
+      "id": "B1",
+      "function": "students.from_contexts",
+      "finding": "The wrong2026 dates already exist as raw academic_adviser.year. The builder does not derive these years from fetched_at here: it copies c.years, else c.year, verbatim into native relation.years. It accepts every context type containing advis, including source_advising_context. Raw period=unresolved and observedYear/sourceCapture semantics are omitted."
+    },
+    {
+      "id": "B2",
+      "function": "students.from_contexts / common.best_sources",
+      "finding": "Aggregate source_advising_context years mix school roster observations and later alumni/bibliography capture years. They are not validated programme intervals. best_sources defaults to two fragments, losing later context sources from the emitted relation while leaving the aggregate dates. Preserve the full original collection separately."
+    },
+    {
+      "id": "B3",
+      "function": "students.apply_relation_evidence",
+      "finding": "Runs after corrections. It can replace missing/empty source quotes and hashes with a recaptured carrier, retaining original_sha256 and recapture metadata, but it never reevaluates existing relation years. A source naming both people can be a coauthored publication rather than a thesis/adviser record; hash/quote availability alone is not temporal or relationship verification."
+    },
+    {
+      "id": "B4",
+      "function": "students.drop_hashless_sources",
+      "finding": "Checks hash syntax, not byte availability, person-local date truth, or whether a cited carrier contains the target thesis. Missing originals/unmatched carriers can therefore survive the structural filter. Do not describe a retained64hexhash as independent original verification."
+    },
+    {
+      "id": "B5",
+      "function": "students.corrections/gather",
+      "finding": "The audited replace_sources action replaces the entire member relation list with one relation, optionally replacing global roles. That can erase independent earlier/later membership/staff/thesis episodes if used without a complete multi-episode postimage. The existing guard hashes the whole pre-correction member after native identity merges, before recapture; an emitted native hash is not necessarily that guard."
+    },
+    {
+      "id": "B6",
+      "function": "links.student_relation_years / links.near_relation",
+      "finding": "Dates are scientifically active: untyped legacy relation years still feed the student timing window when global roles are student-like, including after another explicit student-role relation exists. Clearing a legacy years list to[] can leave an unrestricted timing test when no other dates remain. Staff/postdoc episodes are already excluded from the student window when typed accurately; do not flatten them into a doctorate interval."
+    },
+    {
+      "id": "B7",
+      "function": "identity.adviser_source_claims / adviser_anchor_basis",
+      "finding": "Legacy adviser relation types can influence advisory-anchor eligibility. A degree-labelled group membership or bibliographic coauthorship is not automatically personal advising. Preserve explicit named thesis directorship when verified, while keeping observation-only/collaborator provenance out of active adviser claims. Existing explicit membership selectors retain their source-level distinction."
+    }
+  ],
+  "isolated_read_only_semantics_checks": {
+    "functions_AST_identical_to_pinned_R6_producer": true,
+    "empty_legacy_dates_permit_year2026": true,
+    "explicit_completed_degree2016_permits_year2026": false,
+    "leaving_aggregate_context_observation2020_still_permits_year2023": true,
+    "explicit_completed_degree2016_permits_year2023": false,
+    "qualification": "Pure in-memory examples through unchanged R6 link functions; no scientific inputs or verdicts edited."
+  },
+  "source_safe_repair_semantics": [
+    {
+      "kind": "source_observation",
+      "safe_meaning": "Preserve source URL/original hash, original context type/advisers/unit, fetched_at/date, archive stamp, original quote/extracted observation, recapture mapping and unresolved status as immutable provenance. An observation date belongs to source acquisition, not automatically to student/adviser membership.",
+      "limit": "Do not leave observational dates in an active relationship years array merely to retain provenance. Do not encode inactive provenance under another context type containing advis without an explicit ingestion boundary, because from_contexts would ingest it again."
+    },
+    {
+      "kind": "completed_doctoral_membership_point",
+      "safe_meaning": "Use a recovered owned same-PI PastEPFLPhDStudents/French equivalent person-local name/year as a completed-degree membership point at that exact year, with alumni role/status. Preserve whether source says codirector.",
+      "limit": "No programme start or continuous span is established. No automatic current student or sole-personal-adviser assertion. No cross-PI full-name merge; source owner, full name, school and PI year window still apply."
+    },
+    {
+      "kind": "current_or_historical_lab_membership_observation",
+      "safe_meaning": "Keep separately recovered current-role captures/explicit dated group episodes, including legitimate later staff/postdoc episodes, at their own source-supported dates and roles. An alumni completion does not prove all later nonmembership.",
+      "limit": "A raw membership_observation label, aggregate person.years, or later mention in an alumni list is not itself proof of a fresh member episode. Distinguish same-page departures/stale grids and source scope."
+    },
+    {
+      "kind": "real_thesis_adviser_fact",
+      "safe_meaning": "Preserve verified same-record author, title/DOI and named thesis director/adviser. Keep thesis publication/issue, presentation/defence and degree-conferral events distinct when their dates differ or their exact meanings are not established.",
+      "limit": "Do not remove a genuine adviser relation merely because a capture-derived date was wrong. Conversely, a coauthored chapter, paper, title occurrence, unrelated MARC record or bibliographic year is not a new PI/student membership episode."
+    },
+    {
+      "kind": "unknown_or_conflicting_relationship_date",
+      "safe_meaning": "Preserve original evidence/events and make the unresolved claim explicit. Admit only independently supported in-window membership/degree episodes; use the existing hold mechanism where a date-sensitive admission lacks such proof.",
+      "limit": "Do not turn an unresolved active relation into an undated unrestricted membership by setting years=[]; no inferred programme span, publication-to-membership conversion, or capture-year substitution."
+    }
+  ],
+  "eight_failed_raw_context_reviews": [
+    {
+      "sample_index": 1,
+      "name": "Anastasia Ailamaki | Iraklis Psaroudakis",
+      "person": "epfl_person_d8b81c5e6bb35674b01e",
+      "raw_person_roles": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "raw_person_years": [
+        2016,
+        2020
+      ],
+      "raw_contexts": [
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_dias",
+          "advisors": [
+            "Anastasia Ailamaki"
+          ],
+          "years": [
+            2016,
+            2020
+          ],
+          "period": "unresolved",
+          "raw_context_index": 0,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:57.405107+00:00",
+              "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/anastasia.ailamaki?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:38:03.463632+00:00",
+              "sha256": "31572a8203e392e65c051775db59680fce4bfb24c73eecc1de0a7e46f3a2f5a7",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/150900",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:41:16.503163+00:00",
+              "sha256": "3504e322013b48434dea8566712dc5ee10609d97a9f195c94a622ffbbcd42079",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/150900",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T04:41:16.503163+00:00",
+              "sha256": "3504e322013b48434dea8566712dc5ee10609d97a9f195c94a622ffbbcd42079",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "a50f596b4f29d44171e0a8576416606643b6e511d741baa7cde9bf64c1aa6623"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Anastasia Ailamaki",
+          "year": 2020,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 1,
+          "raw_sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "capture": "20201111095842"
+            }
+          ],
+          "raw_context_canonical_sha256": "cf481617c9380fdfe1860287c9d28952d60527b515260d4482e4b8d4cc864f17"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Anastasia Ailamaki",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 2,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/anastasia.ailamaki?lang=en",
+              "fetched_at": "2026-10-19T03:38:03.463632+00:00",
+              "sha256": "31572a8203e392e65c051775db59680fce4bfb24c73eecc1de0a7e46f3a2f5a7",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "77d74039bf6a6c71c79ad54fa531c14d0d2c8f75dbc70087f4bdabf59aa4fe2d"
+        },
+        {
+          "type": "membership_observation",
+          "unit": "epfl_unit_dias",
+          "advisor": "",
+          "year": 2017,
+          "role": "other",
+          "period": "unresolved",
+          "raw_context_index": 3,
+          "raw_sources": [
+            {
+              "kind": "lab_page_wayback",
+              "url": "https://web.archive.org/web/20170623201610id_/http://dias.epfl.ch/people",
+              "fetched_at": "2026-10-19T03:58:50.629860+00:00",
+              "sha256": "aa0ecfa1ac1abc1a6eacdc03f798173ffff121b1bde6e721dbbe43f6a9107934",
+              "capture": "20170623201610"
+            }
+          ],
+          "raw_context_canonical_sha256": "f2d4f9eea65ce45945b23ddf13bbb721f00fc53b0510d7bd91377331eb085b68"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Anastasia Ailamaki",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 4,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/150900",
+              "fetched_at": "2026-10-19T04:41:16.503163+00:00",
+              "sha256": "3504e322013b48434dea8566712dc5ee10609d97a9f195c94a622ffbbcd42079",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "b8bba6c992700b8182503b817c61b1905aae900b26553efa5524553b8549e76a"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Anastasia Ailamaki",
+          "year": 2016,
+          "role": "Scaling Up Concurrent Analytical Workloads on Multi-Core Servers",
+          "period": "unresolved",
+          "raw_context_index": 5,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/150900",
+              "fetched_at": "2026-10-19T04:41:16.503163+00:00",
+              "sha256": "3504e322013b48434dea8566712dc5ee10609d97a9f195c94a622ffbbcd42079",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "3343fd65f5eae6abd7ef7fdd50949345fd7de11ddab47b725a34cf6e4bad3230"
+        }
+      ],
+      "source_safe_replacement_facts_ref": {
+        "file": "independent-r6-failure-replacement-facts.json",
+        "sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+        "relationship_date_status": "explicit_owned_completed_degree_year"
+      },
+      "temporal_assertions_rejected_in_r6": {
+        "source_derived_membership_or_adviser_years": [
+          2020,
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "native_claims": [
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "Scaling Up Concurrent Analytical Workloads on Multi-Core Servers",
+          "years": [
+            2016
+          ]
+        },
+        {
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2016,
+            2016
+          ]
+        }
+      ],
+      "status": "Original R6 failure remains unchanged/unfixed. Contexts shown are literal collection provenance, not independent truth judgments for every source."
+    },
+    {
+      "sample_index": 28,
+      "name": "Martin Vetterli | Golnooshsadat Elhami",
+      "person": "epfl_person_8f6b7187c52d23a1306a",
+      "raw_person_roles": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "raw_person_years": [
+        2016,
+        2017,
+        2018,
+        2020,
+        2021
+      ],
+      "raw_contexts": [
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_lcav1",
+          "advisors": [
+            "Martin Vetterli",
+            "Adam James Scholefield"
+          ],
+          "years": [
+            2016,
+            2017,
+            2018,
+            2020,
+            2021
+          ],
+          "period": "unresolved",
+          "raw_context_index": 0,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:48.102110+00:00",
+              "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:57.405107+00:00",
+              "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20171205061005id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:07.765708+00:00",
+              "sha256": "bdde268e0ad41dccf375ff5f2a5385ef4cf5b29bd028d1a7e694ceb4e05a3727",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20180205095357id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:17.389304+00:00",
+              "sha256": "945be6772991df183c7af0b76108a66d91bf7e0f641844a4377bf6bfd4beed8c",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201117164256id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:27.811666+00:00",
+              "sha256": "e71dc19d3879ad9ea575171c9430c55d925ac989d27413d44d02542d0d66de42",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20211201035625id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:35:57.573862+00:00",
+              "sha256": "b51781112e4c479d315b37c0efd297fb1725d15c98676c41897e69cb8bb8e810",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/107537?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:37:05.755684+00:00",
+              "sha256": "087fa1efd8e58e861022937277105c097e1c2437dae58d7e92733915e7240a86",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/martin.vetterli?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:41:48.321626+00:00",
+              "sha256": "290ff8ddc2e1c623cbfedfd7c90dc67b058acacb69487d6171048fb9f8eab956",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/66600",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:59:05.041371+00:00",
+              "sha256": "e246c6c3cad848c4ef02e3d218c4d80bbb8d6acc5a7e91eef04ddf8e0fb56a70",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/66600",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T03:59:05.041371+00:00",
+              "sha256": "e246c6c3cad848c4ef02e3d218c4d80bbb8d6acc5a7e91eef04ddf8e0fb56a70",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "2bd62778d7b68a8358c0bf06629294f8dee844da980462019a6252d68233cdce"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Martin Vetterli",
+          "year": 2021,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 1,
+          "raw_sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20211201035625id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:35:57.573862+00:00",
+              "sha256": "b51781112e4c479d315b37c0efd297fb1725d15c98676c41897e69cb8bb8e810",
+              "capture": "20211201035625"
+            }
+          ],
+          "raw_context_canonical_sha256": "fc5886e97c5d03904ab022843e2e40013808a90981d7463f99cb82709635d24a"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Adam James Scholefield",
+          "year": 2021,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 2,
+          "raw_sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20211201035625id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:35:57.573862+00:00",
+              "sha256": "b51781112e4c479d315b37c0efd297fb1725d15c98676c41897e69cb8bb8e810",
+              "capture": "20211201035625"
+            }
+          ],
+          "raw_context_canonical_sha256": "b8fda793069d873c18be122a1e47c46255afb162a3df9079f3fc209df81ab59e"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Martin Vetterli",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 3,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/107537?lang=en",
+              "fetched_at": "2026-10-19T03:37:05.755684+00:00",
+              "sha256": "087fa1efd8e58e861022937277105c097e1c2437dae58d7e92733915e7240a86",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "e916757f4b14e6df84a5dd0b88261d9555291999755b68e2b5eee17f8f661063"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Martin Vetterli",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 4,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/martin.vetterli?lang=en",
+              "fetched_at": "2026-10-19T03:41:48.321626+00:00",
+              "sha256": "290ff8ddc2e1c623cbfedfd7c90dc67b058acacb69487d6171048fb9f8eab956",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "fb6b3aa32b208cc9762ed99cae64d13a6329ce953c76f4f9cb5d1d7b45215ba0"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Martin Vetterli",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 5,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/66600",
+              "fetched_at": "2026-10-19T03:59:05.041371+00:00",
+              "sha256": "e246c6c3cad848c4ef02e3d218c4d80bbb8d6acc5a7e91eef04ddf8e0fb56a70",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "c5e0ddc64f8891ddf4a5c347cf9adc55c0423294a15a966f7be33e893b10fb8d"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Adam James Scholefield",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 6,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/66600",
+              "fetched_at": "2026-10-19T03:59:05.041371+00:00",
+              "sha256": "e246c6c3cad848c4ef02e3d218c4d80bbb8d6acc5a7e91eef04ddf8e0fb56a70",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "c2aec9ef1ab90e74a78b81d256023c176bf59f95b5d8c3be9ac7630ae536aa44"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Martin Vetterli",
+          "year": 2021,
+          "role": "Uncertain Sampling with Certain Priors",
+          "period": "unresolved",
+          "raw_context_index": 7,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/66600",
+              "fetched_at": "2026-10-19T03:59:05.041371+00:00",
+              "sha256": "e246c6c3cad848c4ef02e3d218c4d80bbb8d6acc5a7e91eef04ddf8e0fb56a70",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "83b55e365ca96bfeab371c2979458be8ad17d713528b49f428525863318de856"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Adam James Scholefield",
+          "year": 2021,
+          "role": "Uncertain Sampling with Certain Priors",
+          "period": "unresolved",
+          "raw_context_index": 8,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/66600",
+              "fetched_at": "2026-10-19T03:59:05.041371+00:00",
+              "sha256": "e246c6c3cad848c4ef02e3d218c4d80bbb8d6acc5a7e91eef04ddf8e0fb56a70",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "dda45dfbdff372b06803c2c94d2dba60db877099b8b7af86fca87e4421df3137"
+        }
+      ],
+      "source_safe_replacement_facts_ref": {
+        "file": "independent-r6-failure-replacement-facts.json",
+        "sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+        "relationship_date_status": "explicit_owned_completed_degree_year"
+      },
+      "temporal_assertions_rejected_in_r6": {
+        "source_derived_membership_or_adviser_years": [
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "native_claims": [
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2020,
+            2021
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2021
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "Uncertain Sampling with Certain Priors",
+          "years": [
+            2021
+          ]
+        },
+        {
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2021,
+            2021
+          ]
+        }
+      ],
+      "status": "Original R6 failure remains unchanged/unfixed. Contexts shown are literal collection provenance, not independent truth judgments for every source."
+    },
+    {
+      "sample_index": 33,
+      "name": "Paolo Ienne | Grace Zgheib",
+      "person": "epfl_person_f2eed538f6413ef04876",
+      "raw_person_roles": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "raw_person_years": [
+        2016,
+        2017,
+        2020
+      ],
+      "raw_contexts": [
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_lap",
+          "advisors": [
+            "Paolo Ienne"
+          ],
+          "years": [
+            2016,
+            2017,
+            2020
+          ],
+          "period": "unresolved",
+          "raw_context_index": 0,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:48.102110+00:00",
+              "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:57.405107+00:00",
+              "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/101954?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:36:51.026967+00:00",
+              "sha256": "b1c75b7901ebe3cef61fc310bb796c9e78f931adef72352f0ca26c89cccc42b0",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/paolo.ienne?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:42:58.427675+00:00",
+              "sha256": "d6bfef017941371c82c373ad376193e4f7f3aaba58e1f2a3c2b3f33612923332",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/119900",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:25:45.493226+00:00",
+              "sha256": "fa1e543962206f065b695823ebe5c75becb15843cd100ac93b883ae2a0a8d78d",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/119900",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T04:25:45.493226+00:00",
+              "sha256": "fa1e543962206f065b695823ebe5c75becb15843cd100ac93b883ae2a0a8d78d",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "778fc706c0f26adf30484f6dc6b7df8787d39fbc74aadcf5e8d8ca4ac9c0cdb3"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Paolo Ienne",
+          "year": 2020,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 1,
+          "raw_sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "capture": "20201111095842"
+            }
+          ],
+          "raw_context_canonical_sha256": "40ab7a1ed27cd1b2738af6d9db1a3104fcc2220ab20000369c134e31120857b5"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Paolo Ienne",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 2,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/101954?lang=en",
+              "fetched_at": "2026-10-19T03:36:51.026967+00:00",
+              "sha256": "b1c75b7901ebe3cef61fc310bb796c9e78f931adef72352f0ca26c89cccc42b0",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "a85af979dc775446094fb2d7a6f68dc964392e474a84257604052e9f9af443ce"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Paolo Ienne",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 3,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/paolo.ienne?lang=en",
+              "fetched_at": "2026-10-19T03:42:58.427675+00:00",
+              "sha256": "d6bfef017941371c82c373ad376193e4f7f3aaba58e1f2a3c2b3f33612923332",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "4bd1bafbe0527896f8bc3913db05827dbf14374b86b31c0c512f659da3fe1621"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Paolo Ienne",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 4,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/119900",
+              "fetched_at": "2026-10-19T04:25:45.493226+00:00",
+              "sha256": "fa1e543962206f065b695823ebe5c75becb15843cd100ac93b883ae2a0a8d78d",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "b40589c370d31d3b7098e47ef8228e940aa76e10dda12863e22f88ad19b39d54"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Paolo Ienne",
+          "year": 2017,
+          "role": "Leading the Blind : Automated Transistor-Level Modeling for FPGA Architects",
+          "period": "unresolved",
+          "raw_context_index": 5,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/119900",
+              "fetched_at": "2026-10-19T04:25:45.493226+00:00",
+              "sha256": "fa1e543962206f065b695823ebe5c75becb15843cd100ac93b883ae2a0a8d78d",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "08e2db2afa3578f912dfbb2333225408bce168635bbce2001e52cd9638d2d000"
+        }
+      ],
+      "source_safe_replacement_facts_ref": {
+        "file": "independent-r6-failure-replacement-facts.json",
+        "sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+        "relationship_date_status": "explicit_owned_completed_degree_year"
+      },
+      "temporal_assertions_rejected_in_r6": {
+        "source_derived_membership_or_adviser_years": [
+          2020,
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "native_claims": [
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "Leading the Blind : Automated Transistor-Level Modeling for FPGA Architects",
+          "years": [
+            2017
+          ]
+        },
+        {
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2017,
+            2017
+          ]
+        }
+      ],
+      "status": "Original R6 failure remains unchanged/unfixed. Contexts shown are literal collection provenance, not independent truth judgments for every source."
+    },
+    {
+      "sample_index": 35,
+      "name": "Pascal Frossard | Guillermo Ortiz Jimenez",
+      "person": "epfl_person_14c9c88c943b64f7df61",
+      "raw_person_roles": [
+        "phd_alumnus"
+      ],
+      "raw_person_years": [
+        2023
+      ],
+      "raw_contexts": [
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_pascal_frossard_group",
+          "advisors": [
+            "Pascal Frossard"
+          ],
+          "years": [
+            2023
+          ],
+          "period": "unresolved",
+          "raw_context_index": 0,
+          "raw_sources": [
+            {
+              "url": "https://people.epfl.ch/pascal.frossard?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:43:03.938331+00:00",
+              "sha256": "4513a07a92d3700410c3932f765739af35c7851e6077d7b94e863462f431f857",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/76000",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:03:47.381556+00:00",
+              "sha256": "8675199dcc69d4f73a01d4adc8f6c4d03a34f53fb3448560fae93d3f5476457d",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/76000",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T04:03:47.381556+00:00",
+              "sha256": "8675199dcc69d4f73a01d4adc8f6c4d03a34f53fb3448560fae93d3f5476457d",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "df7b6e95ed4c0bc4fccb1254ef20d5495678ec9de56428f3c4af071069c59a1b"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Pascal Frossard",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 1,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/pascal.frossard?lang=en",
+              "fetched_at": "2026-10-19T03:43:03.938331+00:00",
+              "sha256": "4513a07a92d3700410c3932f765739af35c7851e6077d7b94e863462f431f857",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "506a995a6b7196c2712848cf619093aaafb13774ad83eda8e62a63c505384973"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Pascal Frossard",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 2,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/76000",
+              "fetched_at": "2026-10-19T04:03:47.381556+00:00",
+              "sha256": "8675199dcc69d4f73a01d4adc8f6c4d03a34f53fb3448560fae93d3f5476457d",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "79c88ab16972e73eabe6b48b87ec6233052802cd0ca76cd43e12d01279467661"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Pascal Frossard",
+          "year": 2023,
+          "role": "The inductive bias of deep learning: Connecting weights and functions",
+          "period": "unresolved",
+          "raw_context_index": 3,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/76000",
+              "fetched_at": "2026-10-19T04:03:47.381556+00:00",
+              "sha256": "8675199dcc69d4f73a01d4adc8f6c4d03a34f53fb3448560fae93d3f5476457d",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "4934879477e7ccb45112d0dd74b44b3084a68ff4f60ba0e2191abf66b07d99a8"
+        }
+      ],
+      "source_safe_replacement_facts_ref": {
+        "file": "independent-r6-failure-replacement-facts.json",
+        "sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+        "relationship_date_status": "explicit_owned_completed_degree_year"
+      },
+      "temporal_assertions_rejected_in_r6": {
+        "source_derived_membership_or_adviser_years": [
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "native_claims": [
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2023
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "The inductive bias of deep learning: Connecting weights and functions",
+          "years": [
+            2023
+          ]
+        },
+        {
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2023,
+            2023
+          ]
+        }
+      ],
+      "status": "Original R6 failure remains unchanged/unfixed. Contexts shown are literal collection provenance, not independent truth judgments for every source."
+    },
+    {
+      "sample_index": 36,
+      "name": "Pascal Frossard | Seyed Mohsen Moosavi Dezfooli",
+      "person": "epfl_person_5cbf85fed890d3c217fd",
+      "raw_person_roles": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "raw_person_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "raw_contexts": [
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_pascal_frossard_group",
+          "advisors": [
+            "Pascal Frossard"
+          ],
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020
+          ],
+          "period": "unresolved",
+          "raw_context_index": 0,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:48.102110+00:00",
+              "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:57.405107+00:00",
+              "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20171205061005id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:07.765708+00:00",
+              "sha256": "bdde268e0ad41dccf375ff5f2a5385ef4cf5b29bd028d1a7e694ceb4e05a3727",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20180205095357id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:17.389304+00:00",
+              "sha256": "945be6772991df183c7af0b76108a66d91bf7e0f641844a4377bf6bfd4beed8c",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/pascal.frossard?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:43:03.938331+00:00",
+              "sha256": "4513a07a92d3700410c3932f765739af35c7851e6077d7b94e863462f431f857",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/169700",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:51:42.981600+00:00",
+              "sha256": "f432c664d208ce67f4ddba3132ec2a5d0b90431e59c0ff0eb492c4215da2e602",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/169700",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T04:51:42.981600+00:00",
+              "sha256": "f432c664d208ce67f4ddba3132ec2a5d0b90431e59c0ff0eb492c4215da2e602",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "206c8a24d69c85f50f926f1b4ccb67d63f72e1e32b1c8267c40c61b5e011389e"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Pascal Frossard",
+          "year": 2020,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 1,
+          "raw_sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "capture": "20201111095842"
+            }
+          ],
+          "raw_context_canonical_sha256": "ba03a1eaee8754857ec74578d87a48532763f70612b6bdcc34535cebba13aa45"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Pascal Frossard",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 2,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/pascal.frossard?lang=en",
+              "fetched_at": "2026-10-19T03:43:03.938331+00:00",
+              "sha256": "4513a07a92d3700410c3932f765739af35c7851e6077d7b94e863462f431f857",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "506a995a6b7196c2712848cf619093aaafb13774ad83eda8e62a63c505384973"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Pascal Frossard",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 3,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/169700",
+              "fetched_at": "2026-10-19T04:51:42.981600+00:00",
+              "sha256": "f432c664d208ce67f4ddba3132ec2a5d0b90431e59c0ff0eb492c4215da2e602",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "cfe39a7a052a320a5f5b4d752d118cd912fafd1ca0560f40199e5633ed9b1c55"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Pascal Frossard",
+          "year": 2019,
+          "role": "Geometry of adversarial robustness of deep networks: methods and applications",
+          "period": "unresolved",
+          "raw_context_index": 4,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/169700",
+              "fetched_at": "2026-10-19T04:51:42.981600+00:00",
+              "sha256": "f432c664d208ce67f4ddba3132ec2a5d0b90431e59c0ff0eb492c4215da2e602",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "5c14c32f999b2ad686043fe4dfc384ea387fd66060e6991e9aea47142d3b31b9"
+        }
+      ],
+      "source_safe_replacement_facts_ref": {
+        "file": "independent-r6-failure-replacement-facts.json",
+        "sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+        "relationship_date_status": "explicit_owned_completed_degree_year"
+      },
+      "temporal_assertions_rejected_in_r6": {
+        "source_derived_membership_or_adviser_years": [
+          2020,
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "native_claims": [
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "Geometry of adversarial robustness of deep networks: methods and applications",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2019,
+            2019
+          ]
+        }
+      ],
+      "status": "Original R6 failure remains unchanged/unfixed. Contexts shown are literal collection provenance, not independent truth judgments for every source."
+    },
+    {
+      "sample_index": 42,
+      "name": "Rachid Guerraoui | Matteo Monti",
+      "person": "epfl_person_f1271fb6253d443b16fc",
+      "raw_person_roles": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "raw_person_years": [
+        2017,
+        2018,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "raw_contexts": [
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_dcl",
+          "advisors": [
+            "Rachid Guerraoui"
+          ],
+          "years": [
+            2017,
+            2018,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "period": "unresolved",
+          "raw_context_index": 0,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20171205061005id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:07.765708+00:00",
+              "sha256": "bdde268e0ad41dccf375ff5f2a5385ef4cf5b29bd028d1a7e694ceb4e05a3727",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20180205095357id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:17.389304+00:00",
+              "sha256": "945be6772991df183c7af0b76108a66d91bf7e0f641844a4377bf6bfd4beed8c",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201117164256id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:27.811666+00:00",
+              "sha256": "e71dc19d3879ad9ea575171c9430c55d925ac989d27413d44d02542d0d66de42",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20211122204139id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:38.093196+00:00",
+              "sha256": "84ee6a1c82ad4f15f73ca1f47efbe1336e98ba50491bb1cb9556b904493600d3",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20221003145348id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:47.561236+00:00",
+              "sha256": "87ff85791d8c42dc1f5268705ee6f84c423f3293dc84620175ab375874cea2ee",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20231210075308id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:57.417509+00:00",
+              "sha256": "b5a083d892b8f02d9f1fab17cd7f417d499643981b602368476184119d6e49cd",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20241005055511id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:36:27.470379+00:00",
+              "sha256": "18690622ddb66261ab23f6ebfd625e33862b81586ad0837569160be6ee42ddec",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/rachid.guerraoui?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:43:31.249998+00:00",
+              "sha256": "25f2060790938f1ca70d011593a610b143cb6ad11a2f904bb5ce97437f8655ac",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20230205114746id_/https://dcl.epfl.ch/site/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:16:13.138822+00:00",
+              "sha256": "e65a62a6166674829b14a72b60a7fc3a0e1803ee56e87168118271d20f45fc1e",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/99900",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:15:44.808147+00:00",
+              "sha256": "9edca7976bde17e41c62c0a25d397081e71d00073dae5b72d8076e5aced2df03",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/99900",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T04:15:44.808147+00:00",
+              "sha256": "9edca7976bde17e41c62c0a25d397081e71d00073dae5b72d8076e5aced2df03",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20200922023536id_/https://dcl.epfl.ch/site/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:15:42.371316+00:00",
+              "sha256": "67a334501a6e21b6f4b2e26f9a9b6393c35c2d3bc91127d64cb95a534d74b73a",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20210120042756id_/https://dcl.epfl.ch/site/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:15:52.468979+00:00",
+              "sha256": "6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20220125144056id_/https://dcl.epfl.ch/site/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:16:02.250306+00:00",
+              "sha256": "df4a18375d36284fc6f99d40d04d434646769652fd7da619f11aa7f470a523be",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "94a5daaa61d54ff74a11572b065c1f079889dae1b3add6af292e8af62027ed62"
+        },
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_lpd",
+          "advisors": [
+            "Rachid Guerraoui"
+          ],
+          "years": [
+            2017,
+            2018,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "period": "unresolved",
+          "raw_context_index": 1,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20171205061005id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:07.765708+00:00",
+              "sha256": "bdde268e0ad41dccf375ff5f2a5385ef4cf5b29bd028d1a7e694ceb4e05a3727",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20180205095357id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:17.389304+00:00",
+              "sha256": "945be6772991df183c7af0b76108a66d91bf7e0f641844a4377bf6bfd4beed8c",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201117164256id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:27.811666+00:00",
+              "sha256": "e71dc19d3879ad9ea575171c9430c55d925ac989d27413d44d02542d0d66de42",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20211122204139id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:38.093196+00:00",
+              "sha256": "84ee6a1c82ad4f15f73ca1f47efbe1336e98ba50491bb1cb9556b904493600d3",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20221003145348id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:47.561236+00:00",
+              "sha256": "87ff85791d8c42dc1f5268705ee6f84c423f3293dc84620175ab375874cea2ee",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20231210075308id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-phd-students/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:57.417509+00:00",
+              "sha256": "b5a083d892b8f02d9f1fab17cd7f417d499643981b602368476184119d6e49cd",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20241005055511id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:36:27.470379+00:00",
+              "sha256": "18690622ddb66261ab23f6ebfd625e33862b81586ad0837569160be6ee42ddec",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/rachid.guerraoui?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:43:31.249998+00:00",
+              "sha256": "25f2060790938f1ca70d011593a610b143cb6ad11a2f904bb5ce97437f8655ac",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20230205114746id_/https://dcl.epfl.ch/site/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:16:13.138822+00:00",
+              "sha256": "e65a62a6166674829b14a72b60a7fc3a0e1803ee56e87168118271d20f45fc1e",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/99900",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:15:44.808147+00:00",
+              "sha256": "9edca7976bde17e41c62c0a25d397081e71d00073dae5b72d8076e5aced2df03",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/99900",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T04:15:44.808147+00:00",
+              "sha256": "9edca7976bde17e41c62c0a25d397081e71d00073dae5b72d8076e5aced2df03",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20200922023536id_/https://dcl.epfl.ch/site/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:15:42.371316+00:00",
+              "sha256": "67a334501a6e21b6f4b2e26f9a9b6393c35c2d3bc91127d64cb95a534d74b73a",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20210120042756id_/https://dcl.epfl.ch/site/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:15:52.468979+00:00",
+              "sha256": "6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20220125144056id_/https://dcl.epfl.ch/site/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:16:02.250306+00:00",
+              "sha256": "df4a18375d36284fc6f99d40d04d434646769652fd7da619f11aa7f470a523be",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "efade002eb187ab990a92beebb90bd4e4afd2b9990e5b89bddfd1a423a45d496"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Rachid Guerraoui",
+          "year": 2024,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 2,
+          "raw_sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20241005055511id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:36:27.470379+00:00",
+              "sha256": "18690622ddb66261ab23f6ebfd625e33862b81586ad0837569160be6ee42ddec",
+              "capture": "20241005055511"
+            }
+          ],
+          "raw_context_canonical_sha256": "8bd2c2edfeb2c8f3675680dda7f652f162232b5134566cc64011f32a71a341df"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Rachid Guerraoui",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 3,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/rachid.guerraoui?lang=en",
+              "fetched_at": "2026-10-19T03:43:31.249998+00:00",
+              "sha256": "25f2060790938f1ca70d011593a610b143cb6ad11a2f904bb5ce97437f8655ac",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "53491e97c3dd227cc39e093eb4efdf1e55ff34334ab9a4f745eea0274f60e2f4"
+        },
+        {
+          "type": "membership_observation",
+          "unit": "epfl_unit_dcl",
+          "advisor": "",
+          "year": 2020,
+          "role": "phd_student",
+          "period": "unresolved",
+          "raw_context_index": 4,
+          "raw_sources": [
+            {
+              "kind": "lab_page_wayback",
+              "url": "https://web.archive.org/web/20200922023536id_/https://dcl.epfl.ch/site/people",
+              "fetched_at": "2026-10-19T04:15:42.371316+00:00",
+              "sha256": "67a334501a6e21b6f4b2e26f9a9b6393c35c2d3bc91127d64cb95a534d74b73a",
+              "capture": "20200922023536"
+            }
+          ],
+          "raw_context_canonical_sha256": "4cad95e44e8175d0701df98d006f76fd334ab21bbcd02a47315446db2155ddb2"
+        },
+        {
+          "type": "membership_observation",
+          "unit": "epfl_unit_dcl",
+          "advisor": "",
+          "year": 2021,
+          "role": "phd_student",
+          "period": "unresolved",
+          "raw_context_index": 5,
+          "raw_sources": [
+            {
+              "kind": "lab_page_wayback",
+              "url": "https://web.archive.org/web/20210120042756id_/https://dcl.epfl.ch/site/people",
+              "fetched_at": "2026-10-19T04:15:52.468979+00:00",
+              "sha256": "6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40",
+              "capture": "20210120042756"
+            }
+          ],
+          "raw_context_canonical_sha256": "78cb0366310f3b20391f4ca3f692c0874b7a7fd9889a53be848c3216f6a77a15"
+        },
+        {
+          "type": "membership_observation",
+          "unit": "epfl_unit_dcl",
+          "advisor": "",
+          "year": 2022,
+          "role": "phd_student",
+          "period": "unresolved",
+          "raw_context_index": 6,
+          "raw_sources": [
+            {
+              "kind": "lab_page_wayback",
+              "url": "https://web.archive.org/web/20220125144056id_/https://dcl.epfl.ch/site/people",
+              "fetched_at": "2026-10-19T04:16:02.250306+00:00",
+              "sha256": "df4a18375d36284fc6f99d40d04d434646769652fd7da619f11aa7f470a523be",
+              "capture": "20220125144056"
+            }
+          ],
+          "raw_context_canonical_sha256": "aa15c7683c797aae2d99dfde915608f04f71c25f83ece0df70ca8de328760f1a"
+        },
+        {
+          "type": "membership_observation",
+          "unit": "epfl_unit_dcl",
+          "advisor": "",
+          "year": 2023,
+          "role": "phd_student",
+          "period": "unresolved",
+          "raw_context_index": 7,
+          "raw_sources": [
+            {
+              "kind": "lab_page_wayback",
+              "url": "https://web.archive.org/web/20230205114746id_/https://dcl.epfl.ch/site/people",
+              "fetched_at": "2026-10-19T04:16:13.138822+00:00",
+              "sha256": "e65a62a6166674829b14a72b60a7fc3a0e1803ee56e87168118271d20f45fc1e",
+              "capture": "20230205114746"
+            }
+          ],
+          "raw_context_canonical_sha256": "874f0098d0bd167652a59cd2d7bdaa10bffbae6e5fcb8381349771a235f6804d"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Rachid Guerraoui",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 8,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/99900",
+              "fetched_at": "2026-10-19T04:15:44.808147+00:00",
+              "sha256": "9edca7976bde17e41c62c0a25d397081e71d00073dae5b72d8076e5aced2df03",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "674632dac8477fbbf41e5855e110faedb59cd29a1ac261243d0697da8b9b258a"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Rachid Guerraoui",
+          "year": 2024,
+          "role": "Planetary-Scale Byzantine Fault Tolerance",
+          "period": "unresolved",
+          "raw_context_index": 9,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/99900",
+              "fetched_at": "2026-10-19T04:15:44.808147+00:00",
+              "sha256": "9edca7976bde17e41c62c0a25d397081e71d00073dae5b72d8076e5aced2df03",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "a6520c9b2fb9aa2d9ebef44ab20cb61d43b296eb509edcc496b05bd5f48f67b8"
+        },
+        {
+          "unit": "epfl_unit_dcl",
+          "role": "phd_student",
+          "type": "direct_lab_membership",
+          "observedAt": "2026-10-19T04:15:42.371316+00:00",
+          "period": "unresolved",
+          "sourceUnitAcronym": "DCL",
+          "listingSection": "Team",
+          "sourceCapture": "20200922023536",
+          "observedYear": 2020,
+          "missingPairBeforeRepair": false,
+          "start": null,
+          "end": null,
+          "observedOn": "2026-10-19T04:15:42.371316+00:00",
+          "status": "observed_unspecified",
+          "raw_context_index": 10,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20200922023536id_/https://dcl.epfl.ch/site/people",
+              "kind": "lab_page_wayback",
+              "date": "2026-10-19T04:15:42.371316+00:00",
+              "sha256": "67a334501a6e21b6f4b2e26f9a9b6393c35c2d3bc91127d64cb95a534d74b73a",
+              "captureStatus": "original_response_rehashed",
+              "capture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/67a334501a6e21b6f4b2e26f9a9b6393c35c2d3bc91127d64cb95a534d74b73a.html",
+              "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/9b5a0f801e36291ee895683204de3e229fc55a4692e21f4aa1385acdae414c85.json",
+              "extractedSha256": "9b5a0f801e36291ee895683204de3e229fc55a4692e21f4aa1385acdae414c85",
+              "extractedKind": "source-specific parsed observation"
+            }
+          ],
+          "raw_context_canonical_sha256": "f62f70a6f871f7f88970e7b9c4e567e0f30543463591f647ba21462b20f846d8"
+        },
+        {
+          "unit": "epfl_unit_dcl",
+          "role": "phd_student",
+          "type": "direct_lab_membership",
+          "observedAt": "2026-10-19T04:15:52.468979+00:00",
+          "period": "unresolved",
+          "sourceUnitAcronym": "DCL",
+          "listingSection": "Team",
+          "sourceCapture": "20210120042756",
+          "observedYear": 2021,
+          "missingPairBeforeRepair": false,
+          "start": null,
+          "end": null,
+          "observedOn": "2026-10-19T04:15:52.468979+00:00",
+          "status": "observed_unspecified",
+          "raw_context_index": 11,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20210120042756id_/https://dcl.epfl.ch/site/people",
+              "kind": "lab_page_wayback",
+              "date": "2026-10-19T04:15:52.468979+00:00",
+              "sha256": "6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40",
+              "captureStatus": "original_response_rehashed",
+              "capture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/6f5d9d115a9d1f90db6f35763fe75077a01b4485cda51bf3c102e02eb48aad40.html",
+              "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/4fe14e5f4162f067940763dfbd389dea4ab3507afe4410cf09555dd816a4932e.json",
+              "extractedSha256": "4fe14e5f4162f067940763dfbd389dea4ab3507afe4410cf09555dd816a4932e",
+              "extractedKind": "source-specific parsed observation"
+            }
+          ],
+          "raw_context_canonical_sha256": "e8a98dc7d618638c6233abe4b9b85bd2855fd7cb96b7fe4a116aa909ad706e6d"
+        },
+        {
+          "unit": "epfl_unit_dcl",
+          "role": "phd_student",
+          "type": "direct_lab_membership",
+          "observedAt": "2026-10-19T04:16:02.250306+00:00",
+          "period": "unresolved",
+          "sourceUnitAcronym": "DCL",
+          "listingSection": "Team",
+          "sourceCapture": "20220125144056",
+          "observedYear": 2022,
+          "missingPairBeforeRepair": false,
+          "start": null,
+          "end": null,
+          "observedOn": "2026-10-19T04:16:02.250306+00:00",
+          "status": "observed_unspecified",
+          "raw_context_index": 12,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20220125144056id_/https://dcl.epfl.ch/site/people",
+              "kind": "lab_page_wayback",
+              "date": "2026-10-19T04:16:02.250306+00:00",
+              "sha256": "df4a18375d36284fc6f99d40d04d434646769652fd7da619f11aa7f470a523be",
+              "captureStatus": "original_response_rehashed",
+              "capture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/df4a18375d36284fc6f99d40d04d434646769652fd7da619f11aa7f470a523be.html",
+              "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/83cb27a33b500c80eec72f7ab221ff5e714cfff217e2d9c26eb07c859d015d34.json",
+              "extractedSha256": "83cb27a33b500c80eec72f7ab221ff5e714cfff217e2d9c26eb07c859d015d34",
+              "extractedKind": "source-specific parsed observation"
+            }
+          ],
+          "raw_context_canonical_sha256": "4bd96c7a609c751bedd710f71993e53cae07ff595f957a27c9261365c0eab4ab"
+        },
+        {
+          "unit": "epfl_unit_dcl",
+          "role": "phd_student",
+          "type": "direct_lab_membership",
+          "observedAt": "2026-10-19T04:16:13.138822+00:00",
+          "period": "unresolved",
+          "sourceUnitAcronym": "DCL",
+          "listingSection": "Team",
+          "sourceCapture": "20230205114746",
+          "observedYear": 2023,
+          "missingPairBeforeRepair": false,
+          "start": null,
+          "end": null,
+          "observedOn": "2026-10-19T04:16:13.138822+00:00",
+          "status": "observed_unspecified",
+          "raw_context_index": 13,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20230205114746id_/https://dcl.epfl.ch/site/people",
+              "kind": "lab_page_wayback",
+              "date": "2026-10-19T04:16:13.138822+00:00",
+              "sha256": "e65a62a6166674829b14a72b60a7fc3a0e1803ee56e87168118271d20f45fc1e",
+              "captureStatus": "original_response_rehashed",
+              "capture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/e65a62a6166674829b14a72b60a7fc3a0e1803ee56e87168118271d20f45fc1e.html",
+              "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/5ec38ec849aa0917f9935e3dc4bcde7cbf333a75e463dbc2b86225ecbc8aa4c5.json",
+              "extractedSha256": "5ec38ec849aa0917f9935e3dc4bcde7cbf333a75e463dbc2b86225ecbc8aa4c5",
+              "extractedKind": "source-specific parsed observation"
+            }
+          ],
+          "raw_context_canonical_sha256": "be718d9ffb293a7dd24f71ea5e1c63fdf2b7b2e4fd83a23a562b32e6d11e5463"
+        }
+      ],
+      "source_safe_replacement_facts_ref": {
+        "file": "independent-r6-failure-replacement-facts.json",
+        "sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+        "relationship_date_status": "explicit_owned_completed_degree_year"
+      },
+      "temporal_assertions_rejected_in_r6": {
+        "source_derived_membership_or_adviser_years": [
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "native_claims": [
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2017,
+            2018,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ]
+        },
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2017,
+            2018,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2024
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "Planetary-Scale Byzantine Fault Tolerance",
+          "years": [
+            2024
+          ]
+        },
+        {
+          "type": "direct_lab_membership",
+          "role": "phd_student",
+          "years": []
+        },
+        {
+          "type": "direct_lab_membership",
+          "role": "phd_student",
+          "years": []
+        },
+        {
+          "type": "direct_lab_membership",
+          "role": "phd_student",
+          "years": []
+        },
+        {
+          "type": "direct_lab_membership",
+          "role": "phd_student",
+          "years": []
+        },
+        {
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2018,
+            2024
+          ]
+        }
+      ],
+      "status": "Original R6 failure remains unchanged/unfixed. Contexts shown are literal collection provenance, not independent truth judgments for every source."
+    },
+    {
+      "sample_index": 43,
+      "name": "Ronan Boulic | Eray Molla",
+      "person": "epfl_person_981c375352054b5c9362",
+      "raw_person_roles": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "raw_person_years": [
+        2016,
+        2020
+      ],
+      "raw_contexts": [
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_ronan_boulic_group",
+          "advisors": [
+            "Ronan Boulic"
+          ],
+          "years": [
+            2016,
+            2020
+          ],
+          "period": "unresolved",
+          "raw_context_index": 0,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:57.405107+00:00",
+              "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/127900",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:29:46.007772+00:00",
+              "sha256": "98797d5632d0924b607a7a107aca84065ec2e1164e53cfa920276deb8f5670ed",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/127900",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T04:29:46.007772+00:00",
+              "sha256": "98797d5632d0924b607a7a107aca84065ec2e1164e53cfa920276deb8f5670ed",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "ec9bd54c3c1bbbb117f4adbb0d6df182ce89b4cd5784a059a3143b50e24846e2"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Ronan Boulic",
+          "year": 2020,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 1,
+          "raw_sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "capture": "20201111095842"
+            }
+          ],
+          "raw_context_canonical_sha256": "2595925af6f5e2cddf814a719b7575c839b06aff92cdc14bd1bf7594c79322bf"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Ronan Boulic",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 2,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/127900",
+              "fetched_at": "2026-10-19T04:29:46.007772+00:00",
+              "sha256": "98797d5632d0924b607a7a107aca84065ec2e1164e53cfa920276deb8f5670ed",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "48806b720d201633edd7a5aaaf5df61bc1e65b5cb8a976d26e8e44505d12bf5f"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Ronan Boulic",
+          "year": 2016,
+          "role": "Precise and Responsive Performance Animation for Embodied Immersive Interactions",
+          "period": "unresolved",
+          "raw_context_index": 3,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/127900",
+              "fetched_at": "2026-10-19T04:29:46.007772+00:00",
+              "sha256": "98797d5632d0924b607a7a107aca84065ec2e1164e53cfa920276deb8f5670ed",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "699c01ee928769ffe58d022fa687c64e28fe9644c306f41d69da383127f8be90"
+        }
+      ],
+      "source_safe_replacement_facts_ref": {
+        "file": "independent-r6-failure-replacement-facts.json",
+        "sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+        "relationship_date_status": "presentation_year_and_thesis_publication_year_are_distinct_not_resolved_as_same_membership_event"
+      },
+      "temporal_assertions_rejected_in_r6": {
+        "source_derived_membership_or_adviser_years": [
+          2020,
+          2021,
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "native_claims": [
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "Precise and Responsive Performance Animation for Embodied Immersive Interactions",
+          "years": [
+            2016
+          ]
+        },
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2021
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2021
+          ]
+        }
+      ],
+      "status": "Original R6 failure remains unchanged/unfixed. Contexts shown are literal collection provenance, not independent truth judgments for every source."
+    },
+    {
+      "sample_index": 45,
+      "name": "Sabine Süsstrunk | Marjan Shahpaski",
+      "person": "epfl_person_e8c6f7aca7062b5803f5",
+      "raw_person_roles": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "raw_person_years": [
+        2016,
+        2017,
+        2018,
+        2020
+      ],
+      "raw_contexts": [
+        {
+          "type": "source_advising_context",
+          "unit": "epfl_unit_ivrl",
+          "advisors": [
+            "Sabine Süsstrunk"
+          ],
+          "years": [
+            2016,
+            2017,
+            2018,
+            2020
+          ],
+          "period": "unresolved",
+          "raw_context_index": 0,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20161219031544id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:48.102110+00:00",
+              "sha256": "e40332e4d81d47c10e42c88ea4c6c5aecd2784d535a9ac8e145a00247c154473",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:57.405107+00:00",
+              "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20171205061005id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:07.765708+00:00",
+              "sha256": "bdde268e0ad41dccf375ff5f2a5385ef4cf5b29bd028d1a7e694ceb4e05a3727",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20180205095357id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:33:17.389304+00:00",
+              "sha256": "945be6772991df183c7af0b76108a66d91bf7e0f641844a4377bf6bfd4beed8c",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "quote": ""
+            },
+            {
+              "url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:43:49.185662+00:00",
+              "sha256": "93a400ea902c1d06bcc94d670b8f39232641251e2b1b8ee68b879557173c1610",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/151800",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:41:43.522733+00:00",
+              "sha256": "bab9d23b97e16981ff565f2c46ed7c68350a1f7684e4b5961f99b9f2d4edc3dd",
+              "quote": ""
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/151800",
+              "kind": "epfl_thesis",
+              "date": "2026-10-19T04:41:43.522733+00:00",
+              "sha256": "bab9d23b97e16981ff565f2c46ed7c68350a1f7684e4b5961f99b9f2d4edc3dd",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20170604221433id_/http://ivrl.epfl.ch/people",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T04:01:57.495105+00:00",
+              "sha256": "69983f357f4c80f146738ae6fb8c02fafc2f85238320e76e9cefab0a32944f37",
+              "quote": ""
+            }
+          ],
+          "raw_context_canonical_sha256": "f77b8ad02d8300f1c79ce96d9e52ec2518026d35d7a0c6410ad397adf44867f9"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Sabine Süsstrunk",
+          "year": 2020,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 1,
+          "raw_sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "capture": "20201111095842"
+            }
+          ],
+          "raw_context_canonical_sha256": "fe16bf34e4349978db39c2fe9e0286e315b4a6443276b5ba244be72bddfddec8"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Sabine Süsstrunk",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 2,
+          "raw_sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+              "fetched_at": "2026-10-19T03:43:49.185662+00:00",
+              "sha256": "93a400ea902c1d06bcc94d670b8f39232641251e2b1b8ee68b879557173c1610",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "c96c0a1bb9a90327cd2028088af9f9416c4a4600da57c5cae913b8ebff17f0ce"
+        },
+        {
+          "type": "membership_observation",
+          "unit": "epfl_unit_ivrl",
+          "advisor": "",
+          "year": 2017,
+          "role": "phd_student",
+          "period": "unresolved",
+          "raw_context_index": 3,
+          "raw_sources": [
+            {
+              "kind": "lab_page_wayback",
+              "url": "https://web.archive.org/web/20170604221433id_/http://ivrl.epfl.ch/people",
+              "fetched_at": "2026-10-19T04:01:57.495105+00:00",
+              "sha256": "69983f357f4c80f146738ae6fb8c02fafc2f85238320e76e9cefab0a32944f37",
+              "capture": "20170604221433"
+            }
+          ],
+          "raw_context_canonical_sha256": "886637610c79c98a2ea609995acffdffaa96b3213bafd046bc2a661e6b1d3af2"
+        },
+        {
+          "type": "academic_adviser",
+          "unit": null,
+          "advisor": "Sabine Süsstrunk",
+          "year": 2026,
+          "role": null,
+          "period": "unresolved",
+          "raw_context_index": 4,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/151800",
+              "fetched_at": "2026-10-19T04:41:43.522733+00:00",
+              "sha256": "bab9d23b97e16981ff565f2c46ed7c68350a1f7684e4b5961f99b9f2d4edc3dd",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "5340fca898250d147c5c82ecbccdf41e973aaae979d1123d2cd251c279cfe778"
+        },
+        {
+          "type": "thesis_adviser",
+          "unit": null,
+          "advisor": "Sabine Süsstrunk",
+          "year": 2020,
+          "role": "Precise and accurate image-based measurements of optical material properties",
+          "period": "unresolved",
+          "raw_context_index": 5,
+          "raw_sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/151800",
+              "fetched_at": "2026-10-19T04:41:43.522733+00:00",
+              "sha256": "bab9d23b97e16981ff565f2c46ed7c68350a1f7684e4b5961f99b9f2d4edc3dd",
+              "capture": null
+            }
+          ],
+          "raw_context_canonical_sha256": "a881d2db10d3980bd415416862d0285ca893f4df241dd7783de11c1369eef519"
+        },
+        {
+          "unit": "epfl_unit_ivrl",
+          "role": "phd_student",
+          "type": "direct_lab_membership",
+          "observedAt": "2026-10-19T04:01:57.495105+00:00",
+          "period": "unresolved",
+          "sourceUnitAcronym": "IVRL",
+          "listingSection": "Phd Students",
+          "sourceCapture": "20170604221433",
+          "observedYear": 2017,
+          "missingPairBeforeRepair": false,
+          "start": null,
+          "end": null,
+          "observedOn": "2026-10-19T04:01:57.495105+00:00",
+          "status": "observed_unspecified",
+          "raw_context_index": 6,
+          "raw_sources": [
+            {
+              "url": "https://web.archive.org/web/20170604221433id_/http://ivrl.epfl.ch/people",
+              "kind": "lab_page_wayback",
+              "date": "2026-10-19T04:01:57.495105+00:00",
+              "sha256": "69983f357f4c80f146738ae6fb8c02fafc2f85238320e76e9cefab0a32944f37",
+              "captureStatus": "original_response_not_retained",
+              "extractedCapture": "/n/fs/similarity/maxent-grpo/.research-sweeps/epfl-students-repair-20261019/evidence/7474ef65ed775ec4ae3c7c84177e3b042afad2482fa4cc0a30999daf99b7f8fc.json",
+              "extractedSha256": "7474ef65ed775ec4ae3c7c84177e3b042afad2482fa4cc0a30999daf99b7f8fc",
+              "extractedKind": "source-specific parsed observation"
+            }
+          ],
+          "raw_context_canonical_sha256": "c725761c2fc3b3a87df2fa340f97c945a4f3854ea2396f834d56890399525c75"
+        }
+      ],
+      "source_safe_replacement_facts_ref": {
+        "file": "independent-r6-failure-replacement-facts.json",
+        "sha256": "c147585afb4834dd591cefe7f673a0ee490c212218074237149b5b635278f776",
+        "relationship_date_status": "explicit_owned_completed_degree_year"
+      },
+      "temporal_assertions_rejected_in_r6": {
+        "source_derived_membership_or_adviser_years": [
+          2026
+        ],
+        "reason": "These native academic_adviser years were taken from later alumni/profile/bibliography observation, not a person-local current relationship or explicitly dated new lab episode. Keep original collection times as provenance, never substitute them for relationship years."
+      },
+      "native_claims": [
+        {
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2020
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "academic_adviser",
+          "role": null,
+          "years": [
+            2026
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "Precise and accurate image-based measurements of optical material properties",
+          "years": [
+            2020
+          ]
+        },
+        {
+          "type": "direct_lab_membership",
+          "role": "phd_student",
+          "years": []
+        },
+        {
+          "type": "researched_membership",
+          "role": "member",
+          "years": [
+            2020,
+            2020
+          ]
+        }
+      ],
+      "status": "Original R6 failure remains unchanged/unfixed. Contexts shown are literal collection provenance, not independent truth judgments for every source."
+    }
+  ],
+  "eray_event_scope": {
+    "presentation_source": {
+      "url": "https://web.archive.org/web/20211203014448id_/https://people.epfl.ch/ronan.boulic",
+      "sha256": "a1296e8e3322d1dc052cfa84f4386c04a838312ffee10d942ac9b7c164e75f58",
+      "source_statement": "Advisor / Presented PhD thesis: ... Eray Molla (2015)",
+      "fact": "Owned source explicitly dates a presentation2015; do not silently relabel as formal degree-conferral2015."
+    },
+    "bibliographic_source": {
+      "sha256": "d5eb0746b444613e95f56a9ce01b013f0e93a12d93fe63774a17a218a9e736ac",
+      "title": "Precise and Responsive Performance Animation for Embodied Immersive Interactions",
+      "doi": "10.5075/epfl-thesis-6789",
+      "MARC260_269_issue_year": 2016,
+      "MARC502_director": "Dr Ronan Boulic (directeur de thèse)",
+      "fact": "Recovered exact same-record thesis/directorship2016 bibliography is real. Its issue year is not by itself proof of active lab membership/enrolment or formal conferral2016."
+    },
+    "safe_preservation": "Retain both event facts and actual director identity as provenance; no supported2020/2021/2026 relationship follows from observing that bibliography/profile later.2016membership/degree-event semantics remain unresolved here rather than manufactured. If additional original dated enrolment/defence/conferral evidence resolves it, record that separately.",
+    "source_limits": [
+      "ExactJan2016EDIC hashd573 was not recovered; inherited context is not original-source verification.",
+      "RecoveredDec2016EDIC e403 lacks Eray; absence alone does not prove nonmembership earlier2016.",
+      "No current owned Ronan named/numeric profile original was located among the five checked registered caches/URL variants."
+    ]
+  },
+  "other_source_limits": [
+    {
+      "person": "Iraklis Psaroudakis",
+      "raw_context": "membership_observation2017, roleother, DIAS20170623201610",
+      "source_sha256": "aa0ecfa1ac1abc1a6eacdc03f798173ffff121b1bde6e721dbbe43f6a9107934",
+      "finding": "Exact original not found in ten registered caches. It may be a current member or alumni mention; neither is independently verified by the raw label. Preserve original observation provenance, not an invented staff2017 or extended PhD episode."
+    },
+    {
+      "person": "Matteo Monti",
+      "finding": "Original DCL2020/2021/2022/2023 DoctoralAssistant group observations were independently recovered/read. Retain these separately from the owned completedPhD2024 point, rather than replacing all history with a single2024 entry."
+    },
+    {
+      "person": "Marjan Shahpaski",
+      "finding": "Original2017 IVRL group page names the person; that supports group-presence context. A narrower role/date episode must retain the actual source category, not rely only on raw collector role=phd_student metadata."
+    },
+    {
+      "person": "Iraklis Psaroudakis and Seyed Mohsen Moosavi Dezfooli",
+      "finding": "Recovered recaptured MARC carriers were not verified as the claimed target thesis records in R6 review; preserve original/recapture mappings and disclosed mismatches, not invented directorship/date verification."
+    }
+  ],
+  "limitations": [
+    "The original upstream collector implementation that assigned these context years was not located in the repository search. Its exact assignment algorithm was not independently inspected; the raw-data/date patterns and audited builder pass-through are directly observed.",
+    "This review covers the eight failed full native rows, their full raw collection contexts, pinned R6 builder logic and source facts already signed. It is not a source audit of all1129 legacy pairs or approval of a new collector algorithm, schema or frozen patch.",
+    "Original collection remains immutable; every guarded data change needs exact pre-correction snapshots, source-bound full multi-episode postimages and independent approval. Actual data repairs should use the authoritative store API and preserve original collection/source provenance.",
+    "Previous R4 and R6 failed draws/verdicts remain unchanged; no threshold/sample changes or final precision/recall signoff. Rebuild, then fresh required final50 and final-version recall work remain necessary.",
+    "Only this authored result artifact is written; no code, scientific inputs, stores or native outputs are changed."
+  ],
+  "mechanism_review": {
+    "commit": "156e3ae12978f0497403c5c5adb863f012286912",
+    "decision": "structurally_suitable_for_individually_source_reviewed_dated_multi_episode_replacements_no_full_class_data_approval",
+    "files": {
+      "tools/pihier/students.py": {
+        "sha256": "4f64aec54dff3474de42f126643714ae0eeae465fdd7d424fab166f790d3361d",
+        "current_worktree_matches_committed_review_target": true
+      },
+      "schemas/student-corrections.schema.json": {
+        "sha256": "be9fa1684dc52138e65518a9fa8d2b74c16529b4b361c9efebcbf6d30562b7fb",
+        "current_worktree_matches_committed_review_target": true
+      },
+      "tests/test_conditional_student_corrections.py": {
+        "sha256": "9f1eb48a766f269177852c55c0555ec2df7e548b5789a7d475e6d58be4bc50ad",
+        "current_worktree_matches_committed_review_target": true
+      }
+    },
+    "focused_tests": {
+      "command": "CS_ATLAS_CODE=/n/fs/resemble/homogenizing-science/code PYTHONPATH=tools ../../env/atlas/bin/python -m pytest -q tests/test_conditional_student_corrections.py",
+      "passed": 32,
+      "failed": 0,
+      "test_data_scope": "Temporary fixtures only; no audited school inputs changed."
+    },
+    "existing_shared_corrections_schema_check": {
+      "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json",
+      "sha256": "1e2b1c7e34793f469280dff2536f9245755f59ae2c657e63daafe75211b023ab",
+      "records": 159,
+      "errors": 0
+    },
+    "verified_behavior": [
+      "replace_relations requires an exact whole-member SHA256 guard and nonempty relation episodes. Each episode has nonempty integer years (bool rejected), an allowed relation-type shape, and nonempty HTTP(S) source records with64lowercasehexSHA256 and nonblank quote.",
+      "All applicable initial preimage guards and new replacement-shape checks are validated before the first correction. The guard is rechecked immediately before application.",
+      "Reviewed relation episodes are deep-copied; editing a later proposal object does not mutate an already corrected member. Optional complete role-list replacement is guarded. Other PI lab records remain unchanged.",
+      "A complete postimage can preserve a doctoral completion point and a separately dated later postdoc/staff episode; unlike one-relation replace_sources, it need not erase independent episodes.",
+      "The API validates structure and byte-level preimages, not whether dates/roles/owner/name are supported by original sources. Independent scientific postimage review remains required."
+    ],
+    "limits": [
+      "Missing target members are skipped under the existing correction contract rather than verified against the guard; for the frozen finite batch resolve each target against the all-member preimage inventory and verify application counts.",
+      "Prevalidation is not a transactional rollback mechanism for interacting sequential corrections: existing prior-in-batch evidence-change test intentionally allows an earlier in-memory correction before a later immediate guard failure. Use unique resolved target decisions in the new batch, review interactions with existing corrections, and abort the build on guard failure rather than serialize partial results.",
+      "Runtime check_relations does not itself enforce every schema detail, such as optional role scalar type. Schema validation and exact reviewed postimages remain necessary; the committed focused suite covers required fields and principal malformed episode cases.",
+      "The required nonempty dated relation list is not permission to invent a year for an unresolved event. Eray requires independently resolved date-sensitive episodes or a reviewed hold/provenance treatment, not a fabricated2016 active membership.",
+      "No approval is given here for the pending owned-profile inventory, actual full-class frozen replacements, source/event coercion, sample/threshold changes, or finalStage6/recall signoff."
+    ]
+  }
+}
