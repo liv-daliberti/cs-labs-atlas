@@ -10,6 +10,7 @@ import atlas_paths as P
 from pihier import census, students as S
 from pihier.common import Ctx
 from pihier.names import Name
+from pihier.links import student_role_ok
 
 
 def digest(row):
@@ -32,17 +33,38 @@ def main():
     for step in [census.load, census.reviewed_inputs, census.pi_records, census.index_pis]:
         step(ctx)
     original = S.accepted_additions
+    original_read = S.read
 
     def projected(school, kind, here=None, n=None):
         if school == 'cmu' and kind == 'students':
             return copy.deepcopy(proposal['new_students'])
         return original(school, kind, here, n)
 
-    with patch.object(S, 'accepted_additions', projected), \
+    def projected_read(path):
+        value = original_read(path)
+        if path.name == 'few-students-evidence.json':
+            assert hashlib.sha256(path.read_bytes()).hexdigest() == proposal['guards']['authoritative_few_export_sha256']
+            for operation in proposal['qualified_native_retention_operations']:
+                if operation['before'] is None:
+                    value.append(copy.deepcopy(operation['after']))
+                else:
+                    assert sum(row == operation['before'] for row in value) == 1
+                    value = [copy.deepcopy(operation['after']) if row == operation['before'] else row for row in value]
+        return value
+
+    with patch.object(S, 'accepted_additions', projected), patch.object(S, 'read', projected_read), \
             patch('requests.sessions.Session.send', side_effect=RuntimeError('Offline source projection')):
         S.gather(ctx)
     affected = {(r['pi'], m['person']) for r in proposal['native_overlaps'] for m in r['before_members']}
     checks, issues = [], []
+    retention_checks = []
+    for operation in proposal['qualified_native_retention_operations']:
+        student = operation['student']
+        hits = [r for r in ctx.stu.get(operation['after']['pi'], {}).values() if r['name'] == student['name']]
+        valid = len(hits) == 1 and hits[0]['roles'] == ['member'] and not student_role_ok(hits[0])
+        if not valid:
+            issues.append(dict(proposal_index=operation['proposal_index'], issue='qualified association retention differs', actual=hits))
+        retention_checks.append(dict(proposal_index=operation['proposal_index'], valid=valid, actual=hits))
     for case in proposal['cases']:
         after = case['after']
         if after is None:
@@ -71,6 +93,7 @@ def main():
                   proposal_sha256=hashlib.sha256(args.proposal.read_bytes()).hexdigest(),
                   scientific_inputs_changed=False, native_written=False, acceptance_granted=False,
                   projected_members=sum(map(len, ctx.stu.values())), retained_proposal_checks=checks,
+                  qualified_native_retention_checks=retention_checks,
                   baseline_members=sum(map(len, baseline.values())), native_overlap_members=len(affected),
                   native_overlap_postimages=[dict(pi=pi, person=person, member=ctx.stu.get(pi, {}).get(person))
                                             for pi, person in sorted(affected)],
