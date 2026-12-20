@@ -72,3 +72,51 @@ def test_only_unproven_student_period_does_not_become_an_unrestricted_window():
 
 def test_legacy_undated_relation_keeps_its_existing_contract():
     assert links.near_relation(dict(roles=['phd'], relations=[dict(role='phd', years=[])]), 2026)
+
+
+def disputed_member():
+    return dict(person='member', name='Dan Member', roles=['member'], relations=[dict(
+        type='researched_membership', role='member', years=[2026], student_period_unproven=True,
+        sources=[dict(url='https://example.edu/team', sha256='1' * 64, quote='Dan Member Doctoral Assistant')])])
+
+
+def run_links(tmp_path, person, year=2026, route='unaffiliated'):
+    row=dict(pi='Example PI', work='work', oa='W1', year=year, byline=['Example PI','Dan Member'],
+             _bylines=[(['Example PI','Dan Member'], ['Dan Member']if route=='school'else[])])
+    pls=defaultdict(list)
+    if route=='collection':pls['member']=[dict(work='work',status='accepted')]
+    ctx=SimpleNamespace(school='example',here=tmp_path,n=Counter(),pls=pls,
+                        stu={'Example PI':{'member':person}},rows=[row])
+    links.link_students(ctx)
+    return ctx.sp
+
+
+@pytest.mark.parametrize('route', ['unaffiliated','school','collection'])
+@pytest.mark.parametrize('quote', ['Dan Member Doctoral Assistant','PhD Students: Dan Member'])
+def test_disputed_title_alone_cannot_enter_any_student_link_route(tmp_path, route, quote):
+    person=disputed_member()
+    person['relations'][0]['sources'][0]['quote']=quote
+    assert not links.student_role_ok(person)
+    assert not links.student_link_role_eligible(person)
+    assert run_links(tmp_path,person,route=route)==[]
+    person['relations'][0].pop('student_period_unproven')
+    assert run_links(tmp_path,person,route=route)
+
+
+def test_known_historical_student_keeps_valid_links_and_their_proven_evidence(tmp_path):
+    person=disputed_member()
+    source=dict(url='https://example.edu/alumni',sha256='2'*64,quote='Dan Member, PhD 2020')
+    person['roles'].append('phd_alumnus')
+    person['relations'].insert(0,dict(type='researched_membership',role='phd_alumnus',years=[2020],sources=[source]))
+    assert links.student_role_ok(person)
+    result=run_links(tmp_path,person,year=2021)
+    assert len(result)==1 and result[0]['relation_source']['sha256']==source['sha256']
+    assert run_links(tmp_path,person,year=2027)==[]
+
+
+def test_disputed_title_cannot_supply_a_student_role_to_a_trusted_staff_episode(tmp_path):
+    person=disputed_member()
+    person['roles'].append('phd')
+    person['relations'].append(dict(role='staff',years=[2024],sources=[]))
+    assert not links.student_link_role_eligible(person)
+    assert run_links(tmp_path,person,route='school')==[]

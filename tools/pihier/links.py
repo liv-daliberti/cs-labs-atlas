@@ -29,11 +29,21 @@ def hyper_authored(r):
     return len(r.get('byline') or []) >= HYPER_AUTHORS
 
 
+def _student_period_relations(s):
+    return [rel for rel in s.get('relations') or [] if not rel.get('student_period_unproven')]
+
+
 def student_role_ok(s):
     """R-STU-19 rule B: some role is a student role (phd, masters, undergraduate, graduate, student, alumnus, intern), not only research scientist, visitor, postdoc,
     staff or other. Owner 2026-11-06: (1) a visiting STUDENT counts (role `visiting`, R-STU-17: visiting PhD, master's or undergraduate students; visiting
     scholars, professors, faculty and researchers stay out, also when the entry says so); (2) a `member` row counts when the entry's own words
     (right after the name) or else its heading (the nearest role cue before the name) say student: 'David Deriso (Ph.D. Student, CS)', 'PhD Students: A, B'."""
+    if any(rel.get('student_period_unproven') for rel in s.get('relations') or []):
+        trusted = _student_period_relations(s)
+        if not trusted:
+            return False
+        s = dict(s, relations=trusted,
+                 roles=[rel['role'] for rel in trusted if rel.get('role')] or s.get('roles'))
     roles = [str(x).lower() for x in s.get('roles') or [] if x] or [str(rel.get('role') or '').lower() for rel in s.get('relations') or []]
     if any(STUDENT_ROLE.search(x) and not NON_STUDENT_ROLE.search(x) for x in roles):
         return True
@@ -74,6 +84,8 @@ def student_role_ok(s):
 
 def student_link_role_eligible(s):
     """Share the builder's role boundary with audits; unlabelled legacy rows keep their existing treatment."""
+    if any(rel.get('student_period_unproven') for rel in s.get('relations') or []):
+        return student_role_ok(s)
     typed = s.get('roles') or any(rel.get('role') for rel in s.get('relations') or [])
     return not typed or student_role_ok(s)
 
@@ -86,12 +98,12 @@ def pi_names_of(ctx, pi):
 
 def pi_is_adviser(s, pi_names):
     """R-STU-19 rule B: no relation of the student names other advisers only (the student's own roster line)."""
-    rels = s.get('relations') or []
+    rels = _student_period_relations(s)
     return not (rels and all(relation_names_other_adviser(rel, pi_names) for rel in rels))
 
 def student_relation_years(s):
     """Later dated staff/postdoc episodes do not extend a student's date window."""
-    relations = [rel for rel in s.get('relations') or [] if not rel.get('student_period_unproven')]
+    relations = _student_period_relations(s)
     if any(rel.get('role') for rel in relations):
         relations = [rel for rel in relations if
                      (not rel.get('role') and student_role_ok(s)) or
@@ -125,7 +137,7 @@ def vowel_edit(a, b):
 def dissertation_only(s):
     """R-LNK-06: every relation of the PhD student is a dissertation record (a DSpace record whose `dc.contributor.advisor` names the
     adviser) and so dates the END of the student's work with the lab: the recorded year is the degree year."""
-    rels = s.get('relations') or []
+    rels = _student_period_relations(s)
     return bool(rels) and all(any('contributor' in (q.get('quote') or '') and 'advisor' in (q.get('quote') or '') for q in rel.get('sources') or [])
                               and (rel.get('role') or 'phd') == 'phd' for rel in rels)
 
@@ -133,7 +145,7 @@ def dissertation_only(s):
 def relation_source(student):
     """The student's roster evidence for a link: the first relation source with url, sha256 and quote (with the relation's
     type), else the first source at all (the evidence check reports it), else None."""
-    srcs = [(rel.get('type'), q) for rel in student.get('relations') or [] for q in rel.get('sources') or []]
+    srcs = [(rel.get('type'), q) for rel in _student_period_relations(student) for q in rel.get('sources') or []]
     full = [(t, q) for t, q in srcs if q.get('url') and q.get('sha256') and q.get('quote')]
     # a quote that names the PI or the lab first; a re-captured student-only quote (names_pi false, R-STU-08) after it
     best = next(((t, q) for t, q in full if q.get('names_pi') is not False), None) or next(iter(full), None) or (srcs[0] if srcs else None)
@@ -194,6 +206,8 @@ def link_students(ctx):
         R-LNK-06 (2026-11-05): a PhD student known only from dissertation records is dated by the degree year, the END of the work:
         a full-name byline on a paper of at most MAX_AUTHORS authors counts from DISSERTATION_BEFORE years before it."""
         ys = student_relation_years(s)
+        if not ys and any(rel.get('student_period_unproven') for rel in s.get('relations') or []):
+            return False
         if not ys or not year:
             return True
         before = DISSERTATION_BEFORE if full and 0 < nauthors <= MAX_AUTHORS and dissertation_only(s) else 2
