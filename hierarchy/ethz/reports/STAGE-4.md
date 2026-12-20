@@ -1,26 +1,30 @@
-# ETH Zurich Stage 4 — source-backed partial repair
+# ETH Zurich Stage 4 — source-backed closure
 
-Reviewed 2026-12-20 by codex-all-schools-s34-1219. Current accepted-evidence result: **FAIL, one unresolved PI-year (Ender Konukoglu, 2018)**. Ten of the eleven gap years affecting seven PIs have new exact source support. Six PIs are settled by this repair; the remaining PI has 2020 proved and 2018 open.
+Reviewed 2026-12-20 by codex-all-schools-s34-1219. Accepted-reviewed-input-only result: **PASS, 0 open, 208 PIs** (106 contiguous-listing cases, 102 period cases). Validation excludes the separate uncommitted legacy faculty-periods and gap-evidence files.
 
-| PI | New proved years | Remaining target years |
-| --- | --- | --- |
-| Helmut Bölcskei |2018,2020 |none |
-| Joachim Buhmann |2017,2020 |none |
-| Benjamin Grewe |2018,2020 |none |
-| Ender Konukoglu |2020 |2018 |
-| Zhendong Su |2020 |none |
-| Taekwang Jang |2020 |none |
-| Daniel Razansky |2020 |none |
+The first repair proved ten of eleven missing PI-years affecting seven PIs. The remaining Ender Konukoglu 2018 year is now supported by the original official D-ITET welcome presentation dated September 17, 2018. Page7 is titled “35 Professors of D-ITET”; its individual portrait caption reads “Prof. Ender Konukoglu” and the same page prints2018.09.17. The caption is embedded in an image: the reviewer rendered and visually read the original PDF rather than relying on pdftotext or a search result.
 
-Every new `gap_year_evidence` item has its original public URL, original SHA-256, literal quotation, original observation date, exact `proves_years` and review attribution. The contemporaneous department/profile captures prove only their own calendar year (D-0148(3)/D-0149). Buhmann's own official CV explicitly states professor-rank employment since October 2003 on a 2022 capture, covering 2017 (D-0151(1)). Grewe's own biography gives professor-rank employment 10/2016-present at ETH Zurich/UZH, covering 2018; its assistant/associate labels are preserved without inventing a promotion date.
+The exact original public asset returned404 live. A bounded exact-URL archive query found two captures; the earliest,20221020082258, returned200 and3,604,625bytes. Original SHA-256: `d53dbf4a3bd068a5312288500bc5fd70a5087df99a19f01169e9ed9d1000ecc1`. The archive date is2022; the explicitly printed document date proves2018 only. No appointment span or professor-rank subtype is inferred.
 
-The existing uncommitted 43-record period extraction and 69-row gap file in the main checkout are preserved and were not staged. The proposal validation uses committed reviewed inputs only, excluding those uncommitted files: native findings fall from 7 to 1. No board appointment decision date is treated as an effective employment date; no unspecified end is expanded to 2026; no new broad period or searched-no-source mark is added. Old interpolation records remain historical provenance and do not establish the new closures.
+The same source positively names Florian Dörfler, Orçun Göksel and Maryam Kamgarpour as professors in2018. Their earlier searched-no-source outcomes for that year are superseded by exact page-specific evidence, with the earlier search records preserved in `superseded_gap_search_outcomes`. These are positive source discoveries after the prior searches, not claims that an earlier unsuccessful search proved absence. Other years and search outcomes are untouched.
 
-Ender’s 2018 case stays open. Local retained captures, existing ladder branches, current original profile/JSON and public source searches were inspected. A linked client asset and a discovered 2018 welcome PDF returned 404. A catalog record advertised a downloaded paper but its named ETH and CMU local objects were absent; no paper text or biography was inferred from that metadata. Appointment announcements from 2016 and a later promotion are points, not a span that can fill2018. Further source-ladder work remains required; two exhausted rounds are not claimed.
+| PI | Newly source-proved years across both repairs |
+| --- | --- |
+| Helmut Bölcskei |2018,2020 |
+| Joachim Buhmann |2017,2020 |
+| Benjamin Grewe |2018,2020 |
+| Ender Konukoglu |2018,2020 |
+| Zhendong Su |2020 |
+| Taekwang Jang |2020 |
+| Daniel Razansky |2020 |
+| Florian Dörfler |2018 |
+| Orçun Göksel |2018 |
+| Maryam Kamgarpour |2018 |
 
-The full source receipts and before/after validation are in `reports/schools/all-schools-s34-20261219/ETHZ-SOURCE-REPAIR.json`; original retained capture stores remain private. The current school progress table must keep Stage 4 open until the last PI-year is evidenced.
+Every new proof retains a public URL, original hash, literal quotation, exact proved year and reviewer attribution. The original ten proofs and their qualifications remain in `reports/schools/all-schools-s34-20261219/ETHZ-SOURCE-REPAIR.json`; the final four proofs, retained prior search outcomes and accepted-only before/after validation are in `ETHZ-FINAL-2018.json` beside it. Capture stores and original PDF bytes remain private. The separate 43-record period extraction and69-row gap file in the main checkout were preserved and never staged. No board decision date was treated as an effective start, no unspecified end expanded to2026, and no new broad interval or searched-no-source mark was added.
 
 ## Preserved earlier report
+
 
 # ETH Zurich stage 4
 
