@@ -1725,8 +1725,8 @@
   {
    "pi": "Sathish Gopalakrishnan",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/sathish-gopalakrishnan/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/sathish-gopalakrishnan: ok_wayback; 3 further dated checks retained.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-sweep-ubc-1, 2026-12-19): The official UBC News expert profile lists two websites for him: www.ece.ubc.ca/~sathish/ and the research group radical.ece.ubc.ca. On 2026-12-19 radical.ece.ubc.ca was refused by the fetch tool (robots / AI-agent opt-out) and not worked around; www.ece.ubc.ca/~sathish/ answered with a browser check (live and in Wayback, 2026 capture is a captcha page) and people.ece.ubc.ca/~sathish/ answered 403. Web search \"Sathish Gopalakrishnan UBC homepage\" returned only these same addresses and profile cards; no other site found.",
    "audited_at": "2026-12-19T09:07:00+00:00",
    "checks": [
     {
@@ -1807,6 +1807,14 @@
      "at": "2026-12-19T09:07:00+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://news.ubc.ca/expert/sathish-gopalakrishnan/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "3fee5e741cd5eb92c3a9d88227ac5aa1f773df58c5b66176c8f181d093fd12ce",
+     "quote": "Website: http://radical.ece.ubc.ca/"
     }
    ],
    "places_checked": [
@@ -1823,7 +1831,14 @@
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UBC News expert profile lists two websites for him: www.ece.ubc.ca/~sathish/ and the research group radical.ece.ubc.ca. On 2026-12-19 radical.ece.ubc.ca was refused by the fetch tool (robots / AI-agent opt-out) and not worked around; www.ece.ubc.ca/~sathish/ answered with a browser check (live and in Wayback, 2026 capture is a captcha page) and people.ece.ubc.ca/~sathish/ answered 403. Web search \"Sathish Gopalakrishnan UBC homepage\" returned only these same addresses and profile cards; no other site found.",
+   "review_sources": [
+    {
+     "url": "https://news.ubc.ca/expert/sathish-gopalakrishnan/",
+     "sha256": "3fee5e741cd5eb92c3a9d88227ac5aa1f773df58c5b66176c8f181d093fd12ce",
+     "quote": "Website: http://radical.ece.ubc.ca/"
+    }
+   ]
   },
   {
    "pi": "Andre Ivanov",
@@ -2667,8 +2682,8 @@
   {
    "pi": "Guy Lemieux",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/guy-lemieux/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/guy-lemieux: ok_wayback; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T08:38:15+00:00",
    "checks": [
     {
@@ -2749,6 +2764,18 @@
      "at": "2026-12-19T08:38:15+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/~lemieux/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "9ec45704e95652322f9afc1ea3282b7bd3e0c91ab818d56e3637578c4f62d933",
+     "name_quote": "Professor Guy Lemieux",
+     "tie_quote": "Guy is a Professor in Computer Engineering at the University of British Columbia",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage; the official 2021 ECE profile links http://www.ece.ubc.ca/~lemieux (same personal-page space, now served at people.ece.ubc.ca; the www host gives a browser check)."
     }
    ],
    "places_checked": [
@@ -2761,11 +2788,53 @@
    "checked_at": "2026-12-19T08:38:15+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://people.ece.ubc.ca/~lemieux/",
+   "kind": "pi_homepage",
+   "sha256": "9ec45704e95652322f9afc1ea3282b7bd3e0c91ab818d56e3637578c4f62d933",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/~lemieux/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "9ec45704e95652322f9afc1ea3282b7bd3e0c91ab818d56e3637578c4f62d933",
+     "name_quote": "Professor Guy Lemieux",
+     "tie_quote": "Guy is a Professor in Computer Engineering at the University of British Columbia",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage; the official 2021 ECE profile links http://www.ece.ubc.ca/~lemieux (same personal-page space, now served at people.ece.ubc.ca; the www host gives a browser check)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Own homepage; the official 2021 ECE profile links http://www.ece.ubc.ca/~lemieux (same personal-page space, now served at people.ece.ubc.ca; the www host gives a browser check).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.ece.ubc.ca/~lemieux/",
+    "rejected_url": null
+   },
+   "verification_quote": "Professor Guy Lemieux",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Professor Guy Lemieux') the full-name verifier cannot match; official source https://web.archive.org/web/20210422213816id_/http://www.ece.ubc.ca/faculty/guy-lemieux binds it to the registered person ('Professor Guy Lemieux'). Own homepage; the official 2021 ECE profile links http://www.ece.ubc.ca/~lemieux (same personal-page space, now served at people.ece.ubc.ca; the www host gives a browser check).",
+    "selected_url": "https://people.ece.ubc.ca/~lemieux/",
+    "selected_sha256": "9ec45704e95652322f9afc1ea3282b7bd3e0c91ab818d56e3637578c4f62d933",
+    "name_quote": "Professor Guy Lemieux",
+    "tie_quote": "Guy is a Professor in Computer Engineering at the University of British Columbia",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20210422213816id_/http://www.ece.ubc.ca/faculty/guy-lemieux",
+     "sha256": "bb8e7da9ad968abd658c2de7dc442e116a2ee68357f1ce0a2f51028b0a82c262",
+     "quote": "Professor Guy Lemieux"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Cyril Leung",
@@ -2935,8 +3004,8 @@
   {
    "pi": "Victor Leung",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/victor-leung/: listed; department_listing https://www.ece.ubc.ca/faculty: ok_wayback; school_profile http://www.ece.ubc.ca/faculty/victor-leung: ok_wayback; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T07:18:13+00:00",
    "checks": [
     {
@@ -3017,6 +3086,18 @@
      "at": "2026-12-19T07:18:13+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/~vleung/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "43d709864e78e0e368fc63f726ba010ef1bb456d4a5d9eabe505c0666a9790fe",
+     "name_quote": "Victor C.M. Leung",
+     "tie_quote": "Dept. of Electrical and Computer Engineering The University of British Columbia",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage and WiNMoS lab director page; the official 2021 ECE profile links http://www.ece.ubc.ca/~vleung (now served at people.ece.ubc.ca)."
     }
    ],
    "places_checked": [
@@ -3029,11 +3110,53 @@
    "checked_at": "2026-12-19T07:18:13+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://people.ece.ubc.ca/~vleung/",
+   "kind": "pi_homepage",
+   "sha256": "43d709864e78e0e368fc63f726ba010ef1bb456d4a5d9eabe505c0666a9790fe",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/~vleung/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "43d709864e78e0e368fc63f726ba010ef1bb456d4a5d9eabe505c0666a9790fe",
+     "name_quote": "Victor C.M. Leung",
+     "tie_quote": "Dept. of Electrical and Computer Engineering The University of British Columbia",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage and WiNMoS lab director page; the official 2021 ECE profile links http://www.ece.ubc.ca/~vleung (now served at people.ece.ubc.ca)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Own homepage and WiNMoS lab director page; the official 2021 ECE profile links http://www.ece.ubc.ca/~vleung (now served at people.ece.ubc.ca).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.ece.ubc.ca/~vleung/",
+    "rejected_url": null
+   },
+   "verification_quote": "Victor C.M. Leung",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Victor C.M. Leung') the full-name verifier cannot match; official source https://web.archive.org/web/20210304191948id_/http://ece.ubc.ca/faculty/victor-leung binds it to the registered person ('Professor Emeritus Victor Leung'). Own homepage and WiNMoS lab director page; the official 2021 ECE profile links http://www.ece.ubc.ca/~vleung (now served at people.ece.ubc.ca).",
+    "selected_url": "https://people.ece.ubc.ca/~vleung/",
+    "selected_sha256": "43d709864e78e0e368fc63f726ba010ef1bb456d4a5d9eabe505c0666a9790fe",
+    "name_quote": "Victor C.M. Leung",
+    "tie_quote": "Dept. of Electrical and Computer Engineering The University of British Columbia",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20210304191948id_/http://ece.ubc.ca/faculty/victor-leung",
+     "sha256": "cbe7d4e6bf652beaa689c550d445e7952c39e19a825eb7a8cbd37ba4411aff28",
+     "quote": "Professor Emeritus Victor Leung"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mieszko Lis",
@@ -3512,8 +3635,8 @@
   {
    "pi": "Ali Mesbah",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/ali-mesbah/: listed; department_listing https://www.cs.ubc.ca/people/faculty: ok_wayback; school_profile https://www.cs.ubc.ca/people/ali-mesbah-0: ok_wayback; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T07:20:56+00:00",
    "checks": [
     {
@@ -3578,6 +3701,18 @@
      "at": "2026-12-19T07:20:56+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/amesbah/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "79fb871222d45ab92d3e051c6402a44ad27642836daee9214fb542a6eeb94a14",
+     "name_quote": "Ali Mesbah Professor SALT Lab",
+     "tie_quote": "University of British Columbia (UBC)",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage and SALT Lab group page on people.ece.ubc.ca; official CS profile names him as UBC faculty."
     }
    ],
    "places_checked": [
@@ -3589,11 +3724,53 @@
    "checked_at": "2026-12-19T07:20:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://people.ece.ubc.ca/amesbah/",
+   "kind": "pi_homepage",
+   "sha256": "79fb871222d45ab92d3e051c6402a44ad27642836daee9214fb542a6eeb94a14",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/amesbah/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "79fb871222d45ab92d3e051c6402a44ad27642836daee9214fb542a6eeb94a14",
+     "name_quote": "Ali Mesbah Professor SALT Lab",
+     "tie_quote": "University of British Columbia (UBC)",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage and SALT Lab group page on people.ece.ubc.ca; official CS profile names him as UBC faculty."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Own homepage and SALT Lab group page on people.ece.ubc.ca; official CS profile names him as UBC faculty.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.ece.ubc.ca/amesbah/",
+    "rejected_url": null
+   },
+   "verification_quote": "Ali Mesbah Professor SALT Lab",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ali Mesbah Professor SALT Lab') the full-name verifier cannot match; official source https://people.ece.ubc.ca/amesbah/ binds it to the registered person ('Ali Mesbah Professor SALT Lab'). Own homepage and SALT Lab group page on people.ece.ubc.ca; official CS profile names him as UBC faculty.",
+    "selected_url": "https://people.ece.ubc.ca/amesbah/",
+    "selected_sha256": "79fb871222d45ab92d3e051c6402a44ad27642836daee9214fb542a6eeb94a14",
+    "name_quote": "Ali Mesbah Professor SALT Lab",
+    "tie_quote": "University of British Columbia (UBC)",
+    "binding_source": {
+     "url": "https://people.ece.ubc.ca/amesbah/",
+     "sha256": "79fb871222d45ab92d3e051c6402a44ad27642836daee9214fb542a6eeb94a14",
+     "quote": "Ali Mesbah Professor SALT Lab"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "David Michelson",
@@ -4141,8 +4318,8 @@
   {
    "pi": "Alireza Nojeh",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/alireza-nojeh/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/alireza-nojeh: bot_challenge; 1 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-19T08:40:14+00:00",
    "checks": [
     {
@@ -4205,6 +4382,18 @@
      "at": "2026-12-19T08:40:14+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nojeh.ece.ubc.ca/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "cc783da7aa4faa64009460b7c2e544db7b86aac220161edc8a35a1bbf23413f7",
+     "name_quote": "Alireza Nojeh, PhD, PEng Professor",
+     "tie_quote": "Department of Electrical and Computer Engineering Quantum Matter Institute Advanced Materials and Process Engineering Laboratory The University of British Columbia",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage found by web search; names his post at UBC ECE and his lab; the official faculty list (Wayback 2025) names him."
     }
    ],
    "places_checked": [
@@ -4216,11 +4405,53 @@
    "checked_at": "2026-12-19T08:40:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://nojeh.ece.ubc.ca/",
+   "kind": "lab_site",
+   "sha256": "cc783da7aa4faa64009460b7c2e544db7b86aac220161edc8a35a1bbf23413f7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nojeh.ece.ubc.ca/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "cc783da7aa4faa64009460b7c2e544db7b86aac220161edc8a35a1bbf23413f7",
+     "name_quote": "Alireza Nojeh, PhD, PEng Professor",
+     "tie_quote": "Department of Electrical and Computer Engineering Quantum Matter Institute Advanced Materials and Process Engineering Laboratory The University of British Columbia",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage found by web search; names his post at UBC ECE and his lab; the official faculty list (Wayback 2025) names him."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Own homepage found by web search; names his post at UBC ECE and his lab; the official faculty list (Wayback 2025) names him.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://nojeh.ece.ubc.ca/",
+    "rejected_url": null
+   },
+   "verification_quote": "Alireza Nojeh, PhD, PEng Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Alireza Nojeh, PhD, PEng Professor') the full-name verifier cannot match; official source https://nojeh.ece.ubc.ca/ binds it to the registered person ('Alireza Nojeh, PhD, PEng Professor'). Own homepage found by web search; names his post at UBC ECE and his lab; the official faculty list (Wayback 2025) names him.",
+    "selected_url": "https://nojeh.ece.ubc.ca/",
+    "selected_sha256": "cc783da7aa4faa64009460b7c2e544db7b86aac220161edc8a35a1bbf23413f7",
+    "name_quote": "Alireza Nojeh, PhD, PEng Professor",
+    "tie_quote": "Department of Electrical and Computer Engineering Quantum Matter Institute Advanced Materials and Process Engineering Laboratory The University of British Columbia",
+    "binding_source": {
+     "url": "https://nojeh.ece.ubc.ca/",
+     "sha256": "cc783da7aa4faa64009460b7c2e544db7b86aac220161edc8a35a1bbf23413f7",
+     "quote": "Alireza Nojeh, PhD, PEng Professor"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Martin Ordonez",
@@ -4761,8 +4992,8 @@
   {
    "pi": "Robert Rohling",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/robert-rohling/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/robert-rohling: ok_wayback; 3 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-19T08:54:11+00:00",
    "checks": [
     {
@@ -4843,6 +5074,18 @@
      "at": "2026-12-19T08:54:11+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+     "name_quote": "Dr. Robert Rohling",
+     "tie_quote": "The University of British Columbia Vancouver campus",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Archived (2025-12-28) start page of the Robotics and Control Laboratory, which lists him among its three faculty members; the live site now answers with the UBC browser check, and the archived copy states the lab is at UBC (Faculty of Applied Science). The official profile/expert page links rcl.ece.ubc.ca for him. No official page naming the lab was stored, so the site itself is the binding source."
     }
    ],
    "places_checked": [
@@ -4855,17 +5098,59 @@
    "checked_at": "2026-12-19T08:54:11+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+   "kind": "lab_site",
+   "sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+     "name_quote": "Dr. Robert Rohling",
+     "tie_quote": "The University of British Columbia Vancouver campus",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Archived (2025-12-28) start page of the Robotics and Control Laboratory, which lists him among its three faculty members; the live site now answers with the UBC browser check, and the archived copy states the lab is at UBC (Faculty of Applied Science). The official profile/expert page links rcl.ece.ubc.ca for him. No official page naming the lab was stored, so the site itself is the binding source."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Archived (2025-12-28) start page of the Robotics and Control Laboratory, which lists him among its three faculty members; the live site now answers with the UBC browser check, and the archived copy states the lab is at UBC (Faculty of Applied Science). The official profile/expert page links rcl.ece.ubc.ca for him. No official page naming the lab was stored, so the site itself is the binding source.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. Robert Rohling",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Dr. Robert Rohling') the full-name verifier cannot match; official source https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/ binds it to the registered person ('Faculty Members Dr. Tim Salcudean Dr. Purang Abolmaesumi Dr. Robert Rohling'). Archived (2025-12-28) start page of the Robotics and Control Laboratory, which lists him among its three faculty members; the live site now answers with the UBC browser check, and the archived copy states the lab is at UBC (Faculty of Applied Science). The official profile/expert page links rcl.ece.ubc.ca for him. No official page naming the lab was stored, so the site itself is the binding source.",
+    "selected_url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+    "selected_sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+    "name_quote": "Dr. Robert Rohling",
+    "tie_quote": "The University of British Columbia Vancouver campus",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+     "sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+     "quote": "Faculty Members Dr. Tim Salcudean Dr. Purang Abolmaesumi Dr. Robert Rohling"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Tim Salcudean",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/tim-salcudean/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/tim-salcudean: ok_wayback; 3 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-19T09:14:16+00:00",
    "checks": [
     {
@@ -4946,6 +5231,18 @@
      "at": "2026-12-19T09:14:16+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+     "name_quote": "Dr. Tim Salcudean",
+     "tie_quote": "The University of British Columbia Vancouver campus",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Archived (2025-12-28) start page of the Robotics and Control Laboratory, which lists him among its three faculty members; the live site now answers with the UBC browser check, and the archived copy states the lab is at UBC (Faculty of Applied Science). The official profile/expert page links rcl.ece.ubc.ca for him. No official page naming the lab was stored, so the site itself is the binding source."
     }
    ],
    "places_checked": [
@@ -4958,11 +5255,53 @@
    "checked_at": "2026-12-19T09:14:16+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+   "kind": "lab_site",
+   "sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+     "name_quote": "Dr. Tim Salcudean",
+     "tie_quote": "The University of British Columbia Vancouver campus",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Archived (2025-12-28) start page of the Robotics and Control Laboratory, which lists him among its three faculty members; the live site now answers with the UBC browser check, and the archived copy states the lab is at UBC (Faculty of Applied Science). The official profile/expert page links rcl.ece.ubc.ca for him. No official page naming the lab was stored, so the site itself is the binding source."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Archived (2025-12-28) start page of the Robotics and Control Laboratory, which lists him among its three faculty members; the live site now answers with the UBC browser check, and the archived copy states the lab is at UBC (Faculty of Applied Science). The official profile/expert page links rcl.ece.ubc.ca for him. No official page naming the lab was stored, so the site itself is the binding source.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. Tim Salcudean",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Dr. Tim Salcudean') the full-name verifier cannot match; official source https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/ binds it to the registered person ('Faculty Members Dr. Tim Salcudean Dr. Purang Abolmaesumi Dr. Robert Rohling'). Archived (2025-12-28) start page of the Robotics and Control Laboratory, which lists him among its three faculty members; the live site now answers with the UBC browser check, and the archived copy states the lab is at UBC (Faculty of Applied Science). The official profile/expert page links rcl.ece.ubc.ca for him. No official page naming the lab was stored, so the site itself is the binding source.",
+    "selected_url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+    "selected_sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+    "name_quote": "Dr. Tim Salcudean",
+    "tie_quote": "The University of British Columbia Vancouver campus",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20251228023053id_/https://rcl.ece.ubc.ca/",
+     "sha256": "e0848d1c6b3b4d01a1e599ed6e90403a0cdf7df0d46eb26deb95a413f9a0dd73",
+     "quote": "Faculty Members Dr. Tim Salcudean Dr. Purang Abolmaesumi Dr. Robert Rohling"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Robert Schober",
@@ -5435,7 +5774,7 @@
    "pi": "Robin Turner",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/robin-turner/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/robin-turner: ok_wayback; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-sweep-ubc-1, 2026-12-19): Professor Emeritus. The official 2021 ECE profile (stored) lists no personal website link; the current ece.ubc.ca profile answered with a browser check. Web searches \"Robin Turner UBC electrical engineering emeritus homepage\" and \"Robin F. B. Turner UBC lab OR group OR personal website\" found only the department and Michael Smith Laboratories profile pages (the msl.ubc.ca page redirected and was not followed).",
    "audited_at": "2026-12-19T08:39:46+00:00",
    "checks": [
     {
@@ -5500,6 +5839,14 @@
      "at": "2026-12-19T08:39:46+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20210422230128id_/http://www.ece.ubc.ca/faculty/robin-turner",
+     "at": "2026-12-20T02:05:02+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "20fb2340a684eb0cdefab19783c34e6f7eb3a3b8e77f45e1769a7e9942c083a5",
+     "quote": "Professor Robin Turner"
     }
    ],
    "places_checked": [
@@ -5513,15 +5860,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Professor Emeritus. The official 2021 ECE profile (stored) lists no personal website link; the current ece.ubc.ca profile answered with a browser check. Web searches \"Robin Turner UBC electrical engineering emeritus homepage\" and \"Robin F. B. Turner UBC lab OR group OR personal website\" found only the department and Michael Smith Laboratories profile pages (the msl.ubc.ca page redirected and was not followed).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20210422230128id_/http://www.ece.ubc.ca/faculty/robin-turner",
+     "sha256": "20fb2340a684eb0cdefab19783c34e6f7eb3a3b8e77f45e1769a7e9942c083a5",
+     "quote": "Professor Robin Turner"
+    }
+   ]
   },
   {
    "pi": "Konrad Walus",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/konrad-walus/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/konrad-walus: ok_wayback; 5 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-19): The official ECE profile links the Walus Laboratory at http://waluslab.ece.ubc.ca. Our reader is refused there (checked 2026-12-19), and that was not worked around. Web search (\"Konrad Walus\" UBC electrical and computer engineering lab website) names the same lab address and pages of the shared Microsystems and Nanotechnology group, no other site of their own.",
    "audited_at": "2026-12-19T09:02:56+00:00",
    "checks": [
     {
@@ -5617,6 +5971,14 @@
      "at": "2026-12-19T09:02:56+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20210513031735id_/https://ece.ubc.ca/faculty/konrad-walus",
+     "at": "2026-12-20T02:10:08+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "2da9956bb1713b7fc02376476136f0662e5aa484db3008479e70396c8543b7e4",
+     "quote": "Konrad Walus"
     }
    ],
    "places_checked": [
@@ -5635,7 +5997,14 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official ECE profile links the Walus Laboratory at http://waluslab.ece.ubc.ca. Our reader is refused there (checked 2026-12-19), and that was not worked around. Web search (\"Konrad Walus\" UBC electrical and computer engineering lab website) names the same lab address and pages of the shared Microsystems and Nanotechnology group, no other site of their own.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20210513031735id_/https://ece.ubc.ca/faculty/konrad-walus",
+     "sha256": "2da9956bb1713b7fc02376476136f0662e5aa484db3008479e70396c8543b7e4",
+     "quote": "Konrad Walus"
+    }
+   ]
   },
   {
    "pi": "Jane Z. Wang",
@@ -5795,8 +6164,8 @@
   {
    "pi": "Steve Wilton",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/steve-wilton/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/steve-wilton: bot_challenge; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T08:21:26+00:00",
    "checks": [
     {
@@ -5859,6 +6228,18 @@
      "at": "2026-12-19T08:21:26+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/stevew/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "a2faab9d08aacdab5cf9bcf710d4c1fde158b2a16f6a17e735f465fab9320b1a",
+     "name_quote": "Dr. Steve Wilton",
+     "tie_quote": "Professor and Head in the Department of Electrical and Computer Engineering at the University of British Columbia",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage (found by web search) stating his post as Professor and Head of ECE at UBC."
     }
    ],
    "places_checked": [
@@ -5870,11 +6251,53 @@
    "checked_at": "2026-12-19T08:21:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://people.ece.ubc.ca/stevew/",
+   "kind": "pi_homepage",
+   "sha256": "a2faab9d08aacdab5cf9bcf710d4c1fde158b2a16f6a17e735f465fab9320b1a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/stevew/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "a2faab9d08aacdab5cf9bcf710d4c1fde158b2a16f6a17e735f465fab9320b1a",
+     "name_quote": "Dr. Steve Wilton",
+     "tie_quote": "Professor and Head in the Department of Electrical and Computer Engineering at the University of British Columbia",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage (found by web search) stating his post as Professor and Head of ECE at UBC."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Own homepage (found by web search) stating his post as Professor and Head of ECE at UBC.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.ece.ubc.ca/stevew/",
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. Steve Wilton",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Dr. Steve Wilton') the full-name verifier cannot match; official source https://people.ece.ubc.ca/stevew/ binds it to the registered person ('I am Professor and Head in the Department of Electrical and Computer Engineering at the University of British Columbia'). Own homepage (found by web search) stating his post as Professor and Head of ECE at UBC.",
+    "selected_url": "https://people.ece.ubc.ca/stevew/",
+    "selected_sha256": "a2faab9d08aacdab5cf9bcf710d4c1fde158b2a16f6a17e735f465fab9320b1a",
+    "name_quote": "Dr. Steve Wilton",
+    "tie_quote": "Professor and Head in the Department of Electrical and Computer Engineering at the University of British Columbia",
+    "binding_source": {
+     "url": "https://people.ece.ubc.ca/stevew/",
+     "sha256": "a2faab9d08aacdab5cf9bcf710d4c1fde158b2a16f6a17e735f465fab9320b1a",
+     "quote": "I am Professor and Head in the Department of Electrical and Computer Engineering at the University of British Columbia"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Vincent Wong",
@@ -9064,8 +9487,8 @@
   {
    "pi": "Bill Aiello",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ubc.ca/our-department/people/faculty: ok_wayback; school_profile https://www.cs.ubc.ca/people/bill-aiello: ok_wayback.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-sweep-ubc-1, 2026-12-19): The archived official CS profile (2019) lists office and lab affiliations but no personal website. Web searches \"Bill Aiello UBC computer science homepage\" and \"William Aiello OR Bill Aiello computer science lab OR group OR personal website\" found only the UBC CS memorial notice (he died 2019), a memorial award page and unrelated people. He is not a current PI.",
    "audited_at": "2026-12-19T09:55:08+00:00",
    "checks": [
     {
@@ -9103,6 +9526,14 @@
      "url": null,
      "at": "2026-12-19T09:55:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190917084729id_/https://www.cs.ubc.ca/people/bill-aiello",
+     "at": "2026-12-20T02:05:02+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "e5f7393ed2f17e747489287bb1d9a82c5213abaa6a7a346ddfed20b748a46b2d",
+     "quote": "Bill Aiello Professor"
     }
    ],
    "places_checked": [
@@ -9116,7 +9547,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The archived official CS profile (2019) lists office and lab affiliations but no personal website. Web searches \"Bill Aiello UBC computer science homepage\" and \"William Aiello OR Bill Aiello computer science lab OR group OR personal website\" found only the UBC CS memorial notice (he died 2019), a memorial award page and unrelated people. He is not a current PI.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190917084729id_/https://www.cs.ubc.ca/people/bill-aiello",
+     "sha256": "e5f7393ed2f17e747489287bb1d9a82c5213abaa6a7a346ddfed20b748a46b2d",
+     "quote": "Bill Aiello Professor"
+    }
+   ]
   },
   {
    "pi": "Uri Ascher",
@@ -15621,8 +16059,8 @@
   {
    "pi": "Siamak Ravanbakhsh",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ubc.ca/our-department/people/faculty: ok_wayback; school_profile https://www.cs.ubc.ca/people/siamak-ravanbakhsh: ok_wayback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-sweep-ubc-1, 2026-12-19): The archived 2019 official CS profile has no website link. Web searches (\"Siamak Ravanbakhsh UBC homepage\", \"Siamak Ravanbakhsh lab OR group OR personal website\") show he moved to McGill (Associate Professor) and his personal site is cs.mcgill.ca/~siamak/; on 2026-12-19 the fetch of that address was refused by the fetch tool (robots / AI-agent opt-out) and not worked around, so whether it names UBC could not be read.",
    "audited_at": "2026-12-19T08:39:57+00:00",
    "checks": [
     {
@@ -15660,6 +16098,14 @@
      "url": null,
      "at": "2026-12-19T08:39:57+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190818074927id_/https://www.cs.ubc.ca/people/siamak-ravanbakhsh",
+     "at": "2026-12-20T02:05:02+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "5bfc6757665e8219b52231ec9fd712d44fe65028758612625e27c000f2702289",
+     "quote": "Siamak Ravanbakhsh Assistant Professor"
     }
    ],
    "places_checked": [
@@ -15671,9 +16117,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The archived 2019 official CS profile has no website link. Web searches (\"Siamak Ravanbakhsh UBC homepage\", \"Siamak Ravanbakhsh lab OR group OR personal website\") show he moved to McGill (Associate Professor) and his personal site is cs.mcgill.ca/~siamak/; on 2026-12-19 the fetch of that address was refused by the fetch tool (robots / AI-agent opt-out) and not worked around, so whether it names UBC could not be read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190818074927id_/https://www.cs.ubc.ca/people/siamak-ravanbakhsh",
+     "sha256": "5bfc6757665e8219b52231ec9fd712d44fe65028758612625e27c000f2702289",
+     "quote": "Siamak Ravanbakhsh Assistant Professor"
+    }
+   ]
   },
   {
    "pi": "Leonid Sigal",
@@ -16071,8 +16524,8 @@
   {
    "pi": "Rafeef Garbi (née Abugharbieh)",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/rafeef-garbi/: listed; department_listing https://ece.ubc.ca/faculty: ok_wayback; school_profile http://ece.ubc.ca/faculty/rafeef-garbi: ok_wayback; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T10:12:49+00:00",
    "checks": [
     {
@@ -16153,6 +16606,18 @@
      "at": "2026-12-19T10:12:49+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/~rafeef/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "483eda49c6879db468e30743c62d4941c48ca70940899d342e2d88f81ca34734",
+     "name_quote": "Rafeef Garbi née Abugharbieh",
+     "tie_quote": "Professor · Electrical & Computer Engineering · UBC",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage; the official 2021 ECE profile links http://www.ece.ubc.ca/~rafeef. It links her lab BiSICL (bisicl.ece.ubc.ca), which she founded and directs."
     }
    ],
    "places_checked": [
@@ -16165,11 +16630,53 @@
    "checked_at": "2026-12-19T10:12:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://people.ece.ubc.ca/~rafeef/",
+   "kind": "pi_homepage",
+   "sha256": "483eda49c6879db468e30743c62d4941c48ca70940899d342e2d88f81ca34734",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/~rafeef/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "483eda49c6879db468e30743c62d4941c48ca70940899d342e2d88f81ca34734",
+     "name_quote": "Rafeef Garbi née Abugharbieh",
+     "tie_quote": "Professor · Electrical & Computer Engineering · UBC",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage; the official 2021 ECE profile links http://www.ece.ubc.ca/~rafeef. It links her lab BiSICL (bisicl.ece.ubc.ca), which she founded and directs."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Own homepage; the official 2021 ECE profile links http://www.ece.ubc.ca/~rafeef. It links her lab BiSICL (bisicl.ece.ubc.ca), which she founded and directs.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.ece.ubc.ca/~rafeef/",
+    "rejected_url": null
+   },
+   "verification_quote": "Rafeef Garbi née Abugharbieh",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Rafeef Garbi née Abugharbieh') the full-name verifier cannot match; official source https://web.archive.org/web/20210511063753id_/http://ece.ubc.ca/faculty/rafeef-garbi binds it to the registered person ('Professor Rafeef Garbi (née Abugharbieh)'). Own homepage; the official 2021 ECE profile links http://www.ece.ubc.ca/~rafeef. It links her lab BiSICL (bisicl.ece.ubc.ca), which she founded and directs.",
+    "selected_url": "https://people.ece.ubc.ca/~rafeef/",
+    "selected_sha256": "483eda49c6879db468e30743c62d4941c48ca70940899d342e2d88f81ca34734",
+    "name_quote": "Rafeef Garbi née Abugharbieh",
+    "tie_quote": "Professor · Electrical & Computer Engineering · UBC",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20210511063753id_/http://ece.ubc.ca/faculty/rafeef-garbi",
+     "sha256": "a41ce8794697676c150a7dc160fdea867c307b6dd5ba062f3ad9b14823ed0bf0",
+     "quote": "Professor Rafeef Garbi (née Abugharbieh)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Bruce Shepherd",
@@ -21976,8 +22483,8 @@
   {
    "pi": "Renjie Liao",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.cs.ubc.ca/people/faculty: ok_wayback; department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/renjie-liao/: listed; school_profile https://www.cs.ubc.ca/people/renjie-liao: ok; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T10:11:58+00:00",
    "checks": [
     {
@@ -22047,6 +22554,18 @@
      "at": "2026-12-19T10:11:58+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lrjconan.github.io/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "b57557c1f9f434753389ffbc96467036ff66f2ed8230c1848f52ba0111bf64c1",
+     "name_quote": "Renjie Liao I am an Assistant Professor",
+     "tie_quote": "ECE and CS (associate member) Departments at UBC",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage (found by web search); it also points to his Deep Structured Learning Lab site dsl-lab.github.io (UBC ECE)."
     }
    ],
    "places_checked": [
@@ -22059,11 +22578,53 @@
    "checked_at": "2026-12-19T10:11:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://lrjconan.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "b57557c1f9f434753389ffbc96467036ff66f2ed8230c1848f52ba0111bf64c1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lrjconan.github.io/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "b57557c1f9f434753389ffbc96467036ff66f2ed8230c1848f52ba0111bf64c1",
+     "name_quote": "Renjie Liao I am an Assistant Professor",
+     "tie_quote": "ECE and CS (associate member) Departments at UBC",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Own homepage (found by web search); it also points to his Deep Structured Learning Lab site dsl-lab.github.io (UBC ECE)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Own homepage (found by web search); it also points to his Deep Structured Learning Lab site dsl-lab.github.io (UBC ECE).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://lrjconan.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "Renjie Liao I am an Assistant Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Renjie Liao I am an Assistant Professor') the full-name verifier cannot match; official source https://lrjconan.github.io/ binds it to the registered person ('I am an Assistant Professor (since Jan. 2022)'). Own homepage (found by web search); it also points to his Deep Structured Learning Lab site dsl-lab.github.io (UBC ECE).",
+    "selected_url": "https://lrjconan.github.io/",
+    "selected_sha256": "b57557c1f9f434753389ffbc96467036ff66f2ed8230c1848f52ba0111bf64c1",
+    "name_quote": "Renjie Liao I am an Assistant Professor",
+    "tie_quote": "ECE and CS (associate member) Departments at UBC",
+    "binding_source": {
+     "url": "https://lrjconan.github.io/",
+     "sha256": "b57557c1f9f434753389ffbc96467036ff66f2ed8230c1848f52ba0111bf64c1",
+     "quote": "I am an Assistant Professor (since Jan. 2022)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mohammad Shahrad",
@@ -25622,8 +26183,8 @@
   {
    "pi": "Adrien Desjardins",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/adrien-desjardins/: listed; candidate_site https://ece.ubc.ca/adrien-desjardins/: bot_challenge.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-sweep-ubc-1, 2026-12-19): The official ECE profile ece.ubc.ca/adrien-desjardins/ and mech.ubc.ca profile answered with a browser check; the archived 2026 ECE faculty list names him with no website. Web searches \"Adrien Desjardins UBC lab OR homepage\" and \"Adrien Desjardins lab OR group OR personal website University College London UBC\" found only profile cards (ECE, Mech, PRISMS) and old UCL pages; no own site.",
    "audited_at": "2026-12-19T10:21:57+00:00",
    "checks": [
     {
@@ -25670,6 +26231,14 @@
      "at": "2026-12-19T10:21:57+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250402091641id_/https://ece.ubc.ca/people/faculty/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "27418961e0fc21eefcc3c7cfefa79a72db42d858e8282797a497b4883cdb4d60",
+     "quote": "Adrien Desjardins Professor"
     }
    ],
    "places_checked": [
@@ -25682,9 +26251,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "the only candidate site serves a bot challenge; no Wayback capture",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official ECE profile ece.ubc.ca/adrien-desjardins/ and mech.ubc.ca profile answered with a browser check; the archived 2026 ECE faculty list names him with no website. Web searches \"Adrien Desjardins UBC lab OR homepage\" and \"Adrien Desjardins lab OR group OR personal website University College London UBC\" found only profile cards (ECE, Mech, PRISMS) and old UCL pages; no own site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250402091641id_/https://ece.ubc.ca/people/faculty/",
+     "sha256": "27418961e0fc21eefcc3c7cfefa79a72db42d858e8282797a497b4883cdb4d60",
+     "quote": "Adrien Desjardins Professor"
+    }
+   ]
   },
   {
    "pi": "Nguyen Phong Hoang",
@@ -26770,7 +27346,7 @@
    "pi": "Justin Zhang",
    "status": "none_found",
    "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ubc.ca/people/faculty/: ok_wayback; department_listing_link https://ece.ubc.ca/justin-zhang/: listed; candidate_site https://ece.ubc.ca/justin-zhang/: bot_challenge.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-19): The 2026 ECE faculty list names Zhang as Assistant Professor and links only the official profile, which answered with a browser check. Web search (\"Justin Zhang\" assistant professor electrical and computer engineering University of British Columbia homepage lab) found no personal or lab site.",
    "audited_at": "2026-12-19T10:22:29+00:00",
    "checks": [
     {
@@ -26817,6 +27393,14 @@
      "at": "2026-12-19T10:22:29+00:00",
      "result": "bot_challenge",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260410173158id_/https://ece.ubc.ca/people/faculty/",
+     "at": "2026-12-20T02:10:08+00:00",
+     "result": "reviewed_new_arrival_no_site_yet",
+     "sha256": "0525154a002e0e9835b8f18a1fa1b9c8ea4366e716801bbeeb8de4d78a4f2094",
+     "quote": "Justin Zhang"
     }
    ],
    "places_checked": [
@@ -26829,15 +27413,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The 2026 ECE faculty list names Zhang as Assistant Professor and links only the official profile, which answered with a browser check. Web search (\"Justin Zhang\" assistant professor electrical and computer engineering University of British Columbia homepage lab) found no personal or lab site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260410173158id_/https://ece.ubc.ca/people/faculty/",
+     "sha256": "0525154a002e0e9835b8f18a1fa1b9c8ea4366e716801bbeeb8de4d78a4f2094",
+     "quote": "Justin Zhang"
+    }
+   ]
   },
   {
    "pi": "Alexander Ross",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ischool.ubc.ca/people/: ok_wayback; school_profile https://ischool.ubc.ca/profile/alexander-ross/: bot_challenge.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-sweep-ubc-1, 2026-12-19): Read his official iSchool profile (Assistant Professor, joined January 2025): it lists no website. Web searches \"Alexander Ross UBC iSchool assistant professor\" and \"Alexander Ross Mi'kmaw Indigenous information studies personal website\" returned only iSchool news and profile pages.",
    "audited_at": "2026-12-19T09:56:24+00:00",
    "checks": [
     {
@@ -26873,6 +27464,14 @@
      "url": null,
      "at": "2026-12-19T09:56:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.ubc.ca/profile/alexander-ross/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5e48384acc52a0e48a6e05b96ca090c0ee1dff7d1d3eac7d522ac634a42e5c61",
+     "quote": "Alexander Ross he/him/his Assistant Professor"
     }
    ],
    "places_checked": [
@@ -26884,9 +27483,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read his official iSchool profile (Assistant Professor, joined January 2025): it lists no website. Web searches \"Alexander Ross UBC iSchool assistant professor\" and \"Alexander Ross Mi'kmaw Indigenous information studies personal website\" returned only iSchool news and profile pages.",
+   "review_sources": [
+    {
+     "url": "https://ischool.ubc.ca/profile/alexander-ross/",
+     "sha256": "5e48384acc52a0e48a6e05b96ca090c0ee1dff7d1d3eac7d522ac634a42e5c61",
+     "quote": "Alexander Ross he/him/his Assistant Professor"
+    }
+   ]
   },
   {
    "pi": "Peter Yichen Chen",
@@ -29081,8 +29687,8 @@
   {
    "pi": "Morad Abdelaziz",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-sweep-ubc-1, 2026-12-19): Read the stored 2025 archived copy of his official UBC Okanagan School of Engineering profile (the live page is now a 404): it lists office, research summary, courses and publications but no personal or lab website link. Web searches \"Morad Abdelaziz UBC Okanagan homepage\" and \"Morad Abdelaziz lab OR group OR personal website\" returned only the same profile and unrelated people with similar names.",
    "audited_at": "2026-12-19T10:15:31+00:00",
    "checks": [
     {
@@ -29102,17 +29708,30 @@
      "url": null,
      "at": "2026-12-19T10:15:31+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250909190404id_/https://engineering.ok.ubc.ca/about/contact/morad-abdelaziz/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ac1c75b96ca8976073f03a2ff4d90cda07cc2215870d57ce58a4906f63170098",
+     "quote": "Morad Abdelaziz is an assistant professor at the University of British Columbia’s Okanagan campus"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the stored 2025 archived copy of his official UBC Okanagan School of Engineering profile (the live page is now a 404): it lists office, research summary, courses and publications but no personal or lab website link. Web searches \"Morad Abdelaziz UBC Okanagan homepage\" and \"Morad Abdelaziz lab OR group OR personal website\" returned only the same profile and unrelated people with similar names.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250909190404id_/https://engineering.ok.ubc.ca/about/contact/morad-abdelaziz/",
+     "sha256": "ac1c75b96ca8976073f03a2ff4d90cda07cc2215870d57ce58a4906f63170098",
+     "quote": "Morad Abdelaziz is an assistant professor at the University of British Columbia’s Okanagan campus"
+    }
    ]
   },
   {
@@ -29405,8 +30024,8 @@
   {
    "pi": "H.F. Machiel Van der Loos",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): pi_evidence_url http://mech.ubc.ca/machiel-van-der-loos/: listed; pi_evidence_url https://mech.ubc.ca/machiel-van-der-loos/: listed; pi_evidence_url https://mech.ubc.ca/machiel-van-der-loos/: listed; pi_evidence_url https://mech.ubc.ca/machiel-van-der-loos/: listed; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:37:09+00:00",
    "checks": [
     {
@@ -29464,6 +30083,18 @@
      "at": "2026-12-19T09:37:09+00:00",
      "result": "bot_challenge",
      "via": "pi_evidence_url"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251015045600id_/https://caris.mech.ubc.ca/people/faculty/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "75bc57289fffd5a3a68c6eb0b8a019cee31ca3d8417e2099ee4f6eb28cc4d3ab",
+     "name_quote": "Faculty Director Dr. Machiel Van der Loos",
+     "tie_quote": "Associate Professor Emeritus, Department of Mechanical Engineering, UBC",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): CARIS Lab (Collaborative Advanced Robotics and Intelligent Systems) faculty page, archived 2025-10-15 (live host gives the browser check), lists him as Faculty Director. The official DFP profile links http://caris.mech.ubc.ca/ as his website."
     }
    ],
    "places_checked": [
@@ -29474,11 +30105,53 @@
    "checked_at": "2026-12-19T09:37:09+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20251015045600id_/https://caris.mech.ubc.ca/people/faculty/",
+   "kind": "pi_homepage",
+   "sha256": "75bc57289fffd5a3a68c6eb0b8a019cee31ca3d8417e2099ee4f6eb28cc4d3ab",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251015045600id_/https://caris.mech.ubc.ca/people/faculty/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "75bc57289fffd5a3a68c6eb0b8a019cee31ca3d8417e2099ee4f6eb28cc4d3ab",
+     "name_quote": "Faculty Director Dr. Machiel Van der Loos",
+     "tie_quote": "Associate Professor Emeritus, Department of Mechanical Engineering, UBC",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): CARIS Lab (Collaborative Advanced Robotics and Intelligent Systems) faculty page, archived 2025-10-15 (live host gives the browser check), lists him as Faculty Director. The official DFP profile links http://caris.mech.ubc.ca/ as his website."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): CARIS Lab (Collaborative Advanced Robotics and Intelligent Systems) faculty page, archived 2025-10-15 (live host gives the browser check), lists him as Faculty Director. The official DFP profile links http://caris.mech.ubc.ca/ as his website.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20251015045600id_/https://caris.mech.ubc.ca/people/faculty/",
+    "rejected_url": null
+   },
+   "verification_quote": "Faculty Director Dr. Machiel Van der Loos",
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Faculty Director Dr. Machiel Van der Loos') the full-name verifier cannot match; official source https://dfp.ubc.ca/people/team/machiel-van-der-loos binds it to the registered person ('Machiel Van der Loos'). CARIS Lab (Collaborative Advanced Robotics and Intelligent Systems) faculty page, archived 2025-10-15 (live host gives the browser check), lists him as Faculty Director. The official DFP profile links http://caris.mech.ubc.ca/ as his website.",
+    "selected_url": "https://web.archive.org/web/20251015045600id_/https://caris.mech.ubc.ca/people/faculty/",
+    "selected_sha256": "75bc57289fffd5a3a68c6eb0b8a019cee31ca3d8417e2099ee4f6eb28cc4d3ab",
+    "name_quote": "Faculty Director Dr. Machiel Van der Loos",
+    "tie_quote": "Associate Professor Emeritus, Department of Mechanical Engineering, UBC",
+    "binding_source": {
+     "url": "https://dfp.ubc.ca/people/team/machiel-van-der-loos",
+     "sha256": "9a526ef433f4e0ac0116fd79feba4c42a9d670bc9dc9475b11ffdbf7444decee",
+     "quote": "Machiel Van der Loos"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Roger Tam",
@@ -29593,8 +30266,8 @@
   {
    "pi": "J Mark Ansermino",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://orcid.org/0000-0001-8427-2035/public-record.json: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T10:22:45+00:00",
    "checks": [
     {
@@ -29623,6 +30296,18 @@
      "url": null,
      "at": "2026-12-19T10:22:45+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.bcchr.ca/dhil/",
+     "at": "2026-12-20T02:05:02+00:00",
+     "sha256": "f7c16526bf299044dc86b5020b4aa4ee9db44ece8d27613b8414fdeec4625510",
+     "name_quote": "Digital Health Innovation Lab",
+     "tie_quote": "investigators at BC Children’s Hospital and the University of British Columbia are studying",
+     "reviewer": "claude-s3-sweep-ubc-1",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Ownership review by a sweep worker (retain): Digital Health Innovation Lab at BC Children's Hospital, which he co-leads (lists him first among Principal Investigators). Tie quote is on the lab home page, stored at https://www.bcchr.ca/dhil/."
     }
    ],
    "places_checked": [
@@ -29631,11 +30316,42 @@
    "checked_at": "2026-12-19T10:22:44+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Ownership review by a sweep worker (retain): Digital Health Innovation Lab at BC Children's Hospital, which he co-leads (lists him first among Principal Investigators). Tie quote is on the lab home page, stored at https://www.bcchr.ca/dhil/.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://www.bcchr.ca/dhil/"
+   },
+   "url": "https://www.bcchr.ca/dhil/",
+   "sha256": "f7c16526bf299044dc86b5020b4aa4ee9db44ece8d27613b8414fdeec4625510",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://www.bcchr.ca/dhil/our-team/",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-sweep-ubc-1",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Digital Health Innovation Lab') the full-name verifier cannot match; official source https://www.bcchr.ca/dhil/our-team/ binds it to the registered person ('Principal Investigators Dr. Mark Ansermino'). Digital Health Innovation Lab at BC Children's Hospital, which he co-leads (lists him first among Principal Investigators). Tie quote is on the lab home page, stored at https://www.bcchr.ca/dhil/.",
+    "selected_url": "https://www.bcchr.ca/dhil/",
+    "selected_sha256": "f7c16526bf299044dc86b5020b4aa4ee9db44ece8d27613b8414fdeec4625510",
+    "name_quote": "Digital Health Innovation Lab",
+    "tie_quote": "investigators at BC Children’s Hospital and the University of British Columbia are studying",
+    "binding_source": {
+     "url": "https://www.bcchr.ca/dhil/our-team/",
+     "sha256": "ae9298c578a55fcefc09d745ef4a45eae0474e5be71cea7d62cb3c995c38bdf4",
+     "quote": "Principal Investigators Dr. Mark Ansermino"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Digital Health Innovation Lab",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Liwei Wang",
