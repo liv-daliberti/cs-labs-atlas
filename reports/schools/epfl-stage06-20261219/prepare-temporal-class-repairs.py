@@ -97,13 +97,15 @@ def main():
         roster[resolve[fact['pi'],fact['student']]].extend(fact['episodes'])
     # Extra reviewed facts and explicit scope holds are added only after source review.
     extra_path=BASE/'reviewed-temporal-supplement.json';extra=json.loads(extra_path.read_text())if extra_path.exists()else dict(facts=[],holds=[],replace_pages=[])
-    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json']:
+    for name in ['lamp-cohort-temporal-supplement.json','mathis-cohort-temporal-supplement.json','candea-cohort-temporal-supplement.json','provenance-cohort-temporal-supplement.json']:
         rework_path=BASE/name
         if rework_path.exists():
             rework=json.loads(rework_path.read_text())
-            for key in ['facts','holds','replace_pages','annotations']:extra.setdefault(key,[]).extend(rework.get(key,[]))
+            for key in ['facts','holds','replace_pages','annotations','remove_source_hashes']:extra.setdefault(key,[]).extend(rework.get(key,[]))
     for key in ['facts','holds','replace_pages','annotations']:
         affected.update(resolve[item['pi'],item['student']]for item in extra.get(key,[]))
+    removed_hashes=collections.defaultdict(set)
+    for item in extra.get('remove_source_hashes',[]):removed_hashes[resolve[item['pi'],item['student']]].add(item['sha256'])
     additions=collections.defaultdict(list);holds={};extra_pages=collections.defaultdict(set);annotations=collections.defaultdict(list)
     for fact in extra['facts']:additions[resolve[fact['pi'],fact['student']]].append(fact['relation'])
     for hold in extra['holds']:holds[resolve[hold['pi'],hold['student']]]=hold
@@ -124,6 +126,7 @@ def main():
         relations=[]
         for relation in native_member['relations']:
             if relation['type']in LEGACY or not relation['years']:continue
+            if any(s['sha256']in removed_hashes[target]for s in relation['sources']):continue
             if any(page_key(s.get('capture_url')or s['url'])in blocked for s in relation['sources']):continue
             add_unique(relations,relation)
         for fact in facts:add_unique(relations,point(fact))
