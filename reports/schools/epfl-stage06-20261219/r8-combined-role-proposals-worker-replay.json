@@ -1,0 +1,28 @@
+{
+  "school": "epfl",
+  "author": "codex-epfl-stage06-20261219",
+  "proposal_bindings": [
+    {
+      "file": "proposed-r8-role-date-repairs.v2.json",
+      "sha256": "b22a74ad9d3bd1ce920553aefb663e08fe4b84afa63b5b080770cd38458e6ed3"
+    },
+    {
+      "file": "proposed-v1-existing-student-roles.json",
+      "sha256": "6d6b3d73dbcaa6c67404b21b1394e494e2215f59b55c8da5e3ddb09488be319e"
+    }
+  ],
+  "preimage_probe_sha256": "e309002559f13679ecf76c52e2cd179c4ea12a4a9cc8e859fc8496aeb8eefcdc",
+  "method": "Actual pihier.students.corrections in-memory replay with exact source-specific supersession over all3981 raw preimages.",
+  "baseline_members": 3979,
+  "post_correction_members": 3977,
+  "guarded_cases": 104,
+  "unaffected_members_verified_byte_equivalent": 3875,
+  "dropped": 2,
+  "affected_role_relation_postimages_verified": true,
+  "existing_source_card_student_roles_restored": 75,
+  "issues": [],
+  "new_admissions_not_applied_or_counted": true,
+  "independent_approval": false,
+  "scientific_inputs_changed": false,
+  "native_written": false
+}
