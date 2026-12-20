@@ -2083,7 +2083,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://ece.ubc.ca/nicolas-jaeger/",
-     "at": "2026-12-20T13:43:14+00:00",
+     "at": "2026-12-20T13:48:44+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "5894143a08b89259175e405e205a480b2b841e810e1db9c5c53c66f069e34315",
      "quote": "Nicolas Jaeger has been a Professor in the Department of Electrical and Computer Engineering at UBC since 1989"
@@ -5385,8 +5385,8 @@
   {
    "pi": "Peyman Servati",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T09:52:05+00:00",
    "checks": [
     {
@@ -5475,7 +5475,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20241219043752id_/https://feel.ece.ubc.ca/",
-     "at": "2026-12-20T13:43:14+00:00",
+     "at": "2026-12-20T13:48:44+00:00",
      "sha256": "5798dbfddd735e87f971e757d6d06c5bca1f953c24a1b57c54d82046cf940a3f",
      "name_quote": "Flexible Electronics and Energy Lab (FEEL)",
      "tie_quote": "The University of British Columbia Vancouver campus",
@@ -5508,19 +5508,22 @@
    },
    "website_note": {
     "replaced_url": "https://web.archive.org/web/20241219043752id_/https://feel.ece.ubc.ca/",
-    "replaced_sha256": "5798dbfddd735e87f971e757d6d06c5bca1f953c24a1b57c54d82046cf940a3f",
-    "replaced_kind": "lab_site",
-    "found_via": "web_search_reviewed",
+    "replaced_sha256": null,
+    "replaced_kind": null,
+    "found_via": null,
     "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
     "people_page": null,
     "alumni_page": null,
     "pubs_page": null
    },
-   "url": "http://feel.ece.ubc.ca/",
-   "sha256": "61ecffbc676b24d87943deb4e97d87f8e4bec1d77df8507fdb983736d6f328b9",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
-   "listed_on": "http://ece.ubc.ca/faculty/peyman-servati",
+   "url": "https://web.archive.org/web/20241219043752id_/https://feel.ece.ubc.ca/",
+   "sha256": "5798dbfddd735e87f971e757d6d06c5bca1f953c24a1b57c54d82046cf940a3f",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ece.ubc.ca/peyman-servati/",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
    "retained_review": {
     "reviewer": "claude-s3-all-1219-apply",
     "reviewed_on": "2026-12-19",
@@ -5537,24 +5540,7 @@
    },
    "verified": true,
    "verification_quote": "Flexible Electronics and Energy Lab (FEEL)",
-   "preserved_review_on_refresh": true,
-   "evidence": {
-    "url": "http://feel.ece.ubc.ca/",
-    "sha256": "61ecffbc676b24d87943deb4e97d87f8e4bec1d77df8507fdb983736d6f328b9",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "http://feel.ece.ubc.ca/",
-     "at": "2026-12-19T09:51:41+00:00",
-     "result": "listed",
-     "anchor": "http://feel.ece.ubc.ca/",
-     "on": "http://ece.ubc.ca/faculty/peyman-servati",
-     "field": true
-    }
-   ]
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sudip Shekhar",
@@ -27408,7 +27394,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20260118192539id_/https://pesil.ece.ubc.ca/",
-     "at": "2026-12-20T13:43:14+00:00",
+     "at": "2026-12-20T13:48:44+00:00",
      "sha256": "9393006869cdfab7990ddfdb8cae0fbd6a8f2cee61b4e1dab3186a49816864b7",
      "name_quote": "Welcome to the Power Electronics Systems and Informatics Laboratory (PESIL) at the University of British Columbia (UBC)!",
      "tie_quote": "UBC Department of Electrical and Computer Engineering",
@@ -27438,7 +27424,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20260118192539id_/https://pesil.ece.ubc.ca/",
-     "at": "2026-12-20T13:43:14+00:00",
+     "at": "2026-12-20T13:48:44+00:00",
      "sha256": "9393006869cdfab7990ddfdb8cae0fbd6a8f2cee61b4e1dab3186a49816864b7",
      "name_quote": "Welcome to the Power Electronics Systems and Informatics Laboratory (PESIL) at the University of British Columbia (UBC)!",
      "tie_quote": "UBC Department of Electrical and Computer Engineering",
