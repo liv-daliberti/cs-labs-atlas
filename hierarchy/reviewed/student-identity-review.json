@@ -2725,6 +2725,3400 @@
   ]
  },
  {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Amir Zamir",
+  "a": [
+   "epfl_person_28d4c8ef5c9dac198bd0",
+   "Shuqing Teresa Yeo"
+  ],
+  "b": [
+   "ext:epfl:teresa-yeo",
+   "Teresa Yeo"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Shuqing Teresa Yeo",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/amir.zamir?lang=en",
+    "sha256": "e4fceb5e6106bdcc8b489d33180ccb3f77cc3bde12018766ca9c6789b009ea92",
+    "quote": "Teresa Yeo (2023)"
+   },
+   {
+    "url": "https://people.epfl.ch/amir.zamir?lang=en",
+    "sha256": "e4fceb5e6106bdcc8b489d33180ccb3f77cc3bde12018766ca9c6789b009ea92",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/196000",
+    "fetched_at": "2026-10-19T05:05:19.435951+00:00",
+    "sha256": "8fbd1da5e9422a942b5daa45f8fc64ee9e109d5d140cacb24b26a413cfd0a65a",
+    "capture": null,
+    "original_sha256": "6e4fd39e88430bfbc4a588eb48a21cb894080c57ca5b657191759b03538c5721",
+    "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Yeo, Shuqing Teresa</subfield> <subfield code=\"g\">279090</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Roshan Zamir, Amir</subfield> <subfield code=\"g\">183631</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/196000",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 2,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-9215",
+    "immutable_existing_context_thesis_title": "Making Computer Vision Models Robust and Adaptive",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_thesis_9215",
+      "title": "Making Computer Vision Models Robust and Adaptive",
+      "doi": "10.5075/epfl-thesis-9215",
+      "year": 2023,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Amir Zamir",
+      "quote": "Teresa Yeo (2023)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-9215",
+      "years": [
+       2023
+      ],
+      "sha256": "e4fceb5e6106bdcc8b489d33180ccb3f77cc3bde12018766ca9c6789b009ea92",
+      "original_store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/amir.zamir?lang=en",
+      "capture_url": "https://people.epfl.ch/amir.zamir?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Amir Zamir"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Amir Zamir",
+      "quote": "Teresa Yeo (2023)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-9215",
+      "years": [
+       2023
+      ],
+      "sha256": "e4fceb5e6106bdcc8b489d33180ccb3f77cc3bde12018766ca9c6789b009ea92",
+      "original_store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/amir.zamir?lang=en",
+      "capture_url": "https://people.epfl.ch/amir.zamir?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Amir Zamir"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2023
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "e4fceb5e6106bdcc8b489d33180ccb3f77cc3bde12018766ca9c6789b009ea92",
+     "quote": "Teresa Yeo (2023)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-9215"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "8fbd1da5e9422a942b5daa45f8fc64ee9e109d5d140cacb24b26a413cfd0a65a",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "6e4fd39e88430bfbc4a588eb48a21cb894080c57ca5b657191759b03538c5721",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/195800",
+       "fetched_at": "2026-10-19T05:05:19.435951+00:00",
+       "sha256": "8fbd1da5e9422a942b5daa45f8fc64ee9e109d5d140cacb24b26a413cfd0a65a",
+       "capture": null,
+       "original_sha256": "6e4fd39e88430bfbc4a588eb48a21cb894080c57ca5b657191759b03538c5721",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Yeo, Shuqing Teresa</subfield> <subfield code=\"g\">279090</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Roshan Zamir, Amir</subfield> <subfield code=\"g\">183631</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/196000",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Making Computer Vision Models Robust and Adaptive"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2023"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Alexandre Massoud Alahi (président) ; Prof. Amir Roshan Zamir, Prof. Pierre Dillenbourg (directeurs) ; Dr Mathieu Salzmann, Prof. Mathieu Cord, Prof. Pang Wei Koh (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Yeo, Shuqing Teresa"
+          },
+          {
+           "code": "g",
+           "text": "279090"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Roshan Zamir, Amir"
+          },
+          {
+           "code": "g",
+           "text": "183631"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Dillenbourg, Pierre"
+          },
+          {
+           "code": "g",
+           "text": "155704"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "8da7f9b60a699c4d1209c2f5e4afdeed11e1572e0c74cfd00c1c81400559363a",
+   "b_sha256": "31b526532c69904c682476dd37ee72f222e46b401c5bc96f6fca6a4879192cda"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Anastasia Ailamaki",
+  "a": [
+   "epfl_person_e8cb96a5024b0b86d6db",
+   "Manolis Karpathiotakis"
+  ],
+  "b": [
+   "ext:epfl:manos-karpathiotakis",
+   "Manos Karpathiotakis"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Manolis Karpathiotakis",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "http://people.epfl.ch/anastasia.ailamaki",
+    "sha256": "17f6e87af8356adffe3819b55fb83bf2c88260a4e5309f5a451ef4eb407d01fa",
+    "quote": "Manos Karpathiotakis (2017)"
+   },
+   {
+    "url": "http://people.epfl.ch/anastasia.ailamaki",
+    "sha256": "17f6e87af8356adffe3819b55fb83bf2c88260a4e5309f5a451ef4eb407d01fa",
+    "quote": "Past EPFL PhD Students"
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 5,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-8077",
+    "immutable_existing_context_thesis_title": "Just-in-time Analytics Over Heterogeneous Data and Hardware",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_bbc3868ea02571f88095",
+      "title": "Just-in-time Analytics Over Heterogeneous Data and Hardware",
+      "doi": "10.5075/epfl-thesis-8077",
+      "year": 2017,
+      "byline": [
+       "Manos Karpathiotakis"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_8077",
+      "title": "Just-in-time Analytics Over Heterogeneous Data and Hardware",
+      "doi": "10.5075/epfl-thesis-8077",
+      "year": 2017,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Anastasia Ailamaki",
+      "quote": "Manos Karpathiotakis (2017)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8077",
+      "years": [
+       2017
+      ],
+      "sha256": "17f6e87af8356adffe3819b55fb83bf2c88260a4e5309f5a451ef4eb407d01fa",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "http://people.epfl.ch/anastasia.ailamaki",
+      "capture_url": "http://people.epfl.ch/anastasia.ailamaki",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Anastasia Ailamaki"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Anastasia Ailamaki",
+      "quote": "Manos Karpathiotakis (2017)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8077",
+      "years": [
+       2017
+      ],
+      "sha256": "17f6e87af8356adffe3819b55fb83bf2c88260a4e5309f5a451ef4eb407d01fa",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "http://people.epfl.ch/anastasia.ailamaki",
+      "capture_url": "http://people.epfl.ch/anastasia.ailamaki",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Anastasia Ailamaki"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2017
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "17f6e87af8356adffe3819b55fb83bf2c88260a4e5309f5a451ef4eb407d01fa",
+     "quote": "Manos Karpathiotakis (2017)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-8077"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "d6f15976a23db5cc42dfb132ed6c7d9786357357af7d0dd9ec9e304b088b8ec1",
+      "cited_source_recovered": false,
+      "lineage_original_sha256": "d6f15976a23db5cc42dfb132ed6c7d9786357357af7d0dd9ec9e304b088b8ec1",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": false,
+      "recapture_matches_original_metadata": null,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/118100",
+       "fetched_at": "2026-10-19T04:24:51.273629+00:00",
+       "sha256": "d6f15976a23db5cc42dfb132ed6c7d9786357357af7d0dd9ec9e304b088b8ec1",
+       "capture": null
+      },
+      "target_thesis_record_verified_in_cited_bytes": false
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "80f63eb836170988535871fc26abb9550c23babdd90fcf2a6fd6e512f295dd93",
+   "b_sha256": "7ff878e0152483bfc4d1544ef038f2f9ef716d5cb08d1bca0735d8016a5e9680"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Christoph Koch",
+  "a": [
+   "epfl_person_797c95a27baf79b1989a",
+   "Mohamed Elsayed Mohamed Ahmed El Seidy"
+  ],
+  "b": [
+   "ext:epfl:mohammed-el-seidy",
+   "Mohammed El Seidy"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Mohamed Elsayed Mohamed Ahmed El Seidy",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/christoph.koch",
+    "sha256": "c7bccc2f83de896a563139ae7a6ca560f8d0f14387b912345848d0e7358b4740",
+    "quote": "Mohammed El Seidy (2017)"
+   },
+   {
+    "url": "https://people.epfl.ch/christoph.koch",
+    "sha256": "c7bccc2f83de896a563139ae7a6ca560f8d0f14387b912345848d0e7358b4740",
+    "quote": "A dirigé les thèses EPFL de"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/31600",
+    "fetched_at": "2026-10-19T03:41:34.309704+00:00",
+    "sha256": "48ea9e95a137cdd3c66d1292af1e07eb0b5a24f6a0cd63e6dfa1b34a70e2a7ea",
+    "capture": null,
+    "original_sha256": "655da696b9e4f18f49ae31e02bed0a47ee88b56b37b60b4c468307d27aec77b2",
+    "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">El Seidy, Mohamed Elsayed Mohamed Ahmed</subfield> <subfield code=\"g\">213525</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Koch, Christoph</subfield> <subfield code=\"g\">205917</subfield",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/31600",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 8,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-7731",
+    "immutable_existing_context_thesis_title": "Efficient Online Processing for Advanced Analytics",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_87da9d7c052f2674ccc8",
+      "title": "Efficient Online Processing for Advanced Analytics",
+      "doi": "10.5075/epfl-thesis-7731",
+      "year": 2017,
+      "byline": [
+       "Mohammed Elseidy"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_7731",
+      "title": "Efficient Online Processing for Advanced Analytics",
+      "doi": "10.5075/epfl-thesis-7731",
+      "year": 2017,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Christoph Koch",
+      "quote": "Mohammed El Seidy (2017)",
+      "heading": "A dirigé les thèses EPFL de",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-7731",
+      "years": [
+       2017
+      ],
+      "sha256": "c7bccc2f83de896a563139ae7a6ca560f8d0f14387b912345848d0e7358b4740",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/work/student-recall-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/christoph.koch",
+      "capture_url": "https://people.epfl.ch/christoph.koch",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Christoph Koch"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Christoph Koch",
+      "quote": "Mohammed El Seidy (2017)",
+      "heading": "A dirigé les thèses EPFL de",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-7731",
+      "years": [
+       2017
+      ],
+      "sha256": "c7bccc2f83de896a563139ae7a6ca560f8d0f14387b912345848d0e7358b4740",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/work/student-recall-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/christoph.koch",
+      "capture_url": "https://people.epfl.ch/christoph.koch",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Christoph Koch"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2017
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "c7bccc2f83de896a563139ae7a6ca560f8d0f14387b912345848d0e7358b4740",
+     "quote": "Mohammed El Seidy (2017)",
+     "heading": "A dirigé les thèses EPFL de",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-7731"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "48ea9e95a137cdd3c66d1292af1e07eb0b5a24f6a0cd63e6dfa1b34a70e2a7ea",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "655da696b9e4f18f49ae31e02bed0a47ee88b56b37b60b4c468307d27aec77b2",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/31600",
+       "fetched_at": "2026-10-19T03:41:34.309704+00:00",
+       "sha256": "48ea9e95a137cdd3c66d1292af1e07eb0b5a24f6a0cd63e6dfa1b34a70e2a7ea",
+       "capture": null,
+       "original_sha256": "655da696b9e4f18f49ae31e02bed0a47ee88b56b37b60b4c468307d27aec77b2",
+       "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">El Seidy, Mohamed Elsayed Mohamed Ahmed</subfield> <subfield code=\"g\">213525</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Koch, Christoph</subfield> <subfield code=\"g\">205917</subfield",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/31600",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Efficient Online Processing for Advanced Analytics"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2017"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Willy Zwaenepoel (président) ; Prof. Christoph Koch (directeur de thèse) ; Prof. Karl Aberer, Prof. Markus Püschel, Dr Carlo Curino (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "El Seidy, Mohamed Elsayed Mohamed Ahmed"
+          },
+          {
+           "code": "g",
+           "text": "213525"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Koch, Christoph"
+          },
+          {
+           "code": "g",
+           "text": "205917"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "87af2b1e207b5816b8d3fdec656a40824e436a962ada8b73512690e5a702c658",
+   "b_sha256": "1940167b298891ee3d2b0b75425863615b16c08245bcede6df1e128f05dbbee3"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Edouard Bugnion",
+  "a": [
+   "epfl_person_4b41c8ea8f55ab92fe6f",
+   "Georgios Prekas"
+  ],
+  "b": [
+   "ext:epfl:george-prekas",
+   "George Prekas"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Georgios Prekas",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+    "sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+    "quote": "George Prekas (2018)"
+   },
+   {
+    "url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+    "sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/59300",
+    "fetched_at": "2026-10-19T03:55:23.114801+00:00",
+    "sha256": "d0b28b986e7cecc0fc23a395a09dec8575453eaf50e35320323924d66b119c94",
+    "capture": null,
+    "original_sha256": "f88099d182de0b469857e820697585c5f399f85b61ed38b479dde9ab81e06cc2",
+    "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Prekas, Georgios</subfield> <subfield code=\"g\">232949</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Bugnion, Edouard</subfield> <subfield code=\"g\">229105</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/59300",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 9,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-8673",
+    "immutable_existing_context_thesis_title": "Bridging the gap between dataplanes and commodity operating systems",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_thesis_8673",
+      "title": "Bridging the gap between dataplanes and commodity operating systems",
+      "doi": "10.5075/epfl-thesis-8673",
+      "year": 2018,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Edouard Bugnion",
+      "quote": "George Prekas (2018)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8673",
+      "years": [
+       2018
+      ],
+      "sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+      "capture_url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Edouard Bugnion"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Edouard Bugnion",
+      "quote": "George Prekas (2018)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8673",
+      "years": [
+       2018
+      ],
+      "sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+      "capture_url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Edouard Bugnion"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2018
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+     "quote": "George Prekas (2018)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-8673"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "d0b28b986e7cecc0fc23a395a09dec8575453eaf50e35320323924d66b119c94",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "f88099d182de0b469857e820697585c5f399f85b61ed38b479dde9ab81e06cc2",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/59200",
+       "fetched_at": "2026-10-19T03:55:23.114801+00:00",
+       "sha256": "d0b28b986e7cecc0fc23a395a09dec8575453eaf50e35320323924d66b119c94",
+       "capture": null,
+       "original_sha256": "f88099d182de0b469857e820697585c5f399f85b61ed38b479dde9ab81e06cc2",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Prekas, Georgios</subfield> <subfield code=\"g\">232949</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Bugnion, Edouard</subfield> <subfield code=\"g\">229105</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/59300",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Bridging the gap between dataplanes and commodity operating systems"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2018"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Willy Zwaenepoel (président) ; Prof. Edouard Bugnion (directeur de thèse) ; Prof. James Larus, Prof. Adam Belay, Prof. Ryan Stutsman (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prekas, Georgios"
+          },
+          {
+           "code": "g",
+           "text": "232949"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Bugnion, Edouard"
+          },
+          {
+           "code": "g",
+           "text": "229105"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "860d2b5ffa85dc713b3f055ae6cf461f8e2bb300d3d62621fefaed6cd9474fb1",
+   "b_sha256": "45337162b30c1975d841ec330eaae7e185f0e46af11b51c3fac52ef09d14a316"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Edouard Bugnion",
+  "a": [
+   "epfl_person_4f3e2e818b761370af98",
+   "Evangelos Marios Kogias"
+  ],
+  "b": [
+   "ext:epfl:marios-kogias",
+   "Marios Kogias"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Evangelos Marios Kogias",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+    "sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+    "quote": "Marios Kogias (2020)"
+   },
+   {
+    "url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+    "sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/93100",
+    "fetched_at": "2026-10-19T04:12:17.760423+00:00",
+    "sha256": "26c52e400efb7eed8c3a484d50b2ac972cfa39b67dea5ea45ca35066e34eaf99",
+    "capture": null,
+    "original_sha256": "03e08ea1f6b2e0f8163d9414ebde32015f818f7e91e4071427a878cb9336a7ef",
+    "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Kogias, Evangelos Marios</subfield> <subfield code=\"g\">254909</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Bugnion, Edouard</subfield> <subfield code=\"g\">229105</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/93100",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 11,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-7108",
+    "immutable_existing_context_thesis_title": "Operating System and Network Co-Design for Latency-Critical Datacenter Applications",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_94076a8b8c06bd61cb39",
+      "title": "Operating System and Network Co-Design for Latency-Critical Datacenter Applications",
+      "doi": "10.5075/epfl-thesis-7108",
+      "year": 2020,
+      "byline": [
+       "Marios Kogias"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_7108",
+      "title": "Operating System and Network Co-Design for Latency-Critical Datacenter Applications",
+      "doi": "10.5075/epfl-thesis-7108",
+      "year": 2020,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Edouard Bugnion",
+      "quote": "Marios Kogias (2020)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-7108",
+      "years": [
+       2020
+      ],
+      "sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+      "capture_url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Edouard Bugnion"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Edouard Bugnion",
+      "quote": "Marios Kogias (2020)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-7108",
+      "years": [
+       2020
+      ],
+      "sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+      "capture_url": "https://people.epfl.ch/edouard.bugnion?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Edouard Bugnion"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2020
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "8314c701a7aafa569675ad313fa663ce7fb6ebf7717dc0e5ca07f46a41938b81",
+     "quote": "Marios Kogias (2020)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-7108"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "26c52e400efb7eed8c3a484d50b2ac972cfa39b67dea5ea45ca35066e34eaf99",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "03e08ea1f6b2e0f8163d9414ebde32015f818f7e91e4071427a878cb9336a7ef",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/93000",
+       "fetched_at": "2026-10-19T04:12:17.760423+00:00",
+       "sha256": "26c52e400efb7eed8c3a484d50b2ac972cfa39b67dea5ea45ca35066e34eaf99",
+       "capture": null,
+       "original_sha256": "03e08ea1f6b2e0f8163d9414ebde32015f818f7e91e4071427a878cb9336a7ef",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Kogias, Evangelos Marios</subfield> <subfield code=\"g\">254909</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Bugnion, Edouard</subfield> <subfield code=\"g\">229105</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/93100",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Operating System and Network Co-Design for Latency-Critical Datacenter Applications"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2020"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. James Richard Larus (président) ; Prof. Edouard Bugnion (directeur de thèse) ; Prof. Katerina Argyraki, Prof. Christos Kozyrakis, Dr Ricardo Bianchini (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Kogias, Evangelos Marios"
+          },
+          {
+           "code": "g",
+           "text": "254909"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Bugnion, Edouard"
+          },
+          {
+           "code": "g",
+           "text": "229105"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "6f6efd99dde61853caf90aac25b1ea7ffdc02ff2f742793a0c242819282c0a87",
+   "b_sha256": "00238ba39459e4d19e1c4e77c1c8fcbd919fafad90e4e79110c9d270e3c24f17"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Giovanni De Micheli",
+  "a": [
+   "epfl_person_6e469d21b0c362df6249",
+   "Nima Aliakbarinodehi"
+  ],
+  "b": [
+   "ext:epfl:nima-aliakbari",
+   "Nima Aliakbari"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Nima Aliakbarinodehi",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/giovanni.demicheli?lang=en",
+    "sha256": "891afb66ee62ba5bf9d1e554e430adeb75203b369d8e02d3b93eb791020cef48",
+    "quote": "Nima Aliakbari (2017)"
+   },
+   {
+    "url": "https://people.epfl.ch/giovanni.demicheli?lang=en",
+    "sha256": "891afb66ee62ba5bf9d1e554e430adeb75203b369d8e02d3b93eb791020cef48",
+    "quote": "Past EPFL PhD Students as codirector"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/11000",
+    "fetched_at": "2026-10-19T03:31:15.754797+00:00",
+    "sha256": "a3a16ee30050361f72e26e34803a02120a7da3562d3879af6d8e3c184c690fab",
+    "capture": null,
+    "original_sha256": "280761fcd6400b0061e682f439a0189289a170eeb3a60c042a6856b15f6786b1",
+    "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Aliakbarinodehi, Nima</subfield> <subfield code=\"g\">224484</subfield> … datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">De Micheli, Giovanni</subfield> <subfield code=\"g\">167918</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/11000",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 22,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-7402",
+    "immutable_existing_context_thesis_title": "Ultra Selective and Sensitive Electrochemical Detection of Anti-Cancer and Anti-Viral Drugs by Optimized Nano-Bio-Sensors",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_thesis_7402",
+      "title": "Ultra Selective and Sensitive Electrochemical Detection of Anti-Cancer and Anti-Viral Drugs by Optimized Nano-Bio-Sensors",
+      "doi": "10.5075/epfl-thesis-7402",
+      "year": 2017,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Giovanni De Micheli",
+      "quote": "Nima Aliakbari (2017)",
+      "heading": "Past EPFL PhD Students as codirector",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-7402",
+      "years": [
+       2017
+      ],
+      "sha256": "891afb66ee62ba5bf9d1e554e430adeb75203b369d8e02d3b93eb791020cef48",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/giovanni.demicheli?lang=en",
+      "capture_url": "https://people.epfl.ch/giovanni.demicheli?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Giovanni De Micheli"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Giovanni De Micheli",
+      "quote": "Nima Aliakbari (2017)",
+      "heading": "Past EPFL PhD Students as codirector",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-7402",
+      "years": [
+       2017
+      ],
+      "sha256": "891afb66ee62ba5bf9d1e554e430adeb75203b369d8e02d3b93eb791020cef48",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/giovanni.demicheli?lang=en",
+      "capture_url": "https://people.epfl.ch/giovanni.demicheli?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Giovanni De Micheli"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2017
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "891afb66ee62ba5bf9d1e554e430adeb75203b369d8e02d3b93eb791020cef48",
+     "quote": "Nima Aliakbari (2017)",
+     "heading": "Past EPFL PhD Students as codirector",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-7402"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "a3a16ee30050361f72e26e34803a02120a7da3562d3879af6d8e3c184c690fab",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "280761fcd6400b0061e682f439a0189289a170eeb3a60c042a6856b15f6786b1",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/11000",
+       "fetched_at": "2026-10-19T03:31:15.754797+00:00",
+       "sha256": "a3a16ee30050361f72e26e34803a02120a7da3562d3879af6d8e3c184c690fab",
+       "capture": null,
+       "original_sha256": "280761fcd6400b0061e682f439a0189289a170eeb3a60c042a6856b15f6786b1",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Aliakbarinodehi, Nima</subfield> <subfield code=\"g\">224484</subfield> … datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">De Micheli, Giovanni</subfield> <subfield code=\"g\">167918</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/11000",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Ultra Selective and Sensitive Electrochemical Detection of Anti-Cancer and Anti-Viral Drugs by Optimized Nano-Bio-Sensors"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2017"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Catherine Dehollain (présidente) ; Dr Sandro Carrara, Prof. Giovanni De Micheli (directeurs) ; Prof. Martin GIJS, Dr Pedro Estrela, Prof. Sven Ingebrandt (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Aliakbarinodehi, Nima"
+          },
+          {
+           "code": "g",
+           "text": "224484"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Carrara, Sandro"
+          },
+          {
+           "code": "g",
+           "text": "182237"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "De Micheli, Giovanni"
+          },
+          {
+           "code": "g",
+           "text": "167918"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "3cd001f200a17d2348961681cf70d375632dc71d49e25028abb0c9ba1a870e83",
+   "b_sha256": "f9b016939fd2511fb2d04f1258f6f274725ccd2082fb9068e1e8dff64d49d296"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Jean-Pierre Hubaux",
+  "a": [
+   "epfl_person_3423f101d95d60300a44",
+   "David Froelicher"
+  ],
+  "b": [
+   "epfl_person_0492a58a8ab858d939e8",
+   "Froelicher David Jules"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "David Froelicher",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://web.archive.org/web/20220120134323id_/https://people.epfl.ch/jean-pierre.hubaux",
+    "sha256": "d0bb98c884b738fe26726d5e7c2c88323aac78e9a500e5d210a732d23cbc06d0",
+    "quote": "Froelicher David Jules"
+   },
+   {
+    "url": "https://web.archive.org/web/20220120134323id_/https://people.epfl.ch/jean-pierre.hubaux",
+    "sha256": "d0bb98c884b738fe26726d5e7c2c88323aac78e9a500e5d210a732d23cbc06d0",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "url": "https://people.epfl.ch/bryan.ford?lang=en",
+    "sha256": "2aa27bfe6c181d93a4ef09b863109bcc5d48d3e8863dde66d69b74e453cb82b3",
+    "quote": "David Froelicher (2021)"
+   },
+   {
+    "url": "https://people.epfl.ch/bryan.ford?lang=en",
+    "sha256": "2aa27bfe6c181d93a4ef09b863109bcc5d48d3e8863dde66d69b74e453cb82b3",
+    "quote": "Past EPFL PhD Students as codirector"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/79200",
+    "fetched_at": "2026-10-19T04:05:20.283482+00:00",
+    "sha256": "f6b4af22a50e1c7821f8497b6cf82c38046014ea16df5d261990387b528e193d",
+    "capture": null,
+    "original_sha256": "f1d9c493e37c10e96e1f5832f7a692b637af0d08c59bda4082c1aeb06ae34658",
+    "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Froelicher, David Jules</subfield> <subfield code=\"g\">201807</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Hubaux, Jean-Pierre</subfield> <subfield code=\"g\">105427</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/79200",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 24,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-8263",
+    "immutable_existing_context_thesis_title": "Privacy-Preserving Federated Analytics using Multiparty Homomorphic Encryption",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_e4186dac921ca41996f0",
+      "title": "Privacy-Preserving Federated Analytics using Multiparty Homomorphic Encryption",
+      "doi": "10.5075/epfl-thesis-8263",
+      "year": 2021,
+      "byline": [
+       "David Froelicher"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_8263",
+      "title": "Privacy-Preserving Federated Analytics using Multiparty Homomorphic Encryption",
+      "doi": "10.5075/epfl-thesis-8263",
+      "year": 2021,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Jean-Pierre Hubaux",
+      "quote": "Froelicher David Jules",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8263",
+      "years": [],
+      "sha256": "d0bb98c884b738fe26726d5e7c2c88323aac78e9a500e5d210a732d23cbc06d0",
+      "original_store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://web.archive.org/web/20220120134323id_/https://people.epfl.ch/jean-pierre.hubaux",
+      "capture_url": "https://web.archive.org/web/20220120134323id_/https://people.epfl.ch/jean-pierre.hubaux",
+      "capture_year": 2022,
+      "owner_h1": [
+       "Online People Directory",
+       "Jean-Pierre Hubaux"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Bryan Ford",
+      "quote": "David Froelicher (2021)",
+      "heading": "Past EPFL PhD Students as codirector",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8263",
+      "years": [
+       2021
+      ],
+      "sha256": "2aa27bfe6c181d93a4ef09b863109bcc5d48d3e8863dde66d69b74e453cb82b3",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/bryan.ford?lang=en",
+      "capture_url": "https://people.epfl.ch/bryan.ford?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Bryan Alexander Ford"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2021
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "2aa27bfe6c181d93a4ef09b863109bcc5d48d3e8863dde66d69b74e453cb82b3",
+     "quote": "David Froelicher (2021)",
+     "heading": "Past EPFL PhD Students as codirector",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-8263"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "f6b4af22a50e1c7821f8497b6cf82c38046014ea16df5d261990387b528e193d",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "f1d9c493e37c10e96e1f5832f7a692b637af0d08c59bda4082c1aeb06ae34658",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/79100",
+       "fetched_at": "2026-10-19T04:05:20.283482+00:00",
+       "sha256": "f6b4af22a50e1c7821f8497b6cf82c38046014ea16df5d261990387b528e193d",
+       "capture": null,
+       "original_sha256": "f1d9c493e37c10e96e1f5832f7a692b637af0d08c59bda4082c1aeb06ae34658",
+       "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Froelicher, David Jules</subfield> <subfield code=\"g\">201807</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Hubaux, Jean-Pierre</subfield> <subfield code=\"g\">105427</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/79200",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Privacy-Preserving Federated Analytics using Multiparty Homomorphic Encryption"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2021"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Carmela González Troncoso (présidente) ; Prof. Jean-Pierre Hubaux, Prof. Bryan Alexander Ford (directeurs) ; Prof. Martin  Jaggi, Prof. Bonnie Berger, Dr. Wei Dai (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Froelicher, David Jules"
+          },
+          {
+           "code": "g",
+           "text": "201807"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Hubaux, Jean-Pierre"
+          },
+          {
+           "code": "g",
+           "text": "105427"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Ford, Bryan Alexander"
+          },
+          {
+           "code": "g",
+           "text": "257875"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "9bb32a0e84dc83456a8e46e323319738eae4926e777e8475ecb9e4554b0256ec",
+   "b_sha256": "31110749e8fdcdcecf7dfb81dd54ad12b80cd51d9c9df4d83bf4738c5938e826"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Jeffrey Huang",
+  "a": [
+   "epfl_person_314d099ae0cbd2ad1920",
+   "Juan Andres Gomez Mejia"
+  ],
+  "b": [
+   "ext:epfl:juan-gomez",
+   "Juan Gomez"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Juan Andres Gomez Mejia",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/jeffrey.huang?lang=en",
+    "sha256": "42158bd5cd7dd8ae8b3f22108d4aca75e6baaf6a5fae102970ebaac1579c9525",
+    "quote": "Juan Gomez (2026)"
+   },
+   {
+    "url": "https://people.epfl.ch/jeffrey.huang?lang=en",
+    "sha256": "42158bd5cd7dd8ae8b3f22108d4aca75e6baaf6a5fae102970ebaac1579c9525",
+    "quote": "Past EPFL PhD Students"
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 28,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-10839",
+    "immutable_existing_context_thesis_title": "Designing for Decentralization: Ways of Connecting",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_thesis_10839",
+      "title": "Designing for Decentralization: Ways of Connecting",
+      "doi": "10.5075/epfl-thesis-10839",
+      "year": 2026,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Jeffrey Huang",
+      "quote": "Juan Gomez (2026)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-10839",
+      "years": [
+       2026
+      ],
+      "sha256": "42158bd5cd7dd8ae8b3f22108d4aca75e6baaf6a5fae102970ebaac1579c9525",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/jeffrey.huang?lang=en",
+      "capture_url": "https://people.epfl.ch/jeffrey.huang?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Jeffrey Huang"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Jeffrey Huang",
+      "quote": "Juan Gomez (2026)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-10839",
+      "years": [
+       2026
+      ],
+      "sha256": "42158bd5cd7dd8ae8b3f22108d4aca75e6baaf6a5fae102970ebaac1579c9525",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/jeffrey.huang?lang=en",
+      "capture_url": "https://people.epfl.ch/jeffrey.huang?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Jeffrey Huang"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2026
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "42158bd5cd7dd8ae8b3f22108d4aca75e6baaf6a5fae102970ebaac1579c9525",
+     "quote": "Juan Gomez (2026)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-10839"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "5835e9a6f66c759be81aef946075d209b6be8a667735afdbe4207876b2c9047d",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "e5d4403fcb7109fbe28c4dfae065a8f40b2ca276e52bf1471f4e6bd01c59824c",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/127500",
+       "fetched_at": "2026-10-19T04:29:34.196880+00:00",
+       "sha256": "5835e9a6f66c759be81aef946075d209b6be8a667735afdbe4207876b2c9047d",
+       "capture": null,
+       "original_sha256": "e5d4403fcb7109fbe28c4dfae065a8f40b2ca276e52bf1471f4e6bd01c59824c",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Gomez, Juan Pablo</subfield> </datafield> <datafield tag=\"700\" ind1=\"",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/127600",
+       "names_pi": false,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [],
+      "target_thesis_record_verified_in_cited_bytes": false
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "c72a5ce7008488013f1e2e11dcb2963602e433d2e717ede53c4b36044839e49d",
+   "b_sha256": "cbddd6aa00b66b794983bc09368e72e23a875e830eff1fe5393a16b0a5cb4e23"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Marcel Salathé",
+  "a": [
+   "epfl_person_e5bd22ae81b6579b0433",
+   "Laura Espinosa Montalbán"
+  ],
+  "b": [
+   "ext:epfl:laura-espinosa-montalb",
+   "Laura Espinosa Montalb"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Laura Espinosa Montalbán",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "http://people.epfl.ch/marcel.salathe?lang=en",
+    "sha256": "50a63fb0381ae2956a2556355e904fef6e2974cba7d28b8b6249073ac2aefd88",
+    "quote": "Laura Espinosa Montalb (2025)"
+   },
+   {
+    "url": "http://people.epfl.ch/marcel.salathe?lang=en",
+    "sha256": "50a63fb0381ae2956a2556355e904fef6e2974cba7d28b8b6249073ac2aefd88",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/81700",
+    "fetched_at": "2026-10-19T04:06:35.409510+00:00",
+    "sha256": "d60a77a3f6d36d1753f62055d15d1f8ee33dc736e87dfcf0a1418d81acfdf0e9",
+    "capture": null,
+    "original_sha256": "fff826c12fee63c0faa2588372d1c495649316d588548694a0b9172ee1ce22b0",
+    "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Espinosa Montalbán, Laura</subfield> <subfield code=\"g\">328565</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Salathé, Marcel</subfield> <subfield code=\"g\">263768</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/81700",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 31,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-11026",
+    "immutable_existing_context_thesis_title": "Leveraging social media data and large language models for understanding public health behaviours in the context of infectious diseases and vaccination",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_thesis_11026",
+      "title": "Leveraging social media data and large language models for understanding public health behaviours in the context of infectious diseases and vaccination",
+      "doi": "10.5075/epfl-thesis-11026",
+      "year": 2025,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Marcel Salathé",
+      "quote": "Laura Espinosa Montalb (2025)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-11026",
+      "years": [
+       2025
+      ],
+      "sha256": "50a63fb0381ae2956a2556355e904fef6e2974cba7d28b8b6249073ac2aefd88",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "http://people.epfl.ch/marcel.salathe?lang=en",
+      "capture_url": "http://people.epfl.ch/marcel.salathe?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Marcel Salathé"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Marcel Salathé",
+      "quote": "Laura Espinosa Montalb (2025)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-11026",
+      "years": [
+       2025
+      ],
+      "sha256": "50a63fb0381ae2956a2556355e904fef6e2974cba7d28b8b6249073ac2aefd88",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "http://people.epfl.ch/marcel.salathe?lang=en",
+      "capture_url": "http://people.epfl.ch/marcel.salathe?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Marcel Salathé"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2025
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "50a63fb0381ae2956a2556355e904fef6e2974cba7d28b8b6249073ac2aefd88",
+     "quote": "Laura Espinosa Montalb (2025)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-11026"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "d60a77a3f6d36d1753f62055d15d1f8ee33dc736e87dfcf0a1418d81acfdf0e9",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "fff826c12fee63c0faa2588372d1c495649316d588548694a0b9172ee1ce22b0",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/81600",
+       "fetched_at": "2026-10-19T04:06:35.409510+00:00",
+       "sha256": "d60a77a3f6d36d1753f62055d15d1f8ee33dc736e87dfcf0a1418d81acfdf0e9",
+       "capture": null,
+       "original_sha256": "fff826c12fee63c0faa2588372d1c495649316d588548694a0b9172ee1ce22b0",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Espinosa Montalbán, Laura</subfield> <subfield code=\"g\">328565</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Salathé, Marcel</subfield> <subfield code=\"g\">263768</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/81700",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Leveraging social media data and large language models for understanding public health behaviours in the context of infectious diseases and vaccination"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2025"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Paolo De Los Rios (président) ; Prof. Marcel Salathé (directeur de thèse) ; Prof. Jacques Fellay, Dr Daniela Paolotti, Prof. François Grey (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Espinosa Montalbán, Laura"
+          },
+          {
+           "code": "g",
+           "text": "328565"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Salathé, Marcel"
+          },
+          {
+           "code": "g",
+           "text": "263768"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "6bfee4b6739f1b9bded3a5ff9eb6cc9f17d557ec4c92b8212bee3731d7189182",
+   "b_sha256": "ee4fd4f71bc753196d662d2c761c77370d6fdf5a42886eb92141e838e5f929e4"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Michael C. Gastpar",
+  "a": [
+   "epfl_person_5ae0d4513f129de94077",
+   "Guillaume Jean Op 't Veld"
+  ],
+  "b": [
+   "ext:epfl:giel-op-t-veld",
+   "Giel Op 't Veld"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Guillaume Jean Op 't Veld",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "http://people.epfl.ch/michael.gastpar",
+    "sha256": "55ddb1cce8e0298b65fcdebfc72552e99963f2711e74d764e11ac32fce89135a",
+    "quote": "Giel Op 't Veld (2017)"
+   },
+   {
+    "url": "http://people.epfl.ch/michael.gastpar",
+    "sha256": "55ddb1cce8e0298b65fcdebfc72552e99963f2711e74d764e11ac32fce89135a",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/41100",
+    "fetched_at": "2026-10-19T03:46:19.462572+00:00",
+    "sha256": "f1df42ec3aac37916ef6257d6aeba848edf22feab4c9f5a3b89e9fca8634cb90",
+    "capture": null,
+    "original_sha256": "b90ea59412f738d925316ef22b43a9c86a23f527685b6068ebe4036ded114149",
+    "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Op 't Veld, Guillaume Jean</subfield> <subfield code=\"g\">232410</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Gastpar, Michael Christoph</subfield> <subfield code=\"g\">122796</subfield",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/41100",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 36,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-8001",
+    "immutable_existing_context_thesis_title": "A Gaussian Source Coding Perspective on Caching and Total Correlation",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_870c1edc6d79d93906e5",
+      "title": "A Gaussian Source Coding Perspective on Caching and Total Correlation",
+      "doi": "10.5075/epfl-thesis-8001",
+      "year": 2017,
+      "byline": [
+       "Giel J. Op 't Veld"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_8001",
+      "title": "A Gaussian Source Coding Perspective on Caching and Total Correlation",
+      "doi": "10.5075/epfl-thesis-8001",
+      "year": 2017,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Michael C. Gastpar",
+      "quote": "Giel Op 't Veld (2017)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8001",
+      "years": [
+       2017
+      ],
+      "sha256": "55ddb1cce8e0298b65fcdebfc72552e99963f2711e74d764e11ac32fce89135a",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "http://people.epfl.ch/michael.gastpar",
+      "capture_url": "http://people.epfl.ch/michael.gastpar",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Michael Gastpar"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Michael C. Gastpar",
+      "quote": "Giel Op 't Veld (2017)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8001",
+      "years": [
+       2017
+      ],
+      "sha256": "55ddb1cce8e0298b65fcdebfc72552e99963f2711e74d764e11ac32fce89135a",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "http://people.epfl.ch/michael.gastpar",
+      "capture_url": "http://people.epfl.ch/michael.gastpar",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Michael Gastpar"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2017
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "55ddb1cce8e0298b65fcdebfc72552e99963f2711e74d764e11ac32fce89135a",
+     "quote": "Giel Op 't Veld (2017)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-8001"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "f1df42ec3aac37916ef6257d6aeba848edf22feab4c9f5a3b89e9fca8634cb90",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "b90ea59412f738d925316ef22b43a9c86a23f527685b6068ebe4036ded114149",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/41100",
+       "fetched_at": "2026-10-19T03:46:19.462572+00:00",
+       "sha256": "f1df42ec3aac37916ef6257d6aeba848edf22feab4c9f5a3b89e9fca8634cb90",
+       "capture": null,
+       "original_sha256": "b90ea59412f738d925316ef22b43a9c86a23f527685b6068ebe4036ded114149",
+       "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Op 't Veld, Guillaume Jean</subfield> <subfield code=\"g\">232410</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Gastpar, Michael Christoph</subfield> <subfield code=\"g\">122796</subfield",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/41100",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "A Gaussian Source Coding Perspective on Caching and Total Correlation"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2017"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Bixio Rimoldi (président) ; Prof. Michael Christoph Gastpar (directeur de thèse) ; Dr Olivier Lévêque, Prof. Michèle Wigger, Dr Jasper Goseling (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Op 't Veld, Guillaume Jean"
+          },
+          {
+           "code": "g",
+           "text": "232410"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Gastpar, Michael Christoph"
+          },
+          {
+           "code": "g",
+           "text": "122796"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "562eb877c23ce54c40ec17cfa1b41597c5b576b2cc05e9c58731f659aff6990d",
+   "b_sha256": "c80bc0080f306c28b390e8c653ce22df40cd33d4b0eb10c927cf59abc5d73328"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Ola Svensson",
+  "a": [
+   "epfl_person_107ecf922465154f9304",
+   "Buddhima Ruwanmini Gamlath Ralalage"
+  ],
+  "b": [
+   "ext:epfl:buddhima-gamlath",
+   "Buddhima Gamlath"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Buddhima Ruwanmini Gamlath Ralalage",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "http://people.epfl.ch/ola.svensson?lang=en",
+    "sha256": "7d2268403704a15f747c98a5e6045b2359ea297940f151d2a38f04e5c156c5e7",
+    "quote": "Buddhima Gamlath (2021)"
+   },
+   {
+    "url": "http://people.epfl.ch/ola.svensson?lang=en",
+    "sha256": "7d2268403704a15f747c98a5e6045b2359ea297940f151d2a38f04e5c156c5e7",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/135900",
+    "fetched_at": "2026-10-19T04:33:40.209379+00:00",
+    "sha256": "da0a127e6071753197faf0c3c53a270235c22d080784a394960e8a857e753696",
+    "capture": null,
+    "original_sha256": "f3d7c125dd56392d789d4c9996d5f8894deddcf6a1592dda11479cc2f016c4cc",
+    "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Gamlath Ralalage, Buddhima Ruwanmini Gamlath</subfield> <subfield code=\"g\">267081</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Svensson, Ola Nils Anders</subfield> <subfield code=\"g\"",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/135900",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 37,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-8133",
+    "immutable_existing_context_thesis_title": "How to Match in Modern Computational Settings",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_8aa3dbdf1b42c2efba5d",
+      "title": "How to Match in Modern Computational Settings",
+      "doi": "10.5075/epfl-thesis-8133",
+      "year": 2021,
+      "byline": [
+       "Buddhima Gamlath"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_8133",
+      "title": "How to Match in Modern Computational Settings",
+      "doi": "10.5075/epfl-thesis-8133",
+      "year": 2021,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Ola Svensson",
+      "quote": "Buddhima Gamlath (2021)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8133",
+      "years": [
+       2021
+      ],
+      "sha256": "7d2268403704a15f747c98a5e6045b2359ea297940f151d2a38f04e5c156c5e7",
+      "original_store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/ola.svensson?lang=en",
+      "capture_url": "http://people.epfl.ch/ola.svensson?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Ola Nils Anders Svensson"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Ola Svensson",
+      "quote": "Buddhima Gamlath (2021)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8133",
+      "years": [
+       2021
+      ],
+      "sha256": "7d2268403704a15f747c98a5e6045b2359ea297940f151d2a38f04e5c156c5e7",
+      "original_store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/relation-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/ola.svensson?lang=en",
+      "capture_url": "http://people.epfl.ch/ola.svensson?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Ola Nils Anders Svensson"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2021
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "7d2268403704a15f747c98a5e6045b2359ea297940f151d2a38f04e5c156c5e7",
+     "quote": "Buddhima Gamlath (2021)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-8133"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "da0a127e6071753197faf0c3c53a270235c22d080784a394960e8a857e753696",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "f3d7c125dd56392d789d4c9996d5f8894deddcf6a1592dda11479cc2f016c4cc",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/135700",
+       "fetched_at": "2026-10-19T04:33:40.209379+00:00",
+       "sha256": "da0a127e6071753197faf0c3c53a270235c22d080784a394960e8a857e753696",
+       "capture": null,
+       "original_sha256": "f3d7c125dd56392d789d4c9996d5f8894deddcf6a1592dda11479cc2f016c4cc",
+       "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Gamlath Ralalage, Buddhima Ruwanmini Gamlath</subfield> <subfield code=\"g\">267081</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Svensson, Ola Nils Anders</subfield> <subfield code=\"g\"",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/135900",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "How to Match in Modern Computational Settings"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2021"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Rüdiger Urbanke (président) ; Prof. Ola Nils Anders Svensson (directeur de thèse) ; Prof. Mika Göös, Prof. Anupam Gupta, Prof. Mohsen Ghaffari (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Gamlath Ralalage, Buddhima Ruwanmini Gamlath"
+          },
+          {
+           "code": "g",
+           "text": "267081"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Svensson, Ola Nils Anders"
+          },
+          {
+           "code": "g",
+           "text": "213225"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "ab53c3c03c5ea9634d95c7f696ac2ceca7b63370b9e767bf2cdc6710a32fd61e",
+   "b_sha256": "49c9714cfed81fd9a9d3a9d74d8e39bde733386ebdb15de6ef7e20012964bf8d"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Pascal Frossard",
+  "a": [
+   "epfl_person_6c996e4bc7f2ed4b8b80",
+   "Ntorina Thanou"
+  ],
+  "b": [
+   "ext:epfl:dorina-thanou",
+   "Dorina Thanou"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Ntorina Thanou",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/pascal.frossard?lang=en",
+    "sha256": "34f7e4a3f0f6aaa25175418b1e9c02abef310be70e7a9e50c4747d4791637d9d",
+    "quote": "Dorina Thanou (2016)"
+   },
+   {
+    "url": "https://people.epfl.ch/pascal.frossard?lang=en",
+    "sha256": "34f7e4a3f0f6aaa25175418b1e9c02abef310be70e7a9e50c4747d4791637d9d",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/14000",
+    "fetched_at": "2026-10-19T03:32:45.901444+00:00",
+    "sha256": "abdc2cc0ceedcf385439ed22b4402c7debe910cd1572cd838db15dcc4eefcee7",
+    "capture": null,
+    "original_sha256": "ed490a52d18aa0dccc4eb11847fdc03d4690cdc43d160fb14f6c916ae2430f83",
+    "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Thanou, Ntorina</subfield> <subfield code=\"g\">185309</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Frossard, Pascal</subfield> <subfield code=\"g\">101475</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/14000",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 39,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-6925",
+    "immutable_existing_context_thesis_title": "Graph Signal Processing : Sparse Representation and Applications",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_thesis_6925",
+      "title": "Graph Signal Processing : Sparse Representation and Applications",
+      "doi": "10.5075/epfl-thesis-6925",
+      "year": 2016,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Pascal Frossard",
+      "quote": "Dorina Thanou (2016)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-6925",
+      "years": [
+       2016
+      ],
+      "sha256": "34f7e4a3f0f6aaa25175418b1e9c02abef310be70e7a9e50c4747d4791637d9d",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/pascal.frossard?lang=en",
+      "capture_url": "https://people.epfl.ch/pascal.frossard?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Pascal Frossard"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Pascal Frossard",
+      "quote": "Dorina Thanou (2016)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-6925",
+      "years": [
+       2016
+      ],
+      "sha256": "34f7e4a3f0f6aaa25175418b1e9c02abef310be70e7a9e50c4747d4791637d9d",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "https://people.epfl.ch/pascal.frossard?lang=en",
+      "capture_url": "https://people.epfl.ch/pascal.frossard?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Pascal Frossard"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2016
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "34f7e4a3f0f6aaa25175418b1e9c02abef310be70e7a9e50c4747d4791637d9d",
+     "quote": "Dorina Thanou (2016)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-6925"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "abdc2cc0ceedcf385439ed22b4402c7debe910cd1572cd838db15dcc4eefcee7",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "ed490a52d18aa0dccc4eb11847fdc03d4690cdc43d160fb14f6c916ae2430f83",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/14000",
+       "fetched_at": "2026-10-19T03:32:45.901444+00:00",
+       "sha256": "abdc2cc0ceedcf385439ed22b4402c7debe910cd1572cd838db15dcc4eefcee7",
+       "capture": null,
+       "original_sha256": "ed490a52d18aa0dccc4eb11847fdc03d4690cdc43d160fb14f6c916ae2430f83",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Thanou, Ntorina</subfield> <subfield code=\"g\">185309</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Frossard, Pascal</subfield> <subfield code=\"g\">101475</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/14000",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Graph Signal Processing : Sparse Representation and Applications"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2016"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Dimitri Nestor Alice Van De Ville (président) ; Prof. Pascal Frossard (directeur de thèse) ; Prof. Pierre  Vandergheynst, Dr Philip Chou, Dr Pierre Borgnat (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Thanou, Ntorina"
+          },
+          {
+           "code": "g",
+           "text": "185309"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Frossard, Pascal"
+          },
+          {
+           "code": "g",
+           "text": "101475"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "1c5ab8f8337f5966ffc1ecaa915d76400ae1fcb2bbc49e578c6ea4500fc0e7c5",
+   "b_sha256": "76cbc9d51b74fe6a307bf7924a4741235e25f0c7e443783e765fea5b820e896c"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Pierre Vandergheynst",
+  "a": [
+   "epfl_person_66a679e6521a971305e7",
+   "Vasilis Kalofolias"
+  ],
+  "b": [
+   "ext:epfl:vassilis-kalofolias",
+   "Vassilis Kalofolias"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Vasilis Kalofolias",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+    "sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2",
+    "quote": "Vassilis Kalofolias (2016)"
+   },
+   {
+    "url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+    "sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+    "fetched_at": "2026-10-19T03:35:22.075353+00:00",
+    "sha256": "2a0a555bee635da418912317129a1fa716f13cbab25f216e8555d6afd9d9472b",
+    "capture": null,
+    "original_sha256": "cf7b19f924a56bab989e60950767f1c8c8dabfb4a1da81d64b3cd34616faac54",
+    "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Kalofolias, Vasilis</subfield> <subfield code=\"g\">211494</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Vandergheynst, Pierre</subfield> <subfield code=\"g\">120906</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 42,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-7302",
+    "immutable_existing_context_thesis_title": "From data to structures : graph learning under smoothness assumptions and applications in data science",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_6204224275ea5efd7b21",
+      "title": "From data to structures - graph learning under smoothness assumptions and applications in data science",
+      "doi": "10.5075/epfl-thesis-7302",
+      "year": 2016,
+      "byline": [
+       "Vassilis Kalofolias"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_7302",
+      "title": "From data to structures : graph learning under smoothness assumptions and applications in data science",
+      "doi": "10.5075/epfl-thesis-7302",
+      "year": 2016,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Pierre Vandergheynst",
+      "quote": "Vassilis Kalofolias (2016)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-7302",
+      "years": [
+       2016
+      ],
+      "sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+      "capture_url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Pierre Vandergheynst"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Pierre Vandergheynst",
+      "quote": "Vassilis Kalofolias (2016)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-7302",
+      "years": [
+       2016
+      ],
+      "sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+      "capture_url": "https://people.epfl.ch/pierre.vandergheynst?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Pierre Vandergheynst"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2016
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "aeab9b79e28bd8c0973f4db44b35707089b1d2776245150338f9af8d11d2f5c2",
+     "quote": "Vassilis Kalofolias (2016)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-7302"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "2a0a555bee635da418912317129a1fa716f13cbab25f216e8555d6afd9d9472b",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "cf7b19f924a56bab989e60950767f1c8c8dabfb4a1da81d64b3cd34616faac54",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+       "fetched_at": "2026-10-19T03:35:22.075353+00:00",
+       "sha256": "2a0a555bee635da418912317129a1fa716f13cbab25f216e8555d6afd9d9472b",
+       "capture": null,
+       "original_sha256": "cf7b19f924a56bab989e60950767f1c8c8dabfb4a1da81d64b3cd34616faac54",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Kalofolias, Vasilis</subfield> <subfield code=\"g\">211494</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Vandergheynst, Pierre</subfield> <subfield code=\"g\">120906</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/19200",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "From data to structures : graph learning under smoothness assumptions and applications in data science"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2016"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Jean-Philippe Thiran (président) ; Prof. Pierre Vandergheynst (directeur de thèse) ; Prof. Patrick Thiran, Prof. Mauro Maggioni, Prof. Pierre Borgnat (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Kalofolias, Vasilis"
+          },
+          {
+           "code": "g",
+           "text": "211494"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Vandergheynst, Pierre"
+          },
+          {
+           "code": "g",
+           "text": "120906"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "38879cb9f915182ae5adb412aa087334ab867ef88aeb91145e740615a4f77e0f",
+   "b_sha256": "cee4c4583c65155443fe5159eb24c46f061feadda6b2c2de550af39873a4b610"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Sabine Süsstrunk",
+  "a": [
+   "epfl_person_bff816aac75d8f3ed809",
+   "Mahmut Sami Arpa"
+  ],
+  "b": [
+   "ext:epfl:sami-arpa",
+   "Sami Arpa"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Mahmut Sami Arpa",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+    "sha256": "aced4681c05906c56b8e71e634df4560faf48a75c5b36f920e9922dd74e49d89",
+    "quote": "Sami Arpa (2019)"
+   },
+   {
+    "url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+    "sha256": "aced4681c05906c56b8e71e634df4560faf48a75c5b36f920e9922dd74e49d89",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/171700",
+    "fetched_at": "2026-10-19T04:52:41.492024+00:00",
+    "sha256": "d980357bd6f9a01876c906620207105b054dd33c98763052bfbaca0d52b1044f",
+    "capture": null,
+    "original_sha256": "d4a9a2e7e1c0b663b0c7a165fcc411ec07a7cbbf230b5441e77757520c9f1f5e",
+    "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Arpa, Mahmut Sami</subfield> <subfield code=\"g\">221589</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Süsstrunk, Sabine</subfield> <subfield code=\"g\">125681</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/171700",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 43,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-9189",
+    "immutable_existing_context_thesis_title": "New Approaches to Artistic Synthesis Relying on Visual Perception",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_e1fb2c8dbaf535023c44",
+      "title": "New Approaches to Artistic Synthesis Relying on Visual Perception",
+      "doi": "10.5075/epfl-thesis-9189",
+      "year": 2019,
+      "byline": [
+       "Sami Arpa"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_9189",
+      "title": "New Approaches to Artistic Synthesis Relying on Visual Perception",
+      "doi": "10.5075/epfl-thesis-9189",
+      "year": 2019,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Sabine Süsstrunk",
+      "quote": "Sami Arpa (2019)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-9189",
+      "years": [
+       2019
+      ],
+      "sha256": "aced4681c05906c56b8e71e634df4560faf48a75c5b36f920e9922dd74e49d89",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+      "capture_url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Sabine Süsstrunk"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Sabine Süsstrunk",
+      "quote": "Sami Arpa (2019)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-9189",
+      "years": [
+       2019
+      ],
+      "sha256": "aced4681c05906c56b8e71e634df4560faf48a75c5b36f920e9922dd74e49d89",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+      "capture_url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Sabine Süsstrunk"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2019
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "aced4681c05906c56b8e71e634df4560faf48a75c5b36f920e9922dd74e49d89",
+     "quote": "Sami Arpa (2019)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-9189"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "d980357bd6f9a01876c906620207105b054dd33c98763052bfbaca0d52b1044f",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "d4a9a2e7e1c0b663b0c7a165fcc411ec07a7cbbf230b5441e77757520c9f1f5e",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/171500",
+       "fetched_at": "2026-10-19T04:52:41.492024+00:00",
+       "sha256": "d980357bd6f9a01876c906620207105b054dd33c98763052bfbaca0d52b1044f",
+       "capture": null,
+       "original_sha256": "d4a9a2e7e1c0b663b0c7a165fcc411ec07a7cbbf230b5441e77757520c9f1f5e",
+       "quote": "datafield tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Arpa, Mahmut Sami</subfield> <subfield code=\"g\">221589</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Süsstrunk, Sabine</subfield> <subfield code=\"g\">125681</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/171700",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "New Approaches to Artistic Synthesis Relying on Visual Perception"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2019"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Mark Pauly (président) ; professeure Sabine Süsstrunk, Prof. Roger Hersch (directeurs) ; Prof. Wenzel Jakob, Prof. Paolo  Cignoni, Prof. Karol Myszkowski (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Arpa, Mahmut Sami"
+          },
+          {
+           "code": "g",
+           "text": "221589"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Süsstrunk, Sabine"
+          },
+          {
+           "code": "g",
+           "text": "125681"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Hersch, Roger"
+          },
+          {
+           "code": "g",
+           "text": "105390"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "fc501a2d5e63204897eeec4e0cddd373a1cbb48cc079510bf3c49adf24ef588c",
+   "b_sha256": "8fbdbbc30d688285cbcc822d59ffa04ad133f12ed3a8e8be69afdcae0f8be991"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Viktor Kuncak",
+  "a": [
+   "epfl_person_2c99bf0c2d560c799a8b",
+   "Emmanouil Koukoutos"
+  ],
+  "b": [
+   "ext:epfl:manos-koukoutos",
+   "Manos Koukoutos"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Emmanouil Koukoutos",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "http://people.epfl.ch/viktor.kuncak",
+    "sha256": "fd5c032c57c740e95d36e9c5af2e011ca36e38590e482a92fc2249a1dd01e1ee",
+    "quote": "Manos Koukoutos (2019)"
+   },
+   {
+    "url": "http://people.epfl.ch/viktor.kuncak",
+    "sha256": "fd5c032c57c740e95d36e9c5af2e011ca36e38590e482a92fc2249a1dd01e1ee",
+    "quote": "Past EPFL PhD Students"
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 45,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-8716",
+    "immutable_existing_context_thesis_title": "Scaling Functional Synthesis and Repair",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_9344276f7d3619abb148",
+      "title": "Scaling Functional Synthesis and Repair",
+      "doi": "10.5075/epfl-thesis-8716",
+      "year": 2019,
+      "byline": [
+       "Emmanouil Koukoutos"
+      ],
+      "type": "Book"
+     },
+     {
+      "id": "epfl_thesis_8716",
+      "title": "Scaling Functional Synthesis and Repair",
+      "doi": "10.5075/epfl-thesis-8716",
+      "year": 2019,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Viktor Kuncak",
+      "quote": "Manos Koukoutos (2019)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8716",
+      "years": [
+       2019
+      ],
+      "sha256": "fd5c032c57c740e95d36e9c5af2e011ca36e38590e482a92fc2249a1dd01e1ee",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "http://people.epfl.ch/viktor.kuncak",
+      "capture_url": "http://people.epfl.ch/viktor.kuncak",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Viktor Kuncak"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Viktor Kuncak",
+      "quote": "Manos Koukoutos (2019)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-8716",
+      "years": [
+       2019
+      ],
+      "sha256": "fd5c032c57c740e95d36e9c5af2e011ca36e38590e482a92fc2249a1dd01e1ee",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/labpage-audit-captures.sqlite",
+      "original_table": "captures",
+      "source_url": "http://people.epfl.ch/viktor.kuncak",
+      "capture_url": "http://people.epfl.ch/viktor.kuncak",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Viktor Kuncak"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2019
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "fd5c032c57c740e95d36e9c5af2e011ca36e38590e482a92fc2249a1dd01e1ee",
+     "quote": "Manos Koukoutos (2019)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-8716"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "3504e322013b48434dea8566712dc5ee10609d97a9f195c94a622ffbbcd42079",
+      "cited_source_recovered": false,
+      "lineage_original_sha256": "3504e322013b48434dea8566712dc5ee10609d97a9f195c94a622ffbbcd42079",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": false,
+      "recapture_matches_original_metadata": null,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/150900",
+       "fetched_at": "2026-10-19T04:41:16.503163+00:00",
+       "sha256": "3504e322013b48434dea8566712dc5ee10609d97a9f195c94a622ffbbcd42079",
+       "capture": null
+      },
+      "target_thesis_record_verified_in_cited_bytes": false
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "1634a50b7f2c3435b56c5249d524b5dfd9f79cb9339729c6dc197f0df3b20304",
+   "b_sha256": "cda43beb200203f248fa5b0a4274da3fc1c7e15c1c5c60448e9f05a369c5fece"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Volkan Cevher",
+  "a": [
+   "epfl_person_44078270715f754fd2b9",
+   "Fabian Ricardo Latorre Gomez"
+  ],
+  "b": [
+   "ext:epfl:fabian-latorre",
+   "Fabian Latorre"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Fabian Ricardo Latorre Gomez",
+  "reason": "Same existing lab record and uniquely identified EPFL doctoral thesis: exact existing thesis title, indexed doctoral DOI and owned PI thesis anchor bind these two source forms. Preserve all roles, relations, aliases and scoped IDs. No global or cross-lab identity merge.",
+  "evidence": [
+   {
+    "url": "https://people.epfl.ch/volkan.cevher?lang=en",
+    "sha256": "9171c0bc18a8329c95ef547706eb903f50eeb3b11e566d1677585cc5776729ae",
+    "quote": "Fabian Latorre (2023)"
+   },
+   {
+    "url": "https://people.epfl.ch/volkan.cevher?lang=en",
+    "sha256": "9171c0bc18a8329c95ef547706eb903f50eeb3b11e566d1677585cc5776729ae",
+    "quote": "Past EPFL PhD Students"
+   },
+   {
+    "kind": "infoscience_oai_marcxml",
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/68400",
+    "fetched_at": "2026-10-19T03:59:56.386097+00:00",
+    "sha256": "bb96c8ea2ae3ae96ddb54b86e19d4493312c513fcefd481610aad549fd494d81",
+    "capture": null,
+    "original_sha256": "c8632b59fe228424539f95ea211c7ba0a2aba632805f75e473f17c2c2fe32460",
+    "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Latorre Gomez, Fabian Ricardo</subfield> <subfield code=\"g\">279734</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Cevher, Volkan</subfield> <subfield code=\"g\">199128</subfield>",
+    "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/68400",
+    "names_pi": true,
+    "recaptured": {
+     "observed": "2026-10-29",
+     "method": "oai",
+     "matches_original": false
+    }
+   }
+  ],
+  "source_facts_sha256": "84ced653719a932a0ad6fa91990a106bb0bcb784d446128830f23964c7fba58b",
+  "source_chain_case_index": 46,
+  "source_chains": [
+   {
+    "doi": "10.5075/epfl-thesis-9223",
+    "immutable_existing_context_thesis_title": "Robust Training and Verification of Deep Neural Networks",
+    "indexed_title_maps_to_unique_doctoral_doi": true,
+    "indexed_work_records": [
+     {
+      "id": "epfl_thesis_9223",
+      "title": "Robust Training and Verification of Deep Neural Networks",
+      "doi": "10.5075/epfl-thesis-9223",
+      "year": 2023,
+      "byline": [],
+      "type": "thesis"
+     }
+    ],
+    "verified_original_owned_anchors": [
+     {
+      "kind": "primary_owned_thesis_anchor",
+      "pi": "Volkan Cevher",
+      "quote": "Fabian Latorre (2023)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-9223",
+      "years": [
+       2023
+      ],
+      "sha256": "9171c0bc18a8329c95ef547706eb903f50eeb3b11e566d1677585cc5776729ae",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/volkan.cevher?lang=en",
+      "capture_url": "https://people.epfl.ch/volkan.cevher?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Volkan Cevher"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     },
+     {
+      "kind": "dated_owned_same_thesis_anchor",
+      "pi": "Volkan Cevher",
+      "quote": "Fabian Latorre (2023)",
+      "heading": "Past EPFL PhD Students",
+      "href": "http://dx.doi.org/10.5075/epfl-thesis-9223",
+      "years": [
+       2023
+      ],
+      "sha256": "9171c0bc18a8329c95ef547706eb903f50eeb3b11e566d1677585cc5776729ae",
+      "original_store": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate/school-data/epfl/raw/school-captures.sqlite",
+      "original_table": "live",
+      "source_url": "https://people.epfl.ch/volkan.cevher?lang=en",
+      "capture_url": "https://people.epfl.ch/volkan.cevher?lang=en",
+      "capture_year": 2026,
+      "owner_h1": [
+       "Online People Directory",
+       "Volkan Cevher"
+      ],
+      "verified_literal_anchor_href_heading_and_owner": true
+     }
+    ],
+    "supported_source_point": {
+     "role": "phd_alumnus",
+     "years": [
+      2023
+     ],
+     "year_kind": "explicit_completed_EPFL_PhD_year_as_printed_in_owned_anchor",
+     "relationship_scope": "existing_same_PI_record_only",
+     "source_sha256": "9171c0bc18a8329c95ef547706eb903f50eeb3b11e566d1677585cc5776729ae",
+     "quote": "Fabian Latorre (2023)",
+     "heading": "Past EPFL PhD Students",
+     "href": "http://dx.doi.org/10.5075/epfl-thesis-9223"
+    },
+    "context_provenance_checks": [
+     {
+      "cited_source_sha256": "bb96c8ea2ae3ae96ddb54b86e19d4493312c513fcefd481610aad549fd494d81",
+      "cited_source_recovered": true,
+      "lineage_original_sha256": "c8632b59fe228424539f95ea211c7ba0a2aba632805f75e473f17c2c2fe32460",
+      "lineage_original_bytes_recovered": false,
+      "cited_source_is_recapture": true,
+      "recapture_matches_original_metadata": false,
+      "source_metadata": {
+       "kind": "infoscience_oai_marcxml",
+       "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/68300",
+       "fetched_at": "2026-10-19T03:59:56.386097+00:00",
+       "sha256": "bb96c8ea2ae3ae96ddb54b86e19d4493312c513fcefd481610aad549fd494d81",
+       "capture": null,
+       "original_sha256": "c8632b59fe228424539f95ea211c7ba0a2aba632805f75e473f17c2c2fe32460",
+       "quote": "tag=\"700\" ind1=\" \" ind2=\" \"> <subfield code=\"a\">Latorre Gomez, Fabian Ricardo</subfield> <subfield code=\"g\">279734</subfield> </datafield> <datafield tag=\"720\" ind1=\" \" ind2=\"2\"> <subfield code=\"a\">Cevher, Volkan</subfield> <subfield code=\"g\">199128</subfield>",
+       "capture_url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/68400",
+       "names_pi": true,
+       "recaptured": {
+        "observed": "2026-10-29",
+        "method": "oai",
+        "matches_original": false
+       }
+      },
+      "matching_exact_person_local_marc_fields": [
+       [
+        {
+         "tag": "245",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Robust Training and Verification of Deep Neural Networks"
+          }
+         ]
+        },
+        {
+         "tag": "260",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Lausanne"
+          },
+          {
+           "code": "b",
+           "text": "EPFL"
+          },
+          {
+           "code": "c",
+           "text": "2023"
+          }
+         ]
+        },
+        {
+         "tag": "502",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Prof. Lenka Zdeborová (présidente) ; Prof. Volkan Cevher (directeur de thèse) ; Prof. Daniel Kuhn, Prof. René Vidal, Prof. Tom Goldstein (rapporteurs)"
+          }
+         ]
+        },
+        {
+         "tag": "700",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Latorre Gomez, Fabian Ricardo"
+          },
+          {
+           "code": "g",
+           "text": "279734"
+          }
+         ]
+        },
+        {
+         "tag": "720",
+         "subfields": [
+          {
+           "code": "a",
+           "text": "Cevher, Volkan"
+          },
+          {
+           "code": "g",
+           "text": "199128"
+          }
+         ]
+        }
+       ]
+      ],
+      "target_thesis_record_verified_in_cited_bytes": true
+     }
+    ]
+   }
+  ],
+  "reference_preimages_not_runtime_guards": {
+   "a_sha256": "5551ca2b0aaaba070421fde2c96bdb58d686207198b593e1f29c33150fb7ab61",
+   "b_sha256": "921bcd1ec9227baed8aa202e8ec62bd7d68641439e95224469ddd8f686bb49b7"
+  },
+  "reviewed_by": "codex-epfl-withinlab-identities-review-20261220",
+  "reviewed_on": "2026-12-20",
+  "independent_review_sha256": "6b3305c9369d8d4972ff76a8adb5b234037ddf4b8e7257087cc7650b7ce1653b",
+  "proposal_sha256": "a819e34289f55c00e71a526899b7088c92d4919691598420049d4af4b4aa9a01"
+ },
+ {
   "school": "oxford",
   "pi": "Yarin Gal",
   "a": [
