@@ -403,5 +403,37 @@
   ],
   "independentAuditRequired": true,
   "schoolComplete": false,
-  "limitations": "Only six home records are authored. Unchanged home rows are conserved, not re-reviewed. Existing independent audit fingerprints become stale when generated homes are refreshed. A separate independent current-population audit and website audit remain required. No census membership, identity, faculty period or scientific output changes."
+  "limitations": "Only six home records are authored. Unchanged home rows are conserved, not re-reviewed. Existing independent audit fingerprints become stale when generated homes are refreshed. A separate independent current-population audit and website audit remain required. No census membership, identity, faculty period or scientific output changes.",
+  "nativeProposedResultValidation": {
+    "proposedRows": 298,
+    "nativeGates": {
+      "3": [
+        [],
+        {
+          "pis": 291,
+          "homes": 298
+        }
+      ],
+      "4": [
+        [],
+        {
+          "contiguous_listings": 128,
+          "period": 163
+        }
+      ]
+    },
+    "independentHomesAudit": [
+      [
+        "homes audit stale: 6 rows added/changed and 0 removed since the draw (Collin Stultz...); redraw and re-review"
+      ],
+      {
+        "audit_homes_rows": 298,
+        "audit_homes_sample": 50,
+        "audit_homes_failed": 0,
+        "audit_homes_seed": "c0c69d0b54cc"
+      }
+    ],
+    "canonicalGeneratedUnchanged": true,
+    "proposedHomeSha256": "5138929b2c25c6baeaa0652faa7172018d968323ecf1514cc1230965cd44bdde"
+  }
 }
