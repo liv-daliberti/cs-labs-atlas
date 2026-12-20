@@ -1,0 +1,91 @@
+{
+ "school": "oxford",
+ "tool": "tools/official_profile_links.py",
+ "rows": [
+  {
+   "pi": "Mike Spivey",
+   "profile_url": "https://www.cs.ox.ac.uk/people/michael.spivey/",
+   "fetched_at": "2026-11-14T02:46:22",
+   "status": "ok",
+   "sha256": "c5c8a63c1be68103a67e1ab5af8c4224de8f8c399f673a9acb852e92bea6f0b9",
+   "link": {
+    "text": "Mike's own web page",
+    "url": "http://spivey.oriel.ox.ac.uk/mike",
+    "anchor": "Mike's own web page"
+   },
+   "link_robots": {
+    "host": "spivey.oriel.ox.ac.uk",
+    "robots_url": "http://spivey.oriel.ox.ac.uk/robots.txt",
+    "checked_at": "2026-12-20T04:28:18+00:00",
+    "status": 200,
+    "error": null,
+    "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+    "allowed": false,
+    "verdict": "refused",
+    "agent": "*",
+    "rule": "Disallow: /"
+   },
+   "source": "profile",
+   "reviewed_at": "2026-12-20T05:15:42.776661+00:00",
+   "note": "Replayed original official-profile anchor and stored robots bytes. This is a linked/not-fetched access outcome, not website-content verification or a claim of archive absence."
+  },
+  {
+   "pi": "Tom Rainforth",
+   "profile_url": "https://www.stats.ox.ac.uk/people/tom-rainforth",
+   "fetched_at": "2026-11-10T01:07:43+00:00",
+   "status": "ok",
+   "sha256": "5663b010fc9e055fe2ba4bd294538d4c625f51505c3b8fb9bbbfa4fa69499b98",
+   "link": {
+    "text": "https://www.robots.ox.ac.uk/~twgr/",
+    "url": "https://www.robots.ox.ac.uk/~twgr/",
+    "anchor": "https://www.robots.ox.ac.uk/~twgr/"
+   },
+   "link_robots": {
+    "host": "www.robots.ox.ac.uk",
+    "robots_url": "https://www.robots.ox.ac.uk/robots.txt",
+    "checked_at": "2026-11-10T01:06:41+00:00",
+    "status": 200,
+    "error": null,
+    "sha256": "7a0993fc9f71c7285f8b67227ed7e137576511da6b3cb1730f29308c1fa0f45d",
+    "allowed": false,
+    "verdict": "refused",
+    "agent": "*",
+    "rule": "Disallow: /"
+   },
+   "source": "profile",
+   "reviewed_at": "2026-12-20T05:15:42.776661+00:00",
+   "note": "Replayed original official-profile anchor and stored robots bytes. This is a linked/not-fetched access outcome, not website-content verification or a claim of archive absence."
+  },
+  {
+   "pi": "Renaud Lambiotte",
+   "profile_url": "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
+   "fetched_at": "2026-11-10T01:10:45+00:00",
+   "capture_url": "https://web.archive.org/web/20261020172249id_/https://www.maths.ox.ac.uk/people/renaud.lambiotte",
+   "status": "ok_wayback",
+   "sha256": "b24536cbe38b4322cc0c6d36305c78402217f14c7c94e8e20025da96ed8d4091",
+   "link": {
+    "text": "Networks",
+    "url": "https://www.maths.ox.ac.uk/groups/ociam/networks",
+    "anchor": "Networks"
+   },
+   "link_robots": {
+    "host": "www.maths.ox.ac.uk",
+    "robots_url": "https://www.maths.ox.ac.uk/robots.txt",
+    "checked_at": "2026-12-20T05:41:20.471992+00:00",
+    "status": null,
+    "error": "No stored robots.txt permission; native archive-original guard refused. Charter is wayback-only; no live policy or content fetch attempted.",
+    "sha256": null,
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "agent": null,
+    "rule": "no usable robots.txt permission stored for the original host; charter wayback-only; native archive-original guard refused",
+    "permission_recorded": false,
+    "content_requests": 0,
+    "cdx_requests": 0
+   },
+   "source": "profile",
+   "reviewed_on": "2026-12-20",
+   "note": "Original official profile literally links Networks. This records missing stored permission, not a robots Disallow. The native archive-original guard refused before CDX; the charter prevents live content/policy fetching. Website content/ownership remain unresolved. No global absence or archive-absence claim."
+  }
+ ]
+}

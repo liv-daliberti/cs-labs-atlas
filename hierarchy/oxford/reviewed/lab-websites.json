@@ -604,8 +604,8 @@
   },
   {
    "pi": "Phil Blunsom",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:04+00:00",
    "checks": [
     {
@@ -632,6 +632,18 @@
      "url": null,
      "at": "2026-11-10T00:44:17+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231210103458id_/http://www.cs.ox.ac.uk/activities/compling/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "4028304edce9ed8635be7988b770377db656d3894ade6aa85c7e82a12f119e5b",
+     "name_quote": "Faculty Phil Blunsom",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 10 December 2023 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments."
     }
    ],
    "places_checked": [
@@ -639,21 +651,16 @@
     "department_listing:ok"
    ],
    "checked_at": "2026-11-10T00:44:17+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/96/4705: no_homepage_url.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -671,9 +678,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://web.archive.org/web/20231210103458id_/http://www.cs.ox.ac.uk/activities/compling/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "4028304edce9ed8635be7988b770377db656d3894ade6aa85c7e82a12f119e5b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231210103458id_/http://www.cs.ox.ac.uk/activities/compling/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "4028304edce9ed8635be7988b770377db656d3894ade6aa85c7e82a12f119e5b",
+     "name_quote": "Faculty Phil Blunsom",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 10 December 2023 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 10 December 2023 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments.",
+   "verification_quote": "he fp7 europa european robotic pedestrian assistant project phil blunsom joined the group in oct 2009 replacing stephen clark who has moved to cambridge",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://web.archive.org/web/20231210103458id_/http://www.cs.ox.ac.uk/activities/compling/",
+    "sha256": "4028304edce9ed8635be7988b770377db656d3894ade6aa85c7e82a12f119e5b",
+    "quote": "Faculty Phil Blunsom",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Alfonso Bueno-Orovio",
@@ -789,8 +840,8 @@
   },
   {
    "pi": "Stephen Cameron",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:04+00:00",
    "checks": [
     {
@@ -817,6 +868,18 @@
      "url": null,
      "at": "2026-11-10T00:44:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/spatial/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "7dcd04fda1501b736a247c3669cf61833dc4201168d16cdd52b95c33789356f4",
+     "name_quote": "Head of Activity Stephen Cameron (1958-2019)",
+     "tie_quote": "The Spatial Reasoning Group at Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links this exact Spatial Reasoning group activity website. The source names Stephen Cameron as Head of Activity and also Past Member, explicitly retaining his 1958-2019 dates. Select the historical group website with that deceased/former-member qualification; do not infer current leadership or extend appointments."
     }
    ],
    "places_checked": [
@@ -824,21 +887,16 @@
     "department_listing:ok"
    ],
    "checked_at": "2026-11-10T00:44:23+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/10/1325: no_homepage_url.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -856,9 +914,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.cs.ox.ac.uk/activities/spatial/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "7dcd04fda1501b736a247c3669cf61833dc4201168d16cdd52b95c33789356f4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/spatial/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "7dcd04fda1501b736a247c3669cf61833dc4201168d16cdd52b95c33789356f4",
+     "name_quote": "Head of Activity Stephen Cameron (1958-2019)",
+     "tie_quote": "The Spatial Reasoning Group at Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links this exact Spatial Reasoning group activity website. The source names Stephen Cameron as Head of Activity and also Past Member, explicitly retaining his 1958-2019 dates. Select the historical group website with that deceased/former-member qualification; do not infer current leadership or extend appointments."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links this exact Spatial Reasoning group activity website. The source names Stephen Cameron as Head of Activity and also Past Member, explicitly retaining his 1958-2019 dates. Select the historical group website with that deceased/former-member qualification; do not infer current leadership or extend appointments.",
+   "verification_quote": " saw contact for activity irina voiculescu head of activity stephen cameron 1958 2019 faculty joe pitt francis irina voiculescu past members stephen camero",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.cs.ox.ac.uk/activities/spatial/",
+    "sha256": "7dcd04fda1501b736a247c3669cf61833dc4201168d16cdd52b95c33789356f4",
+    "quote": "Head of Activity Stephen Cameron (1958-2019)",
+    "school_tie_quote": "The Spatial Reasoning Group at Oxford"
+   }
   },
   {
    "pi": "Alessandra Cavarra",
@@ -1131,8 +1233,8 @@
   },
   {
    "pi": "Sadie Creese",
-   "status": "pending",
-   "reason": "The selected URL serves an institutional faculty profile (department navigation and People/Faculty biography), not a standalone PI/lab homepage. Saved historical variants are profiles too. The recorded collective/project links do not yet establish her own lab homepage. Eligible-source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:13+00:00",
    "checks": [
     {
@@ -1210,13 +1312,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://www.cs.ox.ac.uk/sadie.creese/",
-     "at": "2026-11-10T00:45:07+00:00",
-     "result": "reviewed",
-     "sha256": "de5a596ccf99e323651034b81cc4ac0e1c9229aec8b949817ccfda8e76fa478c",
-     "name_quote": "Sadie Creese | Department of Computer Science Skip t",
-     "tie_quote": "partment of Computer Science Skip to main content University of Oxford Department of Computer Science Search for Search Toggle Mai",
-     "reviewer": "codex-oxford-websites-1114"
+     "url": "https://www.cs.ox.ac.uk/activities/CybersecurityAnalytics/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "56ee8861c7f149dbd2539d09361b40786f80d63a83ee9e2908ccf2ed4cf20a93",
+     "name_quote": "Faculty Sadie Creese Michael Goldsmith",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links Cybersecurity Analytics and its own faculty section names Sadie Creese. This replaces the institutional PI profile selection."
     }
    ],
    "places_checked": [
@@ -1231,9 +1335,7 @@
    "checked_at": "2026-11-10T03:54:07+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "pending_url": "http://www.cs.ox.ac.uk/sadie.creese/",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "review_sources": [
     {
      "url": "http://www.cs.ox.ac.uk/sadie.creese/",
@@ -1253,12 +1355,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "http://www.cs.ox.ac.uk/sadie.creese/",
-    "sha256": "de5a596ccf99e323651034b81cc4ac0e1c9229aec8b949817ccfda8e76fa478c",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "reason": "Captured PI homepage used as the lab-page fallback.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -1287,9 +1387,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.cs.ox.ac.uk/activities/CybersecurityAnalytics/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "56ee8861c7f149dbd2539d09361b40786f80d63a83ee9e2908ccf2ed4cf20a93",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/CybersecurityAnalytics/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "56ee8861c7f149dbd2539d09361b40786f80d63a83ee9e2908ccf2ed4cf20a93",
+     "name_quote": "Faculty Sadie Creese Michael Goldsmith",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links Cybersecurity Analytics and its own faculty section names Sadie Creese. This replaces the institutional PI profile selection."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links Cybersecurity Analytics and its own faculty section names Sadie Creese. This replaces the institutional PI profile selection.",
+   "verification_quote": "ies cybersecurity analytics cybersecurity analytics faculty sadie creese michael goldsmith research ioannis agrafiotis louise axon jones bill dutton sta",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected URL serves an institutional faculty profile (department navigation and People/Faculty biography), not a standalone PI/lab homepage. Saved historical variants are profiles too. The recorded collective/project links do not yet establish her own lab homepage. Eligible-source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.cs.ox.ac.uk/activities/CybersecurityAnalytics/",
+    "sha256": "56ee8861c7f149dbd2539d09361b40786f80d63a83ee9e2908ccf2ed4cf20a93",
+    "quote": "Faculty Sadie Creese Michael Goldsmith",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Cas Cremers",
@@ -1700,8 +1844,8 @@
   },
   {
    "pi": "Edith Elkind",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:13+00:00",
    "checks": [
     {
@@ -1732,6 +1876,18 @@
      "url": null,
      "at": "2026-11-10T00:46:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220707102120id_/https://www.cs.ox.ac.uk/activities/computational_social_choice/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "a50ed853d30f5160ba65c4fd6aa61952c0e34ccee78f1233bed063c303860002",
+     "name_quote": "Faculty Edith Elkind Michael Wooldridge",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 7 July 2022 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments."
     }
    ],
    "places_checked": [
@@ -1740,21 +1896,16 @@
     "orcid_researcher_urls:no_urls"
    ],
    "checked_at": "2026-11-10T00:46:00+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/31/2621: listed; orcid_researcher_urls https://orcid.org/0000-0001-6718-3436/person.json: no_urls.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -1772,9 +1923,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://web.archive.org/web/20220707102120id_/https://www.cs.ox.ac.uk/activities/computational_social_choice/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "a50ed853d30f5160ba65c4fd6aa61952c0e34ccee78f1233bed063c303860002",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220707102120id_/https://www.cs.ox.ac.uk/activities/computational_social_choice/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "a50ed853d30f5160ba65c4fd6aa61952c0e34ccee78f1233bed063c303860002",
+     "name_quote": "Faculty Edith Elkind Michael Wooldridge",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 7 July 2022 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 7 July 2022 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments.",
+   "verification_quote": "ctically computable or if it was easy to manipulate faculty edith elkind michael wooldridge research paul harrenstein past members warut suksompong alex",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://web.archive.org/web/20220707102120id_/https://www.cs.ox.ac.uk/activities/computational_social_choice/",
+    "sha256": "a50ed853d30f5160ba65c4fd6aa61952c0e34ccee78f1233bed063c303860002",
+    "quote": "Faculty Edith Elkind Michael Wooldridge",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Ivan Flechais",
@@ -1834,8 +2029,8 @@
   },
   {
    "pi": "Vojtěch Forejt",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:13+00:00",
    "checks": [
     {
@@ -1862,6 +2057,18 @@
      "url": null,
      "at": "2026-11-10T00:46:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160905160013id_/http://www.cs.ox.ac.uk:80/activities/qav/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "61e2b0140686566fff25c06dc916f3f3b710d9d2420b080b21c5898de639f7e6",
+     "name_quote": "Faculty Alessandro Abate Vojtěch Forejt",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 5 September 2016 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments."
     }
    ],
    "places_checked": [
@@ -1869,21 +2076,16 @@
     "department_listing:ok"
    ],
    "checked_at": "2026-11-10T00:46:03+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/01/2980: no_homepage_url.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -1901,9 +2103,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://web.archive.org/web/20160905160013id_/http://www.cs.ox.ac.uk:80/activities/qav/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "61e2b0140686566fff25c06dc916f3f3b710d9d2420b080b21c5898de639f7e6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160905160013id_/http://www.cs.ox.ac.uk:80/activities/qav/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "61e2b0140686566fff25c06dc916f3f3b710d9d2420b080b21c5898de639f7e6",
+     "name_quote": "Faculty Alessandro Abate Vojtěch Forejt",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 5 September 2016 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 5 September 2016 archived group homepage during the accepted Oxford period. The exact official-profile group link was checked under native robots/access rules; the original group faculty section names this PI. Current pages instead list former membership. Historical membership is preserved without claiming a current Oxford role or extending appointments.",
+   "verification_quote": "head of activity marta kwiatkowska faculty alessandro abate vojtech forejt christoph haase stefan kiefer daniel kroening marta kwiatkowska joel ouaknine j",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://web.archive.org/web/20160905160013id_/http://www.cs.ox.ac.uk:80/activities/qav/",
+    "sha256": "61e2b0140686566fff25c06dc916f3f3b710d9d2420b080b21c5898de639f7e6",
+    "quote": "Faculty Alessandro Abate Vojtěch Forejt",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "David Gavaghan",
@@ -1963,8 +2209,8 @@
   },
   {
    "pi": "Jeremy Gibbons",
-   "status": "pending",
-   "reason": "The selected URL is the shared IFIP WG 2.11 Program Generation wiki. Membership in that international working group does not establish PI/lab ownership. The official profile names an Algebra of Programming research group and a personal blog; those are discovery leads requiring source and ownership review. The profile-linked Patterns in Functional Programming blog and its own About page were also captured and read. The About page explicitly describes it as work in progress on a book/sabbatical project for 2010–2011, so it is not promoted to the academic PI/lab homepage merely because it names the author and Oxford.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:15+00:00",
    "checks": [
     {
@@ -2091,6 +2337,18 @@
      "at": "2026-11-10T03:54:18+00:00",
      "result": "ok_wayback",
      "sha256": "20cc66c8c2cba1708925c57baa119532a3d2fa18ec0e84b506b9490dc73213fe"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cs.ox.ac.uk/activities/algprog/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "9344d35c112ca7fb62324c0a8b840a0da93d83d0860fc71de246a4f5f6ec9a5d",
+     "name_quote": "Faculty Jeremy Gibbons",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official profile explicitly says he leads the Algebra of Programming research group and links this exact dedicated activity homepage; the own group Faculty section names him. Replace the unrelated international working-group wiki, not with his book blog."
     }
    ],
    "places_checked": [
@@ -2107,7 +2365,7 @@
    "checked_at": "2026-11-10T03:54:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
+   "coverage": "website",
    "website_note": {
     "replaced_url": "http://www.cs.ox.ac.uk/jeremy.gibbons/",
     "replaced_sha256": "5d7b3cd9c7076a5a046e6c0116b50c273b6fe6aefee669bbade3de9bd8296c6a",
@@ -2118,8 +2376,6 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "pending_url": "https://wiki.hh.se/wg211/index.php/Main_Page",
-   "reason_type": "source_review_pending",
    "review_sources": [
     {
      "url": "https://wiki.hh.se/wg211/index.php/Main_Page",
@@ -2155,12 +2411,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "https://wiki.hh.se/wg211/index.php/Main_Page",
-    "sha256": "a132680382fd53431de5e9197ad41ee7bebbd050f4e193e34733ffd21779c16e",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "reason": "Captured PI homepage used as the lab-page fallback.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -2186,9 +2440,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "http://www.cs.ox.ac.uk/activities/algprog/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "9344d35c112ca7fb62324c0a8b840a0da93d83d0860fc71de246a4f5f6ec9a5d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cs.ox.ac.uk/activities/algprog/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "9344d35c112ca7fb62324c0a8b840a0da93d83d0860fc71de246a4f5f6ec9a5d",
+     "name_quote": "Faculty Jeremy Gibbons",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official profile explicitly says he leads the Algebra of Programming research group and links this exact dedicated activity homepage; the own group Faculty section names him. Replace the unrelated international working-group wiki, not with his book blog."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official profile explicitly says he leads the Algebra of Programming research group and links this exact dedicated activity homepage; the own group Faculty section names him. Replace the unrelated international working-group wiki, not with his book blog.",
+   "verification_quote": "iscussions around the whiteboard video introduction faculty jeremy gibbons emeritus faculty geraint jones external sharon curtis oxford brookes cezar ione",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected URL is the shared IFIP WG 2.11 Program Generation wiki. Membership in that international working group does not establish PI/lab ownership. The official profile names an Algebra of Programming research group and a personal blog; those are discovery leads requiring source and ownership review. The profile-linked Patterns in Functional Programming blog and its own About page were also captured and read. The About page explicitly describes it as work in progress on a book/sabbatical project for 2010–2011, so it is not promoted to the academic PI/lab homepage merely because it names the author and Oxford.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "http://www.cs.ox.ac.uk/activities/algprog/",
+    "sha256": "9344d35c112ca7fb62324c0a8b840a0da93d83d0860fc71de246a4f5f6ec9a5d",
+    "quote": "Faculty Jeremy Gibbons",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Leslie Ann Goldberg",
@@ -2400,8 +2698,8 @@
   },
   {
    "pi": "Georg Gottlob",
-   "status": "pending",
-   "reason": "The TU-hosted captured personal page explicitly lists an adjunct TU Wien position together with a Professor of Computing Science position at Oxford. Hosting at TU Wien does not by itself establish an other-institution-only site or an Oxford departure. Its references to 2000/2003 activities show that the content is old; an Oxford-window dated own-page version still needs research. Retain this ambiguity rather than assert that the joint Oxford relationship is absent.",
+   "status": "found",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-10T05:05:15+00:00",
    "checks": [
     {
@@ -2480,6 +2778,18 @@
      "at": "2026-11-10T00:47:24+00:00",
      "result": "ok_wayback",
      "sha256": "d1b682f60ec8c65e0d102e473f0e6b8f4d76422934cad15fca0c11e8ea2c11b0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/people/georg.gottlob/georgweb/index.html",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "b796fec479d0872d2015ae2aa03283439d94290ac36849492205bc81b400b55a",
+     "name_quote": "Prof. Georg Gottlob F.R.S.",
+     "tie_quote": "I am a Professor of Informatics at Oxford University and a Fellow of St John's College",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "The official Oxford profile literally links this separate custom personal homepage. Original bytes name Georg Gottlob and explicitly state his Oxford role and Oxford chair history. The retained page wording is website evidence, not a new appointment interval; his TU Vienna adjunct relationship remains separate."
     }
    ],
    "places_checked": [
@@ -2494,10 +2804,8 @@
    "checked_at": "2026-11-10T00:47:24+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "http://www.dbai.tuwien.ac.at/staff/gottlob/",
    "review_sources": [
     {
      "url": "http://www.dbai.tuwien.ac.at/staff/gottlob/",
@@ -2509,12 +2817,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "reason",
-    "url": "http://www.dbai.tuwien.ac.at/staff/gottlob/",
-    "sha256": "d1b682f60ec8c65e0d102e473f0e6b8f4d76422934cad15fca0c11e8ea2c11b0",
-    "reason_code": "site_at_other_institution",
-    "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/g/GeorgGottlob: listed; orcid_researcher_urls https://orcid.org/0000-0002-2353-5230/person.json: no_urls; candidate_site http://www.dbai.tuwien.ac.at/staff/gottlob/: ok; 5 further dated checks retained.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -2543,14 +2849,58 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.cs.ox.ac.uk/people/georg.gottlob/georgweb/index.html",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "b796fec479d0872d2015ae2aa03283439d94290ac36849492205bc81b400b55a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/people/georg.gottlob/georgweb/index.html",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "b796fec479d0872d2015ae2aa03283439d94290ac36849492205bc81b400b55a",
+     "name_quote": "Prof. Georg Gottlob F.R.S.",
+     "tie_quote": "I am a Professor of Informatics at Oxford University and a Fellow of St John's College",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "The official Oxford profile literally links this separate custom personal homepage. Original bytes name Georg Gottlob and explicitly state his Oxford role and Oxford chair history. The retained page wording is website evidence, not a new appointment interval; his TU Vienna adjunct relationship remains separate."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official Oxford profile literally links this separate custom personal homepage. Original bytes name Georg Gottlob and explicitly state his Oxford role and Oxford chair history. The retained page wording is website evidence, not a new appointment interval; his TU Vienna adjunct relationship remains separate.",
+   "verification_quote": "georg gottlob prof georg gottlob my students are my teachers and my teachers are my students ",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The TU-hosted captured personal page explicitly lists an adjunct TU Wien position together with a Professor of Computing Science position at Oxford. Hosting at TU Wien does not by itself establish an other-institution-only site or an Oxford departure. Its references to 2000/2003 activities show that the content is old; an Oxford-window dated own-page version still needs research. Retain this ambiguity rather than assert that the joint Oxford relationship is absent.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.cs.ox.ac.uk/people/georg.gottlob/georgweb/index.html",
+    "sha256": "b796fec479d0872d2015ae2aa03283439d94290ac36849492205bc81b400b55a",
+    "quote": "Prof. Georg Gottlob F.R.S.",
+    "school_tie_quote": "I am a Professor of Informatics at Oxford University and a Fellow of St John's College"
+   }
   },
   {
    "pi": "Ian Horrocks",
-   "status": "pending",
-   "reason": "The selected URL serves the institutional Oxford faculty profile. Its Data and Knowledge Group link is a source lead, not proof that the institutional profile or a shared departmental group is the PI's own lab/homepage. Eligible-source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:15+00:00",
    "checks": [
     {
@@ -2615,13 +2965,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://www.comlab.ox.ac.uk/ian.horrocks/",
-     "at": "2026-11-10T00:47:28+00:00",
-     "result": "reviewed",
-     "sha256": "717fe375737e19ec004437f6a82072e7ac787d36e03286b40e29478be7ccae54",
-     "name_quote": "Ian Horrocks | Department of Computer Science Skip t",
-     "tie_quote": "partment of Computer Science Skip to main content University of Oxford Department of Computer Science Search for Search Toggle Mai",
-     "reviewer": "codex-oxford-websites-1114"
+     "url": "http://www.cs.ox.ac.uk/research/dk/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "13a0501b106d4c0721b40557cb6310d103dbae6af6b9d2206e33d6e931a0e803",
+     "name_quote": "Theme Head Ian Horrocks",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. His official profile links this Data and Knowledge Group address. Its own root now calls the research theme Data, Knowledge and Action and names Ian Horrocks as Theme Head; its separately captured own People page lists him Faculty. Preserve that actual research-theme scope rather than inventing a sole-PI lab."
     }
    ],
    "places_checked": [
@@ -2636,9 +2988,7 @@
    "checked_at": "2026-11-10T03:54:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "pending_url": "http://www.comlab.ox.ac.uk/ian.horrocks/",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "review_sources": [
     {
      "url": "http://www.comlab.ox.ac.uk/ian.horrocks/",
@@ -2658,12 +3008,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "http://www.comlab.ox.ac.uk/ian.horrocks/",
-    "sha256": "717fe375737e19ec004437f6a82072e7ac787d36e03286b40e29478be7ccae54",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "reason": "Captured PI homepage used as the lab-page fallback.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -2692,14 +3040,58 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "http://www.cs.ox.ac.uk/research/dk/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "13a0501b106d4c0721b40557cb6310d103dbae6af6b9d2206e33d6e931a0e803",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cs.ox.ac.uk/research/dk/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "13a0501b106d4c0721b40557cb6310d103dbae6af6b9d2206e33d6e931a0e803",
+     "name_quote": "Theme Head Ian Horrocks",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. His official profile links this Data and Knowledge Group address. Its own root now calls the research theme Data, Knowledge and Action and names Ian Horrocks as Theme Head; its separately captured own People page lists him Faculty. Preserve that actual research-theme scope rather than inventing a sole-PI lab."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. His official profile links this Data and Knowledge Group address. Its own root now calls the research theme Data, Knowledge and Action and names Ian Horrocks as Theme Head; its separately captured own People page lists him Faculty. Preserve that actual research-theme scope rather than inventing a sole-PI lab.",
+   "verification_quote": "nostics of static and streaming data more people theme head ian horrocks 44 1865 273939 ian horrocks cs ox ac uk full profile all events events all vaca",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected URL serves the institutional Oxford faculty profile. Its Data and Knowledge Group link is a source lead, not proof that the institutional profile or a shared departmental group is the PI's own lab/homepage. Eligible-source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "http://www.cs.ox.ac.uk/research/dk/",
+    "sha256": "13a0501b106d4c0721b40557cb6310d103dbae6af6b9d2206e33d6e931a0e803",
+    "quote": "Theme Head Ian Horrocks",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Peter Jeavons",
-   "status": "pending",
-   "reason": "The selected URL serves an institutional emeritus faculty profile. A Constraints Group link and named advisees do not turn that profile into a homepage or establish that there is no eligible lab page. Investigate the group/own-page leads and preserve the unresolved outcome.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:16+00:00",
    "checks": [
     {
@@ -2781,13 +3173,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://www.cs.ox.ac.uk/Peter.Jeavons",
-     "at": "2026-11-10T00:47:33+00:00",
-     "result": "reviewed",
-     "sha256": "bba63cafac030981b7c82dd0e1962f461b3983a62d4357468ee06daa7c741309",
-     "name_quote": "Peter Jeavons | Department of Computer Science Skip t",
-     "tie_quote": "partment of Computer Science Skip to main content University of Oxford Department of Computer Science Search for Search Toggle Mai",
-     "reviewer": "codex-oxford-websites-1114"
+     "url": "http://www.cs.ox.ac.uk/activities/constraints/home.html",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "0cdbcfd06adae48a8a703f4f8bf3c179efa265a3b32aeace554d7f1e7762b245",
+     "name_quote": "Professor Peter Jeavons",
+     "tie_quote": "The Constraints Group is a joint research group between Oxford and Royal Holloway",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official profile links this dedicated Constraints Research Group homepage, which explicitly names Peter Jeavons as a joint group lead. Preserve its joint Oxford/Royal Holloway scope."
     }
    ],
    "places_checked": [
@@ -2802,9 +3196,7 @@
    "checked_at": "2026-11-10T03:54:19+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "pending_url": "http://www.cs.ox.ac.uk/Peter.Jeavons",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "review_sources": [
     {
      "url": "http://www.cs.ox.ac.uk/Peter.Jeavons",
@@ -2824,12 +3216,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "http://www.cs.ox.ac.uk/Peter.Jeavons",
-    "sha256": "bba63cafac030981b7c82dd0e1962f461b3983a62d4357468ee06daa7c741309",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "reason": "Captured PI homepage used as the lab-page fallback.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -2858,9 +3248,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "http://www.cs.ox.ac.uk/activities/constraints/home.html",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "0cdbcfd06adae48a8a703f4f8bf3c179efa265a3b32aeace554d7f1e7762b245",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cs.ox.ac.uk/activities/constraints/home.html",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "0cdbcfd06adae48a8a703f4f8bf3c179efa265a3b32aeace554d7f1e7762b245",
+     "name_quote": "Professor Peter Jeavons",
+     "tie_quote": "The Constraints Group is a joint research group between Oxford and Royal Holloway",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official profile links this dedicated Constraints Research Group homepage, which explicitly names Peter Jeavons as a joint group lead. Preserve its joint Oxford/Royal Holloway scope."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official profile links this dedicated Constraints Research Group homepage, which explicitly names Peter Jeavons as a joint group lead. Preserve its joint Oxford/Royal Holloway scope.",
+   "verification_quote": "royal holloway university of london and is led by professor peter jeavons and professor david cohen we have been studying constraint satisfaction problem",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected URL serves an institutional emeritus faculty profile. A Constraints Group link and named advisees do not turn that profile into a homepage or establish that there is no eligible lab page. Investigate the group/own-page leads and preserve the unresolved outcome.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "http://www.cs.ox.ac.uk/activities/constraints/home.html",
+    "sha256": "0cdbcfd06adae48a8a703f4f8bf3c179efa265a3b32aeace554d7f1e7762b245",
+    "quote": "Professor Peter Jeavons",
+    "school_tie_quote": "The Constraints Group is a joint research group between Oxford and Royal Holloway"
+   }
   },
   {
    "pi": "Marina Jirotka",
@@ -3608,8 +4042,8 @@
   },
   {
    "pi": "Thomas Lukasiewicz",
-   "status": "pending",
-   "reason": "The selected URL serves an institutional faculty profile and explicitly gives a 31 March 2025 leaving date. That is not an own homepage, nor evidence that no historical Oxford-period own site exists. An eligible historical source still requires research.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:19+00:00",
    "checks": [
     {
@@ -3686,13 +4120,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://www.cs.ox.ac.uk/thomas.lukasiewicz/",
-     "at": "2026-11-10T00:48:47+00:00",
-     "result": "reviewed",
-     "sha256": "03c01cdb1e4224e8dd111f93a61c84d933085d75dfade25a091e554acf546c96",
-     "name_quote": "Thomas Lukasiewicz | Department of Computer Science Skip t",
-     "tie_quote": "partment of Computer Science Skip to main content University of Oxford Department of Computer Science Search for Search Toggle Mai",
-     "reviewer": "codex-oxford-websites-1114"
+     "url": "https://web.archive.org/web/20231022021341id_/https://www.cs.ox.ac.uk/activities/knowledge/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "ac2a546132318fe4c3a64f1e41d165ba4509cfd4f617da709c5cdaa5558b2bfe",
+     "name_quote": "Faculty Ismail Ilkan Ceylan Bernardo Cuenca Grau Thomas Lukasiewicz Boris Motik",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 22 October 2023 archived Knowledge Representation and Reasoning group homepage during the accepted Oxford period, whose Faculty section names Thomas Lukasiewicz. His official profile literally links this group and records his later March 2025 leaving date. The current TU Wien role is distinct; no post-departure Oxford appointment, sole lab ownership, or roster admission is inferred."
     }
    ],
    "places_checked": [
@@ -3707,9 +4143,7 @@
    "checked_at": "2026-11-10T03:54:20+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "pending_url": "https://www.cs.ox.ac.uk/thomas.lukasiewicz/",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "review_sources": [
     {
      "url": "https://www.cs.ox.ac.uk/thomas.lukasiewicz/",
@@ -3729,12 +4163,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "https://www.cs.ox.ac.uk/thomas.lukasiewicz/",
-    "sha256": "03c01cdb1e4224e8dd111f93a61c84d933085d75dfade25a091e554acf546c96",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "reason": "Captured PI homepage used as the lab-page fallback.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -3763,9 +4195,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://web.archive.org/web/20231022021341id_/https://www.cs.ox.ac.uk/activities/knowledge/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "ac2a546132318fe4c3a64f1e41d165ba4509cfd4f617da709c5cdaa5558b2bfe",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231022021341id_/https://www.cs.ox.ac.uk/activities/knowledge/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "ac2a546132318fe4c3a64f1e41d165ba4509cfd4f617da709c5cdaa5558b2bfe",
+     "name_quote": "Faculty Ismail Ilkan Ceylan Bernardo Cuenca Grau Thomas Lukasiewicz Boris Motik",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 22 October 2023 archived Knowledge Representation and Reasoning group homepage during the accepted Oxford period, whose Faculty section names Thomas Lukasiewicz. His official profile literally links this group and records his later March 2025 leaving date. The current TU Wien role is distinct; no post-departure Oxford appointment, sole lab ownership, or roster admission is inferred."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the original 22 October 2023 archived Knowledge Representation and Reasoning group homepage during the accepted Oxford period, whose Faculty section names Thomas Lukasiewicz. His official profile literally links this group and records his later March 2025 leaving date. The current TU Wien role is distinct; no post-departure Oxford appointment, sole lab ownership, or roster admission is inferred.",
+   "verification_quote": " as hermit faculty ismail ilkan ceylan bernardo cuenca grau thomas lukasiewicz boris motik research hang dong stefano germano david tena cucala przemys aw wa ",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected URL serves an institutional faculty profile and explicitly gives a 31 March 2025 leaving date. That is not an own homepage, nor evidence that no historical Oxford-period own site exists. An eligible historical source still requires research.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://web.archive.org/web/20231022021341id_/https://www.cs.ox.ac.uk/activities/knowledge/",
+    "sha256": "ac2a546132318fe4c3a64f1e41d165ba4509cfd4f617da709c5cdaa5558b2bfe",
+    "quote": "Faculty Ismail Ilkan Ceylan Bernardo Cuenca Grau Thomas Lukasiewicz Boris Motik",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Andrew Markham",
@@ -3990,8 +4466,8 @@
   },
   {
    "pi": "Ivan Martinovic",
-   "status": "pending",
-   "reason": "The selected URL is the Brokenwire research-project/paper site with an author list, not an own PI/lab homepage. An author occurrence and a project link from the official profile establish neither homepage ownership nor eligible-source absence. Research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:20+00:00",
    "checks": [
     {
@@ -4042,6 +4518,18 @@
      "via": "school_profile_link",
      "sha256": "b1a3b14d12d666ecc51f482f3041e29879821d786e642fe545bd9d7c7fe78f95",
      "final_url": "https://www.brokenwire.fail/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/SSRG/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "dee358b49a9df4821c1e764cc6706bab671a9e0a140b936b1e4c7ef08bb973f5",
+     "name_quote": "Faculty Ivan Flechais Andrew Martin Ivan Martinovic Kasper Rasmussen",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links the Software and Systems Security Research Group, whose faculty section names Ivan Martinovic. This replaces the Brokenwire project/paper website."
     }
    ],
    "places_checked": [
@@ -4054,9 +4542,7 @@
    "checked_at": "2026-11-10T00:49:38+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "pending_url": "https://brokenwire.fail",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "review_sources": [
     {
      "url": "https://brokenwire.fail",
@@ -4076,12 +4562,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "https://brokenwire.fail",
-    "sha256": "b1a3b14d12d666ecc51f482f3041e29879821d786e642fe545bd9d7c7fe78f95",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "reason": "Captured PI homepage used as the lab-page fallback.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -4110,9 +4594,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.cs.ox.ac.uk/activities/SSRG/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "dee358b49a9df4821c1e764cc6706bab671a9e0a140b936b1e4c7ef08bb973f5",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/SSRG/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "dee358b49a9df4821c1e764cc6706bab671a9e0a140b936b1e4c7ef08bb973f5",
+     "name_quote": "Faculty Ivan Flechais Andrew Martin Ivan Martinovic Kasper Rasmussen",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links the Software and Systems Security Research Group, whose faculty section names Ivan Martinovic. This replaces the Brokenwire project/paper website."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official PI profile links the Software and Systems Security Research Group, whose faculty section names Ivan Martinovic. This replaces the Brokenwire project/paper website.",
+   "verification_quote": "tremely closely related faculty ivan flechais andrew martin ivan martinovic kasper rasmussen staff petar radanliev past members alan abe bushra alahmadi ah",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected URL is the Brokenwire research-project/paper site with an author list, not an own PI/lab homepage. An author occurrence and a project link from the official profile establish neither homepage ownership nor eligible-source absence. Research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.cs.ox.ac.uk/activities/SSRG/",
+    "sha256": "dee358b49a9df4821c1e764cc6706bab671a9e0a140b936b1e4c7ef08bb973f5",
+    "quote": "Faculty Ivan Flechais Andrew Martin Ivan Martinovic Kasper Rasmussen",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Tom Melham",
@@ -4243,8 +4771,8 @@
   },
   {
    "pi": "Boris Motik",
-   "status": "pending",
-   "reason": "The selected URL and its saved historical variants serve institutional faculty profiles. Research outputs and a previous-institution group link do not establish an own Oxford lab/homepage. The incomplete search remains pending.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:22+00:00",
    "checks": [
     {
@@ -4344,13 +4872,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://www.cs.ox.ac.uk/boris.motik/",
-     "at": "2026-11-10T00:49:45+00:00",
-     "result": "reviewed",
-     "sha256": "2807a67f1f9f8ddedeba58a89cb538993485a581e604285c97248e8f96bf0cf8",
-     "name_quote": "Boris Motik | Department of Computer Science Skip t",
-     "tie_quote": "partment of Computer Science Skip to main content University of Oxford Department of Computer Science Search for Search Toggle Mai",
-     "reviewer": "codex-oxford-websites-1114"
+     "url": "https://www.cs.ox.ac.uk/activities/knowledge/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "ccf3671886c1bb2a5340be109fb1fca03cf37e6f2fb1088bd28845c8557dd8a0",
+     "name_quote": "Faculty Bernardo Cuenca Grau Boris Motik",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The saved official profile literally links Knowledge Representation and Reasoning; the own group faculty section names Boris Motik."
     }
    ],
    "places_checked": [
@@ -4368,9 +4898,7 @@
    "checked_at": "2026-11-10T03:54:21+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "pending_url": "http://www.cs.ox.ac.uk/boris.motik/",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "review_sources": [
     {
      "url": "http://www.cs.ox.ac.uk/boris.motik/",
@@ -4390,12 +4918,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "http://www.cs.ox.ac.uk/boris.motik/",
-    "sha256": "2807a67f1f9f8ddedeba58a89cb538993485a581e604285c97248e8f96bf0cf8",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "reason": "Captured PI homepage used as the lab-page fallback.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -4424,9 +4950,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.cs.ox.ac.uk/activities/knowledge/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "ccf3671886c1bb2a5340be109fb1fca03cf37e6f2fb1088bd28845c8557dd8a0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/knowledge/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "ccf3671886c1bb2a5340be109fb1fca03cf37e6f2fb1088bd28845c8557dd8a0",
+     "name_quote": "Faculty Bernardo Cuenca Grau Boris Motik",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The saved official profile literally links Knowledge Representation and Reasoning; the own group faculty section names Boris Motik."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The saved official profile literally links Knowledge Representation and Reasoning; the own group faculty section names Boris Motik.",
+   "verification_quote": "asoning systems such as hermit faculty bernardo cuenca grau boris motik past members temitope ajileye ana armas andrew bate jiaoyan chen hang dong rusl",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected URL and its saved historical variants serve institutional faculty profiles. Research outputs and a previous-institution group link do not establish an own Oxford lab/homepage. The incomplete search remains pending.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.cs.ox.ac.uk/activities/knowledge/",
+    "sha256": "ccf3671886c1bb2a5340be109fb1fca03cf37e6f2fb1088bd28845c8557dd8a0",
+    "quote": "Faculty Bernardo Cuenca Grau Boris Motik",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Dan Olteanu",
@@ -4949,8 +5519,8 @@
   },
   {
    "pi": "Stephen Pulman",
-   "status": "pending",
-   "reason": "The legacy emeritus_or_admin_no_lab label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:36+00:00",
    "checks": [
     {
@@ -4980,6 +5550,18 @@
      "url": null,
      "at": "2026-11-10T00:51:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/compling/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "4670a4f437e1aca91980bbad75c0ed46e581d6298f4ab98d07c8cfbf0a6460f8",
+     "name_quote": "Emeritus Faculty Stephen Pulman",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the captured Oxford Computational Linguistics group activity page, which names Stephen Pulman under Emeritus Faculty and describes his role in establishing the group. His official profile separately identifies the Computational Linguistics Group website (that clg host was not fetched after its robots refusal). This current emeritus qualifier is retained, with no active professorship or advising inferred."
     }
    ],
    "places_checked": [
@@ -4987,21 +5569,16 @@
     "department_listing:ok"
    ],
    "checked_at": "2026-11-10T00:51:33+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "emeritus_or_admin_no_lab",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/86/5978: listed.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -5019,9 +5596,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.cs.ox.ac.uk/activities/compling/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "4670a4f437e1aca91980bbad75c0ed46e581d6298f4ab98d07c8cfbf0a6460f8",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/compling/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "4670a4f437e1aca91980bbad75c0ed46e581d6298f4ab98d07c8cfbf0a6460f8",
+     "name_quote": "Emeritus Faculty Stephen Pulman",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the captured Oxford Computational Linguistics group activity page, which names Stephen Pulman under Emeritus Faculty and describes his role in establishing the group. His official profile separately identifies the Computational Linguistics Group website (that clg host was not fetched after its robots refusal). This current emeritus qualifier is retained, with no active professorship or advising inferred."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. Select the captured Oxford Computational Linguistics group activity page, which names Stephen Pulman under Emeritus Faculty and describes his role in establishing the group. His official profile separately identifies the Computational Linguistics Group website (that clg host was not fetched after its robots refusal). This current emeritus qualifier is retained, with no active professorship or advising inferred.",
+   "verification_quote": "the move in 2006 from oxford linguistics department by prof stephen pulman established leading group in computational linguistics their work encompasses a",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy emeritus_or_admin_no_lab label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.cs.ox.ac.uk/activities/compling/",
+    "sha256": "4670a4f437e1aca91980bbad75c0ed46e581d6298f4ab98d07c8cfbf0a6460f8",
+    "quote": "Emeritus Faculty Stephen Pulman",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Kasper Rasmussen",
@@ -5231,8 +5852,8 @@
   },
   {
    "pi": "Bill Roscoe",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:36+00:00",
    "checks": [
     {
@@ -5263,6 +5884,18 @@
      "url": null,
      "at": "2026-11-10T00:52:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://blockchain.univ.ox.ac.uk/about-us/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "01086f97c258a6a6ce2a812177c82631e5bb7dc6cd6281fdbf2b51840537f6be",
+     "name_quote": "It is led by Professor Bill Roscoe",
+     "tie_quote": "University College Oxford Blockchain Research Centre is an initiative of University College Oxford (Univ)",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The centre About page explicitly names Bill Roscoe as its director/lead and identifies its University College Oxford base. The official Oxford profile states that he set up the centre, but its literal href is malformed; this is reviewed primary-source discovery and does not assert that malformed link is a working direct URL."
     }
    ],
    "places_checked": [
@@ -5271,21 +5904,16 @@
     "orcid_researcher_urls:no_urls"
    ],
    "checked_at": "2026-11-10T00:52:04+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/r/AWRoscoe: listed; orcid_researcher_urls https://orcid.org/0000-0001-7557-3901/person.json: no_urls.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -5303,9 +5931,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://blockchain.univ.ox.ac.uk/about-us/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "01086f97c258a6a6ce2a812177c82631e5bb7dc6cd6281fdbf2b51840537f6be",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://blockchain.univ.ox.ac.uk/about-us/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "01086f97c258a6a6ce2a812177c82631e5bb7dc6cd6281fdbf2b51840537f6be",
+     "name_quote": "It is led by Professor Bill Roscoe",
+     "tie_quote": "University College Oxford Blockchain Research Centre is an initiative of University College Oxford (Univ)",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The centre About page explicitly names Bill Roscoe as its director/lead and identifies its University College Oxford base. The official Oxford profile states that he set up the centre, but its literal href is malformed; this is reviewed primary-source discovery and does not assert that malformed link is a working direct URL."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The centre About page explicitly names Bill Roscoe as its director/lead and identifies its University College Oxford base. The official Oxford profile states that he set up the centre, but its literal href is malformed; this is reviewed primary-source discovery and does not assert that malformed link is a working direct URL.",
+   "verification_quote": "ituent colleges of oxford university it is led by professor bill roscoe fellow of univ since 1983 and former head of oxford university computer science",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://blockchain.univ.ox.ac.uk/about-us/",
+    "sha256": "01086f97c258a6a6ce2a812177c82631e5bb7dc6cd6281fdbf2b51840537f6be",
+    "quote": "It is led by Professor Bill Roscoe",
+    "school_tie_quote": "University College Oxford Blockchain Research Centre is an initiative of University College Oxford (Univ)"
+   }
   },
   {
    "pi": "Rahul Santhanam",
@@ -5530,8 +6202,8 @@
   },
   {
    "pi": "Mike Spivey",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "none_found",
+   "reason": "linked by the official profile https://www.cs.ox.ac.uk/people/michael.spivey/; not fetched: robots.txt of spivey.oriel.ox.ac.uk refuses it (Disallow: /, group *), checked 2026-12-20",
    "audited_at": "2026-11-10T05:05:36+00:00",
    "checks": [
     {
@@ -5561,29 +6233,34 @@
      "url": null,
      "at": "2026-11-10T00:52:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.cs.ox.ac.uk/people/michael.spivey/",
+     "at": "2026-11-14T02:46:22",
+     "result": "ok",
+     "sha256": "c5c8a63c1be68103a67e1ab5af8c4224de8f8c399f673a9acb852e92bea6f0b9"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://spivey.oriel.ox.ac.uk/mike",
+     "at": "2026-11-14T02:46:22",
+     "result": "listed",
+     "anchor": "Mike's own web page",
+     "on": "https://www.cs.ox.ac.uk/people/michael.spivey/"
     }
    ],
    "places_checked": [
     "dblp_person_url:listed",
-    "department_listing:ok"
+    "department_listing:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-10T00:52:36+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "checked_at": "2026-11-14T02:46:22",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "linked_not_fetched",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
-   "review_sources": [],
-   "review_prior": {
-    "coverage": "reason",
-    "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/s/JMichaelSpivey: listed.",
-    "status": "none_found"
-   },
    "source_repair_prior": {
     "coverage": "reason",
     "status": "none_found",
@@ -5600,9 +6277,52 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "reason_code": "official_link_not_fetched_robots",
+   "url": "http://spivey.oriel.ox.ac.uk/mike",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://www.cs.ox.ac.uk/people/michael.spivey/",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "http://spivey.oriel.ox.ac.uk/mike",
+     "at": "2026-11-14T02:46:22",
+     "result": "listed",
+     "anchor": "Mike's own web page",
+     "on": "https://www.cs.ox.ac.uk/people/michael.spivey/"
+    }
+   ],
+   "robots": {
+    "host": "spivey.oriel.ox.ac.uk",
+    "robots_url": "http://spivey.oriel.ox.ac.uk/robots.txt",
+    "checked_at": "2026-12-20T04:28:18+00:00",
+    "status": 200,
+    "error": null,
+    "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+    "allowed": false,
+    "verdict": "refused",
+    "agent": "*",
+    "rule": "Disallow: /"
+   },
+   "evidence_gaps": [],
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "unresolved"
+   }
   },
   {
    "pi": "Sam Staton",
@@ -6925,8 +7645,8 @@
   },
   {
    "pi": "Giulio Chiribella",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:43+00:00",
    "checks": [
     {
@@ -6967,6 +7687,18 @@
      "via": "orcid_researcher_url",
      "sha256": "2b8566a58d63e65f32a31f7ec0634edb317b89aa7bb34b47bed0c02dd9362f6c",
      "final_url": "https://qift.weebly.com/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/quantum/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "05c9a0cfa0be46bc481a3c676f1a63a749783e0b7b5b72decd7e46f9538b0368",
+     "name_quote": "Visiting Professors Giulio Chiribella (CIFAR-Azrieli Global Scholar)",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official Oxford profile links the Oxford Quantum Group, whose own faculty section names Giulio Chiribella specifically as Visiting Professor. Its introduction separately identifies his primary HKU professorship. Preserve the visiting qualifier and do not substitute the current HKU QIFT redirect or a theses index."
     }
    ],
    "places_checked": [
@@ -6976,13 +7708,10 @@
     "orcid_researcher_urls:listed"
    ],
    "checked_at": "2026-11-10T00:55:45+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
    "review_sources": [
     {
      "url": "http://qift.weebly.com/",
@@ -6994,12 +7723,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/30/9135: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-1339-0656/person.json: listed; candidate_site http://qift.weebly.com/: does_not_name_pi_kept_strong_source.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -7017,9 +7744,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.cs.ox.ac.uk/activities/quantum/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "05c9a0cfa0be46bc481a3c676f1a63a749783e0b7b5b72decd7e46f9538b0368",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/activities/quantum/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "05c9a0cfa0be46bc481a3c676f1a63a749783e0b7b5b72decd7e46f9538b0368",
+     "name_quote": "Visiting Professors Giulio Chiribella (CIFAR-Azrieli Global Scholar)",
+     "tie_quote": "University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official Oxford profile links the Oxford Quantum Group, whose own faculty section names Giulio Chiribella specifically as Visiting Professor. Its introduction separately identifies his primary HKU professorship. Preserve the visiting qualifier and do not substitute the current HKU QIFT redirect or a theses index."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The official Oxford profile links the Oxford Quantum Group, whose own faculty section names Giulio Chiribella specifically as Visiting Professor. Its introduction separately identifies his primary HKU professorship. Preserve the visiting qualifier and do not substitute the current HKU QIFT redirect or a theses index.",
+   "verification_quote": "sor samson abramsky professor at ucl and visiting professor giulio chiribella professor at hku click here to see list of past dphil phd and masters theses fr",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.cs.ox.ac.uk/activities/quantum/",
+    "sha256": "05c9a0cfa0be46bc481a3c676f1a63a749783e0b7b5b72decd7e46f9538b0368",
+    "quote": "Visiting Professors Giulio Chiribella (CIFAR-Azrieli Global Scholar)",
+    "school_tie_quote": "University of Oxford"
+   }
   },
   {
    "pi": "Yarin Gal",
@@ -7152,8 +7923,8 @@
   },
   {
    "pi": "Nicholas Lane",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "none_found",
+   "reason": "reviewed (codex-oxford-web-author-1219, 2026-12-20): Source-specific moved-site outcome: the original 19 December 2020 owned homepage explicitly describes a Cambridge professorship and says Moving to Cambridge, May 2020, with a position effective 6 May. The Oxford official profile independently gives a 5 May 2020 leaving date; the current official Cambridge page names the same professor and links niclane.org. The current live domain instead returns an unrelated redirect, which was not followed and is not evidence of the career move. This outcome concerns the source found/read; it does not assert that no Oxford-era homepage or archive exists, and does not alter appointments or admit papers.",
    "audited_at": "2026-11-10T05:05:43+00:00",
    "checks": [
     {
@@ -7180,20 +7951,65 @@
      "url": "https://openalex.org/A5045638679",
      "at": "2026-11-10T00:55:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://niclane.org/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "ad1d7825e7d3f9e7d55608145c5bb27877f5e3b30ac07dd902b60bfdbc9a998b",
+     "quote": "Moving to Cambridge May 2020 I have accepted a position at the University of Cambridge that will be effective May 6th onwards."
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.ox.ac.uk/people/nicholas.lane/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "2c9f312fb0167dabd035f5790bd8804a863818f5dfc4f87e57eaea5600f45d6d",
+     "quote": "Leaving date: 5th May 2020"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.ai.cam.ac.uk/people/nic-lane/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "192178c52d79e2f0a00c95961d7a277829b398cb41c9ec2ce2c575624bebc945",
+     "quote": "Professor of Machine Learning Systems"
     }
    ],
    "places_checked": [
     "department_listing:ok"
    ],
    "checked_at": "2026-11-10T00:55:46+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "reason",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/faculty.html",
-   "review_sources": [],
+   "review_sources": [
+    {
+     "url": "http://niclane.org/",
+     "sha256": "ad1d7825e7d3f9e7d55608145c5bb27877f5e3b30ac07dd902b60bfdbc9a998b",
+     "quote": "Moving to Cambridge May 2020 I have accepted a position at the University of Cambridge that will be effective May 6th onwards.",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-12-20T05:42:49+00:00",
+     "capture_url": "https://web.archive.org/web/20201219052739id_/http://niclane.org/"
+    },
+    {
+     "url": "https://www.cs.ox.ac.uk/people/nicholas.lane/",
+     "sha256": "2c9f312fb0167dabd035f5790bd8804a863818f5dfc4f87e57eaea5600f45d6d",
+     "quote": "Leaving date: 5th May 2020",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-12-20T05:08:58+00:00"
+    },
+    {
+     "url": "https://www.ai.cam.ac.uk/people/nic-lane/",
+     "sha256": "192178c52d79e2f0a00c95961d7a277829b398cb41c9ec2ce2c575624bebc945",
+     "quote": "Professor of Machine Learning Systems",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-12-20T05:01:34+00:00"
+    }
+   ],
    "review_prior": {
     "coverage": "reason",
     "url": null,
@@ -7218,9 +8034,25 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "reason_code": "pi_left_school_site_moved",
+   "rejected_reason": "Source-specific moved-site outcome: the original 19 December 2020 owned homepage explicitly describes a Cambridge professorship and says Moving to Cambridge, May 2020, with a position effective 6 May. The Oxford official profile independently gives a 5 May 2020 leaving date; the current official Cambridge page names the same professor and links niclane.org. The current live domain instead returns an unrelated redirect, which was not followed and is not evidence of the career move. This outcome concerns the source found/read; it does not assert that no Oxford-era homepage or archive exists, and does not alter appointments or admit papers.",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "absence"
+   }
   },
   {
    "pi": "Andreas Galanis",
@@ -9246,8 +10078,8 @@
   },
   {
    "pi": "Amir Goharshady",
-   "status": "pending",
-   "reason": "The selected source describes the PI as Professor at the Gran Sasso Science Institute and the ALPACAS group as his research group there, while listing Oxford among other affiliations. This does not establish that the selected group is Oxford-based, and it does not establish departure from Oxford. An Oxford-period own source is still needed.",
+   "status": "found",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-10T05:06:00+00:00",
    "checks": [
     {
@@ -9391,6 +10223,18 @@
      "at": "2026-11-10T03:39:19+00:00",
      "result": "ok_wayback",
      "sha256": "31e2ed9f0dd3e66025c2b77a56752d6c23ebc1f02aa416c5f6328250f167a472"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://amir.goharshady.com/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "107a1017f0185c01b481420a4ab5f5a528ebe532aad898d47cc64b2eef3e84dc",
+     "name_quote": "Amir Kafshdar Goharshady",
+     "tie_quote": "Other Affiliations: University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "Select the officially linked personal homepage, not the GSSI ALPACAS group page. The homepage explicitly states GSSI as his primary professorship and Oxford among other affiliations; the exact Oxford profile separately lists him as Associate Member and links this URL. This qualified personal-homepage selection does not assert an Oxford primary professorship, Oxford lab ownership, an appointment interval, or any student/paper admission."
     }
    ],
    "places_checked": [
@@ -9410,9 +10254,7 @@
    "checked_at": "2026-11-10T03:39:19+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "pending_url": "https://amir.goharshady.com/",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "review_sources": [
     {
      "url": "https://amir.goharshady.com/",
@@ -9440,12 +10282,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "https://amir.goharshady.com/",
-    "sha256": "107a1017f0185c01b481420a4ab5f5a528ebe532aad898d47cc64b2eef3e84dc",
-    "reason_code": "lab_site",
-    "reason": "Captured lab/group website.",
-    "status": "found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -9474,9 +10314,57 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://amir.goharshady.com/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "107a1017f0185c01b481420a4ab5f5a528ebe532aad898d47cc64b2eef3e84dc",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://amir.goharshady.com/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "107a1017f0185c01b481420a4ab5f5a528ebe532aad898d47cc64b2eef3e84dc",
+     "name_quote": "Amir Kafshdar Goharshady",
+     "tie_quote": "Other Affiliations: University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "Select the officially linked personal homepage, not the GSSI ALPACAS group page. The homepage explicitly states GSSI as his primary professorship and Oxford among other affiliations; the exact Oxford profile separately lists him as Associate Member and links this URL. This qualified personal-homepage selection does not assert an Oxford primary professorship, Oxford lab ownership, an appointment interval, or any student/paper admission."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "reviewed name form 'Amir Kafshdar Goharshady' (codex-oxford-web-author-1219): Exact Oxford profile and its literal personal-homepage link establish this expanded name form for the accepted Amir Goharshady key.",
+   "verification_quote": "Amir Kafshdar Goharshady",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected source describes the PI as Professor at the Gran Sasso Science Institute and the ALPACAS group as his research group there, while listing Oxford among other affiliations. This does not establish that the selected group is Oxford-based, and it does not establish departure from Oxford. An Oxford-period own source is still needed.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://amir.goharshady.com/",
+    "sha256": "107a1017f0185c01b481420a4ab5f5a528ebe532aad898d47cc64b2eef3e84dc",
+    "quote": "Amir Kafshdar Goharshady",
+    "school_tie_quote": "Other Affiliations: University of Oxford"
+   },
+   "name_form_review": {
+    "page_form": "Amir Kafshdar Goharshady",
+    "why": "Exact Oxford profile and its literal personal-homepage link establish this expanded name form for the accepted Amir Goharshady key."
+   }
   },
   {
    "pi": "Sandra Kiefer",
@@ -9787,8 +10675,8 @@
   },
   {
    "pi": "Graham Cormode",
-   "status": "pending",
-   "reason": "The selected Rutgers URL is an old frames stub whose text only leads to home.html. It does not support the legacy new-arrival/no-site claim or an Oxford-era homepage selection. Follow the source-linked actual page and research the Oxford-period own site.",
+   "status": "found",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-10T05:06:00+00:00",
    "checks": [
     {
@@ -9833,6 +10721,18 @@
      "capture_url": "https://web.archive.org/web/20250423005418id_/https://dimacs.rutgers.edu/~graham/",
      "sha256": "bf5771aca266edf081741c06c6534a41c5e90aac2901b6e01a788eaaff1c398d",
      "final_url": "https://web.archive.org/web/20250423005418id_/https://dimacs.rutgers.edu/~graham/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/people/graham.cormode/home.html",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "a3c95f8101917bf21e9b17b4c573052de90005d8183721d6826743ffac2cba96",
+     "name_quote": "Graham Cormode",
+     "tie_quote": "I am Professor of Computer Science at the University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "The dedicated custom Oxford personal homepage explicitly names Graham Cormode and his Oxford professorship, with own research and teaching navigation. It replaces the unrelated old Rutgers frames stub; the separate robots-blocked cormode.org host is not fetched or used as this content source."
     }
    ],
    "places_checked": [
@@ -9844,10 +10744,8 @@
    "checked_at": "2026-11-10T00:59:27+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "http://dimacs.rutgers.edu/~graham/",
    "review_sources": [
     {
      "url": "https://dimacs.rutgers.edu/~graham/",
@@ -9860,12 +10758,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "reason",
-    "url": "http://dimacs.rutgers.edu/~graham/",
-    "sha256": "bf5771aca266edf081741c06c6534a41c5e90aac2901b6e01a788eaaff1c398d",
-    "reason_code": "new_arrival_no_site_yet",
-    "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; dblp_person_url https://dblp.org/pid/c/GrahamCormode: listed; orcid_researcher_urls https://orcid.org/0000-0002-0698-0922/person.json: listed; candidate_site http://dimacs.rutgers.edu/~graham/: ok_wayback.",
-    "status": "none_found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -9895,14 +10791,58 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.cs.ox.ac.uk/people/graham.cormode/home.html",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "a3c95f8101917bf21e9b17b4c573052de90005d8183721d6826743ffac2cba96",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.ox.ac.uk/people/graham.cormode/home.html",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "a3c95f8101917bf21e9b17b4c573052de90005d8183721d6826743ffac2cba96",
+     "name_quote": "Graham Cormode",
+     "tie_quote": "I am Professor of Computer Science at the University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "The dedicated custom Oxford personal homepage explicitly names Graham Cormode and his Oxford professorship, with own research and teaching navigation. It replaces the unrelated old Rutgers frames stub; the separate robots-blocked cormode.org host is not fetched or used as this content source."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The dedicated custom Oxford personal homepage explicitly names Graham Cormode and his Oxford professorship, with own research and teaching navigation. It replaces the unrelated old Rutgers frames stub; the separate robots-blocked cormode.org host is not fetched or used as this content source.",
+   "verification_quote": "graham cormode graham cormode office location room 358 wolfson building department of computer",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected Rutgers URL is an old frames stub whose text only leads to home.html. It does not support the legacy new-arrival/no-site claim or an Oxford-era homepage selection. Follow the source-linked actual page and research the Oxford-period own site.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.cs.ox.ac.uk/people/graham.cormode/home.html",
+    "sha256": "a3c95f8101917bf21e9b17b4c573052de90005d8183721d6826743ffac2cba96",
+    "quote": "Graham Cormode",
+    "school_tie_quote": "I am Professor of Computer Science at the University of Oxford"
+   }
   },
   {
    "pi": "Mahmoud Abo Khamis",
-   "status": "pending",
-   "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "none_found",
+   "reason": "reviewed (codex-oxford-web-author-1219, 2026-12-20): Source-scoped profile-only outcome: the full original Oxford and Wadham profiles read here disclose no separate PI/lab homepage (the Oxford CV and research-highlights links are documents). The Simons Website anchor points only to a LinkedIn identity profile, not a lab/homepage. Retain the actual 10 November 2026 DBLP no-homepage result and ORCID listed URLs: LinkedIn, DBLP, GitHub account, ORCID, Scholar and the Oxford institutional profile. Bounded primary searches on 20 December found no additional eligible own-site lead in the reviewed results. The listed GitHub identity account was robots-disallowed, so its body/external homepage field remains unread and is not claimed empty. This closes the documented profile-only source search; it does not assert that no homepage exists anywhere, a new-arrival explanation, or a lab/group ownership claim.",
    "audited_at": "2026-11-10T05:06:00+00:00",
    "checks": [
     {
@@ -9945,6 +10885,38 @@
      "url": null,
      "at": "2026-11-10T00:59:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.ox.ac.uk/people/Mahmoud.AboKhamis",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e4a049eec2f2cf9632b86473c786441f4fa5ce218ea83161a0fac8fa0680be6e",
+     "quote": "Associate Professor of Computer Science"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.wadham.ox.ac.uk/people/mahmoud-abo-khamis",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7a48098a127b3242ede2a9e79df2bd9f18f83a334d8c582cd5dd8743c6cfeefa",
+     "quote": "is joining the University of Oxford"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://simons.berkeley.edu/people/mahmoud-abo-khamis",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "bf21a5613f6b8c93816cdfa9e5d0762846d0da36819ccbaf7939899e2173e47d",
+     "quote": "Website Opens new tab"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://orcid.org/0000-0003-3894-6494/person.json",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a9b6dc90844b9fd68b8db385f0d2cb33cffead23d0b18fd945ac49754d14d7c9",
+     "quote": "https://github.com/mabokhamis"
     }
    ],
    "places_checked": [
@@ -9954,21 +10926,43 @@
     "school_profile:ok"
    ],
    "checked_at": "2026-11-10T00:59:27+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "reason",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.cs.ox.ac.uk/people/Mahmoud.AboKhamis",
    "review_sources": [
     {
      "url": "https://www.cs.ox.ac.uk/people/Mahmoud.AboKhamis",
      "sha256": "e4a049eec2f2cf9632b86473c786441f4fa5ce218ea83161a0fac8fa0680be6e",
-     "quote": "Mahmoud Abo Khamis | Department of Computer Science",
+     "quote": "Associate Professor of Computer Science",
      "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
-     "fetched_at": "2026-11-10T00:59:27+00:00",
-     "final_url": "https://www.cs.ox.ac.uk/people/mahmoud.abokhamis/"
+     "fetched_at": "2026-11-10T00:59:27+00:00"
+    },
+    {
+     "url": "https://www.wadham.ox.ac.uk/people/mahmoud-abo-khamis",
+     "sha256": "7a48098a127b3242ede2a9e79df2bd9f18f83a334d8c582cd5dd8743c6cfeefa",
+     "quote": "is joining the University of Oxford",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-12-20T05:33:10+00:00"
+    },
+    {
+     "url": "https://simons.berkeley.edu/people/mahmoud-abo-khamis",
+     "sha256": "bf21a5613f6b8c93816cdfa9e5d0762846d0da36819ccbaf7939899e2173e47d",
+     "quote": "Website Opens new tab",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-12-20T05:37:25+00:00",
+     "literal_link": {
+      "anchor": "Website Opens new tab",
+      "target": "https://www.linkedin.com/in/mahmoud-abo-khamis/      "
+     }
+    },
+    {
+     "url": "https://orcid.org/0000-0003-3894-6494/person.json",
+     "sha256": "a9b6dc90844b9fd68b8db385f0d2cb33cffead23d0b18fd945ac49754d14d7c9",
+     "quote": "https://github.com/mabokhamis",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-11-10T00:59:27+00:00"
     }
    ],
    "review_prior": {
@@ -9995,9 +10989,25 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Source-scoped profile-only outcome: the full original Oxford and Wadham profiles read here disclose no separate PI/lab homepage (the Oxford CV and research-highlights links are documents). The Simons Website anchor points only to a LinkedIn identity profile, not a lab/homepage. Retain the actual 10 November 2026 DBLP no-homepage result and ORCID listed URLs: LinkedIn, DBLP, GitHub account, ORCID, Scholar and the Oxford institutional profile. Bounded primary searches on 20 December found no additional eligible own-site lead in the reviewed results. The listed GitHub identity account was robots-disallowed, so its body/external homepage field remains unread and is not claimed empty. This closes the documented profile-only source search; it does not assert that no homepage exists anywhere, a new-arrival explanation, or a lab/group ownership claim.",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "absence"
+   }
   },
   {
    "pi": "Thomas Pasquier",
@@ -10260,7 +11270,7 @@
   {
    "pi": "Misha Sra",
    "status": "pending",
-   "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "reason": "Institutional-context/website ownership remains unresolved. The freshly captured Oxford department and Kellogg profiles identify Misha Sra as Oxford Professor of Computer Science; neither discloses a separate own homepage in the captured links. The owned HAX website still explicitly describes her as UCSB Associate Professor and HAX director, and does not name Oxford. These source-specific observations neither prove departure from Oxford nor establish that the UCSB-hosted group is the Oxford-period group website. Retain the eligible own-site lead and the conflict for further source research; do not infer global absence, select an institutional profile as a homepage, or transfer a UCSB roster to Oxford.",
    "audited_at": "2026-11-10T05:06:00+00:00",
    "checks": [
     {
@@ -10357,29 +11367,34 @@
    "pending_url": "https://sites.cs.ucsb.edu/~sra/",
    "review_sources": [
     {
-     "url": "https://sites.cs.ucsb.edu/~sra/",
-     "sha256": "54fd347f9feccd411add0e840c224e370c6f0f8ea2bb47629b0204a294a27c6a",
-     "quote": "Human-AI Experience (HAX) Lab",
+     "url": "https://www.cs.ox.ac.uk/people/misha.sra/",
+     "sha256": "b360ed7d42948544c363871529fa7e67359b0f22105dcbe1052be74731bdaf8e",
+     "quote": "Misha Sra Professor of Computer Science",
      "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
-     "fetched_at": "2026-11-10T00:59:37+00:00",
-     "final_url": "https://sites.cs.ucsb.edu/~sra/"
+     "fetched_at": "2026-12-20T05:38:59+00:00"
     },
     {
-     "url": "https://www.cs.ox.ac.uk/people/Misha.Sra",
-     "sha256": "93ec614083fb63c1f9fb9f4d5f7cd7e4236af920529a5316c4348b39d1d893a7",
-     "quote": "Misha Sra | Department of Computer Science",
+     "url": "https://www.kellogg.ox.ac.uk/people/professor-misha-sra/",
+     "sha256": "b893e5ed7ff7de80fb2a3a4b8b330a6c95b7aff907c0ffafd67d4beaf0582d10",
+     "quote": "is a Professor in the Department of Computer Science at the University of Oxford.",
      "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
-     "fetched_at": "2026-11-10T00:59:33+00:00",
-     "final_url": "https://www.cs.ox.ac.uk/people/misha.sra/"
+     "fetched_at": "2026-12-20T05:38:58+00:00"
+    },
+    {
+     "url": "https://sites.cs.ucsb.edu/~sra/",
+     "sha256": "54fd347f9feccd411add0e840c224e370c6f0f8ea2bb47629b0204a294a27c6a",
+     "quote": "Misha Sra Associate Professor UCSB Computer Science Director of HAX Lab",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-11-10T00:59:37+00:00"
     }
    ],
    "review_prior": {
-    "coverage": "reason",
-    "url": "https://sites.cs.ucsb.edu/~sra/",
-    "sha256": "54fd347f9feccd411add0e840c224e370c6f0f8ea2bb47629b0204a294a27c6a",
-    "reason_code": "new_arrival_no_site_yet",
-    "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.cs.ox.ac.uk/people/faculty.html: ok; school_profile https://www.cs.ox.ac.uk/people/Misha.Sra: ok; dblp_person_url https://dblp.org/pid/119/4545: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8154-8518/person.json: listed; 5 further dated checks retained.",
-    "status": "none_found"
+    "coverage": "pending",
+    "url": null,
+    "sha256": null,
+    "reason_code": null,
+    "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "status": "pending"
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -10409,8 +11424,26 @@
     "decision": "pending"
    },
    "evidence_gaps": [
+    "institutional_context_conflict",
     "source_research_incomplete"
-   ]
+   ],
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "pending"
+   }
   },
   {
    "pi": "Gareth Tyson",
@@ -10846,8 +11879,8 @@
   },
   {
    "pi": "Brent D. Mittelstadt",
-   "status": "pending",
-   "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:06:03+00:00",
    "checks": [
     {
@@ -10878,6 +11911,18 @@
      "url": "https://openalex.org/A5081516308",
      "at": "2026-11-10T01:00:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.oii.ox.ac.uk/research/research-groups/governance-of-emerging-technologies-group-get/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "85a36c88a6057169622df76c17863fdcd540b8d335f145acc541342177a65231",
+     "name_quote": "Group leads Professor Brent Mittelstadt Professor Sandra Wachter Dr Chris Russell",
+     "tie_quote": "Oxford Internet Institute",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The GET website explicitly lists Brent Mittelstadt among its three leads; his official OII profile separately states that he coordinates the GET research programme. The absent middle initial is a source name form, not a different PI."
     }
    ],
    "places_checked": [
@@ -10886,21 +11931,16 @@
     "orcid_researcher_urls:no_urls"
    ],
    "checked_at": "2026-11-10T01:00:53+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.oii.ox.ac.uk/people/",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "new_arrival_no_site_yet",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.oii.ox.ac.uk/people/: ok; dblp_person_url https://dblp.org/pid/179/6075: listed; orcid_researcher_urls https://orcid.org/0000-0002-4709-6404/person.json: no_urls.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -10918,9 +11958,57 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.oii.ox.ac.uk/research/research-groups/governance-of-emerging-technologies-group-get/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "85a36c88a6057169622df76c17863fdcd540b8d335f145acc541342177a65231",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.oii.ox.ac.uk/research/research-groups/governance-of-emerging-technologies-group-get/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "85a36c88a6057169622df76c17863fdcd540b8d335f145acc541342177a65231",
+     "name_quote": "Group leads Professor Brent Mittelstadt Professor Sandra Wachter Dr Chris Russell",
+     "tie_quote": "Oxford Internet Institute",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. The GET website explicitly lists Brent Mittelstadt among its three leads; his official OII profile separately states that he coordinates the GET research programme. The absent middle initial is a source name form, not a different PI."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "reviewed name form 'Brent Mittelstadt' (codex-oxford-web-author-1219): The exact same official OII profile and named GET lead identify Brent Mittelstadt; the accepted PI key includes the middle initial D.",
+   "verification_quote": "Brent Mittelstadt",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.oii.ox.ac.uk/research/research-groups/governance-of-emerging-technologies-group-get/",
+    "sha256": "85a36c88a6057169622df76c17863fdcd540b8d335f145acc541342177a65231",
+    "quote": "Group leads Professor Brent Mittelstadt Professor Sandra Wachter Dr Chris Russell",
+    "school_tie_quote": "Oxford Internet Institute"
+   },
+   "name_form_review": {
+    "page_form": "Brent Mittelstadt",
+    "why": "The exact same official OII profile and named GET lead identify Brent Mittelstadt; the accepted PI key includes the middle initial D."
+   }
   },
   {
    "pi": "Christopher C. Holmes",
@@ -11006,8 +12094,8 @@
   },
   {
    "pi": "Colin McDiarmid",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-10T05:06:03+00:00",
    "checks": [
     {
@@ -11037,6 +12125,18 @@
      "url": "https://openalex.org/A5111437501",
      "at": "2026-11-10T01:01:29+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stats.ox.ac.uk/~cmcd/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "99eb49db8f6f4d263abccd36bc76293f08c556f7027ca2f4d88397311b6a57be",
+     "name_quote": "Colin McDiarmid",
+     "tie_quote": "Colin McDiarmid (Oxford)",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "The separate personal ~cmcd homepage names Colin McDiarmid and lists his own academic teaching. The exact same-name Oxford identity is corroborated by the original official Statistics event page, which explicitly lists Colin McDiarmid (Oxford) and dates his retirement celebration to April 2016. The school tie quote comes from that separate source; do not claim it occurs on the brief teaching homepage or infer current employment from it."
     }
    ],
    "places_checked": [
@@ -11044,21 +12144,16 @@
     "department_listing:ok"
    ],
    "checked_at": "2026-11-10T01:01:29+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.stats.ox.ac.uk/people",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.stats.ox.ac.uk/people: ok; dblp_person_url https://dblp.org/pid/m/ColinMcDiarmid: listed.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -11076,9 +12171,60 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://www.stats.ox.ac.uk/~cmcd/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "99eb49db8f6f4d263abccd36bc76293f08c556f7027ca2f4d88397311b6a57be",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stats.ox.ac.uk/~cmcd/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "99eb49db8f6f4d263abccd36bc76293f08c556f7027ca2f4d88397311b6a57be",
+     "name_quote": "Colin McDiarmid",
+     "tie_quote": "Colin McDiarmid (Oxford)",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "The separate personal ~cmcd homepage names Colin McDiarmid and lists his own academic teaching. The exact same-name Oxford identity is corroborated by the original official Statistics event page, which explicitly lists Colin McDiarmid (Oxford) and dates his retirement celebration to April 2016. The school tie quote comes from that separate source; do not claim it occurs on the brief teaching homepage or infer current employment from it."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The separate personal ~cmcd homepage names Colin McDiarmid and lists his own academic teaching. The exact same-name Oxford identity is corroborated by the original official Statistics event page, which explicitly lists Colin McDiarmid (Oxford) and dates his retirement celebration to April 2016. The school tie quote comes from that separate source; do not claim it occurs on the brief teaching homepage or infer current employment from it.",
+   "verification_quote": "colin mcdiarmid colin mcdiarmid teaching part linear programming combinatorial optimisation eco",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://www.stats.ox.ac.uk/~cmcd/",
+    "sha256": "99eb49db8f6f4d263abccd36bc76293f08c556f7027ca2f4d88397311b6a57be",
+    "quote": "Colin McDiarmid",
+    "school_tie_quote": "Colin McDiarmid (Oxford)",
+    "school_tie_source": {
+     "url": "https://www.stats.ox.ac.uk/events/probabilistic-combinatorics-celebration-work-colin-mcdiarmid",
+     "sha256": "fbe38e491e9e6a6278e9009ba00b8247f1e4b3e30e637a88e735273f7d6205c6",
+     "quote": "Colin McDiarmid (Oxford)",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-12-20T05:29:54+00:00"
+    }
+   }
   },
   {
    "pi": "David De Roure",
@@ -14514,8 +15660,8 @@
   },
   {
    "pi": "Tom Rainforth",
-   "status": "pending",
-   "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. A candidate-site robots refusal is recorded; that access restriction is preserved, and no uncaptured page or archive absence is inferred. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "none_found",
+   "reason": "linked by the official profile https://www.stats.ox.ac.uk/people/tom-rainforth; not fetched: robots.txt of www.robots.ox.ac.uk refuses it (Disallow: /, group *), checked 2026-11-10",
    "audited_at": "2026-11-10T05:06:20+00:00",
    "checks": [
     {
@@ -14533,14 +15679,6 @@
      "sha256": "5663b010fc9e055fe2ba4bd294538d4c625f51505c3b8fb9bbbfa4fa69499b98"
     },
     {
-     "source": "school_profile_link",
-     "url": "https://www.robots.ox.ac.uk/~twgr/",
-     "at": "2026-11-10T01:07:45+00:00",
-     "result": "listed",
-     "anchor": "https://www.robots.ox.ac.uk/~twgr/",
-     "on": "https://www.stats.ox.ac.uk/people/tom-rainforth#main-content"
-    },
-    {
      "source": "school_profile",
      "url": "https://www.stats.ox.ac.uk/people/tom-rainforth?page=0",
      "at": "2026-11-10T01:07:48+00:00",
@@ -14548,27 +15686,11 @@
      "sha256": "0044161aaad7002a3dccda04bc75f2b8668b39d0498d93effef986b437bfaba5"
     },
     {
-     "source": "school_profile_link",
-     "url": "https://www.robots.ox.ac.uk/~twgr/",
-     "at": "2026-11-10T01:07:48+00:00",
-     "result": "listed",
-     "anchor": "https://www.robots.ox.ac.uk/~twgr/",
-     "on": "https://www.stats.ox.ac.uk/people/tom-rainforth?page=0"
-    },
-    {
      "source": "school_profile",
      "url": "https://www.stats.ox.ac.uk/people/tom-rainforth?page=1",
      "at": "2026-11-10T01:07:51+00:00",
      "result": "ok",
      "sha256": "5269ac21d98c3828e9640635ee8f1d7fa707f3475b4039ffcd316776168d20aa"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www.robots.ox.ac.uk/~twgr/",
-     "at": "2026-11-10T01:07:51+00:00",
-     "result": "listed",
-     "anchor": "https://www.robots.ox.ac.uk/~twgr/",
-     "on": "https://www.stats.ox.ac.uk/people/tom-rainforth?page=1"
     },
     {
      "source": "dblp_person_url",
@@ -14600,6 +15722,21 @@
      "at": "2026-11-10T01:07:52+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.stats.ox.ac.uk/people/tom-rainforth",
+     "at": "2026-11-10T01:07:43+00:00",
+     "result": "ok",
+     "sha256": "5663b010fc9e055fe2ba4bd294538d4c625f51505c3b8fb9bbbfa4fa69499b98"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.robots.ox.ac.uk/~twgr/",
+     "at": "2026-11-10T01:07:43+00:00",
+     "result": "listed",
+     "anchor": "https://www.robots.ox.ac.uk/~twgr/",
+     "on": "https://www.stats.ox.ac.uk/people/tom-rainforth"
     }
    ],
    "places_checked": [
@@ -14611,47 +15748,10 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-10T01:07:52+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "linked_not_fetched",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.stats.ox.ac.uk/people/tom-rainforth#main-content",
-   "review_sources": [
-    {
-     "url": "https://www.stats.ox.ac.uk/people/tom-rainforth",
-     "sha256": "5663b010fc9e055fe2ba4bd294538d4c625f51505c3b8fb9bbbfa4fa69499b98",
-     "quote": "Professor Tom Rainforth | Department of Statistics - University of Oxford",
-     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
-     "fetched_at": "2026-11-10T01:07:43+00:00",
-     "final_url": "https://www.stats.ox.ac.uk/people/tom-rainforth"
-    },
-    {
-     "url": "https://www.stats.ox.ac.uk/people/tom-rainforth?page=0",
-     "sha256": "0044161aaad7002a3dccda04bc75f2b8668b39d0498d93effef986b437bfaba5",
-     "quote": "Professor Tom Rainforth | Department of Statistics - University of Oxford",
-     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
-     "fetched_at": "2026-11-10T01:07:48+00:00",
-     "final_url": "https://www.stats.ox.ac.uk/people/tom-rainforth?page=0"
-    },
-    {
-     "url": "https://www.stats.ox.ac.uk/people/tom-rainforth?page=1",
-     "sha256": "5269ac21d98c3828e9640635ee8f1d7fa707f3475b4039ffcd316776168d20aa",
-     "quote": "Professor Tom Rainforth | Department of Statistics - University of Oxford",
-     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
-     "fetched_at": "2026-11-10T01:07:51+00:00",
-     "final_url": "https://www.stats.ox.ac.uk/people/tom-rainforth?page=1"
-    }
-   ],
-   "review_prior": {
-    "coverage": "reason",
-    "url": null,
-    "sha256": null,
-    "reason_code": "new_arrival_no_site_yet",
-    "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.stats.ox.ac.uk/people/tom-rainforth: ok; school_profile https://www.stats.ox.ac.uk/people/tom-rainforth#main-content: ok; school_profile_link https://www.robots.ox.ac.uk/~twgr/: listed; school_profile https://www.stats.ox.ac.uk/people/tom-rainforth?page=0: ok; 6 further dated checks retained.",
-    "status": "none_found"
-   },
    "source_repair_prior": {
     "coverage": "reason",
     "status": "none_found",
@@ -14668,14 +15768,57 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "reason_code": "official_link_not_fetched_robots",
+   "url": "https://www.robots.ox.ac.uk/~twgr/",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://www.stats.ox.ac.uk/people/tom-rainforth",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.robots.ox.ac.uk/~twgr/",
+     "at": "2026-11-10T01:07:43+00:00",
+     "result": "listed",
+     "anchor": "https://www.robots.ox.ac.uk/~twgr/",
+     "on": "https://www.stats.ox.ac.uk/people/tom-rainforth"
+    }
+   ],
+   "robots": {
+    "host": "www.robots.ox.ac.uk",
+    "robots_url": "https://www.robots.ox.ac.uk/robots.txt",
+    "checked_at": "2026-11-10T01:06:41+00:00",
+    "status": 200,
+    "error": null,
+    "sha256": "7a0993fc9f71c7285f8b67227ed7e137576511da6b3cb1730f29308c1fa0f45d",
+    "allowed": false,
+    "verdict": "refused",
+    "agent": "*",
+    "rule": "Disallow: /"
+   },
+   "evidence_gaps": [],
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. A candidate-site robots refusal is recorded; that access restriction is preserved, and no uncaptured page or archive absence is inferred. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "unresolved"
+   }
   },
   {
    "pi": "Vicente Grau",
-   "status": "pending",
-   "reason": "The selected old biomedia URL now resolves to an institutional IBME person profile, not an own lab site. The selected Podium people page is a multi-PI institute roster and the /people derivative is an IBME-wide directory. Those are not his own lab members page. Eligible-source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:06:21+00:00",
    "checks": [
     {
@@ -14762,13 +15905,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://www.ibme.ox.ac.uk/research/biomedia/vicente-grau",
-     "at": "2026-11-10T01:07:58+00:00",
-     "result": "reviewed",
-     "sha256": "ef647f654d8fdc348d429997c697b003930585fbd79bbf47db84d68d3e916d47",
-     "name_quote": "Vicente Grau – IBME Research Biomaterials & Biomecha",
-     "tie_quote": "ring (IBME) , Department of Engineering Science , University of Oxford, and a Professorial Fellow in Engineering at Mansfield Coll",
-     "reviewer": "codex-oxford-websites-1114"
+     "url": "https://ibme.ox.ac.uk/research/biomedical-image-analysis/people/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "d654f35ef9ae1cf0868ebe9544ad722bf6025e0593210084168efd9a54aa32ad",
+     "name_quote": "Professor Vicente Grau PhD",
+     "tie_quote": "Oxford Biomedical Image Analysis (BioMedIA) cluster",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This exact IBME Biomedical Image Analysis group people page has the explicit breadcrumb Biomedical Image Analysis > People and lists seven relevant group faculty, including Professor Vicente Grau. It is distinct from the earlier malformed /person/vicente-grau-colomer/people institute-wide directory. The separately captured Engineering BioMedIA group root identifies the Oxford cluster and links Grau Group to his exact official Engineering profile. School wording is quoted from that separate root; no reverse profile-to-group link, individual roster ownership, or admission is inferred."
     }
    ],
    "places_checked": [
@@ -14783,9 +15928,7 @@
    "checked_at": "2026-11-10T03:54:41+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "pending_url": "http://www.ibme.ox.ac.uk/research/biomedia/vicente-grau",
-   "reason_type": "source_review_pending",
+   "coverage": "website",
    "review_sources": [
     {
      "url": "http://www.ibme.ox.ac.uk/research/biomedia/vicente-grau",
@@ -14805,12 +15948,10 @@
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "url": "http://www.ibme.ox.ac.uk/research/biomedia/vicente-grau",
-    "sha256": "ef647f654d8fdc348d429997c697b003930585fbd79bbf47db84d68d3e916d47",
-    "reason_code": "lab_site",
-    "reason": "Captured lab/group website.",
-    "status": "found"
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "website",
@@ -14839,9 +15980,60 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://ibme.ox.ac.uk/research/biomedical-image-analysis/people/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "d654f35ef9ae1cf0868ebe9544ad722bf6025e0593210084168efd9a54aa32ad",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ibme.ox.ac.uk/research/biomedical-image-analysis/people/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "d654f35ef9ae1cf0868ebe9544ad722bf6025e0593210084168efd9a54aa32ad",
+     "name_quote": "Professor Vicente Grau PhD",
+     "tie_quote": "Oxford Biomedical Image Analysis (BioMedIA) cluster",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This exact IBME Biomedical Image Analysis group people page has the explicit breadcrumb Biomedical Image Analysis > People and lists seven relevant group faculty, including Professor Vicente Grau. It is distinct from the earlier malformed /person/vicente-grau-colomer/people institute-wide directory. The separately captured Engineering BioMedIA group root identifies the Oxford cluster and links Grau Group to his exact official Engineering profile. School wording is quoted from that separate root; no reverse profile-to-group link, individual roster ownership, or admission is inferred."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This exact IBME Biomedical Image Analysis group people page has the explicit breadcrumb Biomedical Image Analysis > People and lists seven relevant group faculty, including Professor Vicente Grau. It is distinct from the earlier malformed /person/vicente-grau-colomer/people institute-wide directory. The separately captured Engineering BioMedIA group root identifies the Oxford cluster and links Grau Group to his exact official Engineering profile. School wording is quoted from that separate root; no reverse profile-to-group link, individual roster ownership, or admission is inferred.",
+   "verification_quote": "phd pgdiplathe sfhea associate professor read bio professor vicente grau phd director of the centre for doctoral training in healthcare innovation read ",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The selected old biomedia URL now resolves to an institutional IBME person profile, not an own lab site. The selected Podium people page is a multi-PI institute roster and the /people derivative is an IBME-wide directory. Those are not his own lab members page. Eligible-source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://ibme.ox.ac.uk/research/biomedical-image-analysis/people/",
+    "sha256": "d654f35ef9ae1cf0868ebe9544ad722bf6025e0593210084168efd9a54aa32ad",
+    "quote": "Professor Vicente Grau PhD",
+    "school_tie_quote": "Oxford Biomedical Image Analysis (BioMedIA) cluster",
+    "school_tie_source": {
+     "url": "https://eng.ox.ac.uk/biomedical-image-analysis",
+     "sha256": "16756cd3666d24e2acdeace370eba3e8a0252114720c919187ee20e2fbdd7350",
+     "quote": "Oxford Biomedical Image Analysis (BioMedIA) cluster",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
+     "fetched_at": "2026-12-20T04:31:20+00:00"
+    }
+   }
   },
   {
    "pi": "Xiaowen Dong",
@@ -16716,20 +17908,12 @@
   },
   {
    "pi": "Renaud Lambiotte",
-   "status": "pending",
-   "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "none_found",
+   "reason": "linked by the official profile https://www.maths.ox.ac.uk/people/renaud.lambiotte; not fetched: robots.txt of www.maths.ox.ac.uk gives no usable permission (no usable robots.txt permission stored for the original host; charter wayback-only; native archive-original guard refused), checked 2026-12-20",
    "audited_at": "2026-11-10T05:06:52+00:00",
    "checks": [
     {
      "source": "department_listing",
-     "url": "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
-     "at": "2026-11-10T01:10:45+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20261020172249id_/https://www.maths.ox.ac.uk/people/renaud.lambiotte",
-     "sha256": "b24536cbe38b4322cc0c6d36305c78402217f14c7c94e8e20025da96ed8d4091"
-    },
-    {
-     "source": "school_profile",
      "url": "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
      "at": "2026-11-10T01:10:45+00:00",
      "result": "ok_wayback",
@@ -16760,42 +17944,38 @@
      "url": "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
      "at": "2026-11-10T01:10:45+00:00",
      "result": "listed"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
+     "at": "2026-11-10T01:10:45+00:00",
+     "result": "ok_wayback",
+     "sha256": "b24536cbe38b4322cc0c6d36305c78402217f14c7c94e8e20025da96ed8d4091",
+     "capture_url": "https://web.archive.org/web/20261020172249id_/https://www.maths.ox.ac.uk/people/renaud.lambiotte"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.maths.ox.ac.uk/groups/ociam/networks",
+     "at": "2026-11-10T01:10:45+00:00",
+     "result": "listed",
+     "anchor": "Networks",
+     "on": "https://www.maths.ox.ac.uk/people/renaud.lambiotte"
     }
    ],
    "places_checked": [
     "dblp_person_url:no_homepage_url",
     "department_listing:ok_wayback",
+    "openalex_author:no_homepage_field_in_schema",
     "orcid_researcher_urls:no_urls",
     "pi_evidence_url:listed",
-    "school_profile:ok_wayback"
+    "school_profile:ok_wayback",
+    "school_profile_link:listed"
    ],
    "checked_at": "2026-11-10T01:10:45+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "linked_not_fetched",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
-   "review_sources": [
-    {
-     "url": "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
-     "sha256": "b24536cbe38b4322cc0c6d36305c78402217f14c7c94e8e20025da96ed8d4091",
-     "quote": "Renaud Lambiotte | Mathematical Institute",
-     "capture_store": "/n/fs/resemble/homogenizing-science/schools/oxford/raw/labpage-audit-captures.sqlite",
-     "fetched_at": "2026-11-10T01:10:45+00:00",
-     "capture_url": "https://web.archive.org/web/20261020172249id_/https://www.maths.ox.ac.uk/people/renaud.lambiotte",
-     "final_url": "https://web.archive.org/web/20261020172249id_/https://www.maths.ox.ac.uk/people/renaud.lambiotte"
-    }
-   ],
-   "review_prior": {
-    "coverage": "reason",
-    "url": null,
-    "sha256": null,
-    "reason_code": "new_arrival_no_site_yet",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.maths.ox.ac.uk/people/renaud.lambiotte: ok_wayback; school_profile https://www.maths.ox.ac.uk/people/renaud.lambiotte: ok_wayback; dblp_person_url https://dblp.org/pid/66/5185: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-0583-4595/person.json: no_urls; 1 further dated checks retained.",
-    "status": "none_found"
-   },
    "source_repair_prior": {
     "coverage": "reason",
     "status": "none_found",
@@ -16812,14 +17992,60 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "reason_code": "official_link_not_fetched_robots",
+   "url": "https://www.maths.ox.ac.uk/groups/ociam/networks",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://www.maths.ox.ac.uk/people/renaud.lambiotte",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://www.maths.ox.ac.uk/groups/ociam/networks",
+     "at": "2026-11-10T01:10:45+00:00",
+     "result": "listed",
+     "anchor": "Networks",
+     "on": "https://www.maths.ox.ac.uk/people/renaud.lambiotte"
+    }
+   ],
+   "robots": {
+    "host": "www.maths.ox.ac.uk",
+    "robots_url": "https://www.maths.ox.ac.uk/robots.txt",
+    "checked_at": "2026-12-20T05:41:20.471992+00:00",
+    "status": null,
+    "error": "No stored robots.txt permission; native archive-original guard refused. Charter is wayback-only; no live policy or content fetch attempted.",
+    "sha256": null,
+    "allowed": false,
+    "verdict": "no_usable_permission",
+    "agent": null,
+    "rule": "no usable robots.txt permission stored for the original host; charter wayback-only; native archive-original guard refused",
+    "permission_recorded": false,
+    "content_requests": 0,
+    "cdx_requests": 0
+   },
+   "evidence_gaps": [],
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "unresolved"
+   }
   },
   {
    "pi": "Stefan Zohren",
-   "status": "pending",
-   "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:06:52+00:00",
    "checks": [
     {
@@ -16847,6 +18073,18 @@
      "url": "https://openalex.org/A5090331439",
      "at": "2026-11-10T01:10:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://bold-lab.ai/people/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "9655df28c24014dce5101807d05c3ee585a88012ba9d1371debab720ab902cc5",
+     "name_quote": "Stefan Zohren Associate Faculty Oxford",
+     "tie_quote": "Stefan Zohren Associate Faculty Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This own BOLD Lab people page names Stefan Zohren specifically as Associate Faculty at Oxford. The official Engineering profile corroborates identity. This is reviewed own-site discovery, not an unobserved official-profile hyperlink; retain associate rather than PI/sole-lead status."
     }
    ],
    "places_checked": [
@@ -16855,21 +18093,16 @@
     "orcid_researcher_urls:no_urls"
    ],
    "checked_at": "2026-11-10T01:10:48+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://eng.ox.ac.uk/people?c=ac",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "new_arrival_no_site_yet",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://eng.ox.ac.uk/people?c=ac: ok; dblp_person_url https://dblp.org/pid/217/3236: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-3392-0394/person.json: no_urls.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -16887,9 +18120,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://bold-lab.ai/people/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "9655df28c24014dce5101807d05c3ee585a88012ba9d1371debab720ab902cc5",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://bold-lab.ai/people/",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "9655df28c24014dce5101807d05c3ee585a88012ba9d1371debab720ab902cc5",
+     "name_quote": "Stefan Zohren Associate Faculty Oxford",
+     "tie_quote": "Stefan Zohren Associate Faculty Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This own BOLD Lab people page names Stefan Zohren specifically as Associate Faculty at Oxford. The official Engineering profile corroborates identity. This is reviewed own-site discovery, not an unobserved official-profile hyperlink; retain associate rather than PI/sole-lead status."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This own BOLD Lab people page names Stefan Zohren specifically as Associate Faculty at Oxford. The official Engineering profile corroborates identity. This is reviewed own-site discovery, not an unobserved official-profile hyperlink; retain associate rather than PI/sole-lead status.",
+   "verification_quote": "ity of toronto xi xiong associate faculty tongji university stefan zohren associate faculty oxford associate members satyam agarwal oxford elif akata oxf",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy new_arrival_no_site_yet label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://bold-lab.ai/people/",
+    "sha256": "9655df28c24014dce5101807d05c3ee585a88012ba9d1371debab720ab902cc5",
+    "quote": "Stefan Zohren Associate Faculty Oxford",
+    "school_tie_quote": "Stefan Zohren Associate Faculty Oxford"
+   }
   },
   {
    "pi": "Patrick Rebeschini",
@@ -17671,8 +18948,8 @@
   },
   {
    "pi": "Steve Collins",
-   "status": "pending",
-   "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+   "status": "found",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:07:05+00:00",
    "checks": [
     {
@@ -17706,6 +18983,18 @@
      "url": "https://openalex.org/A5001046633",
      "at": "2026-11-10T01:12:32+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://eng.ox.ac.uk/optical-wireless-communications/people",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "e51ce0a3fff39085b3947918bfb06234136e981489928c42bd72ac3001b7831b",
+     "name_quote": "Steve Collins Associate Professor of Engineering Science",
+     "tie_quote": "Department of Engineering Science, University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This primary Oxford group people page directly lists Steve Collins under Academic Staff. The saved institutional profile corroborates his identity. This is reviewed primary-source discovery; no unobserved official-profile-to-group link is asserted."
     }
    ],
    "places_checked": [
@@ -17713,21 +19002,16 @@
     "department_listing:ok"
    ],
    "checked_at": "2026-11-10T01:12:32+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "source_review_pending",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "pending_url": "https://eng.ox.ac.uk/people?c=ac",
    "review_sources": [],
    "review_prior": {
-    "coverage": "reason",
+    "coverage": "pending",
+    "reason_code": null,
     "url": null,
-    "sha256": null,
-    "reason_code": "no_web_presence_found",
-    "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://eng.ox.ac.uk/people?c=ac: ok; department_listing https://www.eng.ox.ac.uk/people/?c=ac: ok; dblp_person_url https://dblp.org/pid/60/1800: no_homepage_url.",
-    "status": "none_found"
+    "rejected_url": null
    },
    "source_repair_prior": {
     "coverage": "reason",
@@ -17745,9 +19029,53 @@
     "scope": "Stage3 website source/class repair; independent audit pending",
     "decision": "pending"
    },
-   "evidence_gaps": [
-    "source_research_incomplete"
-   ]
+   "url": "https://eng.ox.ac.uk/optical-wireless-communications/people",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "e51ce0a3fff39085b3947918bfb06234136e981489928c42bd72ac3001b7831b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://eng.ox.ac.uk/optical-wireless-communications/people",
+     "at": "2026-12-20T05:47:28.189132+00:00",
+     "sha256": "e51ce0a3fff39085b3947918bfb06234136e981489928c42bd72ac3001b7831b",
+     "name_quote": "Steve Collins Associate Professor of Engineering Science",
+     "tie_quote": "Department of Engineering Science, University of Oxford",
+     "reviewer": "codex-oxford-web-author-1219",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-20",
+     "note": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This primary Oxford group people page directly lists Steve Collins under Academic Staff. The saved institutional profile corroborates his identity. This is reviewed primary-source discovery; no unobserved official-profile-to-group link is asserted."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This selects a shared group website as website evidence only. It does not reuse the collective as an individual census unit, assert sole leadership, or admit any roster members or papers. This primary Oxford group people page directly lists Steve Collins under Academic Staff. The saved institutional profile corroborates his identity. This is reviewed primary-source discovery; no unobserved official-profile-to-group link is asserted.",
+   "verification_quote": "ademic staff dominic brien professor of engineering science steve collins associate professor of engineering science postdocs james farmer postdoctoral r",
+   "source_repair_phase2_prior": {
+    "coverage": "pending",
+    "status": "pending",
+    "reason": "The legacy no_web_presence_found label is not supported by the recorded discovery. The available checks do not establish absence of an eligible Oxford-period own homepage/lab site, nor a new-arrival or emeritus explanation. Bounded source research remains open.",
+    "source_repair": {
+     "author": "codex-oxford-web-author-1219",
+     "authored_at": "2026-12-20T04:55:09.744966+00:00",
+     "scope": "Stage3 website source/class repair; independent audit pending",
+     "decision": "pending"
+    }
+   },
+   "source_repair_phase2": {
+    "author": "codex-oxford-web-author-1219",
+    "authored_at": "2026-12-20T05:47:28.189132+00:00",
+    "scope": "Stage3 source repair; no census/admission/audit verdicts",
+    "decision": "website_found"
+   },
+   "evidence": {
+    "url": "https://eng.ox.ac.uk/optical-wireless-communications/people",
+    "sha256": "e51ce0a3fff39085b3947918bfb06234136e981489928c42bd72ac3001b7831b",
+    "quote": "Steve Collins Associate Professor of Engineering Science",
+    "school_tie_quote": "Department of Engineering Science, University of Oxford"
+   }
   },
   {
    "pi": "George Deligiannidis",
