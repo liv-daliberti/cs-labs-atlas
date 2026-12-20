@@ -401,6 +401,7 @@ def reconcile(baseline, source_dataset, inputs):
                        "updatedAt": manifest["capturedAt"], "semantics": "Confirmed local copies matched to exact v87 papers; no reader admission. Missing/unconfirmed records remain unknown.",
                        "schools": {}, "works": {}, "ambiguousKeys": 0}
     held_code_reviews = {}
+    code_sources = P.read_json(inputs / "code-sources.json") if (inputs / "code-sources.json").exists() else {}
     for path in sorted((inputs / "code").glob("*.json")):
         update = P.read_json(path)
         held_code_reviews[path.stem] = update["held"]
@@ -496,7 +497,12 @@ def reconcile(baseline, source_dataset, inputs):
                                             f"Retain {copy['unobserved']} unobserved papers and {copy['identityConflicts']} identity conflicts; inspect held records before making completeness claims."))
     copy_report = {"schools": copy_projection["schools"], "cohortDifferences": cohorts,
                    "heldIdentityConflicts": {sid: next(r for r in dataset["schools"] if r["school"] == sid)["fields"]["Copies"]["resolution"]["details"]["held"] for sid in published},
-                   "heldCodeReviews": held_code_reviews}
+                   "heldCodeReviews": held_code_reviews,
+                   "unavailableCodeSources": {sid: {k: v for k, v in value.items() if k != "sourcePath"}
+                                              for sid, value in code_sources.items() if value["status"] != "projected"}}
+    for sid, source in copy_report["unavailableCodeSources"].items():
+        dataset["ledger"].append(P.issue(sid, "Code review source", "code_review_source_unavailable", [],
+                                        "Retain existing proven code links; recover a valid per-paper source before promoting the newer aggregate (" + source["status"] + ")."))
     for sid, held in held_code_reviews.items():
         if held:
             dataset["ledger"].append(P.issue(sid, "Code reviews", "code_review_evidence_held", [],
@@ -542,10 +548,10 @@ def main():
         dataset, copies, report, scores, code = reconcile(args.baseline, args.dataset, args.inputs)
         P.render(dataset, args.output)
         shutil.copytree(args.inputs / "discovery", args.output / "downloads/discovery")
-        write_json(args.output / "paper-copies.json", copies)
+        (args.output / "paper-copies.json").write_text(json.dumps(copies, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n")
         write_json(args.output / "copy-reconciliation.json", report)
         write_json(args.output / "score-components.json", scores)
-        (args.output / "paper-code.json.gz").write_bytes(gzip.compress(P.encoded(code), mtime=0))
+        (args.output / "paper-code.json.gz").write_bytes(gzip.compress((json.dumps(code, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n").encode(), mtime=0))
         files = {str(p.relative_to(args.output)): file_hash(p) for p in sorted(args.output.rglob("*")) if p.is_file() and p.name != "outputs.json"}
         write_json(args.output / "outputs.json", {"snapshotId": dataset["snapshotId"], "baselineManifestSha256": dataset["baselineManifestSha256"], "datasetSha256": P.digest(P.encoded(dataset)), "localCandidate": True, "files": files})
         print(json.dumps(dataset["summary"]))
