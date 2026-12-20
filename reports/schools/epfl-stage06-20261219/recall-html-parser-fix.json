@@ -14,5 +14,12 @@
     ],
     "pytest_passed": 152
   },
-  "qualification": "No threshold, seed-selection, source hash, name-match or independent-review requirement changed."
+  "qualification": "No threshold, seed-selection, source hash, name-match or independent-review requirement changed.",
+  "followup": {
+    "cause": "A literal tag ending inside a quoted SVG-script attribute could be mistaken for an empty element.",
+    "change": "Match complete quoted attribute values before recognizing an actual self-closing SVG script.",
+    "pytest_passed": 154,
+    "retained_source_quotes_rechecked": 113,
+    "quote_issues": 0
+  }
 }

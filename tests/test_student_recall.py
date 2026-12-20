@@ -551,6 +551,19 @@ def test_empty_svg_script_handling_keeps_real_svg_and_html_scripts_hidden(decode
     assert 'hidden html student' not in text
 
 
+@pytest.mark.parametrize('decode', [R.page_text, R.page_text_lines])
+def test_empty_svg_script_detection_respects_quoted_attributes(decode):
+    raw = (b'<html><body><svg>'
+           b'<script data-label="/>">Hidden SVG Student</script>'
+           b'<script data-label="/>" xmlns=""/>'
+           b'</svg><p>Visible Student</p><script>Hidden Footer</script>'
+           b'</body></html>')
+    text = R.norm_text(decode(raw))
+    assert 'visible student' in text
+    assert 'hidden svg student' not in text
+    assert 'hidden footer' not in text
+
+
 def test_page_text_joins_adjacent_inline_spans_in_a_name():
     raw = b'<html><body><span>J</span><span>onas Ballweg</span></body></html>'
     assert 'jonas ballweg' in R.page_text(raw)

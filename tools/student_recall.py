@@ -683,7 +683,7 @@ def without_hidden_html(source):
     source = re.sub(r'<!--.*?(?:-->|$)', ' ', source, flags=re.S)
     source = re.sub(
         r'(?is)<svg\b[^>]*>.*?</svg\s*>',
-        lambda svg: re.sub(r'(?is)<script\b[^>]*?/\s*>', ' ', svg.group()),
+        lambda svg: re.sub(r'''(?is)<script\b(?:[^"'<>]|"[^"]*"|'[^']*')*/>''', ' ', svg.group()),
         source)
     return re.sub(r'(?is)<(script|style|noscript)[^>]*>.*?</\1>', ' ', source)
 
