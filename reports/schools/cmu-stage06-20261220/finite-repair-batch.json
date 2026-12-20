@@ -1,0 +1,1152 @@
+{
+  "schema": 1,
+  "school": "cmu",
+  "status": "diagnosed_not_sealed_for_build",
+  "finite_scope": "Existing276studentproposalsonly,47savedsourceversions/45PIs,plus3approvedCostellomemberships;optionalnewdiscoveriesbacklog",
+  "budget": {
+    "school": "cmu",
+    "started_at_utc": "2026-12-20T20:40:00Z",
+    "hard_deadline_utc": "2026-12-20T22:40:00Z",
+    "budget_seconds": 7200,
+    "budget_basis": "Conservatively belowone-eighth ofalreadyrecordedEPFLelapsed>17hours; samecode/tools reused. No promise to waive unresolved gates.",
+    "requested_stages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "initial_gates": {
+      "0": {
+        "gate": "pass",
+        "open": 0
+      },
+      "1": {
+        "gate": "pass",
+        "open": 0
+      },
+      "2": {
+        "gate": "pass",
+        "open": 0
+      },
+      "3": {
+        "gate": "pass",
+        "open": 0
+      },
+      "4": {
+        "gate": "pass",
+        "open": 0
+      },
+      "5": {
+        "gate": "pass",
+        "open": 0
+      }
+    },
+    "stage6_blockers": [
+      "Lab-page students acceptance not accepted:8failedrounds,ownerlimit10",
+      "OneunexplainedPIof470",
+      "Stale finalrecall boundtooldstudents/pis"
+    ],
+    "operating_limits": {
+      "diagnosis": "20minutes; allknownfailedacceptancefindings and sourcefamilies grouped before repair",
+      "native_builds_target": 1,
+      "native_builds_max": 2,
+      "optional_source_expansion": false,
+      "reporting": "Onecompactrunrecord plus required source/audit receipts; tableonce",
+      "independent_review": "Overlap completed cases; no old final verdicts reused",
+      "deadline_action": "Stop furtherCMUwork and report exactremainingblocker without lowering evidence bars"
+    },
+    "status": "diagnosis",
+    "epfl_still_active": true
+  },
+  "requirements": [
+    {
+      "id": "student_pool_acceptance",
+      "status": "open",
+      "finite_population": 276,
+      "existing_failed_rounds": 8,
+      "max_rounds": 10,
+      "source_fact_rows_reviewed": 71,
+      "remaining_source_fact_rows": 205,
+      "required_action": "Finish source-family rework on exact originals; freeze exact proposal; independent approval; seeded acceptance round9 only after rework."
+    },
+    {
+      "id": "one_unexplained_PI",
+      "pi": "Tom Costello",
+      "status": "source_repair_recorded_pending_single_batch_build",
+      "new_memberships": 3,
+      "evidence_id": 5397
+    },
+    {
+      "id": "final_recall",
+      "status": "wait_for_final_native_build",
+      "required_action": "Draw fixed fresh30-PI recall after final build; complete and independently sign same bound worksheet."
+    }
+  ],
+  "additional_required_review": "Fixed fresh independent50membership precision, required explicitly for released-school maintenance",
+  "sources": [
+    {
+      "pi": "Aaron M Johnson",
+      "source_url": "https://www.cmu.edu/me/robomechanicslab/people.html",
+      "sha256": "ebf26e0e0f336a429d2410c84ec99c4639f7170e3a5b4a0ffa53ee9ffd706498",
+      "proposal_indices": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "pi": "Aayush Jain",
+      "source_url": "https://sites.google.com/view/aayushjain/home",
+      "sha256": "dcfae969bafe5beaf11506085570e6317c283190c32b14164ff95bf2c239d8d9",
+      "proposal_indices": [
+        42
+      ],
+      "source_fact_reviewed_indices": [
+        42
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Adam Perer",
+      "source_url": "https://dig.cmu.edu/team",
+      "sha256": "e0c9ea0e57f127f6128909d4cad2a3d110185244ad0baf84106b957de74dab68",
+      "proposal_indices": [
+        101
+      ],
+      "source_fact_reviewed_indices": [
+        101
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Amir Barati Farimani",
+      "source_url": "https://kevinxhan.com",
+      "sha256": "71c9d08bbafaba802f05957e60ebe2b035f36d49969b079f4869728e37cc846d",
+      "proposal_indices": [
+        260
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        260
+      ]
+    },
+    {
+      "pi": "Amir Barati Farimani",
+      "source_url": "https://sites.google.com/view/barati/alumni",
+      "sha256": "7f27bd8dbeb427705556509c57a36c76dc7b7c7174a30922349f9837dc6cc79a",
+      "proposal_indices": [
+        215,
+        216,
+        217
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        215,
+        216,
+        217
+      ]
+    },
+    {
+      "pi": "Amir Barati Farimani",
+      "source_url": "https://sites.google.com/view/barati/team",
+      "sha256": "74f132ecef43350411e6e3fe7341c5375cf564ffad0f36928534c7974d646863",
+      "proposal_indices": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214
+      ]
+    },
+    {
+      "pi": "Anind Dey",
+      "source_url": "https://web.archive.org/web/20201002154432id_/https://hcii.cmu.edu/people/alumni",
+      "sha256": "482a9ba9bcc0da7bf6e34a93148040cac9da6ae8d231baeef58beee131f10861",
+      "proposal_indices": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "source_fact_reviewed_indices": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Anthony Rowe",
+      "source_url": "http://users.ece.cmu.edu/~agr/",
+      "sha256": "4c0566781b2685de6fbae821e652007f766229121e712db3832c3d9399f15dbe",
+      "proposal_indices": [
+        119,
+        120
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        119,
+        120
+      ]
+    },
+    {
+      "pi": "Aswin C. Sankaranarayanan",
+      "source_url": "https://imagesci.ece.cmu.edu/team.html",
+      "sha256": "8ed27bab33f7ae6d1861fc7b8326570ab99d30a8d370041bada0a32dfa083502",
+      "proposal_indices": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ]
+    },
+    {
+      "pi": "Bruce McLaren",
+      "source_url": "https://cs.cmu.edu/~bmclaren/mclearnlab/team",
+      "sha256": "238f9411916d8f252a9310ca107883fdbceca278b501c88398f7cba4b12b8f94",
+      "proposal_indices": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "pi": "Carl Kingsford",
+      "source_url": "https://web.archive.org/web/20171205115539id_/http://www.cs.cmu.edu:80/~ckingsf/group.html",
+      "sha256": "e2589765acfb36aae7a53df2157f1dece5993967a31c7204ec2363f5a424c613",
+      "proposal_indices": [
+        65
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        65
+      ]
+    },
+    {
+      "pi": "Conrad S. Tucker",
+      "source_url": "https://aipex-lab.github.io/#publications",
+      "sha256": "dc54c7b3b726ea0cb8ff9b3a78c86a3251908f76969f996173ca14d81330df69",
+      "proposal_indices": [
+        218,
+        219,
+        220,
+        221
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        218,
+        219,
+        220,
+        221
+      ]
+    },
+    {
+      "pi": "Dominik Moritz",
+      "source_url": "https://dig.cmu.edu/team",
+      "sha256": "e0c9ea0e57f127f6128909d4cad2a3d110185244ad0baf84106b957de74dab68",
+      "proposal_indices": [
+        97
+      ],
+      "source_fact_reviewed_indices": [
+        97
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Eunsuk Kang",
+      "source_url": "https://eskang.github.io/",
+      "sha256": "0f969631e3c25203bea09e09f01f476c6c9bad663400af409580fe3ed8dcd602",
+      "proposal_indices": [
+        64
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        64
+      ]
+    },
+    {
+      "pi": "Fatma Kılınç-Karzan",
+      "source_url": "https://www.andrew.cmu.edu/user/fkilinc/index.html#publications",
+      "sha256": "6684e2dbec7968e27f58c77b96cef5a426aa2f6ae14bc23ce8cfa4aba0dda13a",
+      "proposal_indices": [
+        248,
+        249,
+        250
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        248,
+        249,
+        250
+      ]
+    },
+    {
+      "pi": "Frank Pfenning",
+      "source_url": "http://www.cs.cmu.edu/~fp/students.html#bs",
+      "sha256": "6e83bbd27e7c9b1994d8aab18f6c3582e28ec442fc4e3cfe5cd81ed57efd7a16",
+      "proposal_indices": [
+        104,
+        105,
+        106
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        104,
+        105,
+        106
+      ]
+    },
+    {
+      "pi": "Guannan Qu",
+      "source_url": "https://www.guannanqu.com/people/",
+      "sha256": "bf8eddb1d5b2b7d8c82462b6afed1cd749a24d800b6750d22b0c18389283d978",
+      "proposal_indices": [
+        174,
+        175,
+        176
+      ],
+      "source_fact_reviewed_indices": [
+        174,
+        175,
+        176
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Ignacio E. Grossmann",
+      "source_url": "https://egon.cheme.cmu.edu/people.html",
+      "sha256": "660a7de5cee2471c53b95718dbdaf54743ce1566ef4308045158217b1c3f170d",
+      "proposal_indices": [
+        244,
+        245,
+        246,
+        247
+      ],
+      "source_fact_reviewed_indices": [
+        244,
+        245,
+        246,
+        247
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "James C. Hoe",
+      "source_url": "https://users.ece.cmu.edu/~jhoe/doku/doku.php?id=students",
+      "sha256": "f719414cf5cdd1375cecbbcaa5503a245c75b254873005fc726f182141330715",
+      "proposal_indices": [
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273
+      ]
+    },
+    {
+      "pi": "Justine Cassell",
+      "source_url": "https://www.justinecassell.com/articulab/members/",
+      "sha256": "dcaf37b74e6011d69cc682967c70c3e12df18227607f22367223ffabfc86de33",
+      "proposal_indices": [
+        2,
+        3
+      ],
+      "source_fact_reviewed_indices": [
+        2,
+        3
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Jürgen Pfeffer",
+      "source_url": "https://web.archive.org/web/20180114124023id_/http://pfeffer.at:80/lab.php",
+      "sha256": "353f52419145cbef344fdcd379b65cd4324cc81032afc1cfc55579584d8f550b",
+      "proposal_indices": [
+        102,
+        103
+      ],
+      "source_fact_reviewed_indices": [
+        102,
+        103
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Katherine A. Flanigan",
+      "source_url": "https://www.flanigansaluslab.com/our-team",
+      "sha256": "cd82ef2799bee0e003e76f947169f540805c9ce9a5a1812cab178b8b67bd21e6",
+      "proposal_indices": [
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        274,
+        275
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        274,
+        275
+      ]
+    },
+    {
+      "pi": "Kathryn Roeder",
+      "source_url": "https://www.cmu.edu/cbd/people/roeder.html",
+      "sha256": "a5e0595f17ca45209636aca722822769f159f42630e5396b3d14e7de00f5bf6d",
+      "proposal_indices": [
+        263,
+        264,
+        265
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        263,
+        264,
+        265
+      ]
+    },
+    {
+      "pi": "Laszlo Attila Jeni",
+      "source_url": "https://laszlojeni.com/lab.html",
+      "sha256": "c4fe32c21b3a9158378e0b7b921f09a82aaf83f92631fefccbb8ccb14012f406",
+      "proposal_indices": [
+        43
+      ],
+      "source_fact_reviewed_indices": [
+        43
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Louis-Philippe Morency",
+      "source_url": "https://multicomp.cs.cmu.edu/people/previous-members/",
+      "sha256": "1fd329b34f771dec009701f27855a8bf3077151b6919e9ce281e60beb6f2f3d4",
+      "proposal_indices": [
+        96
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        96
+      ]
+    },
+    {
+      "pi": "Marc Dandin",
+      "source_url": "https://icbiolab.org/lab-members/",
+      "sha256": "188ddf2e564155158a58ef4aa257c3e66ffe0c8580e6086b870ed1c81f391da3",
+      "proposal_indices": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ]
+    },
+    {
+      "pi": "Matteo Pozzi",
+      "source_url": "https://sites.google.com/view/matteopozzi/students",
+      "sha256": "56d82c1e6371acf85786a8ec696e3bea18b54b846a4b41c75007c9b22790f916",
+      "proposal_indices": [
+        240,
+        241,
+        242,
+        243
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        240,
+        241,
+        242,
+        243
+      ]
+    },
+    {
+      "pi": "Matthew R. Gormley",
+      "source_url": "http://www.cs.cmu.edu/~mgormley/index.html#papers",
+      "sha256": "dec662e66218a63824d850196b4f14f6a94ecb70b520f8b79f30c6373feb201c",
+      "proposal_indices": [
+        258,
+        259
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        258,
+        259
+      ]
+    },
+    {
+      "pi": "Mayank Goel",
+      "source_url": "https://mynkgoel.github.io/",
+      "sha256": "f0de173c9b0a8b73fa4637ec9cbef91fe6133fac35860cd75aa964d73f69370e",
+      "proposal_indices": [
+        39
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        39
+      ]
+    },
+    {
+      "pi": "Min Xu",
+      "source_url": "https://xulabs.github.io/group/#footer",
+      "sha256": "5d17b0ce660b011137536a1fa4b10d2a82632e17cb3a156d21319e3084392b7b",
+      "proposal_indices": [
+        128
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        128
+      ]
+    },
+    {
+      "pi": "Robert F Murphy",
+      "source_url": "https://web.archive.org/web/20220529081220id_/https://murphylab.web.cmu.edu/murphylab_info.html",
+      "sha256": "58213b4ee5fefeb57b7978a70c2d68acd5c889ac5d0cff567fc07a87586ceb6c",
+      "proposal_indices": [
+        98,
+        99,
+        100
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        98,
+        99,
+        100
+      ]
+    },
+    {
+      "pi": "Ronald Rosenfeld",
+      "source_url": "https://delphi.cmu.edu/about/team",
+      "sha256": "496c9d8218d40e5dfa85a53603fb80adcf112cfeb6db379cc96951788c7870e0",
+      "proposal_indices": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ]
+    },
+    {
+      "pi": "Ruslan Salakhutdinov",
+      "source_url": "http://www.cs.cmu.edu/~rsalakhu/people.html",
+      "sha256": "b1c124c6be966119715cdcf61c8341c22551ebf7cb15da5135a02fbd0b056045",
+      "proposal_indices": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "source_fact_reviewed_indices": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Scott Fahlman",
+      "source_url": "https://web.archive.org/web/20220105175511id_/http://www.cs.cmu.edu/~sef/scone/",
+      "sha256": "1c9a07f500ed3dbe6aec7074550ae9800279c68799ddbc9d25376d5c39758487",
+      "proposal_indices": [
+        38
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        38
+      ]
+    },
+    {
+      "pi": "Shixiang Zhu",
+      "source_url": "https://www.andrew.cmu.edu/user/shixianz/adv.html",
+      "sha256": "48bad2de6c21e375d67cf7aa38a35e5f5533a379dfa443e057131a4f9e4f6592",
+      "proposal_indices": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256
+      ]
+    },
+    {
+      "pi": "Sivaraman Balakrishnan",
+      "source_url": "https://www.stat.cmu.edu/~siva/group",
+      "sha256": "f950925c7727312a44a9fafb33ceae311cbbf3fb668488dbfa899e1046bd2bde",
+      "proposal_indices": [
+        257
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        257
+      ]
+    },
+    {
+      "pi": "Stephen Brookes",
+      "source_url": "https://web.archive.org/web/20080908064944id_/http://www.cs.cmu.edu/~brookes/",
+      "sha256": "23eb581f31d45e7f61fcbbbfb4d564142bb3b71c14e47257070635762e135cf3",
+      "proposal_indices": [
+        1
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        1
+      ]
+    },
+    {
+      "pi": "Tai-Sing Lee",
+      "source_url": "https://leelab.cnbc.cmu.edu/#team",
+      "sha256": "b3acf453439f2496fe52a11465d6581767963844ec6dcdbcdc143300e095e640",
+      "proposal_indices": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "source_fact_reviewed_indices": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Tianqi Chen",
+      "source_url": "https://catalyst.cs.cmu.edu/#people",
+      "sha256": "440575600050bb6c628d391932f2278004c553b0a71940d798308a62cf4b2c7d",
+      "proposal_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "pi": "Tze Meng Low",
+      "source_url": "http://users.ece.cmu.edu/~lowt/",
+      "sha256": "4dc72e3a913a43cfb47ff2750d29c7752f20791921bf8857ef01ce7ded3e0780",
+      "proposal_indices": [
+        155,
+        156,
+        157,
+        158
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        155,
+        156,
+        157,
+        158
+      ]
+    },
+    {
+      "pi": "Umut Acar",
+      "source_url": "https://www.umut-acar.org",
+      "sha256": "f87e4dd698841f192eb8171f6dd50f67ca88d38431cb1132c3183babb963e139",
+      "proposal_indices": [
+        0
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        0
+      ]
+    },
+    {
+      "pi": "Vanessa Chen",
+      "source_url": "https://research.ece.cmu.edu/~eecs/people/index.html",
+      "sha256": "0113d823306165dd67812b697cfe89ad47a789223746ae775ca2ba4c15d8983a",
+      "proposal_indices": [
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "source_fact_reviewed_indices": [
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Victoria A. Webster-Wood",
+      "source_url": "https://engineering.cmu.edu/borg/directory/index.html",
+      "sha256": "225718ab6543426ad25de3003f97c6efabd23507cd55fef5eb07e43a4bb0f9ec",
+      "proposal_indices": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "source_fact_reviewed_indices": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "remaining_source_fact_indices": []
+    },
+    {
+      "pi": "Vipul Goyal",
+      "source_url": "https://vipulgoyal.org/#students",
+      "sha256": "6acf77415dca8f55608a9b44ec23a6fb30eb7dbeb68571b0310e536ad7cf8ed9",
+      "proposal_indices": [
+        40,
+        41
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        40,
+        41
+      ]
+    },
+    {
+      "pi": "William Kuszmaul",
+      "source_url": "https://sites.google.com/site/williamkuszmaul",
+      "sha256": "2d2bc7a5fb86e1df6e2d2c41bceba0364dd157260532a7af0fcf156e95c27e16",
+      "proposal_indices": [
+        261,
+        262
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        261,
+        262
+      ]
+    },
+    {
+      "pi": "Yuejie Chi",
+      "source_url": "https://yuejiechi.github.io/group.html",
+      "sha256": "a58dffe3dd51543d5792b00ecd4e94adeb55f0e7d45f6cac50fd6ceac1633729",
+      "proposal_indices": [
+        26,
+        27,
+        28
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "pi": "Zachary Chase Lipton",
+      "source_url": "https://web.archive.org/web/20221205124843id_/https://acmilab.org/people/",
+      "sha256": "2719b252d63ae621afabbec266d32510f2562527f493d188648f28e5eafb416c",
+      "proposal_indices": [
+        74
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        74
+      ]
+    },
+    {
+      "pi": "Zachary Chase Lipton",
+      "source_url": "https://web.archive.org/web/20250211030030id_/https://acmilab.org/people/",
+      "sha256": "1466cca316c390e4275de302ee02022f8424ac390f1e780028292fc36aafb062",
+      "proposal_indices": [
+        72,
+        73,
+        75,
+        76,
+        77
+      ],
+      "source_fact_reviewed_indices": [],
+      "remaining_source_fact_indices": [
+        72,
+        73,
+        75,
+        76,
+        77
+      ]
+    }
+  ],
+  "source_facts": [
+    {
+      "path": "reports/schools/cmu-stage06-20261220/independent-initial-source-family-review.json",
+      "sha256": "72d5747819609786556fdab123e1222ed0154e9b53ec495a0a0141e288074030"
+    },
+    {
+      "path": "reports/schools/cmu-stage06-20261220/independent-known-proposal-class-source-facts.json",
+      "sha256": "28f60301766e176348f178b50d15a9856890680dcd2667c42d9921d65ac34251"
+    }
+  ],
+  "source_facts_are_not_application_approval": true,
+  "protected": {
+    "canonical_native_unchanged": true,
+    "papers_rows": 213,
+    "papers_semantic_sha256": "069aff33872437c65a8c9df93ec9d8fc238edef8f870fd9db92b50f85b24b2d4",
+    "old_pool_sha256": "98716a87639f1d2b7515e28b69ff1fdde14efc9355dfa6b6730468b71f3bc059",
+    "prior_failed_rounds_preserved": true,
+    "scope_uncertainty_not_absence": true
+  },
+  "execution": {
+    "environment_preflight_ready": true,
+    "approved_source_repairs_recorded": 3,
+    "native_builds": 0,
+    "new_acceptance_rounds": 0,
+    "native_builds_target": 1,
+    "native_builds_max": 2,
+    "closeout_path": "environment preflight -> finite approved source batch -> one build -> fixed independent precision50/recall30 -> stages0-6 -> scoped table update",
+    "scope_freeze": true
+  }
+}
