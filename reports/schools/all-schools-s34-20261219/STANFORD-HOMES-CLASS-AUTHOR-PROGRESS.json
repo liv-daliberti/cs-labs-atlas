@@ -1,19 +1,23 @@
 {
   "school": "stanford",
   "author": "codex-all-schools-s34-1219",
-  "updatedAt": "2026-12-20T08:47:05.973903+00:00",
+  "updatedAt": "2026-12-20T09:00:09.342352+00:00",
   "batches": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10
   ],
-  "sourceContextsRead": 90,
+  "sourceContextsRead": 150,
   "totalClass": 245,
-  "unreadRows": 155,
-  "privateDecisionsRecorded": 90,
+  "unreadRows": 95,
+  "privateDecisionsRecorded": 150,
   "privateHomeChanges": [
     {
       "name": "Dan Jurafsky",
@@ -169,6 +173,86 @@
       "name": "Serena Yeung-Levy",
       "oldHome": "CS",
       "privateProposedHome": "Biomedical Data Science"
+    },
+    {
+      "name": "Emily Fox",
+      "oldHome": "CS",
+      "privateProposedHome": "Statistics"
+    },
+    {
+      "name": "Scott Linderman",
+      "oldHome": "CS",
+      "privateProposedHome": "Statistics"
+    },
+    {
+      "name": "Jay McClelland",
+      "oldHome": "CS",
+      "privateProposedHome": "Psychology"
+    },
+    {
+      "name": "Nicholas Haber",
+      "oldHome": "CS",
+      "privateProposedHome": "Graduate School of Education"
+    },
+    {
+      "name": "Monroe Kennedy III",
+      "oldHome": "CS",
+      "privateProposedHome": "Mechanical Engineering"
+    },
+    {
+      "name": "Ellen Vitercik",
+      "oldHome": "CS",
+      "privateProposedHome": "Management Science and Engineering"
+    },
+    {
+      "name": "Ram Rajagopal",
+      "oldHome": "EE",
+      "privateProposedHome": "Civil and Environmental Engineering"
+    },
+    {
+      "name": "Daniel Ho",
+      "oldHome": "CS",
+      "privateProposedHome": "Stanford Law School"
+    },
+    {
+      "name": "Tselil Schramm",
+      "oldHome": "CS",
+      "privateProposedHome": "Statistics"
+    },
+    {
+      "name": "Hariharan Subramonyam",
+      "oldHome": "CS",
+      "privateProposedHome": "Graduate School of Education"
+    },
+    {
+      "name": "Vasilis Syrgkanis",
+      "oldHome": "CS",
+      "privateProposedHome": "Management Science and Engineering"
+    },
+    {
+      "name": "Ehsan Adeli",
+      "oldHome": "CS",
+      "privateProposedHome": "Psychiatry and Behavioral Sciences"
+    },
+    {
+      "name": "Emily Alsentzer",
+      "oldHome": "CS",
+      "privateProposedHome": "Biomedical Data Science"
+    },
+    {
+      "name": "Judith Fan",
+      "oldHome": "CS",
+      "privateProposedHome": "Psychology"
+    },
+    {
+      "name": "Tobias Gerstenberg",
+      "oldHome": "CS",
+      "privateProposedHome": "Psychology"
+    },
+    {
+      "name": "Sherri Rose",
+      "oldHome": "CS",
+      "privateProposedHome": "Health Policy"
     }
   ],
   "decisions": {
@@ -603,11 +687,7 @@
     },
     "Alex Aiken": {
       "home_department": "CS",
-      "home_selection_basis": "first_listed_site",
-      "also_home_departments": [
-        "Particle Physics and Astrophysics",
-        "Photon Science"
-      ],
+      "also_home_departments": [],
       "home_department_evidence": [
         {
           "url": "https://web.archive.org/web/20260717183730id_/https://theory.stanford.edu/~aiken/",
@@ -615,21 +695,35 @@
           "quote": "Alex Aiken is the Alcatel-Lucent Professor of Computer Science at Stanford.",
           "observed": "2026-10-31T09:53:03+00:00",
           "subject": "Alex Aiken",
-          "kind": "faculty_owned_site",
-          "ordered_departments": [
-            "CS"
-          ]
+          "kind": "faculty_owned_site"
         },
         {
           "url": "https://www.cs.stanford.edu/people/alex-aiken",
           "sha256": "69457ea8bc15ffb1372a7802c4c3ee189ea70a78d254b41c05049cc78f9de038",
-          "quote": "Alex Aiken Alcatel-Lucent Professor of Communications and Networking, Professor of Particle Physics and Astrophysics, and of Photon Science",
+          "quote": "Alex Aiken is the Alcatel-Lucent Professor of Computer Science at Stanford.",
           "observed": "2026-10-31T09:52:24+00:00",
           "subject": "Alex Aiken",
           "kind": "faculty_profile_appointment"
         }
       ],
-      "why_home_department": "Owned custom homepage explicitly states Professor of Computer Science, the first and only department named there; select CS under R-HOME-02. Official CS profile also names Particle Physics and Astrophysics and Photon Science professorships; preserve those actual source statements. SLAC division directorship is a separate role, not a department inferred from the named chair. No formal primary tenure line or new period is claimed."
+      "source_conflicts": [
+        {
+          "unconfirmed_units": [
+            "Particle Physics and Astrophysics",
+            "Photon Science"
+          ],
+          "evidence": {
+            "url": "https://www.cs.stanford.edu/people/alex-aiken",
+            "sha256": "69457ea8bc15ffb1372a7802c4c3ee189ea70a78d254b41c05049cc78f9de038",
+            "quote": "Alex Aiken Alcatel-Lucent Professor of Communications and Networking, Professor of Particle Physics and Astrophysics, and of Photon Science",
+            "observed": "2026-10-31T09:52:24+00:00",
+            "subject": "Alex Aiken",
+            "kind": "faculty_profile_appointment"
+          },
+          "qualification": "The official card header adds these two professorships, while its named biography and the owned homepage state CS. Retain the actual conflicting header for further corroboration; do not assert the two secondary appointments as confirmed or infer they never existed."
+        }
+      ],
+      "why_home_department": "Owned custom homepage and the actual named official biography both explicitly state Professor of Computer Science. CS is the single corroborated department. The official card header separately adds two physics professorships, retained as unconfirmed source-conflict evidence rather than asserted secondary affiliations. No formal primary tenure line, new joint appointment or period is claimed."
     },
     "Dan Jurafsky": {
       "home_department": "Linguistics",
@@ -2753,6 +2847,1335 @@
         }
       ],
       "why_home_department": "Actual named appointment block states EE professorship. No adviser metadata, promotion-date or interval claim."
+    },
+    "Fredrik Kjolstad": {
+      "home_department": "CS",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://www.cs.stanford.edu/people/fredrik-kjoelstad",
+          "sha256": "82304d9ad2fa17ce2e22a39de570b998f2193e2d1257f085ebd75f8d842b3c67",
+          "quote": "Fredrik Kjolstad is an Assistant Professor in Computer Science at Stanford University.",
+          "subject": "Fredrik Kjolstad",
+          "observed": "2026-10-31T11:00:47+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official card supplies the Stanford CS professorship directly. URL transliteration does not create a new identity alias; no rank-date or interval inference."
+    },
+    "Jiajun Wu": {
+      "home_department": "CS",
+      "also_home_departments": [
+        "Psychology"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://www.cs.stanford.edu/people/jiajun-wu",
+          "sha256": "acffff9910ab49c6682dcc484214f39d9d1dc4b25f5c3d127097b027c3570097",
+          "quote": "Jiajun Wu is an Assistant Professor of Computer Science and, by courtesy, of Psychology at Stanford University,",
+          "subject": "Jiajun Wu",
+          "observed": "2026-10-31T11:02:05+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official card states CS professorship and Psychology by courtesy. Prior Google appointment and MIT degree department are not current Stanford departments."
+    },
+    "Adam Bouland": {
+      "home_department": "CS",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/adam-bouland",
+          "sha256": "7911c4b75d25c05063d6818f4a4527562ebb5c6b63de7d5154120313b6cc0584",
+          "quote": "Academic Appointments Assistant Professor, Computer Science",
+          "subject": "Adam Bouland",
+          "observed": "2026-10-31T11:04:04+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states CS professorship. Courses and research topics are not alternative department proof; no scientific analysis or new period claim."
+    },
+    "Carlos Guestrin": {
+      "home_department": "CS",
+      "also_home_departments": [
+        "HAI",
+        "Bio-X"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/carlos-guestrin",
+          "sha256": "cfe73f084dd683c1b311a68af9813943c225b298ef0e21b44673f13afd4bcffd",
+          "quote": "Academic Appointments Professor, Computer Science Senior Fellow, Institute for Human-Centered Artificial Intelligence (HAI) Member, Bio-X",
+          "subject": "Carlos Guestrin",
+          "observed": "2026-10-31T11:04:28+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states CS professorship and HAI/Bio-X affiliations. Named Fortinet chair is not a department. Leave1October–31December2026 is not employment end; no new leadership claim."
+    },
+    "Tatsunori Hashimoto": {
+      "home_department": "CS",
+      "also_home_departments": [
+        "HAI"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/tatsunori-hashimoto",
+          "sha256": "fd36913e1f0637413ab681f8f0123ecc872ec1cbf6f8e2ad381b0d82a736eea2",
+          "quote": "Academic Appointments Assistant Professor, Computer Science Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI)",
+          "subject": "Tatsunori Hashimoto",
+          "observed": "2026-10-31T11:05:03+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states CS professorship and HAI affiliation. No adviser metadata or new rank/interval claim."
+    },
+    "Emily Fox": {
+      "home_department": "Statistics",
+      "also_home_departments": [
+        "CS"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://emilybfox.su.domains/",
+          "sha256": "ca8a9223f79be8c05915bc79dc4092153ca8775faad4ff183023733744066b2a",
+          "quote": "Emily Fox is a Professor in the Department of Statistics and Department of Computer Science at Stanford University.",
+          "subject": "Emily Fox",
+          "observed": "2026-10-27T20:09:27+00:00",
+          "kind": "faculty_owned_site",
+          "ordered_departments": [
+            "Statistics",
+            "CS"
+          ]
+        },
+        {
+          "url": "https://www.cs.stanford.edu/people/emily-fox",
+          "sha256": "16e61be592f97c86bff3b8dd08f4ec4a95902c4c56704a5666b5da364f9ad295",
+          "quote": "Emily Fox Professor of Statistics and of Computer Science",
+          "subject": "Emily Fox",
+          "observed": "2026-10-31T11:05:26+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual current owned homepage lists Statistics then CS; current official CS profile corroborates both ranked units. Select Statistics under R-HOME-02 and retain CS, without claiming a formal primary. Prior UW/Penn departments and company roles are not Stanford primary appointments.",
+      "home_selection_basis": "first_listed_site"
+    },
+    "Scott Linderman": {
+      "home_department": "Statistics",
+      "also_home_departments": [
+        "CS",
+        "Bio-X",
+        "Wu Tsai Human Performance Alliance",
+        "Wu Tsai Neurosciences Institute",
+        "Stanford AI Lab",
+        "Stanford Center for Neural Data Science"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/scott-linderman",
+          "sha256": "1adca78d634bc3f40a25e7f0354f6656a5a2828b16e89ff8c1bffa1358a103b1",
+          "quote": "Academic Appointments Associate Professor, Statistics Member, Bio-X Member, Wu Tsai Human Performance Alliance Member, Wu Tsai Neurosciences Institute",
+          "subject": "Scott Linderman",
+          "observed": "2026-10-31T11:05:44+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://lindermanlab.github.io/",
+          "sha256": "b028b481ee4513a88a6476ac85dc4ad212cf83a1ac7113ce4212c85e7db59b14",
+          "quote": "Scott W. Linderman I'm an Assistant Professor of Statistics and an Institute Scholar in the Wu Tsai Neurosciences Institute at Stanford University. I hold a courtesy appointment in Computer Science , and I'm a member of Stanford Bio-X and the Stanford AI Lab .",
+          "subject": "Scott Linderman",
+          "observed": "2026-10-27T20:52:00+00:00",
+          "kind": "faculty_profile_appointment",
+          "qualification": "Owned PI card retains older Assistant wording; current official title says Associate. No promotion date inferred."
+        },
+        {
+          "url": "https://www.cs.stanford.edu/people/scott-linderman",
+          "sha256": "a9a7362e69f059396e88d5fe516c656eed1e68e54ee9b391bb6934f0038ab0c5",
+          "quote": "Scott Linderman, PhD, is an Assistant Professor at Stanford University in the Statistics Department and the Wu Tsai Neurosciences Institute, as well as the Co-Director of the Stanford Center for Neural Data Science.",
+          "subject": "Scott Linderman",
+          "observed": "2026-10-31T11:05:41+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual current official appointment block states Statistics professorship; owned PI card explicitly calls CS a courtesy appointment. Correct the independently established wrong CS home. Owned and CS-card bios retain Assistant while current title says Associate: do not infer promotion date. Preserve separately sourced institute/center roles with their captured shared qualifiers, not sole leadership or intervals."
+    },
+    "Jay McClelland": {
+      "home_department": "Psychology",
+      "also_home_departments": [
+        "CS",
+        "Linguistics",
+        "Bio-X",
+        "HAI",
+        "Wu Tsai Human Performance Alliance",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/jay-mcclelland",
+          "sha256": "041745d1d18b8c14b2d4c9b1291cf6ce3f9f03b9b896148c58e5d56dd6b8df21",
+          "quote": "Academic Appointments Professor, Psychology Professor (By courtesy), Linguistics Professor (By courtesy), Computer Science Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI) Member, Wu Tsai Human Performance Alliance Member, Wu Tsai Neurosciences Institute",
+          "subject": "Jay McClelland",
+          "observed": "2026-10-31T11:06:22+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official profile states Psychology professorship with Linguistics and CS both by courtesy. Correct CS home and retain both courtesy appointments and institute affiliations. Named social-sciences chair is not a department."
+    },
+    "Nicholas Haber": {
+      "home_department": "Graduate School of Education",
+      "also_home_departments": [
+        "CS",
+        "Bio-X",
+        "Wu Tsai Human Performance Alliance",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/nicholas-haber",
+          "sha256": "8aad4fd953a3c90ba8cf5468981b42997275f268383578bd2b9e0b74a3c3cd8e",
+          "quote": "Academic Appointments Assistant Professor, Graduate School of Education Member, Bio-X Member, Wu Tsai Human Performance Alliance Member, Wu Tsai Neurosciences Institute",
+          "subject": "Nicholas Haber",
+          "observed": "2026-10-31T11:06:27+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://www.cs.stanford.edu/people/nick-haber",
+          "sha256": "1da21bf0e66e9b06980dc25f713a31d8f5047de2fdd715600e67a75115fb3c55",
+          "quote": "Nick Haber is an Assistant Professor at the Stanford Graduate School of Education, and by courtesy, Computer Science.",
+          "subject": "Nicholas Haber",
+          "observed": "2026-10-31T11:06:25+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual current profile states GSE professorship; named official CS card explicitly qualifies CS by courtesy. Correct independently established wrong CS home; prior postdoctoral roles and mathematics degree/research topics are not academic home appointments."
+    },
+    "Monroe Kennedy III": {
+      "home_department": "Mechanical Engineering",
+      "also_home_departments": [
+        "CS",
+        "Bio-X",
+        "HAI",
+        "Wu Tsai Human Performance Alliance"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/monroe-kennedy",
+          "sha256": "7e3fff2a3d3dc92061fe50444ee8a8922ee399d826adeb6756c6d44200a9807a",
+          "quote": "Academic Appointments Assistant Professor, Mechanical Engineering Assistant Professor (By courtesy), Computer Science Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI) Member, Wu Tsai Human Performance Alliance",
+          "subject": "Monroe Kennedy III",
+          "observed": "2026-10-31T11:06:49+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named profile states ME professorship and CS by courtesy. Correct old CS home while preserving courtesy and institute memberships; no interval or tenure-line inference."
+    },
+    "Sanmi Koyejo": {
+      "home_department": "CS",
+      "also_home_departments": [
+        "Bio-X",
+        "Wu Tsai Human Performance Alliance",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/sanmi-koyejo",
+          "sha256": "631fc360936eca8afec99121d5b192afce2386ecda2a72fafd599ce403d19ae6",
+          "quote": "Academic Appointments Associate Professor, Computer Science Member, Bio-X Member, Wu Tsai Human Performance Alliance Member, Wu Tsai Neurosciences Institute",
+          "subject": "Sanmi Koyejo",
+          "observed": "2026-10-31T11:07:35+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states CS professorship and secondary memberships. Cross-listed teaching does not imply appointments in law/political science/communication. Partial leave through30June2027 is not employment end."
+    },
+    "Ellen Vitercik": {
+      "home_department": "Management Science and Engineering",
+      "also_home_departments": [
+        "CS"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://vitercik.github.io/",
+          "sha256": "2f10701b93e3dc0e9a1bf4b4f19b4757a9bcd4932df03bf2977eb3c892a19e58",
+          "quote": "I am an Assistant Professor at Stanford University, jointly appointed in the Management Science and Engineering and Computer Science departments.",
+          "subject": "Ellen Vitercik",
+          "observed": "2026-10-27T20:09:42+00:00",
+          "kind": "faculty_owned_site",
+          "ordered_departments": [
+            "Management Science and Engineering",
+            "CS"
+          ]
+        },
+        {
+          "url": "https://profiles.stanford.edu/ellen-vitercik",
+          "sha256": "7ff2d485df44ff00d5cfbf40439bec7345182e30736a999a958b69ec46a6a5f4",
+          "quote": "Academic Appointments Assistant Professor, Management Science and Engineering Assistant Professor, Computer Science",
+          "subject": "Ellen Vitercik",
+          "observed": "2026-10-31T11:08:04+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual current owned homepage explicitly lists MS&E before CS in the joint appointment; official profile corroborates both ranked units. Select MS&E under R-HOME-02 and retain CS, without asserting a formal primary or continuous interval.",
+      "home_selection_basis": "first_listed_site"
+    },
+    "Diyi Yang": {
+      "home_department": "CS",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/diyi-yang",
+          "sha256": "73a4c88e88f554758b75225298004980147ab22226975948c900048edcc04d95",
+          "quote": "Academic Appointments Assistant Professor, Computer Science",
+          "subject": "Diyi Yang",
+          "observed": "2026-10-31T11:09:00+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states CS professorship. No inference from advisees, rank dates or research topics."
+    },
+    "Azalia Mirhoseini": {
+      "home_department": "CS",
+      "also_home_departments": [
+        "Stanford SystemX Alliance"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/azalia-mirhoseini",
+          "sha256": "3c4adfd26f9ed1ab4c5af012da017624bc30827a2b09c21ba1a4a211b06042c8",
+          "quote": "Academic Appointments Assistant Professor, Computer Science Program Affiliations Stanford SystemX Alliance",
+          "subject": "Azalia Mirhoseini",
+          "observed": "2026-10-31T11:09:24+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states CS professorship and SystemX affiliation. Program affiliation is not a new ranked department or appointment interval."
+    },
+    "Ram Rajagopal": {
+      "home_department": "Civil and Environmental Engineering",
+      "also_home_departments": [
+        "EE",
+        "Precourt Institute for Energy",
+        "Maternal & Child Health Research Institute",
+        "Stanford Sustainable Systems Lab"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://s3l.stanford.edu/",
+          "sha256": "ce101bd5555d6cba45f1e6a9d0bd7ec426944df851a7bc3422f32cbc85dbf3e0",
+          "quote": "The Stanford Sustainable Systems Lab is led by Professor Ram Rajagopal of the Civil and Environmental Engineering Department and the Electrical Engineering Department.",
+          "subject": "Ram Rajagopal",
+          "observed": "2026-10-31T11:10:02+00:00",
+          "kind": "faculty_owned_site",
+          "ordered_departments": [
+            "Civil and Environmental Engineering",
+            "EE"
+          ]
+        },
+        {
+          "url": "https://profiles.stanford.edu/ram-rajagopal",
+          "sha256": "a09fba70e029f1dae7e88ec5902a934e54c2c0f24a5943d625dd43611b6935df",
+          "quote": "Academic Appointments Professor, Civil and Environmental Engineering Professor, Electrical Engineering Senior Fellow, Precourt Institute for Energy Member, Maternal & Child Health Research Institute (MCHRI) Affiliate, Precourt Institute for Energy",
+          "subject": "Ram Rajagopal",
+          "observed": "2026-10-31T11:09:48+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual current owned lab site explicitly names Professor Ram Rajagopal with CEE before EE, and current official profile corroborates both ranked units. Select CEE under R-HOME-02 and preserve EE and institute roles. Older owned2022 Associate title is not a dated promotion or formal primary statement; no continuous interval inferred.",
+      "home_selection_basis": "first_listed_site"
+    },
+    "Dustin Schroeder": {
+      "home_department": "EE",
+      "also_home_departments": [
+        "Geophysics",
+        "Stanford Woods Institute for the Environment",
+        "HAI"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/dustin-schroeder",
+          "sha256": "0fe338ea9aa9a4a56f518dd0d5548ca9de7cdb9380f0d96bb2ad41fbcf88515b",
+          "quote": "Academic Appointments Professor, Geophysics Professor, Electrical Engineering Senior Fellow, Stanford Woods Institute for the Environment Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI)",
+          "subject": "Dustin Schroeder",
+          "observed": "2026-10-31T11:10:25+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named profile states Geophysics and EE professorships without formal primary. EE remains reporting-only with both candidates primary_unresolved; preserve Woods/HAI. Faculty Senate and department administrative roles do not identify a primary tenure line or new interval.",
+      "primary_unresolved": [
+        "Geophysics",
+        "EE"
+      ]
+    },
+    "David Tse": {
+      "home_department": "EE",
+      "also_home_departments": [
+        "Institute for Computational and Mathematical Engineering"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/david-tse",
+          "sha256": "b9457a07a91e102b471427bc34e930d2aa2b7dcf75aa8d5824c9f8750539d47c",
+          "quote": "Academic Appointments Professor, Electrical Engineering Member, Institute for Computational and Mathematical Engineering (ICME)",
+          "subject": "David Tse",
+          "observed": "2026-10-31T11:12:07+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states EE professorship and ICME membership. Named chair is not a department; no research claims or rank/period changes."
+    },
+    "Tsachy Weissman": {
+      "home_department": "EE",
+      "also_home_departments": [
+        "Bio-X",
+        "Wu Tsai Neurosciences Institute",
+        "Stanford Compression Forum"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/itschak-weissman",
+          "sha256": "ec1b9216714fb164fb7d9ea873a171a6390481a40488f20f007793601436851a",
+          "quote": "Academic Appointments Professor, Electrical Engineering Member, Bio-X Member, Wu Tsai Neurosciences Institute",
+          "subject": "Tsachy Weissman",
+          "observed": "2026-10-31T11:12:35+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://profiles.stanford.edu/itschak-weissman",
+          "sha256": "ec1b9216714fb164fb7d9ea873a171a6390481a40488f20f007793601436851a",
+          "quote": "Founder/Director, Stanford Compression Forum (2015 - Present)",
+          "subject": "Tsachy Weissman",
+          "observed": "2026-10-31T11:12:35+00:00",
+          "kind": "faculty_profile_appointment",
+          "qualification": "Captured role wording only; not a new continuous interval."
+        }
+      ],
+      "why_home_department": "Actual official profile under accepted Itschak name form states EE professorship and Bio-X/Wu Tsai memberships. Preserve accepted canonical key and separately stated Compression Forum role; no new alias, tenure line or continuous leadership interval."
+    },
+    "Daniel Ho": {
+      "home_department": "Stanford Law School",
+      "also_home_departments": [
+        "Political Science",
+        "CS",
+        "HAI",
+        "Stanford Institute for Economic Policy Research",
+        "Center for Advanced Study in the Behavioral Sciences",
+        "Regulation, Evaluation, and Governance Lab"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://www.cs.stanford.edu/people/daniel-ho",
+          "sha256": "bc4dfe55a7eac3c11c0c6c4239784dce94bcbb529dfd23c659f5dc6a1c41c5f9",
+          "quote": "Daniel E. Ho is the William Benjamin Scott and Luna M. Scott Professor of Law, Professor of Political Science, Professor of Computer Science (by courtesy), Senior Fellow at Stanford's Institute for Human-Centered Artificial Intelligence, and Senior Fellow at the Stanford Institute for Economic Policy Research at Stanford University.",
+          "subject": "Daniel Ho",
+          "observed": "2026-10-31T11:13:29+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://www.cs.stanford.edu/people/daniel-ho",
+          "sha256": "bc4dfe55a7eac3c11c0c6c4239784dce94bcbb529dfd23c659f5dc6a1c41c5f9",
+          "quote": "He is a Faculty Fellow at the Center for Advanced Study in the Behavioral Sciences and is Director of the Regulation, Evaluation, and Governance Lab (RegLab).",
+          "subject": "Daniel Ho",
+          "observed": "2026-10-31T11:13:29+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official biography states ranked Law and Political Science and CS by courtesy. Correct old CS home to Law reporting-only with both ranked units primary_unresolved, because this directory does not state formal primary or qualify as an owned first-listed source. Preserve fellows/lab roles without sole-leadership or tenure-line inference.",
+      "primary_unresolved": [
+        "Stanford Law School",
+        "Political Science"
+      ]
+    },
+    "Tselil Schramm": {
+      "home_department": "Statistics",
+      "also_home_departments": [
+        "CS"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/tselil-schramm",
+          "sha256": "928d1a16bd504dde6277d0dcfbb7e3fdf27a65dadf0fd75cd3339ac8563c7c44",
+          "quote": "Academic Appointments Assistant Professor, Statistics",
+          "subject": "Tselil Schramm",
+          "observed": "2026-10-31T11:13:39+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://web.archive.org/web/20250711225215id_/https://www.cs.stanford.edu/people-cs/courtesy-faculty",
+          "sha256": "47a98cf808e0eb3242fc069df0e1c2e72671279087c7a6c0d61d1a0418c2eed0",
+          "quote": "Courtesy Faculty | Computer Science",
+          "subject": "Tselil Schramm",
+          "observed": "2026-10-27T12:19:51",
+          "kind": "department_faculty_listing"
+        },
+        {
+          "url": "https://web.archive.org/web/20250711225215id_/https://www.cs.stanford.edu/people-cs/courtesy-faculty",
+          "sha256": "47a98cf808e0eb3242fc069df0e1c2e72671279087c7a6c0d61d1a0418c2eed0",
+          "quote": "Tselil Schramm Assistant professor of statistics and, by courtesy, of computer science",
+          "subject": "Tselil Schramm",
+          "observed": "2026-10-27T12:19:51",
+          "kind": "department_faculty_listing",
+          "qualification": "Original11July2025 CS courtesy page; dated secondary affiliations, no continuous interval."
+        }
+      ],
+      "why_home_department": "Actual named official profile states Statistics professorship. Original2025 CS directory explicitly qualifies CS by courtesy, so correct old CS home and retain dated courtesy; no promotion or continuous interval inferred."
+    },
+    "Hariharan Subramonyam": {
+      "home_department": "Graduate School of Education",
+      "also_home_departments": [
+        "CS"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/hariharan-subramonyam",
+          "sha256": "37d46f8611d96eadbceb2e29aaeee858d2c05115b55003bf53b83704e8abfd97",
+          "quote": "Academic Appointments Assistant Professor-Research, Graduate School of Education",
+          "subject": "Hariharan Subramonyam",
+          "observed": "2026-10-31T11:14:05+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://web.archive.org/web/20250711225215id_/https://www.cs.stanford.edu/people-cs/courtesy-faculty",
+          "sha256": "47a98cf808e0eb3242fc069df0e1c2e72671279087c7a6c0d61d1a0418c2eed0",
+          "quote": "Courtesy Faculty | Computer Science",
+          "subject": "Hariharan Subramonyam",
+          "observed": "2026-10-27T12:19:51",
+          "kind": "department_faculty_listing"
+        },
+        {
+          "url": "https://web.archive.org/web/20250711225215id_/https://www.cs.stanford.edu/people-cs/courtesy-faculty",
+          "sha256": "47a98cf808e0eb3242fc069df0e1c2e72671279087c7a6c0d61d1a0418c2eed0",
+          "quote": "Hariharan Subramonyam Assistant professor (research) of education and, by courtesy, of computer science",
+          "subject": "Hariharan Subramonyam",
+          "observed": "2026-10-27T12:19:51",
+          "kind": "department_faculty_listing",
+          "qualification": "Original11July2025 CS courtesy page; dated secondary affiliations, no continuous interval."
+        }
+      ],
+      "why_home_department": "Actual official profile states GSE Research professorship; original2025 CS courtesy row explicitly confirms Research Education and CS by courtesy. Correct old CS home, preserving Research and courtesy qualifications without a regular tenure-line or eligibility upgrade."
+    },
+    "Vasilis Syrgkanis": {
+      "home_department": "Management Science and Engineering",
+      "also_home_departments": [
+        "CS",
+        "EE",
+        "Institute for Computational and Mathematical Engineering"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/vasilis-syrgkanis",
+          "sha256": "06579b2b07dda5b0a5f2a6e01d4e2b4d1ae518fe470bf0afb43d5ebb3fa7ca5f",
+          "quote": "Academic Appointments Assistant Professor, Management Science and Engineering Assistant Professor (By courtesy), Electrical Engineering Member, Institute for Computational and Mathematical Engineering (ICME)",
+          "subject": "Vasilis Syrgkanis",
+          "observed": "2026-10-31T11:14:29+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://web.archive.org/web/20250711225215id_/https://www.cs.stanford.edu/people-cs/courtesy-faculty",
+          "sha256": "47a98cf808e0eb3242fc069df0e1c2e72671279087c7a6c0d61d1a0418c2eed0",
+          "quote": "Courtesy Faculty | Computer Science",
+          "subject": "Vasilis Syrgkanis",
+          "observed": "2026-10-27T12:19:51",
+          "kind": "department_faculty_listing"
+        },
+        {
+          "url": "https://web.archive.org/web/20250711225215id_/https://www.cs.stanford.edu/people-cs/courtesy-faculty",
+          "sha256": "47a98cf808e0eb3242fc069df0e1c2e72671279087c7a6c0d61d1a0418c2eed0",
+          "quote": "Vasilis Syrgkanis Assistant professor of management science and engineering and, by courtesy, of computer science and electrical engineering",
+          "subject": "Vasilis Syrgkanis",
+          "observed": "2026-10-27T12:19:51",
+          "kind": "department_faculty_listing",
+          "qualification": "Original11July2025 CS courtesy page; dated secondary affiliations, no continuous interval."
+        }
+      ],
+      "why_home_department": "Actual profile states MS&E professorship, EE by courtesy and ICME. Original2025 CS courtesy directory explicitly includes CS and EE by courtesy; preserve both and correct old CS home. Cross-listed courses do not establish additional ranked appointments."
+    },
+    "Ehsan Adeli": {
+      "home_department": "Psychiatry and Behavioral Sciences",
+      "also_home_departments": [
+        "CS",
+        "Biomedical Data Science",
+        "Bio-X",
+        "HAI",
+        "Wu Tsai Human Performance Alliance",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/ehsan-adeli",
+          "sha256": "faaeb2012f21e8e65eac615a8c855cffd4251430893091084c9236429b814fee",
+          "quote": "Academic Appointments Assistant Professor-Research, Psychiatry and Behavioral Sciences Assistant Professor-Research (By courtesy), Computer Science Assistant Professor-Research (By courtesy), Department of Biomedical Data Science Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI) Member, Wu Tsai Human Performance Alliance Member, Wu Tsai Neurosciences Institute",
+          "subject": "Ehsan Adeli",
+          "observed": "2026-10-31T11:14:57+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named profile states Psychiatry/Behavioral Sciences Research professorship and Research CS/BMDS positions by courtesy. Correct old CS home while preserving research/courtesy qualifications and institute memberships, without regular tenure-line or period inference."
+    },
+    "Emily Alsentzer": {
+      "home_department": "Biomedical Data Science",
+      "also_home_departments": [
+        "Computational Medicine",
+        "CS",
+        "Maternal & Child Health Research Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/emily-alsentzer",
+          "sha256": "f0390681d667f1ed996cb395403cf20bc1445ea11273931d287532fa2fa4c332",
+          "quote": "Academic Appointments Assistant Professor, Department of Biomedical Data Science Assistant Professor, Computational Medicine Assistant Professor (By courtesy), Computer Science Member, Maternal & Child Health Research Institute (MCHRI)",
+          "subject": "Emily Alsentzer",
+          "observed": "2026-10-31T11:15:13+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual official appointment block states ranked BMDS and Computational Medicine, with CS by courtesy. Correct old CS home to BMDS reporting-only with both ranked units primary_unresolved; preserve courtesy and MCHRI. No formal primary, departmental transition or appointment interval inferred.",
+      "primary_unresolved": [
+        "Biomedical Data Science",
+        "Computational Medicine"
+      ]
+    },
+    "Yejin Choi": {
+      "home_department": "CS",
+      "also_home_departments": [
+        "HAI",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/yejin-choi",
+          "sha256": "ca3f5d2dc792c8b149a0e2834b87a7574f9e195c3a048bcd21fb95f6ed3145b1",
+          "quote": "Academic Appointments Professor, Computer Science Senior Fellow, Institute for Human-Centered Artificial Intelligence (HAI) Senior Fellow, Institute for Human-Centered Artificial Intelligence (HAI) Member, Wu Tsai Neurosciences Institute",
+          "subject": "Yejin Choi",
+          "observed": "2026-10-31T11:15:44+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states CS professorship and duplicate HAI fellowship wording plus Wu Tsai membership; retain affiliation once. Named HAI chair is not an academic department. Leave through31August2027 is not employment end."
+    },
+    "Emma Dauterman": {
+      "home_department": "CS",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/emma-dauterman",
+          "sha256": "c61e3d684b07bfda70711eef75496b30a409f5c06e8ee254425972425a673fed",
+          "quote": "Academic Appointments Assistant Professor, Computer Science",
+          "subject": "Emma Dauterman",
+          "observed": "2026-12-16T06:50:36+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states CS professorship. Appointment metadata only; no scientific or cryptanalytic claims assessed and no rank/interval changes."
+    },
+    "Mark Zhandry": {
+      "home_department": "CS",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/mark-zhandry",
+          "sha256": "535bba9924df086efbc894f3d848b3a5a9cd1ee06a2d8978960928b9f466945c",
+          "quote": "Academic Appointments Associate Professor, Computer Science",
+          "subject": "Mark Zhandry",
+          "observed": "2026-10-31T11:15:57+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states CS professorship. Appointment metadata only; no scientific or cryptanalytic claims assessed and no rank/interval changes."
+    },
+    "Judith Fan": {
+      "home_department": "Psychology",
+      "also_home_departments": [
+        "Graduate School of Education",
+        "CS",
+        "Wu Tsai Human Performance Alliance",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/judith-fan",
+          "sha256": "b4a0f1cc6abd8372ce8e9eb37841982deb199d1ac9e0bf65fd3862d053d10e83",
+          "quote": "Academic Appointments Assistant Professor, Psychology Assistant Professor (By courtesy), Graduate School of Education Assistant Professor (By courtesy), Computer Science Member, Wu Tsai Human Performance Alliance Member, Wu Tsai Neurosciences Institute",
+          "subject": "Judith Fan",
+          "observed": "2026-10-31T11:16:24+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block states Psychology professorship with GSE and CS both by courtesy. Correct old CS home; retain all qualifications and memberships. Prior UCSD role is not current Stanford home proof."
+    },
+    "Tobias Gerstenberg": {
+      "home_department": "Psychology",
+      "also_home_departments": [
+        "CS",
+        "Bio-X",
+        "HAI",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/tobias-gerstenberg",
+          "sha256": "282d5caf3b6dd4f2f567e70a80f569c9decf7038b56797b65505e305fdc182d1",
+          "quote": "Academic Appointments Associate Professor, Psychology Associate Professor (By courtesy), Computer Science Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI) Member, Wu Tsai Neurosciences Institute",
+          "subject": "Tobias Gerstenberg",
+          "observed": "2026-10-31T11:16:48+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Psychology professorship and CS by courtesy. Correct CS home; administrative Assistant/Present wording differs from current Associate title and supplies no promotion date. MIT postdoctoral history is not Stanford home."
+    },
+    "Sherri Rose": {
+      "home_department": "Health Policy",
+      "also_home_departments": [
+        "CS",
+        "Bio-X"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/sherrirose",
+          "sha256": "073b644f249f3587e69aea7db961aac0d3803652ca78a5b66b4545e98ec56dc7",
+          "quote": "Academic Appointments Professor, Health Policy Professor (By courtesy), Computer Science Member, Bio-X",
+          "subject": "Sherri Rose",
+          "observed": "2026-10-31T11:17:16+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Health Policy professorship and CS by courtesy. Correct old CS home while preserving courtesy and Bio-X; no tenure-line or interval inference."
+    },
+    "Mac Schwager": {
+      "home_department": "Aeronautics and Astronautics",
+      "also_home_departments": [
+        "CS",
+        "Bio-X",
+        "Wu Tsai Human Performance Alliance"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/mac-schwager",
+          "sha256": "8de7d8fc063ccf893a3e9895d18017212ce50c90619f2f88dfc1906b60b884ca",
+          "quote": "Academic Appointments Associate Professor, Aeronautics and Astronautics Associate Professor (By courtesy), Computer Science Member, Bio-X Member, Wu Tsai Human Performance Alliance",
+          "subject": "Mac Schwager",
+          "observed": "2026-10-31T11:17:44+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states AA professorship and CS by courtesy. Retain both qualifications and memberships. Partial leave through30June2027 is not an employment end."
+    },
+    "Mark Cutkosky": {
+      "home_department": "Mechanical Engineering",
+      "also_home_departments": [
+        "Bio-X",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/mark-cutkosky",
+          "sha256": "d1408ca7720e9d13bc412b41edf7b8bd22bc12ba03bd3d3a31eae1516082cafc",
+          "quote": "Academic Appointments Professor, Mechanical Engineering Member, Bio-X Member, Wu Tsai Neurosciences Institute",
+          "subject": "Mark Cutkosky",
+          "observed": "2026-10-31T11:17:47+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states ME professorship and Bio-X/Wu Tsai memberships. Named Fletcher Jones chair is not a department; no rank/period changes."
+    },
+    "Jeremy Bailenson": {
+      "home_department": "Communication",
+      "also_home_departments": [
+        "Stanford Woods Institute for the Environment",
+        "Graduate School of Education",
+        "Bio-X",
+        "Wu Tsai Human Performance Alliance",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/jeremy-bailenson",
+          "sha256": "c12e0211d46be2020ebd5e6e4bceeb4f7f39f7ea0e546404e11033e05a8856d3",
+          "quote": "Academic Appointments Professor, Communication Senior Fellow, Stanford Woods Institute for the Environment Professor (By courtesy), Graduate School of Education Member, Bio-X Member, Wu Tsai Human Performance Alliance Senior Fellow, Stanford Woods Institute for the Environment Member, Wu Tsai Neurosciences Institute",
+          "subject": "Jeremy Bailenson",
+          "observed": "2026-10-31T11:18:00+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Communication professorship, GSE by courtesy and secondary institutes. Duplicate Woods fellowship wording retained once as an affiliation, not a second appointment or department."
+    },
+    "Amin Saberi": {
+      "home_department": "Management Science and Engineering",
+      "also_home_departments": [
+        "CS",
+        "Bio-X",
+        "Institute for Computational and Mathematical Engineering"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/amin-saberi",
+          "sha256": "1e7dec791844154df108bbd424862a9c0aaa4c7be75c0d1eaac28335e873a9c9",
+          "quote": "Academic Appointments Professor, Management Science and Engineering Professor (By courtesy), Computer Science Member, Bio-X Member, Institute for Computational and Mathematical Engineering (ICME)",
+          "subject": "Amin Saberi",
+          "observed": "2026-10-31T11:18:27+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states MS&E professorship and CS by courtesy; preserve Bio-X/ICME. No inference from advisees or continuous intervals."
+    },
+    "Jeffrey Hancock": {
+      "home_department": "Communication",
+      "also_home_departments": [
+        "Freeman Spogli Institute for International Studies",
+        "Bio-X",
+        "HAI"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/jeffrey-hancock",
+          "sha256": "89fe487ff73d21f8ba342066a1bf6a6ea135837322005e4a2f86e73e089373a0",
+          "quote": "Academic Appointments Professor, Communication Senior Fellow, Freeman Spogli Institute for International Studies Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI)",
+          "subject": "Jeffrey Hancock",
+          "observed": "2026-10-31T11:18:53+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Communication professorship and Freeman Spogli/Bio-X/HAI roles. Named chair is not another department; no primary tenure-line or period claim."
+    },
+    "Peter Glynn": {
+      "home_department": "Management Science and Engineering",
+      "also_home_departments": [
+        "EE",
+        "Institute for Computational and Mathematical Engineering"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/peter-glynn",
+          "sha256": "8740f5a720cbcc5dbd6ccf646ff718859a36acb87c2f3cc6f0d7c4855db9924d",
+          "quote": "Academic Appointments Professor, Management Science and Engineering Professor (By courtesy), Electrical Engineering Member, Institute for Computational and Mathematical Engineering (ICME)",
+          "subject": "Peter Glynn",
+          "observed": "2026-10-31T11:19:30+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states MS&E professorship and EE by courtesy, plus ICME membership. Preserve those qualifications without tenure-line or interval inference."
+    },
+    "Lexing Ying": {
+      "home_department": "Mathematics",
+      "also_home_departments": [
+        "CS",
+        "Institute for Computational and Mathematical Engineering"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/lexing-ying",
+          "sha256": "75cb233ae991416b272519c668a0d45693d827966e47d5ac911d67eca1f615a8",
+          "quote": "Academic Appointments Professor, Mathematics Professor (By courtesy), Computer Science Member, Institute for Computational and Mathematical Engineering (ICME)",
+          "subject": "Lexing Ying",
+          "observed": "2026-10-31T11:19:55+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Mathematics professorship and CS by courtesy; preserve ICME. Advising/cross-listed courses do not establish a CS primary."
+    },
+    "Itai Ashlagi": {
+      "home_department": "Management Science and Engineering",
+      "also_home_departments": [
+        "Stanford Institute for Economic Policy Research",
+        "Economics"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/itai-ashlagi",
+          "sha256": "4ffd5e2addba1052ecf4282c470eb19dd2d45dde5cc496be0fc334b955312410",
+          "quote": "Academic Appointments Professor, Management Science and Engineering Senior Fellow, Stanford Institute for Economic Policy Research (SIEPR) Professor (By courtesy), Economics",
+          "subject": "Itai Ashlagi",
+          "observed": "2026-10-31T11:20:18+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states MS&E professorship, SIEPR fellowship and Economics by courtesy. Leave1October–31December2026 is not an employment end; courtesy remains secondary."
+    },
+    "Mark Musen": {
+      "home_department": "Computational Medicine",
+      "also_home_departments": [
+        "Biomedical Data Science",
+        "Bio-X",
+        "HAI"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/mark-musen",
+          "sha256": "61dde203fc05f75e8eb126dac827eb28142ff940e884076603ae415aa2260c31",
+          "quote": "Academic Appointments Professor, Computational Medicine Professor, Department of Biomedical Data Science Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI)",
+          "subject": "Mark Musen",
+          "observed": "2026-10-31T11:20:43+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://web.archive.org/web/20190716141632id_/https://profiles.stanford.edu/mark-musen",
+          "sha256": "4895b071f269a81c111fbd09e710ceef32b9cb0dc42e7de2df4fe74d24d90938",
+          "quote": "Academic Appointments Professor, Medicine - Biomedical Informatics Research Professor, Biomedical Data Science Member, Bio-X",
+          "subject": "Mark Musen",
+          "observed": "2026-10-31T11:21:10+00:00",
+          "kind": "faculty_profile_appointment",
+          "qualification": "Original16July2019 appointment labels; historical source wording, not a transition date or new interval."
+        }
+      ],
+      "why_home_department": "Actual current named profile appointment block states Computational Medicine and BMDS professorships, with Bio-X/HAI. Preserve both ranked units as primary_unresolved and CompMed reporting-only. Older2019 source used Medicine-Biomedical Informatics Research wording; no unit-transition date or primary tenure line is inferred.",
+      "primary_unresolved": [
+        "Computational Medicine",
+        "Biomedical Data Science"
+      ]
+    },
+    "Curtis Langlotz": {
+      "home_department": "Radiology",
+      "also_home_departments": [
+        "Computational Medicine",
+        "Biomedical Data Science",
+        "HAI",
+        "Bio-X",
+        "Center for Artificial Intelligence in Medicine and Imaging"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/curtis-langlotz",
+          "sha256": "174d60dd005b84d60f077dc8c96ceda86f0ad470f5025ebf1d607b2ad75e6393",
+          "quote": "Academic Appointments Professor-Univ Med Line, Radiology Professor-Univ Med Line, Computational Medicine Professor-Univ Med Line, Department of Biomedical Data Science Senior Fellow, Institute for Human-Centered Artificial Intelligence (HAI) Member, Bio-X",
+          "subject": "Curtis Langlotz",
+          "observed": "2026-10-31T11:21:24+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://profiles.stanford.edu/curtis-langlotz",
+          "sha256": "174d60dd005b84d60f077dc8c96ceda86f0ad470f5025ebf1d607b2ad75e6393",
+          "quote": "Director, Center for Artificial Intelligence in Medicine and Imaging (2018 - Present)",
+          "subject": "Curtis Langlotz",
+          "observed": "2026-10-31T11:21:24+00:00",
+          "kind": "faculty_profile_appointment",
+          "qualification": "Captured administrative role only; no new continuous interval."
+        }
+      ],
+      "why_home_department": "Actual named current appointment block states Radiology, CompMed and BMDS professorships, explicitly University Medical Line. Preserve all ranked candidates as primary_unresolved with Radiology reporting-only. Retain institute/center roles without inferring a regular tenure line or continuous leadership interval; prior HAI Associate Director role ending2025 is not current.",
+      "primary_unresolved": [
+        "Radiology",
+        "Computational Medicine",
+        "Biomedical Data Science"
+      ]
+    },
+    "Hae Young Noh": {
+      "home_department": "Civil and Environmental Engineering",
+      "also_home_departments": [
+        "Bio-X",
+        "Wu Tsai Human Performance Alliance"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/hae-young-noh",
+          "sha256": "7abe7b32e5ec8723004793022ce4251d5c6a8fbf2ef52b25aca09c6716c91636",
+          "quote": "Academic Appointments Professor, Civil and Environmental Engineering Member, Bio-X Member, Wu Tsai Human Performance Alliance",
+          "subject": "Hae Young Noh",
+          "observed": "2026-10-31T11:22:17+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states CEE professorship and Bio-X/Wu Tsai memberships. No adviser metadata, rank-date or employment interval inference."
+    },
+    "David Lobell": {
+      "home_department": "Earth System Science",
+      "also_home_departments": [
+        "Freeman Spogli Institute for International Studies",
+        "Stanford Woods Institute for the Environment",
+        "Stanford Institute for Economic Policy Research",
+        "Precourt Institute for Energy",
+        "Stanford Data Science",
+        "Sustainability Data Science"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/david-lobell",
+          "sha256": "75a1412a353c8f6b9cc6c7558f84be6343f95c4f870e3b426faea6df6bdb041e",
+          "quote": "Academic Appointments Professor, Earth System Science Senior Fellow, Freeman Spogli Institute for International Studies Senior Fellow, Stanford Woods Institute for the Environment Senior Fellow, Stanford Institute for Economic Policy Research (SIEPR) Affiliate, Precourt Institute for Energy Member, Stanford Data Science Faculty Director, Sustainability Data Science",
+          "subject": "David Lobell",
+          "observed": "2026-10-31T11:22:42+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Earth System Science professorship and secondary fellowships/memberships and Sustainability Data Science faculty role. Named chairs are not academic departments; no tenure-line or interval inference."
+    },
+    "Dennis Wall": {
+      "home_department": "Clinical Informatics",
+      "also_home_departments": [
+        "Biomedical Data Science",
+        "Pediatrics",
+        "Psychiatry and Behavioral Sciences",
+        "Bio-X",
+        "HAI",
+        "Maternal & Child Health Research Institute",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/dennis-wall",
+          "sha256": "d78854b26b61495d00101d254cb2e9246ad28ffaec594e39f54ce5c156bc7b69",
+          "quote": "Academic Appointments Professor, Clinical Informatics Professor, Department of Biomedical Data Science Professor (By courtesy), Psychiatry and Behavioral Sciences Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI) Member, Maternal & Child Health Research Institute (MCHRI) Member, Wu Tsai Neurosciences Institute",
+          "subject": "Dennis Wall",
+          "observed": "2026-10-31T11:23:06+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://profiles.stanford.edu/dennis-wall",
+          "sha256": "d78854b26b61495d00101d254cb2e9246ad28ffaec594e39f54ce5c156bc7b69",
+          "quote": "Dennis Wall Professor of Pediatrics (Clinical Informatics), of Biomedical Data Science and, by courtesy, of Psychiatry and Behavioral Sciences",
+          "subject": "Dennis Wall",
+          "observed": "2026-10-31T11:23:06+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Clinical Informatics and BMDS professorships and Psychiatry/Behavioral Sciences by courtesy. Title explicitly places Clinical Informatics in Pediatrics, retained as parent unit. Preserve both ranked study-unit candidates as primary_unresolved and Clinical Informatics reporting-only, with no formal primary or tenure-line inference.",
+      "primary_unresolved": [
+        "Clinical Informatics",
+        "Biomedical Data Science"
+      ]
+    },
+    "J. Christian Gerdes": {
+      "home_department": "Mechanical Engineering",
+      "also_home_departments": [
+        "Aeronautics and Astronautics"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/j-gerdes",
+          "sha256": "4276c0036ae5b10280e5314c242a2da4d6b27e96da483bd430cca7e57770c1f6",
+          "quote": "Academic Appointments Emeritus Faculty, Acad Council, Mechanical Engineering",
+          "subject": "J. Christian Gerdes",
+          "observed": "2026-10-31T11:23:09+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://web.archive.org/web/20160214210407id_/https://profiles.stanford.edu/j-gerdes",
+          "sha256": "4ca41bb72c317dfa497b67ddef7388f048073a9cce4f072124689bed70b6d579",
+          "quote": "Academic Appointments Professor, Mechanical Engineering Professor (By courtesy), Aeronautics and Astronautics",
+          "subject": "J. Christian Gerdes",
+          "observed": "2026-10-27T13:01:44",
+          "kind": "faculty_profile_appointment",
+          "qualification": "Original14February2016 courtesy appointment context only; current source says ME Emeritus."
+        }
+      ],
+      "why_home_department": "Current named official appointment block qualifies ME as Emeritus. Actual14February2016 profile separately explicitly states AA by courtesy; preserve that dated existing secondary affiliation, without current continuity or a retirement/end-date inference."
+    },
+    "John M. Cioffi": {
+      "home_department": "EE",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/john-cioffi",
+          "sha256": "4866a581be11b4ef46332a00afab2bc88ca8793a1f8afa841c9ac07c4c282ab9",
+          "quote": "Academic Appointments Professor Emeritus-Hourly, Electrical Engineering",
+          "subject": "John M. Cioffi",
+          "observed": "2026-10-31T11:23:15+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Professor Emeritus-Hourly in EE. Preserve both Emeritus and Hourly qualifications; named chair is not a department and supplies no retirement/end date or regular active tenure line."
+    },
+    "Eric Darve": {
+      "home_department": "Mechanical Engineering",
+      "also_home_departments": [
+        "CS",
+        "Bio-X",
+        "Institute for Computational and Mathematical Engineering"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/eric-darve",
+          "sha256": "52220778047568d9ed2759cfd425989c353f8c8a05a4f2d7d0c0507d17bcfe80",
+          "quote": "Academic Appointments Professor, Mechanical Engineering Professor (By courtesy), Computer Science Member, Bio-X Member, Institute for Computational and Mathematical Engineering (ICME)",
+          "subject": "Eric Darve",
+          "observed": "2026-10-31T11:23:45+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states ME professorship and CS by courtesy, plus Bio-X/ICME. ICME administrative direction is not a department or new tenure line."
+    },
+    "Mirabela Rusu": {
+      "home_department": "Radiology",
+      "also_home_departments": [
+        "Urology",
+        "Biomedical Data Science",
+        "Bio-X",
+        "Maternal & Child Health Research Institute",
+        "Stanford Cancer Institute",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/mirabela-rusu",
+          "sha256": "5fd70067bbe22dea3684c54364b9cac81c7de1206eb43807784d15b4002f33ff",
+          "quote": "Academic Appointments Assistant Professor, Radiology Assistant Professor (By courtesy), Urology Assistant Professor (By courtesy), Department of Biomedical Data Science Member, Bio-X Member, Maternal & Child Health Research Institute (MCHRI) Member, Stanford Cancer Institute Member, Wu Tsai Neurosciences Institute",
+          "subject": "Mirabela Rusu",
+          "observed": "2026-10-31T11:24:08+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named profile states Radiology professorship and Urology/BMDS by courtesy, with institutes retained. Integrative Biomedical Imaging Informatics is source specialty wording, not a new primary. Leave1August2026–31May2027 is not employment end."
+    },
+    "Simona Onori": {
+      "home_department": "Energy Science & Engineering",
+      "also_home_departments": [
+        "Precourt Institute for Energy"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/simona-onori",
+          "sha256": "837aa75d57ac6afcb17d35e060f9b6335110d15486305a8e48a158bae73def5e",
+          "quote": "Academic Appointments Professor, Energy Science & Engineering Senior Fellow, Precourt Institute for Energy",
+          "subject": "Simona Onori",
+          "observed": "2026-10-31T11:24:32+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Energy Science & Engineering professorship and Precourt fellowship. Institute affiliation is secondary, without new tenure-line or interval claims."
+    },
+    "Daniel Bruce Ennis": {
+      "home_department": "Radiology",
+      "also_home_departments": [
+        "Bioengineering",
+        "Bio-X",
+        "Cardiovascular Institute",
+        "Wu Tsai Human Performance Alliance",
+        "Maternal & Child Health Research Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/daniel-ennis",
+          "sha256": "fa21bde66d3e9cec3e577474d36755c1b9d9b3e2a99cb547f826b94a46b22306",
+          "quote": "Academic Appointments Professor, Radiology Professor (By courtesy), Bioengineering Member, Bio-X Member, Cardiovascular Institute Member, Wu Tsai Human Performance Alliance Member, Maternal & Child Health Research Institute (MCHRI)",
+          "subject": "Daniel Bruce Ennis",
+          "observed": "2026-10-31T11:24:57+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://profiles.stanford.edu/daniel-ennis",
+          "sha256": "fa21bde66d3e9cec3e577474d36755c1b9d9b3e2a99cb547f826b94a46b22306",
+          "quote": "Daniel Bruce Ennis Professor of Radiology (Veterans Affairs) and, by courtesy, of Bioengineering",
+          "subject": "Daniel Bruce Ennis",
+          "observed": "2026-10-31T11:24:57+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Radiology professorship, Bioengineering by courtesy and institute memberships. Title qualifies Radiology as Veterans Affairs; preserve this source qualification without inferring another academic primary or appointment interval."
+    },
+    "Jason Alan Fries": {
+      "home_department": "Biomedical Data Science",
+      "also_home_departments": [
+        "Computational Medicine"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/jason-fries",
+          "sha256": "1caca87a65b68b58870e9d4c0dfc6acdb16e8aca010562048ae49a40de65d68d",
+          "quote": "Academic Appointments Assistant Professor, Department of Biomedical Data Science Assistant Professor, Computational Medicine",
+          "subject": "Jason Alan Fries",
+          "observed": "2026-10-31T11:25:25+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block explicitly states ranked BMDS and CompMed. Preserve both as primary_unresolved with BMDS reporting-only, rather than claiming an unstated primary or tenure line.",
+      "primary_unresolved": [
+        "Biomedical Data Science",
+        "Computational Medicine"
+      ]
+    },
+    "Geoffrey Sonn": {
+      "home_department": "Urology",
+      "also_home_departments": [
+        "Radiology",
+        "Bio-X",
+        "Maternal & Child Health Research Institute",
+        "Stanford Cancer Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/geoffrey-sonn",
+          "sha256": "6eb14de1c42053ba478452ede09fa9902b13e45e8ce75c47dd92115450400a78",
+          "quote": "Academic Appointments Professor-Univ Med Line, Urology Professor-Univ Med Line (By courtesy), Radiology Member, Bio-X Member, Maternal & Child Health Research Institute (MCHRI) Member, Stanford Cancer Institute",
+          "subject": "Geoffrey Sonn",
+          "observed": "2026-10-31T11:25:50+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://profiles.stanford.edu/geoffrey-sonn",
+          "sha256": "6eb14de1c42053ba478452ede09fa9902b13e45e8ce75c47dd92115450400a78",
+          "quote": "Geoffrey Sonn Cortlandt T. Hill Memorial Professor and Professor, by courtesy, of Radiology (Body MRI) Urology",
+          "subject": "Geoffrey Sonn",
+          "observed": "2026-10-31T11:25:50+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Urology University Medical Line professorship and Radiology by courtesy on the same line. Preserve those qualifications and memberships without a regular tenure-line upgrade. Body MRI specialty is secondary source context."
+    },
+    "Jan Vondrak": {
+      "home_department": "Mathematics",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/jan-vondrak",
+          "sha256": "34a88f892f7d2e9fafa03a61cfb1fa529183ba43e855349cd62cf576c859f5b2",
+          "quote": "Academic Appointments Professor, Mathematics",
+          "subject": "Jan Vondrak",
+          "observed": "2026-10-31T11:26:14+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block explicitly states Mathematics professorship. No inference from adviser names or new period."
+    },
+    "Bruce Daniel": {
+      "home_department": "Radiology",
+      "also_home_departments": [
+        "Bioengineering",
+        "Bio-X",
+        "Wu Tsai Human Performance Alliance",
+        "Stanford Cancer Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/bruce-daniel",
+          "sha256": "49c0b133a251899a59d14f38006ac591119762ab1e85717d7487212e0c388f3d",
+          "quote": "Academic Appointments Professor, Radiology Professor (By courtesy), Bioengineering Member, Bio-X Member, Wu Tsai Human Performance Alliance Member, Stanford Cancer Institute",
+          "subject": "Bruce Daniel",
+          "observed": "2026-10-31T11:27:17+00:00",
+          "kind": "faculty_profile_appointment"
+        },
+        {
+          "url": "https://profiles.stanford.edu/bruce-daniel",
+          "sha256": "49c0b133a251899a59d14f38006ac591119762ab1e85717d7487212e0c388f3d",
+          "quote": "Bruce Daniel Professor of Radiology (Body Imaging) and, by courtesy, of Bioengineering",
+          "subject": "Bruce Daniel",
+          "observed": "2026-10-31T11:27:17+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Radiology professorship and Bioengineering by courtesy, plus institute memberships. Body Imaging is specialty context; no new academic primary or interval."
+    },
+    "Steven Hartley Collins": {
+      "home_department": "Mechanical Engineering",
+      "also_home_departments": [
+        "Bioengineering",
+        "Bio-X",
+        "HAI",
+        "Wu Tsai Human Performance Alliance",
+        "Wu Tsai Neurosciences Institute"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/steven-collins",
+          "sha256": "1d1753d17732bdeb80a46809d3d86a1af601c922f76f92c1f366211ca986c81a",
+          "quote": "Academic Appointments Associate Professor, Mechanical Engineering Associate Professor (By courtesy), Bioengineering Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI) Member, Wu Tsai Human Performance Alliance Member, Wu Tsai Neurosciences Institute",
+          "subject": "Steven Hartley Collins",
+          "observed": "2026-10-31T11:27:41+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states ME professorship and Bioengineering by courtesy. Preserve all institute memberships; no new tenure line or period."
+    },
+    "George Papanicolaou": {
+      "home_department": "Mathematics",
+      "also_home_departments": [
+        "Institute for Computational and Mathematical Engineering"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/george-papanicolaou",
+          "sha256": "2d1eb6223ea0fb109f98d77079f9773cb65ec1c8221066d9de90cdedbe310846",
+          "quote": "Academic Appointments Professor, Mathematics Member, Institute for Computational and Mathematical Engineering (ICME)",
+          "subject": "George Papanicolaou",
+          "observed": "2026-10-31T11:28:05+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states Mathematics professorship and ICME membership. Named chair is not a separate department; no new interval."
+    },
+    "Mohsen Bayati": {
+      "home_department": "Operations, Information & Technology",
+      "also_home_departments": [
+        "EE",
+        "Radiation Oncology",
+        "Radiation Oncology - Radiation Therapy",
+        "Bio-X",
+        "HAI"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/mohsen-bayati",
+          "sha256": "314f89071bb6fde4bbfdf294ba49174879fdf998a4bc4ba89954b58f21472cf1",
+          "quote": "Academic Appointments Professor, Operations, Information & Technology Professor (By courtesy), Electrical Engineering Professor (By courtesy), Radiation Oncology - Radiation Therapy Member, Bio-X Faculty Affiliate, Institute for Human-Centered Artificial Intelligence (HAI)",
+          "subject": "Mohsen Bayati",
+          "observed": "2026-10-31T11:28:29+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states OIT professorship and EE/Radiation Oncology-Radiation Therapy by courtesy. Preserve parent and specialty labels with their courtesy qualification, Bio-X and HAI. Partial leave through31December2026 is not employment end."
+    },
+    "Madeleine Udell": {
+      "home_department": "Management Science and Engineering",
+      "also_home_departments": [
+        "EE",
+        "Bio-X",
+        "Institute for Computational and Mathematical Engineering"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/madeleine-udell",
+          "sha256": "4840cf79cf417feff9c365dc1d67eeb3e3553383420a0f39ad26710c916ce715",
+          "quote": "Academic Appointments Associate Professor, Management Science and Engineering Associate Professor (By courtesy), Electrical Engineering Member, Bio-X Member, Institute for Computational and Mathematical Engineering (ICME)",
+          "subject": "Madeleine Udell",
+          "observed": "2026-10-31T11:28:35+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states MS&E professorship and EE by courtesy; retain Bio-X/ICME. No new tenure-line or appointment interval."
+    },
+    "Kincho Law": {
+      "home_department": "Civil and Environmental Engineering",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/kincho-law",
+          "sha256": "236a411608c825dc687a8d965cb0794ccfe3e0e5d2793dc4f5f49d47272aa724",
+          "quote": "Academic Appointments Professor, Civil and Environmental Engineering",
+          "subject": "Kincho Law",
+          "observed": "2026-10-31T11:29:07+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named official appointment block explicitly states CEE professorship. No inference from adviser names, degree fields or new period."
+    },
+    "Iro Armeni": {
+      "home_department": "Civil and Environmental Engineering",
+      "also_home_departments": [
+        "CS"
+      ],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/iro-armeni",
+          "sha256": "8535ac6466bd403832d8d0a0501f78cb91fc8a89c54cf838fa04b2b798a77292",
+          "quote": "Academic Appointments Assistant Professor, Civil and Environmental Engineering Assistant Professor (By courtesy), Computer Science",
+          "subject": "Iro Armeni",
+          "observed": "2026-10-31T11:29:11+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states CEE professorship and CS by courtesy. Preserve courtesy as secondary, without a new tenure line or interval."
+    },
+    "Todd Walter": {
+      "home_department": "Aeronautics and Astronautics",
+      "also_home_departments": [],
+      "home_department_evidence": [
+        {
+          "url": "https://profiles.stanford.edu/todd-walter",
+          "sha256": "21353089890bf531eb2c996cfdde8ceb0e758341e51d7bc1714556b6a12e5eb7",
+          "quote": "Academic Appointments Professor-Research, Aeronautics and Astronautics",
+          "subject": "Todd Walter",
+          "observed": "2026-10-31T11:29:33+00:00",
+          "kind": "faculty_profile_appointment"
+        }
+      ],
+      "why_home_department": "Actual named appointment block states AA Research professorship. Preserve Research qualification; no ordinary tenure-line, rank-date or interval inference."
     }
   },
   "privateEvidenceIds": {
@@ -2845,15 +4268,82 @@
     "Marco Pavone": 3629,
     "Daniel Rubin": 3630,
     "Serena Yeung-Levy": 3631,
-    "Mert Pilanci": 3632
+    "Mert Pilanci": 3632,
+    "Fredrik Kjolstad": 3633,
+    "Jiajun Wu": 3634,
+    "Adam Bouland": 3635,
+    "Carlos Guestrin": 3636,
+    "Tatsunori Hashimoto": 3637,
+    "Emily Fox": 3638,
+    "Scott Linderman": 3639,
+    "Jay McClelland": 3640,
+    "Nicholas Haber": 3641,
+    "Monroe Kennedy III": 3642,
+    "Sanmi Koyejo": 3643,
+    "Ellen Vitercik": 3644,
+    "Diyi Yang": 3645,
+    "Azalia Mirhoseini": 3646,
+    "Ram Rajagopal": 3647,
+    "Dustin Schroeder": 3648,
+    "David Tse": 3649,
+    "Tsachy Weissman": 3650,
+    "Daniel Ho": 3651,
+    "Tselil Schramm": 3652,
+    "Hariharan Subramonyam": 3653,
+    "Vasilis Syrgkanis": 3654,
+    "Ehsan Adeli": 3655,
+    "Emily Alsentzer": 3656,
+    "Yejin Choi": 3657,
+    "Emma Dauterman": 3658,
+    "Mark Zhandry": 3659,
+    "Judith Fan": 3660,
+    "Tobias Gerstenberg": 3661,
+    "Sherri Rose": 3662,
+    "Mac Schwager": 3663,
+    "Mark Cutkosky": 3664,
+    "Jeremy Bailenson": 3665,
+    "Amin Saberi": 3666,
+    "Jeffrey Hancock": 3667,
+    "Peter Glynn": 3668,
+    "Lexing Ying": 3669,
+    "Itai Ashlagi": 3670,
+    "Mark Musen": 3671,
+    "Curtis Langlotz": 3672,
+    "Hae Young Noh": 3673,
+    "David Lobell": 3674,
+    "Dennis Wall": 3675,
+    "J. Christian Gerdes": 569,
+    "John M. Cioffi": 3676,
+    "Eric Darve": 3677,
+    "Mirabela Rusu": 3678,
+    "Simona Onori": 3679,
+    "Daniel Bruce Ennis": 3680,
+    "Jason Alan Fries": 3681,
+    "Geoffrey Sonn": 3682,
+    "Jan Vondrak": 3683,
+    "Bruce Daniel": 3684,
+    "Steven Hartley Collins": 3685,
+    "George Papanicolaou": 3686,
+    "Mohsen Bayati": 3687,
+    "Madeleine Udell": 3688,
+    "Kincho Law": 3689,
+    "Iro Armeni": 3690,
+    "Todd Walter": 3691
   },
-  "otherHomeRowsConserved": 155,
+  "otherHomeRowsConserved": 95,
   "otherCanonicalEvidenceViewsConserved": 19,
-  "otherCanonicalHomeDecisionsConserved": 35,
+  "otherCanonicalHomeDecisionsConserved": 34,
+  "otherCanonicalEvidenceRowsConserved": 3537,
+  "newPrivateHomeDecisions": 149,
+  "supersededExistingHomeDecisions": 1,
   "canonicalHomeSha256": "801556a9b3bc817736c9ac76720dc020c3d8760ff65279c154ef655c901a4282",
   "canonicalSourceWrites": 0,
   "independentAuditVerdicts": 0,
   "sourceQualityFollowups": [
+    {
+      "name": "Alex Aiken",
+      "issue": "Official CS card header adds Particle Physics and Astrophysics/Photon Science professorships, while named bio and owned homepage corroborate CS only. Exact conflicting header retained; two secondary appointments remain unconfirmed pending further appointment-source verification."
+    },
     {
       "name": "Andrew Ng",
       "issue": "Accepted census PI-basis metadata quote names Stefano Ermon, while same-name administrative profile supplies no CS appointment. Historical CS home supported separately; advising/identity eligibility requires its own source verification."
