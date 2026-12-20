@@ -289,6 +289,15 @@ def apply_reviewed_homes(rows, overrides, normalize):
     return rows
 
 
+def merge_home_decisions(overrides, local):
+    """Local home fields replace old home choices, never a faculty exclusion."""
+    combined = {**overrides, **local}
+    for name, decision in overrides.items():
+        if decision.get('exclude'):
+            combined[name] = {**combined[name], 'exclude': True}
+    return combined
+
+
 def seed_reviewed_native_homes(rows, existing_pis, reviewed, school):
     """Retain an exact existing PI's sourced home when a census omits its key."""
     emitted = {row['name'] for row in rows}

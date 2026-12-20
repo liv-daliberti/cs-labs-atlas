@@ -19,7 +19,7 @@ import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
 import census_overrides as CO  # noqa: E402
 from cs_related_school import census_rows  # noqa: E402
-from home_departments_school import apply_reviewed_homes, seed_reviewed_native_homes  # noqa: E402
+from home_departments_school import apply_reviewed_homes, merge_home_decisions, seed_reviewed_native_homes  # noqa: E402
 
 HEX = re.compile(r'^[0-9a-f]{64}$')
 
@@ -123,8 +123,7 @@ def main(key):
     here = Path(__file__).resolve().parents[1] / 'hierarchy' / key / 'reviewed'   # this checkout's reviewed files win (a branch edit is live before landing)
     rev = here if here.is_dir() and (here / 'home-department-rules.json').exists() else P.school_part(key, 'reviewed')
     rules = _read(rev / 'home-department-rules.json', {})
-    decisions = dict(CO.section(key))   # hand decisions of this stage (home_department + home_department_evidence + primary_stated | primary_unresolved)
-    decisions.update(_read(rev / 'home-department-decisions.json', {}))
+    decisions = merge_home_decisions(CO.section(key), _read(rev / 'home-department-decisions.json', {}))
     centers = set(rules.get('centers') or [])
     computing = list(S.field(cfg, 'census.computing_departments') or [])
     rows = census_rows(_read(P.data('census-faculty.json', key), None)) + census_rows(_read(P.data('census-additions.json', key), []))

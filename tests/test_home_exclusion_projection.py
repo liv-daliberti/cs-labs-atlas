@@ -1,6 +1,6 @@
 """Reviewed faculty exclusions also govern the generated home inventory."""
 import home_departments_released as H
-from home_departments_school import seed_reviewed_native_homes
+from home_departments_school import merge_home_decisions, seed_reviewed_native_homes
 
 
 def test_stale_positive_census_flag_cannot_restore_excluded_home():
@@ -22,3 +22,13 @@ def test_old_native_pi_cannot_reseed_a_reviewed_exclusion():
                  'Retained Alex': dict(home_department='CSD')}
     seed_reviewed_native_homes(rows, native, decisions, 'fixture')
     assert [row['name'] for row in rows] == ['Retained Alex']
+
+
+def test_local_home_choice_cannot_erase_an_existing_faculty_exclusion():
+    override = {'Alex': dict(exclude=True, home_department='CSD', primary_stated=True)}
+    local = {'Alex': dict(home_department='ECE', primary_unresolved=['ECE', 'CSD'])}
+    combined = merge_home_decisions(override, local)
+    assert combined['Alex']['exclude'] is True
+    assert combined['Alex']['home_department'] == 'ECE'
+    assert 'primary_stated' not in combined['Alex']
+    assert 'exclude' not in local['Alex']
