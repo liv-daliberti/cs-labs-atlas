@@ -134,7 +134,8 @@ def stage_board(school, evaluate=None, through=None):
     return dict(school=school, data_root=str(P.CODE), hierarchy=str(P.HIERARCHY), code_commit=code_commit(),
                 stages=rows, next_stage=eligible[0]['stage'] if eligible else None,
                 requested_through=through,
-                requested_ready=all(r['gate'] == 'pass' and not r['findings'] for r in rows),
+                requested_ready=all(r['gate'] == 'pass' and not r['findings'] and not results[r['stage']].get('open')
+                                    and not results[r['stage']].get('waived_items') and not results[r['stage']].get('waiver') for r in rows),
                 native_ready=all(n in complete for n in GATES),
                 research_ready=all(n in complete for n in range(10)),
                 publication_note='Stage 10 is the formal research release. A separately verified interim website snapshot is a distinct milestone.')
@@ -621,7 +622,12 @@ def finish_stage06(school, directory, evaluate=None):
     if seal.get('through') != 6 or not state.get('ready_for_reviews') or resume_index(state) != len(state.get('phase_names', OUTPUTS)):
         raise ValueError('Finish requires a certified stages0-6 candidate with unchanged outputs')
     evaluate = evaluate or stage_gate.evaluate
-    state['final_gates'] = {str(n): evaluate(school, str(n)) for n in range(7)}
+    state['final_gates'] = {}
+    for n in range(7):
+        try:
+            state['final_gates'][str(n)] = evaluate(school, str(n))
+        except (OSError, ValueError, KeyError) as exc:
+            state['final_gates'][str(n)] = dict(gate='fail', open=1, items=['Gate evaluation failed: ' + str(exc)])
     passed = all(g.get('gate') == 'pass' and not g.get('open') and not g.get('waived_items') and not g.get('waiver')
                  for g in state['final_gates'].values())
     state.update(status='ready_for_promotion' if passed else 'review_failed')

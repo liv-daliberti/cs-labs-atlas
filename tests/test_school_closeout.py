@@ -446,3 +446,23 @@ def test_stage06_draw_refuses_to_write_a_canonical_audit_store(case, monkeypatch
     with pytest.raises(ValueError, match='private evidence-store copy'):
         C.draw_once('u', case.out, 'preparer')
     assert not (case.out / 'draw-original.json').exists()
+
+
+def test_stage06_finish_collects_all_gates_when_one_cannot_be_measured(case, monkeypatch):
+    monkeypatch.setattr(C.P, 'SCRATCH', case.data.parent)
+    case.seal['through'] = 6
+    C.write(case.out / 'inputs.json', case.seal)
+    C.worker('u', case.out, run=case.run, evaluate=passing)
+    C.certify('u', case.out, run=terminal())
+    seen = []
+
+    def missing(school, stage):
+        seen.append(stage)
+        if stage == '3':
+            raise FileNotFoundError('Current lab evidence missing')
+        return passing(school, stage)
+
+    state = C.finish_stage06('u', case.out, missing)
+    assert seen == [str(n) for n in range(7)]
+    assert state['status'] == 'review_failed'
+    assert 'Current lab evidence missing' in state['final_gates']['3']['items'][0]
