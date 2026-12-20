@@ -1,10 +1,12 @@
 # Current accepted Stage 3 and 4 status
 
-Measured 2026-12-20T10:41:21.530948+00:00; code `d0240b767b0c441ba547248bff116fecffe3595f`; Slurm33027133.
+Measured 2026-12-20T12:19:43.646584+00:00; code `d38e95b295b9f18f9351ec36259bf04f947c1a1d`; Slurm33027872.
 
-All105 schools pass the native Stage4 gate.88 pass the native Stage3 gate;81 have both passing Stage3 and current independent homes/websites audits.24 still lack this combined coverage. These are bounded gate/audit measurements, not a new source-quality review of every historical claim. Known source follow-ups remain open.
+All105 schools pass the native Stage4 gate. 88 pass the native Stage3 gate; 81 have both passing Stage3 and current independent homes/websites audits. 24 still lack this combined coverage. These bounded gate/audit measurements do not newly approve every historical source claim. Known source follow-ups remain open.
 
-Oxford now passes Stages3/4 and both independent audits after all177 website contexts were reworked and the final independent50-person website sample found0 source-established errors. Qualified shared, historical, emeritus and access-limited sources remain explicit. The original five-failure audit is preserved.
+Berkeley: nine source-backed home/affiliation corrections are locally integrated, including the proven Goldberg department error. The other204 home records and4107 evidence rows are conserved. All required checks passed, including10128 tests. A fresh50/213 home-audit sample has no verdicts and must be reviewed by a different actual reviewer; Berkeley remains open. Three reporting-home choices changed, including two removals of unsupported subdivision precision; these are not three proven wrong academic departments.
+
+Stanford: the full245-row home source repair is integrated; fresh independent home review remains open. MIT: the292-row website source rework remains private and incomplete. Neither is counted complete by those source-authoring steps alone.
 
 | School | Stage3 gate | Stage4 gate | Homes audit open | Website audit open | Gate and current audit coverage |
 | --- | --- | --- | ---: | ---: | --- |
@@ -114,12 +116,4 @@ Oxford now passes Stages3/4 and both independent audits after all177 website con
 | ucl | fail | pass | 1 | 0 | open |
 | umn | pass | pass | 0 | 0 | pass |
 
-CMU homes still require whole496-row source rework after3 proven wrong homes. Stanford now has all245 home contexts actually read, frozen and adopted through native evidence records and the full home generator;49 reporting-home choices changed. All3503 unrelated evidence rows and the old failed audit history were preserved. The fresh50-person native home audit has0 verdicts and requires a different actual reviewer. Its home class remains open; no independent approval or school completion is claimed.
-
-MIT six home-only source corrections are accepted and generated:298 rows,292 otherwise unchanged. This correctly makes its old home audit stale for6 rows; a different reviewer must perform the fresh current-population audit. Its website audit remains missing. Stanford website audit is now current:48 source passes and2 source errors repaired, with retained source leads still qualified. Berkeley, Chicago and Hopkins home/source follow-ups remain open; see their reports.
-
-Input monitoring observed zero errors and zero concurrent reviewed-input changes. Store-backed audit reads made no table changes. The16 active reviewed-directory routes remain intact. Source inputs are committed-main snapshots; generated/raw data and stores are observed live, not globally frozen. Original baselines are preserved.
-
-The Stanford source update also declares six source-established academic home units, separates archive observation dates from retrieval dates, fixes a stale first-listed marker on joint-home replacement, and corrects Andrew Ng’s effective advising citation to his own named supervisor role. The legacy same-name finance-profile pointer is not accepted as academic proof; his verified owned academic homepage remains the website fallback. These source changes do not alter rank, eligibility, identity bindings or appointment periods. The105-school counts above are refreshed from accepted main after the Stanford source integration; zero read errors or concurrent reviewed-input changes were observed.
-
-MIT’s private independent website sample has now recorded3 source-established page-kind errors (owned lab/group pages labeled as PI-homepage fallbacks),0 passes and47 pending verdicts. The required whole292-row source rework has started, with personal-path, shared-host, historical/closing-lab and source-scoped access qualifications preserved. These private findings do not make MIT independently approved or change the accepted counts above.
+The all-school goal remains active. Local source integration does not publish or deploy a website release.
