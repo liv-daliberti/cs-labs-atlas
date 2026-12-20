@@ -1,0 +1,56 @@
+{
+  "tested_commit": "c35675db7478e9bca64d72da67364812f073ce13",
+  "job": 33032416,
+  "checks": [
+    {
+      "check": "preflight",
+      "exit_code": 0,
+      "file": "workflow-validation-33032416.preflight.log",
+      "sha256": "439b473c659996ff863056b08f6d053ce06a6f75385402f90b612607653b5aa0"
+    },
+    {
+      "check": "focused",
+      "exit_code": 0,
+      "file": "workflow-validation-33032416.focused.log",
+      "sha256": "9ee95968d2ae0a9ee9e96af0e6aa1d5cfc244b2be2a96b6950a50f4745a7f4b9"
+    },
+    {
+      "check": "test",
+      "exit_code": 0,
+      "file": "workflow-validation-33032416.test.log",
+      "sha256": "3778ba74a0388e869b5b447668df94514f87a2cd147d6632c17905186798ad45"
+    },
+    {
+      "check": "lint",
+      "exit_code": 0,
+      "file": "workflow-validation-33032416.lint.log",
+      "sha256": "6a529111f335ab229f59d5a3db517766e624f3e8fe1bec19f6ac0e4b1a38755f"
+    },
+    {
+      "check": "charters",
+      "exit_code": 0,
+      "file": "workflow-validation-33032416.charters.log",
+      "sha256": "500948acabf46027048646e888395121ea6832f5fd82028f2e20979215ff73c5"
+    }
+  ],
+  "focused_tests": 166,
+  "full_tests": {
+    "passed": 10165,
+    "skipped": 29,
+    "failed": 0
+  },
+  "earlier_attempt": {
+    "job": 33032306,
+    "test_exit": 1,
+    "passed": 10156,
+    "skipped": 29,
+    "failed": 1,
+    "failure": "Test runner omitted required code-snapshot bootstrap; source/data assertions passed. Fixed by an immutable snapshot with its own real Git index and read-only existing objects.",
+    "file": "repository-checks-33032306.test.log",
+    "sha256": "01b12c9203f6515125b281ae2e1d04d7f798292f53508db87973d2846b307da2"
+  },
+  "scope": "Released-school private stages0-6 path, environment preflight, fixed final samples, preservation, strict zero-open/no-waiver finish and outcome metrics. Does not approve scientific source corrections or canonical promotion.",
+  "post_test_changes": "Only documentation and EPFL report/source-batch utility/data files; the tested tools/school_closeout.py implementation remains unchanged.",
+  "scientific_inputs_changed_by_validation": false,
+  "canonical_promoted": false
+}

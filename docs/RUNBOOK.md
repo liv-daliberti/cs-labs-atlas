@@ -311,6 +311,10 @@ closeout retains its onboarding restriction.
    audit operations. Never use that override to record scientific repairs.
    Existing draw files and private audit history are preserved; a repeat resumes
    the original draws. Reuse unchanged source facts, never old final verdicts.
+   Keep the code checkout pinned from sealing through `finish`; write final
+   review reports during the run and commit them after finishing. A report-only
+   commit is not a reason to rebuild native data: use the sealed code snapshot
+   for outstanding certify/draw/finish commands.
 6. Independently judge the samples using the existing audit tools, then run
    `finish`. A failing audit remains a failure and starts a new finite repair
    batch. Passing candidate gates produce `ready_for_promotion`, not publication.
