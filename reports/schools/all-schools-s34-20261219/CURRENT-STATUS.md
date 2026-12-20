@@ -1,6 +1,6 @@
 # Current accepted Stage 3 and 4 status
 
-Measured 2026-12-20T08:03:45.947945+00:00; code `56908c8e15c7c9539e6a86dcddf849955b64acb0`; Slurm33025366.
+Measured 2026-12-20T10:41:21.530948+00:00; code `d0240b767b0c441ba547248bff116fecffe3595f`; Slurm33027133.
 
 All105 schools pass the native Stage4 gate.88 pass the native Stage3 gate;81 have both passing Stage3 and current independent homes/websites audits.24 still lack this combined coverage. These are bounded gate/audit measurements, not a new source-quality review of every historical claim. Known source follow-ups remain open.
 
@@ -120,4 +120,6 @@ MIT six home-only source corrections are accepted and generated:298 rows,292 oth
 
 Input monitoring observed zero errors and zero concurrent reviewed-input changes. Store-backed audit reads made no table changes. The16 active reviewed-directory routes remain intact. Source inputs are committed-main snapshots; generated/raw data and stores are observed live, not globally frozen. Original baselines are preserved.
 
-The Stanford source update also declares six source-established academic home units, separates archive observation dates from retrieval dates, fixes a stale first-listed marker on joint-home replacement, and corrects Andrew Ng’s effective advising citation to his own named supervisor role. The legacy same-name finance-profile pointer is not accepted as academic proof; his verified owned academic homepage remains the website fallback. These source changes do not alter rank, eligibility, identity bindings or appointment periods. The105-school counts above remain the dated measurement, pending a post-integration refresh.
+The Stanford source update also declares six source-established academic home units, separates archive observation dates from retrieval dates, fixes a stale first-listed marker on joint-home replacement, and corrects Andrew Ng’s effective advising citation to his own named supervisor role. The legacy same-name finance-profile pointer is not accepted as academic proof; his verified owned academic homepage remains the website fallback. These source changes do not alter rank, eligibility, identity bindings or appointment periods. The105-school counts above are refreshed from accepted main after the Stanford source integration; zero read errors or concurrent reviewed-input changes were observed.
+
+MIT’s private independent website sample has now recorded3 source-established page-kind errors (owned lab/group pages labeled as PI-homepage fallbacks),0 passes and47 pending verdicts. The required whole292-row source rework has started, with personal-path, shared-host, historical/closing-lab and source-scoped access qualifications preserved. These private findings do not make MIT independently approved or change the accepted counts above.
