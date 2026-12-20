@@ -1,0 +1,99 @@
+{
+ "written_at": "2026-12-20T17:53:11.415808+00:00",
+ "status": "partial_incomplete",
+ "task": "BERKELEY-HOMES-FINAL-RELEASE-1220",
+ "school": "berkeley",
+ "class_name": "homes",
+ "source_commit": "8bdd0ce765dffd9ae007bb8277d40e4d15082afd",
+ "source_author": "codex-all-schools-s34-1219",
+ "worker": "codex-bounded-release-1220",
+ "reviewer": "codex-berkeley-final-release-1220",
+ "seed": "406c9e952fe1",
+ "sample_hash": "c119588e4a1f7cde",
+ "sample_size": 50,
+ "population_size": 213,
+ "verdicts_recorded": 45,
+ "passes": 45,
+ "failures": 0,
+ "pending_count": 5,
+ "pending_names": [
+  "Anne Collins",
+  "Giuseppe Loianno",
+  "Jiantao Jiao",
+  "John F. Canny",
+  "Zaijun Chen"
+ ],
+ "native_store": "/n/fs/resemble/homogenizing-science/schools/berkeley/store/evidence.sqlite",
+ "native_audit_run_id": 8,
+ "native_stored_doc_sha256": "757a2eb0ede6382736f849ece9a4dc75c47ff87afbcb30995729167fc35ec89c",
+ "canonical_homes_file": "/n/fs/resemble/homogenizing-science/schools/berkeley/derived/home-departments.json",
+ "canonical_homes_sha256_before": "340e1793826d6f5664744bb28e4b73916989950efb5cd46c7421456577afa471",
+ "canonical_homes_sha256_after": "340e1793826d6f5664744bb28e4b73916989950efb5cd46c7421456577afa471",
+ "population_unchanged": true,
+ "sample_unchanged": true,
+ "frozen_packet_sha256": "c2ca4d968dfd17e91227477a03f19671cdac6af196ffb629b30ed9c9d9763c08",
+ "findings": [
+  "homes audit: verdicts do not cover exactly the drawn sample"
+ ],
+ "counts": {
+  "audit_homes_rows": 213,
+  "audit_homes_sample": 50,
+  "audit_homes_failed": 0,
+  "audit_homes_seed": "406c9e952fe1"
+ },
+ "history": [
+  {
+   "audit_run_id": 4,
+   "written_at": "2026-12-20T05:37:17Z",
+   "seed": "e467018bd42a",
+   "sample_hash": "5d59498605c5354b",
+   "reviewer": "codex-all-schools-s34-1219",
+   "verdicts": 50,
+   "failures": 1,
+   "stored_doc_sha256": "b1a6c7621ac3ec721d9e7845cd7b278d76b405902cd34838baf67e948ba71a43"
+  },
+  {
+   "audit_run_id": 5,
+   "written_at": "2026-12-20T11:57:59Z",
+   "seed": "e2d11e2d2d73",
+   "sample_hash": "b41f35b6653f13c3",
+   "reviewer": null,
+   "verdicts": 0,
+   "failures": 0,
+   "stored_doc_sha256": "6d8e7ee99dc8e19287b7f781743bba3574f7ddeaefa9f2a1aac21324066c56bd"
+  },
+  {
+   "audit_run_id": 6,
+   "written_at": "2026-12-20T16:37:45Z",
+   "seed": "e2d11e2d2d73",
+   "sample_hash": "b41f35b6653f13c3",
+   "reviewer": "codex-berkeley-independent-1220",
+   "verdicts": 34,
+   "failures": 0,
+   "stored_doc_sha256": "0fd9c34792d2bb9b77b4a2271f6460ad0026595c4ebe1c79bf66563b6372b4dd"
+  },
+  {
+   "audit_run_id": 7,
+   "written_at": "2026-12-20T17:41:13Z",
+   "seed": "406c9e952fe1",
+   "sample_hash": "c119588e4a1f7cde",
+   "reviewer": null,
+   "verdicts": 0,
+   "failures": 0,
+   "stored_doc_sha256": "508bf25174cec02652a6af7668c88ce72ebd5597815be660000094e51bf494c6"
+  },
+  {
+   "audit_run_id": 8,
+   "written_at": "2026-12-20T17:53:11Z",
+   "seed": "406c9e952fe1",
+   "sample_hash": "c119588e4a1f7cde",
+   "reviewer": "codex-berkeley-final-release-1220",
+   "verdicts": 45,
+   "failures": 0,
+   "stored_doc_sha256": "757a2eb0ede6382736f849ece9a4dc75c47ff87afbcb30995729167fc35ec89c"
+  }
+ ],
+ "scientific_writes": false,
+ "alternatives_approved": false,
+ "release_approved": false
+}
