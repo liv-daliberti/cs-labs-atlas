@@ -1993,8 +1993,8 @@
   {
    "pi": "Nick Jaeger",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-19): The official ECE profile links only publications and the UBC researcher profile. The earlier address (mina.ubc.ca/nickj) is a member card inside the MiNa group site, not a site of Jaeger or of a group Jaeger leads.",
    "audited_at": "2026-12-19T06:32:09+00:00",
    "checks": [
     {
@@ -2081,16 +2081,12 @@
      ]
     },
     {
-     "source": "web_search_reviewed",
-     "url": "https://web.archive.org/web/20170904105359id_/http://mina.ubc.ca/nickj",
-     "at": "2026-12-19T19:59:39+00:00",
-     "sha256": "62b20da5786c574ae29de08066e14ecef8c0773b88fdf1942ecaa1717d022f19",
-     "name_quote": "Dr. Nicolas A. F. Jaeger",
-     "tie_quote": "PhD, MASc, BScEE Electrical and Computer Engineering The University of British Columbia",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (retain): Registered url http://mina.ubc.ca/nickj now answers with a UBC browser-verification challenge (live sha 08b484c9...; not worked around). The Wayback 2017-09-04 capture of the same address is the MiNa faculty page of Dr. Nicolas A. F. Jaeger (Nick Jaeger = Nicolas Jaeger; same ECE profile slug nicolas-jaeger and email <address omitted>). Url is the archived capture whose bytes carry the sha."
+     "source": "reviewed_absence_source",
+     "url": "https://ece.ubc.ca/nicolas-jaeger/",
+     "at": "2026-12-20T13:43:14+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5894143a08b89259175e405e205a480b2b841e810e1db9c5c53c66f069e34315",
+     "quote": "Nicolas Jaeger has been a Professor in the Department of Electrical and Computer Engineering at UBC since 1989"
     }
    ],
    "places_checked": [
@@ -2104,61 +2100,18 @@
    "checked_at": "2026-12-19T06:32:09+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://web.archive.org/web/20170904105359id_/http://mina.ubc.ca/nickj",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "web_search_reviewed",
-   "listed_on": "http://ece.ubc.ca/faculty/nicolas-jaeger",
-   "sha256": "62b20da5786c574ae29de08066e14ecef8c0773b88fdf1942ecaa1717d022f19",
-   "evidence": {
-    "url": "http://mina.ubc.ca/nickj",
-    "sha256": "881d2a6b3ac46b0e93295b3030eb0146823c81d8a9fa1a63055ff99e5e4e5740",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://web.archive.org/web/20170904105359id_/http://mina.ubc.ca/nickj",
-     "at": "2026-12-19T19:59:39+00:00",
-     "sha256": "62b20da5786c574ae29de08066e14ecef8c0773b88fdf1942ecaa1717d022f19",
-     "name_quote": "Dr. Nicolas A. F. Jaeger",
-     "tie_quote": "PhD, MASc, BScEE Electrical and Computer Engineering The University of British Columbia",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (retain): Registered url http://mina.ubc.ca/nickj now answers with a UBC browser-verification challenge (live sha 08b484c9...; not worked around). The Wayback 2017-09-04 capture of the same address is the MiNa faculty page of Dr. Nicolas A. F. Jaeger (Nick Jaeger = Nicolas Jaeger; same ECE profile slug nicolas-jaeger and email <address omitted>). Url is the archived capture whose bytes carry the sha."
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (retain): Registered url http://mina.ubc.ca/nickj now answers with a UBC browser-verification challenge (live sha 08b484c9...; not worked around). The Wayback 2017-09-04 capture of the same address is the MiNa faculty page of Dr. Nicolas A. F. Jaeger (Nick Jaeger = Nicolas Jaeger; same ECE profile slug nicolas-jaeger and email <address omitted>). Url is the archived capture whose bytes carry the sha.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "https://web.archive.org/web/20170904105359id_/http://mina.ubc.ca/nickj",
-    "rejected_url": null
-   },
-   "verification_quote": "Dr. Nicolas A. F. Jaeger",
-   "retained_review": {
-    "reviewer": "claude-s3-all-1219-apply",
-    "reviewed_on": "2026-12-19",
-    "why": "Owned page names the PI by a short form ('Dr. Nicolas A. F. Jaeger') the full-name verifier cannot match; official source https://web.archive.org/web/20210513035930id_/https://ece.ubc.ca/faculty/nicolas-jaeger binds it to the registered person ('Website: http://mina.ubc.ca/nickj'). Registered url http://mina.ubc.ca/nickj now answers with a UBC browser-verification challenge (live sha 08b484c9...; not worked around). The Wayback 2017-09-04 capture of the same address is the MiNa faculty page of Dr. Nicolas A. F. Jaeger (Nick Jaeger = Nicolas Jaeger; same ECE profile slug nicolas-jaeger and email <address omitted>). Url is the archived capture whose bytes carry the sha.",
-    "selected_url": "https://web.archive.org/web/20170904105359id_/http://mina.ubc.ca/nickj",
-    "selected_sha256": "62b20da5786c574ae29de08066e14ecef8c0773b88fdf1942ecaa1717d022f19",
-    "name_quote": "Dr. Nicolas A. F. Jaeger",
-    "tie_quote": "PhD, MASc, BScEE Electrical and Computer Engineering The University of British Columbia",
-    "binding_source": {
-     "url": "https://web.archive.org/web/20210513035930id_/https://ece.ubc.ca/faculty/nicolas-jaeger",
-     "sha256": "f535261762bddcd25e302601034d53a351225d41e20093a65edf306877188264",
-     "quote": "Website: http://mina.ubc.ca/nickj"
+   "rejected_url": "http://mina.ubc.ca/nickj",
+   "rejected_reason": "The official ECE profile links only publications and the UBC researcher profile. The earlier address (mina.ubc.ca/nickj) is a member card inside the MiNa group site, not a site of Jaeger or of a group Jaeger leads.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ece.ubc.ca/nicolas-jaeger/",
+     "sha256": "5894143a08b89259175e405e205a480b2b841e810e1db9c5c53c66f069e34315",
+     "quote": "Nicolas Jaeger has been a Professor in the Department of Electrical and Computer Engineering at UBC since 1989"
     }
-   },
-   "preserved_review_on_refresh": true
+   ]
   },
   {
    "pi": "Juri Jatskevich",
@@ -5521,15 +5474,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/",
-     "at": "2026-12-19T19:59:39+00:00",
+     "url": "https://web.archive.org/web/20241219043752id_/https://feel.ece.ubc.ca/",
+     "at": "2026-12-20T13:43:14+00:00",
      "sha256": "5798dbfddd735e87f971e757d6d06c5bca1f953c24a1b57c54d82046cf940a3f",
      "name_quote": "Flexible Electronics and Energy Lab (FEEL)",
      "tie_quote": "The University of British Columbia Vancouver campus",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (retain): Stored bytes are the Wayback capture https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/ ; live http://feel.ece.ubc.ca/ redirects to https (policy review) and https fetch failed (status -1), so Wayback was used. Lab page does not print the full name Peyman Servati; tie is the email <address omitted>, same as the official profile (\"<address omitted>\"). (address http://feel.ece.ubc.ca/; the stored copy read is https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/)"
+     "note": "Coordinator ownership review, not independent (retain): The official ECE profile says he leads FEEL. The stored live copy was a browser-check page, so the archived copy of the same address is used."
     }
    ],
    "places_checked": [
@@ -5546,7 +5499,7 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (retain): Stored bytes are the Wayback capture https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/ ; live http://feel.ece.ubc.ca/ redirects to https (policy review) and https fetch failed (status -1), so Wayback was used. Lab page does not print the full name Peyman Servati; tie is the email <address omitted>, same as the official profile (\"<address omitted>\"). (address http://feel.ece.ubc.ca/; the stored copy read is https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/)",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official ECE profile says he leads FEEL. The stored live copy was a browser-check page, so the archived copy of the same address is used.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -5554,7 +5507,7 @@
     "rejected_url": null
    },
    "website_note": {
-    "replaced_url": "https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/",
+    "replaced_url": "https://web.archive.org/web/20241219043752id_/https://feel.ece.ubc.ca/",
     "replaced_sha256": "5798dbfddd735e87f971e757d6d06c5bca1f953c24a1b57c54d82046cf940a3f",
     "replaced_kind": "lab_site",
     "found_via": "web_search_reviewed",
@@ -5571,15 +5524,15 @@
    "retained_review": {
     "reviewer": "claude-s3-all-1219-apply",
     "reviewed_on": "2026-12-19",
-    "why": "Owned page names the PI by a short form ('Flexible Electronics and Energy Lab (FEEL)') the full-name verifier cannot match; official source https://web.archive.org/web/20210513040144id_/https://ece.ubc.ca/faculty/peyman-servati binds it to the registered person ('Website: http://feel.ece.ubc.ca/'). Stored bytes are the Wayback capture https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/ ; live http://feel.ece.ubc.ca/ redirects to https (policy review) and https fetch failed (status -1), so Wayback was used. Lab page does not print the full name Peyman Servati; tie is the email <address omitted>, same as the official profile (\"<address omitted>\"). (address http://feel.ece.ubc.ca/; the stored copy read is https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/)",
-    "selected_url": "https://web.archive.org/web/20241219043752id_/http://feel.ece.ubc.ca/",
+    "why": "Owned page names the PI by a short form ('Flexible Electronics and Energy Lab (FEEL)') the full-name verifier cannot match; official source https://ece.ubc.ca/peyman-servati/ binds it to the registered person ('He is leading The Flexible Electronics and Energy Lab (FEEL)'). The official ECE profile says he leads FEEL. The stored live copy was a browser-check page, so the archived copy of the same address is used.",
+    "selected_url": "https://web.archive.org/web/20241219043752id_/https://feel.ece.ubc.ca/",
     "selected_sha256": "5798dbfddd735e87f971e757d6d06c5bca1f953c24a1b57c54d82046cf940a3f",
     "name_quote": "Flexible Electronics and Energy Lab (FEEL)",
     "tie_quote": "The University of British Columbia Vancouver campus",
     "binding_source": {
-     "url": "https://web.archive.org/web/20210513040144id_/https://ece.ubc.ca/faculty/peyman-servati",
-     "sha256": "e0a7ba9b518359bdbbc0aa2cbce428004686ad3b4bd4e0adcebceb1e7485c071",
-     "quote": "Website: http://feel.ece.ubc.ca/"
+     "url": "https://ece.ubc.ca/peyman-servati/",
+     "sha256": "dfe93eff9ff2712e0b1f192dbfa0c2da378f042407bd5df142003be03a055883",
+     "quote": "He is leading The Flexible Electronics and Energy Lab (FEEL)"
     }
    },
    "verified": true,
@@ -27403,8 +27356,8 @@
   {
    "pi": "Justin Zhang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-19): The 2026 ECE faculty list names Zhang as Assistant Professor and links only the official profile, which answered with a browser check. Web search (\"Justin Zhang\" assistant professor electrical and computer engineering University of British Columbia homepage lab) found no personal or lab site.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-19T10:22:29+00:00",
    "checks": [
     {
@@ -27453,12 +27406,16 @@
      "via": "department_listing_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260410173158id_/https://ece.ubc.ca/people/faculty/",
-     "at": "2026-12-20T02:10:08+00:00",
-     "result": "reviewed_new_arrival_no_site_yet",
-     "sha256": "0525154a002e0e9835b8f18a1fa1b9c8ea4366e716801bbeeb8de4d78a4f2094",
-     "quote": "Justin Zhang"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260118192539id_/https://pesil.ece.ubc.ca/",
+     "at": "2026-12-20T13:43:14+00:00",
+     "sha256": "9393006869cdfab7990ddfdb8cae0fbd6a8f2cee61b4e1dab3186a49816864b7",
+     "name_quote": "Welcome to the Power Electronics Systems and Informatics Laboratory (PESIL) at the University of British Columbia (UBC)!",
+     "tie_quote": "UBC Department of Electrical and Computer Engineering",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official ECE profile names PESIL as his research group website. Archived copy used because the live host shows a browser check."
     }
    ],
    "places_checked": [
@@ -27469,18 +27426,53 @@
    "checked_at": "2026-12-19T10:22:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The 2026 ECE faculty list names Zhang as Assistant Professor and links only the official profile, which answered with a browser check. Web search (\"Justin Zhang\" assistant professor electrical and computer engineering University of British Columbia homepage lab) found no personal or lab site.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260118192539id_/https://pesil.ece.ubc.ca/",
+   "kind": "lab_site",
+   "sha256": "9393006869cdfab7990ddfdb8cae0fbd6a8f2cee61b4e1dab3186a49816864b7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260410173158id_/https://ece.ubc.ca/people/faculty/",
-     "sha256": "0525154a002e0e9835b8f18a1fa1b9c8ea4366e716801bbeeb8de4d78a4f2094",
-     "quote": "Justin Zhang"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260118192539id_/https://pesil.ece.ubc.ca/",
+     "at": "2026-12-20T13:43:14+00:00",
+     "sha256": "9393006869cdfab7990ddfdb8cae0fbd6a8f2cee61b4e1dab3186a49816864b7",
+     "name_quote": "Welcome to the Power Electronics Systems and Informatics Laboratory (PESIL) at the University of British Columbia (UBC)!",
+     "tie_quote": "UBC Department of Electrical and Computer Engineering",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official ECE profile names PESIL as his research group website. Archived copy used because the live host shows a browser check."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official ECE profile names PESIL as his research group website. Archived copy used because the live host shows a browser check.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://web.archive.org/web/20260118192539id_/https://pesil.ece.ubc.ca/",
+    "rejected_url": null
+   },
+   "verification_quote": "Welcome to the Power Electronics Systems and Informatics Laboratory (PESIL) at the University of British Columbia (UBC)!",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Welcome to the Power Electronics Systems and Informatics Laboratory (PESIL) at the University of British Columbia (UBC)!') the full-name verifier cannot match; official source https://ece.ubc.ca/justin-zhang/ binds it to the registered person ('Detailed information can be found on his research group website (https://pesil.ece.ubc.ca/)'). The official ECE profile names PESIL as his research group website. Archived copy used because the live host shows a browser check.",
+    "selected_url": "https://web.archive.org/web/20260118192539id_/https://pesil.ece.ubc.ca/",
+    "selected_sha256": "9393006869cdfab7990ddfdb8cae0fbd6a8f2cee61b4e1dab3186a49816864b7",
+    "name_quote": "Welcome to the Power Electronics Systems and Informatics Laboratory (PESIL) at the University of British Columbia (UBC)!",
+    "tie_quote": "UBC Department of Electrical and Computer Engineering",
+    "binding_source": {
+     "url": "https://ece.ubc.ca/justin-zhang/",
+     "sha256": "37f7ada0ba8c6a0009b745fe713aa8a67f318a3261dad845ae7c87957b355248",
+     "quote": "Detailed information can be found on his research group website (https://pesil.ece.ubc.ca/)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Alexander Ross",
