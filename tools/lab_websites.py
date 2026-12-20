@@ -1065,6 +1065,9 @@ def attach_stored_captures(school, doc):
 
 LAB_WORDS = re.compile(r'\b(lab|labs|laboratory|group|research group|team|centre|center|institute|institut|chair|professorship|lehrstuhl|seminar)\b', re.I)
 PERSONAL_PATH = re.compile(r'/(?:~|(?:people|users|persons?)/(?!index\.|$)[^/]|personal/|profile|staff/|bio\b)', re.I)   # directory roots/indexes can be group pages; an individual slug is personal
+COLLECTIVE_PEOPLE_PATH = re.compile(
+    r'/(?:people|users)/(?:(?:current(?:[-_]lab)?|former|past|lab)[-_])?'
+    r'(?:members|students|alumni|team|faculty)(?:\.html?)?/?$', re.I)
 GENERIC_HOST_LABELS = {'www', 'people', 'pages', 'web', 'sites', 'home', 'homepages', 'blog', 'faculty', 'mitmgmtfaculty', 'voices', 'en', 'de'}
 
 
@@ -1073,7 +1076,11 @@ def site_kind(url, text='', domains=(), dept_hosts=(), lists_members=False):
     /personal/) is the PI's homepage. Otherwise a lab/group/chair/institute word in the page title or heading, a page that lists members,
     or a dedicated host of the school's own domain (not www/people, not a department host such as ee.ethz.ch) makes a lab site."""
     parts = urlsplit(url or '')
-    if PERSONAL_PATH.search(parts.path) or space_root(url):
+    personal = PERSONAL_PATH.search(parts.path)
+    collective = COLLECTIVE_PEOPLE_PATH.search(parts.path)
+    # A collective directory is not a person's slug. An earlier personal root,
+    # such as /~name/people/current-members/, still has personal precedence.
+    if (personal and not (collective and personal.start() == collective.start())) or space_root(url):
         return 'pi_homepage'
     if re.fullmatch(r'/(?:[a-z]{2}/)?research/groups/[^/]+/?', parts.path):
         return 'lab_site'

@@ -864,3 +864,20 @@ def test_reviewed_canonical_mononym_keeps_original_and_full_name_requirements(tm
     if expected:
         assert out['url'] == url and out['sha256'] == digest
         assert out['verification_quote'] == 'Arvind'
+
+
+@pytest.mark.parametrize('url, expected', [
+    ('https://resil.mit.edu/people/current-lab-members/', 'lab_site'),
+    ('https://school.edu/people/lab-alumni/', 'lab_site'),
+    ('https://school.edu/people/current_members/', 'lab_site'),
+    ('https://school.edu/people/former-members.html', 'lab_site'),
+    ('https://school.edu/people/members/', 'lab_site'),
+    ('https://school.edu/people/adoe/', 'pi_homepage'),
+    ('https://school.edu/Users/Arvind/', 'pi_homepage'),
+    ('https://school.edu/~adoe/people/current-members/', 'pi_homepage'),
+    ('https://school.edu/people/adoe/people/current-members/', 'pi_homepage'),
+    ('https://school.edu/people/membersmith/', 'pi_homepage'),
+])
+def test_collective_people_directory_does_not_masquerade_as_a_personal_slug(url, expected):
+    assert W.site_kind(url, 'Current Lab Members – Research Group', domains=['mit.edu', 'school.edu'],
+                       lists_members=True) == expected

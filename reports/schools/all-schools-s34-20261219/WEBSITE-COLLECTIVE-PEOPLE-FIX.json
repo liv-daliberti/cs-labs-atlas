@@ -1,0 +1,19 @@
+{
+  "writtenAt": "2026-12-20T14:12:11.339190+00:00",
+  "kind": "functional_classification_fix",
+  "problem": "Actual Resilient Infrastructure Networks Lab /people/current-lab-members/ roster was classified as a personal homepage solely because its group-directory slug followed /people/.",
+  "change": "Terminal collective directory slugs under People/Users do not trigger the individual-person path shortcut. Earlier personal roots retain precedence, and ordinary group-heading/member/dedicated-host checks still decide group classification.",
+  "sourceObserved": {
+    "url": "https://resil.mit.edu/people/current-lab-members/",
+    "sha256": "cd28d0fec21c2a75d41ed0ed937a2363cd579fdb21e7d4bdaf1e3ba4dfe73a28",
+    "ownershipVerdict": false
+  },
+  "validation": {
+    "before": "10-case regression:5 actual/collective group cases failed;5 individual/personal-root controls passed.",
+    "after": "Entire79-case native website test file passed, exit0; targeted native ruff and git diff checks passed."
+  },
+  "canonicalSourceWrites": 0,
+  "independentVerdicts": 0,
+  "landed": false,
+  "fullIntegrationRequired": true
+}
