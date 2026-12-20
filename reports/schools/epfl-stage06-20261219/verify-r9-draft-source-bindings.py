@@ -15,7 +15,7 @@ PARTS = [
     'proposed-r9-precision-source-repairs.v2.json',
     'proposed-r9-pi-basis-date-repairs.v1.json',
     'proposed-r9-owned-profile-memberships.v2.json',
-    'proposed-r9-complete-disal-memberships.v1.json',
+    'proposed-r9-complete-disal-memberships.v2.json',
     'proposed-r9-complete-plain-roster-memberships.v1.json',
     'proposed-r9-plain-roster-corrections.v2.json',
     'proposed-r9-qualified-student-memberships.v1.json',
@@ -24,6 +24,7 @@ PARTS = [
     'proposed-r9-mario-formal-thesis-identity.v1.json',
     'proposed-r9-complete-direct-unit-repairs.v1.json',
     'proposed-r9-protected-existing-roster-episodes.v1.json',
+    'proposed-r10-disal-dlab-existing-episodes.v1.json',
 ]
 
 

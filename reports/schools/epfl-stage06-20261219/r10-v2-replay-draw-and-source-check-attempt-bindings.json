@@ -1,0 +1,68 @@
+{
+  "school": "epfl",
+  "status": "unapplied_exact_proposal_under_independent_review",
+  "proposal": {
+    "file": "proposed-r10-consolidated-scientific-repairs.v2.json",
+    "sha256": "eb9f5ee09e675de103a3b2a45b2e4bf2ccca9019bb8c9fdad2047e86d6536295"
+  },
+  "preserved_artifacts": [
+    {
+      "file": "r10-v2-actual-full-gather-replay.json",
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r10-v2-actual-full-gather-replay.json",
+      "sha256": "3b1920c11daee4d9b27816b67ce6c5015ab53a82472bb1311c0e2771266af6dd"
+    },
+    {
+      "file": "r10-v2-fresh20.draw.json",
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r10-v2-fresh20.draw.json",
+      "sha256": "d03b940cd60f3bf02320515c99a8b5a9cda8b71c579d1303db51ebffd39b36a2"
+    },
+    {
+      "file": "r10-v2-full-gather-33031710.log",
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r10-v2-full-gather-33031710.log",
+      "sha256": "2da0e26ae806a03aa2d6bd3324d064eb354f9d759896d6a03d057ec002a7c012"
+    },
+    {
+      "file": "r9-draft-source-binding-check.v2.json",
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/r9-draft-source-binding-check.v2.json",
+      "sha256": "a45625b005321a1a921f946f9113133536c61a98aa25f501114ddc1800615d46"
+    },
+    {
+      "file": "draft-source-check-33031235.log",
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/draft-source-check-33031235.log",
+      "sha256": "8c3d1e27c34e1a0380d6a4498a1ca93a4dc0ea64ed5c68d817bf82c7e9ce0c33"
+    },
+    {
+      "file": "draft-source-check-33030743.log",
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/draft-source-check-33030743.log",
+      "sha256": "69a269b8070a6ef023c1335e11e9479e5267b39089dfd0b3206c41e8aa3b9cd4"
+    }
+  ],
+  "job_terminal_receipts": [
+    {
+      "job": 33031710,
+      "producer": "596d6777cba6d6bf1d618f8fc52ef83c60a348e6",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:56",
+      "purpose": "actual_in_memory_full_gather"
+    },
+    {
+      "job": 33031235,
+      "producer": "9ca5643076fa8ac03b856571fcc1f397ab0bbbf0",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:01:25",
+      "purpose": "eleven_part_literal_binding_check"
+    },
+    {
+      "job": 33030743,
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed": "00:00:21",
+      "purpose": "initial_literal_check_stopped_on_retained_native_source_missing_quote"
+    }
+  ],
+  "qualification": "No scientific decisions, native rebuild, source judgment or final stage signoff. Fresh20 remains unjudged; mechanical original-byte checks confer no scientific approval. Earlier stopped Agatha preconsolidation diagnostic remains preserved separately. New final13part mechanical source check follows without changing any proposal.",
+  "scientific_inputs_changed": false,
+  "native_changed": false
+}

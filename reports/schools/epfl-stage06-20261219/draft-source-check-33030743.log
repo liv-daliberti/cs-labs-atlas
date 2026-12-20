@@ -1,0 +1,10 @@
+code snapshot: commit e5b551033893affda33194d245875a73b96c156d (submit) at /tmp/atlas-code-od2961-33030743; data stays at /n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/candidate
+Traceback (most recent call last):
+  File "/tmp/atlas-code-od2961-33030743/reports/schools/epfl-stage06-20261219/verify-r9-draft-source-bindings.py", line 98, in <module>
+    main()
+  File "/tmp/atlas-code-od2961-33030743/reports/schools/epfl-stage06-20261219/verify-r9-draft-source-bindings.py", line 50, in main
+    native_sources.update((s['url'], s['sha256'], s['quote']) for s in rel.get('sources', []))
+  File "/tmp/atlas-code-od2961-33030743/reports/schools/epfl-stage06-20261219/verify-r9-draft-source-bindings.py", line 50, in <genexpr>
+    native_sources.update((s['url'], s['sha256'], s['quote']) for s in rel.get('sources', []))
+                                                  ~^^^^^^^^^
+KeyError: 'quote'
