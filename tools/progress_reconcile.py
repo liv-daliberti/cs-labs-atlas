@@ -13,6 +13,7 @@ import re
 import shutil
 from urllib.parse import urlsplit
 
+import atlas_paths as AP
 import progress_snapshot as P
 
 
@@ -42,6 +43,8 @@ def file_hash(path):
 
 
 def public_url(value):
+    if not isinstance(value, str):
+        return False
     try:
         url = urlsplit(value or "")
         return url.scheme in ("http", "https") and bool(url.hostname) and not url.username and not url.password
@@ -190,6 +193,41 @@ def capture(baseline, dataset_path, site, output):
         checkpoint["groups"][key] = saved
         write_json(checkpoint_path, checkpoint)
         print(json.dumps({"capturedDiscoverySchools": [r["school"] for r in expected]}), flush=True)
+    code_sources = {}
+    for record in dataset["schools"]:
+        field = record["fields"]["Code found (papers)"]
+        if len({o["value"] for o in field["observations"]}) < 2:
+            continue
+        sid = record["school"]
+        source = AP.school_part(sid, "reports") / "paper-code.json"
+        if not source.exists():
+            code_sources[sid] = {"status": "unavailable"}
+            continue
+        before = (source.stat().st_mtime_ns, source.stat().st_size)
+        raw = source.read_bytes()
+        report = json.loads(raw)
+        if report.get("school") != sid:
+            raise ValueError("Code report school mismatch")
+        native_path = inputs / "hierarchy" / sid / "lab_papers.jsonl.gz"
+        native = native_path.read_bytes()
+        if P.digest(native) != json.loads((output / "publication-inputs.json").read_bytes())["files"]["hierarchy/" + sid + "/lab_papers.jsonl.gz"]["sha256"]:
+            raise ValueError("Native publication paper inventory changed")
+        identities = defaultdict(set)
+        for line in gzip.decompress(native).decode().splitlines():
+            if line:
+                row = json.loads(line)
+                key = row.get("work") or row.get("oa")
+                identities[key].add(identity_digest({k: row.get(k) for k in ("work", "oa", "doi", "title", "year")}))
+        fingerprints = {key: identity_digest(sorted(values)) for key, values in identities.items()}
+        papers = json.loads(gzip.decompress((output / "hierarchy" / (sid + ".json.gz")).read_bytes()))["papers"]
+        projected = project_code_report(papers, report, fingerprints)
+        projected["sourceSha256"] = P.digest(raw)
+        projected["nativePackageSha256"] = P.digest(native)
+        write_json(output / "code" / (sid + ".json"), projected)
+        if before != (source.stat().st_mtime_ns, source.stat().st_size):
+            raise ValueError("Code report changed during capture")
+        code_sources[sid] = {"status": "projected", "sourcePath": str(source), "sourceSha256": P.digest(raw), "measuredAt": report.get("measured_at")}
+    write_json(output / "code-sources.json", code_sources)
     files = [{"path": str(p.relative_to(output)), "bytes": p.stat().st_size, "sha256": file_hash(p)}
              for p in sorted(output.rglob("*")) if p.is_file() and p.name not in ("manifest.json", "manifest.sha256")]
     value = {"schema": "progress-reconciliation-inputs/1", "capturedAt": checkpoint["capturedAt"],
@@ -209,6 +247,43 @@ def compatible(paper, inventory):
         not (paper.get("y") and inventory.get("year")) or str(paper["y"]) == str(inventory["year"]))
 
 
+def identity_digest(value):
+    return P.digest(json.dumps(value, sort_keys=True, ensure_ascii=False).encode())
+
+
+def project_code_report(papers, report, fingerprints):
+    """Use the native publisher's exact identity and repository-evidence checks."""
+    entries, held = {}, []
+    for paper in papers:
+        key = paper.get("w") or paper.get("oa")
+        row = report.get("papers", {}).get(key)
+        if not row or row.get("status") in ("pending", "candidate"):
+            continue
+        review = row.get("review") or {}
+        if (not row.get("fingerprint") or not compatible(paper, row) or row.get("fingerprint") != fingerprints.get(key)
+                or row.get("stale_review") or review.get("fingerprint") != row.get("fingerprint")
+                or review.get("status") != row.get("status") or not review.get("recorded_at")):
+            held.append({"paper": key, "reason": "identity_or_review_evidence_not_current_for_published_paper"})
+            continue
+        if row["status"] not in ("found", "not_found", "not_applicable", "blocked"):
+            continue
+        entry = {"status": row["status"], "doi": normalize_doi(paper.get("doi")), "year": paper.get("y"),
+                 "checkedAt": review["recorded_at"], "repositories": []}
+        if row["status"] == "found":
+            for repo in review.get("repositories", []):
+                proof = next((e for e in review.get("evidence", []) if e.get("sha256") == repo.get("evidence_sha256")
+                              and isinstance(repo.get("url"), str) and repo["url"] in e.get("quote", "") and public_url(e.get("url"))), None)
+                if proof and public_url(repo.get("url")) and repo.get("relationship") in ("official", "author", "third_party"):
+                    item = {k: repo[k] for k in ("url", "relationship", "commit", "version", "license") if isinstance(repo.get(k), str)}
+                    item["sourceUrl"] = proof["url"]
+                    entry["repositories"].append(item)
+            if not entry["repositories"]:
+                held.append({"paper": key, "reason": "confirmed_code_lacks_public_repository_proof"})
+                continue
+        entries[key] = entry
+    return {"measuredAt": report.get("measured_at"), "entries": entries, "held": held}
+
+
 def reconcile_copies(sid, papers, inventory):
     summary = inventory.get("summary") or {}
     if summary.get("school") != sid or not summary.get("counted_at"):
@@ -218,12 +293,24 @@ def reconcile_copies(sid, papers, inventory):
     counts = Counter()
     positives, held = {}, []
     records = inventory["papers"]
+    by_oa = defaultdict(list)
+    for inventory_key, record in records.items():
+        oa = record.get("oa")
+        if isinstance(oa, str) and oa.startswith("https://openalex.org/W"):
+            by_oa[oa].append((inventory_key, record))
     for paper, key in zip(papers, keys):
         if not key or occurrences[key] != 1:
             counts["unobserved"] += 1
             held.append({"paper": key, "reason": "missing_or_ambiguous_exact_key"})
             continue
         record = records.get(key)
+        if record is None and paper.get("oa"):
+            candidates = by_oa.get(paper["oa"], [])
+            if len(candidates) == 1:
+                _, record = candidates[0]
+                counts["exactOpenAlexAliases"] += 1
+            elif len(candidates) > 1:
+                held.append({"paper": key, "reason": "ambiguous_openalex_inventory_alias"})
         if record is None:
             counts["unobserved"] += 1
             continue
@@ -240,6 +327,7 @@ def reconcile_copies(sid, papers, inventory):
     return {"inventory": "supplied", "countedAt": summary["counted_at"], "papers": len(papers),
             "confirmed": len(positives), "matched": counts["matched"], "unobserved": counts["unobserved"],
             "identityConflicts": counts["identityConflicts"], "notConfirmed": counts["notConfirmed"],
+            "exactOpenAlexAliases": counts["exactOpenAlexAliases"],
             "coverage": "complete" if not counts["unobserved"] and not counts["identityConflicts"] else "partial",
             "held": held, "positiveRecords": positives}
 
@@ -272,6 +360,15 @@ def select(field, value, source, details, explanation):
                  resolution={"source": source, "details": details, "explanation": explanation})
 
 
+def newer(left, right):
+    def timestamp(value):
+        try:
+            return datetime.fromisoformat(value.replace("Z", "+00:00")).timestamp()
+        except (ValueError, AttributeError):
+            return -1
+    return timestamp(left) >= timestamp(right)
+
+
 def reconcile(baseline, source_dataset, inputs):
     manifest = P.verify(inputs)
     dataset = json.loads(json.dumps(P.read_json(source_dataset)))
@@ -286,7 +383,40 @@ def reconcile(baseline, source_dataset, inputs):
     copy_projection = {"schema": 1, "publication": dataset["publication"], "inputManifestSha256": file_hash(inputs / "manifest.json"),
                        "updatedAt": manifest["capturedAt"], "semantics": "Confirmed local copies matched to exact v87 papers; no reader admission. Missing/unconfirmed records remain unknown.",
                        "schools": {}, "works": {}, "ambiguousKeys": 0}
-    calculations, cohorts, unresolved_codes = {}, {}, []
+    held_code_reviews = {}
+    for path in sorted((inputs / "code").glob("*.json")):
+        update = P.read_json(path)
+        held_code_reviews[path.stem] = update["held"]
+        for key, entry in update["entries"].items():
+            previous = code["works"].get(key)
+            if previous and not compatible({"doi": previous.get("doi"), "y": previous.get("year")}, entry):
+                held_code_reviews[path.stem].append({"paper": key, "reason": "cross_school_code_identity_conflict"})
+                continue
+            if previous is None or newer(entry.get("checkedAt"), previous.get("checkedAt")):
+                code["works"][key] = entry
+    calculations, cohorts, copy_results, all_positives, ambiguous = {}, {}, {}, {}, set()
+    for record in dataset["schools"]:
+        sid = record["school"]
+        shard = json.loads(gzip.decompress((inputs / "hierarchy" / (sid + ".json.gz")).read_bytes()))
+        result = reconcile_copies(sid, shard["papers"], P.read_json(baseline / "inventories/copies" / (sid + ".json")))
+        copy_results[sid] = result
+        for key, positive in result["positiveRecords"].items():
+            prior = all_positives.get(key)
+            if prior and not compatible({"doi": prior["doi"], "y": prior["year"]}, positive):
+                ambiguous.add(key)
+            if not prior or prior["countedAt"] < positive["countedAt"]:
+                all_positives[key] = positive
+    for key in ambiguous:
+        all_positives.pop(key, None)
+    copy_projection["works"] = all_positives
+    copy_projection["ambiguousKeys"] = len(ambiguous)
+    for sid, result in copy_results.items():
+        for key in sorted(set(result["positiveRecords"]).intersection(ambiguous)):
+            result["positiveRecords"].pop(key)
+            result["confirmed"] -= 1
+            result["identityConflicts"] += 1
+            result["held"].append({"paper": key, "reason": "cross_school_key_conflict"})
+            result["coverage"] = "partial"
     for record in dataset["schools"]:
         sid, fields = record["school"], record["fields"]
         shard = json.loads(gzip.decompress((inputs / "hierarchy" / (sid + ".json.gz")).read_bytes()))
@@ -294,14 +424,8 @@ def reconcile(baseline, source_dataset, inputs):
         counts = published[sid]["counts"]
         if len(papers) != counts["papers"] or len(shard["labs"]) != counts["labs"]:
             raise ValueError("Published shard counts differ from index: " + sid)
-        copy = reconcile_copies(sid, papers, P.read_json(baseline / "inventories/copies" / (sid + ".json")))
+        copy = copy_results[sid]
         copy_projection["schools"][sid] = {k: v for k, v in copy.items() if k not in ("positiveRecords", "held")}
-        for key, positive in copy["positiveRecords"].items():
-            prior = copy_projection["works"].get(key)
-            if prior and not compatible({"doi": prior["doi"], "y": prior["year"]}, positive):
-                raise ValueError("Cross-school copy identity conflict: " + key)
-            if not prior or prior["countedAt"] < positive["countedAt"]:
-                copy_projection["works"][key] = positive
         qualifier = "" if copy["coverage"] == "complete" else " (partial inventory)"
         display = f"{100 * copy['confirmed'] / len(papers):.0f}%{qualifier}" if papers and copy["matched"] else "— (no matching observations)"
         select(fields["Copies"], display, "paper-copies.json", {k: v for k, v in copy.items() if k != "positiveRecords"},
@@ -319,15 +443,16 @@ def reconcile(baseline, source_dataset, inputs):
         for column in ("PIs", "PIs w/ students", "PIs w/ papers"):
             select(fields[column], fields[column]["observations"][0]["value"], "baseline/release/hierarchy-index.json", counts,
                    "The canonical website progress row describes the frozen published package; differing research-cohort observations remain in evidence.")
-        for column in ("Code searched (papers)", "Code found (papers)"):
-            original = fields[column]["observations"][0]
-            select(fields[column], original["value"], "baseline/release/paper-code.json.gz", code["schools"].get(sid, {}),
-                   "Retained exact published-paper review projection. A newer research aggregate cannot supply missing per-paper code-link evidence.")
-            values = {o["value"] for o in fields[column]["observations"]}
-            if len(values) > 1 and not differences:
-                fields[column]["status"] = "unresolved"
-                unresolved_codes.append({"school": sid, "field": column,
-                                         "reason": "Newer same-cohort research aggregate requires exact per-paper reviewed evidence before promotion."})
+        statuses = Counter()
+        for paper in papers:
+            entry = code["works"].get(paper.get("w") or paper.get("oa"))
+            statuses[entry["status"] if entry and compatible(paper, entry) else "pending"] += 1
+        reviewed = sum(statuses[s] for s in ("found", "not_found", "not_applicable"))
+        code["schools"][sid] = {**code["schools"].get(sid, {}), "papers": len(papers), "searched": reviewed,
+                                "confirmed": statuses["found"], "statuses": dict(statuses), "projectedAt": manifest["capturedAt"]}
+        for column, numerator in (("Code searched (papers)", reviewed), ("Code found (papers)", statuses["found"])):
+            select(fields[column], f"{numerator:,}/{len(papers):,}", "paper-code.json.gz", code["schools"][sid],
+                   "Recounted the exact published papers against retained and newly validated exact-identity per-paper reviews. Discovery candidates and unsupported aggregate increases receive no credit.")
         discovery = manifest["discoverySchools"].get(sid)
         if discovery:
             select(fields[DISCOVERY], f"exported: {discovery['labsWithRecords']:,}/{discovery['labs']:,} labs; {discovery['records']:,} matches; review pending",
@@ -347,7 +472,11 @@ def reconcile(baseline, source_dataset, inputs):
             dataset["ledger"].append(P.issue(sid, "Score", "score_withheld", [], "; ".join(result["reasons"])))
     copy_report = {"schools": copy_projection["schools"], "cohortDifferences": cohorts,
                    "heldIdentityConflicts": {sid: next(r for r in dataset["schools"] if r["school"] == sid)["fields"]["Copies"]["resolution"]["details"]["held"] for sid in published},
-                   "unresolvedNewerCodeCounts": unresolved_codes}
+                   "heldCodeReviews": held_code_reviews}
+    for sid, held in held_code_reviews.items():
+        if held:
+            dataset["ledger"].append(P.issue(sid, "Code reviews", "code_review_evidence_held", [],
+                                            f"Review {len(held)} held per-paper outcomes; details are in copy-reconciliation.json. No unsupported new code links were promoted."))
     dataset["policy"] = "Reconciled local candidate for the exact v87 paper/PI/student packages. Discovery exports are separate unadmitted candidates. Copy counts use newer frozen inventories with exact identity checks; partial observations stay explicit. Scientific package hashes must agree before scores are recomputed. Gates, home reviews and per-paper code evidence retain their source dates. Unresolved cases do not earn completion credit."
     dataset["context"]["discoveryExports"] = manifest["discoverySchools"]
     dataset["context"]["scoreCalculations"] = calculations
@@ -358,7 +487,9 @@ def reconcile(baseline, source_dataset, inputs):
                           "byKind": dict(Counter(i["kind"] for i in open_items)), "suppliedCopyInventories": len(copy_projection["schools"]),
                           "scoresRecomputed": sum(r["value"] is not None for r in calculations.values()),
                           "scoresWithheld": sum(r["value"] is None for r in calculations.values())}
-    return dataset, copy_projection, copy_report, calculations
+    code["reconciliationInputsSha256"] = file_hash(inputs / "manifest.json")
+    code["semantics"] += " Reconciled against exact v87 paper keys; validated newer reviews supplement retained evidence. Counts describe the same per-paper index used for links."
+    return dataset, copy_projection, copy_report, calculations, code
 
 
 def main():
@@ -377,12 +508,15 @@ def main():
         result = capture(args.baseline, args.dataset, args.site, args.output)
         print(json.dumps({"capturedFiles": len(result["files"]), "discoverySchools": len(result["discoverySchools"])}))
     else:
-        dataset, copies, report, scores = reconcile(args.baseline, args.dataset, args.inputs)
+        dataset, copies, report, scores, code = reconcile(args.baseline, args.dataset, args.inputs)
         P.render(dataset, args.output)
         shutil.copytree(args.inputs / "discovery", args.output / "downloads/discovery")
         write_json(args.output / "paper-copies.json", copies)
         write_json(args.output / "copy-reconciliation.json", report)
         write_json(args.output / "score-components.json", scores)
+        (args.output / "paper-code.json.gz").write_bytes(gzip.compress(P.encoded(code), mtime=0))
+        files = {str(p.relative_to(args.output)): file_hash(p) for p in sorted(args.output.rglob("*")) if p.is_file() and p.name != "outputs.json"}
+        write_json(args.output / "outputs.json", {"snapshotId": dataset["snapshotId"], "baselineManifestSha256": dataset["baselineManifestSha256"], "datasetSha256": P.digest(P.encoded(dataset)), "localCandidate": True, "files": files})
         print(json.dumps(dataset["summary"]))
 
 

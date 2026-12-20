@@ -28,6 +28,23 @@ def test_inventory_dates_and_school_are_required():
         R.reconcile_copies("other", [], inventory({}))
 
 
+def test_explicit_unique_openalex_alias_qualifies_but_doi_alone_does_not():
+    paper = {"w": "native", "oa": "https://openalex.org/W1", "doi": "10.1/a", "y": 2020}
+    record = {"oa": "https://openalex.org/W1", "doi": "10.1/a", "year": 2020, "status": "downloaded"}
+    result = R.reconcile_copies("mit", [paper], inventory({"doi:10.1/a": record}))
+    assert result["confirmed"] == 1 and result["exactOpenAlexAliases"] == 1
+    record.pop("oa")
+    assert R.reconcile_copies("mit", [paper], inventory({"doi:10.1/a": record}))["confirmed"] == 0
+
+
+def test_ambiguous_openalex_aliases_are_held():
+    paper = {"w": "native", "oa": "https://openalex.org/W1"}
+    records = {k: {"oa": paper["oa"], "status": "downloaded"} for k in ["first", "second"]}
+    result = R.reconcile_copies("mit", [paper], inventory(records))
+    assert result["confirmed"] == 0 and result["unobserved"] == 1
+    assert result["held"][0]["reason"] == "ambiguous_openalex_inventory_alias"
+
+
 def test_zero_confirmed_and_unknown_are_distinct():
     papers = [{"w": "a", "y": 2020}]
     known = R.reconcile_copies("mit", papers, inventory({"a": {"status": "queued", "year": 2020}}))
@@ -69,6 +86,20 @@ def test_public_export_excludes_paths_quotes_and_reviewers():
     assert public["source_url"] == ""
     assert public["review_status"] == "discovery_candidate_not_independently_admitted"
     assert not {"source_file", "listing_quote", "reviewer"}.intersection(public)
+
+
+def test_code_projection_requires_native_identity_and_quoted_public_repository():
+    paper = {"w": "paper1", "doi": "10.1/a", "y": 2020}
+    review = {"status": "found", "fingerprint": "identity", "recorded_at": "2026-12-19T00:00:00Z",
+              "repositories": [{"url": "https://github.com/example/code", "relationship": "author", "evidence_sha256": "a" * 64}],
+              "evidence": [{"url": "https://example.edu/paper", "sha256": "a" * 64, "quote": "Code: https://github.com/example/code"}]}
+    row = {"status": "found", "fingerprint": "identity", "doi": "10.1/a", "year": 2020, "review": review}
+    report = {"papers": {"paper1": row}}
+    result = R.project_code_report([paper], report, {"paper1": "identity"})
+    assert result["entries"]["paper1"]["repositories"][0]["sourceUrl"] == "https://example.edu/paper"
+    assert not R.project_code_report([paper], report, {"paper1": "different"})["entries"]
+    review["evidence"][0]["quote"] = "No repository quotation"
+    assert not R.project_code_report([paper], report, {"paper1": "identity"})["entries"]
 
 
 def test_discovery_capture_preserves_empty_labs_and_checks_counts(tmp_path):
