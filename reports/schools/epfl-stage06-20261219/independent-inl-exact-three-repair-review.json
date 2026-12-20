@@ -1,0 +1,155 @@
+{
+  "school": "epfl",
+  "native_round": "R10",
+  "target_round": "R11",
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewer_session": "codex-epfl-v2-recall-review-20261220",
+  "reviewer_agent": "/root/epfl_batch_review",
+  "reviewer_independent_of_author": true,
+  "author": "codex-epfl-stage06-20261219",
+  "reviewed_on": "2026-12-20T18:33:33.766030+00:00",
+  "decision": "approve_exact_consolidated_scientific_repairs",
+  "proposal": {
+    "file": "proposed-inl-consolidated-scientific-repairs.v1.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/proposed-inl-consolidated-scientific-repairs.v1.json",
+    "sha256": "bee26fbddbb7a15557a6099d40992b3aa378b594f4df2871629b5957db4b5b9d"
+  },
+  "proposal_sha256": "bee26fbddbb7a15557a6099d40992b3aa378b594f4df2871629b5957db4b5b9d",
+  "approved_case_ids": [
+    "Mahsa Shoaran|ext:epfl:cong-ding|R11-consolidated-correction",
+    "Mahsa Shoaran|ext:epfl:seokho-yun|R11-consolidated-correction",
+    "Mahsa Shoaran|ext:epfl:zhongyu-zhao|R11-consolidated-correction"
+  ],
+  "held_case_ids": [],
+  "rejected_case_ids": [],
+  "required_changes": [],
+  "case_verdicts": [
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:cong-ding|R11-consolidated-correction",
+      "name": "Cong Ding",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "exact_full_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Actual doctoral observation2023, owned completed-PhD/advising point2024, actual postdoc observation2025 are separate. Scientist is scoped to own Postdocs section. No postdoc2023or2026programme span inferred."
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:seokho-yun|R11-consolidated-correction",
+      "name": "Seokho Yun",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "exact_full_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Own current2025full-name card establishes hosted-student observation; same full-name own2026alumni row supplies Guest PhD subtype only. Preserve2025visiting membership; no2026membership, personal adviser, or permanent EPFL degree claim."
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:zhongyu-zhao|R11-consolidated-correction",
+      "name": "Zhongyu Zhao",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "exact_full_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Own current2025full-name card establishes hosted-student observation; same full-name own2026alumni row supplies Guest PhD subtype only. Preserve2025visiting membership; no2026membership, personal adviser, or permanent EPFL degree claim."
+    }
+  ],
+  "counts": {
+    "approved_cases": 3,
+    "held_cases": 0,
+    "rejected_cases": 0,
+    "guarded_member_corrections": 3,
+    "new_people": 0,
+    "identity_decisions": 0,
+    "scope_drops": 0,
+    "store_group_operations": 0,
+    "source_handchecks": 3,
+    "unique_original_source_hashes": 4,
+    "normalized_original_quote_checks": 14,
+    "quote_failures": 0
+  },
+  "actual_gather_counts": {
+    "raw_preimages": 4942,
+    "baseline_members": 4912,
+    "guarded_corrections": 3,
+    "within_lab_merges": 0,
+    "scope_drops": 0,
+    "new_people": 0,
+    "eligible_new_students": 0,
+    "post_correction_members": 4912,
+    "unaffected_members_verified_byte_equivalent": 4909
+  },
+  "fresh20_review_binding": {
+    "file": "independent-inl-three-case-fresh-review.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/independent-inl-three-case-fresh-review.json",
+    "sha256": "3e02e12a3c44832d535db4ae4a3710714367af86471746a3ede73f3050f256e5"
+  },
+  "full_gather_replay_binding": {
+    "file": "inl-three-case-actual-full-gather.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/inl-three-case-actual-full-gather.json",
+    "sha256": "4522e239e5ce97b76a58783aaded20850859130ffa7601c338add42c74a6ebd1"
+  },
+  "independent_full_gather_replay_binding": {
+    "file": "independent-inl-full-gather-review.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/independent-inl-full-gather-review.json",
+    "sha256": "0280ddd86cd4df8ec86f511ea34c2176bd9196c86c3a94ffe4360dfe055bf5fe"
+  },
+  "checks": {
+    "complete_exhaustive_case_set": true,
+    "fresh_all_three_not_fictitious20": true,
+    "default_population_seed_and_entire_sample_recomputed": true,
+    "all_current_native_and_proposal_component_and_plan_hashes": true,
+    "current_authoritative_store_has_zero_prior_INL_corrections": true,
+    "no_supersede_or_existing_group_overwrite": true,
+    "all_schema_checks_pass": true,
+    "retained_and_new_preimage_guards_pass_actual_gather": true,
+    "exact_all_role_year_type_source_objects_pass": true,
+    "all4909unaffected_full_R10native_rows_conserved": true,
+    "independent_postdoc_and_earlier_doctoral_episodes_preserved": true,
+    "guest_vs_permanent_doctoral_and_school_ownership_checked": true,
+    "no_capture_year_alumni_episode_added": true,
+    "no_continuous_programme_span_or_personal_visiting_adviser_inferred": true,
+    "all3target_person_ids_and_existing_names_preserved": true,
+    "exact_apply_helper_approval_draw_and_replay_guards_inspected": true
+  },
+  "source_proof_binding": {
+    "file": "independent-inl-exact-source-proof-checks.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-inl-exact-source-proof-checks.json",
+    "sha256": "4757bc7d35f1f7ce2b0dc2ec6ea9e518f34f6da56e49d819274e3f13605bad78"
+  },
+  "source_facts_reuse": [
+    {
+      "file": "independent-r10-inl-guest-role-source-facts.json",
+      "sha256": "45e8833f2da8d53ec734fe7e538f628c42b50867f4827086d3fa742399db57c4"
+    }
+  ],
+  "source_facts_reuse_qualification": "Unchanged original facts were reused and exact3postimages freshly judged;no old mutation/audit verdict transferred. Own2025cards for both guests plus literal2026GuestPhDalumni rows bind subtype and membership time separately. Cong own2023doctoral and2025Postdocs Scientist cards and owned printed2024completedPhD anchor preserve role-specific observations.",
+  "component_binding_checks": [
+    {
+      "file": "proposed-inl-role-episode-repairs.v1.json",
+      "sha256": "e6371754b319ce36c1baaf75e173645b0e8efc29a7917d620bbe2cb99d798824"
+    }
+  ],
+  "plan_binding": {
+    "path": "reports/schools/epfl-stage06-20261219/inl-consolidated-source-repair-plan.v1.json",
+    "sha256": "fa5f7cc9950591daebd3b65a4093bcade1ae313d9c654f1860bcb58b8cc0b33f"
+  },
+  "preserved_wrapper_failure_binding": {
+    "file": "independent-inl-first-execution-failure.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-inl-first-execution-failure.json",
+    "sha256": "855714a24e80a254019d1149247227697e04ce37881ea23f28949a92010f5acc"
+  },
+  "application_scope": "Exactly3new student-corrections records throughauthoritativeAPI,with only documented independent-review metadata appended. No admissions,identitymerge,schooldrop,few-groupoperation,optionalrosterexpansion,or other member/source mutation approved.",
+  "explicit_nonapprovals": [
+    "No final Stage6precision or recall pass. R10fixedprecision run14 remains failed and preserved;its recall30draw remains unjudged.",
+    "No permission to edit frozen source captures,raw source facts,old failed audits or previous scientific proposals.",
+    "No optional omitted-person/scope lead has been admitted or treated as an absence finding."
+  ],
+  "method_limitations": [
+    "Institutional person/role/unit/URI/date metadata only;no scientific methods,fullthesis/PDFcontents,cryptographic research,image matching,or protected contact decoding.",
+    "Exact source batch approval requires a new verified candidate and fresh final precision/recall judgments;this report does not transfer prior audit verdicts."
+  ],
+  "scientific_source_mutations": false,
+  "native_mutations": false,
+  "audit_mutations": false,
+  "recall_mutations": false,
+  "final_stage6_signoff": false
+}

@@ -1,0 +1,225 @@
+{
+  "school": "epfl",
+  "proposal": {
+    "file": "proposed-inl-consolidated-scientific-repairs.v1.json",
+    "sha256": "bee26fbddbb7a15557a6099d40992b3aa378b594f4df2871629b5957db4b5b9d"
+  },
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewed_on": "2026-12-20T18:33:33.766030+00:00",
+  "independently_executed": true,
+  "method": "Reviewer-owned wrapper invokes actual census initialization and students.gather, virtualizes only correction JSON, intercepts at actual corrections, checks all retained guards, runs real corrections, compares every full affected row and all4909unaffected full R10native rows, stops before native output/source recapture.",
+  "scientific_inputs_changed": false,
+  "native_written": false,
+  "issues": [],
+  "preimage_checks": [
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:cong-ding|R11-consolidated-correction",
+      "matched": true,
+      "expected": "8a078a5aa66daa682f6981e444f1365e5101e85261312aa6cb310f9f606c1792",
+      "actual": "8a078a5aa66daa682f6981e444f1365e5101e85261312aa6cb310f9f606c1792"
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:seokho-yun|R11-consolidated-correction",
+      "matched": true,
+      "expected": "340bfe51885ff2aa7af94c0988853691813462bf4ec9565fbac6df40730c42b4",
+      "actual": "340bfe51885ff2aa7af94c0988853691813462bf4ec9565fbac6df40730c42b4"
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:zhongyu-zhao|R11-consolidated-correction",
+      "matched": true,
+      "expected": "41e10512f244e1e46ee692c255e0ec1a75b7c2bbf2c184c7e69bdc35e9cf167c",
+      "actual": "41e10512f244e1e46ee692c255e0ec1a75b7c2bbf2c184c7e69bdc35e9cf167c"
+    }
+  ],
+  "all_exact_postimages_verified": true,
+  "all_new_memberships_verified": true,
+  "exact_new_relation_role_year_source_assertions": true,
+  "execution": {
+    "snapshot_commit": "b13a75493d2b046413a063698dca5b0d04f7be72",
+    "slurm_job": "33032615",
+    "review_script_sha256": "6f8f50d0cd2279c053cc35f00df920944a4a44cc29c7b16e52c1789fb039cdf1",
+    "resources": {
+      "cpus": 2,
+      "memory": "8G",
+      "time_limit": "00:45:00",
+      "sbatch_test_only_passed": true,
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "scheduler_proof_binding": {
+      "file": "independent-inl-actual-gather-r2-scheduler-proof.txt",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-inl-actual-gather-r2-scheduler-proof.txt",
+      "sha256": "72937af3ad28c6da02b1bb9196062bb1b926b31af043a00d4d80958dcbfe066b"
+    },
+    "log_binding": {
+      "file": "independent-inl-actual-gather-r2-33032615.log",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-inl-actual-gather-r2-33032615.log",
+      "sha256": "ca5116b32bf4ab574387f614a64405b4289a5c9cb4ce5ec4f89ee9528c459c08"
+    },
+    "reviewer_script_binding": {
+      "file": "independent-inl-actual-gather-check.r2.py",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-inl-actual-gather-check.r2.py",
+      "sha256": "6f8f50d0cd2279c053cc35f00df920944a4a44cc29c7b16e52c1789fb039cdf1"
+    },
+    "slurm_script_binding": {
+      "file": "independent-inl-actual-gather.r2.slurm",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-inl-actual-gather.r2.slurm",
+      "sha256": "06ca366bda5d9ed226c365b57129bf837680b7b9326f6e941c16a156ee5420af"
+    }
+  },
+  "actual_pre_correction_member_count": 4942,
+  "retained_and_new_preimage_guards_verified": 1583,
+  "complete_postimage_checks": [
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:cong-ding|R11-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "f71a25ba9f59f239e9c0f1ac14a3bbf829cc2c1d02cab04a727be89bd812f5c8",
+      "roles": [
+        "phd",
+        "postdoc"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2023
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20230606014417id_/https://www.epfl.ch/labs/inl/inl/people/",
+              "sha256": "15b62f1d96005d01d57fbd3d2be98f294f87b730bb07df6f00599b46ec672718",
+              "quote": "Cong Ding Position Doctoral Assistant"
+            }
+          ]
+        },
+        {
+          "type": "researched_advising",
+          "years": [
+            2024,
+            2024
+          ],
+          "role": "phd",
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/mahsa.shoaran?lang=en",
+              "sha256": "724299788bcc367a88c0d120e39e37916edee3516d1cba34a42f17f9fadd9d0d",
+              "quote": "Cong Ding (2024)"
+            }
+          ]
+        },
+        {
+          "type": "researched_membership",
+          "role": "postdoc",
+          "years": [
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+              "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+              "quote": "Cong Ding Position Scientist"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:seokho-yun|R11-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "46ad30de6ae97cb7218363e18446c4f6208e2df226e05656090f534e62255101",
+      "roles": [
+        "visiting"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "visiting",
+          "years": [
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+              "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+              "quote": "Seokho Yun"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/inl/inl/people/",
+              "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+              "quote": "Seokho Yun Guest PhD student"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Mahsa Shoaran|ext:epfl:zhongyu-zhao|R11-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "770da0f5897914fe89b8258bd7edfb9098483e12f8cd4b444d3bc157ba02ec83",
+      "roles": [
+        "visiting"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "visiting",
+          "years": [
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20250420023100id_/https://www.epfl.ch/labs/inl/inl/people/",
+              "sha256": "61d067cb708a125a919d0eb96a7c971770085637d459b6f00710fe49b4b21df4",
+              "quote": "Zhongyu Zhao"
+            },
+            {
+              "url": "https://www.epfl.ch/labs/inl/inl/people/",
+              "sha256": "66cd3e13df1b305cb9bc5fbc3aa8752233bc01395ef02559111f9cf68f7022e7",
+              "quote": "Zhongyu Zhao Guest PhD student"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "raw_preimages": 4942,
+    "baseline_members": 4912,
+    "guarded_corrections": 3,
+    "within_lab_merges": 0,
+    "scope_drops": 0,
+    "new_people": 0,
+    "eligible_new_students": 0,
+    "post_correction_members": 4912,
+    "unaffected_members_verified_byte_equivalent": 4909
+  },
+  "bound_scientific_and_native_inputs_unchanged_after": true,
+  "author": "codex-epfl-stage06-20261219",
+  "decision": "approve_independent_read_only_actual_full_gather_replay",
+  "independent_approval": true,
+  "independent_raw_execution_receipt_binding": {
+    "file": "independent-inl-actual-gather-execution.r2.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-inl-actual-gather-execution.r2.json",
+    "sha256": "b1a1d04fa88e219a1d358fa1d9a18da39b76a0f348d734543492fc033eacd1f6"
+  },
+  "root_receipt_binding": {
+    "file": "inl-three-case-actual-full-gather.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/inl-three-case-actual-full-gather.json",
+    "sha256": "4522e239e5ce97b76a58783aaded20850859130ffa7601c338add42c74a6ebd1"
+  },
+  "preserved_first_execution_wrapper_failure": {
+    "file": "independent-inl-first-execution-failure.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-inl-first-execution-failure.json",
+    "sha256": "855714a24e80a254019d1149247227697e04ce37881ea23f28949a92010f5acc"
+  },
+  "exact_assertions": [
+    "All applicable retained and3new whole-member preimage guards checked at actual correction stage.",
+    "All3target full rows match original R10native plus exact proposed roles/relations and exactly the documented core corrections provenance append.",
+    "Each proposed relation compared as a complete object, including type,role,years,all URL/SHA/quotes;no source/year truncation.",
+    "All4909outside-target complete native rows exactly conserved;complete member key sets unchanged;4912total.",
+    "OldR9probe used only as bound target-preimage provenance;conservation baseline is the hash-bound currentR10native,including previously applied570new people.",
+    "All bound native/scientific input file hashes unchanged after execution."
+  ],
+  "qualification": "Approval of read-only replay only; no store/native/audit writes. First execution failed because reviewer expected full target row omitted core corrections provenance; original script/log/failed job preserved and expectation corrected without changing any proposed scientific field."
+}
