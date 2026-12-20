@@ -6776,8 +6776,8 @@
   {
    "pi": "Rollin F. Brant",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T08:39:53+00:00",
    "checks": [
     {
@@ -6872,6 +6872,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "28b7ebb065396af400e041114ef3e98b946036e035a66ef9bf669df8ebe66f7b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~rollin/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "e9c03a3bdf588d3f8d35ec0d84a5abcbf2dcf95b99ecca95345cbac2228c91ec",
+     "name_quote": "Rollin Brant",
+     "tie_quote": "Professor (Emeritus) Department of Statistics University of British Columbia Quick Links Sample Size Calculators Up Down Design",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/rollin-f-brant (sha 4f534fd9cd4f) links 'https://www.stat.ubc.ca/~rollin' next to this person to https://www.stat.ubc.ca/~rollin; the page of that site naming the person is https://www.stat.ubc.ca/~rollin/."
     }
    ],
    "places_checked": [
@@ -6883,14 +6895,14 @@
    "checked_at": "2026-12-19T08:39:52+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/rollin-f-brant",
-   "kind": "lab_site",
+   "url": "https://www.stat.ubc.ca/~rollin/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/rollin-f-brant",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "4f534fd9cd4f62bab5ba5c7d6ce6ca6e80a0cd2cc7580c66c774d87c4bdf266a",
+   "sha256": "e9c03a3bdf588d3f8d35ec0d84a5abcbf2dcf95b99ecca95345cbac2228c91ec",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/rollin-f-brant",
     "sha256": "4f534fd9cd4f62bab5ba5c7d6ce6ca6e80a0cd2cc7580c66c774d87c4bdf266a",
@@ -6899,57 +6911,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/rollin-f-brant",
-     "at": "2026-12-19T08:39:46+00:00",
-     "result": "listed",
-     "anchor": "Rollin F. Brant",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/rollin-f-brant",
-     "at": "2026-12-19T08:39:46+00:00",
-     "result": "listed",
-     "anchor": "Rollin F. Brant",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/rollin-f-brant",
-     "at": "2026-12-19T08:39:46+00:00",
-     "result": "listed",
-     "anchor": "Rollin F. Brant",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/rollin-f-brant",
-     "at": "2026-12-19T08:39:46+00:00",
-     "result": "listed",
-     "anchor": "Rollin F. Brant",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~rollin/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "e9c03a3bdf588d3f8d35ec0d84a5abcbf2dcf95b99ecca95345cbac2228c91ec",
+     "name_quote": "Rollin Brant",
+     "tie_quote": "Professor (Emeritus) Department of Statistics University of British Columbia Quick Links Sample Size Calculators Up Down Design",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/rollin-f-brant (sha 4f534fd9cd4f) links 'https://www.stat.ubc.ca/~rollin' next to this person to https://www.stat.ubc.ca/~rollin; the page of that site naming the person is https://www.stat.ubc.ca/~rollin/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "rollin brant ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/rollin-f-brant (sha 4f534fd9cd4f) links 'https://www.stat.ubc.ca/~rollin' next to this person to https://www.stat.ubc.ca/~rollin; the page of that site naming the person is https://www.stat.ubc.ca/~rollin/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/rollin-f-brant",
+    "rejected_url": null
+   },
+   "verification_quote": "Rollin Brant",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Rollin Brant') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/rollin-f-brant binds it to the registered person ('Rollin F. Brant'). The official page https://www.stat.ubc.ca/users/rollin-f-brant (sha 4f534fd9cd4f) links 'https://www.stat.ubc.ca/~rollin' next to this person to https://www.stat.ubc.ca/~rollin; the page of that site naming the person is https://www.stat.ubc.ca/~rollin/.",
+    "selected_url": "https://www.stat.ubc.ca/~rollin/",
+    "selected_sha256": "e9c03a3bdf588d3f8d35ec0d84a5abcbf2dcf95b99ecca95345cbac2228c91ec",
+    "name_quote": "Rollin Brant",
+    "tie_quote": "Professor (Emeritus) Department of Statistics University of British Columbia Quick Links Sample Size Calculators Up Down Design",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/rollin-f-brant",
+     "sha256": "4f534fd9cd4f62bab5ba5c7d6ce6ca6e80a0cd2cc7580c66c774d87c4bdf266a",
+     "quote": "Rollin F. Brant"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jennifer Bryan",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:23:33+00:00",
    "checks": [
     {
@@ -7026,6 +7032,18 @@
      "at": "2026-12-19T09:23:32+00:00",
      "result": "robots_unknown",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jennybryan.org/about/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "1fe01bc27ae50fbdf7a8c54d7aa2fe64d3ffddc790272b38b7cf077ce0d22e04",
+     "name_quote": "Jenny Bryan",
+     "tie_quote": "Associate Professor of Statistics (with tenure), July 2009 - June 2018",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own site, linked from the official UBC Statistics card; it states the UBC post for the study years."
     }
    ],
    "places_checked": [
@@ -7037,14 +7055,14 @@
    "checked_at": "2026-12-19T09:23:32+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/jennifer-bryan",
-   "kind": "lab_site",
+   "url": "https://jennybryan.org/about/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/jennifer-bryan",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/people",
-   "sha256": "d55f6fda96260784e516fbf12f7f6447be933c020c4570e3c8fd97793ef5aaa3",
+   "sha256": "1fe01bc27ae50fbdf7a8c54d7aa2fe64d3ffddc790272b38b7cf077ce0d22e04",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/jennifer-bryan",
     "sha256": "d55f6fda96260784e516fbf12f7f6447be933c020c4570e3c8fd97793ef5aaa3",
@@ -7054,21 +7072,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/jennifer-bryan",
-     "at": "2026-12-19T09:13:30+00:00",
-     "result": "listed",
-     "anchor": "Jennifer Bryan",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "e3a9b7c041cbcdd5a68cb365a9bdf82c7ae93ee45545bc8d2fdb0c93d44bd425",
-     "capture_url": "https://web.archive.org/web/20220519213437id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://jennybryan.org/about/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "1fe01bc27ae50fbdf7a8c54d7aa2fe64d3ffddc790272b38b7cf077ce0d22e04",
+     "name_quote": "Jenny Bryan",
+     "tie_quote": "Associate Professor of Statistics (with tenure), July 2009 - June 2018",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own site, linked from the official UBC Statistics card; it states the UBC post for the study years."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jennifer bryan ubc department of statistics skip to main content skip to main navigation searc"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own site, linked from the official UBC Statistics card; it states the UBC post for the study years.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/jennifer-bryan",
+    "rejected_url": null
+   },
+   "verification_quote": "Jenny Bryan",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Jenny Bryan') the full-name verifier cannot match; official source https://web.archive.org/web/20220705074046id_/https://www.stat.ubc.ca/users/jennifer-bryan binds it to the registered person ('Jennifer Bryan'). Own site, linked from the official UBC Statistics card; it states the UBC post for the study years.",
+    "selected_url": "https://jennybryan.org/about/",
+    "selected_sha256": "1fe01bc27ae50fbdf7a8c54d7aa2fe64d3ffddc790272b38b7cf077ce0d22e04",
+    "name_quote": "Jenny Bryan",
+    "tie_quote": "Associate Professor of Statistics (with tenure), July 2009 - June 2018",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220705074046id_/https://www.stat.ubc.ca/users/jennifer-bryan",
+     "sha256": "d55f6fda96260784e516fbf12f7f6447be933c020c4570e3c8fd97793ef5aaa3",
+     "quote": "Jennifer Bryan"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jiahua Chen",
@@ -7231,8 +7273,8 @@
   {
    "pi": "Gabriela V. Cohen Freue",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:23:43+00:00",
    "checks": [
     {
@@ -7344,6 +7386,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "4882ad5476457e3ff78dfb87b7204b7370f987956f6b14486c006d0aefed7b37"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gcohenfr.github.io",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "7bb04b5a2c50ef1d5aa8fa037e3bdbe9e0d9dc31b1c8ac0429aee41c4b962603",
+     "name_quote": "Gabriela V. Cohen Freue",
+     "tie_quote": "Postdoctoral Fellow Matching Funds Programs from UBC [Read More] CRT award Posted on January 1, 2021",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/gabriela-v-cohen-freue (sha 9f5ef9ba0759) links 'https://gcohenfr.github.io' next to this person to https://gcohenfr.github.io."
     }
    ],
    "places_checked": [
@@ -7356,14 +7410,14 @@
    "checked_at": "2026-12-19T09:23:42+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
-   "kind": "lab_site",
+   "url": "https://gcohenfr.github.io",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "9f5ef9ba07599a4b3f09f03cd113632ec9ecb432f6600e1aedd1d7f1cc451af1",
+   "sha256": "7bb04b5a2c50ef1d5aa8fa037e3bdbe9e0d9dc31b1c8ac0429aee41c4b962603",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
     "sha256": "9f5ef9ba07599a4b3f09f03cd113632ec9ecb432f6600e1aedd1d7f1cc451af1",
@@ -7372,57 +7426,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
-     "at": "2026-12-19T09:23:33+00:00",
-     "result": "listed",
-     "anchor": "Gabriela V. Cohen Freue",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
-     "at": "2026-12-19T09:23:33+00:00",
-     "result": "listed",
-     "anchor": "Gabriela V. Cohen Freue",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
-     "at": "2026-12-19T09:23:33+00:00",
-     "result": "listed",
-     "anchor": "Gabriela V. Cohen Freue",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
-     "at": "2026-12-19T09:23:33+00:00",
-     "result": "listed",
-     "anchor": "Gabriela V. Cohen Freue",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://gcohenfr.github.io",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "7bb04b5a2c50ef1d5aa8fa037e3bdbe9e0d9dc31b1c8ac0429aee41c4b962603",
+     "name_quote": "Gabriela V. Cohen Freue",
+     "tie_quote": "Postdoctoral Fellow Matching Funds Programs from UBC [Read More] CRT award Posted on January 1, 2021",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/gabriela-v-cohen-freue (sha 9f5ef9ba0759) links 'https://gcohenfr.github.io' next to this person to https://gcohenfr.github.io."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "gabriela cohen freue ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/gabriela-v-cohen-freue (sha 9f5ef9ba0759) links 'https://gcohenfr.github.io' next to this person to https://gcohenfr.github.io.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
+    "rejected_url": null
+   },
+   "verification_quote": "Gabriela V. Cohen Freue",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Gabriela V. Cohen Freue') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/gabriela-v-cohen-freue binds it to the registered person ('Gabriela V. Cohen Freue'). The official page https://www.stat.ubc.ca/users/gabriela-v-cohen-freue (sha 9f5ef9ba0759) links 'https://gcohenfr.github.io' next to this person to https://gcohenfr.github.io.",
+    "selected_url": "https://gcohenfr.github.io",
+    "selected_sha256": "7bb04b5a2c50ef1d5aa8fa037e3bdbe9e0d9dc31b1c8ac0429aee41c4b962603",
+    "name_quote": "Gabriela V. Cohen Freue",
+    "tie_quote": "Postdoctoral Fellow Matching Funds Programs from UBC [Read More] CRT award Posted on January 1, 2021",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/gabriela-v-cohen-freue",
+     "sha256": "9f5ef9ba07599a4b3f09f03cd113632ec9ecb432f6600e1aedd1d7f1cc451af1",
+     "quote": "Gabriela V. Cohen Freue"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Nancy E. Heckman",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-19): The official UBC Statistics profile card is the only page found. The former home page address www.stat.ubc.ca/~nancy/ now forwards to that card (checked 2026-12-19). An old publications list (~nancy/pubs.html, last entries 2015) is still up, but it is only a publications page. Two web searches (name with UBC statistics homepage / lab / personal page) found no other site of their own.",
    "audited_at": "2026-12-19T09:50:21+00:00",
    "checks": [
     {
@@ -7517,6 +7565,14 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "1b095cf98a5e60157fcf675360f8fbb91a11df1527787f52f4758f14f46793f8"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
+     "at": "2026-12-20T02:30:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4b7f8d8977efb6806f9e11f8c6c963643b6df5ae2469b9813818c752de34c146",
+     "quote": "Nancy E. Heckman"
     }
    ],
    "places_checked": [
@@ -7528,73 +7584,24 @@
    "checked_at": "2026-12-19T09:50:18+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
-   "kind": "lab_site",
-   "people_page": "https://www.stat.ubc.ca/users/nancy-e-heckman",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "4b7f8d8977efb6806f9e11f8c6c963643b6df5ae2469b9813818c752de34c146",
-   "evidence": {
-    "url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
-    "sha256": "4b7f8d8977efb6806f9e11f8c6c963643b6df5ae2469b9813818c752de34c146",
-    "quote": "Nancy E. Heckman | UBC Statistics Skip to main content Search The University"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
-     "at": "2026-12-19T09:48:02+00:00",
-     "result": "listed",
-     "anchor": "Nancy E. Heckman",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
-     "at": "2026-12-19T09:48:02+00:00",
-     "result": "listed",
-     "anchor": "Nancy E. Heckman",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
-     "at": "2026-12-19T09:48:02+00:00",
-     "result": "listed",
-     "anchor": "Nancy E. Heckman",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
-     "at": "2026-12-19T09:48:03+00:00",
-     "result": "listed",
-     "anchor": "Nancy E. Heckman",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "nancy heckman ubc statistics skip to main content search the university of british columbia u"
+   "rejected_url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
+   "rejected_reason": "The official UBC Statistics profile card is the only page found. The former home page address www.stat.ubc.ca/~nancy/ now forwards to that card (checked 2026-12-19). An old publications list (~nancy/pubs.html, last entries 2015) is still up, but it is only a publications page. Two web searches (name with UBC statistics homepage / lab / personal page) found no other site of their own.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://www.stat.ubc.ca/users/nancy-e-heckman",
+     "sha256": "4b7f8d8977efb6806f9e11f8c6c963643b6df5ae2469b9813818c752de34c146",
+     "quote": "Nancy E. Heckman"
+    }
+   ]
   },
   {
    "pi": "Harry Joe",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:23:50+00:00",
    "checks": [
     {
@@ -7689,6 +7696,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "184e16fb6947522c8ca29c23b96ab1e0517ac3fc5eb8ff72a5f70d6846f2cf8d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~harry/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "ec03765460b1a36077d31211cb39b7c9fae9d5d1ab9ed9f1a50f55567691ae11",
+     "name_quote": "H. Joe",
+     "tie_quote": "Departmental home page",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own home page on the UBC Statistics server, linked from the official Harry Joe card; research, publications and editorial pages under it."
     }
    ],
    "places_checked": [
@@ -7700,14 +7719,14 @@
    "checked_at": "2026-12-19T09:23:49+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/harry-joe",
-   "kind": "lab_site",
+   "url": "https://www.stat.ubc.ca/~harry/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/harry-joe",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "82d548a1d86c876963fb89f433307a340f9337cb054baa828a79f4f4a98b8b38",
+   "sha256": "ec03765460b1a36077d31211cb39b7c9fae9d5d1ab9ed9f1a50f55567691ae11",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/harry-joe",
     "sha256": "82d548a1d86c876963fb89f433307a340f9337cb054baa828a79f4f4a98b8b38",
@@ -7716,57 +7735,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/harry-joe",
-     "at": "2026-12-19T09:23:43+00:00",
-     "result": "listed",
-     "anchor": "Harry Joe",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/harry-joe",
-     "at": "2026-12-19T09:23:43+00:00",
-     "result": "listed",
-     "anchor": "Harry Joe",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/harry-joe",
-     "at": "2026-12-19T09:23:43+00:00",
-     "result": "listed",
-     "anchor": "Harry Joe",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/harry-joe",
-     "at": "2026-12-19T09:23:44+00:00",
-     "result": "listed",
-     "anchor": "Harry Joe",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~harry/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "ec03765460b1a36077d31211cb39b7c9fae9d5d1ab9ed9f1a50f55567691ae11",
+     "name_quote": "H. Joe",
+     "tie_quote": "Departmental home page",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own home page on the UBC Statistics server, linked from the official Harry Joe card; research, publications and editorial pages under it."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "harry joe ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own home page on the UBC Statistics server, linked from the official Harry Joe card; research, publications and editorial pages under it.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/harry-joe",
+    "rejected_url": null
+   },
+   "verification_quote": "H. Joe",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('H. Joe') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/harry-joe binds it to the registered person ('Harry Joe'). Own home page on the UBC Statistics server, linked from the official Harry Joe card; research, publications and editorial pages under it.",
+    "selected_url": "https://www.stat.ubc.ca/~harry/",
+    "selected_sha256": "ec03765460b1a36077d31211cb39b7c9fae9d5d1ab9ed9f1a50f55567691ae11",
+    "name_quote": "H. Joe",
+    "tie_quote": "Departmental home page",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/harry-joe",
+     "sha256": "82d548a1d86c876963fb89f433307a340f9337cb054baa828a79f4f4a98b8b38",
+     "quote": "Harry Joe"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Natalia Nolde",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:03:01+00:00",
    "checks": [
     {
@@ -7861,6 +7874,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "f2cff8f9e4c894fb5251ea16a2c495102fafad6dfb3ccb7022bc19f62091edb3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~natalia/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "4aba3596a729d68203d07b7c970a14fc63f3b2b9fbad9ff56bbc9635d8aaa42c",
+     "name_quote": "Natalia Nolde",
+     "tie_quote": "Professor of Statistics Department of Statistics University of British Columbia 3182 Earth Sciences Building 2207 Main Mall Vancouver,",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/natalia-nolde (sha 00d21640dae1) links 'http://www.stat.ubc.ca/~natalia/' next to this person to http://www.stat.ubc.ca/~natalia/; the page of that site naming the person is https://www.stat.ubc.ca/~natalia/."
     }
    ],
    "places_checked": [
@@ -7872,14 +7897,14 @@
    "checked_at": "2026-12-19T09:03:00+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/natalia-nolde",
-   "kind": "lab_site",
+   "url": "https://www.stat.ubc.ca/~natalia/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/natalia-nolde",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "00d21640dae1381ab5cf89be82f63663daec0c2a8f2781fff747b7e3a67319b5",
+   "sha256": "4aba3596a729d68203d07b7c970a14fc63f3b2b9fbad9ff56bbc9635d8aaa42c",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/natalia-nolde",
     "sha256": "00d21640dae1381ab5cf89be82f63663daec0c2a8f2781fff747b7e3a67319b5",
@@ -7888,51 +7913,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/natalia-nolde",
-     "at": "2026-12-19T09:02:56+00:00",
-     "result": "listed",
-     "anchor": "Natalia Nolde",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/natalia-nolde",
-     "at": "2026-12-19T09:02:56+00:00",
-     "result": "listed",
-     "anchor": "Natalia Nolde",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/natalia-nolde",
-     "at": "2026-12-19T09:02:56+00:00",
-     "result": "listed",
-     "anchor": "Natalia Nolde",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/natalia-nolde",
-     "at": "2026-12-19T09:02:57+00:00",
-     "result": "listed",
-     "anchor": "Natalia Nolde",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~natalia/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "4aba3596a729d68203d07b7c970a14fc63f3b2b9fbad9ff56bbc9635d8aaa42c",
+     "name_quote": "Natalia Nolde",
+     "tie_quote": "Professor of Statistics Department of Statistics University of British Columbia 3182 Earth Sciences Building 2207 Main Mall Vancouver,",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/natalia-nolde (sha 00d21640dae1) links 'http://www.stat.ubc.ca/~natalia/' next to this person to http://www.stat.ubc.ca/~natalia/; the page of that site naming the person is https://www.stat.ubc.ca/~natalia/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "natalia nolde ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/natalia-nolde (sha 00d21640dae1) links 'http://www.stat.ubc.ca/~natalia/' next to this person to http://www.stat.ubc.ca/~natalia/; the page of that site naming the person is https://www.stat.ubc.ca/~natalia/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/natalia-nolde",
+    "rejected_url": null
+   },
+   "verification_quote": "Natalia Nolde",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Natalia Nolde') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/natalia-nolde binds it to the registered person ('Natalia Nolde'). The official page https://www.stat.ubc.ca/users/natalia-nolde (sha 00d21640dae1) links 'http://www.stat.ubc.ca/~natalia/' next to this person to http://www.stat.ubc.ca/~natalia/; the page of that site naming the person is https://www.stat.ubc.ca/~natalia/.",
+    "selected_url": "https://www.stat.ubc.ca/~natalia/",
+    "selected_sha256": "4aba3596a729d68203d07b7c970a14fc63f3b2b9fbad9ff56bbc9635d8aaa42c",
+    "name_quote": "Natalia Nolde",
+    "tie_quote": "Professor of Statistics Department of Statistics University of British Columbia 3182 Earth Sciences Building 2207 Main Mall Vancouver,",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/natalia-nolde",
+     "sha256": "00d21640dae1381ab5cf89be82f63663daec0c2a8f2781fff747b7e3a67319b5",
+     "quote": "Natalia Nolde"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "John Petkau",
@@ -8137,8 +8156,8 @@
   {
    "pi": "Matías Salibián-Barrera",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-19): The official UBC Statistics profile card is the only page found. The former home page address www.stat.ubc.ca/~matias/ now forwards to that card (checked 2026-12-19). The card links a GitHub account, which is not a site. Two web searches (name with UBC statistics homepage / lab / personal page) found no other site of their own.",
    "audited_at": "2026-12-19T09:24:09+00:00",
    "checks": [
     {
@@ -8251,6 +8270,14 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "fbaf2b7a347ad3965bd1eba2ceb9fb6e02db123d390d2e70854a535e5490f73d"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
+     "at": "2026-12-20T02:30:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "72169b09c1f71b22b0e50655ff6b2b189833329009ee894804252d731865aaed",
+     "quote": "Matías Salibián-Barrera"
     }
    ],
    "places_checked": [
@@ -8262,73 +8289,24 @@
    "checked_at": "2026-12-19T09:24:08+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
-   "kind": "lab_site",
-   "people_page": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "72169b09c1f71b22b0e50655ff6b2b189833329009ee894804252d731865aaed",
-   "evidence": {
-    "url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
-    "sha256": "72169b09c1f71b22b0e50655ff6b2b189833329009ee894804252d731865aaed",
-    "quote": "Matías Salibián-Barrera | UBC Statistics Skip to main content Search The University"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
-     "at": "2026-12-19T09:24:00+00:00",
-     "result": "listed",
-     "anchor": "Matías Salibián-Barrera",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
-     "at": "2026-12-19T09:24:00+00:00",
-     "result": "listed",
-     "anchor": "Matías Salibián-Barrera",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
-     "at": "2026-12-19T09:24:00+00:00",
-     "result": "listed",
-     "anchor": "Matías Salibián-Barrera",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
-     "at": "2026-12-19T09:24:01+00:00",
-     "result": "listed",
-     "anchor": "Matías Salibián-Barrera",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "matias salibian barrera ubc statistics skip to main content search the university of british columbia u"
+   "rejected_url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
+   "rejected_reason": "The official UBC Statistics profile card is the only page found. The former home page address www.stat.ubc.ca/~matias/ now forwards to that card (checked 2026-12-19). The card links a GitHub account, which is not a site. Two web searches (name with UBC statistics homepage / lab / personal page) found no other site of their own.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://www.stat.ubc.ca/users/matias-salibian-barrera",
+     "sha256": "72169b09c1f71b22b0e50655ff6b2b189833329009ee894804252d731865aaed",
+     "quote": "Matías Salibián-Barrera"
+    }
+   ]
   },
   {
    "pi": "William J. Welch",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:52:34+00:00",
    "checks": [
     {
@@ -8423,6 +8401,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "6eeafc173279c7ab64c7c3502799ec5f497fa9e55e88f9f223a9a7cfea1e6499"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~will/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "fe93314fe61db5850c7635af461ff4d716664b3e873d9bb816ff42fc0995e148",
+     "name_quote": "William J. Welch",
+     "tie_quote": "J. Welch, Professor Department of Statistics University of British Columbia Office: Room 3132, Earth Sciences Building Mail:",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/william-j-welch (sha 27d09f741723) links 'https://www.stat.ubc.ca/~will' next to this person to https://www.stat.ubc.ca/~will; the page of that site naming the person is https://www.stat.ubc.ca/~will/."
     }
    ],
    "places_checked": [
@@ -8434,14 +8424,14 @@
    "checked_at": "2026-12-19T09:52:33+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/william-j-welch",
-   "kind": "lab_site",
+   "url": "https://www.stat.ubc.ca/~will/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/william-j-welch",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "27d09f741723fd5a613291cf599f85c5019a254f334d5bce37c22e1a94463f1e",
+   "sha256": "fe93314fe61db5850c7635af461ff4d716664b3e873d9bb816ff42fc0995e148",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/william-j-welch",
     "sha256": "27d09f741723fd5a613291cf599f85c5019a254f334d5bce37c22e1a94463f1e",
@@ -8450,57 +8440,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/william-j-welch",
-     "at": "2026-12-19T09:52:06+00:00",
-     "result": "listed",
-     "anchor": "William J. Welch",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/william-j-welch",
-     "at": "2026-12-19T09:52:06+00:00",
-     "result": "listed",
-     "anchor": "William J. Welch",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/william-j-welch",
-     "at": "2026-12-19T09:52:06+00:00",
-     "result": "listed",
-     "anchor": "William J. Welch",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/william-j-welch",
-     "at": "2026-12-19T09:52:06+00:00",
-     "result": "listed",
-     "anchor": "William J. Welch",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~will/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "fe93314fe61db5850c7635af461ff4d716664b3e873d9bb816ff42fc0995e148",
+     "name_quote": "William J. Welch",
+     "tie_quote": "J. Welch, Professor Department of Statistics University of British Columbia Office: Room 3132, Earth Sciences Building Mail:",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/william-j-welch (sha 27d09f741723) links 'https://www.stat.ubc.ca/~will' next to this person to https://www.stat.ubc.ca/~will; the page of that site naming the person is https://www.stat.ubc.ca/~will/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "william welch ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/william-j-welch (sha 27d09f741723) links 'https://www.stat.ubc.ca/~will' next to this person to https://www.stat.ubc.ca/~will; the page of that site naming the person is https://www.stat.ubc.ca/~will/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/william-j-welch",
+    "rejected_url": null
+   },
+   "verification_quote": "William J. Welch",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('William J. Welch') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/william-j-welch binds it to the registered person ('William J. Welch'). The official page https://www.stat.ubc.ca/users/william-j-welch (sha 27d09f741723) links 'https://www.stat.ubc.ca/~will' next to this person to https://www.stat.ubc.ca/~will; the page of that site naming the person is https://www.stat.ubc.ca/~will/.",
+    "selected_url": "https://www.stat.ubc.ca/~will/",
+    "selected_sha256": "fe93314fe61db5850c7635af461ff4d716664b3e873d9bb816ff42fc0995e148",
+    "name_quote": "William J. Welch",
+    "tie_quote": "J. Welch, Professor Department of Statistics University of British Columbia Office: Room 3132, Earth Sciences Building Mail:",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/william-j-welch",
+     "sha256": "27d09f741723fd5a613291cf599f85c5019a254f334d5bce37c22e1a94463f1e",
+     "quote": "William J. Welch"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ruben H Zamar",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:04:05+00:00",
    "checks": [
     {
@@ -8608,6 +8592,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "09f684a4d806c17dd456452c65036c0d7ac457946476a5e16cd05e7783b2b2e0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~ruben/website/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "4dbf8bd4bface444aa740fb5b991a1f11461f0dc6e4ccd6221fdf956abd47683",
+     "name_quote": "Ruben H. Zamar",
+     "tie_quote": "Professor Ruben H. Zamar Department of Statistics University of British Columbia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/ruben-h-zamar (sha a51ce5089ae2) links 'http://www.stat.ubc.ca/~ruben/website/' next to this person to http://www.stat.ubc.ca/~ruben/website/; the page of that site naming the person is https://www.stat.ubc.ca/~ruben/website/."
     }
    ],
    "places_checked": [
@@ -8621,14 +8617,14 @@
    "checked_at": "2026-12-19T09:04:05+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/ruben-h-zamar",
-   "kind": "lab_site",
+   "url": "https://www.stat.ubc.ca/~ruben/website/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/ruben-h-zamar",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "a51ce5089ae2d6d9a32e58cb36125deb029576beb38917ee74a312205234b10e",
+   "sha256": "4dbf8bd4bface444aa740fb5b991a1f11461f0dc6e4ccd6221fdf956abd47683",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/ruben-h-zamar",
     "sha256": "a51ce5089ae2d6d9a32e58cb36125deb029576beb38917ee74a312205234b10e",
@@ -8637,51 +8633,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ruben-h-zamar",
-     "at": "2026-12-19T09:03:01+00:00",
-     "result": "listed",
-     "anchor": "Ruben H Zamar",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ruben-h-zamar",
-     "at": "2026-12-19T09:03:01+00:00",
-     "result": "listed",
-     "anchor": "Ruben H Zamar",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ruben-h-zamar",
-     "at": "2026-12-19T09:03:01+00:00",
-     "result": "listed",
-     "anchor": "Ruben H Zamar",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ruben-h-zamar",
-     "at": "2026-12-19T09:03:01+00:00",
-     "result": "listed",
-     "anchor": "Ruben H. Zamar",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "a5db607984441ede82a526a70d41d15c68a882ac1a26f74e8cdd6ca65bcaddc6",
-     "capture_url": "https://web.archive.org/web/20230206160303id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~ruben/website/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "4dbf8bd4bface444aa740fb5b991a1f11461f0dc6e4ccd6221fdf956abd47683",
+     "name_quote": "Ruben H. Zamar",
+     "tie_quote": "Professor Ruben H. Zamar Department of Statistics University of British Columbia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/ruben-h-zamar (sha a51ce5089ae2) links 'http://www.stat.ubc.ca/~ruben/website/' next to this person to http://www.stat.ubc.ca/~ruben/website/; the page of that site naming the person is https://www.stat.ubc.ca/~ruben/website/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ruben zamar ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/ruben-h-zamar (sha a51ce5089ae2) links 'http://www.stat.ubc.ca/~ruben/website/' next to this person to http://www.stat.ubc.ca/~ruben/website/; the page of that site naming the person is https://www.stat.ubc.ca/~ruben/website/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/ruben-h-zamar",
+    "rejected_url": null
+   },
+   "verification_quote": "Ruben H. Zamar",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ruben H. Zamar') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/ruben-h-zamar binds it to the registered person ('Ruben H Zamar'). The official page https://www.stat.ubc.ca/users/ruben-h-zamar (sha a51ce5089ae2) links 'http://www.stat.ubc.ca/~ruben/website/' next to this person to http://www.stat.ubc.ca/~ruben/website/; the page of that site naming the person is https://www.stat.ubc.ca/~ruben/website/.",
+    "selected_url": "https://www.stat.ubc.ca/~ruben/website/",
+    "selected_sha256": "4dbf8bd4bface444aa740fb5b991a1f11461f0dc6e4ccd6221fdf956abd47683",
+    "name_quote": "Ruben H. Zamar",
+    "tie_quote": "Professor Ruben H. Zamar Department of Statistics University of British Columbia",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/ruben-h-zamar",
+     "sha256": "a51ce5089ae2d6d9a32e58cb36125deb029576beb38917ee74a312205234b10e",
+     "quote": "Ruben H Zamar"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Laks V.S. Lakshmanan",
@@ -17406,8 +17396,8 @@
   {
    "pi": "Andrew Roth",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:25:45+00:00",
    "checks": [
     {
@@ -17541,6 +17531,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "587432d420719c53529b6fd3485196677e45f2fb20db553d7f567dfee339f765"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://aroth85.github.io/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "587432d420719c53529b6fd3485196677e45f2fb20db553d7f567dfee339f765",
+     "name_quote": "Andrew Roth",
+     "tie_quote": "I am an assistant professor at the University of British Colubmia in the Departments of Computer Science and Pathology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own site stating the UBC post, with research and publications; found by search, the official card links no site."
     }
    ],
    "places_checked": [
@@ -17553,14 +17555,14 @@
    "checked_at": "2026-12-19T09:25:43+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/andrew-roth",
-   "kind": "lab_site",
+   "url": "https://aroth85.github.io/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/andrew-roth",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "1f3cf4e9ed6ae681f36c79294b343a0bb0f0a2e9e7f2645d6411264f9b45d1f1",
+   "sha256": "587432d420719c53529b6fd3485196677e45f2fb20db553d7f567dfee339f765",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/andrew-roth",
     "sha256": "1f3cf4e9ed6ae681f36c79294b343a0bb0f0a2e9e7f2645d6411264f9b45d1f1",
@@ -17569,51 +17571,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/andrew-roth",
-     "at": "2026-12-19T09:25:13+00:00",
-     "result": "listed",
-     "anchor": "Andrew Roth",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/andrew-roth",
-     "at": "2026-12-19T09:25:13+00:00",
-     "result": "listed",
-     "anchor": "Andrew Roth",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/andrew-roth",
-     "at": "2026-12-19T09:25:13+00:00",
-     "result": "listed",
-     "anchor": "Andrew Roth",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/andrew-roth",
-     "at": "2026-12-19T09:25:13+00:00",
-     "result": "listed",
-     "anchor": "Andrew Roth",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://aroth85.github.io/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "587432d420719c53529b6fd3485196677e45f2fb20db553d7f567dfee339f765",
+     "name_quote": "Andrew Roth",
+     "tie_quote": "I am an assistant professor at the University of British Colubmia in the Departments of Computer Science and Pathology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own site stating the UBC post, with research and publications; found by search, the official card links no site."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "andrew roth ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own site stating the UBC post, with research and publications; found by search, the official card links no site.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/andrew-roth",
+    "rejected_url": null
+   },
+   "verification_quote": "Andrew Roth",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Andrew Roth') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/andrew-roth binds it to the registered person ('Andrew Roth'). Own site stating the UBC post, with research and publications; found by search, the official card links no site.",
+    "selected_url": "https://aroth85.github.io/",
+    "selected_sha256": "587432d420719c53529b6fd3485196677e45f2fb20db553d7f567dfee339f765",
+    "name_quote": "Andrew Roth",
+    "tie_quote": "I am an assistant professor at the University of British Colubmia in the Departments of Computer Science and Pathology",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/andrew-roth",
+     "sha256": "1f3cf4e9ed6ae681f36c79294b343a0bb0f0a2e9e7f2645d6411264f9b45d1f1",
+     "quote": "Andrew Roth"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Margo Seltzer",
@@ -18401,8 +18397,8 @@
   {
    "pi": "Ben Bloem-Reddy",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T10:03:04+00:00",
    "checks": [
     {
@@ -18497,6 +18493,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "0e28114dc178150335ea9829adcee52ee184db076f323654f4e79c0ff42a32f5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~benbr/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "ad5b9a5b61ccc7644230b2c7de92f06c12081db143e19f566e119c6bde594cd9",
+     "name_quote": "Benjamin Bloem-Reddy",
+     "tie_quote": "I am Associate Professor of Statistics at the University of British Columbia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own site with research group, papers and teaching, linked from the official card."
     }
    ],
    "places_checked": [
@@ -18508,14 +18516,14 @@
    "checked_at": "2026-12-19T10:03:03+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
-   "kind": "lab_site",
+   "url": "https://www.stat.ubc.ca/~benbr/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "5779faf860e1bcfac74f1e849a70c17f8c9b94f0843a52c15c21ca9d7b1bd98f",
+   "sha256": "ad5b9a5b61ccc7644230b2c7de92f06c12081db143e19f566e119c6bde594cd9",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
     "sha256": "5779faf860e1bcfac74f1e849a70c17f8c9b94f0843a52c15c21ca9d7b1bd98f",
@@ -18524,57 +18532,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
-     "at": "2026-12-19T10:02:57+00:00",
-     "result": "listed",
-     "anchor": "Ben Bloem-Reddy",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
-     "at": "2026-12-19T10:02:57+00:00",
-     "result": "listed",
-     "anchor": "Ben Bloem-Reddy",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
-     "at": "2026-12-19T10:02:57+00:00",
-     "result": "listed",
-     "anchor": "Ben Bloem-Reddy",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
-     "at": "2026-12-19T10:02:58+00:00",
-     "result": "listed",
-     "anchor": "Ben Bloem-Reddy",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://www.stat.ubc.ca/~benbr/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "ad5b9a5b61ccc7644230b2c7de92f06c12081db143e19f566e119c6bde594cd9",
+     "name_quote": "Benjamin Bloem-Reddy",
+     "tie_quote": "I am Associate Professor of Statistics at the University of British Columbia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own site with research group, papers and teaching, linked from the official card."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ben bloem reddy ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own site with research group, papers and teaching, linked from the official card.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
+    "rejected_url": null
+   },
+   "verification_quote": "Benjamin Bloem-Reddy",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Benjamin Bloem-Reddy') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/ben-bloem-reddy binds it to the registered person ('Ben Bloem-Reddy'). Own site with research group, papers and teaching, linked from the official card.",
+    "selected_url": "https://www.stat.ubc.ca/~benbr/",
+    "selected_sha256": "ad5b9a5b61ccc7644230b2c7de92f06c12081db143e19f566e119c6bde594cd9",
+    "name_quote": "Benjamin Bloem-Reddy",
+    "tie_quote": "I am Associate Professor of Statistics at the University of British Columbia",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/ben-bloem-reddy",
+     "sha256": "5779faf860e1bcfac74f1e849a70c17f8c9b94f0843a52c15c21ca9d7b1bd98f",
+     "quote": "Ben Bloem-Reddy"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Trevor Campbell",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:15:38+00:00",
    "checks": [
     {
@@ -18683,6 +18685,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "c9fd6beade9bdc5721bf24785852eccd182a2639395f481f88f2df40a430e57d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://trevorcampbell.me/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "b5e72285f4137a55030ba1ee1e536175866e9e9a6e3eb7653b15a8dd2b3bba06",
+     "name_quote": "Trevor Campbell",
+     "tie_quote": "Trevor Campbell Associate Professor Statistics • UBC CV About I am an associate professor in the Department",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/trevor-campbell (sha 3297f50ba2b6) links 'https://www.trevorcampbell.me' next to this person to https://www.trevorcampbell.me; the page of that site naming the person is https://trevorcampbell.me/."
     }
    ],
    "places_checked": [
@@ -18695,14 +18709,14 @@
    "checked_at": "2026-12-19T09:15:37+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/trevor-campbell",
-   "kind": "lab_site",
+   "url": "https://trevorcampbell.me/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/trevor-campbell",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "3297f50ba2b61e5ed4d4f02b98689f7458deb1720e0f363b445e8ac3b51082b5",
+   "sha256": "b5e72285f4137a55030ba1ee1e536175866e9e9a6e3eb7653b15a8dd2b3bba06",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/trevor-campbell",
     "sha256": "3297f50ba2b61e5ed4d4f02b98689f7458deb1720e0f363b445e8ac3b51082b5",
@@ -18711,47 +18725,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/trevor-campbell",
-     "at": "2026-12-19T09:15:24+00:00",
-     "result": "listed",
-     "anchor": "Trevor Campbell",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/trevor-campbell",
-     "at": "2026-12-19T09:15:24+00:00",
-     "result": "listed",
-     "anchor": "Trevor Campbell",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/trevor-campbell",
-     "at": "2026-12-19T09:15:24+00:00",
-     "result": "listed",
-     "anchor": "Trevor Campbell",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://trevorcampbell.me/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "b5e72285f4137a55030ba1ee1e536175866e9e9a6e3eb7653b15a8dd2b3bba06",
+     "name_quote": "Trevor Campbell",
+     "tie_quote": "Trevor Campbell Associate Professor Statistics • UBC CV About I am an associate professor in the Department",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/trevor-campbell (sha 3297f50ba2b6) links 'https://www.trevorcampbell.me' next to this person to https://www.trevorcampbell.me; the page of that site naming the person is https://trevorcampbell.me/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "trevor campbell ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/trevor-campbell (sha 3297f50ba2b6) links 'https://www.trevorcampbell.me' next to this person to https://www.trevorcampbell.me; the page of that site naming the person is https://trevorcampbell.me/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/trevor-campbell",
+    "rejected_url": null
+   },
+   "verification_quote": "Trevor Campbell",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Trevor Campbell') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/trevor-campbell binds it to the registered person ('Trevor Campbell'). The official page https://www.stat.ubc.ca/users/trevor-campbell (sha 3297f50ba2b6) links 'https://www.trevorcampbell.me' next to this person to https://www.trevorcampbell.me; the page of that site naming the person is https://trevorcampbell.me/.",
+    "selected_url": "https://trevorcampbell.me/",
+    "selected_sha256": "b5e72285f4137a55030ba1ee1e536175866e9e9a6e3eb7653b15a8dd2b3bba06",
+    "name_quote": "Trevor Campbell",
+    "tie_quote": "Trevor Campbell Associate Professor Statistics • UBC CV About I am an associate professor in the Department",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/trevor-campbell",
+     "sha256": "3297f50ba2b61e5ed4d4f02b98689f7458deb1720e0f363b445e8ac3b51082b5",
+     "quote": "Trevor Campbell"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Keegan Korthauer",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T08:55:26+00:00",
    "checks": [
     {
@@ -18863,6 +18881,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "76313b325355be987bdab415acd2894a053b40e524673a54a6a14415a14987ef"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.korthauerlab.com/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "6e9bae0488dac6355f32b5caab9ddd10b897026e41ccc0733052235fcf4bb29b",
+     "name_quote": "Korthauer Lab",
+     "tie_quote": "Our group is based at the University of British Columbia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own lab site, linked from the official card."
     }
    ],
    "places_checked": [
@@ -18875,14 +18905,14 @@
    "checked_at": "2026-12-19T08:55:26+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/keegan-korthauer",
-   "kind": "lab_site",
+   "url": "https://www.korthauerlab.com/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/keegan-korthauer",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "43d9be9223f6e3f6753376b3cc053061d6b3fe222c4104575f70b0b038a8fcec",
+   "sha256": "6e9bae0488dac6355f32b5caab9ddd10b897026e41ccc0733052235fcf4bb29b",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/keegan-korthauer",
     "sha256": "43d9be9223f6e3f6753376b3cc053061d6b3fe222c4104575f70b0b038a8fcec",
@@ -18891,57 +18921,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/keegan-korthauer",
-     "at": "2026-12-19T08:55:16+00:00",
-     "result": "listed",
-     "anchor": "Keegan Korthauer",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/keegan-korthauer",
-     "at": "2026-12-19T08:55:16+00:00",
-     "result": "listed",
-     "anchor": "Keegan Korthauer",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/keegan-korthauer",
-     "at": "2026-12-19T08:55:16+00:00",
-     "result": "listed",
-     "anchor": "Keegan Korthauer",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/keegan-korthauer",
-     "at": "2026-12-19T08:55:16+00:00",
-     "result": "listed",
-     "anchor": "Keegan Korthauer",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://www.korthauerlab.com/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "6e9bae0488dac6355f32b5caab9ddd10b897026e41ccc0733052235fcf4bb29b",
+     "name_quote": "Korthauer Lab",
+     "tie_quote": "Our group is based at the University of British Columbia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own lab site, linked from the official card."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "keegan korthauer ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own lab site, linked from the official card.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/keegan-korthauer",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Korthauer Lab') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/keegan-korthauer binds it to the registered person ('Keegan Korthauer'). Own lab site, linked from the official card.",
+    "selected_url": "https://www.korthauerlab.com/",
+    "selected_sha256": "6e9bae0488dac6355f32b5caab9ddd10b897026e41ccc0733052235fcf4bb29b",
+    "name_quote": "Korthauer Lab",
+    "tie_quote": "Our group is based at the University of British Columbia",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/keegan-korthauer",
+     "sha256": "43d9be9223f6e3f6753376b3cc053061d6b3fe222c4104575f70b0b038a8fcec",
+     "quote": "Keegan Korthauer"
+    }
+   },
+   "verification_quote": "Korthauer Lab",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ehsan Karim",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:15:46+00:00",
    "checks": [
     {
@@ -19071,6 +19095,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "19eb3602372e141bc9c22776b24d6ea95df08ae129bf9198af8cd7651350c589"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ehsank.com/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "830c83bdf9d4da5266074d384643e0e5658befcc1be872f01907fbb0e790bc96",
+     "name_quote": "Ehsan Karim",
+     "tie_quote": "Funding Service Contact Not accepting new students University of British Columbia M. Ehsan Karim Associate Professor in Health",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/ehsan-karim (sha e917ff41c653) links 'https://www.ehsank.com' next to this person to https://www.ehsank.com; the page of that site naming the person is https://ehsank.com/."
     }
    ],
    "places_checked": [
@@ -19083,14 +19119,14 @@
    "checked_at": "2026-12-19T09:15:46+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/ehsan-karim",
-   "kind": "lab_site",
+   "url": "https://ehsank.com/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/ehsan-karim",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "e917ff41c653e4dc2096063ed76976cfc806b698d24ac59f0f1b4a768f932fce",
+   "sha256": "830c83bdf9d4da5266074d384643e0e5658befcc1be872f01907fbb0e790bc96",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/ehsan-karim",
     "sha256": "e917ff41c653e4dc2096063ed76976cfc806b698d24ac59f0f1b4a768f932fce",
@@ -19099,51 +19135,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ehsan-karim",
-     "at": "2026-12-19T09:15:38+00:00",
-     "result": "listed",
-     "anchor": "Ehsan Karim",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ehsan-karim",
-     "at": "2026-12-19T09:15:38+00:00",
-     "result": "listed",
-     "anchor": "Ehsan Karim",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ehsan-karim",
-     "at": "2026-12-19T09:15:38+00:00",
-     "result": "listed",
-     "anchor": "Ehsan Karim",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/ehsan-karim",
-     "at": "2026-12-19T09:15:38+00:00",
-     "result": "listed",
-     "anchor": "Ehsan Karim",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://ehsank.com/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "830c83bdf9d4da5266074d384643e0e5658befcc1be872f01907fbb0e790bc96",
+     "name_quote": "Ehsan Karim",
+     "tie_quote": "Funding Service Contact Not accepting new students University of British Columbia M. Ehsan Karim Associate Professor in Health",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/ehsan-karim (sha e917ff41c653) links 'https://www.ehsank.com' next to this person to https://www.ehsank.com; the page of that site naming the person is https://ehsank.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ehsan karim ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/ehsan-karim (sha e917ff41c653) links 'https://www.ehsank.com' next to this person to https://www.ehsank.com; the page of that site naming the person is https://ehsank.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/ehsan-karim",
+    "rejected_url": null
+   },
+   "verification_quote": "Ehsan Karim",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ehsan Karim') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/ehsan-karim binds it to the registered person ('Ehsan Karim'). The official page https://www.stat.ubc.ca/users/ehsan-karim (sha e917ff41c653) links 'https://www.ehsank.com' next to this person to https://www.ehsank.com; the page of that site naming the person is https://ehsank.com/.",
+    "selected_url": "https://ehsank.com/",
+    "selected_sha256": "830c83bdf9d4da5266074d384643e0e5658befcc1be872f01907fbb0e790bc96",
+    "name_quote": "Ehsan Karim",
+    "tie_quote": "Funding Service Contact Not accepting new students University of British Columbia M. Ehsan Karim Associate Professor in Health",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/ehsan-karim",
+     "sha256": "e917ff41c653e4dc2096063ed76976cfc806b698d24ac59f0f1b4a768f932fce",
+     "quote": "Ehsan Karim"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Maryam Kamgarpour",
@@ -21736,8 +21766,8 @@
   {
    "pi": "Daniel J. McDonald",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:46:22+00:00",
    "checks": [
     {
@@ -21849,6 +21879,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "ed0aaa7f67d692c67b79dfeffe6bc5455d20c1240eb037d25382ad0688f5f96c"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dajmcdon.github.io",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "5c7b83c74094ce84dae05590092325d00b1191ed5071c85d6ca80e79f46c4736",
+     "name_quote": "Daniel J. McDonald",
+     "tie_quote": "McDonald Daniel is Professor of Statistics at the University of British Columbia in Vancouver. His research interests involve",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/daniel-j-mcdonald (sha 476c757e2f96) links 'https://dajmcdon.github.io' next to this person to https://dajmcdon.github.io."
     }
    ],
    "places_checked": [
@@ -21861,14 +21903,14 @@
    "checked_at": "2026-12-19T09:45:37+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
-   "kind": "lab_site",
+   "url": "https://dajmcdon.github.io",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "476c757e2f961ade2a1650f535c7218ceba54cd5e7c0a83984c2216e74ba9e70",
+   "sha256": "5c7b83c74094ce84dae05590092325d00b1191ed5071c85d6ca80e79f46c4736",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
     "sha256": "476c757e2f961ade2a1650f535c7218ceba54cd5e7c0a83984c2216e74ba9e70",
@@ -21877,57 +21919,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
-     "at": "2026-12-19T09:35:32+00:00",
-     "result": "listed",
-     "anchor": "Daniel J. McDonald",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
-     "at": "2026-12-19T09:35:32+00:00",
-     "result": "listed",
-     "anchor": "Daniel J. McDonald",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
-     "at": "2026-12-19T09:35:32+00:00",
-     "result": "listed",
-     "anchor": "Daniel J. McDonald",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
-     "at": "2026-12-19T09:35:33+00:00",
-     "result": "listed",
-     "anchor": "Daniel J. McDonald",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://dajmcdon.github.io",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "5c7b83c74094ce84dae05590092325d00b1191ed5071c85d6ca80e79f46c4736",
+     "name_quote": "Daniel J. McDonald",
+     "tie_quote": "McDonald Daniel is Professor of Statistics at the University of British Columbia in Vancouver. His research interests involve",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/daniel-j-mcdonald (sha 476c757e2f96) links 'https://dajmcdon.github.io' next to this person to https://dajmcdon.github.io."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "daniel mcdonald ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/daniel-j-mcdonald (sha 476c757e2f96) links 'https://dajmcdon.github.io' next to this person to https://dajmcdon.github.io.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
+    "rejected_url": null
+   },
+   "verification_quote": "Daniel J. McDonald",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Daniel J. McDonald') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/daniel-j-mcdonald binds it to the registered person ('Daniel J. McDonald'). The official page https://www.stat.ubc.ca/users/daniel-j-mcdonald (sha 476c757e2f96) links 'https://dajmcdon.github.io' next to this person to https://dajmcdon.github.io.",
+    "selected_url": "https://dajmcdon.github.io",
+    "selected_sha256": "5c7b83c74094ce84dae05590092325d00b1191ed5071c85d6ca80e79f46c4736",
+    "name_quote": "Daniel J. McDonald",
+    "tie_quote": "McDonald Daniel is Professor of Statistics at the University of British Columbia in Vancouver. His research interests involve",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/daniel-j-mcdonald",
+     "sha256": "476c757e2f961ade2a1650f535c7218ceba54cd5e7c0a83984c2216e74ba9e70",
+     "quote": "Daniel J. McDonald"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yongjin Park",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:14:11+00:00",
    "checks": [
     {
@@ -22038,6 +22074,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "18ebebedfad43640a4d1a00f99b03e6420092fee781dfc404557ed470fc989d6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ypark.github.io/about/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "af06a15b1d61c3b2b36d061e7ec132cccd3dfe8b9a87c31191b1ff5213dcfd7b",
+     "name_quote": "Yongjin P. Park",
+     "tie_quote": "Medicine, and the Department of Statistics at the University of British Columbia. We usually work in BC Cancer Research Centre,",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/yongjin-park (sha 0ad4416e84c1) links 'https://ypark.github.io/' next to this person to https://ypark.github.io/; the page of that site naming the person is https://ypark.github.io/about/."
     }
    ],
    "places_checked": [
@@ -22051,14 +22099,14 @@
    "checked_at": "2026-12-19T09:14:10+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/yongjin-park",
-   "kind": "lab_site",
+   "url": "https://ypark.github.io/about/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/yongjin-park",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "0ad4416e84c1dc964da237b2d056f2c6f0e61450d3cf14bd51ec671c5c88c9a8",
+   "sha256": "af06a15b1d61c3b2b36d061e7ec132cccd3dfe8b9a87c31191b1ff5213dcfd7b",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/yongjin-park",
     "sha256": "0ad4416e84c1dc964da237b2d056f2c6f0e61450d3cf14bd51ec671c5c88c9a8",
@@ -22067,51 +22115,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/yongjin-park",
-     "at": "2026-12-19T09:14:01+00:00",
-     "result": "listed",
-     "anchor": "Yongjin Park",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/yongjin-park",
-     "at": "2026-12-19T09:14:01+00:00",
-     "result": "listed",
-     "anchor": "Yongjin Park",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/yongjin-park",
-     "at": "2026-12-19T09:14:01+00:00",
-     "result": "listed",
-     "anchor": "Yongjin Park",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/yongjin-park",
-     "at": "2026-12-19T09:14:02+00:00",
-     "result": "listed",
-     "anchor": "Yongjin Park",
-     "on": "https://www.stat.ubc.ca/people",
-     "sha256": "9dd10ed854d9bb31b7c2cc6fd5e4950c6e48f6affc7c330b0010c274faf64724",
-     "capture_url": "https://web.archive.org/web/20240403035726id_/https://www.stat.ubc.ca/people"
+     "source": "web_search_reviewed",
+     "url": "https://ypark.github.io/about/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "af06a15b1d61c3b2b36d061e7ec132cccd3dfe8b9a87c31191b1ff5213dcfd7b",
+     "name_quote": "Yongjin P. Park",
+     "tie_quote": "Medicine, and the Department of Statistics at the University of British Columbia. We usually work in BC Cancer Research Centre,",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/yongjin-park (sha 0ad4416e84c1) links 'https://ypark.github.io/' next to this person to https://ypark.github.io/; the page of that site naming the person is https://ypark.github.io/about/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yongjin park ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/yongjin-park (sha 0ad4416e84c1) links 'https://ypark.github.io/' next to this person to https://ypark.github.io/; the page of that site naming the person is https://ypark.github.io/about/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/yongjin-park",
+    "rejected_url": null
+   },
+   "verification_quote": "Yongjin P. Park",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Yongjin P. Park') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/yongjin-park binds it to the registered person ('Yongjin Park'). The official page https://www.stat.ubc.ca/users/yongjin-park (sha 0ad4416e84c1) links 'https://ypark.github.io/' next to this person to https://ypark.github.io/; the page of that site naming the person is https://ypark.github.io/about/.",
+    "selected_url": "https://ypark.github.io/about/",
+    "selected_sha256": "af06a15b1d61c3b2b36d061e7ec132cccd3dfe8b9a87c31191b1ff5213dcfd7b",
+    "name_quote": "Yongjin P. Park",
+    "tie_quote": "Medicine, and the Department of Statistics at the University of British Columbia. We usually work in BC Cancer Research Centre,",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/yongjin-park",
+     "sha256": "0ad4416e84c1dc964da237b2d056f2c6f0e61450d3cf14bd51ec671c5c88c9a8",
+     "quote": "Yongjin Park"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Shan Du",
@@ -25596,8 +25638,8 @@
   {
    "pi": "Geoff Pleiss",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T10:15:29+00:00",
    "checks": [
     {
@@ -25730,6 +25772,18 @@
      "via": "department_listing_link",
      "sha256": "c532b3fb398ab2bd619cccc998e35113b8c77cd21a3f4be3f5c0f1fda7e6f134",
      "final_url": "https://geoffpleiss.com/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://geoffpleiss.com",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "c532b3fb398ab2bd619cccc998e35113b8c77cd21a3f4be3f5c0f1fda7e6f134",
+     "name_quote": "Geoff Pleiss",
+     "tie_quote": "Scholar Github Geoff Pleiss Assistant Professor, UBC Department of Statistics CIFAR AI Chair, Vector",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/geoff-pleiss (sha 40f900b3018a) links 'https://geoffpleiss.com' next to this person to https://geoffpleiss.com."
     }
    ],
    "places_checked": [
@@ -25742,14 +25796,14 @@
    "checked_at": "2026-12-19T10:15:29+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/geoff-pleiss",
-   "kind": "lab_site",
+   "url": "https://geoffpleiss.com",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/geoff-pleiss",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "40f900b3018aae0b3bb65aacd61afa90b9736c0f06c65c394438861ebc34de55",
+   "sha256": "c532b3fb398ab2bd619cccc998e35113b8c77cd21a3f4be3f5c0f1fda7e6f134",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/geoff-pleiss",
     "sha256": "40f900b3018aae0b3bb65aacd61afa90b9736c0f06c65c394438861ebc34de55",
@@ -25758,41 +25812,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/geoff-pleiss",
-     "at": "2026-12-19T10:15:16+00:00",
-     "result": "listed",
-     "anchor": "Geoff Pleiss",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/geoff-pleiss",
-     "at": "2026-12-19T10:15:16+00:00",
-     "result": "listed",
-     "anchor": "Geoff Pleiss",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/geoff-pleiss",
-     "at": "2026-12-19T10:15:16+00:00",
-     "result": "listed",
-     "anchor": "Geoff Pleiss",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://geoffpleiss.com",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "c532b3fb398ab2bd619cccc998e35113b8c77cd21a3f4be3f5c0f1fda7e6f134",
+     "name_quote": "Geoff Pleiss",
+     "tie_quote": "Scholar Github Geoff Pleiss Assistant Professor, UBC Department of Statistics CIFAR AI Chair, Vector",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/geoff-pleiss (sha 40f900b3018a) links 'https://geoffpleiss.com' next to this person to https://geoffpleiss.com."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "geoff pleiss ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/geoff-pleiss (sha 40f900b3018a) links 'https://geoffpleiss.com' next to this person to https://geoffpleiss.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/geoff-pleiss",
+    "rejected_url": null
+   },
+   "verification_quote": "Geoff Pleiss",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Geoff Pleiss') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/geoff-pleiss binds it to the registered person ('Geoff Pleiss'). The official page https://www.stat.ubc.ca/users/geoff-pleiss (sha 40f900b3018a) links 'https://geoffpleiss.com' next to this person to https://geoffpleiss.com.",
+    "selected_url": "https://geoffpleiss.com",
+    "selected_sha256": "c532b3fb398ab2bd619cccc998e35113b8c77cd21a3f4be3f5c0f1fda7e6f134",
+    "name_quote": "Geoff Pleiss",
+    "tie_quote": "Scholar Github Geoff Pleiss Assistant Professor, UBC Department of Statistics CIFAR AI Chair, Vector",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/geoff-pleiss",
+     "sha256": "40f900b3018aae0b3bb65aacd61afa90b9736c0f06c65c394438861ebc34de55",
+     "quote": "Geoff Pleiss"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Barrett Ens",
@@ -28264,8 +28322,8 @@
   {
    "pi": "Yan Song",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T10:22:40+00:00",
    "checks": [
     {
@@ -28419,6 +28477,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "8b855886aa27b4904426c19c1556998b56bc2b83228bd572d665c3b847a26ed8"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yansong996.github.io/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "407eab60529c846c89778e2c557b94a75c5a672eceb7ed1f45c0d5b1364669fe",
+     "name_quote": "Yan Song",
+     "tie_quote": "Publications Talks Teaching Service Yan Song The University of British Columbia Assistant Professor in Statistics Vancouver,",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/yan-song (sha 38f1fef17a72) links 'https://yansong996.github.io/' next to this person to https://yansong996.github.io/."
     }
    ],
    "places_checked": [
@@ -28431,14 +28501,14 @@
    "checked_at": "2026-12-19T10:22:40+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/yan-song",
-   "kind": "lab_site",
+   "url": "https://yansong996.github.io/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/yan-song",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "38f1fef17a72b763ab1954f336c1fbd17a81651ea1e492e63080657aa0f8a75f",
+   "sha256": "407eab60529c846c89778e2c557b94a75c5a672eceb7ed1f45c0d5b1364669fe",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/yan-song",
     "sha256": "38f1fef17a72b763ab1954f336c1fbd17a81651ea1e492e63080657aa0f8a75f",
@@ -28447,77 +28517,51 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/yan-song",
-     "at": "2026-12-19T10:22:29+00:00",
-     "result": "listed",
-     "anchor": "Yan Song",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/yan-song",
-     "at": "2026-12-19T10:22:29+00:00",
-     "result": "listed",
-     "anchor": "Yan Song",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/yan-song",
-     "at": "2026-12-19T10:22:29+00:00",
-     "result": "listed",
-     "anchor": "Yan Song",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://stat.ubc.ca/users/yan-song",
-     "at": "2026-12-19T10:22:29+00:00",
-     "result": "listed",
-     "anchor": "Yan Song",
-     "on": "https://stat.ubc.ca/faculty",
-     "sha256": "ae246a106a81f32c5d35684c20602718bcda7c1f6c50c9a99de5847a85737caa",
-     "capture_url": "https://web.archive.org/web/20251012005845id_/https://stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://stat.ubc.ca/users/yan-song",
-     "at": "2026-12-19T10:22:29+00:00",
-     "result": "listed",
-     "anchor": "Yan Song",
-     "on": "https://stat.ubc.ca/faculty",
-     "sha256": "ae246a106a81f32c5d35684c20602718bcda7c1f6c50c9a99de5847a85737caa",
-     "capture_url": "https://web.archive.org/web/20251012005845id_/https://stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://stat.ubc.ca/users/yan-song",
-     "at": "2026-12-19T10:22:29+00:00",
-     "result": "listed",
-     "anchor": "Yan Song",
-     "on": "https://stat.ubc.ca/faculty",
-     "sha256": "ae246a106a81f32c5d35684c20602718bcda7c1f6c50c9a99de5847a85737caa",
-     "capture_url": "https://web.archive.org/web/20251012005845id_/https://stat.ubc.ca/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://yansong996.github.io/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "407eab60529c846c89778e2c557b94a75c5a672eceb7ed1f45c0d5b1364669fe",
+     "name_quote": "Yan Song",
+     "tie_quote": "Publications Talks Teaching Service Yan Song The University of British Columbia Assistant Professor in Statistics Vancouver,",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/yan-song (sha 38f1fef17a72) links 'https://yansong996.github.io/' next to this person to https://yansong996.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yan song ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/yan-song (sha 38f1fef17a72) links 'https://yansong996.github.io/' next to this person to https://yansong996.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/yan-song",
+    "rejected_url": null
+   },
+   "verification_quote": "Yan Song",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Yan Song') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/yan-song binds it to the registered person ('Yan Song'). The official page https://www.stat.ubc.ca/users/yan-song (sha 38f1fef17a72) links 'https://yansong996.github.io/' next to this person to https://yansong996.github.io/.",
+    "selected_url": "https://yansong996.github.io/",
+    "selected_sha256": "407eab60529c846c89778e2c557b94a75c5a672eceb7ed1f45c0d5b1364669fe",
+    "name_quote": "Yan Song",
+    "tie_quote": "Publications Talks Teaching Service Yan Song The University of British Columbia Assistant Professor in Statistics Vancouver,",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/yan-song",
+     "sha256": "38f1fef17a72b763ab1954f336c1fbd17a81651ea1e492e63080657aa0f8a75f",
+     "quote": "Yan Song"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Saifuddin Syed",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:26:16+00:00",
    "checks": [
     {
@@ -28702,6 +28746,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "2f349114e7b0afff591937fe32d72c6a85bca21410df2419ef96c822a84b92d1"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.saifsyed.com/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "2f349114e7b0afff591937fe32d72c6a85bca21410df2419ef96c822a84b92d1",
+     "name_quote": "Saifuddin Syed",
+     "tie_quote": "Contact CV Saifuddin Syed Assistant Professor · UBC Statistics I am an Assistant Professor in the",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/saifuddin-syed (sha 65ef03d19821) links 'https://www.saifsyed.com/' next to this person to https://www.saifsyed.com/."
     }
    ],
    "places_checked": [
@@ -28714,14 +28770,14 @@
    "checked_at": "2026-12-19T09:26:15+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.stat.ubc.ca/users/saifuddin-syed",
-   "kind": "lab_site",
+   "url": "https://www.saifsyed.com/",
+   "kind": "pi_homepage",
    "people_page": "https://www.stat.ubc.ca/users/saifuddin-syed",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.stat.ubc.ca/faculty",
-   "sha256": "65ef03d19821ba617c96c58770a381aa7004a9b1da2ba891df75338016a24e41",
+   "sha256": "2f349114e7b0afff591937fe32d72c6a85bca21410df2419ef96c822a84b92d1",
    "evidence": {
     "url": "https://www.stat.ubc.ca/users/saifuddin-syed",
     "sha256": "65ef03d19821ba617c96c58770a381aa7004a9b1da2ba891df75338016a24e41",
@@ -28730,71 +28786,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/saifuddin-syed",
-     "at": "2026-12-19T09:25:40+00:00",
-     "result": "listed",
-     "anchor": "Saifuddin Syed",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/saifuddin-syed",
-     "at": "2026-12-19T09:25:40+00:00",
-     "result": "listed",
-     "anchor": "Saifuddin Syed",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.stat.ubc.ca/users/saifuddin-syed",
-     "at": "2026-12-19T09:25:40+00:00",
-     "result": "listed",
-     "anchor": "Saifuddin Syed",
-     "on": "https://www.stat.ubc.ca/faculty",
-     "sha256": "58203ab708d77321751a9ec65f419673f26301f600395d396e55f77b958ccb32",
-     "capture_url": "https://web.archive.org/web/20260305081521id_/https://www.stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://stat.ubc.ca/users/saifuddin-syed",
-     "at": "2026-12-19T09:25:40+00:00",
-     "result": "listed",
-     "anchor": "Saifuddin Syed",
-     "on": "https://stat.ubc.ca/faculty",
-     "sha256": "ae246a106a81f32c5d35684c20602718bcda7c1f6c50c9a99de5847a85737caa",
-     "capture_url": "https://web.archive.org/web/20251012005845id_/https://stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://stat.ubc.ca/users/saifuddin-syed",
-     "at": "2026-12-19T09:25:40+00:00",
-     "result": "listed",
-     "anchor": "Saifuddin Syed",
-     "on": "https://stat.ubc.ca/faculty",
-     "sha256": "ae246a106a81f32c5d35684c20602718bcda7c1f6c50c9a99de5847a85737caa",
-     "capture_url": "https://web.archive.org/web/20251012005845id_/https://stat.ubc.ca/faculty"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://stat.ubc.ca/users/saifuddin-syed",
-     "at": "2026-12-19T09:25:40+00:00",
-     "result": "listed",
-     "anchor": "Saifuddin Syed",
-     "on": "https://stat.ubc.ca/faculty",
-     "sha256": "ae246a106a81f32c5d35684c20602718bcda7c1f6c50c9a99de5847a85737caa",
-     "capture_url": "https://web.archive.org/web/20251012005845id_/https://stat.ubc.ca/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://www.saifsyed.com/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "2f349114e7b0afff591937fe32d72c6a85bca21410df2419ef96c822a84b92d1",
+     "name_quote": "Saifuddin Syed",
+     "tie_quote": "Contact CV Saifuddin Syed Assistant Professor · UBC Statistics I am an Assistant Professor in the",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/saifuddin-syed (sha 65ef03d19821) links 'https://www.saifsyed.com/' next to this person to https://www.saifsyed.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "saifuddin syed ubc statistics skip to main content search the university of british columbia u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.stat.ubc.ca/users/saifuddin-syed (sha 65ef03d19821) links 'https://www.saifsyed.com/' next to this person to https://www.saifsyed.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.stat.ubc.ca/users/saifuddin-syed",
+    "rejected_url": null
+   },
+   "verification_quote": "Saifuddin Syed",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Saifuddin Syed') the full-name verifier cannot match; official source https://www.stat.ubc.ca/users/saifuddin-syed binds it to the registered person ('Saifuddin Syed'). The official page https://www.stat.ubc.ca/users/saifuddin-syed (sha 65ef03d19821) links 'https://www.saifsyed.com/' next to this person to https://www.saifsyed.com/.",
+    "selected_url": "https://www.saifsyed.com/",
+    "selected_sha256": "2f349114e7b0afff591937fe32d72c6a85bca21410df2419ef96c822a84b92d1",
+    "name_quote": "Saifuddin Syed",
+    "tie_quote": "Contact CV Saifuddin Syed Assistant Professor · UBC Statistics I am an Assistant Professor in the",
+    "binding_source": {
+     "url": "https://www.stat.ubc.ca/users/saifuddin-syed",
+     "sha256": "65ef03d19821ba617c96c58770a381aa7004a9b1da2ba891df75338016a24e41",
+     "quote": "Saifuddin Syed"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Roy Ka-Wei Lee",
@@ -28847,6 +28877,18 @@
      "via": "department_listing_link",
      "sha256": "e59631cdad958cca68d3568947568398884ebcc949e6ef9aaebb3ce66007f4e0",
      "final_url": "https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.roylee.sg/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "886eeda720d0a8e2c7b56154bc26959fd0d869b6bbb80035bd0f9a167d1a6ed0",
+     "name_quote": "Roy Ka-Wei LEE",
+     "tie_quote": "LinkedIn Twitter Google Scholar Github Roy Ka-Wei",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/  (sha e59631cdad95) links 'https://www.roylee.sg/' next to this person to https://www.roylee.sg/."
     }
    ],
    "places_checked": [
@@ -28857,14 +28899,14 @@
    "checked_at": "2026-12-19T09:24:19+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/ ",
+   "url": "https://www.roylee.sg/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.ok.ubc.ca/about/contact/",
-   "sha256": "e59631cdad958cca68d3568947568398884ebcc949e6ef9aaebb3ce66007f4e0",
+   "sha256": "886eeda720d0a8e2c7b56154bc26959fd0d869b6bbb80035bd0f9a167d1a6ed0",
    "evidence": {
     "url": "https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/ ",
     "sha256": "e59631cdad958cca68d3568947568398884ebcc949e6ef9aaebb3ce66007f4e0",
@@ -28873,20 +28915,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/ ",
-     "at": "2026-12-19T09:24:11+00:00",
-     "result": "listed",
-     "anchor": "Roy Ka-Wei Lee",
-     "on": "https://cs.ok.ubc.ca/about/contact/",
-     "sha256": "0911f7476c825185d97822d3c8e2b8108cf2198400f139f6b008b0e9230c756e"
+     "source": "web_search_reviewed",
+     "url": "https://www.roylee.sg/",
+     "at": "2026-12-20T02:30:28+00:00",
+     "sha256": "886eeda720d0a8e2c7b56154bc26959fd0d869b6bbb80035bd0f9a167d1a6ed0",
+     "name_quote": "Roy Ka-Wei LEE",
+     "tie_quote": "LinkedIn Twitter Google Scholar Github Roy Ka-Wei",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/  (sha e59631cdad95) links 'https://www.roylee.sg/' next to this person to https://www.roylee.sg/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "roy ka wei lee skip to main content skip to main navigation skip to page level navigation go t"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/  (sha e59631cdad95) links 'https://www.roylee.sg/' next to this person to https://www.roylee.sg/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/ ",
+    "rejected_url": null
+   },
+   "verification_quote": "Roy Ka-Wei LEE",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Roy Ka-Wei LEE') the full-name verifier cannot match; official source https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/  binds it to the registered person ('Roy Ka-Wei Lee'). The official page https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/  (sha e59631cdad95) links 'https://www.roylee.sg/' next to this person to https://www.roylee.sg/.",
+    "selected_url": "https://www.roylee.sg/",
+    "selected_sha256": "886eeda720d0a8e2c7b56154bc26959fd0d869b6bbb80035bd0f9a167d1a6ed0",
+    "name_quote": "Roy Ka-Wei LEE",
+    "tie_quote": "LinkedIn Twitter Google Scholar Github Roy Ka-Wei",
+    "binding_source": {
+     "url": "https://cs.ok.ubc.ca/about/contact/roy-ka-wei-lee/ ",
+     "sha256": "e59631cdad958cca68d3568947568398884ebcc949e6ef9aaebb3ce66007f4e0",
+     "quote": "Roy Ka-Wei Lee"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Chen Feng",
