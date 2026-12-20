@@ -69,7 +69,7 @@ def main():
                 for row in con.execute('select * from '+table+' where sha256 in ('+','.join('?'for _ in chunk)+')',chunk):
                     r=dict(row);sha=r['sha256'];raw=decode(r.get(blob_col),sha)
                     if raw is None:continue
-                    receipt={k:v for k,v in r.items()if k in ['url','page_url','capture_url','fetched_at','observed','status','content_type','method']}
+                    receipt={k:v for k,v in r.items()if k in ['url','page_url','capture_url','fetched_at','observed','status','content_type','method','original_sha256','matches_original']}
                     receipt.update(store=str(path.resolve()),table=table)
                     if receipt not in sources[sha]['receipts']:sources[sha]['receipts'].append(receipt)
                     dest=raw_dir/sha
@@ -83,7 +83,7 @@ def main():
         if record['receipts']:
             record['raw_file']=str(raw_dir/sha);record['text_file']=str(text_dir/(sha+'.txt'))
     out=BASE/'legacy-episode-source-inventory.json'
-    out.write_text(json.dumps(dict(read_only=True,counts=dict(unique_sources=len(sources),recovered=sum(bool(s['receipts'])for s in sources.values())),checked_tables=checked,sources=sources),indent=2,ensure_ascii=False)+'\n')
+    out.write_text(json.dumps(dict(read_only=True,hash_verification_meaning='Exact bytes of the cited saved capture version only. Does not assert equality to an unavailable original collection response; preserve matches_original and original_sha256 separately.',counts=dict(unique_sources=len(sources),recovered=sum(bool(s['receipts'])for s in sources.values())),checked_tables=checked,sources=sources),indent=2,ensure_ascii=False)+'\n')
     print(json.dumps(dict(output=str(out),unique_sources=len(sources),recovered=sum(bool(s['receipts'])for s in sources.values()))))
 
 
