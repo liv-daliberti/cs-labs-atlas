@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "school": "epfl",
+  "reviewer": "codex-independent-epfl-batch-review",
+  "reviewer_session": "codex-epfl-v2-recall-review-20261220",
+  "reviewed_on": "2026-12-20T11:13:33.308462+00:00",
+  "decision": "failed_R8_diagnostic_count_erratum_and_exact_worksheet_delta_verified_no_stage6_signoff",
+  "erratum": {
+    "immutable_report": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/independent-recall-r8-diagnostic-review.json",
+    "immutable_report_sha256": "e26a1f1b215ff1a794ec21d0dfedb8e30b70751b9ecba3c47edc4dc94615841e",
+    "immutable_report_commit": "eb3d5babd",
+    "incorrect_count_label": "per_PI_and_all679_entries",
+    "correct_label": "per_PI_and_all737_raw_entries",
+    "actual_raw_entries_embedded_and_checked": 737,
+    "tool_names_listed_from_originally_readable_records": 679,
+    "additional_raw_names_on_original_unverifiable_records": 58,
+    "qualification": "The earlier report key/count wording incorrectly called the whole embedded ledger679 entries. Its actual complete ledger contains737 entries, including the58 raw names on unverifiable cases. No entry was omitted or added by this correction, and neither original nor corrected diagnostic metrics change. The immutable report remains preserved."
+  },
+  "corrected_root_worksheet_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/final-recall-r8.root-filled.v2.json",
+    "sha256": "f2e5a5b0017909fcf4a1a8850ddb76967c5737d31717d8466126a47e2d3b2b6c",
+    "original_worksheet_file": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/final-recall-r8.root-filled.json",
+    "original_sha256": "db9587d3f9efd0926888b10926f408006e803f799f013244d36175bccd66cefa",
+    "native_bindings": {
+      "students.json": "6b2c12d82f60665de35c63ae524d95eab73a7f283f91c25fce90efdeb3a4da5d",
+      "pis.json": "a7b2c4b95c56e3c0f3b9894ba6ab890d75ad93ace503ff7cd6b7541f2d3c38b9"
+    },
+    "seed": 3208551304,
+    "all737_name_order_and_population_conserved": true,
+    "unchanged_entries": 721,
+    "changed_entries": 16,
+    "allowed_source_correction_groups": 4,
+    "unrelated_case_fields_changed": 0,
+    "top_level_receipt_only_extra_field": [
+      "diagnostic_correction_receipt"
+    ],
+    "source_fact_basis": "The same original31 saved page receipts and all per-entry judgments in the immutable failed diagnostic, plus the exact source-proven4 correction groups. Independent delta check of all737 entries, not a carried forward passing verdict.",
+    "delta": [
+      {
+        "sample_index": 17,
+        "pi": "Ken Holstein",
+        "listed_index": 7,
+        "name": "Yuanhao Zhang",
+        "before": {
+          "name": "Yuanhao Zhang",
+          "role": "phd",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Yuanhao Zhang Visiting PhD Researcher @ EPFL"
+        },
+        "after": {
+          "name": "Yuanhao Zhang",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Yuanhao Zhang Visiting PhD Researcher @ EPFL"
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 9,
+        "name": "Jasmijn Koosje Bookelmann",
+        "before": {
+          "name": "Jasmijn Koosje Bookelmann",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Jasmijn Koosje Bookelmann Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/jasmijn.bookelmann?lang=en"
+        },
+        "after": {
+          "name": "Jasmijn Koosje Bookelmann",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Jasmijn Koosje Bookelmann Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/jasmijn.bookelmann?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 10,
+        "name": "Tommaso Capone",
+        "before": {
+          "name": "Tommaso Capone",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Tommaso Capone Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/tommaso.capone?lang=en"
+        },
+        "after": {
+          "name": "Tommaso Capone",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Tommaso Capone Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/tommaso.capone?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 11,
+        "name": "Mohammad Khaled Charaf",
+        "before": {
+          "name": "Mohammad Khaled Charaf",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Mohammad Khaled Charaf External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/439369?lang=en"
+        },
+        "after": {
+          "name": "Mohammad Khaled Charaf",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Mohammad Khaled Charaf External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/439369?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 12,
+        "name": "Nima Dekhli",
+        "before": {
+          "name": "Nima Dekhli",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Nima Dekhli Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/nima.dekhli?lang=en"
+        },
+        "after": {
+          "name": "Nima Dekhli",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Nima Dekhli Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/nima.dekhli?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 13,
+        "name": "Rana Mohamed Eissa Elgahawy",
+        "before": {
+          "name": "Rana Mohamed Eissa Elgahawy",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Rana Mohamed Eissa Elgahawy Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/rana.elgahawy?lang=en"
+        },
+        "after": {
+          "name": "Rana Mohamed Eissa Elgahawy",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Rana Mohamed Eissa Elgahawy Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/rana.elgahawy?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 14,
+        "name": "Emad Firoozi",
+        "before": {
+          "name": "Emad Firoozi",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Emad Firoozi External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/emad.firoozi?lang=en"
+        },
+        "after": {
+          "name": "Emad Firoozi",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Emad Firoozi External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/emad.firoozi?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 15,
+        "name": "Parmida Hooshang",
+        "before": {
+          "name": "Parmida Hooshang",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Parmida Hooshang External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/parmida.hooshang?lang=en"
+        },
+        "after": {
+          "name": "Parmida Hooshang",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Parmida Hooshang External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/parmida.hooshang?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 16,
+        "name": "Juan Bautista Iaconucci",
+        "before": {
+          "name": "Juan Bautista Iaconucci",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Juan Bautista Iaconucci Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/juan.iaconucci?lang=en"
+        },
+        "after": {
+          "name": "Juan Bautista Iaconucci",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Juan Bautista Iaconucci Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/juan.iaconucci?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 17,
+        "name": "Bradley Alex May",
+        "before": {
+          "name": "Bradley Alex May",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Bradley Alex May External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/bradley.may?lang=en"
+        },
+        "after": {
+          "name": "Bradley Alex May",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Bradley Alex May External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/bradley.may?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 18,
+        "name": "Zeinab Pourgheisari Najafabadi",
+        "before": {
+          "name": "Zeinab Pourgheisari Najafabadi",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Zeinab Pourgheisari Najafabadi External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/zeinab.pourgheisarinajafabadi?lang=en"
+        },
+        "after": {
+          "name": "Zeinab Pourgheisari Najafabadi",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Zeinab Pourgheisari Najafabadi External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/zeinab.pourgheisarinajafabadi?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 19,
+        "name": "Yuan Qin",
+        "before": {
+          "name": "Yuan Qin",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Yuan Qin External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/yuan.qin?lang=en"
+        },
+        "after": {
+          "name": "Yuan Qin",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Yuan Qin External Student",
+          "source_role": "External Student",
+          "person_href": "https://people.epfl.ch/yuan.qin?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 20,
+        "name": "Maria-Ruxandra Tipurita",
+        "before": {
+          "name": "Maria-Ruxandra Tipurita",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Maria-Ruxandra Tipurita Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/maria-ruxandra.tipurita?lang=en"
+        },
+        "after": {
+          "name": "Maria-Ruxandra Tipurita",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Maria-Ruxandra Tipurita Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/maria-ruxandra.tipurita?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 23,
+        "pi": "Paolo Ienne",
+        "listed_index": 21,
+        "name": "Rayen Zayati",
+        "before": {
+          "name": "Rayen Zayati",
+          "role": "visiting",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Rayen Zayati Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/rayen.zayati?lang=en"
+        },
+        "after": {
+          "name": "Rayen Zayati",
+          "role": "student",
+          "section": "current",
+          "years": [
+            2026
+          ],
+          "source_quote": "Rayen Zayati Project Student",
+          "source_role": "Project Student",
+          "person_href": "https://people.epfl.ch/rayen.zayati?lang=en",
+          "degree_and_visiting_subtype_unspecified": true
+        }
+      },
+      {
+        "sample_index": 27,
+        "pi": "Stefana Parascho",
+        "listed_index": 15,
+        "name": "Maxence Grangeot",
+        "before": {
+          "name": "Maxence Grangeot",
+          "role": "phd",
+          "section": "alumni",
+          "years": [],
+          "source_role": "PhD student → Asst. Professor at JMA-Fribourg",
+          "source_quote": "Maxence Grangeot – PhD student → Asst. Professor at JMA-Fribourg"
+        },
+        "after": {
+          "name": "Maxence Grangeot",
+          "role": "phd",
+          "section": "alumni",
+          "years": [
+            2023
+          ],
+          "source_role": "PhD student → Asst. Professor at JMA-Fribourg",
+          "source_quote": "Congratulations to PhD Candidate Maxence Grangeot, who won the Best Poster Award at CISBAT for his work on structures from reclaimed concrete!",
+          "years_basis": "actual_dated_student_news_observation_not_graduation",
+          "original_undated_alumni_observation": {
+            "name": "Maxence Grangeot",
+            "role": "phd",
+            "section": "alumni",
+            "years": [],
+            "source_role": "PhD student → Asst. Professor at JMA-Fribourg",
+            "source_quote": "Maxence Grangeot – PhD student → Asst. Professor at JMA-Fribourg"
+          },
+          "source_primary_event": {
+            "url": "http://crclcrclcrcl.org",
+            "sha256": "d00f38469eb8586ec46918cc72212fe474964ca95d43e418f0c37139cf52b3f9",
+            "heading": "9/13/23",
+            "quote": "Congratulations to PhD Candidate Maxence Grangeot, who won the Best Poster Award at CISBAT for his work on structures from reclaimed concrete!"
+          }
+        }
+      },
+      {
+        "sample_index": 27,
+        "pi": "Stefana Parascho",
+        "listed_index": 22,
+        "name": "Alberto Johnsson",
+        "before": {
+          "name": "Alberto Johnsson",
+          "role": "staff",
+          "section": "alumni",
+          "years": [],
+          "source_role": "Scientific collaborator",
+          "source_quote": "Alberto Johnsson – Scientific collaborator",
+          "exclude": "not_a_student"
+        },
+        "after": {
+          "name": "Alberto Johnsson",
+          "role": "masters",
+          "section": "alumni",
+          "years": [
+            2024
+          ],
+          "source_role": "Scientific collaborator",
+          "source_quote": "Today marks the completion of Alberto Johnsson's master's thesis, Digital Woodcraft, conducted with Eleni Skevaki and Stefana Parascho.",
+          "preserve_separate_later_staff_observation": true,
+          "separate_staff_roster_observation": {
+            "name": "Alberto Johnsson",
+            "role": "staff",
+            "section": "alumni",
+            "years": [],
+            "source_role": "Scientific collaborator",
+            "source_quote": "Alberto Johnsson – Scientific collaborator",
+            "exclude": "not_a_student"
+          },
+          "source_primary_event": {
+            "url": "http://crclcrclcrcl.org",
+            "sha256": "d00f38469eb8586ec46918cc72212fe474964ca95d43e418f0c37139cf52b3f9",
+            "heading": "07/11/24",
+            "quote": "Today marks the completion of Alberto Johnsson's master's thesis, Digital Woodcraft, conducted with Eleni Skevaki and Stefana Parascho."
+          }
+        }
+      }
+    ],
+    "evaluation": {
+      "findings": [
+        "signoff: a fresh reviewer must sign off (signoff.reviewer, signoff.date)"
+      ],
+      "numbers": {
+        "sample": 30,
+        "readable": 23,
+        "unverifiable": 7,
+        "unverifiable_share": 0.233,
+        "unverifiable_reasons": {
+          "list_not_current": 3,
+          "no_member_list_page": 1,
+          "source_scope_unverifiable": 1,
+          "page_unreachable": 2
+        },
+        "names_listed": 679,
+        "names_excluded": 98,
+        "excluded_share": 0.144,
+        "proven_external_school": 9,
+        "x_counted_exclusions": 89,
+        "x_counted_share": 0.131,
+        "undated_excluded": 213,
+        "eligible_names": 368,
+        "scope_unproven_names": 6,
+        "scope_potential_current_phd": 6,
+        "recorded_names": 265,
+        "r1_strict_recall": 0.719,
+        "r2_est_current_phd_recall": 0.821,
+        "r2_bootstrap_p5": 0.697,
+        "sizes": {
+          "0": 0,
+          "1-2": 6,
+          "3+": 168
+        },
+        "largest_gaps": [
+          "Clément Pit-Claudel (58 missing)",
+          "Haitham Al Hassanieh (28 missing)",
+          "Pierre Vandergheynst (4 missing)"
+        ]
+      }
+    },
+    "facts_verified": "Yuanhao visiting2026;13 LAP generic degree-unspecified students; Maxence actual doctoral2023 event; Alberto actual masters2024 event with separately preserved later staff observation. All other source/role/scope/year qualifications and conservative penalties preserved.",
+    "R1_is_still_failed": true
+  },
+  "scientific_inputs_changed": false,
+  "native_changed": false,
+  "worksheets_changed": false,
+  "audit_or_recall_record_written": false,
+  "final_stage6_or_future_native_signoff": false
+}
