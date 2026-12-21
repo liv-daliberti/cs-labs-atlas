@@ -1299,6 +1299,18 @@
      "url": "https://orcid.org/0000-0002-3090-1059/person.json",
      "at": "2026-12-20T01:40:32+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://albertzomaya.github.io/My-WebPage/bio.html",
+     "at": "2026-12-21T15:19:29+00:00",
+     "sha256": "49bbc9fe6a9e52c0b60a973cfec586e23a2803ea3a0afc41fba7bedd8af17117",
+     "name_quote": "Albert Y. Zomaya",
+     "tie_quote": "Chair Professor of Computer Science in the School of Computer Science, The University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Biography page of their own homepage; the older it.usyd.edu.au address has no readable copy. It states the post."
     }
    ],
    "places_checked": [
@@ -1315,26 +1327,66 @@
    "checked_at": "2026-12-20T01:40:32+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.it.usyd.edu.au/~zomaya/",
+   "url": "https://albertzomaya.github.io/My-WebPage/bio.html",
    "kind": "pi_homepage",
    "people_page": "http://www.it.usyd.edu.au/~zomaya/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
+   "sha256": "49bbc9fe6a9e52c0b60a973cfec586e23a2803ea3a0afc41fba7bedd8af17117",
    "evidence": {
-    "url": "http://www.it.usyd.edu.au/~zomaya/",
-    "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
-    "quote": null
+    "url": "https://albertzomaya.github.io/My-WebPage/bio.html",
+    "sha256": "49bbc9fe6a9e52c0b60a973cfec586e23a2803ea3a0afc41fba7bedd8af17117",
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://albertzomaya.github.io/My-WebPage/bio.html",
+     "at": "2026-12-21T15:19:29+00:00",
+     "sha256": "49bbc9fe6a9e52c0b60a973cfec586e23a2803ea3a0afc41fba7bedd8af17117",
+     "name_quote": "Albert Y. Zomaya",
+     "tie_quote": "Chair Professor of Computer Science in the School of Computer Science, The University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Biography page of their own homepage; the older it.usyd.edu.au address has no readable copy. It states the post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Biography page of their own homepage; the older it.usyd.edu.au address has no readable copy. It states the post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.it.usyd.edu.au/~zomaya/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.it.usyd.edu.au/~zomaya/",
+     "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
+     "quote": null
+    }
+   },
+   "verification_quote": "Albert Y. Zomaya",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Albert Y. Zomaya') the full-name verifier cannot match; official source https://albertzomaya.github.io/My-WebPage/bio.html binds it to the registered person ('Chair Professor of Computer Science in the School of Computer Science, The University of Sydney'). Biography page of their own homepage; the older it.usyd.edu.au address has no readable copy. It states the post.",
+    "selected_url": "https://albertzomaya.github.io/My-WebPage/bio.html",
+    "selected_sha256": "49bbc9fe6a9e52c0b60a973cfec586e23a2803ea3a0afc41fba7bedd8af17117",
+    "name_quote": "Albert Y. Zomaya",
+    "tie_quote": "Chair Professor of Computer Science in the School of Computer Science, The University of Sydney",
+    "binding_source": {
+     "url": "https://albertzomaya.github.io/My-WebPage/bio.html",
+     "sha256": "49bbc9fe6a9e52c0b60a973cfec586e23a2803ea3a0afc41fba7bedd8af17117",
+     "quote": "Chair Professor of Computer Science in the School of Computer Science, The University of Sydney"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wei Bao",
@@ -2472,8 +2524,8 @@
   {
    "pi": "Anastasios Viglas",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Anastasios Viglas (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived 2016 School of Information Technologies lecturer list links http://www.it.usyd.edu.au/~tasos as their page. That host answers robots.txt with a redirect, so the address was not read live (2026-12-21), and the Wayback Machine holds no readable copy of it, with or without the final slash. Web search \"Anastasios Viglas\" University of Sydney homepage OR lab found no other site.",
    "audited_at": "2026-12-19T19:52:08+00:00",
    "checks": [
     {
@@ -2522,6 +2574,14 @@
      "via": "department_listing_link",
      "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
      "final_url": "https://www.sydney.edu.au/~tasos"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20160403165655id_/http://sydney.edu.au:80/engineering/it/about/people/lecturers.shtml",
+     "at": "2026-12-21T15:19:29+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "6024b6b3e86823759ae7a993d8a064c8dab30b08bd7fdc606ba87b9ee6b9344c",
+     "quote": "Anastasios Viglas, Dr Senior Lecturer"
     }
    ],
    "places_checked": [
@@ -2532,13 +2592,18 @@
    "checked_at": "2026-12-19T19:52:08+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "http://www.it.usyd.edu.au/~tasos",
-   "rejected_reason": "stored page does not name Anastasios Viglas (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Archived 2016 School of Information Technologies lecturer list links http://www.it.usyd.edu.au/~tasos as their page. That host answers robots.txt with a redirect, so the address was not read live (2026-12-21), and the Wayback Machine holds no readable copy of it, with or without the final slash. Web search \"Anastasios Viglas\" University of Sydney homepage OR lab found no other site.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20160403165655id_/http://sydney.edu.au:80/engineering/it/about/people/lecturers.shtml",
+     "sha256": "6024b6b3e86823759ae7a993d8a064c8dab30b08bd7fdc606ba87b9ee6b9344c",
+     "quote": "Anastasios Viglas, Dr Senior Lecturer"
+    }
+   ]
   },
   {
    "pi": "Xiuying Wang",
@@ -3910,6 +3975,18 @@
      "url": "https://orcid.org/0000-0002-2996-2188/person.json",
      "at": "2026-12-20T01:42:59+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fabioramos.github.io/",
+     "at": "2026-12-21T15:19:29+00:00",
+     "sha256": "68201705db1afccbb205edc518cccae184d3b899a32a537d04ecbf2f19b1bcc7",
+     "name_quote": "Fabio Ramos",
+     "tie_quote": "Professor in machine learning and robotics at the School of Computer Science, University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage (read after rendering its scripts); it states the post."
     }
    ],
    "places_checked": [
@@ -3931,54 +4008,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://profiles.sydney.edu.au/fabio.ramos?nsh",
-   "sha256": "a3ba9b402e0c5891aa1700b2ad34aa30b94c7bb9e19ba13e327a283f96884ec7",
+   "sha256": "68201705db1afccbb205edc518cccae184d3b899a32a537d04ecbf2f19b1bcc7",
    "evidence": {
     "url": "https://fabioramos.github.io/",
-    "sha256": "a3ba9b402e0c5891aa1700b2ad34aa30b94c7bb9e19ba13e327a283f96884ec7",
-    "quote": null
+    "sha256": "68201705db1afccbb205edc518cccae184d3b899a32a537d04ecbf2f19b1bcc7",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://fabioramos.github.io/",
-     "at": "2026-12-20T01:41:16+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage (opens in a new tab) ⁠",
-     "on": "https://profiles.sydney.edu.au/fabio.ramos?nsh"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://fabioramos.github.io/",
-     "at": "2026-12-20T01:41:16+00:00",
-     "result": "listed",
-     "anchor": "personal site",
-     "on": "https://profiles.sydney.edu.au/fabio.ramos?nsh"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://fabioramos.github.io/",
-     "at": "2026-12-20T01:41:17+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage (opens in a new tab) ⁠",
-     "on": "https://sydney.edu.au/engineering/people/fabio.ramos.php"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://fabioramos.github.io/",
-     "at": "2026-12-20T01:41:17+00:00",
-     "result": "listed",
-     "anchor": "personal site",
-     "on": "https://sydney.edu.au/engineering/people/fabio.ramos.php"
+     "at": "2026-12-21T15:19:29+00:00",
+     "sha256": "68201705db1afccbb205edc518cccae184d3b899a32a537d04ecbf2f19b1bcc7",
+     "name_quote": "Fabio Ramos",
+     "tie_quote": "Professor in machine learning and robotics at the School of Computer Science, University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage (read after rendering its scripts); it states the post."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage (read after rendering its scripts); it states the post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://fabioramos.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://fabioramos.github.io/",
+     "sha256": "a3ba9b402e0c5891aa1700b2ad34aa30b94c7bb9e19ba13e327a283f96884ec7",
+     "quote": null
+    }
+   },
+   "verification_quote": "Fabio Ramos",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Fabio Ramos') the full-name verifier cannot match; official source https://fabioramos.github.io/ binds it to the registered person ('Professor in machine learning and robotics at the School of Computer Science, University of Sydney'). Their own homepage (read after rendering its scripts); it states the post.",
+    "selected_url": "https://fabioramos.github.io/",
+    "selected_sha256": "68201705db1afccbb205edc518cccae184d3b899a32a537d04ecbf2f19b1bcc7",
+    "name_quote": "Fabio Ramos",
+    "tie_quote": "Professor in machine learning and robotics at the School of Computer Science, University of Sydney",
+    "binding_source": {
+     "url": "https://fabioramos.github.io/",
+     "sha256": "68201705db1afccbb205edc518cccae184d3b899a32a537d04ecbf2f19b1bcc7",
+     "quote": "Professor in machine learning and robotics at the School of Computer Science, University of Sydney"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Uwe Roehm",
@@ -12530,8 +12614,8 @@
   {
    "pi": "Philip H. W. Leong",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Philip H. W. Leong (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-20T01:45:56+00:00",
    "checks": [
     {
@@ -12592,6 +12676,18 @@
      "url": "https://orcid.org/0000-0002-3923-3499/person.json",
      "at": "2026-12-20T01:45:56+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cel.eng.sydney.edu.au/members/",
+     "at": "2026-12-21T15:19:29+00:00",
+     "sha256": "a4035e31aed16f1c23ed6f583b1b32d84253fd676004a9c7a6d8518a41b4959f",
+     "name_quote": "Prof Philip Leong: Director",
+     "tie_quote": "lands that the University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the Computer Engineering Lab, whose member page names them as director. The personal site linked from the staff profile refuses our crawler and was not read."
     }
    ],
    "places_checked": [
@@ -12606,13 +12702,66 @@
    "checked_at": "2026-12-20T01:45:56+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://cel.eng.sydney.edu.au/members/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://profiles.sydney.edu.au/philip.leong",
+   "sha256": "a4035e31aed16f1c23ed6f583b1b32d84253fd676004a9c7a6d8518a41b4959f",
+   "evidence": {
+    "url": "https://cel.eng.sydney.edu.au/members/",
+    "sha256": "a4035e31aed16f1c23ed6f583b1b32d84253fd676004a9c7a6d8518a41b4959f",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cel.eng.sydney.edu.au/members/",
+     "at": "2026-12-21T15:19:29+00:00",
+     "sha256": "a4035e31aed16f1c23ed6f583b1b32d84253fd676004a9c7a6d8518a41b4959f",
+     "name_quote": "Prof Philip Leong: Director",
+     "tie_quote": "lands that the University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the Computer Engineering Lab, whose member page names them as director. The personal site linked from the staff profile refuses our crawler and was not read."
+    }
    ],
-   "rejected_url": "http://phwl.org/",
-   "rejected_reason": "stored page does not name Philip H. W. Leong (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the Computer Engineering Lab, whose member page names them as director. The personal site linked from the staff profile refuses our crawler and was not read.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://phwl.org/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://phwl.org/",
+     "sha256": "a21a7af437ec0ed50913c3430e3c9222fc30f3c43125fc9e6332d078c58bcf5b",
+     "quote": null
+    }
+   },
+   "verification_quote": "Prof Philip Leong: Director",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Prof Philip Leong: Director') the full-name verifier cannot match; official source https://cel.eng.sydney.edu.au/team-member/leong-philip/ binds it to the registered person ('Philip Leong is Professor of Computer Systems in the School of Electrical and Computer Engineering at the University of Sydney'). Site of the Computer Engineering Lab, whose member page names them as director. The personal site linked from the staff profile refuses our crawler and was not read.",
+    "selected_url": "https://cel.eng.sydney.edu.au/members/",
+    "selected_sha256": "a4035e31aed16f1c23ed6f583b1b32d84253fd676004a9c7a6d8518a41b4959f",
+    "name_quote": "Prof Philip Leong: Director",
+    "tie_quote": "lands that the University of Sydney",
+    "binding_source": {
+     "url": "https://cel.eng.sydney.edu.au/team-member/leong-philip/",
+     "sha256": "58b484f579d64ef9596b3e0a01c6cba9f2fa38bfdec3814d98787a0d503ee7dd",
+     "quote": "Philip Leong is Professor of Computer Systems in the School of Electrical and Computer Engineering at the University of Sydney"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Qing Li",
@@ -14706,8 +14855,8 @@
   {
    "pi": "Huaming Chen",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Huaming Chen (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:47:00+00:00",
    "checks": [
     {
@@ -14759,6 +14908,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "ed8c9bf528103be752076bdc0e231a4fa64f62651deac0b458ea4f0f07b6236a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://trustworthy-ai.com.au/members",
+     "at": "2026-12-21T15:19:29+00:00",
+     "sha256": "7880f9100d7b2d109f4ae38dff86b69553da5c82c0bfa7ada788f1ba0619bf2f",
+     "name_quote": "Huaming Chen",
+     "tie_quote": "USYD Trustworthy AI and Data Science Team",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the Trustworthy AI and Data Science Team (read after rendering its scripts). The official staff profile links it as their personal website and it lists them first among the members."
     }
    ],
    "places_checked": [
@@ -14771,13 +14932,66 @@
    "checked_at": "2026-12-19T19:47:00+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://trustworthy-ai.com.au/members",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://profiles.sydney.edu.au/huaming.chen?nsh",
+   "sha256": "7880f9100d7b2d109f4ae38dff86b69553da5c82c0bfa7ada788f1ba0619bf2f",
+   "evidence": {
+    "url": "https://trustworthy-ai.com.au/members",
+    "sha256": "7880f9100d7b2d109f4ae38dff86b69553da5c82c0bfa7ada788f1ba0619bf2f",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://trustworthy-ai.com.au/members",
+     "at": "2026-12-21T15:19:29+00:00",
+     "sha256": "7880f9100d7b2d109f4ae38dff86b69553da5c82c0bfa7ada788f1ba0619bf2f",
+     "name_quote": "Huaming Chen",
+     "tie_quote": "USYD Trustworthy AI and Data Science Team",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the Trustworthy AI and Data Science Team (read after rendering its scripts). The official staff profile links it as their personal website and it lists them first among the members."
+    }
    ],
-   "rejected_url": "https://trustworthy-ai.com.au/",
-   "rejected_reason": "stored page does not name Huaming Chen (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the Trustworthy AI and Data Science Team (read after rendering its scripts). The official staff profile links it as their personal website and it lists them first among the members.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://trustworthy-ai.com.au/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://trustworthy-ai.com.au/",
+     "sha256": "ed8c9bf528103be752076bdc0e231a4fa64f62651deac0b458ea4f0f07b6236a",
+     "quote": null
+    }
+   },
+   "verification_quote": "Huaming Chen",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Huaming Chen') the full-name verifier cannot match; official source https://profiles.sydney.edu.au/huaming.chen?nsh binds it to the registered person ('Personal Website'). Site of the Trustworthy AI and Data Science Team (read after rendering its scripts). The official staff profile links it as their personal website and it lists them first among the members.",
+    "selected_url": "https://trustworthy-ai.com.au/members",
+    "selected_sha256": "7880f9100d7b2d109f4ae38dff86b69553da5c82c0bfa7ada788f1ba0619bf2f",
+    "name_quote": "Huaming Chen",
+    "tie_quote": "USYD Trustworthy AI and Data Science Team",
+    "binding_source": {
+     "url": "https://profiles.sydney.edu.au/huaming.chen?nsh",
+     "sha256": "534adcb9625d90ceea23d1a22eaeff9d7352fd8148821569e242d10571fee0c1",
+     "quote": "Personal Website"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Callum Parker",
