@@ -1,0 +1,69 @@
+{
+  "school": "cmu",
+  "reviewer": "codex-cmu-homes-review-20261220",
+  "counts": {
+    "typed_points": 1505,
+    "previous_positive_typed_relation_anchors": 1125,
+    "new_positive_typed_relation_anchors": 1354,
+    "selected_value_literal_target_name_matches": 1354,
+    "encoded_string_cases_restored": 231,
+    "positive_history_cases_restored": 21,
+    "all_nonaffirmative_context_records_checked": 537,
+    "negative_boundary_fixtures": 8,
+    "JSON_escape_fixtures": 4,
+    "negative_JSON_fixtures": 4,
+    "negative_JSON_options_fixtures": 1
+  },
+  "errors": [],
+  "accepted": true,
+  "code_bindings": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/tools/pihier/identity.py",
+      "sha256": "2e7510e6221830b963aef4e248bff108c88f91bfcbd1076d9cd44b27be909ff6"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/tests/test_adviser_anchor_parser.py",
+      "sha256": "7184a462ed9c7742bbaae31a52fa9ce84541a5e6dff51e015d84051f2248f7e7"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/tests/test_membership_adviser_anchors.py",
+      "sha256": "731944745bd55ebb6db1b8d72a2fa7ae5ca2f51024449032e3e6f8730c606e99"
+    }
+  ],
+  "SCI_bindings": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/proposed-degree-episode-repairs.combined.v6.json",
+      "sha256": "b79524621ac0b6a674cba12b6496d31fce14b78e45846107e899757d85e75917"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/degree-episode-replay.combined.v6.json",
+      "sha256": "8e0b999411f92b8fdbb1c7b0e443376a5370c2ab75cfc3f064584e5d5efb83ce"
+    }
+  ],
+  "scientific_native_or_store_writes": false,
+  "qualification": "Functional code/source interpretation approval only. Full corrected native build, actual paper/identity conservation, fixed source audits and gates remain required. Original failed Native2 remains preserved.",
+  "schema_version": 1,
+  "reviewed_on": "2026-12-21T03:44:20.326630+00:00",
+  "decision": "approve_exact_adviser_reader_functional_repair",
+  "independent_check": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/independent-adviser-parser-functional-check.py",
+    "sha256": "e123ab2c68a72aa825757bd9578483a8cb4ca577a431c0094b92649e1f52e502"
+  },
+  "regression": {
+    "command": "PYTHONPATH=tools PYTHONDONTWRITEBYTECODE=1 ../../env/atlas/bin/python -m pytest -q tests/test_adviser_anchor_parser.py tests/test_membership_adviser_anchors.py tests/test_student_legacy_context.py tests/test_student_adviser_fields.py",
+    "exit_code": 0,
+    "tests": 147
+  },
+  "review_findings": [
+    "The parser decodes only the actual captured selected scalar Advisor(s) value. Recognized structured fields are authoritative; malformed, non-scalar and other-adviser values fail closed and cannot be replaced by settings/options or broad prose fallback.",
+    "All 1505 actual selected fields match independently approved metadata exactly. All 231 identified encoded-name cases now work; all 1125 previously positive typed relation anchors remain, with 229 previously unread literal matches restored. No aliases, name joins or author clusters are added.",
+    "All 21 positively verified historical-advising cases retain their literal research-adviser eligibility independently of an unproved student date. Each held relation remains a generic undated member and cannot create a student paper window. Existing separate dated episodes for Matthew Gardner and Michael Phillips remain valid.",
+    "All 537 wholly nonaffirmative legacy context records remain outside identity anchors and student-link eligibility. Generic degree labels, programme advising, weak flags, other advisers and explicit reviewed-membership exclusions retain their existing boundaries.",
+    "The exact source proposal and recorded scientific decisions remain unchanged. This approves the functional code repair, not the unresolved Native2 paper delta or a final Stage6 pass."
+  ],
+  "required_closeout": [
+    "Preserve original failed Native2 artifacts and this diagnostic history.",
+    "Run one corrected native build using the exact reviewed code and unchanged approved scientific inputs.",
+    "Independently inspect actual student/home/PI conservation and every paper/derived-identity delta, then complete fixed source precision/recall audits and canonical gates."
+  ]
+}
