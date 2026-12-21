@@ -218,33 +218,66 @@
  },
  "Virgil Gligor": {
   "home_department": "ECE",
+  "primary_stated": false,
+  "also_home_departments": [
+   "CSD",
+   "CyLab"
+  ],
   "home_department_evidence": [
    {
-    "url": "https://www.csd.cs.cmu.edu/people/faculty/virgil-gligor",
-    "sha256": "b0ec69e68798f2d3166eeef8d30055f8fc4b78c8339229080e535c6586791e0b",
-    "observed": "2026-11-23",
-    "quote": "Virgil Gligor",
-    "kind": "named_faculty_subject",
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"virgil\",\"sn\":\"Gligor\",\"gn\":\"Virgil\",\"n\":\"Virgil D Gligor\",\"aff\":\"Faculty\",\"titl\":[\"Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
     "subject_name": "Virgil Gligor",
-    "identity_basis": {
-     "kind": "existing_exact_alias",
-     "alias": "Virgil Gligor"
+    "source_record_selector": {
+     "id": "virgil"
+    },
+    "source_record_fields": {
+     "id": "virgil",
+     "n": "Virgil D Gligor",
+     "aff": "Faculty",
+     "titl": [
+      "Professor"
+     ],
+     "dept": [
+      "ECE: Electrical &amp; Computer Engineering",
+      "Cylab",
+      "Computer Science Department"
+     ]
     }
    },
    {
-    "url": "https://www.csd.cs.cmu.edu/people/faculty/virgil-gligor",
-    "sha256": "b0ec69e68798f2d3166eeef8d30055f8fc4b78c8339229080e535c6586791e0b",
-    "observed": "2026-11-23",
-    "quote": "Department CIT - Electrical and Computer Engineering Computer Science Department: Affiliated",
-    "kind": "academic_home_appointment"
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"ECE: Electrical &amp; Computer Engineering\",\"Cylab\",\"Computer Science Department\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Virgil Gligor",
+    "source_record_selector": {
+     "id": "virgil"
+    },
+    "source_record_fields": {
+     "id": "virgil",
+     "n": "Virgil D Gligor",
+     "aff": "Faculty",
+     "titl": [
+      "Professor"
+     ],
+     "dept": [
+      "ECE: Electrical &amp; Computer Engineering",
+      "Cylab",
+      "Computer Science Department"
+     ]
+    }
    }
   ],
-  "primary_stated": true,
-  "primary_unresolved": [],
-  "also_home_departments": [
-   "CSD (affiliated)"
-  ],
-  "why_home_department": "2026-11-23 eighth batch homes50h-1123. Original source bytes, literal quotes and existing accepted subject bindings retained. Dated academic-home observation only; identity, admission, employment intervals, papers and students unchanged. Official profile explicitly distinguishes Department ECE from CSD affiliated status."
+  "why_home_department": "The named official faculty API supports ECE and CSD associations, plus CyLab. It does not affirm the previously stated formal primary. Keep ECE reporting, treat academic candidates as primary-unresolved, and retain CyLab as secondary; no equal-rank claim. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "ECE",
+   "CSD"
+  ]
  },
  "Richard Scheines": {
   "home_department": "Philosophy",
@@ -792,34 +825,65 @@
  },
  "Henny Admoni": {
   "home_department": "RI",
-  "home_department_evidence": [
-   {
-    "url": "https://www.ri.cmu.edu/ri-faculty/henny-admoni/",
-    "sha256": "37128af8cd7ca9597985661f4ae4f887e6b7dec3d45c0ed733969c41e5e85b88",
-    "observed": "2026-11-23",
-    "quote": "Henny Admoni",
-    "kind": "named_academic_subject",
-    "subject_name": "Henny Admoni",
-    "identity_basis": {
-     "kind": "existing_exact_alias",
-     "alias": "Henny Admoni",
-     "pi_record_sha256": "1a5d638f07465e0607bd3e7533589fe271b108646e39b931991acf0b7861d9b9"
-    }
-   },
-   {
-    "url": "https://www.ri.cmu.edu/ri-faculty/henny-admoni/",
-    "sha256": "37128af8cd7ca9597985661f4ae4f887e6b7dec3d45c0ed733969c41e5e85b88",
-    "observed": "2026-11-23",
-    "quote": "Home Department: RI",
-    "kind": "stated_home_department"
-   }
-  ],
-  "primary_stated": true,
-  "primary_unresolved": [],
+  "primary_stated": false,
   "also_home_departments": [
    "HCII"
   ],
-  "why_home_department": "2026-11-23 primary50-1123: reviewed resolution of a previously accepted primary-unresolved record. Own official RI faculty profile explicitly labels a single Home Department. All old candidates and other affiliations are retained as secondary roles; no title-order inference. Prior unit labels remain visible as retained affiliations/dated observations; this review does not newly certify every inherited secondary role. Existing identity, eligibility, rank, appointment intervals, students and papers are unchanged."
+  "home_department_evidence": [
+   {
+    "url": "http://hennyadmoni.com",
+    "sha256": "5a99507d1e7fa915304817dcb7dfcc5f08300d31cf2a068ddc42dae6a695073c",
+    "quote": "Henny Admoni Associate Professor Robotics Institute, Carnegie Mellon University",
+    "kind": "academic_faculty_unit_metadata"
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"hadmoni\",\"cs\":\"hadmoni\",\"sn\":\"Admoni\",\"gn\":\"Henny\",\"n\":\"Henny Admoni\",\"aff\":\"Faculty\",\"titl\":[\"Associate Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Henny Admoni",
+    "source_record_selector": {
+     "id": "hadmoni"
+    },
+    "source_record_fields": {
+     "id": "hadmoni",
+     "n": "Henny Admoni",
+     "aff": "Faculty",
+     "titl": [
+      "Associate Professor"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "Human-Computer Interaction Institute"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"Robotics Institute\",\"Human-Computer Interaction Institute\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Henny Admoni",
+    "source_record_selector": {
+     "id": "hadmoni"
+    },
+    "source_record_fields": {
+     "id": "hadmoni",
+     "n": "Henny Admoni",
+     "aff": "Faculty",
+     "titl": [
+      "Associate Professor"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "Human-Computer Interaction Institute"
+     ]
+    }
+   }
+  ],
+  "why_home_department": "Owned namedprofessor block positively establishes RI appointment but neverstatesformalprimary. The cited oldformalprimary original is unavailable. KeepRIreporting withprimary_statedFalse; actualofficialAPI namesRI/HCII, whose role/rank distinction remainsqualified. ExistingHCIIsecondary retained. This is a source-window reporting choice; no new employment interval, rank, formal primary or equal tenure status is asserted."
  },
  "James McCann": {
   "home_department": "RI",
@@ -899,35 +963,69 @@
  },
  "Jeff Schneider": {
   "home_department": "RI",
+  "primary_stated": false,
+  "also_home_departments": [
+   "CBD",
+   "ECE"
+  ],
   "home_department_evidence": [
    {
-    "url": "https://www.ri.cmu.edu/ri-faculty/jeff-schneider/",
-    "sha256": "7325f05eaef1b8fd396d3b22957e8475a8193d792ee063dfc04590bff4b8537e",
-    "observed": "2026-11-23",
-    "quote": "Jeff Schneider",
-    "kind": "named_academic_subject",
+    "url": "https://www.cs.cmu.edu/~schneide/",
+    "sha256": "9698dfa446cadfbbff5a7d752b1b93d617ddfdef6a6f4fb078c43a537ecee2b2",
+    "quote": "Jeff Schneider Research Professor The Robotics Institute School of Computer Science Carnegie Mellon University",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20230205182907id_/https://www.cs.cmu.edu/~schneide/"
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"jeff4\",\"cs\":\"schneide\",\"sn\":\"Schneider\",\"gn\":\"Jeff\",\"n\":\"Jeff Schneider\",\"aff\":\"Faculty\",\"titl\":[\"Research Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
     "subject_name": "Jeff Schneider",
-    "identity_basis": {
-     "kind": "existing_exact_alias",
-     "alias": "Jeff Schneider",
-     "pi_record_sha256": "402fe1708c970d8410c9ee8b2e157c6371d00cc666ed48f333050ce1c459ddf4"
+    "source_record_selector": {
+     "id": "jeff4"
+    },
+    "source_record_fields": {
+     "id": "jeff4",
+     "n": "Jeff Schneider",
+     "aff": "Faculty",
+     "titl": [
+      "Research Professor"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "Ray and Stephanie Lane Computational Biology Department",
+      "ECE: Electrical &amp; Computer Engineering"
+     ]
     }
    },
    {
-    "url": "https://www.ri.cmu.edu/ri-faculty/jeff-schneider/",
-    "sha256": "7325f05eaef1b8fd396d3b22957e8475a8193d792ee063dfc04590bff4b8537e",
-    "observed": "2026-11-23",
-    "quote": "Home Department: RI",
-    "kind": "stated_home_department"
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"Robotics Institute\",\"Ray and Stephanie Lane Computational Biology Department\",\"ECE: Electrical &amp; Computer Engineering\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Jeff Schneider",
+    "source_record_selector": {
+     "id": "jeff4"
+    },
+    "source_record_fields": {
+     "id": "jeff4",
+     "n": "Jeff Schneider",
+     "aff": "Faculty",
+     "titl": [
+      "Research Professor"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "Ray and Stephanie Lane Computational Biology Department",
+      "ECE: Electrical &amp; Computer Engineering"
+     ]
+    }
    }
   ],
-  "primary_stated": true,
-  "primary_unresolved": [],
-  "also_home_departments": [
-   "CBD",
-   "MLD"
-  ],
-  "why_home_department": "2026-11-23 primary50-1123: reviewed resolution of a previously accepted primary-unresolved record. Own official RI faculty profile explicitly labels a single Home Department. All old candidates and other affiliations are retained as secondary roles; no title-order inference. Prior unit labels remain visible as retained affiliations/dated observations; this review does not newly certify every inherited secondary role. Existing identity, eligibility, rank, appointment intervals, students and papers are unchanged."
+  "why_home_department": "Owned2023archivedblock positively establishesRIresearchprofessor, notformalprimary. KeepRIreporting withprimary_statedFalse; APIpositivelynamesRI,CBD,ECEassociations withouttenure/primarypriority. PreservepriorMLDsecondaryqualified too; no new2026employmentyear. This is a source-window reporting choice; no new employment interval, rank, formal primary or equal tenure status is asserted."
  },
  "Jonathan Aldrich": {
   "home_department": "S3D",
@@ -1597,36 +1695,64 @@
  },
  "Ioannis Gkioulekas": {
   "home_department": "RI",
-  "home_department_evidence": [
-   {
-    "url": "https://www.ri.cmu.edu/ri-faculty/ioannis-gkioulekas/",
-    "sha256": "16ea17dbecf9375f89aaa94add486a4aa545b10e0ec4e332a2b04e25b4b864f3",
-    "observed": "2026-11-23",
-    "quote": "Ioannis Gkioulekas",
-    "kind": "named_academic_subject",
-    "subject_name": "Ioannis Gkioulekas",
-    "identity_basis": {
-     "kind": "existing_pi_source_subject",
-     "alias": "Ioannis Gkioulekas",
-     "source_subject": "Ioannis Gkioulekas",
-     "pi_record_sha256": "744b7d483ddb19c3d1a49b4e43d51c0b08d54672056a9cd77b52a74009e433ed"
-    }
-   },
-   {
-    "url": "https://www.ri.cmu.edu/ri-faculty/ioannis-gkioulekas/",
-    "sha256": "16ea17dbecf9375f89aaa94add486a4aa545b10e0ec4e332a2b04e25b4b864f3",
-    "observed": "2026-11-23",
-    "quote": "Home Department: RI",
-    "kind": "academic_home_source"
-   }
-  ],
-  "primary_stated": true,
-  "primary_unresolved": [],
+  "primary_stated": false,
   "also_home_departments": [
    "CSD",
    "ECE"
   ],
-  "why_home_department": "2026-11-23 primary50b-1123: The owned RI profile explicitly identifies Home Department: RI. Retain every prior unit and the source-date scope; current rank/status labels do not alter inherited PI eligibility, rank, or appointment intervals. Every prior named unit is retained. No PI identity, alias, rank, eligibility, appointment interval, student or paper record changes."
+  "home_department_evidence": [
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"igkioule\",\"cs\":\"igkioule\",\"sn\":\"Gkioulekas\",\"gn\":\"Ioannis\",\"n\":\"Ioannis Gkioulekas\",\"aff\":\"Faculty\",\"titl\":[\"Associate Professor with Tenure\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Ioannis Gkioulekas",
+    "source_record_selector": {
+     "id": "igkioule"
+    },
+    "source_record_fields": {
+     "id": "igkioule",
+     "n": "Ioannis Gkioulekas",
+     "aff": "Faculty",
+     "titl": [
+      "Associate Professor with Tenure"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "ECE: Electrical &amp; Computer Engineering"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"Robotics Institute\",\"ECE: Electrical &amp; Computer Engineering\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Ioannis Gkioulekas",
+    "source_record_selector": {
+     "id": "igkioule"
+    },
+    "source_record_fields": {
+     "id": "igkioule",
+     "n": "Ioannis Gkioulekas",
+     "aff": "Faculty",
+     "titl": [
+      "Associate Professor with Tenure"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "ECE: Electrical &amp; Computer Engineering"
+     ]
+    }
+   }
+  ],
+  "why_home_department": "The named official faculty API supports RI and ECE unit associations but does not establish the previously asserted primary. Preserve the RI reporting choice and all prior secondary associations; distinguish association uncertainty from equal ranked appointments. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "RI",
+   "ECE"
+  ]
  },
  "Jeffrey Bigham": {
   "home_department": "HCII",
@@ -2426,37 +2552,70 @@
  "Maria Balcan": {
   "home_department": "MLD",
   "primary_stated": false,
-  "primary_unresolved": [],
   "also_home_departments": [
    "CSD"
   ],
   "home_department_evidence": [
    {
-    "url": "https://csd.cmu.edu/people/faculty/maria-balcan",
-    "sha256": "5b9ad9da416507bceb45cf145c1dd8b89aef91ba1f7c8bb95df8075668742b29",
-    "quote": "Department Machine Learning Department Computer Science Department",
-    "subject_name": "Maria Balcan",
-    "observed": "2026-11-24",
+    "url": "http://www.cs.cmu.edu/~ninamf",
+    "sha256": "1d5b503dc99ef3b0fcf29f107cbc5106d7ebfd114d6dced707ba1ca5504fb509",
+    "quote": "Maria-Florina Balcan Cadence Design Systems Professor of Computer Science School of Computer Science ( MLD and CSD ) Carnegie Mellon University",
     "kind": "faculty_owned_site",
     "ordered_departments": [
      "MLD",
      "CSD"
     ],
-    "identity_basis": {
-     "kind": "existing_pi_named_subject",
-     "alias": "Maria Balcan",
-     "source_subject": "Maria Balcan",
-     "existing_names": [
-      "Maria Balcan",
-      "Maria Florina Balcan"
-     ],
-     "existing_lab_url": "http://www.cs.cmu.edu/~ninamf",
-     "pi_identity_sha256": "436e42b2e7d37158463e061af0a874d6fbfd77a3f4d9fcb58d9c2e7269002f88"
+    "subject_name": "Maria Balcan",
+    "source_order_scope": "actual owned appointment/header block"
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"mbalcan\",\"cs\":\"ninamf\",\"sn\":\"Balcan\",\"gn\":\"Maria\",\"n\":\"Maria Florina Balcan\",\"aff\":\"Faculty\",\"titl\":[\"Cadence Design Systems Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Maria Balcan",
+    "source_record_selector": {
+     "id": "mbalcan"
     },
-    "source_order_scope": "owned faculty profile Department field"
+    "source_record_fields": {
+     "id": "mbalcan",
+     "n": "Maria Florina Balcan",
+     "aff": "Faculty",
+     "titl": [
+      "Cadence Design Systems Professor"
+     ],
+     "dept": [
+      "Machine Learning Department",
+      "Computer Science Department"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"Machine Learning Department\",\"Computer Science Department\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Maria Balcan",
+    "source_record_selector": {
+     "id": "mbalcan"
+    },
+    "source_record_fields": {
+     "id": "mbalcan",
+     "n": "Maria Florina Balcan",
+     "aff": "Faculty",
+     "titl": [
+      "Cadence Design Systems Professor"
+     ],
+     "dept": [
+      "Machine Learning Department",
+      "Computer Science Department"
+     ]
+    }
    }
   ],
-  "why_home_department": "Owner D-0048/R-HOME-02: select the first department in the faculty-owned appointment block, preserving its source order and every other documented affiliation. This is a first-listed selection, not a claim of a formally stated primary.",
+  "why_home_department": "Actualownedheader positivelyordersMLDthenCSD, matchingthe existingreportingchoice. Rebindunavailableoldfirst-source proof to this exactownedoriginal withordered_departments[MLD,CSD], retainingoldsource asprovenance. No formalprimary claim or unit/identitychange. This is a source-window reporting choice; no new employment interval, rank, formal primary or equal tenure status is asserted.",
   "home_selection_basis": "first_listed_site"
  },
  "Tianqi Chen": {
@@ -2568,39 +2727,66 @@
  "Nihar Shah": {
   "home_department": "MLD",
   "primary_stated": false,
-  "primary_unresolved": [],
   "also_home_departments": [
-   "CSD"
+   "CSD",
+   "ECE"
   ],
   "home_department_evidence": [
    {
-    "url": "https://csd.cmu.edu/people/faculty/nihar-shah",
-    "sha256": "ecf1ab8ab183eff965bcd2facb018fe954891227f43572ca70efecbd2914fb4c",
-    "quote": "Department Machine Learning Department Computer Science Department",
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"nihars\",\"cs\":\"nihars\",\"sn\":\"Shah\",\"gn\":\"Nihar\",\"n\":\"Nihar B Shah\",\"aff\":\"Faculty\",\"titl\":[\"Associate Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
     "subject_name": "Nihar Shah",
-    "observed": "2026-11-24",
-    "kind": "faculty_owned_site",
-    "ordered_departments": [
-     "MLD",
-     "CSD"
-    ],
-    "identity_basis": {
-     "kind": "existing_pi_named_subject",
-     "alias": "Nihar Shah",
-     "source_subject": "Nihar Shah",
-     "existing_names": [
-      "Nihar Shah",
-      "Nihar B Shah",
-      "Nihar Bhadresh Shah"
-     ],
-     "existing_lab_url": "http://www.cs.cmu.edu/~nihars/",
-     "pi_identity_sha256": "d117b25efba2ed2623ecacbc73d0b4dcaf21aecf33ba140c0518ecf337eb1642"
+    "source_record_selector": {
+     "id": "nihars"
     },
-    "source_order_scope": "owned faculty profile Department field"
+    "source_record_fields": {
+     "id": "nihars",
+     "n": "Nihar B Shah",
+     "aff": "Faculty",
+     "titl": [
+      "Associate Professor"
+     ],
+     "dept": [
+      "Machine Learning Department",
+      "Computer Science Department",
+      "ECE: Electrical &amp; Computer Engineering"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"Machine Learning Department\",\"Computer Science Department\",\"ECE: Electrical &amp; Computer Engineering\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Nihar Shah",
+    "source_record_selector": {
+     "id": "nihars"
+    },
+    "source_record_fields": {
+     "id": "nihars",
+     "n": "Nihar B Shah",
+     "aff": "Faculty",
+     "titl": [
+      "Associate Professor"
+     ],
+     "dept": [
+      "Machine Learning Department",
+      "Computer Science Department",
+      "ECE: Electrical &amp; Computer Engineering"
+     ]
+    }
    }
   ],
-  "why_home_department": "Owner D-0048/R-HOME-02: select the first department in the faculty-owned appointment block, preserving its source order and every other documented affiliation. This is a first-listed selection, not a claim of a formally stated primary.",
-  "home_selection_basis": "first_listed_site"
+  "why_home_department": "The named official faculty API positively lists MLD, CSD and ECE, but its order is not an owned-site first-listed proof. Preserve MLD reporting and all three unit associations with explicitly unresolved primary, without asserting equal ranked roles. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "MLD",
+   "CSD",
+   "ECE"
+  ]
  },
  "Tim Dettmers": {
   "home_department": "MLD",
@@ -4725,5 +4911,491 @@
    "Biomedical Engineering"
   ],
   "why_home_department": "the census lists one academic unit (RI) Secondary-only addition: CMU BME courtesy; foreign Pitt rehabilitation appointment must not become a CMU unit. Existing reporting unit, primary qualification and first evidence remain unchanged; no new employment year is assigned."
+ },
+ "Charles Kemp": {
+  "home_department": "Psychology",
+  "primary_stated": false,
+  "also_home_departments": [
+   "MLD"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180314012330id_/http://www.ml.cmu.edu:80/people/affiliated-faculty.html",
+    "sha256": "9d0ae260151ed8b74a35000d0a67ff6bc1cf953f62d28955f18256cc7c5fa480",
+    "quote": "Charles Kemp Associate Professor, Psychology, Dietrich College of Humanities and Social Sciences",
+    "observed": "2018-03-14",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20180314012330id_/http://www.ml.cmu.edu:80/people/affiliated-faculty.html"
+   }
+  ],
+  "why_home_department": "The2018 archived MLD affiliated faculty card explicitly places the ranked professorship in Psychology. MLD is retained as the affiliated unit. This is historical CMU home evidence, not current2026 employment or an extended appointment period. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged."
+ },
+ "Brandon Lucia": {
+  "home_department": "ECE",
+  "primary_stated": false,
+  "also_home_departments": [
+   "CSD"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://brandonlucia.com/",
+    "sha256": "44cdad3028159f76445af1c9b7d96c4b5411736b6339b9d02a007a0563a2fd2d",
+    "quote": "I am the CEO and co-Founder of Efficient Computer Company and a Full Professor in the department of electrical and computer engineering at Carnegie Mellon University.",
+    "kind": "academic_faculty_unit_metadata"
+   },
+   {
+    "url": "https://abstract.ece.cmu.edu/",
+    "sha256": "c3733c4d5e3e44b0b0b1f8b2f3b0667c709038498c4406f47402065e2dc79acf",
+    "quote": "abstract is the research group of Prof. Brandon Lucia in the department of Electrical and Computer Engineering at Carnegie Mellon University",
+    "kind": "academic_faculty_unit_metadata"
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"blucia\",\"sn\":\"Lucia\",\"gn\":\"Brandon\",\"n\":\"Brandon Lucia\",\"aff\":\"Faculty\",\"titl\":[\"Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Brandon Lucia",
+    "source_record_selector": {
+     "id": "blucia"
+    },
+    "source_record_fields": {
+     "id": "blucia",
+     "n": "Brandon Lucia",
+     "aff": "Faculty",
+     "titl": [
+      "Professor"
+     ],
+     "dept": [
+      "ECE: Electrical &amp; Computer Engineering",
+      "Computer Science Department"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"ECE: Electrical &amp; Computer Engineering\",\"Computer Science Department\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Brandon Lucia",
+    "source_record_selector": {
+     "id": "blucia"
+    },
+    "source_record_fields": {
+     "id": "blucia",
+     "n": "Brandon Lucia",
+     "aff": "Faculty",
+     "titl": [
+      "Professor"
+     ],
+     "dept": [
+      "ECE: Electrical &amp; Computer Engineering",
+      "Computer Science Department"
+     ]
+    }
+   }
+  ],
+  "why_home_department": "Own faculty biography and own lab root explicitly identify the ECE professorship. The old thesis committee does not establish ranked CSD membership; the independent official directory does positively name a CSD faculty-unit association, which stays qualified secondary rather than ranked or primary. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged."
+ },
+ "Yuejie Chi": {
+  "home_department": "ECE",
+  "primary_stated": false,
+  "also_home_departments": [
+   "MLD"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20250103232439id_/https://www.ml.cmu.edu/people/affiliated-faculty.html",
+    "sha256": "f97d8ae04bb7f9294105ac1cb8c77204a6df5cb26a013ea7d0f1b4965705d469",
+    "quote": "Yuejie Chi Associate Professor, Electrical & Computer Engineering, College of Engineering",
+    "observed": "2025-01-03",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20250103232439id_/https://www.ml.cmu.edu/people/affiliated-faculty.html"
+   }
+  ],
+  "why_home_department": "Own archived MLD affiliated faculty card expressly names ranked ECE, not CSD. Keep MLD affiliation. Supersede the unsupported CSD reporting inference as old provenance, without asserting no CSD association or changing any school appointment periods; do not infer fresh2026 employment from retrieval. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "superseded_home_department": "CSD",
+  "why_superseded_home_department": "Own archived MLD affiliated faculty card expressly names ranked ECE, not CSD. Keep MLD affiliation. Supersede the unsupported CSD reporting inference as old provenance, without asserting no CSD association or changing any school appointment periods; do not infer fresh2026 employment from retrieval."
+ },
+ "Howie Choset": {
+  "home_department": "RI",
+  "primary_stated": false,
+  "also_home_departments": [
+   "MechE"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"choset\",\"cs\":\"choset\",\"sn\":\"Choset\",\"gn\":\"Howie\",\"n\":\"Howie Choset\",\"aff\":\"Faculty\",\"titl\":[\"Kavcic-Moura Professor of Computer Science\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Howie Choset",
+    "source_record_selector": {
+     "id": "choset"
+    },
+    "source_record_fields": {
+     "id": "choset",
+     "n": "Howie Choset",
+     "aff": "Faculty",
+     "titl": [
+      "Kavcic-Moura Professor of Computer Science"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "Mechanical Engineering"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"Robotics Institute\",\"Mechanical Engineering\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Howie Choset",
+    "source_record_selector": {
+     "id": "choset"
+    },
+    "source_record_fields": {
+     "id": "choset",
+     "n": "Howie Choset",
+     "aff": "Faculty",
+     "titl": [
+      "Kavcic-Moura Professor of Computer Science"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "Mechanical Engineering"
+     ]
+    }
+   }
+  ],
+  "why_home_department": "The named official faculty API supports RI and Mechanical Engineering. It does not establish which unit is ranked or courtesy. Preserve RI reporting with primary unresolved and both associations visible; no equal ranked-role claim. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "RI",
+   "MechE"
+  ]
+ },
+ "Michael Kaess": {
+  "home_department": "RI",
+  "primary_stated": false,
+  "also_home_departments": [
+   "MechE"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"kaess\",\"cs\":\"kaess\",\"sn\":\"Kaess\",\"gn\":\"Michael\",\"n\":\"Michael Kaess\",\"aff\":\"Faculty\",\"titl\":[\"Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Michael Kaess",
+    "source_record_selector": {
+     "id": "kaess"
+    },
+    "source_record_fields": {
+     "id": "kaess",
+     "n": "Michael Kaess",
+     "aff": "Faculty",
+     "titl": [
+      "Professor"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "Mechanical Engineering"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"Robotics Institute\",\"Mechanical Engineering\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Michael Kaess",
+    "source_record_selector": {
+     "id": "kaess"
+    },
+    "source_record_fields": {
+     "id": "kaess",
+     "n": "Michael Kaess",
+     "aff": "Faculty",
+     "titl": [
+      "Professor"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "Mechanical Engineering"
+     ]
+    }
+   }
+  ],
+  "why_home_department": "The named official faculty API supports RI and Mechanical Engineering. It does not establish which unit is ranked or courtesy. Preserve RI reporting with primary unresolved and both associations visible; no equal ranked-role claim. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "RI",
+   "MechE"
+  ]
+ },
+ "Beidi Chen": {
+  "home_department": "ECE",
+  "primary_stated": false,
+  "also_home_departments": [
+   "CSD"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"beidic\",\"sn\":\"Chen\",\"gn\":\"Beidi\",\"n\":\"Beidi Chen\",\"aff\":\"Faculty\",\"titl\":[\"Assistant Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Beidi Chen",
+    "source_record_selector": {
+     "id": "beidic"
+    },
+    "source_record_fields": {
+     "id": "beidic",
+     "n": "Beidi Chen",
+     "aff": "Faculty",
+     "titl": [
+      "Assistant Professor"
+     ],
+     "dept": [
+      "ECE: Electrical &amp; Computer Engineering",
+      "Computer Science Department"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"ECE: Electrical &amp; Computer Engineering\",\"Computer Science Department\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Beidi Chen",
+    "source_record_selector": {
+     "id": "beidic"
+    },
+    "source_record_fields": {
+     "id": "beidic",
+     "n": "Beidi Chen",
+     "aff": "Faculty",
+     "titl": [
+      "Assistant Professor"
+     ],
+     "dept": [
+      "ECE: Electrical &amp; Computer Engineering",
+      "Computer Science Department"
+     ]
+    }
+   }
+  ],
+  "why_home_department": "The named official faculty API supports ECE and CSD, while the recovered owned laboratory biography gives only Professor at CMU without selecting a department. Preserve ECE reporting with both unit associations and explicitly unresolved primary; no equal ranked-role claim. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "ECE",
+   "CSD"
+  ]
+ },
+ "Fernando De La Torre Frade": {
+  "home_department": "RI",
+  "primary_stated": false,
+  "also_home_departments": [
+   "ECE"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "{\"id\":\"ftorre\",\"cs\":\"ftorre\",\"sn\":\"De La Torre Frade\",\"gn\":\"Fernando\",\"n\":\"Fernando De La Torre Frade\",\"aff\":\"Faculty\",\"titl\":[\"Research Professor\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Fernando De La Torre Frade",
+    "source_record_selector": {
+     "id": "ftorre"
+    },
+    "source_record_fields": {
+     "id": "ftorre",
+     "n": "Fernando De La Torre Frade",
+     "aff": "Faculty",
+     "titl": [
+      "Research Professor"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "ECE: Electrical &amp; Computer Engineering"
+     ]
+    }
+   },
+   {
+    "url": "https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "capture_url": "https://web.archive.org/web/20261017184921id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+    "sha256": "98f4ff9e6d88d80f6b29efea8e5a09919ca046c9d3d79d0414d4e7fffcb408d3",
+    "quote": "\"dept\":[\"Robotics Institute\",\"ECE: Electrical &amp; Computer Engineering\"]",
+    "kind": "qualified_faculty_unit_association_only",
+    "subject_name": "Fernando De La Torre Frade",
+    "source_record_selector": {
+     "id": "ftorre"
+    },
+    "source_record_fields": {
+     "id": "ftorre",
+     "n": "Fernando De La Torre Frade",
+     "aff": "Faculty",
+     "titl": [
+      "Research Professor"
+     ],
+     "dept": [
+      "Robotics Institute",
+      "ECE: Electrical &amp; Computer Engineering"
+     ]
+    }
+   }
+  ],
+  "why_home_department": "The named official API lists a Research Professor associated with RI and ECE. The old RI laboratory registry identifies the lab and professor, but does not distinguish ranked or courtesy departmental roles. Preserve RI reporting with both named associations and explicitly unresolved primary, without equal-rank inference. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "RI",
+   "ECE"
+  ]
+ },
+ "Pedro Ferreira": {
+  "home_department": "Heinz",
+  "primary_stated": false,
+  "also_home_departments": [
+   "EPP"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20210515114530id_/https://www.heinz.cmu.edu/faculty-research/profiles/ferreira-pedro",
+    "sha256": "ccfbe25d774d61b8b09b21f6c7c21bbd256ccff93c12558fa97c9e8f07786fef",
+    "quote": "Associate Professor of Information Systems (Joint appointment with Engineering and Public Policy)",
+    "observed": "2021-05-15",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20210515114530id_/https://www.heinz.cmu.edu/faculty-research/profiles/ferreira-pedro"
+   },
+   {
+    "url": "https://web.archive.org/web/20210515114530id_/https://www.heinz.cmu.edu/faculty-research/profiles/ferreira-pedro",
+    "sha256": "ccfbe25d774d61b8b09b21f6c7c21bbd256ccff93c12558fa97c9e8f07786fef",
+    "quote": "Assistant Professor at Heinz College and at the Department of Engineering and Public Policy at Carnegie Mellon University.",
+    "observed": "2021-05-15",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20210515114530id_/https://www.heinz.cmu.edu/faculty-research/profiles/ferreira-pedro"
+   }
+  ],
+  "why_home_department": "The official2021 own faculty profile explicitly names Heinz and EPP joint appointments. Preserve Heinz reporting and add the omitted EPP association with primary unresolved; historical source rank wording does not change the current PI rank or extend employment to2026. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "Heinz",
+   "EPP"
+  ]
+ },
+ "Jelena Kovačević": {
+  "home_department": "ECE",
+  "primary_stated": false,
+  "also_home_departments": [
+   "Biomedical Engineering"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180412055627id_/http://www.ece.cmu.edu:80/directory/department/faculty/index.html",
+    "sha256": "e70c610e23edc3734466dad7e0173e7563b11011267347299eb66080596b36ee",
+    "quote": "Kovačević , Jelena Hamerschlag University Professor – ECE ; University Professor – BME",
+    "observed": "2018-04-12",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20180412055627id_/http://www.ece.cmu.edu:80/directory/department/faculty/index.html"
+   }
+  ],
+  "why_home_department": "The official2018 ECE faculty row expressly names professorships in ECE and BME. Preserve ECE reporting, add the omitted BME association, and state primary unresolved. This is historical home evidence, not current2026 CMU employment or an extension of the PI appointment. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "ECE",
+   "Biomedical Engineering"
+  ]
+ },
+ "Matthew O’Toole": {
+  "home_department": "RI",
+  "primary_stated": false,
+  "also_home_departments": [
+   "CSD"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "http://www.cs.cmu.edu/~motoole2/",
+    "sha256": "d16fa0d90abcbf01eef8026884092c631d1e428ed0e7e66a095d121a7e1e5e28",
+    "quote": "I am an Associate Professor with the Robotics Institute and Computer Science Department at Carnegie Mellon University.",
+    "kind": "academic_faculty_unit_metadata"
+   }
+  ],
+  "why_home_department": "The existing accepted exact-name/URI aliases bind the owned professor biography to the sampled curly-apostrophe key. It explicitly names RI and CSD without primary. Preserve RI reporting with unresolved primary. The separate straight-apostrophe home row remains untouched; no identity merge or absence assertion. Formal primary and equal tenure status are not asserted. Existing identities, eligibility, rank and periods stay unchanged.",
+  "primary_unresolved": [
+   "RI",
+   "CSD"
+  ]
+ },
+ "Jeremy Avigad": {
+  "home_department": "Philosophy",
+  "primary_stated": false,
+  "also_home_departments": [
+   "Mathematical Sciences"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "http://www.andrew.cmu.edu/user/avigad/",
+    "sha256": "4d5d923c86253b4196b6043e8a28a58235c6d1723c195749d14446a0397916ac",
+    "quote": "I am the Dean's Chair in Logic and Philosophy of Mathematics in the Department of Philosophy and the Department of Mathematical Sciences at Carnegie Mellon University",
+    "kind": "faculty_owned_site",
+    "ordered_departments": [
+     "Philosophy",
+     "Mathematical Sciences"
+    ],
+    "subject_name": "Jeremy Avigad",
+    "source_order_scope": "actual owned appointment/header block"
+   }
+  ],
+  "why_home_department": "Owned appointment block explicitly names Philosophy then Mathematical Sciences; CSD source original is unavailable and does not establish a ranked CSD home. Select a qualified actual named reporting unit, preferably ownedfirstPhilosophy, retainMath and priorCSD provenance/qualifiedassociation without inventing formalprimary or a no-affiliation claim. This is a source-window reporting choice; no new employment interval, rank, formal primary or equal tenure status is asserted.",
+  "home_selection_basis": "first_listed_site",
+  "superseded_home_department": "CSD",
+  "why_superseded_home_department": "The old directory-host reporting inference is superseded by the actual owned Philosophy/Mathematical Sciences appointment block. Retain the old CSD evidence as provenance, without claiming the absence of any CSD association."
+ },
+ "Carmel S Majidi": {
+  "home_department": "MechE",
+  "primary_stated": false,
+  "also_home_departments": [
+   "Biomedical Engineering",
+   "CEE",
+   "ECE",
+   "Materials Science and Engineering",
+   "RI"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20250402024214id_/https://meche.engineering.cmu.edu/directory/index.html",
+    "sha256": "78f3cc8a3b6526329b5f45d60131aed01c82323ae6c4cc72d8335a4ba0edaa23",
+    "quote": "Carmel Majidi Clarence H. Adamson Professor Department(s) Mechanical Engineering , Biomedical Engineering , Civil and Environmental Engineering , Electrical and Computer Engineering , Materials Science and Engineering , Robotics Institute",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20250402024214id_/https://meche.engineering.cmu.edu/directory/index.html"
+   },
+   {
+    "url": "https://web.archive.org/web/20160410071546id_/http://ri.cmu.edu/ri_people.html?fcode=2&menu_id=252&distype=detail&dis_type=detail&list_type=current&selected_letter=AZ",
+    "sha256": "0eab1b6e066df5ac7e0042b811577d142add982ef4ee90c9df145d0b57830932",
+    "quote": "Carmel Majidi Adjunct Faculty, RI/MechE",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20160410071546id_/http://ri.cmu.edu/ri_people.html?fcode=2&menu_id=252&distype=detail&dis_type=detail&list_type=current&selected_letter=AZ"
+   },
+   {
+    "url": "https://web.archive.org/web/20240407090657id_/https://www.ece.cmu.edu/directory/courtesy-faculty.html",
+    "sha256": "e2a3cefe32db590133395090aecca3781b9fc20c1247f007f1ecb45ab0addc96",
+    "quote": "Carmel Majidi Courtesy Professor",
+    "kind": "academic_faculty_unit_metadata",
+    "capture_url": "https://web.archive.org/web/20240407090657id_/https://www.ece.cmu.edu/directory/courtesy-faculty.html"
+   }
+  ],
+  "why_home_department": "The oldRIhomecitesaCollaboratingLab entry,not a ranked appointment. Official2025MechEdirectory namesCarmelProfessor withsix departmentassociations; it doesnot rankallunits orsayformalprimary. Actual2016RIaffiliateroster expresslyAdjunctFacultyRI/MechE; actual2024ECEcourtesyroster expresslyCourtesyProfessor. Preserveallliteralassociations and datedrolequalifications; no inference that sixunitsareequaltenurelines or that2016role persists in2026. A safe sourcedMechanicalEngineering reporting selection must keepprimaryuncertainty/othersqualified, not assertformalprimary or neweligibility. This is a source-window reporting choice; no new employment interval, rank, formal primary or equal tenure status is asserted.",
+  "primary_unresolved": [
+   "MechE",
+   "Biomedical Engineering",
+   "CEE",
+   "ECE",
+   "Materials Science and Engineering",
+   "RI"
+  ]
  }
 }

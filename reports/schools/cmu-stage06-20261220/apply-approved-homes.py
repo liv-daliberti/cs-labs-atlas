@@ -50,6 +50,9 @@ def main():
                                                             proposal['private_actual_generator_render_binding']]
     if proposal['census_additions_binding']:
         bindings.append(proposal['census_additions_binding'])
+    bindings += proposal.get('generator_source_bindings', [])
+    bindings += [proposal[key] for key in ('parent_proposal_binding', 'positive_fixed50_source_facts_binding',
+                                          'prospective_fixed50_source_facts_binding') if proposal.get(key)]
     for binding in bindings:
         assert sha(Path(binding['path'])) == binding['sha256'], binding['path']
     assert digest(CO.section('cmu')) == proposal['census_overrides_object_sha256']
@@ -63,9 +66,11 @@ def main():
         matches = [row for row in rows if row[3] == case['name']]
         assert [row[0] for row in matches] == [row['id'] for row in case['active_store_preimages']]
         assert digest(local.get(case['name'])) == case['before_local_decision_sha256']
+    backup_dir = args.out.parent / (args.out.stem + '.store-backups')
+    assert not backup_dir.exists(), 'Preserve any earlier application backups'
     journal = dict(school='cmu', proposal_sha256=sha(args.proposal), approval_sha256=sha(args.approval),
                    before_managed_sha256=before,
-                   backup_before=backup(args.out.parent / 'home-store-backups/before'), operations=[])
+                   backup_before=backup(backup_dir / 'before'), operations=[])
     save(checkpoint, journal)
     for operation in proposal['store_operations']:
         eid = E.record('cmu', LAYER, operation['record'], source=str(args.approval),
@@ -81,7 +86,7 @@ def main():
     for operation in proposal['store_operations']:
         assert current[operation['entry_key']] == operation['record']
     journal.update(exported_files=E.sync('cmu', root=Path.cwd()),
-                   backup_after=backup(args.out.parent / 'home-store-backups/after'),
+                   backup_after=backup(backup_dir / 'after'),
                    counts=proposal['counts'], unrelated_managed_layers_unchanged=True,
                    native_written=False, native_rebuilds=0,
                    expected_homes_canonical_sha256=proposal['expected_homes_canonical_sha256'])
