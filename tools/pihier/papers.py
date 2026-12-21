@@ -1602,13 +1602,17 @@ def drop_not_papers(rows, dblp_nauth, n, dblp_pages=None, pid0=None, source_text
     kept_, not_paper_samples = [], collections.defaultdict(list)
     for r in rows:
         pg_, bare_ = None, False
+        doi_pages = None
         exact_pages = r.get('_source_page_evidence')
         if exact_pages is not None:
             literal = exact_pages['literal']
             pg_, bare_ = page_count(literal), bool(literal and not re.search(r'[-\u2013]', str(literal)))
         elif dblp_pages:  # R-PAP-27: the raw record's page count by DOI, else title
-            pg_, bare_ = dblp_pages['doi'][r['pi']].get(ndoi(r.get('doi'))) or dblp_pages['title'][r['pi']].get(norm_title(r.get('title'))) or (None, False)
-        if bare_:
+            doi_pages = dblp_pages['doi'][r['pi']].get(ndoi(r.get('doi')))
+            pg_, bare_ = doi_pages or dblp_pages['title'][r['pi']].get(norm_title(r.get('title'))) or (None, False)
+        # A title can belong to both an abstract and its full journal article. Only an exact source/DOI
+        # range outranks the reviewed publisher extent; borrowed title pages do not establish this edition's length.
+        if bare_ or (exact_pages is None and not doi_pages):
             from . import publication_pages
             confirmed = publication_pages.select(page_reviews, r)
             if confirmed is not None:

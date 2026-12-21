@@ -1,4 +1,4 @@
-"""Replay publisher page ranges when DBLP supplies only an article number.
+"""Replay publisher page ranges for missing, ambiguous or title-inferred extents.
 
 An exact reviewed metadata fact changes page extent only. It grants no identity,
 affiliation, appointment or publication-type exception.
