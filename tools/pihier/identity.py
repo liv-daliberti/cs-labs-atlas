@@ -152,11 +152,26 @@ def adviser_source_claims(ctx):
 
 _TITLE_DOTS = re.compile(r'\b(Prof|Dr|Mr|Ms|Mrs|Assoc|Asst|[A-Z])\.')
 CHAIR_ADVISER = re.compile(r'\b(?:Dr|Prof)\.?\s+([^,;|\n]{3,60}?),\s*(?:(?!Dr\b|Prof\b)[^,;|\n]{1,40},\s*)?(?:Co-?)?(?:Chair,\s*)?(?:Co-?)?Advis[oe]rs?\b')
+JSON_ADVISER_VALUE = re.compile(r'"name"\s*:\s*"Advis[oe]r(?:\(s\))?"\s*,\s*"value"\s*:\s*', re.I)
 
 
 def _undot_titles(text):
     """Drop the period after a title or a single-letter initial so an adviser field is not cut inside the name."""
     return _TITLE_DOTS.sub(r'\1', text)
+
+
+def _selected_json_advisers(quote):
+    """Decode the actual labelled string value, never options or escaped tokens."""
+    fields = []
+    decoder = json.JSONDecoder()
+    for match in JSON_ADVISER_VALUE.finditer(quote):
+        try:
+            value, _ = decoder.raw_decode(quote[match.end():])
+        except json.JSONDecodeError:
+            continue
+        if isinstance(value, str):
+            fields.append(value)
+    return fields
 
 
 def adviser_anchor_basis(pi, member, pi_names, claims):
@@ -167,7 +182,11 @@ def adviser_anchor_basis(pi, member, pi_names, claims):
     """
     names = [member['name']] + list(member.get('aliases') or [])
     for relation in member.get('relations') or []:
-        if (relation.get('type') not in ADVISER_RELATIONS or relation.get('weak')
+        advisory_history = (relation.get('type') == 'researched_membership'
+                            and relation.get('role') == 'member' and relation.get('years') == []
+                            and relation.get('student_period_unproven') is True)
+        if (relation.get('unverified_legacy_context') is True
+                or (relation.get('type') not in ADVISER_RELATIONS and not advisory_history) or relation.get('weak')
                 or relation.get('role') == 'Postdoctoral Faculty Sponsor'
                 or relation_is_weak(relation, names) or relation_names_other_adviser(relation, pi_names)):
             continue
@@ -187,11 +206,18 @@ def adviser_anchor_basis(pi, member, pi_names, claims):
                 return dict(basis=sorted(bases)[0], source=key)
             if source.get('names_pi') is False:
                 continue
+            if JSON_ADVISER_VALUE.search(quote):
+                if any(names_full_form(value, pi_names) for value in _selected_json_advisers(quote)):
+                    return dict(basis='literal_named_supervision', source=key)
+                # The selected structured field is authoritative here. Do not
+                # reinterpret JSON syntax, settings/options or malformed values
+                # as a prose adviser statement elsewhere in this same source.
+                continue
             named = named_advisers(quote) if not ACADEMIC_ADVISER_LABEL.search(quote) else ''
             if names_full_form(named, pi_names) or any(names_full_form(n, pi_names) for n in dspace_advisors(quote)):
                 return dict(basis='literal_named_adviser', source=key)
             # Figshare's labelled adviser field, and an explicitly named advising sentence.
-            fields = re.findall(r'"name"\s*:\s*"Advis[oe]r(?:\(s\))?"\s*,\s*"value"\s*:\s*"([^"]+)"', quote, re.I)
+            fields = []
             undotted = _undot_titles(quote)  # 'Prof. Ümit V. Çatalyürek' must not end the field at its first period
             fields += re.findall(r'\b(?:co[- ]?)?(?:advised|supervised)\s+(?:by|with)\s+([^.;\n]{3,160})', undotted, re.I)
             fields += re.findall(r'\b(?:Ph\.?D\.?|doctoral|master\x27?s?)\s+student\s+of\s+([^.;\n]{3,160})', undotted, re.I)

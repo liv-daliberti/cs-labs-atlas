@@ -61,6 +61,25 @@ def test_actual_identity_and_affiliation_consumers_need_stated_advising(tmp_path
                                    'reviewed_openalex_author_id', None)[0]) is advising
 
 
+@pytest.mark.parametrize('unverified', [False, True])
+def test_verified_advising_history_can_anchor_identity_without_any_student_link(tmp_path, unverified):
+    school_fixture(tmp_path)
+    ctx = B.run_stages(tmp_path, upto='students')
+    member = ctx.stu['Ada Lovelace']['p_alan']
+    member['roles'] = ['member']
+    member['relations'] = [dict(type='researched_membership', role='member', years=[], student_period_unproven=True,
+                               sources=[B.src(json.dumps(dict(name='Advisor(s)', value='Other Person\nAda Lovelace')))])]
+    if unverified:
+        member['relations'][0]['unverified_legacy_context'] = True
+    identity.anchors(ctx)
+    identity.hits(ctx)
+    papers.lab_papers(ctx)
+    assert ('A Paper With An Unresolved PI Identity' in B.rows_of(ctx, 'Ada Lovelace')) is not unverified
+    links.link_students(ctx)
+    assert not [row for row in ctx.sp if row['student'] == 'p_alan']
+    assert member['relations'][0]['years'] == []
+
+
 @pytest.mark.parametrize('relationship', [None, 'advising', 'membership'])
 def test_degree_generated_researched_advising_requires_exact_reviewed_decision(tmp_path, relationship):
     school_fixture(tmp_path)
