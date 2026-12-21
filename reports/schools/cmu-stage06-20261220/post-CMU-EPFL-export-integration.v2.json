@@ -1,0 +1,51 @@
+{
+  "kind": "Separate post-CMU-batch integration of already committed authoritative EPFL shared guards",
+  "root_authorization": "Root conditional instruction: use E.sync_shared(epfl,root=WT) if committedmainEPFL equals currentSCI; preserveallnewCMU/other-school slices.",
+  "source_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/combined-guarded-application-1221/EPFL-HEAD-index-main-SCI-binding.v1.json",
+    "sha256": "e26a4248f5ed36b14c20e7cd1ae25d9ed93e4f6940345df82a811f6d570703fa"
+  },
+  "main_commit": "e074cbf1f60478e41865ad080fd12bc4f59ed0e7",
+  "file": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/hierarchy/reviewed/student-corrections.json",
+  "before": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/combined-guarded-application-1221/pre-EPFL-export-integration.student-corrections.json",
+    "sha256": "71409b95ce6cd292254b2532a4eb61352c4edf4901ed1194cf095111ba965c7f",
+    "EPFL_slice_sha256": "a3f8ca511a6c37ad0be5dff39c39dbbd96b8968efd98bddcdc477f37ceec6408",
+    "CMU_slice_sha256": "1b008f287a16cfd74d14c310192f48fa49b79e56cc982c49456262cb50aadd9e",
+    "all_non_EPFL_sha256": "df18c2f2a0d5f25994e1662c7afc790e27fd994d2f9a144d1d0a72f6ed44d520"
+  },
+  "after": {
+    "sha256": "2953b59bec8a0afa6a96eec0cf745e852b4049441392c7f3a12d213ddcacf92f",
+    "EPFL_slice_sha256": "a10bfaa18196567c1923e49aad42b96a305f184909e1a5c4e4854c07ed1140c9",
+    "CMU_slice_sha256": "1b008f287a16cfd74d14c310192f48fa49b79e56cc982c49456262cb50aadd9e",
+    "all_non_EPFL_sha256": "df18c2f2a0d5f25994e1662c7afc790e27fd994d2f9a144d1d0a72f6ed44d520"
+  },
+  "changed_EPFL_records": 5,
+  "changed_fields": [
+    "expected_member_sha256"
+  ],
+  "CMU_exactly_preserved": true,
+  "all_non_EPFL_exactly_preserved": true,
+  "all_non_CMUslices_preserved_during_completed1316batch": true,
+  "SCI_API_writes": 0,
+  "candidate_exports_changed": false,
+  "official_export_API": "E.sync_shared(epfl,root=WT)",
+  "changed_files": [
+    "student-corrections.json"
+  ],
+  "candidate_integration": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/candidate/hierarchy/reviewed/student-corrections.json",
+    "status": "Already matched current committed-main/current-SCI EPFL slice before this integration; no candidate write",
+    "expected_post_cmu_batch_sha256": "2953b59bec8a0afa6a96eec0cf745e852b4049441392c7f3a12d213ddcacf92f",
+    "observed_sha256": "2953b59bec8a0afa6a96eec0cf745e852b4049441392c7f3a12d213ddcacf92f",
+    "same_as_owned_WT_after": true,
+    "CMU_and_all_non_EPFL_slices_exactly_preserved": true,
+    "SCI_API_writes": 0,
+    "candidate_export_writes": 0
+  },
+  "prior_WT_integration_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/combined-guarded-application-1221/post-CMU-EPFL-export-integration.v1.json",
+    "sha256": "4a3930a802249e6f1c0f6b205fb9b5de9c58bfb17d7b2b9fce9ad26a67b94d3a"
+  },
+  "CMU_SCI_view_problems_both_owned_roots": 0
+}

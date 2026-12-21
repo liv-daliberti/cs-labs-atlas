@@ -1,0 +1,19 @@
+CMU reviewed application completed; ready for the next private native seal.
+
+The generated-data commit containing this handoff is the next native code pin. Its source/core ancestor is `8a5adb16155729e34536d44c89049a2a9eaf0959`, which includes the authoritative SCI/view preflight guard. No source/core code changed during application.
+
+Job `33063089` completed `0:0` in 3m38s. One application performed exactly 1,316 official API operations: 1,210 corrections (514 supersedes, 696 appends), 103 membership appends, one Brumley source reconciliation, and the R11 handcheck/acceptance records. No replay or new native build occurred.
+
+Final source proposal V3 `e494478136b953529b4749c819259f6d2ef2ea9fe7bbe5c02474ce4e63c1088a`, actual gather V4 `f355b6ea0a405113c7326123c79d10734ab2287443d0981f959c8c39c084d61f`, consumer proof `35ac271456d772c7b8b538c01c4c5888439157dcb6e3a6d0ea65a537bb0aae9d`, source approval `277efc138c2b74d9aee2d654f99d3d1ff4ece00456e1e814863d57eb48079d02`, plan `f6654ce2ed161d349fb9ca64dc7a1810d7447e3578284098c72929c8ddada162`, execution approval `8894cf5a36ac5a04ec247ddddec2852a5d76d66708f8507ae2125450cac75939` and the explicit controller release are bound in the adjacent summary.
+
+The authoritative source retains all 347 groups and all 6,561 original observations, plus the exact previously active Brumley point (6,562 observations). All 7,736 untargeted SCI rows remain exact; the backup independently preserves all 8,252 original row preimages. SCI now has 9,052 rows and 3,599 CMU corrections. The LP pool has 285 memberships and the unchanged 213 papers; all ten prior handcheck rounds and the paper acceptance object remain exact.
+
+The sole proven wrong-person attachment is removed by an exact guarded drop. Shih-Chuan Wang is absent from the proposed gather, target cleanup, precision population and site membership projection. The original source/history and separately named Shih-Heng visitor observation remain preserved; no new person/alias or institutional absence is asserted. The prior visible-hold plan/approvals are obsolete.
+
+Both owned worktree and candidate SCI views passed `E.check_view` with zero problems, and all 90 expected export postimages/other-school shared slices were checked. Four unchanged candidate symlinks to the owned worktree were replaced with identical bytes; target worktree files remain exact. See the combined conservation/freeze receipt.
+
+Source-effect diagnostic50: 48 have positive metadata (nine explicit degree/date/name/comment limits), one exact original is unrecovered (not counterproof), and the one proven name mismatch is repaired. This does not certify every restored observation or final Stage6.
+
+Next: use this generated-data HEAD, confirm clean owned views and remaining candidate input freezes, then seal and submit Native4 once through the existing closeout driver. Run its source-view/environment preflight and gates; draw final precision/recall only on the newly certified native. Full landing checks remain required later. Do not promote/push from this handoff. This lane made no Princeton changes.
+
+Separate post-application export integration: the commit hook found five stale EPFL `expected_member_sha256` values in this branch. Committed main `e074cbf1f60478e41865ad080fd12bc4f59ed0e7` already matches authoritative EPFL SCI. Official `E.sync_shared(epfl,root=WT)` updates only those five guard fields; all new CMU and every non-EPFL slice remain exact. The candidate already had the current EPFL slice and needed no write. Both shared files now have SHA `2953b59bec8a0afa6a96eec0cf745e852b4049441392c7f3a12d213ddcacf92f`; separate integration receipt records both epochs. No SCI decisions were made by this export step, and the completed 1,316-operation conservation receipt remains valid for its batch.
