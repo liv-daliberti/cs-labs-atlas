@@ -26,8 +26,6 @@
   "Haifeng Zhang",
   "Hao Li",
   "Heng Wu",
-  "Hua Zhang",
-  "Huawei Cao",
   "Hui Hui",
   "Huiguang He",
   "Ji Qi",
@@ -67,25 +65,18 @@
   "SUN Yi [UCAS roster dc620378a18a]",
   "Sheng Sun",
   "Shigang Li",
-  "Shijie Jia",
   "Shimin Chen",
   "Shuangyi Wang",
-  "Shuhui Wang",
-  "Tingwen Liu",
   "WANG Weiqiang [CAS source 614b14a33b3b]",
   "WANG Wenjie [UCAS roster 8ea5b1b37ac0]",
   "Wei Gao",
   "Wei Li",
   "Wenji Mao",
-  "Wenqi Ren",
   "XU Jungang [CAS source c28cc566c94f]",
-  "Xianfeng Zhao",
   "Xiang Ling",
   "Xiangyu Zhu",
   "Xianyang Li",
-  "Xiaolong Jin",
   "Xiaolong Zheng",
-  "Xiaowei Li",
   "Xueqi Li",
   "YANG Lixiang [UCAS roster 04e3d4cab8d0]",
   "Yan Cai",
@@ -96,7 +87,6 @@
   "Yixuan Cao",
   "Yong Liu",
   "Yujun Zhang",
-  "Yunji Chen",
   "Yuqing Zhu(朱妤晴)",
   "Yuwei Zhang",
   "ZHANG Yuqing [CAS source a5d365d6b3a7]",
@@ -723,7 +713,6 @@
   "魏冬 [UCAS profile 44187e2935c2]",
   "黄伟庆 [UCAS profile b8680e7b609a]",
   "黄庆佳 [IIE roster 2119d31dc422]",
-  "黄庆明 [IIE roster ee1d47490ae8]",
   "黄晶 [IIE roster e03d053c4675]",
   "黄晶 [UCAS profile 8514f3b7440f]",
   "黄桂芳 [UCAS profile b93539a6daf2]",
@@ -2996,62 +2985,101 @@
    "evidence_gaps": []
   },
   {
-   "pi": "黄庆明 [IIE roster ee1d47490ae8]",
+   "pi": "HUANG Qingming [CAS source 4381bccf5683]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/yjsjy_101173/dsyd/201707/t20170712_4832169.html: ok_wayback.",
-   "audited_at": "2026-12-20T01:44:02+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-04T18:45:30+00:00",
    "checks": [
     {
      "source": "department_listing",
-     "url": "https://www.iie.cas.cn/xsjy2020/dsjs2020/",
-     "at": "2026-12-20T01:43:59+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
-     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
-     "retained_source": "listings-captures.sqlite:captures",
-     "source_url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/"
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/professors",
+     "at": "2026-12-04T18:43:19+00:00",
+     "result": "ok",
+     "sha256": "e24d3d8e9e1479ae4220b6e0d52d1c463da719a60acc1b862e1a9a9a5845aa61"
     },
     {
-     "source": "department_listing",
-     "url": "https://www.iie.cas.cn/yjsjy_101173/dsyd/201707/t20170712_4832169.html",
-     "at": "2026-12-20T01:43:59+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20180323182403id_/http://www.iie.cas.cn:80/yjsjy_101173/dsyd/201707/t20170712_4832169.html",
-     "sha256": "b4291fb10f05fe3993c0942fb4904ab57a0c59b98754aeae3ac3a16ba6e66229",
-     "retained_source": "listings-captures.sqlite:captures",
-     "source_url": "https://web.archive.org/web/20180323182403id_/http://www.iie.cas.cn:80/yjsjy_101173/dsyd/201707/t20170712_4832169.html"
+     "source": "school_profile",
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/2283-huang-qingming2",
+     "at": "2026-12-04T18:45:30+00:00",
+     "result": "ok",
+     "sha256": "e24ab07819c295bab71540de1a836b42ac26e7410a255ece0af85d83ff62c4cc"
     },
     {
      "source": "dblp_person_url",
      "url": null,
-     "at": "2026-12-20T01:44:02+00:00",
+     "at": "2026-12-04T18:45:30+00:00",
      "result": "no_dblp_person"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-12-20T01:44:02+00:00",
+     "at": "2026-12-04T18:45:30+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-12-20T01:44:02+00:00",
+     "at": "2026-12-04T18:45:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qmhuang-ucas.github.io",
+     "at": "2026-12-10T01:03:45+00:00",
+     "sha256": "3f133de903e531f0dffb3279e93e9e2887ab7618553ffd4c8aac1e1c0284486a",
+     "name_quote": "Qingming Huang",
+     "tie_quote": "Qingming Huang's Homepage Professor at University of CAS Home Publications Teaching Awards Services Members",
+     "reviewer": "claude-cohort-stage3-1204",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-09",
+     "note": "Found by web search (search result; described as UCAS professor homepage; not opened); the site itself prints the person's name and a CAS tie."
     }
    ],
    "places_checked": [
-    "department_listing:ok_wayback"
+    "department_listing:ok",
+    "school_profile:ok"
    ],
-   "checked_at": "2026-12-20T01:43:59+00:00",
+   "checked_at": "2026-12-04T18:45:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "coverage": "website",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://qmhuang-ucas.github.io",
+   "kind": "pi_homepage",
+   "sha256": "3f133de903e531f0dffb3279e93e9e2887ab7618553ffd4c8aac1e1c0284486a",
+   "evidence": {
+    "url": "https://qmhuang-ucas.github.io",
+    "sha256": "3f133de903e531f0dffb3279e93e9e2887ab7618553ffd4c8aac1e1c0284486a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qmhuang-ucas.github.io",
+     "at": "2026-12-10T01:03:45+00:00",
+     "sha256": "3f133de903e531f0dffb3279e93e9e2887ab7618553ffd4c8aac1e1c0284486a",
+     "name_quote": "Qingming Huang",
+     "tie_quote": "Qingming Huang's Homepage Professor at University of CAS Home Publications Teaching Awards Services Members",
+     "reviewer": "claude-cohort-stage3-1204",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-09",
+     "note": "Found by web search (search result; described as UCAS professor homepage; not opened); the site itself prints the person's name and a CAS tie."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by web search (search result; described as UCAS professor homepage; not opened); the site itself prints the person's name and a CAS tie.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture with matching original bytes to check against"
   },
   {
    "pi": "刘石柱 [IIE roster 2ce37fe7d41f]",
@@ -21807,103 +21835,6 @@
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "wang wenjie internet explorer is missing updates required to properly view this site click "
-  },
-  {
-   "pi": "HUANG Qingming [CAS source 4381bccf5683]",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-12-04T18:45:30+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/professors",
-     "at": "2026-12-04T18:43:19+00:00",
-     "result": "ok",
-     "sha256": "e24d3d8e9e1479ae4220b6e0d52d1c463da719a60acc1b862e1a9a9a5845aa61"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/2283-huang-qingming2",
-     "at": "2026-12-04T18:45:30+00:00",
-     "result": "ok",
-     "sha256": "e24ab07819c295bab71540de1a836b42ac26e7410a255ece0af85d83ff62c4cc"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-04T18:45:30+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-04T18:45:30+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-04T18:45:30+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "web_search_reviewed",
-     "url": "https://qmhuang-ucas.github.io",
-     "at": "2026-12-10T01:03:45+00:00",
-     "sha256": "3f133de903e531f0dffb3279e93e9e2887ab7618553ffd4c8aac1e1c0284486a",
-     "name_quote": "Qingming Huang",
-     "tie_quote": "Qingming Huang's Homepage Professor at University of CAS Home Publications Teaching Awards Services Members",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (search result; described as UCAS professor homepage; not opened); the site itself prints the person's name and a CAS tie."
-    }
-   ],
-   "places_checked": [
-    "department_listing:ok",
-    "school_profile:ok"
-   ],
-   "checked_at": "2026-12-04T18:45:30+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "website",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://qmhuang-ucas.github.io",
-   "kind": "pi_homepage",
-   "sha256": "3f133de903e531f0dffb3279e93e9e2887ab7618553ffd4c8aac1e1c0284486a",
-   "evidence": {
-    "url": "https://qmhuang-ucas.github.io",
-    "sha256": "3f133de903e531f0dffb3279e93e9e2887ab7618553ffd4c8aac1e1c0284486a",
-    "source": "web_search_reviewed"
-   },
-   "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://qmhuang-ucas.github.io",
-     "at": "2026-12-10T01:03:45+00:00",
-     "sha256": "3f133de903e531f0dffb3279e93e9e2887ab7618553ffd4c8aac1e1c0284486a",
-     "name_quote": "Qingming Huang",
-     "tie_quote": "Qingming Huang's Homepage Professor at University of CAS Home Publications Teaching Awards Services Members",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (search result; described as UCAS professor homepage; not opened); the site itself prints the person's name and a CAS tie."
-    }
-   ],
-   "verified": false,
-   "verified_by": "hand_review",
-   "verification_reason": "Found by web search (search result; described as UCAS professor homepage; not opened); the site itself prints the person's name and a CAS tie.",
-   "review_prior": {
-    "coverage": "reason",
-    "reason_code": "profile_only_no_homepage",
-    "url": null,
-    "rejected_url": null
-   },
-   "unverified_reason": "no stored capture with matching original bytes to check against"
   },
   {
    "pi": "ZHANG Yuqing [CAS source a5d365d6b3a7]",
@@ -45317,97 +45248,6 @@
    ]
   },
   {
-   "pi": "Shijie Jia",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-12-20T03:33:58+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T03:33:48+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T03:33:48+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T03:33:48+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "pi_evidence_url",
-     "url": "https://jia-shijie.github.io/",
-     "at": "2026-12-20T03:33:48+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "pi_evidence_url",
-     "url": "https://jia-shijie.github.io/",
-     "at": "2026-12-20T03:33:48+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://jia-shijie.github.io/",
-     "at": "2026-12-20T03:33:52+00:00",
-     "result": "ok",
-     "via": "pi_evidence_url",
-     "sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3"
-    },
-    {
-     "source": "pubs_link",
-     "url": "https://jia-shijie.github.io//full-publications/",
-     "at": "2026-12-20T03:33:55+00:00",
-     "result": "ok",
-     "on": "https://jia-shijie.github.io/",
-     "sha256": "57c0c4162840f2e9adc1dcad888054bc1f1bfa6d264a5271237a6076055e87d7"
-    },
-    {
-     "source": "pubs_link",
-     "url": "https://jia-shijie.github.io/full-publications/",
-     "at": "2026-12-20T03:33:58+00:00",
-     "result": "ok",
-     "on": "https://jia-shijie.github.io/",
-     "sha256": "57c0c4162840f2e9adc1dcad888054bc1f1bfa6d264a5271237a6076055e87d7"
-    }
-   ],
-   "places_checked": [
-    "candidate_site:ok",
-    "pi_evidence_url:listed",
-    "pubs_link:ok"
-   ],
-   "checked_at": "2026-12-20T03:33:58+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "audited",
-   "url": "https://jia-shijie.github.io/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": "https://jia-shijie.github.io//full-publications/",
-   "found_via": "pi_evidence_url",
-   "listed_on": null,
-   "sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3",
-   "evidence": {
-    "url": "https://jia-shijie.github.io/",
-    "sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3",
-    "quote": "Welcome to Shijie Jia’s Pages - Homepage Homepage Full Publications Standards Pat"
-   },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "welcome to shijie jia pages homepage you are using an outdated browser please upgrade your browser to"
-  },
-  {
    "pi": "Wei Gao",
    "status": "none_found",
    "reason_code": "lab_site",
@@ -47020,53 +46860,6 @@
    ]
   },
   {
-   "pi": "Xiaolong Jin",
-   "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://orcid.org/0000-0003-3244-3941/public-record.json: ok.",
-   "audited_at": "2026-12-20T02:32:23+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://orcid.org/0000-0003-3244-3941/public-record.json",
-     "at": "2026-12-20T02:30:13+00:00",
-     "result": "ok",
-     "sha256": "b1f667f944431a430efba6106261eef62d4af5d40f14dd318edf62d6cf4a10d2",
-     "retained_source": "school-captures.sqlite:live",
-     "source_url": "https://orcid.org/0000-0003-3244-3941/public-record.json"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T02:32:23+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T02:32:23+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T02:32:23+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [
-    "department_listing:ok"
-   ],
-   "checked_at": "2026-12-20T02:30:13+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
-  },
-  {
    "pi": "Xiaolong Zheng",
    "status": "none_found",
    "reason_code": "new_arrival_no_site_yet",
@@ -47102,53 +46895,6 @@
     "no_dated_source_check",
     "absence_reason_not_supported"
    ]
-  },
-  {
-   "pi": "Xiaowei Li",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://orcid.org/0000-0002-0874-814X/public-record.json: ok.",
-   "audited_at": "2026-12-20T02:34:42+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://orcid.org/0000-0002-0874-814X/public-record.json",
-     "at": "2026-12-20T02:32:23+00:00",
-     "result": "ok",
-     "sha256": "d87666f2bb70b2422a6483b3b34a65eae35242ddb077dd3bbf4bb521035e6b8a",
-     "retained_source": "school-captures.sqlite:live",
-     "source_url": "https://orcid.org/0000-0002-0874-814X/public-record.json"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T02:34:42+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T02:34:42+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T02:34:42+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [
-    "department_listing:ok"
-   ],
-   "checked_at": "2026-12-20T02:32:23+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
   },
   {
    "pi": "Xianyang Li",
@@ -47755,80 +47501,6 @@
    "verification_quote": "ruiping wang home page ruiping wang home page home resume research personal links news ruipi"
   },
   {
-   "pi": "Tingwen Liu",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
-   "audited_at": "2026-12-20T06:42:38+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T06:42:38+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T06:42:38+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T06:42:38+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [],
-   "checked_at": null,
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
-  },
-  {
-   "pi": "Shuhui Wang",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
-   "audited_at": "2026-12-20T06:05:01+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T06:05:01+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T06:05:01+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T06:05:01+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [],
-   "checked_at": null,
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
-  },
-  {
    "pi": "Junliang Xing",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
@@ -47851,43 +47523,6 @@
      "source": "openalex_author",
      "url": null,
      "at": "2026-12-20T06:09:54+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [],
-   "checked_at": null,
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
-  },
-  {
-   "pi": "Wenqi Ren",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
-   "audited_at": "2026-12-20T05:31:14+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T05:31:14+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T05:31:14+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T05:31:14+00:00",
      "result": "no_homepage_field_in_schema"
     }
    ],
@@ -48098,43 +47733,6 @@
    "evidence_gaps": []
   },
   {
-   "pi": "Xianfeng Zhao",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
-   "audited_at": "2026-12-20T06:28:07+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T06:28:07+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T06:28:07+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T06:28:07+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [],
-   "checked_at": null,
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
-  },
-  {
    "pi": "Wenji Mao",
    "status": "none_found",
    "reason_code": "new_arrival_no_site_yet",
@@ -48170,58 +47768,6 @@
     "no_dated_source_check",
     "absence_reason_not_supported"
    ]
-  },
-  {
-   "pi": "Yunji Chen",
-   "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): pi_evidence_url http://novel.ict.ac.cn/ychen/: listed; candidate_site http://novel.ict.ac.cn/ychen/: robots_unknown.",
-   "audited_at": "2026-12-20T02:50:26+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T02:49:24+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T02:49:24+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T02:49:24+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "pi_evidence_url",
-     "url": "http://novel.ict.ac.cn/ychen/",
-     "at": "2026-12-20T02:49:24+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://novel.ict.ac.cn/ychen/",
-     "at": "2026-12-20T02:50:26+00:00",
-     "result": "robots_unknown",
-     "via": "pi_evidence_url"
-    }
-   ],
-   "places_checked": [
-    "candidate_site:robots_unknown",
-    "pi_evidence_url:listed"
-   ],
-   "checked_at": "2026-12-20T02:50:26+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
   },
   {
    "pi": "Changde Du",
@@ -48493,43 +48039,6 @@
    ]
   },
   {
-   "pi": "Hua Zhang",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
-   "audited_at": "2026-12-20T06:20:29+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T06:20:29+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T06:20:29+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T06:20:29+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [],
-   "checked_at": null,
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
-  },
-  {
    "pi": "Sheng Sun",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
@@ -48589,43 +48098,6 @@
      "source": "openalex_author",
      "url": null,
      "at": "2026-12-20T06:35:02+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [],
-   "checked_at": null,
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
-  },
-  {
-   "pi": "Huawei Cao",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
-   "audited_at": "2026-12-20T05:32:19+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T05:32:19+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T05:32:19+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T05:32:19+00:00",
      "result": "no_homepage_field_in_schema"
     }
    ],
