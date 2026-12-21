@@ -36,5 +36,77 @@
   },
   "reviewer": "claude-recall50-1119",
   "reviewed_on": "2026-11-19"
+ },
+ "陈云坪": {
+  "openalex": [
+   "https://openalex.org/A5102008231"
+  ],
+  "why_openalex": "2026-12-21 complete-bibliography identity review under the existing default-bind charter: one full-name author candidate; 75 original own-author school records across years [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], with faculty-listing overlap in [2025, 2026]. One source ORCID 0000-0002-7821-2308 matches the current canonical author profile. Raw source records were replayed. Every publication continues through the normal own-author affiliation, appointment, genre and edition checks. Existing faculty periods and listings retain their exact scope.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2460517004",
+    "sha256": "83be7302764af233292f9c97bca59bed1f460b6bf83251542f90200847f95ef8",
+    "quote": "Yunping Chen | University of Electronic Science and Technology of China, Chengdu, China",
+    "observed": "2016-06-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/uestc/raw/openalex-sweep.sqlite",
+    "source_year": 2016,
+    "source_page": 7
+   },
+   {
+    "url": "https://api.openalex.org/works/W2607955053",
+    "sha256": "e10084116e5464612febea02981d5a424a0801f160c72763f9768d7f9e15df52",
+    "quote": "Yunping Chen | University of Electronic Science and Technology of China, Chengdu, China",
+    "observed": "2017-04-25",
+    "source": "/n/fs/resemble/homogenizing-science/schools/uestc/raw/openalex-sweep.sqlite",
+    "source_year": 2017,
+    "source_page": 5
+   },
+   {
+    "url": "https://api.openalex.org/works/W2900645095",
+    "sha256": "b71e6d41126e1b74869e67a067bfe40d9187c68a7d2f9a8499e0175bd527c93e",
+    "quote": "Yunping Chen | School of Automation Engineering, University of Electronic Science and Technology of China, Chengdu, China",
+    "observed": "2018-07-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/uestc/raw/openalex-sweep.sqlite",
+    "source_year": 2018,
+    "source_page": 23
+   }
+  ],
+  "identity_evidence": [
+   {
+    "kind": "advises_phd",
+    "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11107?yxsh=06",
+    "sha256": "dad13f2fcdc841f1aea45b5a1bb8f6edf93141869ae739fac5fde28f2b12e5df",
+    "observed": "2026-11-29T10:37:19",
+    "observedAt": "2026-11-29T10:37:19",
+    "quote": "081100控制科学与工程 01复杂系统与智能信息处理，03模式识别与智能系统 博士学术学位",
+    "role": "教授 / 博士生导师",
+    "cs_related": {
+     "decision": "accepted",
+     "basis": "Own doctoral directions are pattern recognition and intelligent information processing, and the stated research is AI, deep learning and spatial data mining: computing is the method (not control-only, D-0049).",
+     "evidence": [
+      {
+       "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11107?yxsh=06",
+       "sha256": "dad13f2fcdc841f1aea45b5a1bb8f6edf93141869ae739fac5fde28f2b12e5df",
+       "observed": "2026-11-29T10:37:19",
+       "observedAt": "2026-11-29T10:37:19",
+       "quote": "人工智能，深度学习，智能算法、空间统计与空间数据挖掘，GIS开发与应用",
+       "kind": "computing_object_or_method",
+       "store": "scratch/seu-stage2-1128/uestc/store.sqlite"
+      }
+     ]
+    },
+    "note": "Stage 2 2026-11-29: fix of an independent exclusion-audit failure; appointment years are those the dated source states."
+   },
+   {
+    "url": "https://api.openalex.org/authors/A5102008231",
+    "sha256": "a2771dbc2f212abcac257ecb737f37231a45dbf81c8da2c146dd03ff333b22c1",
+    "quote": "Yunping Chen | https://orcid.org/0000-0002-7821-2308",
+    "source_cache": "/n/fs/resemble/homogenizing-science/reports/paper-gaps250-20261221/uestc-fresh.sqlite",
+    "source_table": "profiles",
+    "reviewed_by": "codex-paper-gaps250-20261221"
+   }
+  ],
+  "reviewed_by": "codex-paper-gaps250-20261221",
+  "reviewed_on": "2026-12-21"
  }
 }
