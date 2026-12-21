@@ -6062,8 +6062,8 @@
   {
    "pi": "张莉",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): prior_labpage_pass http://shi.buaa.edu.cn/06453/zh_CN/index.htm: recorded_page; department_listing https://scse.buaa.edu.cn/szdw/qtjs.htm: ok; department_listing_link http://shi.buaa.edu.cn/06453/zh_CN/index.htm: listed; candidate_site http://shi.buaa.edu.cn/06453/zh_CN/index.htm: robots_unknown; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T11:31:44+00:00",
    "checks": [
     {
@@ -6143,6 +6143,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fshi.buaa.edu.cn%2F06453%2Fzh_CN%2Findex.htm&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T11:31:44+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm",
+     "at": "2026-12-21T00:33:34+00:00",
+     "sha256": "6ffca72b1725331946d43a3bf0e211476e42e9e4a98885ad61d0d9ecceedd3cb",
+     "name_quote": "张莉 教授",
+     "tie_quote": "所在单位：计算机学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network."
     }
    ],
    "places_checked": [
@@ -6156,11 +6168,63 @@
    "checked_at": "2026-12-13T11:31:44+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "6ffca72b1725331946d43a3bf0e211476e42e9e4a98885ad61d0d9ecceedd3cb",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm",
+    "sha256": "6ffca72b1725331946d43a3bf0e211476e42e9e4a98885ad61d0d9ecceedd3cb",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm",
+     "at": "2026-12-21T00:33:34+00:00",
+     "sha256": "6ffca72b1725331946d43a3bf0e211476e42e9e4a98885ad61d0d9ecceedd3cb",
+     "name_quote": "张莉 教授",
+     "tie_quote": "所在单位：计算机学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm",
+     "sha256": "6ffca72b1725331946d43a3bf0e211476e42e9e4a98885ad61d0d9ecceedd3cb",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "张莉 教授",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('张莉 教授') the full-name verifier cannot match; official source https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm binds it to the registered person ('所在单位：计算机学院'). Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network.",
+    "selected_url": "https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm",
+    "selected_sha256": "6ffca72b1725331946d43a3bf0e211476e42e9e4a98885ad61d0d9ecceedd3cb",
+    "name_quote": "张莉 教授",
+    "tie_quote": "所在单位：计算机学院",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20250805104442id_/http://shi.buaa.edu.cn/06453/zh_CN/index.htm",
+     "sha256": "6ffca72b1725331946d43a3bf0e211476e42e9e4a98885ad61d0d9ecceedd3cb",
+     "quote": "所在单位：计算机学院"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "罗杰",
@@ -7470,8 +7534,8 @@
   {
    "pi": "陈佳鑫",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): prior_labpage_pass http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm: recorded_page; department_listing https://scse.buaa.edu.cn/szdw/qtjs.htm: ok; department_listing_link http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm: listed; candidate_site http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm: robots_unknown; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T11:31:40+00:00",
    "checks": [
     {
@@ -7551,6 +7615,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fshi.buaa.edu.cn%2Fchenjiaxin%2Fzh_CN%2Findex.htm&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T11:31:40+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm",
+     "at": "2026-12-21T00:33:34+00:00",
+     "sha256": "7b6e9f5961b9b0770593f7e741c7bd2c1342a523daed3f5cdd1369bc00d894a7",
+     "name_quote": "陈佳鑫Jiaxin Chen 副教授",
+     "tie_quote": "所在单位：计算机学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network."
     }
    ],
    "places_checked": [
@@ -7564,11 +7640,63 @@
    "checked_at": "2026-12-13T11:31:40+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "7b6e9f5961b9b0770593f7e741c7bd2c1342a523daed3f5cdd1369bc00d894a7",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm",
+    "sha256": "7b6e9f5961b9b0770593f7e741c7bd2c1342a523daed3f5cdd1369bc00d894a7",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm",
+     "at": "2026-12-21T00:33:34+00:00",
+     "sha256": "7b6e9f5961b9b0770593f7e741c7bd2c1342a523daed3f5cdd1369bc00d894a7",
+     "name_quote": "陈佳鑫Jiaxin Chen 副教授",
+     "tie_quote": "所在单位：计算机学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm",
+     "sha256": "7b6e9f5961b9b0770593f7e741c7bd2c1342a523daed3f5cdd1369bc00d894a7",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "陈佳鑫Jiaxin Chen 副教授",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('陈佳鑫Jiaxin Chen 副教授') the full-name verifier cannot match; official source https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm binds it to the registered person ('所在单位：计算机学院'). Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network.",
+    "selected_url": "https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm",
+    "selected_sha256": "7b6e9f5961b9b0770593f7e741c7bd2c1342a523daed3f5cdd1369bc00d894a7",
+    "name_quote": "陈佳鑫Jiaxin Chen 副教授",
+    "tie_quote": "所在单位：计算机学院",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260418034351id_/http://shi.buaa.edu.cn/chenjiaxin/zh_CN/index.htm",
+     "sha256": "7b6e9f5961b9b0770593f7e741c7bd2c1342a523daed3f5cdd1369bc00d894a7",
+     "quote": "所在单位：计算机学院"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "阮利",
@@ -7714,8 +7842,8 @@
   {
    "pi": "程健",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): prior_labpage_pass http://shi.buaa.edu.cn/jiancheng/: recorded_page; department_listing https://scse.buaa.edu.cn/szdw/qtjs.htm: ok; department_listing_link http://shi.buaa.edu.cn/jiancheng/: listed; candidate_site http://shi.buaa.edu.cn/jiancheng/: robots_unknown; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T11:31:50+00:00",
    "checks": [
     {
@@ -7795,6 +7923,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fshi.buaa.edu.cn%2Fjiancheng%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T11:31:50+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/",
+     "at": "2026-12-21T00:33:34+00:00",
+     "sha256": "dbb9121368a00a5fed96075a2745abb8ddb70ba283dbacf040aaf841d0a826a8",
+     "name_quote": "程健",
+     "tie_quote": "所在单位：计算机学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network."
     }
    ],
    "places_checked": [
@@ -7808,11 +7948,63 @@
    "checked_at": "2026-12-13T11:31:50+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/",
+   "kind": "pi_homepage",
+   "sha256": "dbb9121368a00a5fed96075a2745abb8ddb70ba283dbacf040aaf841d0a826a8",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/",
+    "sha256": "dbb9121368a00a5fed96075a2745abb8ddb70ba283dbacf040aaf841d0a826a8",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/",
+     "at": "2026-12-21T00:33:34+00:00",
+     "sha256": "dbb9121368a00a5fed96075a2745abb8ddb70ba283dbacf040aaf841d0a826a8",
+     "name_quote": "程健",
+     "tie_quote": "所在单位：计算机学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/",
+     "sha256": "dbb9121368a00a5fed96075a2745abb8ddb70ba283dbacf040aaf841d0a826a8",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "程健",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('程健') the full-name verifier cannot match; official source https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/ binds it to the registered person ('所在单位：计算机学院'). Their own page on the Beihang faculty homepage system, linked by this address from the School of Computer Science teacher list (the list keeps names in page data, so the page itself binds: it names them and their unit). Archived copy, because the live page answers only inside the campus network.",
+    "selected_url": "https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/",
+    "selected_sha256": "dbb9121368a00a5fed96075a2745abb8ddb70ba283dbacf040aaf841d0a826a8",
+    "name_quote": "程健",
+    "tie_quote": "所在单位：计算机学院",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260712090045id_/http://shi.buaa.edu.cn/jiancheng/",
+     "sha256": "dbb9121368a00a5fed96075a2745abb8ddb70ba283dbacf040aaf841d0a826a8",
+     "quote": "所在单位：计算机学院"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "李辉勇",
