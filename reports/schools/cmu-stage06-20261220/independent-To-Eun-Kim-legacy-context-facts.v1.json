@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "school": "cmu",
+  "reviewer": "codex-cmu-four-sources-20261220",
+  "reviewed_on": "2026-12-21T02:40:52.129844+00:00",
+  "decision": "single_case_literal_named_legacy_context_source_facts_only",
+  "counts": {
+    "cases": 1,
+    "qualified_undated_context_episodes": 1,
+    "dated_student_or_adviser_episodes": 0,
+    "literal_original_bodies_verified": 1
+  },
+  "cases": [
+    {
+      "pi": "Fernando Diaz",
+      "person": "cmu_person_adf64ab789b1f9f8a496",
+      "name": "To Eun Kim",
+      "before_native_sha256": "f768d7f830737f9ca8a8d7b94143b9a85a34a2b0c197fbf8d30d9d08043d634a",
+      "source_refs": [
+        {
+          "relation_index": 0,
+          "source_index": 0,
+          "sha256": "9f9348b59ca720c22e9eb742af020e1258735910d049351f32720a886341931f",
+          "original_sha256": "9f9348b59ca720c22e9eb742af020e1258735910d049351f32720a886341931f",
+          "url": "https://lti.cmu.edu/people/students/kim-to-eun.html",
+          "source_preimage": {
+            "url": "https://lti.cmu.edu/people/students/kim-to-eun.html",
+            "kind": "dept_sweep_lti",
+            "date": "2026-10-18T03:36:43.278682+00:00",
+            "sha256": "9f9348b59ca720c22e9eb742af020e1258735910d049351f32720a886341931f",
+            "quote": ""
+          },
+          "relation_type": "source_advising_context",
+          "relation_role": null,
+          "relation_years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "protected_reviewed_episode": false
+        },
+        {
+          "relation_index": 0,
+          "source_index": 1,
+          "sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a",
+          "original_sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a",
+          "url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+          "source_preimage": {
+            "url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+            "kind": "dept_sweep_lti",
+            "date": "2026-10-18T03:32:04.170247+00:00",
+            "sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a",
+            "quote": ""
+          },
+          "relation_type": "source_advising_context",
+          "relation_role": null,
+          "relation_years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "protected_reviewed_episode": false
+        }
+      ],
+      "source_episodes": [
+        {
+          "original_sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a",
+          "source": {
+            "url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+            "sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a",
+            "quote": "<a href=\"../students/kim-to-eun.html\" target=\"_self\">To Eun Kim</a>",
+            "names_pi": false,
+            "quote_basis": "Literal original named-person hyperlink only; preserves institutional legacy context without affirming a PI relationship.",
+            "quote_excerpts": [
+              {
+                "text": "<a href=\"../students/kim-to-eun.html\" target=\"_self\">To Eun Kim</a>",
+                "start_byte": 13142,
+                "end_byte": 13209,
+                "encoding": "utf-8",
+                "selector": "a[href=\"../students/kim-to-eun.html\"]"
+              }
+            ]
+          },
+          "role": "member",
+          "years": [],
+          "student_period_unproven": true,
+          "relationship": "membership",
+          "year_basis": "unverified_legacy_attribution_context_only",
+          "qualification": "Preserve prior attribution as explicitly unverified context. Original bytes positively name To Eun Kim and link the student profile, but this context-only episode affirms neither Fernando Diaz membership/advising nor a student role, programme or year. Missing profile bytes are not absence and are not recovered by this different source body."
+        }
+      ],
+      "source_judgments": [
+        {
+          "original_sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a",
+          "disposition": "literal_named_institutional_context_only_not_PI_relationship",
+          "raw_binding": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/LTI-current-whole-source-review/55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a.raw",
+            "sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a"
+          },
+          "raw_receipt": {
+            "sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a",
+            "url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+            "source_url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+            "fetched_at": "2026-10-29T21:58:07Z",
+            "year": null,
+            "status": 200,
+            "store": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/candidate/school-data/cmu/raw/relation-captures.sqlite",
+            "table": "captures",
+            "raw_path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/LTI-current-whole-source-review/55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a.raw",
+            "bytes": 266466,
+            "decoded_from": "gzip",
+            "exact_raw_sha256_verified": true,
+            "requested_url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+            "saved_capture_url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+            "saved_final_url": null,
+            "actual_response_url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+            "actual_response_URL_basis": "saved_capture_url",
+            "requested_URL_is_not_an_archival_date_proof": true
+          },
+          "record_selector": {
+            "element": "a",
+            "href": "../students/kim-to-eun.html"
+          },
+          "record_metadata": {
+            "literal_name": "To Eun Kim",
+            "href": "../students/kim-to-eun.html"
+          },
+          "source_quote_byte_slice_verified": true
+        },
+        {
+          "original_sha256": "9f9348b59ca720c22e9eb742af020e1258735910d049351f32720a886341931f",
+          "disposition": "original_student_profile_unavailable_no_recovery_or_absence_inferred",
+          "raw_binding": null
+        }
+      ],
+      "unresolved": [
+        "Student-profile originalSHA9f9348… remains unavailable; names-only context is not positive PI membership or a student-period proof."
+      ]
+    }
+  ],
+  "whole_source_packet_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/independent-LTI-current-whole-source-facts.v1.json",
+    "sha256": "95fed5f3c86e16964833295bdbd38542e479dfa213652b92e7cc4a479a3ef048"
+  },
+  "native_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/candidate/school-data/cmu/derived/students.json",
+    "sha256": "e992724e122bfd4ce6f7ba1c80cfd9c0970e69b234bc7c6ac25cbfebd46d61d5"
+  },
+  "qualification": "This addendum preserves one prior source attribution as undated nonaffirmative context. It does not approve a scientific mutation, new PI/adviser/student/year/alias claim, absence inference or an acceptance/audit verdict.",
+  "scientific_native_identity_or_audit_writes": false,
+  "exact_mutation_approved": false,
+  "network_requests": 0,
+  "private_archive_or_credential_operations": false
+}
