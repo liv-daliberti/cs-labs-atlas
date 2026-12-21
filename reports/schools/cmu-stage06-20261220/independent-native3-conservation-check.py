@@ -1,4 +1,4 @@
-import os,json,gzip,collections,re,hashlib,importlib.util
+import os,json,gzip,collections,hashlib,importlib.util
 from pathlib import Path
 from types import SimpleNamespace
 B=Path('/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220');ROOT=B/'candidate'
