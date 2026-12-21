@@ -14244,8 +14244,8 @@
   {
    "pi": "Hai Le Vu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:07:53+00:00",
    "checks": [
     {
@@ -14265,18 +14265,80 @@
      "url": null,
      "at": "2026-12-19T09:07:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/profhailvu/home",
+     "at": "2026-12-21T00:59:13+00:00",
+     "sha256": "11fd8a74e52fc12414dabdd84d7b06d06e20a70cbbc95db34b2ee4c6b9a02ac2",
+     "name_quote": "Prof. Hai L. Vu",
+     "tie_quote": "Professor and Deputy Dean (Research), Faculty of Engineering, Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites homepage found by one web search; names his Monash post."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://sites.google.com/site/profhailvu/home",
+   "kind": "pi_homepage",
+   "sha256": "11fd8a74e52fc12414dabdd84d7b06d06e20a70cbbc95db34b2ee4c6b9a02ac2",
+   "evidence": {
+    "url": "https://sites.google.com/site/profhailvu/home",
+    "sha256": "11fd8a74e52fc12414dabdd84d7b06d06e20a70cbbc95db34b2ee4c6b9a02ac2",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/profhailvu/home",
+     "at": "2026-12-21T00:59:13+00:00",
+     "sha256": "11fd8a74e52fc12414dabdd84d7b06d06e20a70cbbc95db34b2ee4c6b9a02ac2",
+     "name_quote": "Prof. Hai L. Vu",
+     "tie_quote": "Professor and Deputy Dean (Research), Faculty of Engineering, Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites homepage found by one web search; names his Monash post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own Google Sites homepage found by one web search; names his Monash post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/profhailvu/home",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/site/profhailvu/home",
+     "sha256": "11fd8a74e52fc12414dabdd84d7b06d06e20a70cbbc95db34b2ee4c6b9a02ac2",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Prof. Hai L. Vu",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Prof. Hai L. Vu') the full-name verifier cannot match; official source https://sites.google.com/site/profhailvu/home binds it to the registered person ('Prof. Hai L. Vu'). Own Google Sites homepage found by one web search; names his Monash post.",
+    "selected_url": "https://sites.google.com/site/profhailvu/home",
+    "selected_sha256": "11fd8a74e52fc12414dabdd84d7b06d06e20a70cbbc95db34b2ee4c6b9a02ac2",
+    "name_quote": "Prof. Hai L. Vu",
+    "tie_quote": "Professor and Deputy Dean (Research), Faculty of Engineering, Monash University",
+    "binding_source": {
+     "url": "https://sites.google.com/site/profhailvu/home",
+     "sha256": "11fd8a74e52fc12414dabdd84d7b06d06e20a70cbbc95db34b2ee4c6b9a02ac2",
+     "quote": "Prof. Hai L. Vu"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Julian Gutierrez",
@@ -14508,6 +14570,18 @@
      "result": "ok",
      "on": "http://www.acrocon.com/~wagner/",
      "sha256": "9802845961b528099bc06275e84848ef02e76af2e84b05794afad54c1989122b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.acrocon.com/~wagner/",
+     "at": "2026-12-21T00:59:13+00:00",
+     "sha256": "9b1ab5d0e5187648f94037b06cb3406c20bd9417d2fe6c70b8c883b87326bbb3",
+     "name_quote": "Markus Wagner PhD Professor",
+     "tie_quote": "Department of Data Science and AI Faculty of Information Technology Monash University, Melbourne, Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage naming his Monash post."
     }
    ],
    "places_checked": [
@@ -14523,21 +14597,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.acrocon.com/~wagner/publications.html",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "9b1ab5d0e5187648f94037b06cb3406c20bd9417d2fe6c70b8c883b87326bbb3",
    "evidence": {
     "url": "http://www.acrocon.com/~wagner/",
     "sha256": "9b1ab5d0e5187648f94037b06cb3406c20bd9417d2fe6c70b8c883b87326bbb3",
-    "quote": "Markus Wagner Markus Wagner » Home » Research » Publications » Awards & A"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.acrocon.com/~wagner/",
+     "at": "2026-12-21T00:59:13+00:00",
+     "sha256": "9b1ab5d0e5187648f94037b06cb3406c20bd9417d2fe6c70b8c883b87326bbb3",
+     "name_quote": "Markus Wagner PhD Professor",
+     "tie_quote": "Department of Data Science and AI Faculty of Information Technology Monash University, Melbourne, Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage naming his Monash post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "markus wagner markus wagner home research publications awards activities teaching contact pat"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage naming his Monash post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.acrocon.com/~wagner/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.acrocon.com/~wagner/",
+     "sha256": "9b1ab5d0e5187648f94037b06cb3406c20bd9417d2fe6c70b8c883b87326bbb3",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Markus Wagner PhD Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Markus Wagner PhD Professor') the full-name verifier cannot match; official source http://www.acrocon.com/~wagner/ binds it to the registered person ('Markus Wagner PhD Professor'). Own homepage naming his Monash post.",
+    "selected_url": "http://www.acrocon.com/~wagner/",
+    "selected_sha256": "9b1ab5d0e5187648f94037b06cb3406c20bd9417d2fe6c70b8c883b87326bbb3",
+    "name_quote": "Markus Wagner PhD Professor",
+    "tie_quote": "Department of Data Science and AI Faculty of Information Technology Monash University, Melbourne, Australia",
+    "binding_source": {
+     "url": "http://www.acrocon.com/~wagner/",
+     "sha256": "9b1ab5d0e5187648f94037b06cb3406c20bd9417d2fe6c70b8c883b87326bbb3",
+     "quote": "Markus Wagner PhD Professor"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mehrtash Harandi",
@@ -15004,8 +15118,8 @@
   {
    "pi": "Yunlong Tang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived Monash research-portal list names him in Mechanical & Aerospace Engineering. Web search \"Yunlong Tang Monash homepage OR lab\" found only Monash pages on www.monash.edu (profile, Digital Twin lab contact page), which our reader refused (the host answers 403, robots.txt included); no own site elsewhere.",
    "audited_at": "2026-12-19T09:36:05+00:00",
    "checks": [
     {
@@ -15025,17 +15139,30 @@
      "url": null,
      "at": "2026-12-19T09:36:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250429075934id_/https://research.monash.edu/en/organisations/mechanical-aerospace-engineering/persons/",
+     "at": "2026-12-21T00:59:13+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "bc7d11e63907e4e2f2cf2f1d17bbc62a125380208ec26febc607732725f1b24d",
+     "quote": "Yunlong Tang"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Archived Monash research-portal list names him in Mechanical & Aerospace Engineering. Web search \"Yunlong Tang Monash homepage OR lab\" found only Monash pages on www.monash.edu (profile, Digital Twin lab contact page), which our reader refused (the host answers 403, robots.txt included); no own site elsewhere.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250429075934id_/https://research.monash.edu/en/organisations/mechanical-aerospace-engineering/persons/",
+     "sha256": "bc7d11e63907e4e2f2cf2f1d17bbc62a125380208ec26febc607732725f1b24d",
+     "quote": "Yunlong Tang"
+    }
    ]
   },
   {
@@ -15966,8 +16093,8 @@
   {
    "pi": "Hoam Chung",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:05:14+00:00",
    "checks": [
     {
@@ -15987,18 +16114,80 @@
      "url": "https://openalex.org/A5059288810",
      "at": "2026-12-19T09:05:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu.au/~hchung/",
+     "at": "2026-12-21T00:59:13+00:00",
+     "sha256": "3f366be63cb01e401ef8813e1fd2ab47c5b91362ca061f048335fb1c2950abdf",
+     "name_quote": "Hoam Chung Office",
+     "tie_quote": "I'm a lecturer in Department of Mechanical and Aerospace Engineering at Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage on the Monash users host (trailing-slash address; the bare address redirects)."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://users.monash.edu.au/~hchung/",
+   "kind": "pi_homepage",
+   "sha256": "3f366be63cb01e401ef8813e1fd2ab47c5b91362ca061f048335fb1c2950abdf",
+   "evidence": {
+    "url": "https://users.monash.edu.au/~hchung/",
+    "sha256": "3f366be63cb01e401ef8813e1fd2ab47c5b91362ca061f048335fb1c2950abdf",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu.au/~hchung/",
+     "at": "2026-12-21T00:59:13+00:00",
+     "sha256": "3f366be63cb01e401ef8813e1fd2ab47c5b91362ca061f048335fb1c2950abdf",
+     "name_quote": "Hoam Chung Office",
+     "tie_quote": "I'm a lecturer in Department of Mechanical and Aerospace Engineering at Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage on the Monash users host (trailing-slash address; the bare address redirects)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage on the Monash users host (trailing-slash address; the bare address redirects).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://users.monash.edu.au/~hchung/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://users.monash.edu.au/~hchung/",
+     "sha256": "3f366be63cb01e401ef8813e1fd2ab47c5b91362ca061f048335fb1c2950abdf",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Hoam Chung Office",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Hoam Chung Office') the full-name verifier cannot match; official source https://users.monash.edu.au/~hchung/ binds it to the registered person ('Hoam Chung Office'). Own homepage on the Monash users host (trailing-slash address; the bare address redirects).",
+    "selected_url": "https://users.monash.edu.au/~hchung/",
+    "selected_sha256": "3f366be63cb01e401ef8813e1fd2ab47c5b91362ca061f048335fb1c2950abdf",
+    "name_quote": "Hoam Chung Office",
+    "tie_quote": "I'm a lecturer in Department of Mechanical and Aerospace Engineering at Monash University",
+    "binding_source": {
+     "url": "https://users.monash.edu.au/~hchung/",
+     "sha256": "3f366be63cb01e401ef8813e1fd2ab47c5b91362ca061f048335fb1c2950abdf",
+     "quote": "Hoam Chung Office"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Pamela Carreno-Medrano",
@@ -16482,8 +16671,8 @@
   {
    "pi": "Shiqing Yao",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:36:04+00:00",
    "checks": [
     {
@@ -16503,18 +16692,80 @@
      "url": "https://openalex.org/A5015006136",
      "at": "2026-12-19T09:36:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/shiqing-frank-yao-phd",
+     "at": "2026-12-21T00:59:13+00:00",
+     "sha256": "26317172ae7d8ba7c921f1aa2d61f3db7e3a36a33b6d4a63ab50a43492c87ebe",
+     "name_quote": "Shiqing (Frank) Yao, PhD",
+     "tie_quote": "I am a Senior Lecturer in Operations Management at Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites homepage found by one web search; Monash staff list also names him."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://sites.google.com/view/shiqing-frank-yao-phd",
+   "kind": "pi_homepage",
+   "sha256": "26317172ae7d8ba7c921f1aa2d61f3db7e3a36a33b6d4a63ab50a43492c87ebe",
+   "evidence": {
+    "url": "https://sites.google.com/view/shiqing-frank-yao-phd",
+    "sha256": "26317172ae7d8ba7c921f1aa2d61f3db7e3a36a33b6d4a63ab50a43492c87ebe",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/shiqing-frank-yao-phd",
+     "at": "2026-12-21T00:59:13+00:00",
+     "sha256": "26317172ae7d8ba7c921f1aa2d61f3db7e3a36a33b6d4a63ab50a43492c87ebe",
+     "name_quote": "Shiqing (Frank) Yao, PhD",
+     "tie_quote": "I am a Senior Lecturer in Operations Management at Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites homepage found by one web search; Monash staff list also names him."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own Google Sites homepage found by one web search; Monash staff list also names him.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/shiqing-frank-yao-phd",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/view/shiqing-frank-yao-phd",
+     "sha256": "26317172ae7d8ba7c921f1aa2d61f3db7e3a36a33b6d4a63ab50a43492c87ebe",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Shiqing (Frank) Yao, PhD",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Shiqing (Frank) Yao, PhD') the full-name verifier cannot match; official source https://sites.google.com/view/shiqing-frank-yao-phd binds it to the registered person ('Shiqing (Frank) Yao, PhD'). Own Google Sites homepage found by one web search; Monash staff list also names him.",
+    "selected_url": "https://sites.google.com/view/shiqing-frank-yao-phd",
+    "selected_sha256": "26317172ae7d8ba7c921f1aa2d61f3db7e3a36a33b6d4a63ab50a43492c87ebe",
+    "name_quote": "Shiqing (Frank) Yao, PhD",
+    "tie_quote": "I am a Senior Lecturer in Operations Management at Monash University",
+    "binding_source": {
+     "url": "https://sites.google.com/view/shiqing-frank-yao-phd",
+     "sha256": "26317172ae7d8ba7c921f1aa2d61f3db7e3a36a33b6d4a63ab50a43492c87ebe",
+     "quote": "Shiqing (Frank) Yao, PhD"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Bonsoo Koo",
@@ -16676,8 +16927,8 @@
   {
    "pi": "Klaus Ackermann",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived Monash research-portal list names him in Econometrics & Business Statistics. Web search \"Klaus Ackermann Monash homepage OR lab\" found only his research.monash.edu profile (the host answers 403 to our reader) and SoDa Labs membership; no own site found.",
    "audited_at": "2026-12-19T09:16:38+00:00",
    "checks": [
     {
@@ -16697,17 +16948,30 @@
      "url": "https://openalex.org/A5062812734",
      "at": "2026-12-19T09:16:38+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250421000732id_/https://research.monash.edu/en/organisations/econometrics-business-statistics/persons/",
+     "at": "2026-12-21T00:59:13+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "736dc5ed1592cf330057cdfde21ff23c2927e8a1df877b51c386fe11568ef804",
+     "quote": "Klaus Ackermann"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Archived Monash research-portal list names him in Econometrics & Business Statistics. Web search \"Klaus Ackermann Monash homepage OR lab\" found only his research.monash.edu profile (the host answers 403 to our reader) and SoDa Labs membership; no own site found.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250421000732id_/https://research.monash.edu/en/organisations/econometrics-business-statistics/persons/",
+     "sha256": "736dc5ed1592cf330057cdfde21ff23c2927e8a1df877b51c386fe11568ef804",
+     "quote": "Klaus Ackermann"
+    }
    ]
   },
   {
