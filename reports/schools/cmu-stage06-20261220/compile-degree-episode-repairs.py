@@ -171,11 +171,16 @@ def main():
                         if episode['original_sha256'] != sha:
                             continue
                         proof = copy.deepcopy(episode['source'])
-                        replacement = dict(type='researched_advising' if episode['relationship'] == 'advising' else 'researched_membership',
-                                           role=episode['role'], years=episode['years'], sources=[proof],
+                        level = {'phd_alumnus': 'phd', 'phd_student': 'phd', 'masters_alumnus': 'masters',
+                                 'masters_student': 'masters'}.get(episode['role'], episode['role'])
+                        replacement = dict(type='researched_advising' if 'advis' in episode['relationship'] else 'researched_membership',
+                                           role=level, years=episode['years'], sources=[proof] + copy.deepcopy(episode.get('additional_sources') or []),
                                            years_basis=episode['year_basis'], qualification=episode.get('qualification') or '')
                         if episode.get('student_period_unproven'):
                             replacement['student_period_unproven'] = True
+                        if episode.get('outside_2016_2026_window'):
+                            replacement.update(type='researched_membership', role='member', years=[], student_period_unproven=True)
+                            replacement['qualification'] += ' Printed outside-window academic date is preserved in source proof, not an in-window student period.'
                         points.append(replacement)
                     continue
                 if sha in lti:
@@ -186,7 +191,7 @@ def main():
                     if not mj['existing_person_matches_subject'] or not mj['existing_PI_matches_literal_adviser']:
                         continue
                     quote_parts = list(sj['subject_h1']) + [el['text'] for el in sj['original_HTML_elements']
-                                                          if 'Academic Advisor:' in el['text']]
+                                                          if re.search(r'Academic Advis(?:or|er)s?\s*:', el['text'])]
                     assert len(quote_parts) > len(sj['subject_h1'])
                     proof = copy.deepcopy(source)
                     proof.update(quote=' … '.join(quote_parts), names_pi=True,
@@ -262,7 +267,7 @@ def main():
             # quoted history, explicitly outside every student time window,
             # rather than deleting the person to improve an accuracy sample.
             old_sources = [copy.deepcopy(s) for rel in before['relations'] for s in rel.get('sources') or []
-                           if (s.get('quote') or '').strip()]
+                           if (s.get('quote') or '').strip() and s.get('names_pi') is True and s['sha256'] not in typed]
             if old_sources:
                 after_relations = [dict(type='researched_membership', role='member', years=[],
                                         student_period_unproven=True, sources=old_sources,
@@ -272,6 +277,11 @@ def main():
                 pending.append(coverage[-1])
                 counts['pending_member_judgments'] += 1
                 continue
+        if not after_relations:
+            coverage[-1]['unresolved'].append(dict(reason='No positively reviewed surviving episode: every proposed pair withdrawal requires separate exact source judgment, not a missing/variant metadata inference'))
+            pending.append(coverage[-1])
+            counts['pending_member_judgments'] += 1
+            continue
         roles = sorted({r.get('role') for r in after_relations if r.get('role')})
         # An existing independently sourced nondegree role is retained for this
         # initial proposal. The full mixed-role source review must explicitly
