@@ -21,6 +21,7 @@ ctx=Ctx('cmu',out=path.parent)
 for step in [census.load,census.reviewed_inputs,census.pi_records,census.index_pis]:step(ctx)
 original=S.corrections
 captured={}
+after_prior_hook={}
 
 
 def before_corrections(context,members):
@@ -28,7 +29,12 @@ def before_corrections(context,members):
         for person,row in group.items():
             if (pi,person) in wanted:
                 captured[(pi,person)]=copy.deepcopy(row)
-    return original(context,members)
+    result=original(context,members)
+    for pi,group in members.items():
+        for person,row in group.items():
+            if (pi,person) in wanted:
+                after_prior_hook[(pi,person)]=copy.deepcopy(row)
+    return result
 
 
 with patch.object(S,'corrections',before_corrections),patch('requests.sessions.Session.send',side_effect=RuntimeError('Read-only source repair guard capture')):
@@ -38,8 +44,11 @@ for (pi,person),native_row in wanted.items():
     raw=captured.get((pi,person));gathered=ctx.stu.get(pi,{}).get(person)
     if raw is None:missing.append(dict(pi=pi,person=person,name=native_row['name']))
     if gathered!=native_row:changes.append(dict(pi=pi,person=person,before_native=native_row,actual_gather=gathered))
+    after_hook=after_prior_hook.get((pi,person))
     rows.append(dict(pi=pi,person=person,name=native_row['name'],before_corrections=raw,
                      before_corrections_sha256=digest(raw) if raw is not None else None,
+                     after_existing_hook_before_source_resolution=after_hook,
+                     after_existing_hook_before_source_resolution_sha256=digest(after_hook) if after_hook is not None else None,
                      after_existing_corrections_and_source_resolution_sha256=digest(gathered) if gathered is not None else None,
                      before_native_sha256=digest(native_row)))
 r=dict(school='cmu',native_students_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),scientific_inputs_changed=False,native_written=False,
