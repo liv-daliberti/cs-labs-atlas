@@ -126,16 +126,25 @@ def main():
             pending_plans[(entry['pi'], entry['person'])] = entry
     native_members = {(pi, r['person']): r for pi, members in read(native).items() for r in members}
     episode_facts, covered_sources, episode_receipts, formal_contexts = {}, {}, {}, {}
+    protected_episodes = {}
     for path in args.episode_facts:
         report = read(path)
         for case in report['cases']:
             key = (case['pi'], case['person'])
             assert case['before_native_sha256'] == digest(native_members[key]), 'Episode preimage mismatch: ' + str(key)
             episode_facts.setdefault(key, []).extend(case.get('source_episodes') or [])
+            for protected in case.get('protected_reviewed_episodes') or []:
+                ref = protected['source_ref']
+                index = ref['relation_index']
+                exact = protected['exact_existing_typed_episode']
+                assert native_members[key]['relations'][index] == exact, 'Protected episode preimage differs'
+                previous = protected_episodes.setdefault((key, index), exact)
+                assert previous == exact, 'Conflicting protected episode'
             if case.get('held_literal_events'):
                 formal_contexts.setdefault(key, []).extend(case['held_literal_events'])
             refs = list(case.get('source_judgments') or []) + list(case.get('RI_source_refs') or [])
             refs += list(case.get('source_refs') or []) + list(case.get('source_episodes') or [])
+            refs += list(case.get('native_HCII_sources') or [])
             if case.get('original_sha256'):
                 refs.append(dict(original_sha256=case['original_sha256'], disposition=case.get('recommended_handling')))
             for ref in refs:
@@ -176,6 +185,10 @@ def main():
             unresolved.append(dict(reason='Existing rename needs validation-time guard after prior rename'))
         after_relations, points, unaffected, holds, archive_sources = [], [], [], [], []
         for index, relation in enumerate(before['relations']):
+            if (key, index) in protected_episodes:
+                unaffected.append(copy.deepcopy(protected_episodes[(key, index)]))
+                counts['protected_exact_reviewed_episodes'] += 1
+                continue
             other_sources = []
             for source in relation.get('sources') or []:
                 sha = source['sha256']
@@ -333,11 +346,11 @@ def main():
             # quoted history, explicitly outside every student time window,
             # rather than deleting the person to improve an accuracy sample.
             old_sources = [copy.deepcopy(s) for rel in before['relations'] for s in rel.get('sources') or []
-                           if (s.get('quote') or '').strip() and s.get('names_pi') is True and s['sha256'] not in typed]
+                           if (s.get('quote') or '').strip() and s['sha256'] not in typed]
             if old_sources:
                 after_relations = [dict(type='researched_membership', role='member', years=[],
                                         student_period_unproven=True, sources=old_sources,
-                                        qualification='Preserved previously documented association with an explicit source verification limit. No current student status, doctoral phase, in-window student year, new own-adviser claim or absence conclusion is asserted. Complete source-specific findings remain in the reviewed repair journal.')]
+                                        qualification='Preserved prior attribution as explicitly unverified historical context only. No positively verified target-PI membership, current/former student status, doctoral phase, student year or absence is asserted. Original source flags are retained; complete source-specific verification limits remain in the reviewed repair journal.')]
             else:
                 coverage[-1]['unresolved'].append(dict(reason='No quoted historical proof remains; source verification gap cannot authorize pair deletion'))
                 pending.append(coverage[-1])
