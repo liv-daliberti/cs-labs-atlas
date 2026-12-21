@@ -143,8 +143,13 @@ def pop_students(key):
     for pi, rows in (_read(P.data('students.json', key), {}) or {}).items():
         for r in rows:
             rel = (r.get('relations') or [{}])[0]
-            out[f"{pi} | {r.get('name')}"] = (_fp(r), dict(roles=r.get('roles'), years=rel.get('years'), type=rel.get('type'),
-                                                         sources=[dict(url=s.get('url'), quote=s.get('quote')) for s in (rel.get('sources') or [])[:2]]))
+            facts = dict(roles=r.get('roles'), years=rel.get('years'), type=rel.get('type'),
+                         sources=[dict(url=s.get('url'), quote=s.get('quote')) for s in (rel.get('sources') or [])[:2]])
+            scopes = [{k: q.get(k) for k in ('role', 'years', 'student_period_unproven', 'qualification')}
+                      for q in r.get('relations') or [] if q.get('student_period_unproven') or q.get('qualification')]
+            if scopes:
+                facts['relation_scope'] = scopes
+            out[f"{pi} | {r.get('name')}"] = (_fp(r), facts)
     return out
 
 
