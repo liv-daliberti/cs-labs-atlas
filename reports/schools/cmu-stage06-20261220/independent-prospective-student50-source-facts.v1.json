@@ -1,0 +1,4041 @@
+{
+  "schema_version": 1,
+  "school": "cmu",
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewed_on": "2026-12-21T00:43:58.841665+00:00",
+  "decision": "baseline_source_review_failed_and_incomplete_positive_verification",
+  "actual_draw_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/native-build1-precision50-original.json",
+    "sha256": "58fed3a39fbc8d4aa1eb3352e496ea28700e76c324227918599de86c02396f8e"
+  },
+  "prospective_full_rows_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/prospective-student-precision50.v1.json",
+    "sha256": "393f53a060fd32a37c2161a0e98b9a6855c8a97fb39dc5d3de3c91a5d030feb9"
+  },
+  "source_receipts_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/independent-prospective-student50-source-receipts.v1.json",
+    "sha256": "f8dca10af647f29cbe198dc477153ae236451c99b5ff6d3dcf291d95e531cdf4"
+  },
+  "four_source_facts_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/independent-four-precision-source-facts.json",
+    "sha256": "04fd233bb3539168eea3019c5b5821020300bb01cb6599f490cc3e7b3d0822f5"
+  },
+  "native_students_sha256": "e992724e122bfd4ce6f7ba1c80cfd9c0970e69b234bc7c6ac25cbfebd46d61d5",
+  "population": 5194,
+  "seed": "e8687658c0e03927",
+  "sample_hash": "ba52662ac1aadc51",
+  "sampled": 50,
+  "counts": {
+    "source_proven_role_or_date_errors": 6,
+    "verification_unverifiable_not_false_membership": 14,
+    "positive_supported_rows": 30,
+    "relations_read": 131,
+    "original_relation_hashes": 69,
+    "recovered_relation_hashes": 50
+  },
+  "scientific_error_indices": [
+    2,
+    7,
+    25,
+    35,
+    41,
+    48
+  ],
+  "unverifiable_indices": [
+    3,
+    4,
+    5,
+    12,
+    14,
+    17,
+    18,
+    21,
+    29,
+    30,
+    33,
+    44,
+    45,
+    46
+  ],
+  "cause_groups": [
+    {
+      "kind": "academic_event_vs_repository_or_alumni_capture_time",
+      "sample_indices": [
+        2,
+        7,
+        35,
+        41,
+        48
+      ],
+      "rule": "Preserve literal academic Date/degree/adviser event. Deposited/firstOnline/capture/alumni-class capture times do not create student years. Independently dated own roster/group/paper-route episodes remain separate."
+    },
+    {
+      "kind": "person_local_role_vs_navigation_or_prior_credentials",
+      "sample_indices": [
+        25
+      ],
+      "rule": "CBD own Postdoctoral Fellows role is postdoc. Preserve independent actual PhD episodes if present, never derive faculty/student from navigation."
+    },
+    {
+      "kind": "positive_proof_limit_not_negative_membership",
+      "sample_indices": [
+        3,
+        4,
+        5,
+        12,
+        14,
+        17,
+        18,
+        21,
+        29,
+        30,
+        33,
+        44,
+        45,
+        46
+      ],
+      "rule": "Read narrower positive dates/units/academic events preserved. Missing original, degree completion alone, absent name on later roster, or another adviser does not prove nonmembership or erase identity."
+    }
+  ],
+  "verdicts": [
+    {
+      "name": "Aaron M Steinfeld | Sarah T. Tan",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Matched RI legacy1942 actual alternate original b9b4283a: MSR completed2017-12-01; adviser Aaron Steinfeld ID1292. Native undated academic-advising does not assert a programme span. Old aff64 original remains unrecovered."
+    },
+    {
+      "name": "Abhinav Gupta | Victoria Dean",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare24079251 author Victoria Dean, Date2023-07-31, Doctor of Philosophy/Robotics, Advisor Abhinav Gupta. Event landing original bbde remains unrecovered; independently hashed API metadata supports2023."
+    },
+    {
+      "name": "Alan Black | Shrimai Prabhumoye",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "evidence": "Figshare24944502 names Shrimai Prabhumoye; academic Date2021-05-09, PhD/LTI, Advisors Alan W Black and Ruslan Salakhutdinov. Repository posted2024-01-12 is not a2024 student year. Native2021–24 contexts mix publication/alumni observation with membership; preserve verified2021 and independently sourced older episodes only."
+    },
+    {
+      "name": "Alonzo J Kelly | Benjamin  Eckart",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare6715214 Benjamin Eckart academic Date2017-10-01 PhD/Robotics Adviser Alonzo Kelly; RI legacy1753 completed2017-08-01 under same adviser. Both independently support annual2017, not distinct conferral claims. Native2016 additionally requires an actual earlier observation; no nonmembership inferred."
+    },
+    {
+      "name": "Andrew Begel | Jiwoong (Joon) Jang",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Current HCI PhD list85101da and actual alternate individual profile d2c40a25 name Jiwoong (Joon) Jang, advisers Patrick Carrington and Andrew Begel, current2026. Old e4b748 original unavailable. Current2026 does not by itself prove every native2024/25 observation."
+    },
+    {
+      "name": "Anind Dey | Prerna Chikersal",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Actual2018 HCI current roster babd0256 includes Prerna Chikersal; actual2023 thesis20c5d9cc names Anind Dey (Co-Chair, University of Washington) and Mayank Goel (Co-Chair). Same report CMU-HCII-23-107 and title binds index spelling Prerna Chikeral (08be3d27) to detail Chikersal; native reviewed alias, no new merge. Preserve external adviser qualification; these endpoints do not independently establish every intervening CMU-host year."
+    },
+    {
+      "name": "Artur W. Dubrawski | Sebastian Caldas Rivera",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare24216999 Sebastian Caldas Rivera academic Date2023-08-08, PhD/MLD, Adviser Artur Dubrawski. Typed2023 academic event positive."
+    },
+    {
+      "name": "Bhiksha Raj | Anurag Kumar",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "evidence": "LTI own alumni profile af3ee4d3 explicitly Class of2018 and PhD2018, Academic Advisor Bhiksha Raj. API29448545 Date2018-09-29; posted2025 and firstOnline2019 are repository events. Alumni capture2026 is not new student advising; native2016–24 and2026 require rework preserving actual earlier current observations."
+    },
+    {
+      "name": "Burcu Akinci | Nicolas Herve Gratius",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare26585677 Nicolas Herve Gratius academic Date2024-07-23, PhD/Civil and Environmental Engineering, advisers Mario Berges and Burcu Akinci.2024 positive, not an inferred programme start."
+    },
+    {
+      "name": "Byron Yu | Akash Umakantha",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Independent four-source reviewer recovered owned Yu alumni/PhD row8086c83d: Akash Umakantha CMU PNC & ML2015–2021, co-advised Matthew Smith. This positively covers native2019; old b37 original is still not recovered."
+    },
+    {
+      "name": "Carl Kingsford | Yutong Qiu",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Person-local current CPCB cards80bc0366 (2019,1st year),20eddf10 (2022,5th year),89304762 (2023,5th year) name Yutong Qiu; own adviser Carl Kingsford explicitly on2022/23 cards. Preserve cohost/programme context and observed years; relative year labels are not independently inferred start dates."
+    },
+    {
+      "name": "Changliu Liu | Simin Liu",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare32034657 Simin Liu academic Date2025-09-09, PhD/Robotics, advisers Changliu Liu and John Dolan. Actual RI legacy116270 PhD matric2019-08-26 completed2025-09-26 with same advisers. Publication2026 is not membership date; native2025 positive."
+    },
+    {
+      "name": "Chris Atkeson | Garth Zeglin",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Exact old Atkeson-lab b848 original unavailable. Independent four-source reader found no positive alternative Atkeson/Garth2026 role/host statement; attempted live request timed out. Staff/faculty taxonomy and association remain unverified, not disproved; preserve identity and observation as unresolved."
+    },
+    {
+      "name": "Claire Le Goues | Chen Qian",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Current S3D Software Engineering PhD roster9c8a971e and own profile cf30c2cc explicitly Chen Qian, Software Engineering PhD Student, Current Students; Advisor(s): Heather Miller and Claire Le Goues.2026 named co-advising positive; generic broad heading not used alone."
+    },
+    {
+      "name": "David Garlan | Ryan Wagner",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "API29315717 Ryan Wagner Date2025-05-01 PhD/S3D advisers David Garlan and Matt Fredrikson. Actual2016 SE-current roster8f1c5c23 has own Ryan Wagner student card. Intermediate2017/2019–24 per-PI dates not independently demonstrated by the read endpoints; do not borrow neighbouring adviser cards or infer continuous span."
+    },
+    {
+      "name": "David Wettergreen | Alberto Candela Garza",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "RI actual alternate b9b4283a legacy1968 Alberto Candela Garza: MSR completed2017-08-01 adviser David Wettergreen; PhD2017-08-21 to2021-09-27 same adviser. Preserve separate programmes; old RI event original unavailable. Native2021 doctoral event and undated adviser history positive."
+    },
+    {
+      "name": "Eric Xing | Manu Reddy Nannuri",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Actual archived2016 LTI card2e657909 Manu Reddy Nannuri: Master of Science in Intelligent Information Systems; Academic Advisor Eric P. Xing. Other cited2016 SHA unavailable but independently recovered own card supports literal2016 masters association."
+    },
+    {
+      "name": "Geoff Kaufman | Fannie Liu",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Current PhD Alumni9abf45c1 contains Fannie Liu and own profile URI; actual2016 HCI current roster22f3f5fd contains own PhD Student card. Read originals do not independently prove Geoff adviser or every2017–21 year. No individual profile original was recovered in registered URL search; no absence inferred."
+    },
+    {
+      "name": "Geoff Kaufman | Kaycee F. Stiemke",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Current HCI PhD list85101da and independently recovered own profile1fc08dd0: Kaycee F. Stiemke, Advisor Geoff Kaufman, current2026. Old83ac profile missing. Native2025 requires its own dated proof; positive2026 retained."
+    },
+    {
+      "name": "George A Kantor | Guan-Horng Liu",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "RI actual alternate b9b4283a legacy2000 Guan-Horng Liu MSR completed2017-08-01 adviser George A. Kantor ID1231. Native undated master-adviser statement positive; do not import all global programme labels into an interval."
+    },
+    {
+      "name": "Giulia Fanti | Tomas Gonzalez Lara",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Actual official MLD PhD-index JSON d7f42e98/44289c84 own record tcgonzal Tomas Gonzalez Lara, advisers Aaditya Ramdas and Giulia Fanti, PhD-student profile URI. Degree field lists prior MS/BSE credentials, not current masters status. Old1023474 original unavailable; actual2026 current PhD association positive."
+    },
+    {
+      "name": "Howie Choset | Glenn  Wagner",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare6723329 Glenn Wagner Date2015-12-01 PhD/Robotics adviser Howie Choset. Actual2016 shared RI current-people986a8d7c own row Glenn Wagner Postdoctoral Fellow,RI.2016 source contains no Howie/Choset and establishes unit membership only; preserve postdoc positive but individual Howie2016 host and fused doctoral/postdoc period need qualified proof, not absence."
+    },
+    {
+      "name": "Ignacio E. Grossmann | Markus G. Drouven",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare6720638 Markus G. Drouven Date2017-04-01 PhD/Chemical Engineering adviser Ignacio E. Grossmann.2017 academic event positive."
+    },
+    {
+      "name": "Inseung Kang | Pragya Devashish",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Owned MetaMobility alumni page person-local Pragya Devashish (2026) supplies generic alumni lab association only. Native other2026 is compatible; no masters/PhD subtype invented."
+    },
+    {
+      "name": "Jeff Schneider | Nikhil Angad Bakshi",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "RI actual alternate b9b4283a legacy125383 Nikhil Angad Bakshi MSR2021-02-01 to2022-12-22 adviser Jeff Schneider. Undated native student/master-alumnus association positive; no capture-derived programme year."
+    },
+    {
+      "name": "Jian Ma | Shuming Liu",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "evidence": "Exact archived CBD Postdoctoral Fellows page9a03c2bd own Shuming Liu card Advisor:Jian Ma.2025 postdoc positive. Native global faculty and phd_student unsupported by person-local role; navigation headings must not become student/faculty facts. Preserve genuine postdoc association."
+    },
+    {
+      "name": "John R. Anderson | Pierre Gianferrara",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare25111838 Pierre Gianferrara Date2023-09-28 PhD/Psychology adviser John R. Anderson.2023 academic event positive."
+    },
+    {
+      "name": "Katia P Sycara | Srujan Deolasee",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "RI actual alternate b9b4283a legacy131953 Srujan Deolasee MSR2023-08-29 to2025-08-09 adviser Katia Sycara. Native undated master-alumnus association positive."
+    },
+    {
+      "name": "Limin Jia | Jassim Aljuraidan",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare7207082 Jassim Aljuraidan Date2018-09-27 PhD/ECE advisers Lujo Bauer and Limin Jia.2018 named academic event positive."
+    },
+    {
+      "name": "Lining Yao | Jianzhe Gu",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Current HCI PhD Alumni2774771a contains Jianzhe Gu and own profile URI, but no own year/adviser. Cited year2024 query source1f226 unavailable; a URL query is not membership date. Native2019–25 and Lining host need positive historical proof; preserve known alumni identity without an invented span or absence."
+    },
+    {
+      "name": "Louis-Philippe Morency | Paul Liang",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Four-source reader exact-name official2021 MLD58c69d9a names Paul Liang and Advisors Louis-Philippe Morency & Ruslan Salakhutdinov. Other2020 MultiComp Paul Pu Liang is only corroborating identity lead, no automatic alias. Read exact originals do not prove native2019; old b37 unrecovered. Retain narrower positive2021 fact;2019 unverified."
+    },
+    {
+      "name": "Max Simchowitz | Sarvesh Patil",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "RI actual alternate b9b4283a legacy128430 Sarvesh Patil old MSR2021–23 advisers Zeynep Temel/Oliver Kroemer; current incomplete PhD matric2023-08-28 names Max Simchowitz adviser. Current PhD positive despite global alumni label from old degree; do not backdate Max supervision to programme start or assign him old masters."
+    },
+    {
+      "name": "Maxim Likhachev | Dhruv Saxena",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare24438379 Dhruv Saxena Date2023-09-29 PhD adviser Maxim Likhachev; RI legacy2014 distinguishes prior MSR under Martial Hebert and PhD under Maxim. Actual owned sole-head Search-Based Planning current-staff roster fcd69e2b contains Dhruv Saxena in2026. Genuine later staff episode preserved separately from PhD2023."
+    },
+    {
+      "name": "Maxim Likhachev | Shohin Mukherjee",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare23395088 Shohin Mukherjee Date2023-05-02 PhD adviser Maxim Likhachev; RI legacy25009 PhD completed2023-05-03. Native2026 generic lab-student source5a61 unavailable. Actual2026 group roster fcd69e2b lacks Shohin, which proves neither nonmembership nor a2026 role. Preserve2023 and flag2026 as unverified, not automatic deletion."
+    },
+    {
+      "name": "Ramteen Sioshansi | Jaih Hunter-Hill",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare30500510 Jaih Hunter-Hill Date2025-09-29 PhD/Engineering and Public Policy adviser Ramteen Sioshansi.2025 academic event positive."
+    },
+    {
+      "name": "Roger Dannenberg | Guangyu (Gus) Xia",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "evidence": "Figshare6716609 author Guangyu Xia, Date2016-08-01 PhD/MLD adviser Roger Dannenberg. Actual CS report c9f89256 author Gus (Guangyu) Xia, PhD Thesis August2016 supports native alias via same formal thesis. Native2021–24/2026 derive no new student periods from this2016 record/retrieval; preserve2016 and separate actual later episodes if proven."
+    },
+    {
+      "name": "Russell Schwartz | Lanting Li",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Actual current CPCB own cards c03cefd6 (2024,1st year),2b7a6160 (2025,2nd year),f28996cd (2025,3rd year) Lanting Li explicitly Advisors Oana Carja and Russell Schwartz.2024/25 source-point co-advising positive; no inferred matriculation date from relative year label."
+    },
+    {
+      "name": "Ryan O'Donnell | David Witmer",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "CS report eb84a6d3 David Witmer PhD2017 explicitly Thesis Committee Anupam Gupta(Co-Chair), Ryan O’Donnell(Co-Chair). Academic advising-context/co-chair evidence is preserved literally, not recast as exclusive personal supervision."
+    },
+    {
+      "name": "Sebastian Scherer | Yuchen Zhang",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "RI actual alternate b9b4283a legacy137424 Yuchen Zhang incomplete PhD matric2025-08-25, advisers Wenshan Wang and Sebastian Scherer. Native generic current student2026 and adviser association positive from own programme, though old AirLab/getlabs originals unrecovered."
+    },
+    {
+      "name": "Shixiang Zhu | Wenbin Zhou",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Actual official MLD current PhD-index JSON d7f42e98/44289c84 own wenbinz2 Wenbin Zhou adviser Shixiang Woody Zhu, PhD profile URI. Prior BS Statistics credential not current undergraduate degree. Native2026 PhD association positive; old1023474 original remains missing."
+    },
+    {
+      "name": "Siddhartha Srinivasa | Jennifer E. King",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare6721364 Jennifer E. King Date2016-12-01 PhD/Robotics adviser Siddhartha S. Srinivasa; RI legacy25079 Jennifer King PhD completed2016-09-01 same adviser. Annual2016 same academic identity supported; dates are distinct events, not unique conferral assertion."
+    },
+    {
+      "name": "Sivaraman Balakrishnan | Saurabh Garg",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "evidence": "Figshare26312176 Saurabh Garg Date2024-05-01 PhD/MLD advisers Zachary Lipton and Sivaraman Balakrishnan. Native2026 duplicate contexts use capture time as student time; preserve actual2024 event and independently supported historical episodes."
+    },
+    {
+      "name": "Stephen F Smith | Jingtian Yan",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "RI actual alternate b9b4283a legacy135986 Jingtian Yan ongoing PhD matric2024-08-26 with advisers Jiaoyang Li and Stephen Smith. Current2026 programme and generic lab-student association positive; old event3f9/lab688 originals not claimed recovered."
+    },
+    {
+      "name": "Swarun Kumar | Riddhiman Lahiri",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Own WiTech page person-local Summer2021 Interns:Riddhiman Lahiri, Diksha Agarwal. Native generic other2021 compatible; literal intern is a more specific source fact, not an additional false-membership finding."
+    },
+    {
+      "name": "Teruko Mitamura | Zhengzhong Hector Liu",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare28742744 Zhengzhong Liu Date2024-08-12 PhD/LTI adviser Teruko Mitamura. Actual2016 current LTI f2b951b0 names Zhengzhong Hector Liu, PhD programme and same adviser. Actual2026 individual9ab31789 remains generic Students/PhD label and mentions old Masters2014, no new doctorate date. Native2025/26 student/advising claims require stale/current-phase resolution, not degree-implies-absence. Old2022/23 snapshots and DOI carrier originals unavailable; reviewed native aliases disclose middle-name variant."
+    },
+    {
+      "name": "Todd Mowry | Pratik Pramod Fegade",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Figshare21859902 Pratik Fegade Date2023-01-04 PhD/CSD advisers Tianqi Chen, Phillip B. Gibbons and Todd C. Mowry. Native2022 may be an earlier real defence/student period, but this original proves a typed2023 issue event only; no independent2022 own proof read, so hold timing rather than falsely call2022 nonmembership."
+    },
+    {
+      "name": "Tuomas Sandholm | Robin Schmucker",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "evidence": "Four-source reader found exact Robin Schmucker2021 MLD card naming Tom Mitchell; this does not contradict possible additional historical Sandholm supervision. No positive native2019 Sandholm source recovered; missing b37 and foreign adviser evidence are not nonmembership proof. Preserve unresolved identity/old claim pending own host/date evidence."
+    },
+    {
+      "name": "Victoria A. Webster-Wood | Saul Schaffer",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Own BORG roster PhD alumni Saul Schaffer (Summer2024,first position after CMU LLNL). Supports2024 lab PhD membership with role PhD; no EPFL/foreign degree or personal-exclusive-adviser inference. Generic membership relation matches source."
+    },
+    {
+      "name": "Zachary Chase Lipton | Helen Zhou",
+      "verdict": "fail",
+      "fixed": false,
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "evidence": "Figshare24990780 Helen Zhou Date2023-12-20 PhD/MLD adviser Zachary Lipton, posted2024-01-19. Native2019 and2026 require independent actual membership proof; neither degree publication nor capture supports those periods. Preserve2023 event and genuinely sourced earlier observations."
+    },
+    {
+      "name": "Zico Kolter | Guarav Manek",
+      "verdict": "pass",
+      "fixed": false,
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "evidence": "Exact CS report02084305 literally author Guarav Manek, PhD Thesis April2023, J. Zico Kolter(Chair), David Held, Deepak Pathak, Sergey Levin(Berkeley). Native literal spelling matches source; no guessed Gaurav correction. Academic committee context preserved, no exclusive personal-adviser inference."
+    }
+  ],
+  "cases": [
+    {
+      "sample_index_zero_based": 0,
+      "key": "Aaron M Steinfeld | Sarah T. Tan",
+      "native_person": "cmu_person_ri_1942",
+      "native_name": "Sarah T. Tan",
+      "roles_read": [
+        "masters_alumnus"
+      ],
+      "native_row_sha256": "8e29de675ec08ada64141f37dee44d73cb1b0cf9913c5ff2c5adffcc105deef1",
+      "population_fingerprint": "8e29de675ec08ada",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Matched RI legacy1942 actual alternate original b9b4283a: MSR completed2017-12-01; adviser Aaron Steinfeld ID1292. Native undated academic-advising does not assert a programme span. Old aff64 original remains unrecovered.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 1,
+      "key": "Abhinav Gupta | Victoria Dean",
+      "native_person": "cmu_person_4923d0fadb82b5532e91",
+      "native_name": "Victoria Dean",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "0b18b978f392f504e7f2c0a8e6307c149213f897482036a3a3a687f70164b979",
+      "population_fingerprint": "0b18b978f392f504",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/24079251",
+              "sha256": "7ff51d7cb7239b0d828f907c9547ac3c1a1809634252a83d7e0ba2c1fd206907",
+              "original_recovered": true,
+              "source_receipt_reference": "7ff51d7cb7239b0d828f907c9547ac3c1a1809634252a83d7e0ba2c1fd206907"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/event/see-hear-explore-curiosity-via-audio-visual-association/",
+              "sha256": "bbde58a994fe4f13c36f43f1063cf95b0f0c12c5162135c576515768c2391190",
+              "original_recovered": false,
+              "source_receipt_reference": "bbde58a994fe4f13c36f43f1063cf95b0f0c12c5162135c576515768c2391190"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare24079251 author Victoria Dean, Date2023-07-31, Doctor of Philosophy/Robotics, Advisor Abhinav Gupta. Event landing original bbde remains unrecovered; independently hashed API metadata supports2023.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 2,
+      "key": "Alan Black | Shrimai Prabhumoye",
+      "native_person": "cmu_person_d803c767f0ef3cfa7a73",
+      "native_name": "Shrimai Prabhumoye",
+      "roles_read": [
+        "phd_alumnus"
+      ],
+      "native_row_sha256": "a9d4f146ce1cae0e86661600197d08f352459cf293c59f24eebc675a8a977133",
+      "population_fingerprint": "a9d4f146ce1cae0e",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/24944502",
+              "sha256": "6a73afa7698020292e8ba54e8f5ed3c530b5ee6516688cb915c99881eb1a37aa",
+              "original_recovered": true,
+              "source_receipt_reference": "6a73afa7698020292e8ba54e8f5ed3c530b5ee6516688cb915c99881eb1a37aa"
+            },
+            {
+              "url": "https://web.archive.org/web/20211026214042id_/https://lti.cs.cmu.edu/directory/students/alumni",
+              "sha256": "e5b9e84dfb307192ab1c43c7338f598b7b750b970a92d8418ebff164a167f822",
+              "original_recovered": true,
+              "source_receipt_reference": "e5b9e84dfb307192ab1c43c7338f598b7b750b970a92d8418ebff164a167f822"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/24944502",
+              "sha256": "6a73afa7698020292e8ba54e8f5ed3c530b5ee6516688cb915c99881eb1a37aa",
+              "original_recovered": true,
+              "source_receipt_reference": "6a73afa7698020292e8ba54e8f5ed3c530b5ee6516688cb915c99881eb1a37aa"
+            },
+            {
+              "url": "https://web.archive.org/web/20211026214042id_/https://lti.cs.cmu.edu/directory/students/alumni",
+              "sha256": "e5b9e84dfb307192ab1c43c7338f598b7b750b970a92d8418ebff164a167f822",
+              "original_recovered": true,
+              "source_receipt_reference": "e5b9e84dfb307192ab1c43c7338f598b7b750b970a92d8418ebff164a167f822"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/24944502",
+              "sha256": "6a73afa7698020292e8ba54e8f5ed3c530b5ee6516688cb915c99881eb1a37aa",
+              "original_recovered": true,
+              "source_receipt_reference": "6a73afa7698020292e8ba54e8f5ed3c530b5ee6516688cb915c99881eb1a37aa"
+            },
+            {
+              "url": "https://web.archive.org/web/20211026214042id_/https://lti.cs.cmu.edu/directory/students/alumni",
+              "sha256": "e5b9e84dfb307192ab1c43c7338f598b7b750b970a92d8418ebff164a167f822",
+              "original_recovered": true,
+              "source_receipt_reference": "e5b9e84dfb307192ab1c43c7338f598b7b750b970a92d8418ebff164a167f822"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "source_facts_and_qualification": "Figshare24944502 names Shrimai Prabhumoye; academic Date2021-05-09, PhD/LTI, Advisors Alan W Black and Ruslan Salakhutdinov. Repository posted2024-01-12 is not a2024 student year. Native2021–24 contexts mix publication/alumni observation with membership; preserve verified2021 and independently sourced older episodes only.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 3,
+      "key": "Alonzo J Kelly | Benjamin  Eckart",
+      "native_person": "cmu_person_f9f96fa6a63b347bf226",
+      "native_name": "Benjamin  Eckart",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "aca84d70e6663e8d8fecee1c3f974193d6a500a0b95525655d16c432d7c5a12d",
+      "population_fingerprint": "aca84d70e6663e8d",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/6715214",
+              "sha256": "a8994fb70331cbc539dd1bb6dd8169b94afdb02fb06fcfe4c130dc3b4127426d",
+              "original_recovered": true,
+              "source_receipt_reference": "a8994fb70331cbc539dd1bb6dd8169b94afdb02fb06fcfe4c130dc3b4127426d"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare6715214 Benjamin Eckart academic Date2017-10-01 PhD/Robotics Adviser Alonzo Kelly; RI legacy1753 completed2017-08-01 under same adviser. Both independently support annual2017, not distinct conferral claims. Native2016 additionally requires an actual earlier observation; no nonmembership inferred.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 4,
+      "key": "Andrew Begel | Jiwoong (Joon) Jang",
+      "native_person": "cmu_person_2f028fa139623267de45",
+      "native_name": "Jiwoong (Joon) Jang",
+      "roles_read": [
+        "phd_student"
+      ],
+      "native_row_sha256": "7843533b07a2b9540d725fa9432e9b3bb54084b529f1d63118c4af3ef77dcef8",
+      "population_fingerprint": "7843533b07a2b954",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/phd-students",
+              "sha256": "85101da6219f4f338380589629156b905772efc8f8d5540431c4f8fb67292207",
+              "original_recovered": true,
+              "source_receipt_reference": "85101da6219f4f338380589629156b905772efc8f8d5540431c4f8fb67292207"
+            },
+            {
+              "url": "https://hcii.cmu.edu/people/jiwoong-joon-jang",
+              "sha256": "e4b748442d345982dc4dabd416bac5f4f6e77d89faabca7195a39973248efb0c",
+              "original_recovered": false,
+              "source_receipt_reference": "e4b748442d345982dc4dabd416bac5f4f6e77d89faabca7195a39973248efb0c"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/phd-students",
+              "sha256": "85101da6219f4f338380589629156b905772efc8f8d5540431c4f8fb67292207",
+              "original_recovered": true,
+              "source_receipt_reference": "85101da6219f4f338380589629156b905772efc8f8d5540431c4f8fb67292207"
+            },
+            {
+              "url": "https://hcii.cmu.edu/people/jiwoong-joon-jang",
+              "sha256": "e4b748442d345982dc4dabd416bac5f4f6e77d89faabca7195a39973248efb0c",
+              "original_recovered": false,
+              "source_receipt_reference": "e4b748442d345982dc4dabd416bac5f4f6e77d89faabca7195a39973248efb0c"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/jiwoong-joon-jang",
+              "sha256": "e4b748442d345982dc4dabd416bac5f4f6e77d89faabca7195a39973248efb0c",
+              "original_recovered": false,
+              "source_receipt_reference": "e4b748442d345982dc4dabd416bac5f4f6e77d89faabca7195a39973248efb0c"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Current HCI PhD list85101da and actual alternate individual profile d2c40a25 name Jiwoong (Joon) Jang, advisers Patrick Carrington and Andrew Begel, current2026. Old e4b748 original unavailable. Current2026 does not by itself prove every native2024/25 observation.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 5,
+      "key": "Anind Dey | Prerna Chikersal",
+      "native_person": "cmu_person_4b267cc3d3615c321e20",
+      "native_name": "Prerna Chikersal",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "c2b5585a1fa17bcefabfdbeec5ad14c7d79df740c309b36620d5b10b4096e814",
+      "population_fingerprint": "c2b5585a1fa17bce",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "http://reports-archive.adm.cs.cmu.edu/anon/hcii/abstracts/23-107.html",
+              "sha256": "20c5d9cc744e1f6f5af324df24d458a07dfd7a84ca6c38ec891c6c0f182d5789",
+              "original_recovered": true,
+              "source_receipt_reference": "20c5d9cc744e1f6f5af324df24d458a07dfd7a84ca6c38ec891c6c0f182d5789"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "http://reports-archive.adm.cs.cmu.edu/anon/hcii/abstracts/23-107.html",
+              "sha256": "20c5d9cc744e1f6f5af324df24d458a07dfd7a84ca6c38ec891c6c0f182d5789",
+              "original_recovered": true,
+              "source_receipt_reference": "20c5d9cc744e1f6f5af324df24d458a07dfd7a84ca6c38ec891c6c0f182d5789"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/alumni/phd",
+              "sha256": "277016413456a8a56ce56a0591259fb0e2a945c24f9cddcd772f552acce94b6e",
+              "original_recovered": true,
+              "source_receipt_reference": "277016413456a8a56ce56a0591259fb0e2a945c24f9cddcd772f552acce94b6e"
+            },
+            {
+              "url": "https://web.archive.org/web/20180430000840id_/http://hcii.cmu.edu:80/people/phd-students",
+              "sha256": "babd025686c7d432420fb4ab8b394c85bcac0280c8cb82171bbb20c9ace65e7a",
+              "original_recovered": true,
+              "source_receipt_reference": "babd025686c7d432420fb4ab8b394c85bcac0280c8cb82171bbb20c9ace65e7a"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/alumni/phd",
+              "sha256": "277016413456a8a56ce56a0591259fb0e2a945c24f9cddcd772f552acce94b6e",
+              "original_recovered": true,
+              "source_receipt_reference": "277016413456a8a56ce56a0591259fb0e2a945c24f9cddcd772f552acce94b6e"
+            },
+            {
+              "url": "https://web.archive.org/web/20180430000840id_/http://hcii.cmu.edu:80/people/phd-students",
+              "sha256": "babd025686c7d432420fb4ab8b394c85bcac0280c8cb82171bbb20c9ace65e7a",
+              "original_recovered": true,
+              "source_receipt_reference": "babd025686c7d432420fb4ab8b394c85bcac0280c8cb82171bbb20c9ace65e7a"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {
+        "aliases": [
+          "Prerna Chikeral"
+        ]
+      },
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Actual2018 HCI current roster babd0256 includes Prerna Chikersal; actual2023 thesis20c5d9cc names Anind Dey (Co-Chair, University of Washington) and Mayank Goel (Co-Chair). Same report CMU-HCII-23-107 and title binds index spelling Prerna Chikeral (08be3d27) to detail Chikersal; native reviewed alias, no new merge. Preserve external adviser qualification; these endpoints do not independently establish every intervening CMU-host year.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 6,
+      "key": "Artur W. Dubrawski | Sebastian Caldas Rivera",
+      "native_person": "cmu_person_935b3a4526fa679375ec",
+      "native_name": "Sebastian Caldas Rivera",
+      "roles_read": [
+        "phd_alumnus"
+      ],
+      "native_row_sha256": "1c4ce3b79230f2bc61b213c77ca251a1b87f683eff4028a3e676e3a90ff1e596",
+      "population_fingerprint": "1c4ce3b79230f2bc",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/24216999",
+              "sha256": "dfe1e1710c42254159c58a5fd766f9b1c0528a1697188be2db0aaa8cd8d76423",
+              "original_recovered": true,
+              "source_receipt_reference": "dfe1e1710c42254159c58a5fd766f9b1c0528a1697188be2db0aaa8cd8d76423"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare24216999 Sebastian Caldas Rivera academic Date2023-08-08, PhD/MLD, Adviser Artur Dubrawski. Typed2023 academic event positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 7,
+      "key": "Bhiksha Raj | Anurag Kumar",
+      "native_person": "cmu_person_175c69c4aee60f6a61b8",
+      "native_name": "Anurag Kumar",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "79b3b1b956c7d877231b10c21420da4923ffbd09354b00cf310d7f19feb563c4",
+      "population_fingerprint": "79b3b1b956c7d877",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/29448545",
+              "sha256": "53d2360b33bd93331d662607845257cff702b75b3039114b644dfecf49c7e176",
+              "original_recovered": true,
+              "source_receipt_reference": "53d2360b33bd93331d662607845257cff702b75b3039114b644dfecf49c7e176"
+            },
+            {
+              "url": "https://lti.cmu.edu/people/alumni/alumni-2018/kumar-anurag.html",
+              "sha256": "af3ee4d3561c54bcc776c073e97b28860fc131b9c4771d0c2267fc7311bfb16b",
+              "original_recovered": true,
+              "source_receipt_reference": "af3ee4d3561c54bcc776c073e97b28860fc131b9c4771d0c2267fc7311bfb16b"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://lti.cmu.edu/people/alumni/alumni-2018/kumar-anurag.html",
+              "sha256": "af3ee4d3561c54bcc776c073e97b28860fc131b9c4771d0c2267fc7311bfb16b",
+              "original_recovered": true,
+              "source_receipt_reference": "af3ee4d3561c54bcc776c073e97b28860fc131b9c4771d0c2267fc7311bfb16b"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "source_facts_and_qualification": "LTI own alumni profile af3ee4d3 explicitly Class of2018 and PhD2018, Academic Advisor Bhiksha Raj. API29448545 Date2018-09-29; posted2025 and firstOnline2019 are repository events. Alumni capture2026 is not new student advising; native2016–24 and2026 require rework preserving actual earlier current observations.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 8,
+      "key": "Burcu Akinci | Nicolas Herve Gratius",
+      "native_person": "ext:cmu:nicolas-herve-gratius",
+      "native_name": "Nicolas Herve Gratius",
+      "roles_read": [
+        "phd"
+      ],
+      "native_row_sha256": "848b3a63a0d1b12adaa633610c8cd6cf1ed8f9000c31c04082e20326534c6d12",
+      "population_fingerprint": "848b3a63a0d1b12a",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2024,
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/26585677",
+              "sha256": "3caf7271e276331e7b71bbc4a55b3b605d6933eb81fe0474303d562e08cf9cfd",
+              "original_recovered": true,
+              "source_receipt_reference": "3caf7271e276331e7b71bbc4a55b3b605d6933eb81fe0474303d562e08cf9cfd"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare26585677 Nicolas Herve Gratius academic Date2024-07-23, PhD/Civil and Environmental Engineering, advisers Mario Berges and Burcu Akinci.2024 positive, not an inferred programme start.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 9,
+      "key": "Byron Yu | Akash Umakantha",
+      "native_person": "cmu_person_fc5e072f1525d95b0e51",
+      "native_name": "Akash Umakantha",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "730ee8f81d5f1670fe141f842f4a0e29923d32543629fd316fc95a8975b28e84",
+      "population_fingerprint": "730ee8f81d5f1670",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": null,
+          "years": [
+            2019
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20190823032928id_/https://www.ml.cmu.edu/people/phd-students-old.html",
+              "sha256": "b37ef6db26759e39b0a341576a89b0770b6a03cda453153df07919345207dfb1",
+              "original_recovered": false,
+              "source_receipt_reference": "b37ef6db26759e39b0a341576a89b0770b6a03cda453153df07919345207dfb1"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Independent four-source reviewer recovered owned Yu alumni/PhD row8086c83d: Akash Umakantha CMU PNC & ML2015–2021, co-advised Matthew Smith. This positively covers native2019; old b37 original is still not recovered.",
+      "four_source_report_case_reference": 9
+    },
+    {
+      "sample_index_zero_based": 10,
+      "key": "Carl Kingsford | Yutong Qiu",
+      "native_person": "cmu_person_21d79c73af4de7af3bae",
+      "native_name": "Yutong Qiu",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "a824801fc386b19d9a02a70fd3ba6abe7d56e51a641d6f3c7999955eae3b9f57",
+      "population_fingerprint": "a824801fc386b19d",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2019,
+            2022,
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20190115185558id_/http://www.compbio.cmu.edu:80/cpcb-students/",
+              "sha256": "80bc0366fb49708aeaf6f72b6320451286fe99d78b708a99de70f93f4cda9346",
+              "original_recovered": true,
+              "source_receipt_reference": "80bc0366fb49708aeaf6f72b6320451286fe99d78b708a99de70f93f4cda9346"
+            },
+            {
+              "url": "https://web.archive.org/web/20220924221634id_/http://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "20eddf1069e4213b203dfbf949fe98b405a3a96d2c173d8a82ad33d079be4a96",
+              "original_recovered": true,
+              "source_receipt_reference": "20eddf1069e4213b203dfbf949fe98b405a3a96d2c173d8a82ad33d079be4a96"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2019,
+            2022,
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20190115185558id_/http://www.compbio.cmu.edu:80/cpcb-students/",
+              "sha256": "80bc0366fb49708aeaf6f72b6320451286fe99d78b708a99de70f93f4cda9346",
+              "original_recovered": true,
+              "source_receipt_reference": "80bc0366fb49708aeaf6f72b6320451286fe99d78b708a99de70f93f4cda9346"
+            },
+            {
+              "url": "https://web.archive.org/web/20220924221634id_/http://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "20eddf1069e4213b203dfbf949fe98b405a3a96d2c173d8a82ad33d079be4a96",
+              "original_recovered": true,
+              "source_receipt_reference": "20eddf1069e4213b203dfbf949fe98b405a3a96d2c173d8a82ad33d079be4a96"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2019,
+            2022,
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20190115185558id_/http://www.compbio.cmu.edu:80/cpcb-students/",
+              "sha256": "80bc0366fb49708aeaf6f72b6320451286fe99d78b708a99de70f93f4cda9346",
+              "original_recovered": true,
+              "source_receipt_reference": "80bc0366fb49708aeaf6f72b6320451286fe99d78b708a99de70f93f4cda9346"
+            },
+            {
+              "url": "https://web.archive.org/web/20220924221634id_/http://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "20eddf1069e4213b203dfbf949fe98b405a3a96d2c173d8a82ad33d079be4a96",
+              "original_recovered": true,
+              "source_receipt_reference": "20eddf1069e4213b203dfbf949fe98b405a3a96d2c173d8a82ad33d079be4a96"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2022
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20220924221634id_/http://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "20eddf1069e4213b203dfbf949fe98b405a3a96d2c173d8a82ad33d079be4a96",
+              "original_recovered": true,
+              "source_receipt_reference": "20eddf1069e4213b203dfbf949fe98b405a3a96d2c173d8a82ad33d079be4a96"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20230201160214id_/https://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "8930476286c5382c3d837a1d505843377f68db839db7eb5c676f3843e24b9d44",
+              "original_recovered": true,
+              "source_receipt_reference": "8930476286c5382c3d837a1d505843377f68db839db7eb5c676f3843e24b9d44"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Person-local current CPCB cards80bc0366 (2019,1st year),20eddf10 (2022,5th year),89304762 (2023,5th year) name Yutong Qiu; own adviser Carl Kingsford explicitly on2022/23 cards. Preserve cohost/programme context and observed years; relative year labels are not independently inferred start dates.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 11,
+      "key": "Changliu Liu | Simin Liu",
+      "native_person": "cmu_person_9f634fa3394f7bf5acab",
+      "native_name": "Simin Liu",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "835c33a990a70b76e468319beb118d8270e574b858d989ad4a8f668245e5cf0b",
+      "population_fingerprint": "835c33a990a70b76",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/32034657",
+              "sha256": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456",
+              "original_recovered": true,
+              "source_receipt_reference": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/32034657",
+              "sha256": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456",
+              "original_recovered": true,
+              "source_receipt_reference": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/32034657",
+              "sha256": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456",
+              "original_recovered": true,
+              "source_receipt_reference": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/32034657",
+              "sha256": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456",
+              "original_recovered": true,
+              "source_receipt_reference": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/32034657",
+              "sha256": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456",
+              "original_recovered": true,
+              "source_receipt_reference": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 5,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/32034657",
+              "sha256": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456",
+              "original_recovered": true,
+              "source_receipt_reference": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 6,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/32034657",
+              "sha256": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456",
+              "original_recovered": true,
+              "source_receipt_reference": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 7,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/32034657",
+              "sha256": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456",
+              "original_recovered": true,
+              "source_receipt_reference": "a328b20d97518f37521658790ceece5959c31f5984cffead0ed0faf36bebb456"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 8,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare32034657 Simin Liu academic Date2025-09-09, PhD/Robotics, advisers Changliu Liu and John Dolan. Actual RI legacy116270 PhD matric2019-08-26 completed2025-09-26 with same advisers. Publication2026 is not membership date; native2025 positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 12,
+      "key": "Chris Atkeson | Garth Zeglin",
+      "native_person": "cmu_person_ec6f4e79246762bc9558",
+      "native_name": "Garth Zeglin",
+      "roles_read": [
+        "faculty",
+        "staff"
+      ],
+      "native_row_sha256": "f31a53fcfbbd5a0932141551618da557828d374ebe37aef95efabbeb8bbcbbe0",
+      "population_fingerprint": "f31a53fcfbbd5a09",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "direct_lab_membership",
+          "role": "staff",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/robotics-groups/atkeson-lab/",
+              "sha256": "b848a0539df38adfb9a1fe81f0b1a0a5be6138ca42f15a8e8cd25a4905ddc75d",
+              "original_recovered": false,
+              "source_receipt_reference": "b848a0539df38adfb9a1fe81f0b1a0a5be6138ca42f15a8e8cd25a4905ddc75d"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Exact old Atkeson-lab b848 original unavailable. Independent four-source reader found no positive alternative Atkeson/Garth2026 role/host statement; attempted live request timed out. Staff/faculty taxonomy and association remain unverified, not disproved; preserve identity and observation as unresolved.",
+      "four_source_report_case_reference": 12
+    },
+    {
+      "sample_index_zero_based": 13,
+      "key": "Claire Le Goues | Chen Qian",
+      "native_person": "cmu_person_cf8437ab42188da88c3e",
+      "native_name": "Chen Qian",
+      "roles_read": [
+        "phd_student"
+      ],
+      "native_row_sha256": "1be888ad719bfc0b9b29a2fb1687b3993c8f5e9a9ef150d2c9a2c157e7a3f62d",
+      "population_fingerprint": "1be888ad719bfc0b",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/index.html",
+              "sha256": "9c8a971e68c20f8ce62538827ed604f038129d5d92013423bde17960a41db247",
+              "original_recovered": true,
+              "source_receipt_reference": "9c8a971e68c20f8ce62538827ed604f038129d5d92013423bde17960a41db247"
+            },
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/student-bios/chen-qian.html",
+              "sha256": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49",
+              "original_recovered": true,
+              "source_receipt_reference": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/index.html",
+              "sha256": "9c8a971e68c20f8ce62538827ed604f038129d5d92013423bde17960a41db247",
+              "original_recovered": true,
+              "source_receipt_reference": "9c8a971e68c20f8ce62538827ed604f038129d5d92013423bde17960a41db247"
+            },
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/student-bios/chen-qian.html",
+              "sha256": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49",
+              "original_recovered": true,
+              "source_receipt_reference": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/index.html",
+              "sha256": "9c8a971e68c20f8ce62538827ed604f038129d5d92013423bde17960a41db247",
+              "original_recovered": true,
+              "source_receipt_reference": "9c8a971e68c20f8ce62538827ed604f038129d5d92013423bde17960a41db247"
+            },
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/student-bios/chen-qian.html",
+              "sha256": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49",
+              "original_recovered": true,
+              "source_receipt_reference": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/index.html",
+              "sha256": "9c8a971e68c20f8ce62538827ed604f038129d5d92013423bde17960a41db247",
+              "original_recovered": true,
+              "source_receipt_reference": "9c8a971e68c20f8ce62538827ed604f038129d5d92013423bde17960a41db247"
+            },
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/student-bios/chen-qian.html",
+              "sha256": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49",
+              "original_recovered": true,
+              "source_receipt_reference": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/student-bios/chen-qian.html",
+              "sha256": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49",
+              "original_recovered": true,
+              "source_receipt_reference": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49"
+            }
+          ]
+        },
+        {
+          "relation_index": 5,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://se-phd.s3d.cmu.edu/People/students/student-bios/chen-qian.html",
+              "sha256": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49",
+              "original_recovered": true,
+              "source_receipt_reference": "cf30c2ccd9f1922c64c01460b0bd78e212ad5ee85778af118488c194d9e35b49"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Current S3D Software Engineering PhD roster9c8a971e and own profile cf30c2cc explicitly Chen Qian, Software Engineering PhD Student, Current Students; Advisor(s): Heather Miller and Claire Le Goues.2026 named co-advising positive; generic broad heading not used alone.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 14,
+      "key": "David Garlan | Ryan Wagner",
+      "native_person": "cmu_person_de8c739a218981ff1685",
+      "native_name": "Ryan Wagner",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "a9699f78e86034c479765449e9e09caa70e171a5ce417cbcd8ac62359930780a",
+      "population_fingerprint": "a9699f78e86034c4",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/29315717",
+              "sha256": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea",
+              "original_recovered": true,
+              "source_receipt_reference": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea"
+            },
+            {
+              "url": "https://web.archive.org/web/20160517145604id_/http://www.isri.cmu.edu:80/education/se-phd/students/index.html",
+              "sha256": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e",
+              "original_recovered": true,
+              "source_receipt_reference": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/29315717",
+              "sha256": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea",
+              "original_recovered": true,
+              "source_receipt_reference": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea"
+            },
+            {
+              "url": "https://web.archive.org/web/20160517145604id_/http://www.isri.cmu.edu:80/education/se-phd/students/index.html",
+              "sha256": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e",
+              "original_recovered": true,
+              "source_receipt_reference": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/29315717",
+              "sha256": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea",
+              "original_recovered": true,
+              "source_receipt_reference": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea"
+            },
+            {
+              "url": "https://web.archive.org/web/20160517145604id_/http://www.isri.cmu.edu:80/education/se-phd/students/index.html",
+              "sha256": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e",
+              "original_recovered": true,
+              "source_receipt_reference": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/29315717",
+              "sha256": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea",
+              "original_recovered": true,
+              "source_receipt_reference": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea"
+            },
+            {
+              "url": "https://web.archive.org/web/20160517145604id_/http://www.isri.cmu.edu:80/education/se-phd/students/index.html",
+              "sha256": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e",
+              "original_recovered": true,
+              "source_receipt_reference": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/29315717",
+              "sha256": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea",
+              "original_recovered": true,
+              "source_receipt_reference": "5e29f57a3f5404cf2baeca425b34866d670e4a9ba218e4b8f433700bbb1094ea"
+            },
+            {
+              "url": "https://web.archive.org/web/20160517145604id_/http://www.isri.cmu.edu:80/education/se-phd/students/index.html",
+              "sha256": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e",
+              "original_recovered": true,
+              "source_receipt_reference": "8f1c5c23422693f2286313cb5a56f16590be51a5b41aaef70affddfdac9aa81e"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "API29315717 Ryan Wagner Date2025-05-01 PhD/S3D advisers David Garlan and Matt Fredrikson. Actual2016 SE-current roster8f1c5c23 has own Ryan Wagner student card. Intermediate2017/2019–24 per-PI dates not independently demonstrated by the read endpoints; do not borrow neighbouring adviser cards or infer continuous span.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 15,
+      "key": "David Wettergreen | Alberto Candela Garza",
+      "native_person": "cmu_person_f8b1328f50b7684429e9",
+      "native_name": "Alberto Candela Garza",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student",
+        "masters_alumnus"
+      ],
+      "native_row_sha256": "dbc961b0eb320a214b607ba6e709fede2d7f77c4e99356d5c40b76ba17392176",
+      "population_fingerprint": "dbc961b0eb320a21",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2021
+          ],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/event/generative-models-of-orbital-and-in-situ-data-for-autonomous-science/",
+              "sha256": "da71568bba1925ec0d78d849257b9895a6e358ece4320425212bb1eac3ec4dde",
+              "original_recovered": false,
+              "source_receipt_reference": "da71568bba1925ec0d78d849257b9895a6e358ece4320425212bb1eac3ec4dde"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "RI actual alternate b9b4283a legacy1968 Alberto Candela Garza: MSR completed2017-08-01 adviser David Wettergreen; PhD2017-08-21 to2021-09-27 same adviser. Preserve separate programmes; old RI event original unavailable. Native2021 doctoral event and undated adviser history positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 16,
+      "key": "Eric Xing | Manu Reddy Nannuri",
+      "native_person": "cmu_person_source_d72144540dde0307ba28",
+      "native_name": "Manu Reddy Nannuri",
+      "roles_read": [
+        "masters_student"
+      ],
+      "native_row_sha256": "52e9f8b37a6c24a13588d7e03b8dba461c8281e655045e286885aebddf052222",
+      "population_fingerprint": "52e9f8b37a6c24a1",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2016
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20160720204834id_/http://www.lti.cs.cmu.edu:80/directory/students/current/all?page=8",
+              "sha256": "2e657909b62b78633da846b1a48dce63f617c7522df73c513545e40c2a0fda6c",
+              "original_recovered": true,
+              "source_receipt_reference": "2e657909b62b78633da846b1a48dce63f617c7522df73c513545e40c2a0fda6c"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2016
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20160710053712id_/http://www.lti.cs.cmu.edu:80/directory/students/current/n",
+              "sha256": "6a0bf780782df6daec1ce64ff41fe2f0d792283586732e9c3595f41aa0edd3d1",
+              "original_recovered": false,
+              "source_receipt_reference": "6a0bf780782df6daec1ce64ff41fe2f0d792283586732e9c3595f41aa0edd3d1"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Actual archived2016 LTI card2e657909 Manu Reddy Nannuri: Master of Science in Intelligent Information Systems; Academic Advisor Eric P. Xing. Other cited2016 SHA unavailable but independently recovered own card supports literal2016 masters association.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 17,
+      "key": "Geoff Kaufman | Fannie Liu",
+      "native_person": "cmu_person_82a00dc3524021f073c1",
+      "native_name": "Fannie Liu",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "06034642dff80728b97d49aed8c3dea0c05e02e24ea4ae558ef1699b4f98fee3",
+      "population_fingerprint": "06034642dff80728",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/alumni/phd?page=1",
+              "sha256": "9abf45c150495ed3930c82008c804307a5f48ecf91cd57842231c0362ed25bac",
+              "original_recovered": true,
+              "source_receipt_reference": "9abf45c150495ed3930c82008c804307a5f48ecf91cd57842231c0362ed25bac"
+            },
+            {
+              "url": "https://web.archive.org/web/20160312151411id_/http://www.hcii.cmu.edu/people/phd-students",
+              "sha256": "22f3f5fd5c10f38ccb697b1218bc461376d68b1f3e0beca8697a241542b5e3b8",
+              "original_recovered": true,
+              "source_receipt_reference": "22f3f5fd5c10f38ccb697b1218bc461376d68b1f3e0beca8697a241542b5e3b8"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/alumni/phd?page=1",
+              "sha256": "9abf45c150495ed3930c82008c804307a5f48ecf91cd57842231c0362ed25bac",
+              "original_recovered": true,
+              "source_receipt_reference": "9abf45c150495ed3930c82008c804307a5f48ecf91cd57842231c0362ed25bac"
+            },
+            {
+              "url": "https://web.archive.org/web/20160312151411id_/http://www.hcii.cmu.edu/people/phd-students",
+              "sha256": "22f3f5fd5c10f38ccb697b1218bc461376d68b1f3e0beca8697a241542b5e3b8",
+              "original_recovered": true,
+              "source_receipt_reference": "22f3f5fd5c10f38ccb697b1218bc461376d68b1f3e0beca8697a241542b5e3b8"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Current PhD Alumni9abf45c1 contains Fannie Liu and own profile URI; actual2016 HCI current roster22f3f5fd contains own PhD Student card. Read originals do not independently prove Geoff adviser or every2017–21 year. No individual profile original was recovered in registered URL search; no absence inferred.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 18,
+      "key": "Geoff Kaufman | Kaycee F. Stiemke",
+      "native_person": "cmu_person_a9bc6f2e3df20913d421",
+      "native_name": "Kaycee F. Stiemke",
+      "roles_read": [
+        "phd_student"
+      ],
+      "native_row_sha256": "079cb13d28bcc5f2ef434de9b376e2b3a853b39d69a96a6d477ee9d2468f9394",
+      "population_fingerprint": "079cb13d28bcc5f2",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/phd-students",
+              "sha256": "85101da6219f4f338380589629156b905772efc8f8d5540431c4f8fb67292207",
+              "original_recovered": true,
+              "source_receipt_reference": "85101da6219f4f338380589629156b905772efc8f8d5540431c4f8fb67292207"
+            },
+            {
+              "url": "https://hcii.cmu.edu/people/kaycee-stiemke",
+              "sha256": "83ac9bd497050c840ce781ab50dc783dfe5ec4fdd614790971e162d8244544dc",
+              "original_recovered": false,
+              "source_receipt_reference": "83ac9bd497050c840ce781ab50dc783dfe5ec4fdd614790971e162d8244544dc"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/kaycee-stiemke",
+              "sha256": "83ac9bd497050c840ce781ab50dc783dfe5ec4fdd614790971e162d8244544dc",
+              "original_recovered": false,
+              "source_receipt_reference": "83ac9bd497050c840ce781ab50dc783dfe5ec4fdd614790971e162d8244544dc"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Current HCI PhD list85101da and independently recovered own profile1fc08dd0: Kaycee F. Stiemke, Advisor Geoff Kaufman, current2026. Old83ac profile missing. Native2025 requires its own dated proof; positive2026 retained.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 19,
+      "key": "George A Kantor | Guan-Horng Liu",
+      "native_person": "cmu_person_ri_2000",
+      "native_name": "Guan-Horng Liu",
+      "roles_read": [
+        "masters_alumnus"
+      ],
+      "native_row_sha256": "30ad8c3a1d33175500db026363160ac18184ce71b13a99b9a09eecf5704bced0",
+      "population_fingerprint": "30ad8c3a1d331755",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "RI actual alternate b9b4283a legacy2000 Guan-Horng Liu MSR completed2017-08-01 adviser George A. Kantor ID1231. Native undated master-adviser statement positive; do not import all global programme labels into an interval.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 20,
+      "key": "Giulia Fanti | Tomas Gonzalez Lara",
+      "native_person": "cmu_person_56fa6bae2a3ab2938696",
+      "native_name": "Tomas Gonzalez Lara",
+      "roles_read": [
+        "phd_student"
+      ],
+      "native_row_sha256": "7e24b993adc17b1a526c9ac1ab58d13e1d536f0614cde0b578d302cc323cc098",
+      "population_fingerprint": "7e24b993adc17b1a",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://ml.cmu.edu/peopleindexes/phd-students-index.v1.json",
+              "sha256": "1023474c3e1d4b2e038fb341e6d0d272317016546d3bbcc84182c7da07abaefa",
+              "original_recovered": false,
+              "source_receipt_reference": "1023474c3e1d4b2e038fb341e6d0d272317016546d3bbcc84182c7da07abaefa"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Actual official MLD PhD-index JSON d7f42e98/44289c84 own record tcgonzal Tomas Gonzalez Lara, advisers Aaditya Ramdas and Giulia Fanti, PhD-student profile URI. Degree field lists prior MS/BSE credentials, not current masters status. Old1023474 original unavailable; actual2026 current PhD association positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 21,
+      "key": "Howie Choset | Glenn  Wagner",
+      "native_person": "cmu_person_9d84e7255b726da09260",
+      "native_name": "Glenn  Wagner",
+      "roles_read": [
+        "phd_alumnus",
+        "postdoc",
+        "member"
+      ],
+      "native_row_sha256": "8264e2bc4464f0bb7783b4c8a1b0794347efecba881b31894b5c37ed8579d040",
+      "population_fingerprint": "8264e2bc4464f0bb",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2015,
+            2016
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/6723329",
+              "sha256": "eaacc9c52e941a2b500ec19046f85c52f67dbbd7f314852dbf7ae67e4b050d7b",
+              "original_recovered": true,
+              "source_receipt_reference": "eaacc9c52e941a2b500ec19046f85c52f67dbbd7f314852dbf7ae67e4b050d7b"
+            },
+            {
+              "url": "https://web.archive.org/web/20160409055842id_/http://ri.cmu.edu/ri_people.html?fcode=4&menu_id=254&distype=detail&dis_type=detail&list_type=current&selected_letter=AZ",
+              "sha256": "986a8d7c17a46f04403c918ae28da496b2ba5e93b73759b949575caf36498bbe",
+              "original_recovered": true,
+              "source_receipt_reference": "986a8d7c17a46f04403c918ae28da496b2ba5e93b73759b949575caf36498bbe"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2015,
+            2016
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/6723329",
+              "sha256": "eaacc9c52e941a2b500ec19046f85c52f67dbbd7f314852dbf7ae67e4b050d7b",
+              "original_recovered": true,
+              "source_receipt_reference": "eaacc9c52e941a2b500ec19046f85c52f67dbbd7f314852dbf7ae67e4b050d7b"
+            },
+            {
+              "url": "https://web.archive.org/web/20160409055842id_/http://ri.cmu.edu/ri_people.html?fcode=4&menu_id=254&distype=detail&dis_type=detail&list_type=current&selected_letter=AZ",
+              "sha256": "986a8d7c17a46f04403c918ae28da496b2ba5e93b73759b949575caf36498bbe",
+              "original_recovered": true,
+              "source_receipt_reference": "986a8d7c17a46f04403c918ae28da496b2ba5e93b73759b949575caf36498bbe"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare6723329 Glenn Wagner Date2015-12-01 PhD/Robotics adviser Howie Choset. Actual2016 shared RI current-people986a8d7c own row Glenn Wagner Postdoctoral Fellow,RI.2016 source contains no Howie/Choset and establishes unit membership only; preserve postdoc positive but individual Howie2016 host and fused doctoral/postdoc period need qualified proof, not absence.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 22,
+      "key": "Ignacio E. Grossmann | Markus G. Drouven",
+      "native_person": "ext:cmu:markus-g-drouven",
+      "native_name": "Markus G. Drouven",
+      "roles_read": [
+        "phd"
+      ],
+      "native_row_sha256": "45ffd43d10b24cf8c580f6e6fbe304cb148c295938df51bf60ff6ec9d5310e08",
+      "population_fingerprint": "45ffd43d10b24cf8",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2017,
+            2017
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/6720638",
+              "sha256": "75e573e56e24b57e2c5e54525a98331ee781d6bf629c95378898ae540543561e",
+              "original_recovered": true,
+              "source_receipt_reference": "75e573e56e24b57e2c5e54525a98331ee781d6bf629c95378898ae540543561e"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare6720638 Markus G. Drouven Date2017-04-01 PhD/Chemical Engineering adviser Ignacio E. Grossmann.2017 academic event positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 23,
+      "key": "Inseung Kang | Pragya Devashish",
+      "native_person": "ext:cmu:pragya-devashish",
+      "native_name": "Pragya Devashish",
+      "roles_read": [
+        "other"
+      ],
+      "native_row_sha256": "f53876b22dbec5c4151ee2273d91ec671784bee51c7414105bedc4f60e92f9d4",
+      "population_fingerprint": "f53876b22dbec5c4",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "other",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://metamobility.cmu.edu/people",
+              "sha256": "289ad033d83693621c6efe17e73dfa79f425dc13941c8ad45557c57cf97e63e6",
+              "original_recovered": true,
+              "source_receipt_reference": "289ad033d83693621c6efe17e73dfa79f425dc13941c8ad45557c57cf97e63e6"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Owned MetaMobility alumni page person-local Pragya Devashish (2026) supplies generic alumni lab association only. Native other2026 is compatible; no masters/PhD subtype invented.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 24,
+      "key": "Jeff Schneider | Nikhil Angad Bakshi",
+      "native_person": "cmu_person_ri_125383",
+      "native_name": "Nikhil Angad Bakshi",
+      "roles_read": [
+        "masters_alumnus",
+        "student"
+      ],
+      "native_row_sha256": "2b213eee5a9714b997d28dc2098cd2a76ee5875d107db0a4c3024eb4c97727a3",
+      "population_fingerprint": "2b213eee5a9714b9",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "RI actual alternate b9b4283a legacy125383 Nikhil Angad Bakshi MSR2021-02-01 to2022-12-22 adviser Jeff Schneider. Undated native student/master-alumnus association positive; no capture-derived programme year.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 25,
+      "key": "Jian Ma | Shuming Liu",
+      "native_person": "cmu_person_8f16aabb12ff4eed8f8d",
+      "native_name": "Shuming Liu",
+      "roles_read": [
+        "faculty",
+        "phd_student",
+        "postdoc"
+      ],
+      "native_row_sha256": "e9fe3134309490a9f53a0d5bb3030168f4152f1d2b5274000c07ab078b4c9f5f",
+      "population_fingerprint": "e9fe3134309490a9",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20250428123941id_/https://cbd.cmu.edu/people/postdoctoral-fellows.html",
+              "sha256": "9a03c2bd5cfb0767d33b49ff0c837f52db73d3757226bf3b8b7337a2639b4f22",
+              "original_recovered": true,
+              "source_receipt_reference": "9a03c2bd5cfb0767d33b49ff0c837f52db73d3757226bf3b8b7337a2639b4f22"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20250428123941id_/https://cbd.cmu.edu/people/postdoctoral-fellows.html",
+              "sha256": "9a03c2bd5cfb0767d33b49ff0c837f52db73d3757226bf3b8b7337a2639b4f22",
+              "original_recovered": true,
+              "source_receipt_reference": "9a03c2bd5cfb0767d33b49ff0c837f52db73d3757226bf3b8b7337a2639b4f22"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20250428123941id_/https://cbd.cmu.edu/people/postdoctoral-fellows.html",
+              "sha256": "9a03c2bd5cfb0767d33b49ff0c837f52db73d3757226bf3b8b7337a2639b4f22",
+              "original_recovered": true,
+              "source_receipt_reference": "9a03c2bd5cfb0767d33b49ff0c837f52db73d3757226bf3b8b7337a2639b4f22"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "source_facts_and_qualification": "Exact archived CBD Postdoctoral Fellows page9a03c2bd own Shuming Liu card Advisor:Jian Ma.2025 postdoc positive. Native global faculty and phd_student unsupported by person-local role; navigation headings must not become student/faculty facts. Preserve genuine postdoc association.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 26,
+      "key": "John R. Anderson | Pierre Gianferrara",
+      "native_person": "ext:cmu:pierre-gianferrara",
+      "native_name": "Pierre Gianferrara",
+      "roles_read": [
+        "phd"
+      ],
+      "native_row_sha256": "5f6f8f3a3d2449ab9d4b32d10ab4818d4bbd9a9e0f5e23799ce5981a9089d275",
+      "population_fingerprint": "5f6f8f3a3d2449ab",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2023,
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/25111838",
+              "sha256": "f36d7626659c242d60a01017b311ff8d5d34b14cfd2a595122f218bb003dc59e",
+              "original_recovered": true,
+              "source_receipt_reference": "f36d7626659c242d60a01017b311ff8d5d34b14cfd2a595122f218bb003dc59e"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare25111838 Pierre Gianferrara Date2023-09-28 PhD/Psychology adviser John R. Anderson.2023 academic event positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 27,
+      "key": "Katia P Sycara | Srujan Deolasee",
+      "native_person": "cmu_person_ri_131953",
+      "native_name": "Srujan Deolasee",
+      "roles_read": [
+        "masters_alumnus"
+      ],
+      "native_row_sha256": "f9d9afd9d6452ef27da9b87c761758204716959c28cb57f058627270eef3aab0",
+      "population_fingerprint": "f9d9afd9d6452ef2",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "RI actual alternate b9b4283a legacy131953 Srujan Deolasee MSR2023-08-29 to2025-08-09 adviser Katia Sycara. Native undated master-alumnus association positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 28,
+      "key": "Limin Jia | Jassim Aljuraidan",
+      "native_person": "ext:cmu:jassim-aljuraidan",
+      "native_name": "Jassim Aljuraidan",
+      "roles_read": [
+        "phd"
+      ],
+      "native_row_sha256": "4fc116cb3c674dcf8005cb2f28607b6758c4ba4a140c797523803bb71c89e4a0",
+      "population_fingerprint": "4fc116cb3c674dcf",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2018,
+            2018
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/7207082",
+              "sha256": "f9924ec424f49c0404399bac42e93b708178b878a545d999b5e7d988b9a26776",
+              "original_recovered": true,
+              "source_receipt_reference": "f9924ec424f49c0404399bac42e93b708178b878a545d999b5e7d988b9a26776"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare7207082 Jassim Aljuraidan Date2018-09-27 PhD/ECE advisers Lujo Bauer and Limin Jia.2018 named academic event positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 29,
+      "key": "Lining Yao | Jianzhe Gu",
+      "native_person": "cmu_person_961b55b2e94585f5e637",
+      "native_name": "Jianzhe Gu",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "100f1f09080de00a3f87dae6ddfbff65a4806d693d78c1c1b61cdcf94e966e0d",
+      "population_fingerprint": "100f1f09080de00a",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://hcii.cmu.edu/people/alumni/phd",
+              "sha256": "277016413456a8a56ce56a0591259fb0e2a945c24f9cddcd772f552acce94b6e",
+              "original_recovered": true,
+              "source_receipt_reference": "277016413456a8a56ce56a0591259fb0e2a945c24f9cddcd772f552acce94b6e"
+            },
+            {
+              "url": "https://hcii.cmu.edu/people/alumni/phd?year=2024",
+              "sha256": "1f2263692ec33cc42d543035919b6d1c24f08ef3ca98d6fd7a9c0cd615321733",
+              "original_recovered": false,
+              "source_receipt_reference": "1f2263692ec33cc42d543035919b6d1c24f08ef3ca98d6fd7a9c0cd615321733"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Current HCI PhD Alumni2774771a contains Jianzhe Gu and own profile URI, but no own year/adviser. Cited year2024 query source1f226 unavailable; a URL query is not membership date. Native2019–25 and Lining host need positive historical proof; preserve known alumni identity without an invented span or absence.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 30,
+      "key": "Louis-Philippe Morency | Paul Liang",
+      "native_person": "cmu_person_c0388efd92763552ad21",
+      "native_name": "Paul Liang",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "fe7e0c5b46e9576bd479f005d97b7290770baa421748222dd4f24a368f660d5a",
+      "population_fingerprint": "fe7e0c5b46e9576b",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": null,
+          "years": [
+            2019
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20190823032928id_/https://www.ml.cmu.edu/people/phd-students-old.html",
+              "sha256": "b37ef6db26759e39b0a341576a89b0770b6a03cda453153df07919345207dfb1",
+              "original_recovered": false,
+              "source_receipt_reference": "b37ef6db26759e39b0a341576a89b0770b6a03cda453153df07919345207dfb1"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Four-source reader exact-name official2021 MLD58c69d9a names Paul Liang and Advisors Louis-Philippe Morency & Ruslan Salakhutdinov. Other2020 MultiComp Paul Pu Liang is only corroborating identity lead, no automatic alias. Read exact originals do not prove native2019; old b37 unrecovered. Retain narrower positive2021 fact;2019 unverified.",
+      "four_source_report_case_reference": 30
+    },
+    {
+      "sample_index_zero_based": 31,
+      "key": "Max Simchowitz | Sarvesh Patil",
+      "native_person": "cmu_person_d7b000baad99134f3101",
+      "native_name": "Sarvesh Patil",
+      "roles_read": [
+        "phd_student",
+        "masters_alumnus",
+        "student",
+        "member"
+      ],
+      "native_row_sha256": "518c34d3f4cd0a11b34889fe620f65d011bf20f893b97c038cda141909ac1819",
+      "population_fingerprint": "518c34d3f4cd0a11",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "RI actual alternate b9b4283a legacy128430 Sarvesh Patil old MSR2021–23 advisers Zeynep Temel/Oliver Kroemer; current incomplete PhD matric2023-08-28 names Max Simchowitz adviser. Current PhD positive despite global alumni label from old degree; do not backdate Max supervision to programme start or assign him old masters.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 32,
+      "key": "Maxim Likhachev | Dhruv Saxena",
+      "native_person": "cmu_person_259d0216cfb232ca5ab2",
+      "native_name": "Dhruv Saxena",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student",
+        "masters_alumnus",
+        "member",
+        "staff"
+      ],
+      "native_row_sha256": "17495ee66794c548aaca27d62d6616cd8e40a86c03f3e789a6bdba2c733682a7",
+      "population_fingerprint": "17495ee66794c548",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/24438379",
+              "sha256": "34867da68a952804b31adaf59377884ff36b09eb69de9eb9db9755696ff1f680",
+              "original_recovered": true,
+              "source_receipt_reference": "34867da68a952804b31adaf59377884ff36b09eb69de9eb9db9755696ff1f680"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "direct_lab_membership",
+          "role": "member",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/robotics-groups/search-based-planning-laboratory/",
+              "sha256": "deea37976f46c87beff00164f0d0ba083eb6dec3346bb9787bbf2aba8abf954a",
+              "original_recovered": false,
+              "source_receipt_reference": "deea37976f46c87beff00164f0d0ba083eb6dec3346bb9787bbf2aba8abf954a"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "direct_lab_membership",
+          "role": "staff",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/labs/v1/get_labs_lists",
+              "sha256": "5a61cb6434b02a979e34bda42aa0797e745d3243ab8e3ec32b96f22ef266327f",
+              "original_recovered": false,
+              "source_receipt_reference": "5a61cb6434b02a979e34bda42aa0797e745d3243ab8e3ec32b96f22ef266327f"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare24438379 Dhruv Saxena Date2023-09-29 PhD adviser Maxim Likhachev; RI legacy2014 distinguishes prior MSR under Martial Hebert and PhD under Maxim. Actual owned sole-head Search-Based Planning current-staff roster fcd69e2b contains Dhruv Saxena in2026. Genuine later staff episode preserved separately from PhD2023.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 33,
+      "key": "Maxim Likhachev | Shohin Mukherjee",
+      "native_person": "cmu_person_f478924937c77b127dfe",
+      "native_name": "Shohin Mukherjee",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student",
+        "masters_alumnus",
+        "student"
+      ],
+      "native_row_sha256": "f9d54907fe14c2c24a7e73e6c82087bcf1774d2a91b9fbec61a1810f38ad6ea2",
+      "population_fingerprint": "f9d54907fe14c2c2",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/23395088",
+              "sha256": "1266057ae797b75d3658f5341a2375b2a46ad8af55a970f42efca1b8a4eae549",
+              "original_recovered": true,
+              "source_receipt_reference": "1266057ae797b75d3658f5341a2375b2a46ad8af55a970f42efca1b8a4eae549"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "direct_lab_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/labs/v1/get_labs_lists",
+              "sha256": "5a61cb6434b02a979e34bda42aa0797e745d3243ab8e3ec32b96f22ef266327f",
+              "original_recovered": false,
+              "source_receipt_reference": "5a61cb6434b02a979e34bda42aa0797e745d3243ab8e3ec32b96f22ef266327f"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare23395088 Shohin Mukherjee Date2023-05-02 PhD adviser Maxim Likhachev; RI legacy25009 PhD completed2023-05-03. Native2026 generic lab-student source5a61 unavailable. Actual2026 group roster fcd69e2b lacks Shohin, which proves neither nonmembership nor a2026 role. Preserve2023 and flag2026 as unverified, not automatic deletion.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 34,
+      "key": "Ramteen Sioshansi | Jaih Hunter-Hill",
+      "native_person": "ext:cmu:jaih-hunter-hill",
+      "native_name": "Jaih Hunter-Hill",
+      "roles_read": [
+        "phd"
+      ],
+      "native_row_sha256": "3ea2e093dc96427e88084aad974bb73f02af1006109db67909ec860c36cf8e44",
+      "population_fingerprint": "3ea2e093dc96427e",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2025,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/30500510",
+              "sha256": "1cc88441e87688849962a7fa7bb7098d25e8b873d0f98d8bb7d1c3e3091ff91a",
+              "original_recovered": true,
+              "source_receipt_reference": "1cc88441e87688849962a7fa7bb7098d25e8b873d0f98d8bb7d1c3e3091ff91a"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare30500510 Jaih Hunter-Hill Date2025-09-29 PhD/Engineering and Public Policy adviser Ramteen Sioshansi.2025 academic event positive.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 35,
+      "key": "Roger Dannenberg | Guangyu (Gus) Xia",
+      "native_person": "cmu_person_3181573117f31013ebcf",
+      "native_name": "Guangyu (Gus) Xia",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "14bd75b5d7eaf7d31a16dcfd7246bf442c78b4e97f0c20d8d72a4427d52bf52b",
+      "population_fingerprint": "14bd75b5d7eaf7d3",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/6716609",
+              "sha256": "0eb581cc100cce762b116d6d8c946773ad6abdac4c0ec2a54bfffd3b4790bbd9",
+              "original_recovered": true,
+              "source_receipt_reference": "0eb581cc100cce762b116d6d8c946773ad6abdac4c0ec2a54bfffd3b4790bbd9"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016
+          ],
+          "source_bindings": [
+            {
+              "url": "http://reports-archive.adm.cs.cmu.edu/anon/ml2016/abstracts/16-103.html",
+              "sha256": "c9f89256ea7e81ce1b6855cfa555b05eb1c14d0fbcf5a63a854287b5e4c5ccd8",
+              "original_recovered": true,
+              "source_receipt_reference": "c9f89256ea7e81ce1b6855cfa555b05eb1c14d0fbcf5a63a854287b5e4c5ccd8"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {
+        "aliases": [
+          "Gus (Guangyu) Xia"
+        ]
+      },
+      "verdict": "fail",
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "source_facts_and_qualification": "Figshare6716609 author Guangyu Xia, Date2016-08-01 PhD/MLD adviser Roger Dannenberg. Actual CS report c9f89256 author Gus (Guangyu) Xia, PhD Thesis August2016 supports native alias via same formal thesis. Native2021–24/2026 derive no new student periods from this2016 record/retrieval; preserve2016 and separate actual later episodes if proven.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 36,
+      "key": "Russell Schwartz | Lanting Li",
+      "native_person": "cmu_person_f4d916585622bed5ac77",
+      "native_name": "Lanting Li",
+      "roles_read": [
+        "phd_student"
+      ],
+      "native_row_sha256": "3dc75675e04065bea86c85fae46701f55bb86b4890590bd6ba015120aed25701",
+      "population_fingerprint": "3dc75675e04065be",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2024,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20240226003428id_/https://www.compbio.cmu.edu:443/people/cpcb-students.html",
+              "sha256": "c03cefd678a4e413882d685ae9de160b9e9ad591f6111b94e3143f80b275ec6a",
+              "original_recovered": true,
+              "source_receipt_reference": "c03cefd678a4e413882d685ae9de160b9e9ad591f6111b94e3143f80b275ec6a"
+            },
+            {
+              "url": "https://web.archive.org/web/20250105001852id_/https://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "2b7a61603f9b0826ab1e8a34bf8dcc3725eb67909dd9bd5fc1837f4fce6ef89e",
+              "original_recovered": true,
+              "source_receipt_reference": "2b7a61603f9b0826ab1e8a34bf8dcc3725eb67909dd9bd5fc1837f4fce6ef89e"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2024,
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20240226003428id_/https://www.compbio.cmu.edu:443/people/cpcb-students.html",
+              "sha256": "c03cefd678a4e413882d685ae9de160b9e9ad591f6111b94e3143f80b275ec6a",
+              "original_recovered": true,
+              "source_receipt_reference": "c03cefd678a4e413882d685ae9de160b9e9ad591f6111b94e3143f80b275ec6a"
+            },
+            {
+              "url": "https://web.archive.org/web/20250105001852id_/https://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "2b7a61603f9b0826ab1e8a34bf8dcc3725eb67909dd9bd5fc1837f4fce6ef89e",
+              "original_recovered": true,
+              "source_receipt_reference": "2b7a61603f9b0826ab1e8a34bf8dcc3725eb67909dd9bd5fc1837f4fce6ef89e"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20240226003428id_/https://www.compbio.cmu.edu:443/people/cpcb-students.html",
+              "sha256": "c03cefd678a4e413882d685ae9de160b9e9ad591f6111b94e3143f80b275ec6a",
+              "original_recovered": true,
+              "source_receipt_reference": "c03cefd678a4e413882d685ae9de160b9e9ad591f6111b94e3143f80b275ec6a"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20240226003428id_/https://www.compbio.cmu.edu:443/people/cpcb-students.html",
+              "sha256": "c03cefd678a4e413882d685ae9de160b9e9ad591f6111b94e3143f80b275ec6a",
+              "original_recovered": true,
+              "source_receipt_reference": "c03cefd678a4e413882d685ae9de160b9e9ad591f6111b94e3143f80b275ec6a"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20250105001852id_/https://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "2b7a61603f9b0826ab1e8a34bf8dcc3725eb67909dd9bd5fc1837f4fce6ef89e",
+              "original_recovered": true,
+              "source_receipt_reference": "2b7a61603f9b0826ab1e8a34bf8dcc3725eb67909dd9bd5fc1837f4fce6ef89e"
+            }
+          ]
+        },
+        {
+          "relation_index": 5,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20250105001852id_/https://www.compbio.cmu.edu/people/cpcb-students.html",
+              "sha256": "2b7a61603f9b0826ab1e8a34bf8dcc3725eb67909dd9bd5fc1837f4fce6ef89e",
+              "original_recovered": true,
+              "source_receipt_reference": "2b7a61603f9b0826ab1e8a34bf8dcc3725eb67909dd9bd5fc1837f4fce6ef89e"
+            }
+          ]
+        },
+        {
+          "relation_index": 6,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20250904150741id_/https://www.cmu.edu/compbio/people/cpcb-students.html",
+              "sha256": "f28996cddd13b6cdbf48038e4347b59f7b5ba32efc9b4091468dac8a0660bebc",
+              "original_recovered": true,
+              "source_receipt_reference": "f28996cddd13b6cdbf48038e4347b59f7b5ba32efc9b4091468dac8a0660bebc"
+            }
+          ]
+        },
+        {
+          "relation_index": 7,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2025
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20250904150741id_/https://www.cmu.edu/compbio/people/cpcb-students.html",
+              "sha256": "f28996cddd13b6cdbf48038e4347b59f7b5ba32efc9b4091468dac8a0660bebc",
+              "original_recovered": true,
+              "source_receipt_reference": "f28996cddd13b6cdbf48038e4347b59f7b5ba32efc9b4091468dac8a0660bebc"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Actual current CPCB own cards c03cefd6 (2024,1st year),2b7a6160 (2025,2nd year),f28996cd (2025,3rd year) Lanting Li explicitly Advisors Oana Carja and Russell Schwartz.2024/25 source-point co-advising positive; no inferred matriculation date from relative year label.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 37,
+      "key": "Ryan O'Donnell | David Witmer",
+      "native_person": "cmu_person_479a18f0fdc3a69a39f0",
+      "native_name": "David Witmer",
+      "roles_read": [
+        "phd_alumnus"
+      ],
+      "native_row_sha256": "7e8a2e28b72c0f50ac00388f487ef97ee848ff6f9bbe5511f0f96afc5c1ed436",
+      "population_fingerprint": "7e8a2e28b72c0f50",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2017
+          ],
+          "source_bindings": [
+            {
+              "url": "http://reports-archive.adm.cs.cmu.edu/anon/2017/abstracts/17-114.html",
+              "sha256": "eb84a6d36bdb989f3ce7eab59174a4d4db13076fcc1f1fec8dcddac625d6ead4",
+              "original_recovered": true,
+              "source_receipt_reference": "eb84a6d36bdb989f3ce7eab59174a4d4db13076fcc1f1fec8dcddac625d6ead4"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2017
+          ],
+          "source_bindings": [
+            {
+              "url": "http://reports-archive.adm.cs.cmu.edu/anon/2017/abstracts/17-114.html",
+              "sha256": "eb84a6d36bdb989f3ce7eab59174a4d4db13076fcc1f1fec8dcddac625d6ead4",
+              "original_recovered": true,
+              "source_receipt_reference": "eb84a6d36bdb989f3ce7eab59174a4d4db13076fcc1f1fec8dcddac625d6ead4"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2017
+          ],
+          "source_bindings": [
+            {
+              "url": "http://reports-archive.adm.cs.cmu.edu/anon/2017/abstracts/17-114.html",
+              "sha256": "eb84a6d36bdb989f3ce7eab59174a4d4db13076fcc1f1fec8dcddac625d6ead4",
+              "original_recovered": true,
+              "source_receipt_reference": "eb84a6d36bdb989f3ce7eab59174a4d4db13076fcc1f1fec8dcddac625d6ead4"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2017
+          ],
+          "source_bindings": [
+            {
+              "url": "http://reports-archive.adm.cs.cmu.edu/anon/2017/abstracts/17-114.html",
+              "sha256": "eb84a6d36bdb989f3ce7eab59174a4d4db13076fcc1f1fec8dcddac625d6ead4",
+              "original_recovered": true,
+              "source_receipt_reference": "eb84a6d36bdb989f3ce7eab59174a4d4db13076fcc1f1fec8dcddac625d6ead4"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "CS report eb84a6d3 David Witmer PhD2017 explicitly Thesis Committee Anupam Gupta(Co-Chair), Ryan O’Donnell(Co-Chair). Academic advising-context/co-chair evidence is preserved literally, not recast as exclusive personal supervision.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 38,
+      "key": "Sebastian Scherer | Yuchen Zhang",
+      "native_person": "cmu_person_323807cdad5ecd3d8b37",
+      "native_name": "Yuchen Zhang",
+      "roles_read": [
+        "phd_student",
+        "student"
+      ],
+      "native_row_sha256": "0c38c4a6e5b956041587109eb8ed29d97daa5267dc6917610f08357584b59069",
+      "population_fingerprint": "0c38c4a6e5b95604",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 5,
+          "type": "direct_lab_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/robotics-groups/air-lab/",
+              "sha256": "164bbf4cd0e45b346f4d588efd8b7f6e106b392892225cb72f08a6cee4d7361c",
+              "original_recovered": false,
+              "source_receipt_reference": "164bbf4cd0e45b346f4d588efd8b7f6e106b392892225cb72f08a6cee4d7361c"
+            }
+          ]
+        },
+        {
+          "relation_index": 6,
+          "type": "direct_lab_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/labs/v1/get_labs_lists",
+              "sha256": "5a61cb6434b02a979e34bda42aa0797e745d3243ab8e3ec32b96f22ef266327f",
+              "original_recovered": false,
+              "source_receipt_reference": "5a61cb6434b02a979e34bda42aa0797e745d3243ab8e3ec32b96f22ef266327f"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "RI actual alternate b9b4283a legacy137424 Yuchen Zhang incomplete PhD matric2025-08-25, advisers Wenshan Wang and Sebastian Scherer. Native generic current student2026 and adviser association positive from own programme, though old AirLab/getlabs originals unrecovered.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 39,
+      "key": "Shixiang Zhu | Wenbin Zhou",
+      "native_person": "cmu_person_a78a5f256a51b82583fd",
+      "native_name": "Wenbin Zhou",
+      "roles_read": [
+        "phd_student"
+      ],
+      "native_row_sha256": "7f8b4fdb63689db7fcd2f948be433c14759977e315813be3e16d4caf3ef2fbf8",
+      "population_fingerprint": "7f8b4fdb63689db7",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://ml.cmu.edu/peopleindexes/phd-students-index.v1.json",
+              "sha256": "1023474c3e1d4b2e038fb341e6d0d272317016546d3bbcc84182c7da07abaefa",
+              "original_recovered": false,
+              "source_receipt_reference": "1023474c3e1d4b2e038fb341e6d0d272317016546d3bbcc84182c7da07abaefa"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Actual official MLD current PhD-index JSON d7f42e98/44289c84 own wenbinz2 Wenbin Zhou adviser Shixiang Woody Zhu, PhD profile URI. Prior BS Statistics credential not current undergraduate degree. Native2026 PhD association positive; old1023474 original remains missing.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 40,
+      "key": "Siddhartha Srinivasa | Jennifer E. King",
+      "native_person": "cmu_person_f7f45c2458c167e9c0f1",
+      "native_name": "Jennifer E. King",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "4c7c59ebee2c3c79881a05f6e6c7dd4f9816b5d8e5dd8682f7f83151fa688ee9",
+      "population_fingerprint": "4c7c59ebee2c3c79",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/6721364",
+              "sha256": "a0998e91bba776898ec0ed6b430354cfdecc73bded0adc6d15d77eb3d449a2e7",
+              "original_recovered": true,
+              "source_receipt_reference": "a0998e91bba776898ec0ed6b430354cfdecc73bded0adc6d15d77eb3d449a2e7"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/6721364",
+              "sha256": "a0998e91bba776898ec0ed6b430354cfdecc73bded0adc6d15d77eb3d449a2e7",
+              "original_recovered": true,
+              "source_receipt_reference": "a0998e91bba776898ec0ed6b430354cfdecc73bded0adc6d15d77eb3d449a2e7"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {
+        "aliases": [
+          "Jennifer King"
+        ]
+      },
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare6721364 Jennifer E. King Date2016-12-01 PhD/Robotics adviser Siddhartha S. Srinivasa; RI legacy25079 Jennifer King PhD completed2016-09-01 same adviser. Annual2016 same academic identity supported; dates are distinct events, not unique conferral assertion.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 41,
+      "key": "Sivaraman Balakrishnan | Saurabh Garg",
+      "native_person": "cmu_person_d20ba07a861476781379",
+      "native_name": "Saurabh Garg",
+      "roles_read": [
+        "phd_alumnus"
+      ],
+      "native_row_sha256": "5468ae08768db1dcad68a6d78293dfa9740a0699826c9fb3f10d7786ff8ce019",
+      "population_fingerprint": "5468ae08768db1dc",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2024,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/26312176",
+              "sha256": "bee595a0da52131d205563b193e2724df046035700c3eb1060bfae13f67cc0c4",
+              "original_recovered": true,
+              "source_receipt_reference": "bee595a0da52131d205563b193e2724df046035700c3eb1060bfae13f67cc0c4"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2024,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/26312176",
+              "sha256": "bee595a0da52131d205563b193e2724df046035700c3eb1060bfae13f67cc0c4",
+              "original_recovered": true,
+              "source_receipt_reference": "bee595a0da52131d205563b193e2724df046035700c3eb1060bfae13f67cc0c4"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "source_facts_and_qualification": "Figshare26312176 Saurabh Garg Date2024-05-01 PhD/MLD advisers Zachary Lipton and Sivaraman Balakrishnan. Native2026 duplicate contexts use capture time as student time; preserve actual2024 event and independently supported historical episodes.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 42,
+      "key": "Stephen F Smith | Jingtian Yan",
+      "native_person": "cmu_person_ecec1c53fdb64de8d79f",
+      "native_name": "Jingtian Yan",
+      "roles_read": [
+        "phd_student",
+        "student"
+      ],
+      "native_row_sha256": "79699b4e23ffb941b92d0e8094d729a689bac9d9d2edb09b18e744f7158569da",
+      "population_fingerprint": "79699b4e23ffb941",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/event/winktpg-an-execution-framework-for-multi-agent-path-finding-using-temporal-reasoning/",
+              "sha256": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61",
+              "original_recovered": false,
+              "source_receipt_reference": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/event/winktpg-an-execution-framework-for-multi-agent-path-finding-using-temporal-reasoning/",
+              "sha256": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61",
+              "original_recovered": false,
+              "source_receipt_reference": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/event/winktpg-an-execution-framework-for-multi-agent-path-finding-using-temporal-reasoning/",
+              "sha256": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61",
+              "original_recovered": false,
+              "source_receipt_reference": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/event/winktpg-an-execution-framework-for-multi-agent-path-finding-using-temporal-reasoning/",
+              "sha256": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61",
+              "original_recovered": false,
+              "source_receipt_reference": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3",
+              "original_recovered": true,
+              "source_receipt_reference": "b9b4283a898fc1550841ec8f31614880efa345f039824a39b1b2b5817292c9f3"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/event/winktpg-an-execution-framework-for-multi-agent-path-finding-using-temporal-reasoning/",
+              "sha256": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61",
+              "original_recovered": false,
+              "source_receipt_reference": "3f9efdf50cdf425a4500809602fa94b9ad148ea986990085610a76ecdda89b61"
+            }
+          ]
+        },
+        {
+          "relation_index": 5,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+              "sha256": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82",
+              "original_recovered": false,
+              "source_receipt_reference": "aff64ed6a47cb7c80fdbb270b983ec757ddc63d6bbdaf9b286a97150f3afcd82"
+            }
+          ]
+        },
+        {
+          "relation_index": 6,
+          "type": "direct_lab_membership",
+          "role": "student",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://www.ri.cmu.edu/robotics-groups/intelligent-coordination-and-logistics-laboratory/",
+              "sha256": "6880599f77563b7285ecbf3958d5baeb11117e30f0db641a69eacfc79a382b45",
+              "original_recovered": false,
+              "source_receipt_reference": "6880599f77563b7285ecbf3958d5baeb11117e30f0db641a69eacfc79a382b45"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "RI actual alternate b9b4283a legacy135986 Jingtian Yan ongoing PhD matric2024-08-26 with advisers Jiaoyang Li and Stephen Smith. Current2026 programme and generic lab-student association positive; old event3f9/lab688 originals not claimed recovered.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 43,
+      "key": "Swarun Kumar | Riddhiman Lahiri",
+      "native_person": "ext:cmu:riddhiman-lahiri",
+      "native_name": "Riddhiman Lahiri",
+      "roles_read": [
+        "other"
+      ],
+      "native_row_sha256": "fdc132fbd05d41308e983ed5073517dea5fa62e05f24297b7df5a816b3ec4cdc",
+      "population_fingerprint": "fdc132fbd05d4130",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "other",
+          "years": [
+            2021,
+            2021
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20220525000604id_/https://www.witechlab.com/people.html",
+              "sha256": "5462555301022f6bf6e3c5ba90567d7254f64c8c0bf262f2b99ffb07eddcdd96",
+              "original_recovered": true,
+              "source_receipt_reference": "5462555301022f6bf6e3c5ba90567d7254f64c8c0bf262f2b99ffb07eddcdd96"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Own WiTech page person-local Summer2021 Interns:Riddhiman Lahiri, Diksha Agarwal. Native generic other2021 compatible; literal intern is a more specific source fact, not an additional false-membership finding.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 44,
+      "key": "Teruko Mitamura | Zhengzhong Hector Liu",
+      "native_person": "cmu_person_source_3d1633267e0abe2d1151",
+      "native_name": "Zhengzhong Hector Liu",
+      "roles_read": [
+        "phd_student",
+        "phd_alumnus",
+        "student"
+      ],
+      "native_row_sha256": "e882322d87f422cd92f70a11d78e58a89b6a48a243e96aa898651472c03d847b",
+      "population_fingerprint": "e882322d87f422cd",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2016
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20160720203118id_/http://www.lti.cs.cmu.edu:80/directory/students/current/all?page=7",
+              "sha256": "f2b951b0fc0efac0636951cee8433b9ca3e7cfd86467af0b4d3320ff832cc27b",
+              "original_recovered": true,
+              "source_receipt_reference": "f2b951b0fc0efac0636951cee8433b9ca3e7cfd86467af0b4d3320ff832cc27b"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2022
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20220926163213id_/https://lti.cs.cmu.edu/directory/students/current/all?page=15",
+              "sha256": "00e4d4ebf26d728b14de025c869597c662ac3fdd76130d0a6d47bc803eeb80ee",
+              "original_recovered": false,
+              "source_receipt_reference": "00e4d4ebf26d728b14de025c869597c662ac3fdd76130d0a6d47bc803eeb80ee"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20230923105714id_/https://lti.cs.cmu.edu/directory/students/current/all?page=16",
+              "sha256": "4aa1b6c20daf206e761471638d501cd5029baf383d0629ecefaada21a12982ba",
+              "original_recovered": false,
+              "source_receipt_reference": "4aa1b6c20daf206e761471638d501cd5029baf383d0629ecefaada21a12982ba"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20231209212108id_/https://lti.cs.cmu.edu/directory/students/current/l?page=2",
+              "sha256": "362221f1f6859266744a431b3a1653f38856076c622d3264b8c0e6e4232bee0a",
+              "original_recovered": false,
+              "source_receipt_reference": "362221f1f6859266744a431b3a1653f38856076c622d3264b8c0e6e4232bee0a"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2016,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/28742744",
+              "sha256": "d37abc10bf93a757c31b0674a779382dba7582a034cba6addf03ac209fda5c90",
+              "original_recovered": true,
+              "source_receipt_reference": "d37abc10bf93a757c31b0674a779382dba7582a034cba6addf03ac209fda5c90"
+            },
+            {
+              "url": "https://lti.cmu.edu/people/students/liu-zhengzhong-hector.html",
+              "sha256": "9ab31789b21cc9d022884ca13a549ac1a02b5fcedb4ac0ff38b01be945548563",
+              "original_recovered": true,
+              "source_receipt_reference": "9ab31789b21cc9d022884ca13a549ac1a02b5fcedb4ac0ff38b01be945548563"
+            }
+          ]
+        },
+        {
+          "relation_index": 5,
+          "type": "academic_advising",
+          "role": "Student / alumnus",
+          "years": [
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://lti.cmu.edu/people/students/liu-zhengzhong-hector.html",
+              "sha256": "9ab31789b21cc9d022884ca13a549ac1a02b5fcedb4ac0ff38b01be945548563",
+              "original_recovered": true,
+              "source_receipt_reference": "9ab31789b21cc9d022884ca13a549ac1a02b5fcedb4ac0ff38b01be945548563"
+            }
+          ]
+        },
+        {
+          "relation_index": 6,
+          "type": "researched_advising",
+          "role": "student",
+          "years": [
+            2024,
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://doi.org/10.1184/R1/28742744.v1",
+              "sha256": "681de735e33129688e2fe6b7ad9231b8ab620d744ac74c5553afbbc8600ab029",
+              "original_recovered": false,
+              "source_receipt_reference": "681de735e33129688e2fe6b7ad9231b8ab620d744ac74c5553afbbc8600ab029"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {
+        "aliases": [
+          "Zhengzhong Liu",
+          "Zhengzhong Liu"
+        ]
+      },
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare28742744 Zhengzhong Liu Date2024-08-12 PhD/LTI adviser Teruko Mitamura. Actual2016 current LTI f2b951b0 names Zhengzhong Hector Liu, PhD programme and same adviser. Actual2026 individual9ab31789 remains generic Students/PhD label and mentions old Masters2014, no new doctorate date. Native2025/26 student/advising claims require stale/current-phase resolution, not degree-implies-absence. Old2022/23 snapshots and DOI carrier originals unavailable; reviewed native aliases disclose middle-name variant.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 45,
+      "key": "Todd Mowry | Pratik Pramod Fegade",
+      "native_person": "cmu_person_32e37a7a15dd15e7c473",
+      "native_name": "Pratik Pramod Fegade",
+      "roles_read": [
+        "phd_alumnus"
+      ],
+      "native_row_sha256": "4d7af854cb27483a27c1e3809b200d3fe3777728597379970578545a36ef8d64",
+      "population_fingerprint": "4d7af854cb27483a",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2022
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/21859902",
+              "sha256": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953",
+              "original_recovered": true,
+              "source_receipt_reference": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2022
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/21859902",
+              "sha256": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953",
+              "original_recovered": true,
+              "source_receipt_reference": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953"
+            }
+          ]
+        },
+        {
+          "relation_index": 2,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2022
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/21859902",
+              "sha256": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953",
+              "original_recovered": true,
+              "source_receipt_reference": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953"
+            }
+          ]
+        },
+        {
+          "relation_index": 3,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2022
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/21859902",
+              "sha256": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953",
+              "original_recovered": true,
+              "source_receipt_reference": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953"
+            }
+          ]
+        },
+        {
+          "relation_index": 4,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2022
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/21859902",
+              "sha256": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953",
+              "original_recovered": true,
+              "source_receipt_reference": "bd61f5b689555ccb2e779fb09d402bc9e2d009b9a8739cf52eea17c15766d953"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Figshare21859902 Pratik Fegade Date2023-01-04 PhD/CSD advisers Tianqi Chen, Phillip B. Gibbons and Todd C. Mowry. Native2022 may be an earlier real defence/student period, but this original proves a typed2023 issue event only; no independent2022 own proof read, so hold timing rather than falsely call2022 nonmembership.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 46,
+      "key": "Tuomas Sandholm | Robin Schmucker",
+      "native_person": "cmu_person_e71395102a304ec22784",
+      "native_name": "Robin Schmucker",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "76483ef558a63f506dffcd34f22dadfa16493b6a60f4ae46021f2004db5f7c64",
+      "population_fingerprint": "76483ef558a63f50",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "academic_advising",
+          "role": null,
+          "years": [
+            2019
+          ],
+          "source_bindings": [
+            {
+              "url": "https://web.archive.org/web/20190823032928id_/https://www.ml.cmu.edu/people/phd-students-old.html",
+              "sha256": "b37ef6db26759e39b0a341576a89b0770b6a03cda453153df07919345207dfb1",
+              "original_recovered": false,
+              "source_receipt_reference": "b37ef6db26759e39b0a341576a89b0770b6a03cda453153df07919345207dfb1"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "UNVERIFIABLE",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Four-source reader found exact Robin Schmucker2021 MLD card naming Tom Mitchell; this does not contradict possible additional historical Sandholm supervision. No positive native2019 Sandholm source recovered; missing b37 and foreign adviser evidence are not nonmembership proof. Preserve unresolved identity/old claim pending own host/date evidence.",
+      "four_source_report_case_reference": 46
+    },
+    {
+      "sample_index_zero_based": 47,
+      "key": "Victoria A. Webster-Wood | Saul Schaffer",
+      "native_person": "ext:cmu:saul-schaffer",
+      "native_name": "Saul Schaffer",
+      "roles_read": [
+        "phd"
+      ],
+      "native_row_sha256": "17490000930a493a0136e855bc2400344b8422606e5c301f11c25374621387e6",
+      "population_fingerprint": "17490000930a493a",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_membership",
+          "role": "phd",
+          "years": [
+            2024,
+            2024
+          ],
+          "source_bindings": [
+            {
+              "url": "https://engineering.cmu.edu/borg/directory/index.html",
+              "sha256": "225718ab6543426ad25de3003f97c6efabd23507cd55fef5eb07e43a4bb0f9ec",
+              "original_recovered": true,
+              "source_receipt_reference": "225718ab6543426ad25de3003f97c6efabd23507cd55fef5eb07e43a4bb0f9ec"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Own BORG roster PhD alumni Saul Schaffer (Summer2024,first position after CMU LLNL). Supports2024 lab PhD membership with role PhD; no EPFL/foreign degree or personal-exclusive-adviser inference. Generic membership relation matches source.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 48,
+      "key": "Zachary Chase Lipton | Helen Zhou",
+      "native_person": "cmu_person_ca1519d10edb5db28b5f",
+      "native_name": "Helen Zhou",
+      "roles_read": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "native_row_sha256": "161eff5caf1de9b016a778fc58b71d502f021c83ba54d95be096937ba6bbc02f",
+      "population_fingerprint": "161eff5caf1de9b0",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2019,
+            2023,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/24990780",
+              "sha256": "39ebadcaaff851d9268571a5f1b164d07cdbba4b7b2a796fe92ea867220630c7",
+              "original_recovered": true,
+              "source_receipt_reference": "39ebadcaaff851d9268571a5f1b164d07cdbba4b7b2a796fe92ea867220630c7"
+            }
+          ]
+        },
+        {
+          "relation_index": 1,
+          "type": "source_advising_context",
+          "role": null,
+          "years": [
+            2019,
+            2023,
+            2026
+          ],
+          "source_bindings": [
+            {
+              "url": "https://api.figshare.com/v2/articles/24990780",
+              "sha256": "39ebadcaaff851d9268571a5f1b164d07cdbba4b7b2a796fe92ea867220630c7",
+              "original_recovered": true,
+              "source_receipt_reference": "39ebadcaaff851d9268571a5f1b164d07cdbba4b7b2a796fe92ea867220630c7"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "fail",
+      "finding_kind": "SOURCE_PROVEN_ROLE_OR_DATE_ERROR",
+      "source_proven_scientific_error": true,
+      "source_facts_and_qualification": "Figshare24990780 Helen Zhou Date2023-12-20 PhD/MLD adviser Zachary Lipton, posted2024-01-19. Native2019 and2026 require independent actual membership proof; neither degree publication nor capture supports those periods. Preserve2023 event and genuinely sourced earlier observations.",
+      "four_source_report_case_reference": null
+    },
+    {
+      "sample_index_zero_based": 49,
+      "key": "Zico Kolter | Guarav Manek",
+      "native_person": "cmu_person_23692a05ade27595c46b",
+      "native_name": "Guarav Manek",
+      "roles_read": [
+        "phd"
+      ],
+      "native_row_sha256": "955fe8b5c5e4c6b32d01670c3cdd1d1876a6a610eddcb7cd83faa9d54fcdc034",
+      "population_fingerprint": "955fe8b5c5e4c6b3",
+      "every_native_relation_read": true,
+      "relations_read": [
+        {
+          "relation_index": 0,
+          "type": "researched_advising",
+          "role": "phd",
+          "years": [
+            2023,
+            2023
+          ],
+          "source_bindings": [
+            {
+              "url": "http://reports-archive.adm.cs.cmu.edu/anon/2023/abstracts/23-103.html",
+              "sha256": "02084305e14135760b31f60b55e89e3f5e1825b913ffcc91039697de5c08839a",
+              "original_recovered": true,
+              "source_receipt_reference": "02084305e14135760b31f60b55e89e3f5e1825b913ffcc91039697de5c08839a"
+            }
+          ]
+        }
+      ],
+      "identity_fields_read": {},
+      "verdict": "pass",
+      "finding_kind": "POSITIVE_SOURCE_SUPPORTED",
+      "source_proven_scientific_error": false,
+      "source_facts_and_qualification": "Exact CS report02084305 literally author Guarav Manek, PhD Thesis April2023, J. Zico Kolter(Chair), David Held, Deepak Pathak, Sergey Levin(Berkeley). Native literal spelling matches source; no guessed Gaurav correction. Academic committee context preserved, no exclusive personal-adviser inference.",
+      "four_source_report_case_reference": null
+    }
+  ],
+  "audit_accepted": false,
+  "private_audit_record_pending": false,
+  "scientific_inputs_changed": false,
+  "native_written": false,
+  "draw_or_seed_changed": false,
+  "no_methods_full_theses_or_abstracts_used_for_judgments": true,
+  "qualification": "Source-proven errors and positive-verification gaps are distinct. A fail tagged UNVERIFIABLE is an incomplete positive verification, not a finding of false membership. Baseline cannot be accepted under either the six proven errors or remaining proof limits. This report gives no authority to remove people or unverified episodes; exact repairs require separate frozen proposals and independent review.",
+  "private_audit_record": {
+    "store": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/audit-stores/cmu/evidence.sqlite",
+    "audit_run_id": 13,
+    "before_runs": 12,
+    "after_runs": 13,
+    "all_prior_runs_byte_equal": true,
+    "before_backup": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/audit-history/native-build1-before-independent-student50.sqlite",
+    "before_backup_sha256": "35bb87dc0253046a80f8e02078c104493acd22d928d04df245e479444f0b911b",
+    "new_doc_sha256": "5a9c15420d437db082748c3c420a238f89fe90588b0d8a6a7e28dcb7b6290f7e",
+    "reviewer": "codex-epfl-v2-recall-review-20261220",
+    "counts": {
+      "source_proven_scientific_failures": 6,
+      "UNVERIFIABLE_verification_failures_not_nonmembership": 14,
+      "positive_pass": 30
+    },
+    "accepted": false
+  }
+}
