@@ -73,7 +73,6 @@
   "James Delgrande",
   "Jan Kietzmann",
   "Jason Jiacheng Wang",
-  "Jason Peng",
   "Jean-François Bégin",
   "Jian Pei",
   "Jiangchuan Liu",
@@ -192,7 +191,6 @@
   "Tianzheng Wang",
   "Tim Swartz",
   "Urs Ribary",
-  "Uwe Glaesser",
   "Uwe Glässer",
   "Valentine Kabanets",
   "WUYANG Chen",
@@ -5788,96 +5786,179 @@
   },
   {
    "pi": "Uwe Glässer",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-12-18T23:03:46+00:00",
+   "audited_at": "2026-12-19T01:28:42+00:00",
    "checks": [
     {
      "source": "department_listing",
-     "url": "https://www.sfu.ca/computing/people/faculty.html",
-     "at": "2026-12-18T22:33:29+00:00",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty.html",
+     "at": "2026-12-19T01:17:49+00:00",
      "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20240302102325id_/https://www.sfu.ca/computing/people/faculty.html",
-     "sha256": "0a2dce6eb84ab73c9e4fc8a86597389317adcbcdda682d2f8d4b08b3463d7207",
+     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html",
+     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
      "retained_source": "school-captures.sqlite:captures",
-     "source_url": "https://web.archive.org/web/20240302102325id_/https://www.sfu.ca/computing/people/faculty.html"
+     "source_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
     },
     {
      "source": "department_listing_link",
-     "url": "http://www.cs.sfu.ca/~glaesser/",
-     "at": "2026-12-18T22:33:29+00:00",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
+     "at": "2026-12-19T01:17:50+00:00",
      "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://www.sfu.ca/computing/people/faculty.html"
+     "anchor": "Glaesser, Uwe",
+     "on": "https://www.sfu.ca/fas/computing/people/faculty.html",
+     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
+     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
+     "at": "2026-12-19T01:17:51+00:00",
+     "result": "ok",
+     "sha256": "a896fd8f3d0602d858145c6a084887c8b7775d2ffe81e3781984fa013aee898d"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.cs.sfu.ca/~glaesser/",
+     "at": "2026-12-19T01:17:51+00:00",
+     "result": "listed",
+     "anchor": "www.cs.sfu.ca/~glaesser/",
+     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html"
     },
     {
      "source": "dblp_person_url",
      "url": null,
-     "at": "2026-12-18T22:33:31+00:00",
+     "at": "2026-12-19T01:17:51+00:00",
      "result": "no_dblp_person"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-12-18T22:33:31+00:00",
+     "at": "2026-12-19T01:17:51+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-12-18T22:33:31+00:00",
+     "at": "2026-12-19T01:17:51+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
-     "url": "http://www.cs.sfu.ca/~glaesser/",
-     "at": "2026-12-18T23:03:46+00:00",
-     "result": "ok_wayback",
-     "via": "department_listing_link",
+     "url": "https://www.cs.sfu.ca/~glaesser/",
+     "at": "2026-12-19T01:28:39+00:00",
+     "result": "does_not_name_pi_kept_strong_source",
+     "via": "school_profile_link",
      "capture_url": "https://web.archive.org/web/20180826145022id_/http://www.cs.sfu.ca:80/~glaesser/",
      "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
      "final_url": "https://web.archive.org/web/20180826145022id_/http://www.cs.sfu.ca:80/~glaesser/"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
+     "at": "2026-12-19T01:28:39+00:00",
+     "result": "ok",
+     "via": "department_listing_link",
+     "sha256": "a896fd8f3d0602d858145c6a084887c8b7775d2ffe81e3781984fa013aee898d"
+    },
+    {
+     "source": "people_link",
+     "url": "https://www.sfu.ca/fas/computing/people.html",
+     "at": "2026-12-19T01:28:40+00:00",
+     "result": "ok",
+     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
+     "sha256": "3a1a7c059eae4aac14c87ef996b0ada34bf5940e5b85d5dc75b5567746812fd9"
+    },
+    {
+     "source": "people_link",
+     "url": "https://www.sfu.ca/fas/computing/current-students.html",
+     "at": "2026-12-19T01:28:41+00:00",
+     "result": "ok",
+     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
+     "sha256": "81fbfcd86cc724cd71bcd2394d8380ecd9ad8150d3c6d2a3c7e868cca3c6002d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
+     "at": "2026-12-20T13:45:36+00:00",
+     "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
+     "name_quote": "Uwe Glässer, Professor, Computing Science, SFU",
+     "tie_quote": "Uwe Glässer, Professor, Computing Science, SFU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader."
     }
    ],
    "places_checked": [
-    "candidate_site:ok_wayback",
+    "candidate_site:does_not_name_pi_kept_strong_source",
+    "candidate_site:ok",
     "department_listing:ok_wayback",
-    "department_listing_link:listed"
+    "department_listing_link:listed",
+    "people_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-18T23:03:46+00:00",
-   "students_page_status": "no_people_section",
+   "checked_at": "2026-12-19T01:28:41+00:00",
+   "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.cs.sfu.ca/~glaesser/",
+   "url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
    "kind": "pi_homepage",
-   "people_page": null,
+   "people_page": "https://www.sfu.ca/fas/computing/people.html",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.sfu.ca/computing/people/faculty.html",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://www.sfu.ca/fas/computing/people/faculty.html",
    "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
    "evidence": {
-    "url": "https://www.cs.sfu.ca/~glaesser/",
-    "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
-    "quote": "Uwe Glässer Software Technology Everything is vague to a degree you do",
-    "capture_url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/"
+    "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
+    "sha256": "a896fd8f3d0602d858145c6a084887c8b7775d2ffe81e3781984fa013aee898d",
+    "quote": "ads & Researchers Guides & Tips Print, Photocopy & Scan Uwe Glaesser Professor Computing Science glaesser@sfu.ca www.cs.sfu.ca/~"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://www.cs.sfu.ca/~glaesser/",
-     "at": "2026-12-18T22:33:29+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://www.sfu.ca/computing/people/faculty.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
+     "at": "2026-12-20T13:45:36+00:00",
+     "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
+     "name_quote": "Uwe Glässer, Professor, Computing Science, SFU",
+     "tie_quote": "Uwe Glässer, Professor, Computing Science, SFU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader."
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "verified": true,
-   "verification_quote": "uwe glasser software technology everything is vague to degree you do not realize till you h"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Uwe Glässer, Professor, Computing Science, SFU') the full-name verifier cannot match; official source https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html binds it to the registered person ('Uwe Glaesser'). Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader.",
+    "selected_url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
+    "selected_sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
+    "name_quote": "Uwe Glässer, Professor, Computing Science, SFU",
+    "tie_quote": "Uwe Glässer, Professor, Computing Science, SFU",
+    "binding_source": {
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
+     "sha256": "a896fd8f3d0602d858145c6a084887c8b7775d2ffe81e3781984fa013aee898d",
+     "quote": "Uwe Glaesser"
+    }
+   },
+   "verification_quote": "Uwe Glässer, Professor, Computing Science, SFU",
+   "preserved_review_on_refresh": true,
+   "alias_of": "Uwe Glaesser"
   },
   {
    "pi": "Mohamed Hefeeda",
@@ -20952,103 +21033,176 @@
    "preserved_review_on_refresh": true
   },
   {
-   "pi": "Jason Peng",
+   "pi": "Xue Bin Jason Peng",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-12-19T06:01:51+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-19T19:45:29+00:00",
    "checks": [
     {
      "source": "department_listing",
-     "url": "https://www.sfu.ca/computing/people/faculty.html",
-     "at": "2026-12-19T05:59:56+00:00",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty.html",
+     "at": "2026-12-19T19:45:25+00:00",
      "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20240302102325id_/https://www.sfu.ca/computing/people/faculty.html",
-     "sha256": "0a2dce6eb84ab73c9e4fc8a86597389317adcbcdda682d2f8d4b08b3463d7207",
+     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html",
+     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
      "retained_source": "school-captures.sqlite:captures",
-     "source_url": "https://web.archive.org/web/20240302102325id_/https://www.sfu.ca/computing/people/faculty.html"
+     "source_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
     },
     {
      "source": "department_listing_link",
-     "url": "https://xbpeng.github.io/",
-     "at": "2026-12-19T05:59:57+00:00",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+     "at": "2026-12-19T19:45:26+00:00",
      "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://www.sfu.ca/computing/people/faculty.html"
+     "anchor": "Peng, Xue Bin Jason",
+     "on": "https://www.sfu.ca/fas/computing/people/faculty.html",
+     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
+     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
+    },
+    {
+     "source": "school_profile",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+     "at": "2026-12-19T19:45:28+00:00",
+     "result": "ok",
+     "sha256": "9215fe59b09691525e85578184287ce717ad4b17c774ace9a37d307192fc1874"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://xbpeng.github.io/",
+     "at": "2026-12-19T19:45:28+00:00",
+     "result": "listed",
+     "anchor": "xbpeng.github.io/",
+     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html"
     },
     {
      "source": "dblp_person_url",
      "url": null,
-     "at": "2026-12-19T06:00:03+00:00",
+     "at": "2026-12-19T19:45:28+00:00",
      "result": "no_dblp_person"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-12-19T06:00:03+00:00",
+     "at": "2026-12-19T19:45:28+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-12-19T06:00:03+00:00",
+     "at": "2026-12-19T19:45:28+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "https://xbpeng.github.io/",
-     "at": "2026-12-19T06:01:02+00:00",
+     "at": "2026-12-19T19:45:28+00:00",
      "result": "ok",
-     "via": "department_listing_link",
+     "via": "school_profile_link",
      "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15"
     },
     {
-     "source": "people_link",
-     "url": "https://xbpeng.github.io/team",
-     "at": "2026-12-19T06:01:44+00:00",
+     "source": "candidate_site",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+     "at": "2026-12-19T19:45:28+00:00",
      "result": "ok",
-     "on": "https://xbpeng.github.io/",
-     "sha256": "2c9eda063e2937164a9597e2d8025506af968ab8babd64ca92730f0da8fac577"
+     "via": "department_listing_link",
+     "sha256": "9215fe59b09691525e85578184287ce717ad4b17c774ace9a37d307192fc1874"
+    },
+    {
+     "source": "people_link",
+     "url": "https://www.sfu.ca/fas/computing/people.html",
+     "at": "2026-12-19T19:45:29+00:00",
+     "result": "ok",
+     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+     "sha256": "3a1a7c059eae4aac14c87ef996b0ada34bf5940e5b85d5dc75b5567746812fd9"
+    },
+    {
+     "source": "people_link",
+     "url": "https://www.sfu.ca/fas/computing/current-students.html",
+     "at": "2026-12-19T19:45:29+00:00",
+     "result": "ok",
+     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+     "sha256": "81fbfcd86cc724cd71bcd2394d8380ecd9ad8150d3c6d2a3c7e868cca3c6002d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xbpeng.github.io/",
+     "at": "2026-12-20T13:45:36+00:00",
+     "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
+     "name_quote": "Xue Bin (Jason) Peng",
+     "tie_quote": "Scholar GitHub X I'm an Assistant Professor at Simon Fraser University (SFU) and a Research Scientist at",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html (sha 9215fe59b096) links 'xbpeng.github.io/' next to this person to https://xbpeng.github.io/."
     }
    ],
    "places_checked": [
     "candidate_site:ok",
     "department_listing:ok_wayback",
     "department_listing_link:listed",
-    "people_link:ok"
+    "people_link:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-19T06:01:44+00:00",
+   "checked_at": "2026-12-19T19:45:29+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://xbpeng.github.io/",
-   "kind": "lab_site",
-   "people_page": "https://xbpeng.github.io/team",
+   "kind": "pi_homepage",
+   "people_page": "https://www.sfu.ca/fas/computing/people.html",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.sfu.ca/computing/people/faculty.html",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://www.sfu.ca/fas/computing/people/faculty.html",
    "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
    "evidence": {
-    "url": "https://xbpeng.github.io/",
-    "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
-    "quote": "Xue Bin (Jason) Peng Xue Bin (Jason) Peng Home Team Teaching Art Xue Bin (Jason)"
+    "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+    "sha256": "9215fe59b09691525e85578184287ce717ad4b17c774ace9a37d307192fc1874",
+    "quote": "Jason Peng - School of Computing Science - Simon Fraser University Ski"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://xbpeng.github.io/",
-     "at": "2026-12-19T05:59:57+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://www.sfu.ca/computing/people/faculty.html"
+     "at": "2026-12-20T13:45:36+00:00",
+     "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
+     "name_quote": "Xue Bin (Jason) Peng",
+     "tie_quote": "Scholar GitHub X I'm an Assistant Professor at Simon Fraser University (SFU) and a Research Scientist at",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Coordinator ownership review, not independent (retain): The official page https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html (sha 9215fe59b096) links 'xbpeng.github.io/' next to this person to https://xbpeng.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "xue bin jason peng xue bin jason peng home team teaching art xue bin jason peng email cv scholar g"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html (sha 9215fe59b096) links 'xbpeng.github.io/' next to this person to https://xbpeng.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://xbpeng.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "Xue Bin (Jason) Peng",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Xue Bin (Jason) Peng') the full-name verifier cannot match; official source https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html binds it to the registered person ('Xue Bin Jason Peng'). The official page https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html (sha 9215fe59b096) links 'xbpeng.github.io/' next to this person to https://xbpeng.github.io/.",
+    "selected_url": "https://xbpeng.github.io/",
+    "selected_sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
+    "name_quote": "Xue Bin (Jason) Peng",
+    "tie_quote": "Scholar GitHub X I'm an Assistant Professor at Simon Fraser University (SFU) and a Research Scientist at",
+    "binding_source": {
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+     "sha256": "9215fe59b09691525e85578184287ce717ad4b17c774ace9a37d307192fc1874",
+     "quote": "Xue Bin Jason Peng"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ö. Nilay Yalçin",
@@ -22933,353 +23087,6 @@
    "evidence_gaps": [],
    "verified": true,
    "verification_quote": "linyi li school of computing science simon fraser university skip to content skip to mai"
-  },
-  {
-   "pi": "Uwe Glaesser",
-   "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-12-19T01:28:42+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty.html",
-     "at": "2026-12-19T01:17:49+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html",
-     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
-     "retained_source": "school-captures.sqlite:captures",
-     "source_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
-     "at": "2026-12-19T01:17:50+00:00",
-     "result": "listed",
-     "anchor": "Glaesser, Uwe",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
-     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
-     "at": "2026-12-19T01:17:51+00:00",
-     "result": "ok",
-     "sha256": "a896fd8f3d0602d858145c6a084887c8b7775d2ffe81e3781984fa013aee898d"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www.cs.sfu.ca/~glaesser/",
-     "at": "2026-12-19T01:17:51+00:00",
-     "result": "listed",
-     "anchor": "www.cs.sfu.ca/~glaesser/",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-19T01:17:51+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-19T01:17:51+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-19T01:17:51+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://www.cs.sfu.ca/~glaesser/",
-     "at": "2026-12-19T01:28:39+00:00",
-     "result": "does_not_name_pi_kept_strong_source",
-     "via": "school_profile_link",
-     "capture_url": "https://web.archive.org/web/20180826145022id_/http://www.cs.sfu.ca:80/~glaesser/",
-     "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
-     "final_url": "https://web.archive.org/web/20180826145022id_/http://www.cs.sfu.ca:80/~glaesser/"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
-     "at": "2026-12-19T01:28:39+00:00",
-     "result": "ok",
-     "via": "department_listing_link",
-     "sha256": "a896fd8f3d0602d858145c6a084887c8b7775d2ffe81e3781984fa013aee898d"
-    },
-    {
-     "source": "people_link",
-     "url": "https://www.sfu.ca/fas/computing/people.html",
-     "at": "2026-12-19T01:28:40+00:00",
-     "result": "ok",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
-     "sha256": "3a1a7c059eae4aac14c87ef996b0ada34bf5940e5b85d5dc75b5567746812fd9"
-    },
-    {
-     "source": "people_link",
-     "url": "https://www.sfu.ca/fas/computing/current-students.html",
-     "at": "2026-12-19T01:28:41+00:00",
-     "result": "ok",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
-     "sha256": "81fbfcd86cc724cd71bcd2394d8380ecd9ad8150d3c6d2a3c7e868cca3c6002d"
-    },
-    {
-     "source": "web_search_reviewed",
-     "url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
-     "at": "2026-12-20T13:45:36+00:00",
-     "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
-     "name_quote": "Uwe Glässer, Professor, Computing Science, SFU",
-     "tie_quote": "Uwe Glässer, Professor, Computing Science, SFU",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-19",
-     "note": "Coordinator ownership review, not independent (retain): Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader."
-    }
-   ],
-   "places_checked": [
-    "candidate_site:does_not_name_pi_kept_strong_source",
-    "candidate_site:ok",
-    "department_listing:ok_wayback",
-    "department_listing_link:listed",
-    "people_link:ok",
-    "school_profile:ok",
-    "school_profile_link:listed"
-   ],
-   "checked_at": "2026-12-19T01:28:41+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
-   "kind": "pi_homepage",
-   "people_page": "https://www.sfu.ca/fas/computing/people.html",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "web_search_reviewed",
-   "listed_on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-   "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
-   "evidence": {
-    "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
-    "sha256": "a896fd8f3d0602d858145c6a084887c8b7775d2ffe81e3781984fa013aee898d",
-    "quote": "ads & Researchers Guides & Tips Print, Photocopy & Scan Uwe Glaesser Professor Computing Science glaesser@sfu.ca www.cs.sfu.ca/~"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
-     "at": "2026-12-20T13:45:36+00:00",
-     "sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
-     "name_quote": "Uwe Glässer, Professor, Computing Science, SFU",
-     "tie_quote": "Uwe Glässer, Professor, Computing Science, SFU",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-19",
-     "note": "Coordinator ownership review, not independent (retain): Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader."
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
-    "rejected_url": null
-   },
-   "retained_review": {
-    "reviewer": "claude-s3-all-1219-apply",
-    "reviewed_on": "2026-12-19",
-    "why": "Owned page names the PI by a short form ('Uwe Glässer, Professor, Computing Science, SFU') the full-name verifier cannot match; official source https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html binds it to the registered person ('Uwe Glaesser'). Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader.",
-    "selected_url": "https://web.archive.org/web/20260513104213id_/https://www.cs.sfu.ca/~glaesser/",
-    "selected_sha256": "a2a4363a7c12107be1cdf3166975e1cbc201ce3839d8ce5090f8c7cc493b42c1",
-    "name_quote": "Uwe Glässer, Professor, Computing Science, SFU",
-    "tie_quote": "Uwe Glässer, Professor, Computing Science, SFU",
-    "binding_source": {
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/uwe-glasser.html",
-     "sha256": "a896fd8f3d0602d858145c6a084887c8b7775d2ffe81e3781984fa013aee898d",
-     "quote": "Uwe Glaesser"
-    }
-   },
-   "verification_quote": "Uwe Glässer, Professor, Computing Science, SFU",
-   "preserved_review_on_refresh": true
-  },
-  {
-   "pi": "Xue Bin Jason Peng",
-   "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-12-19T19:45:29+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty.html",
-     "at": "2026-12-19T19:45:25+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html",
-     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
-     "retained_source": "school-captures.sqlite:captures",
-     "source_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
-     "at": "2026-12-19T19:45:26+00:00",
-     "result": "listed",
-     "anchor": "Peng, Xue Bin Jason",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
-     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
-     "at": "2026-12-19T19:45:28+00:00",
-     "result": "ok",
-     "sha256": "9215fe59b09691525e85578184287ce717ad4b17c774ace9a37d307192fc1874"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://xbpeng.github.io/",
-     "at": "2026-12-19T19:45:28+00:00",
-     "result": "listed",
-     "anchor": "xbpeng.github.io/",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-19T19:45:28+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-19T19:45:28+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-19T19:45:28+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://xbpeng.github.io/",
-     "at": "2026-12-19T19:45:28+00:00",
-     "result": "ok",
-     "via": "school_profile_link",
-     "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
-     "at": "2026-12-19T19:45:28+00:00",
-     "result": "ok",
-     "via": "department_listing_link",
-     "sha256": "9215fe59b09691525e85578184287ce717ad4b17c774ace9a37d307192fc1874"
-    },
-    {
-     "source": "people_link",
-     "url": "https://www.sfu.ca/fas/computing/people.html",
-     "at": "2026-12-19T19:45:29+00:00",
-     "result": "ok",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
-     "sha256": "3a1a7c059eae4aac14c87ef996b0ada34bf5940e5b85d5dc75b5567746812fd9"
-    },
-    {
-     "source": "people_link",
-     "url": "https://www.sfu.ca/fas/computing/current-students.html",
-     "at": "2026-12-19T19:45:29+00:00",
-     "result": "ok",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
-     "sha256": "81fbfcd86cc724cd71bcd2394d8380ecd9ad8150d3c6d2a3c7e868cca3c6002d"
-    },
-    {
-     "source": "web_search_reviewed",
-     "url": "https://xbpeng.github.io/",
-     "at": "2026-12-20T13:45:36+00:00",
-     "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
-     "name_quote": "Xue Bin (Jason) Peng",
-     "tie_quote": "Scholar GitHub X I'm an Assistant Professor at Simon Fraser University (SFU) and a Research Scientist at",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-19",
-     "note": "Coordinator ownership review, not independent (retain): The official page https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html (sha 9215fe59b096) links 'xbpeng.github.io/' next to this person to https://xbpeng.github.io/."
-    }
-   ],
-   "places_checked": [
-    "candidate_site:ok",
-    "department_listing:ok_wayback",
-    "department_listing_link:listed",
-    "people_link:ok",
-    "school_profile:ok",
-    "school_profile_link:listed"
-   ],
-   "checked_at": "2026-12-19T19:45:29+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://xbpeng.github.io/",
-   "kind": "pi_homepage",
-   "people_page": "https://www.sfu.ca/fas/computing/people.html",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "web_search_reviewed",
-   "listed_on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-   "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
-   "evidence": {
-    "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
-    "sha256": "9215fe59b09691525e85578184287ce717ad4b17c774ace9a37d307192fc1874",
-    "quote": "Jason Peng - School of Computing Science - Simon Fraser University Ski"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://xbpeng.github.io/",
-     "at": "2026-12-20T13:45:36+00:00",
-     "sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
-     "name_quote": "Xue Bin (Jason) Peng",
-     "tie_quote": "Scholar GitHub X I'm an Assistant Professor at Simon Fraser University (SFU) and a Research Scientist at",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-19",
-     "note": "Coordinator ownership review, not independent (retain): The official page https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html (sha 9215fe59b096) links 'xbpeng.github.io/' next to this person to https://xbpeng.github.io/."
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Coordinator ownership review, not independent (retain): The official page https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html (sha 9215fe59b096) links 'xbpeng.github.io/' next to this person to https://xbpeng.github.io/.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://xbpeng.github.io/",
-    "rejected_url": null
-   },
-   "verification_quote": "Xue Bin (Jason) Peng",
-   "retained_review": {
-    "reviewer": "claude-s3-all-1219-apply",
-    "reviewed_on": "2026-12-19",
-    "why": "Owned page names the PI by a short form ('Xue Bin (Jason) Peng') the full-name verifier cannot match; official source https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html binds it to the registered person ('Xue Bin Jason Peng'). The official page https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html (sha 9215fe59b096) links 'xbpeng.github.io/' next to this person to https://xbpeng.github.io/.",
-    "selected_url": "https://xbpeng.github.io/",
-    "selected_sha256": "4a65e25a6c1a34265cdd62f9cc8092853acad4e97cd7795b0aa4972587bb0e15",
-    "name_quote": "Xue Bin (Jason) Peng",
-    "tie_quote": "Scholar GitHub X I'm an Assistant Professor at Simon Fraser University (SFU) and a Research Scientist at",
-    "binding_source": {
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
-     "sha256": "9215fe59b09691525e85578184287ce717ad4b17c774ace9a37d307192fc1874",
-     "quote": "Xue Bin Jason Peng"
-    }
-   },
-   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mohammad Tayebi",
