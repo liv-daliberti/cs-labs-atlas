@@ -7037,6 +7037,18 @@
      "url": "https://orcid.org/0000-0001-8730-5496/person.json",
      "at": "2026-12-19T20:50:49+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260902191300id_/http://www0.cs.ucl.ac.uk/staff/p.ohearn/",
+     "at": "2026-12-21T15:17:28+00:00",
+     "sha256": "3ee8135d691ae946c3f64d29a904918a20d140cef9f002bb8d717ce3469fbbf1",
+     "name_quote": "Peter O'Hearn",
+     "tie_quote": "a Professor at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; it states the UCL post."
     }
    ],
    "places_checked": [
@@ -7052,22 +7064,62 @@
    "checked_at": "2026-12-19T20:50:49+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://andrej.com/mathematicians/O/OHearn_Peter.html",
+   "url": "https://web.archive.org/web/20260902191300id_/http://www0.cs.ucl.ac.uk/staff/p.ohearn/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "8557dd6a9dc51ae831f76f05427f40fddf04e9a6cb2b37dfd370955e6ebf2a8e",
-   "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "sha256": "3ee8135d691ae946c3f64d29a904918a20d140cef9f002bb8d717ce3469fbbf1",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260902191300id_/http://www0.cs.ucl.ac.uk/staff/p.ohearn/",
+    "sha256": "3ee8135d691ae946c3f64d29a904918a20d140cef9f002bb8d717ce3469fbbf1",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260902191300id_/http://www0.cs.ucl.ac.uk/staff/p.ohearn/",
+     "at": "2026-12-21T15:17:28+00:00",
+     "sha256": "3ee8135d691ae946c3f64d29a904918a20d140cef9f002bb8d717ce3469fbbf1",
+     "name_quote": "Peter O'Hearn",
+     "tie_quote": "a Professor at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; it states the UCL post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "peter hearn peter hearn mathematical foundations of programming semantics birmingham may 20"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; it states the UCL post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://andrej.com/mathematicians/O/OHearn_Peter.html",
+    "rejected_url": null,
+    "evidence": {}
+   },
+   "verification_quote": "Peter O'Hearn",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form (\"Peter O'Hearn\") the full-name verifier cannot match; official source https://web.archive.org/web/20260902191300id_/http://www0.cs.ucl.ac.uk/staff/p.ohearn/ binds it to the registered person ('a Professor at University College London'). Archived copy of their own homepage; it states the UCL post.",
+    "selected_url": "https://web.archive.org/web/20260902191300id_/http://www0.cs.ucl.ac.uk/staff/p.ohearn/",
+    "selected_sha256": "3ee8135d691ae946c3f64d29a904918a20d140cef9f002bb8d717ce3469fbbf1",
+    "name_quote": "Peter O'Hearn",
+    "tie_quote": "a Professor at University College London",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260902191300id_/http://www0.cs.ucl.ac.uk/staff/p.ohearn/",
+     "sha256": "3ee8135d691ae946c3f64d29a904918a20d140cef9f002bb8d717ce3469fbbf1",
+     "quote": "a Professor at University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Massimiliano Pontil",
@@ -22096,6 +22148,18 @@
      "url": "https://orcid.org/0000-0001-7984-8909/person.json",
      "at": "2026-12-20T02:12:13+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261202041130id_/https://www.fil.ion.ucl.ac.uk/~karl/",
+     "at": "2026-12-21T15:17:28+00:00",
+     "sha256": "07db82e1084c3fba3e385586645db58311aeb3dbf2c9ebb3757bcc67f50a4311",
+     "name_quote": "Karl Friston",
+     "tie_quote": "Professor: Institute of Neurology, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; it states the UCL post."
     }
    ],
    "places_checked": [
@@ -22109,27 +22173,67 @@
    "checked_at": "2026-12-20T02:12:13+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.researcherid.com/rid/D-9230-2011",
+   "url": "https://web.archive.org/web/20261202041130id_/https://www.fil.ion.ucl.ac.uk/~karl/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "409b646e39bb8693b4320636fa763236ba9e5156087aa5332aee107d02d7a240",
+   "sha256": "07db82e1084c3fba3e385586645db58311aeb3dbf2c9ebb3757bcc67f50a4311",
    "evidence": {
-    "url": "http://www.researcherid.com/rid/D-9230-2011",
-    "sha256": "409b646e39bb8693b4320636fa763236ba9e5156087aa5332aee107d02d7a240",
-    "quote": "Karl Friston D-9230-2011 - ResearcherID.com ResearcherID.com Home Login",
-    "capture_url": "https://web.archive.org/web/20190328130528id_/http://www.researcherid.com/rid/D-9230-2011"
+    "url": "https://web.archive.org/web/20261202041130id_/https://www.fil.ion.ucl.ac.uk/~karl/",
+    "sha256": "07db82e1084c3fba3e385586645db58311aeb3dbf2c9ebb3757bcc67f50a4311",
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261202041130id_/https://www.fil.ion.ucl.ac.uk/~karl/",
+     "at": "2026-12-21T15:17:28+00:00",
+     "sha256": "07db82e1084c3fba3e385586645db58311aeb3dbf2c9ebb3757bcc67f50a4311",
+     "name_quote": "Karl Friston",
+     "tie_quote": "Professor: Institute of Neurology, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; it states the UCL post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "karl friston 9230 2011 researcherid com researcherid com home login search interactive map e"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; it states the UCL post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.researcherid.com/rid/D-9230-2011",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.researcherid.com/rid/D-9230-2011",
+     "sha256": "409b646e39bb8693b4320636fa763236ba9e5156087aa5332aee107d02d7a240",
+     "quote": "Karl Friston D-9230-2011 - ResearcherID.com ResearcherID.com Home Login",
+     "capture_url": "https://web.archive.org/web/20190328130528id_/http://www.researcherid.com/rid/D-9230-2011"
+    }
+   },
+   "verification_quote": "Karl Friston",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Karl Friston') the full-name verifier cannot match; official source https://web.archive.org/web/20261202041130id_/https://www.fil.ion.ucl.ac.uk/~karl/ binds it to the registered person ('Professor: Institute of Neurology, University College London'). Archived copy of their own homepage; it states the UCL post.",
+    "selected_url": "https://web.archive.org/web/20261202041130id_/https://www.fil.ion.ucl.ac.uk/~karl/",
+    "selected_sha256": "07db82e1084c3fba3e385586645db58311aeb3dbf2c9ebb3757bcc67f50a4311",
+    "name_quote": "Karl Friston",
+    "tie_quote": "Professor: Institute of Neurology, University College London",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20261202041130id_/https://www.fil.ion.ucl.ac.uk/~karl/",
+     "sha256": "07db82e1084c3fba3e385586645db58311aeb3dbf2c9ebb3757bcc67f50a4311",
+     "quote": "Professor: Institute of Neurology, University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ava Fatah gen. Schieck",
