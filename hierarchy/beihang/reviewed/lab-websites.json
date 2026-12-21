@@ -16502,6 +16502,18 @@
      "source_sha256": "a5f1e34f81c0eca0796e2fd099d1835caf2f67195bfd314c1436edaa5caef09e",
      "literal_href": "../../ALUMNI.htm",
      "review_context": "杨晨阳-WelComLab | ALUMNI | actual href=../../ALUMNI.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
+     "at": "2026-12-21T00:20:08+00:00",
+     "sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
+     "name_quote": "杨晨阳 (Yang, Chenyang) Professor",
+     "tie_quote": "Beihang University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the WelCom lab at Beihang EE; its people page lists them first and as the only full professor, so it is the group they lead; the lab site profile states their Beihang professorship."
     }
    ],
    "places_checked": [
@@ -16522,33 +16534,61 @@
    "people_page": "https://welcom.buaa.edu.cn/PEOPLE.htm",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
    "evidence": {
     "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
     "sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
-    "quote": "ebmaster Copyright ©2012 WelComLab PEOPLE 现有成员 Faculty 杨晨阳 (Yang, Chenyang) Professor 田亚飞 (Tian, Yafei) Associate Professor"
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
-     "on": "https://welcom.buaa.edu.cn/info/1019/7097.htm",
-     "at": "2026-12-13T11:32:00+00:00",
-     "result": "listed",
-     "anchor": "Home / homepage / lab navigation",
-     "source_sha256": "a5f1e34f81c0eca0796e2fd099d1835caf2f67195bfd314c1436edaa5caef09e",
-     "literal_href": "../../PEOPLE.htm",
-     "review_context": "杨晨阳-WelComLab | PEOPLE | actual href=../../PEOPLE.htm"
+     "at": "2026-12-21T00:20:08+00:00",
+     "sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
+     "name_quote": "杨晨阳 (Yang, Chenyang) Professor",
+     "tie_quote": "Beihang University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the WelCom lab at Beihang EE; its people page lists them first and as the only full professor, so it is the group they lead; the lab site profile states their Beihang professorship."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the WelCom lab at Beihang EE; its people page lists them first and as the only full professor, so it is the group they lead; the lab site profile states their Beihang professorship.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
+     "sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('杨晨阳 (Yang, Chenyang) Professor') the full-name verifier cannot match; official source https://welcom.buaa.edu.cn/info/1019/7097.htm binds it to the registered person ('Chenyang Yang is a full professor in the School of Electronics and Information Engineering, Beihang University (BUAA).'). Site of the WelCom lab at Beihang EE; its people page lists them first and as the only full professor, so it is the group they lead; the lab site profile states their Beihang professorship.",
+    "selected_url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
+    "selected_sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
+    "name_quote": "杨晨阳 (Yang, Chenyang) Professor",
+    "tie_quote": "Beihang University",
+    "binding_source": {
+     "url": "https://welcom.buaa.edu.cn/info/1019/7097.htm",
+     "sha256": "a5f1e34f81c0eca0796e2fd099d1835caf2f67195bfd314c1436edaa5caef09e",
+     "quote": "Chenyang Yang is a full professor in the School of Electronics and Information Engineering, Beihang University (BUAA)."
+    }
+   },
+   "verification_quote": "杨晨阳 (Yang, Chenyang) Professor",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jinzhi Lu",
@@ -17069,14 +17109,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://shi.buaa.edu.cn/wangzhihua/en/index.htm",
-     "at": "2026-12-11T23:58:06",
+     "at": "2026-12-21T00:20:08+00:00",
      "sha256": "6bdb918d4124041440a6e45c494c2b4ea567c94184c88993db0ce8385590f7d8",
-     "name_quote": "Wang Zhihua",
-     "tie_quote": "北京航空航天大学航空科学与工程学院教授",
-     "reviewer": "codex-eighth-five-measured-20261212",
+     "name_quote": "王治华 Personal Homepage",
+     "tie_quote": "王治华，北京航空航天大学航空科学与工程学院教授",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-13",
-     "note": "Exact existing native faculty-basis CMS homepage. Its literal title orders the existing name Wang Zhihua and its own profile states the Beihang professorship. No alias or identity merge inferred."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system (王治华 is Zhihua Wang: the census title quotes this sentence); it states the professorship in the School of Aeronautic Science and Engineering."
     }
    ],
    "places_checked": [
@@ -17110,21 +17150,21 @@
     {
      "source": "web_search_reviewed",
      "url": "https://shi.buaa.edu.cn/wangzhihua/en/index.htm",
-     "at": "2026-12-11T23:58:06",
+     "at": "2026-12-21T00:20:08+00:00",
      "sha256": "6bdb918d4124041440a6e45c494c2b4ea567c94184c88993db0ce8385590f7d8",
-     "name_quote": "Wang Zhihua",
-     "tie_quote": "北京航空航天大学航空科学与工程学院教授",
-     "reviewer": "codex-eighth-five-measured-20261212",
+     "name_quote": "王治华 Personal Homepage",
+     "tie_quote": "王治华，北京航空航天大学航空科学与工程学院教授",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-13",
-     "note": "Exact existing native faculty-basis CMS homepage. Its literal title orders the existing name Wang Zhihua and its own profile states the Beihang professorship. No alias or identity merge inferred."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system (王治华 is Zhihua Wang: the census title quotes this sentence); it states the professorship in the School of Aeronautic Science and Engineering."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Exact existing native faculty-basis CMS homepage. Its literal title orders the existing name Wang Zhihua and its own profile states the Beihang professorship. No alias or identity merge inferred.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system (王治华 is Zhihua Wang: the census title quotes this sentence); it states the professorship in the School of Aeronautic Science and Engineering.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -17136,7 +17176,22 @@
      "source": "web_search_reviewed"
     }
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('王治华 Personal Homepage') the full-name verifier cannot match; official source https://shi.buaa.edu.cn/wangzhihua/en/index.htm binds it to the registered person ('王治华，北京航空航天大学航空科学与工程学院教授'). Their own page on the Beihang faculty homepage system (王治华 is Zhihua Wang: the census title quotes this sentence); it states the professorship in the School of Aeronautic Science and Engineering.",
+    "selected_url": "https://shi.buaa.edu.cn/wangzhihua/en/index.htm",
+    "selected_sha256": "6bdb918d4124041440a6e45c494c2b4ea567c94184c88993db0ce8385590f7d8",
+    "name_quote": "王治华 Personal Homepage",
+    "tie_quote": "王治华，北京航空航天大学航空科学与工程学院教授",
+    "binding_source": {
+     "url": "https://shi.buaa.edu.cn/wangzhihua/en/index.htm",
+     "sha256": "6bdb918d4124041440a6e45c494c2b4ea567c94184c88993db0ce8385590f7d8",
+     "quote": "王治华，北京航空航天大学航空科学与工程学院教授"
+    }
+   },
+   "verification_quote": "王治华 Personal Homepage",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zulin Wang",
@@ -17475,6 +17530,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fshi.buaa.edu.cn%2Fyanxu%2Fzh_CN%2Findex.htm&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T11:36:13+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shi.buaa.edu.cn/yanxu/en/index.htm",
+     "at": "2026-12-21T00:20:08+00:00",
+     "sha256": "a8a77ac9bf7b1a1aab733560ea664069b6e37c3b65ea4e76532407d2a9ec2c1d",
+     "name_quote": "Yan Xu is a Professor",
+     "tie_quote": "Yan Xu is a Professor with the School of Electronic and Information Engineering at Beihang University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system; no other official page read links it, so the page itself binds it (it names them and their Beihang post)."
     }
    ],
    "places_checked": [
@@ -17494,21 +17561,61 @@
    "people_page": "https://shi.buaa.edu.cn/yanxu/en/index.htm",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "a8a77ac9bf7b1a1aab733560ea664069b6e37c3b65ea4e76532407d2a9ec2c1d",
    "evidence": {
     "url": "https://shi.buaa.edu.cn/yanxu/en/index.htm",
     "sha256": "a8a77ac9bf7b1a1aab733560ea664069b6e37c3b65ea4e76532407d2a9ec2c1d",
-    "quote": "北京航空航天大学主页平台系统 Yan Xu--Home--Home Home Research Field Open Course Research Projec"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shi.buaa.edu.cn/yanxu/en/index.htm",
+     "at": "2026-12-21T00:20:08+00:00",
+     "sha256": "a8a77ac9bf7b1a1aab733560ea664069b6e37c3b65ea4e76532407d2a9ec2c1d",
+     "name_quote": "Yan Xu is a Professor",
+     "tie_quote": "Yan Xu is a Professor with the School of Electronic and Information Engineering at Beihang University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system; no other official page read links it, so the page itself binds it (it names them and their Beihang post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yan xu home home home research field open course research project paper honor and rewa"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system; no other official page read links it, so the page itself binds it (it names them and their Beihang post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://shi.buaa.edu.cn/yanxu/en/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://shi.buaa.edu.cn/yanxu/en/index.htm",
+     "sha256": "a8a77ac9bf7b1a1aab733560ea664069b6e37c3b65ea4e76532407d2a9ec2c1d",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Yan Xu is a Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Yan Xu is a Professor') the full-name verifier cannot match; official source https://shi.buaa.edu.cn/yanxu/en/index.htm binds it to the registered person ('Yan Xu is a Professor with the School of Electronic and Information Engineering at Beihang University.'). Their own page on the Beihang faculty homepage system; no other official page read links it, so the page itself binds it (it names them and their Beihang post).",
+    "selected_url": "https://shi.buaa.edu.cn/yanxu/en/index.htm",
+    "selected_sha256": "a8a77ac9bf7b1a1aab733560ea664069b6e37c3b65ea4e76532407d2a9ec2c1d",
+    "name_quote": "Yan Xu is a Professor",
+    "tie_quote": "Yan Xu is a Professor with the School of Electronic and Information Engineering at Beihang University.",
+    "binding_source": {
+     "url": "https://shi.buaa.edu.cn/yanxu/en/index.htm",
+     "sha256": "a8a77ac9bf7b1a1aab733560ea664069b6e37c3b65ea4e76532407d2a9ec2c1d",
+     "quote": "Yan Xu is a Professor with the School of Electronic and Information Engineering at Beihang University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jie Chen",
