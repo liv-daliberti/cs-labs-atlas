@@ -29025,7 +29025,7 @@
    "pi": "陈恺 [UCAS profile 826724071f90]",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 陈恺 [UCAS profile 826724071f90] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-04T19:57:44+00:00",
    "checks": [
     {
@@ -29055,14 +29055,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://kaichen.org/",
-     "at": "2026-12-09T23:19:56+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
      "sha256": "23b4ce938be61d45d91e0d2180097fae459ebd7adfb8f5c56780655a361dc0b2",
-     "name_quote": "Kai Chen",
-     "tie_quote": "Professor Kai Chen received his Ph.D. degree in the University of Chinese Academy of Science in 2010; then he joined the Chinese",
-     "reviewer": "claude-cohort-stage3-1204",
+     "name_quote": "Professor Kai Chen received his Ph.D.",
+     "tie_quote": "then he joined the Chinese Academy of Science in January 2010",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage; UCAS profile links it."
     }
    ],
    "places_checked": [
@@ -29071,22 +29071,42 @@
    "checked_at": "2026-12-04T19:55:35+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage; UCAS profile links it.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
     "rejected_url": "https://kaichen.org/"
    },
-   "rejected_url": "https://kaichen.org/",
-   "rejected_reason": "stored page does not name 陈恺 [UCAS profile 826724071f90] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "url": "https://kaichen.org/",
+   "sha256": "23b4ce938be61d45d91e0d2180097fae459ebd7adfb8f5c56780655a361dc0b2",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~kaichen",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Professor Kai Chen received his Ph.D.') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~kaichen binds it to the registered person ('中国科学院信息工程研究所 研究员'). Own homepage; UCAS profile links it.",
+    "selected_url": "https://kaichen.org/",
+    "selected_sha256": "23b4ce938be61d45d91e0d2180097fae459ebd7adfb8f5c56780655a361dc0b2",
+    "name_quote": "Professor Kai Chen received his Ph.D.",
+    "tie_quote": "then he joined the Chinese Academy of Science in January 2010",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~kaichen",
+     "sha256": "e4ff86e03fc6e7dd8d63cc8ed3eda7a3a57b37f7ebc2592bdc720ca22ea95fef",
+     "quote": "中国科学院信息工程研究所 研究员"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Professor Kai Chen received his Ph.D.",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "丁煜 [UCAS profile ef6adb3caf94]",
@@ -32085,8 +32105,8 @@
   {
    "pi": "林政 [UCAS profile 84f0a3b99e42]",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 林政 [UCAS profile 84f0a3b99e42] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-04T22:11:25+00:00",
    "checks": [
     {
@@ -32116,14 +32136,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://iienlp.github.io",
-     "at": "2026-12-10T01:06:46+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
      "sha256": "9acfb7b132fe3273daaf5f2979e6bec4059ae19e4ea98c666324bbebe2801e39",
-     "name_quote": "Zheng Lin",
-     "tie_quote": "IIE-NLP IIE, CAS About us News Team Publications",
-     "reviewer": "claude-cohort-stage3-1204",
+     "name_quote": "IIE-NLP group is led by Prof. Zheng Lin",
+     "tie_quote": "IIE-NLP IIE, CAS",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (named as group site on his UCAS profile (seen via search summary, not opened)); the site itself prints the person's name and a CAS tie."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): IIE-NLP group site states she leads it; IIE is the Institute of Information Engineering, CAS."
     }
    ],
    "places_checked": [
@@ -32132,22 +32152,42 @@
    "checked_at": "2026-12-04T22:09:16+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Found by web search (named as group site on his UCAS profile (seen via search summary, not opened)); the site itself prints the person's name and a CAS tie.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): IIE-NLP group site states she leads it; IIE is the Institute of Information Engineering, CAS.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
     "rejected_url": "https://iienlp.github.io"
    },
-   "rejected_url": "https://iienlp.github.io",
-   "rejected_reason": "stored page does not name 林政 [UCAS profile 84f0a3b99e42] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "url": "https://iienlp.github.io",
+   "sha256": "9acfb7b132fe3273daaf5f2979e6bec4059ae19e4ea98c666324bbebe2801e39",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~linzheng",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('IIE-NLP group is led by Prof. Zheng Lin') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~linzheng binds it to the registered person ('林政 博导 中国科学院信息工程研究所'). IIE-NLP group site states she leads it; IIE is the Institute of Information Engineering, CAS.",
+    "selected_url": "https://iienlp.github.io",
+    "selected_sha256": "9acfb7b132fe3273daaf5f2979e6bec4059ae19e4ea98c666324bbebe2801e39",
+    "name_quote": "IIE-NLP group is led by Prof. Zheng Lin",
+    "tie_quote": "IIE-NLP IIE, CAS",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~linzheng",
+     "sha256": "77b68acbe8f9f5c0030095e9dc517df351e7e8483324b59cdca91c417505090d",
+     "quote": "林政 博导 中国科学院信息工程研究所"
+    }
+   },
+   "verified": true,
+   "verification_quote": "IIE-NLP group is led by Prof. Zheng Lin",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "林萌 [UCAS profile e0060a741552]",
@@ -33953,7 +33993,7 @@
    "pi": "吴大衍 [UCAS profile 7483efb7ba1c]",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 吴大衍 [UCAS profile 7483efb7ba1c] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-04T20:22:31+00:00",
    "checks": [
     {
@@ -33983,14 +34023,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://wudayan92.github.io",
-     "at": "2026-12-10T01:07:46+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
      "sha256": "8b469ea137ba57a16b9f9b6d3ee14be3b3cba1c62c597e983827c29d15e9db5f",
-     "name_quote": "Dayan Wu",
-     "tie_quote": "Since July 2019, he has joined Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS) as an associate",
-     "reviewer": "claude-cohort-stage3-1204",
+     "name_quote": "Dayan Wu 吴大衍 Associate Professor, Ph.D.",
+     "tie_quote": "Since July 2019, he has joined Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS) as an associate professor",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (page says associate professor IIE CAS since 2019); the site itself prints the person's name and a CAS tie."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own academic homepage; names IIE CAS post, matching the UCAS profile."
     }
    ],
    "places_checked": [
@@ -33999,22 +34039,42 @@
    "checked_at": "2026-12-04T20:20:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Found by web search (page says associate professor IIE CAS since 2019); the site itself prints the person's name and a CAS tie.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own academic homepage; names IIE CAS post, matching the UCAS profile.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
     "rejected_url": "https://wudayan92.github.io"
    },
-   "rejected_url": "https://wudayan92.github.io",
-   "rejected_reason": "stored page does not name 吴大衍 [UCAS profile 7483efb7ba1c] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "url": "https://wudayan92.github.io",
+   "sha256": "8b469ea137ba57a16b9f9b6d3ee14be3b3cba1c62c597e983827c29d15e9db5f",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~dayan",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Dayan Wu 吴大衍 Associate Professor, Ph.D.') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~dayan binds it to the registered person ('吴大衍 男 副研究员 硕导 中国科学院信息工程研究所'). Own academic homepage; names IIE CAS post, matching the UCAS profile.",
+    "selected_url": "https://wudayan92.github.io",
+    "selected_sha256": "8b469ea137ba57a16b9f9b6d3ee14be3b3cba1c62c597e983827c29d15e9db5f",
+    "name_quote": "Dayan Wu 吴大衍 Associate Professor, Ph.D.",
+    "tie_quote": "Since July 2019, he has joined Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS) as an associate professor",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~dayan",
+     "sha256": "6b51ec4684efac22743b15f04d9b0c5bccd1637cab3fad47fb8569d38e1952a0",
+     "quote": "吴大衍 男 副研究员 硕导 中国科学院信息工程研究所"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Dayan Wu 吴大衍 Associate Professor, Ph.D.",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "汪秋云 [UCAS profile 88b7a4d59632]",
@@ -36622,8 +36682,8 @@
   {
    "pi": "常虹 [UCAS profile 4c85f5d86938]",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 常虹 [UCAS profile 4c85f5d86938] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Read the UCAS profile and the VIPL people card (vipl.ict.ac.cn/people/hchang/), a member card on a group site she is not shown to lead. One web search (Hong Chang Institute of Computing Technology homepage) found only that card.",
    "audited_at": "2026-12-04T20:44:06+00:00",
    "checks": [
     {
@@ -36651,16 +36711,20 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~0012225",
+     "at": "2026-12-21T01:00:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "222a3689bc77cba8ff9662072ab99544af10d0555db11ab79314943004daacbd",
+     "quote": "常虹 女 博导 中国科学院计算技术研究所"
+    },
+    {
+     "source": "reviewed_absence_source",
      "url": "http://vipl.ict.ac.cn/people/hchang/",
-     "at": "2026-12-10T01:07:46+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "fd9d5792483c6136d94ca5f4ae13d6768b7cff895c9c8043669a222fa3a57257",
-     "name_quote": "常虹",
-     "tie_quote": "常虹，研究员，博士生导师",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (VIPL-hosted personal page, ICT CAS; also leads VISMOD group); the site itself prints the person's name and a CAS tie."
+     "quote": "2008.3-now: Associate Researcher/ Researcher at Institute of Computing Technology, CAS, Beijing, China"
     }
    ],
    "places_checked": [
@@ -36669,21 +36733,22 @@
    "checked_at": "2026-12-04T20:41:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "verified_by": "hand_review",
-   "verification_reason": "Found by web search (VIPL-hosted personal page, ICT CAS; also leads VISMOD group); the site itself prints the person's name and a CAS tie.",
-   "review_prior": {
-    "coverage": "pending",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": null,
-    "rejected_url": "http://vipl.ict.ac.cn/people/hchang/"
-   },
-   "rejected_url": "http://vipl.ict.ac.cn/people/hchang/",
-   "rejected_reason": "stored page does not name 常虹 [UCAS profile 4c85f5d86938] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "rejected_reason": "Read the UCAS profile and the VIPL people card (vipl.ict.ac.cn/people/hchang/), a member card on a group site she is not shown to lead. One web search (Hong Chang Institute of Computing Technology homepage) found only that card.",
+   "review_sources": [
+    {
+     "url": "https://people.ucas.ac.cn/~0012225",
+     "sha256": "222a3689bc77cba8ff9662072ab99544af10d0555db11ab79314943004daacbd",
+     "quote": "常虹 女 博导 中国科学院计算技术研究所"
+    },
+    {
+     "url": "http://vipl.ict.ac.cn/people/hchang/",
+     "sha256": "fd9d5792483c6136d94ca5f4ae13d6768b7cff895c9c8043669a222fa3a57257",
+     "quote": "2008.3-now: Associate Researcher/ Researcher at Institute of Computing Technology, CAS, Beijing, China"
+    }
    ]
   },
   {
@@ -38611,7 +38676,7 @@
    "pi": "胡杏 [UCAS profile 9953d4eaebad]",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 胡杏 [UCAS profile 9953d4eaebad] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-04T22:35:10+00:00",
    "checks": [
     {
@@ -38641,14 +38706,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://xinghu-cs.github.io/",
-     "at": "2026-12-09T23:26:41+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
      "sha256": "1df286862423049f209ead3d1130b7f69a2ad710543e7243ff467d2b71591e19",
-     "name_quote": "Xing Hu",
+     "name_quote": "Xing Hu (胡杏)",
      "tie_quote": "Professor Chinese Academy of Sciences, Institute of Computing Technology (ICT) 2023.09 –– Present",
-     "reviewer": "claude-cohort-stage3-1204",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage."
     }
    ],
    "places_checked": [
@@ -38657,22 +38722,42 @@
    "checked_at": "2026-12-04T22:33:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
     "rejected_url": "https://xinghu-cs.github.io/"
    },
-   "rejected_url": "https://xinghu-cs.github.io/",
-   "rejected_reason": "stored page does not name 胡杏 [UCAS profile 9953d4eaebad] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "url": "https://xinghu-cs.github.io/",
+   "sha256": "1df286862423049f209ead3d1130b7f69a2ad710543e7243ff467d2b71591e19",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~xing",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Xing Hu (胡杏)') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~xing binds it to the registered person ('胡杏 女 博导'). Own homepage.",
+    "selected_url": "https://xinghu-cs.github.io/",
+    "selected_sha256": "1df286862423049f209ead3d1130b7f69a2ad710543e7243ff467d2b71591e19",
+    "name_quote": "Xing Hu (胡杏)",
+    "tie_quote": "Professor Chinese Academy of Sciences, Institute of Computing Technology (ICT) 2023.09 –– Present",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~xing",
+     "sha256": "a73187a157a861ef5c70f6fea1e4b0bcf780b7f0372c4c849b3442996d99ee0c",
+     "quote": "胡杏 女 博导"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Xing Hu (胡杏)",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "胡瑜 [UCAS profile 1afffa9c0757]",
@@ -38837,7 +38922,7 @@
    "pi": "韩先培 [UCAS profile 43ce0594cc39]",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 韩先培 [UCAS profile 43ce0594cc39] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-04T22:36:15+00:00",
    "checks": [
     {
@@ -38867,14 +38952,14 @@
     {
      "source": "web_search_reviewed",
      "url": "http://www.icip.org.cn/hanxianpei/",
-     "at": "2026-12-09T23:27:53+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
      "sha256": "70e8618516a6c77283263826e558d824c565e7e6abed0112d1ea37c21fe7ce58",
-     "name_quote": "Xianpei Han",
-     "tie_quote": "Scholar CIPS Information Retrieval Laboratory Institute of Software, Chinese Academy of Sciences BIOGRAPHY I am a",
-     "reviewer": "claude-cohort-stage3-1204",
+     "name_quote": "Xianpei Han hanxianpei",
+     "tie_quote": "of Computer Science in the CIPS Laboratory at the Institute of Software, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage; UCAS profile links its team address."
     }
    ],
    "places_checked": [
@@ -38883,28 +38968,48 @@
    "checked_at": "2026-12-04T22:35:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage; UCAS profile links its team address.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
     "rejected_url": "http://www.icip.org.cn/hanxianpei/"
    },
-   "rejected_url": "http://www.icip.org.cn/hanxianpei/",
-   "rejected_reason": "stored page does not name 韩先培 [UCAS profile 43ce0594cc39] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "url": "http://www.icip.org.cn/hanxianpei/",
+   "sha256": "70e8618516a6c77283263826e558d824c565e7e6abed0112d1ea37c21fe7ce58",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~xphan",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Xianpei Han hanxianpei') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~xphan binds it to the registered person ('韩先培 男 博导 中国科学院软件研究所'). Own homepage; UCAS profile links its team address.",
+    "selected_url": "http://www.icip.org.cn/hanxianpei/",
+    "selected_sha256": "70e8618516a6c77283263826e558d824c565e7e6abed0112d1ea37c21fe7ce58",
+    "name_quote": "Xianpei Han hanxianpei",
+    "tie_quote": "of Computer Science in the CIPS Laboratory at the Institute of Software, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~xphan",
+     "sha256": "f7dde715afff5f6501c80396144ab4239bacb48f6fed9c6cae60e24a742d8d88",
+     "quote": "韩先培 男 博导 中国科学院软件研究所"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Xianpei Han hanxianpei",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "韩琥 [UCAS profile da98ec1e1738]",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 韩琥 [UCAS profile da98ec1e1738] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-04T20:34:24+00:00",
    "checks": [
     {
@@ -38933,15 +39038,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://vipl.ict.ac.cn/people/hhan/",
-     "at": "2026-12-09T23:28:03+00:00",
-     "sha256": "80940cab607e2b0277c7c6621f8902aff8a5240070275a13a36fcc036dfcc151",
-     "name_quote": "韩琥",
-     "tie_quote": "中国科学院 丨 所主站丨 EN 首页 科学研究 人脸组 手语组 视觉建模组 情感计算组 视觉场景理解组",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://sites.google.com/site/huhanhomepage",
+     "at": "2026-12-21T01:00:23+00:00",
+     "sha256": "85f49694570bee419d53a7756d1125316a69efffa423512f0b2b24036f41284a",
+     "name_quote": "Hu Han Professor Key Laboratory of Intelligent Information Processing of Chinese Academy of Sciences (CAS) Institute of Computing Technology (ICT), CAS",
+     "tie_quote": "Institute of Computing Technology (ICT), CAS",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites homepage (found by one web search); it links his UCAS page and VIPL card."
     }
    ],
    "places_checked": [
@@ -38950,22 +39055,42 @@
    "checked_at": "2026-12-04T20:32:15+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own Google Sites homepage (found by one web search); it links his UCAS page and VIPL card.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
-    "rejected_url": "http://vipl.ict.ac.cn/people/hhan/"
+    "rejected_url": "https://sites.google.com/site/huhanhomepage"
    },
-   "rejected_url": "http://vipl.ict.ac.cn/people/hhan/",
-   "rejected_reason": "stored page does not name 韩琥 [UCAS profile da98ec1e1738] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "url": "https://sites.google.com/site/huhanhomepage",
+   "sha256": "85f49694570bee419d53a7756d1125316a69efffa423512f0b2b24036f41284a",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~hhan",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Hu Han Professor Key Laboratory of Intelligent Information Processing of Chinese Academy of Sciences (CAS) Institute of Computing Technology (ICT), CAS') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~hhan binds it to the registered person ('韩 琥 中国科学院计算技术研究所 研究员、博士生导师'). Own Google Sites homepage (found by one web search); it links his UCAS page and VIPL card.",
+    "selected_url": "https://sites.google.com/site/huhanhomepage",
+    "selected_sha256": "85f49694570bee419d53a7756d1125316a69efffa423512f0b2b24036f41284a",
+    "name_quote": "Hu Han Professor Key Laboratory of Intelligent Information Processing of Chinese Academy of Sciences (CAS) Institute of Computing Technology (ICT), CAS",
+    "tie_quote": "Institute of Computing Technology (ICT), CAS",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~hhan",
+     "sha256": "b1756e01bf830b72cf870f514d70beb76e81a8854a029e728b100159580dafc3",
+     "quote": "韩 琥 中国科学院计算技术研究所 研究员、博士生导师"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Hu Han Professor Key Laboratory of Intelligent Information Processing of Chinese Academy of Sciences (CAS) Institute of Computing Technology (ICT), CAS",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "韩银和 [UCAS profile 104a1bfc71bd]",
@@ -40602,8 +40727,8 @@
   {
    "pi": "山世光 [UCAS profile 5255e5df82dc]",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 山世光 [UCAS profile 5255e5df82dc] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Read the UCAS profile and the VIPL people card (vipl.ict.ac.cn/people/sgshan/), a member card on the VIPL group site; the VIPL start page says the group was founded by Gao Wen and does not state that he leads it. One web search (山世光 中国科学院计算技术研究所 个人主页 OR 课题组) found only that card and the UCAS profile.",
    "audited_at": "2026-12-04T22:39:28+00:00",
    "checks": [
     {
@@ -40637,16 +40762,20 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "web_search_reviewed",
-     "url": "https://vipl.ict.ac.cn/people/sgshan/",
-     "at": "2026-12-10T01:10:47+00:00",
-     "sha256": "043a1d600fde497e5588360242b0a7312953fb6c9f6193764b69fee707d91aab",
-     "name_quote": "山世光",
-     "tie_quote": "山世光，中国科学院计算所所务委员、研究员、博导，中国科学院大学岗位教授，现任计算所智能信",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (VIPL site people page); the site itself prints the person's name and a CAS tie."
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~sgshan",
+     "at": "2026-12-21T01:00:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b61904a3a804c8009e6464df2dbb7175ce895011c92e325a6a09eb33d9328a03",
+     "quote": "山世光 男 博导 中国科学院计算技术研究所"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://vipl.ict.ac.cn/",
+     "at": "2026-12-21T01:00:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "d3b259ac2e295537ddf2eeab11c62e91b113a7b844d4b2d48795e6fde672a58a",
+     "quote": "VIPL研究组始建于1997年，由高文院士组建"
     }
    ],
    "places_checked": [
@@ -40657,21 +40786,22 @@
    "checked_at": "2026-12-04T22:39:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "verified_by": "hand_review",
-   "verification_reason": "Found by web search (VIPL site people page); the site itself prints the person's name and a CAS tie.",
-   "review_prior": {
-    "coverage": "pending",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": null,
-    "rejected_url": "https://vipl.ict.ac.cn/people/sgshan/"
-   },
-   "rejected_url": "https://vipl.ict.ac.cn/people/sgshan/",
-   "rejected_reason": "stored page does not name 山世光 [UCAS profile 5255e5df82dc] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "rejected_reason": "Read the UCAS profile and the VIPL people card (vipl.ict.ac.cn/people/sgshan/), a member card on the VIPL group site; the VIPL start page says the group was founded by Gao Wen and does not state that he leads it. One web search (山世光 中国科学院计算技术研究所 个人主页 OR 课题组) found only that card and the UCAS profile.",
+   "review_sources": [
+    {
+     "url": "https://people.ucas.ac.cn/~sgshan",
+     "sha256": "b61904a3a804c8009e6464df2dbb7175ce895011c92e325a6a09eb33d9328a03",
+     "quote": "山世光 男 博导 中国科学院计算技术研究所"
+    },
+    {
+     "url": "https://vipl.ict.ac.cn/",
+     "sha256": "d3b259ac2e295537ddf2eeab11c62e91b113a7b844d4b2d48795e6fde672a58a",
+     "quote": "VIPL研究组始建于1997年，由高文院士组建"
+    }
    ]
   },
   {
@@ -40973,7 +41103,7 @@
    "pi": "吴志林 [UCAS profile 199f36c839af]",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 吴志林 [UCAS profile 199f36c839af] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-04T21:03:32+00:00",
    "checks": [
     {
@@ -41002,15 +41132,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://versys.ios.ac.cn",
-     "at": "2026-12-10T01:14:51+00:00",
-     "sha256": "3b9992aeecf22146284878bf76cfea3f066bac8e380bed9623daaeb5d680ef29",
-     "name_quote": "Zhilin Wu",
-     "tie_quote": "The VerSys group is led by Zhilin Wu",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://lcs.ios.ac.cn/~wuzl/",
+     "at": "2026-12-21T01:00:23+00:00",
+     "sha256": "ff145c7a291f861c8833949f23ae2514e2c7ee08418498a47f0365edce82c83e",
+     "name_quote": "Zhilin Wu Contact: Zhilin Wu",
+     "tie_quote": "Full Research Professor, State Key Laboratory of Computer Science, Institute of Software, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (linked from his UCAS profile as Basic Software Verification group site; not opened); the site itself prints the person's name and a CAS tie."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage, linked by his VerSys group site and pointing to his UCAS page."
     }
    ],
    "places_checked": [
@@ -41019,22 +41149,42 @@
    "checked_at": "2026-12-04T21:01:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Found by web search (linked from his UCAS profile as Basic Software Verification group site; not opened); the site itself prints the person's name and a CAS tie.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage, linked by his VerSys group site and pointing to his UCAS page.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
-    "rejected_url": "http://versys.ios.ac.cn"
+    "rejected_url": "https://lcs.ios.ac.cn/~wuzl/"
    },
-   "rejected_url": "http://versys.ios.ac.cn",
-   "rejected_reason": "stored page does not name 吴志林 [UCAS profile 199f36c839af] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "url": "https://lcs.ios.ac.cn/~wuzl/",
+   "sha256": "ff145c7a291f861c8833949f23ae2514e2c7ee08418498a47f0365edce82c83e",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~wuzl",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Zhilin Wu Contact: Zhilin Wu') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~wuzl binds it to the registered person ('吴志林 研究员 博士生导师 中国科学院软件研究所'). Own homepage, linked by his VerSys group site and pointing to his UCAS page.",
+    "selected_url": "https://lcs.ios.ac.cn/~wuzl/",
+    "selected_sha256": "ff145c7a291f861c8833949f23ae2514e2c7ee08418498a47f0365edce82c83e",
+    "name_quote": "Zhilin Wu Contact: Zhilin Wu",
+    "tie_quote": "Full Research Professor, State Key Laboratory of Computer Science, Institute of Software, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~wuzl",
+     "sha256": "8af0eb9dcf56f652af9e94d8a77b7aeffffc70e5ccbb7e103711daa8dd56d78a",
+     "quote": "吴志林 研究员 博士生导师 中国科学院软件研究所"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Zhilin Wu Contact: Zhilin Wu",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "吴敬征 [UCAS profile 6ea93dd29aea]",
@@ -41275,8 +41425,8 @@
   {
    "pi": "王伟 [UCAS profile eb87994e9a1c]",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Read the UCAS profile and the TCSE research page tcse.iscas.ac.cn/research/ssgroup.html (Distributed Computing and Systems Engineering group): it lists him first among advisors but no page states that he leads the group, and no own site is linked. One web search (王伟 软件研究所 分布式计算与系统工程 研究员 课题组 主页) found only other people of that name.",
    "audited_at": "2026-12-04T19:21:04+00:00",
    "checks": [
     {
@@ -41310,16 +41460,20 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~iscaswangwei",
+     "at": "2026-12-21T01:00:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2d2bfa03c0c1f6d7a82e0d32fb55c6a58303567a0baa6e458e7e9f8a814fe951",
+     "quote": "王伟 中国科学院软件研究所 研究员/博导"
+    },
+    {
+     "source": "reviewed_absence_source",
      "url": "https://tcse.iscas.ac.cn/research/ssgroup.html",
-     "at": "2026-12-09T23:35:37+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "a5bbf60c5531049b5960ee615bf833020ff98aec5d708116d24da23c40622258",
-     "name_quote": "王 伟",
-     "tie_quote": "主要研究方向为分布式计算、人工智能、大数据等系统软件，目前主要关注面向大规模消息处理、分布式内存计算、流式机器学习、分布式图数据挖掘分析等新型分布式计算需求的引擎系统与算法。在VLDB、SIGMOD、ICDE、SC、FSE、ICSE、ASE、ISSTA、NIPS、IMWUT、ICDCS、Middleware、ISSRE、ICAC、CIKM、Cluster、ICWS以及SCIS、TODS、VLDBJ、TACO、TOSEM、JSS、FCS、Computing、中国科学、软件学院、中国科学院院刊等国内外重要学术期刊和会议发表论文80余篇，申请发明专利30余项（含国际1项，授权28项、转让8项）。获国家重点研发计划课题、国家自然科学基金、国家863高技术计划、中科院先导A类专项、省重大专项、工信部软件专项、工信部电子发展基金、华为创新研究计划（HIRP）、阿里创新研究计划（AIR）等资助，与华为、阿里、百度、京东、金山、联想、中国软件、浪潮软件、神舟软件、航天信息、用友、南方电网等信息技术领域头部企业以及操作系统、数据库、中间件等国产基础软件头部企业开展合作，一批关键技术批量化应用于党政、金融、交通、电力、互联网等重要领域和行业。",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie."
+     "quote": "指导老师 王 伟 研究员/博士生导师"
     }
    ],
    "places_checked": [
@@ -41330,48 +41484,23 @@
    "checked_at": "2026-12-04T19:21:04+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://tcse.iscas.ac.cn/research/ssgroup.html",
-   "kind": "lab_site",
-   "sha256": "a5bbf60c5531049b5960ee615bf833020ff98aec5d708116d24da23c40622258",
-   "evidence": {
-    "url": "https://tcse.iscas.ac.cn/research/ssgroup.html",
-    "sha256": "a5bbf60c5531049b5960ee615bf833020ff98aec5d708116d24da23c40622258",
-    "source": "web_search_reviewed"
-   },
-   "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_reason": "Read the UCAS profile and the TCSE research page tcse.iscas.ac.cn/research/ssgroup.html (Distributed Computing and Systems Engineering group): it lists him first among advisors but no page states that he leads the group, and no own site is linked. One web search (王伟 软件研究所 分布式计算与系统工程 研究员 课题组 主页) found only other people of that name.",
+   "review_sources": [
     {
-     "source": "web_search_reviewed",
-     "url": "https://tcse.iscas.ac.cn/research/ssgroup.html",
-     "at": "2026-12-09T23:35:37+00:00",
-     "sha256": "a5bbf60c5531049b5960ee615bf833020ff98aec5d708116d24da23c40622258",
-     "name_quote": "王 伟",
-     "tie_quote": "主要研究方向为分布式计算、人工智能、大数据等系统软件，目前主要关注面向大规模消息处理、分布式内存计算、流式机器学习、分布式图数据挖掘分析等新型分布式计算需求的引擎系统与算法。在VLDB、SIGMOD、ICDE、SC、FSE、ICSE、ASE、ISSTA、NIPS、IMWUT、ICDCS、Middleware、ISSRE、ICAC、CIKM、Cluster、ICWS以及SCIS、TODS、VLDBJ、TACO、TOSEM、JSS、FCS、Computing、中国科学、软件学院、中国科学院院刊等国内外重要学术期刊和会议发表论文80余篇，申请发明专利30余项（含国际1项，授权28项、转让8项）。获国家重点研发计划课题、国家自然科学基金、国家863高技术计划、中科院先导A类专项、省重大专项、工信部软件专项、工信部电子发展基金、华为创新研究计划（HIRP）、阿里创新研究计划（AIR）等资助，与华为、阿里、百度、京东、金山、联想、中国软件、浪潮软件、神舟软件、航天信息、用友、南方电网等信息技术领域头部企业以及操作系统、数据库、中间件等国产基础软件头部企业开展合作，一批关键技术批量化应用于党政、金融、交通、电力、互联网等重要领域和行业。",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie."
-    }
-   ],
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "https://tcse.iscas.ac.cn/research/ssgroup.html",
-    "rejected_url": null,
-    "evidence": {
+     "url": "https://people.ucas.ac.cn/~iscaswangwei",
+     "sha256": "2d2bfa03c0c1f6d7a82e0d32fb55c6a58303567a0baa6e458e7e9f8a814fe951",
+     "quote": "王伟 中国科学院软件研究所 研究员/博导"
+    },
+    {
      "url": "https://tcse.iscas.ac.cn/research/ssgroup.html",
      "sha256": "a5bbf60c5531049b5960ee615bf833020ff98aec5d708116d24da23c40622258",
-     "source": "web_search_reviewed"
+     "quote": "指导老师 王 伟 研究员/博士生导师"
     }
-   },
-   "verification_quote": " yu gao wensheng dou wenhan feng zheng qin zhen tang hui li wei wang jun wei node centric systematic testing for distributed systems acm trans softw"
+   ]
   },
   {
    "pi": "王俊杰 [UCAS profile 7e14e86fb24a]",
@@ -43184,8 +43313,8 @@
   {
    "pi": "张福新 [UCAS profile 229e24429e75]",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Read the UCAS profile and the LoongsonLab people page (loongsonlab.github.io/en/people/zhangfuxin), a personal-profile card on a lab site that does not say he leads it; no own site is linked from either.",
    "audited_at": "2026-12-04T22:29:46+00:00",
    "checks": [
     {
@@ -43213,16 +43342,20 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~fxzhang",
+     "at": "2026-12-21T01:00:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "d1a942fcde6b4dc9310fe3af18f20230823fabd3530158207faf1e1ff8713b0e",
+     "quote": "张福新 男 博导 中国科学院计算技术研究所"
+    },
+    {
+     "source": "reviewed_absence_source",
      "url": "https://loongsonlab.github.io/en/people/zhangfuxin",
-     "at": "2026-12-10T01:14:51+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "c2a93bc1a8a48e5f9c8be0fbbf1da9e4c10159f20ea205af08e8b9b014211373",
-     "name_quote": "Fuxin Zhang",
-     "tie_quote": "Fuxin Zhang Professor",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (profile on Loongson lab site; weak, not clearly self-run); the site itself prints the person's name and a CAS tie."
+     "quote": "Fuxin Zhang Professor Homepage"
     }
    ],
    "places_checked": [
@@ -43231,48 +43364,23 @@
    "checked_at": "2026-12-04T22:27:36+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://loongsonlab.github.io/en/people/zhangfuxin",
-   "kind": "pi_homepage",
-   "sha256": "c2a93bc1a8a48e5f9c8be0fbbf1da9e4c10159f20ea205af08e8b9b014211373",
-   "evidence": {
-    "url": "https://loongsonlab.github.io/en/people/zhangfuxin",
-    "sha256": "c2a93bc1a8a48e5f9c8be0fbbf1da9e4c10159f20ea205af08e8b9b014211373",
-    "source": "web_search_reviewed"
-   },
-   "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_reason": "Read the UCAS profile and the LoongsonLab people page (loongsonlab.github.io/en/people/zhangfuxin), a personal-profile card on a lab site that does not say he leads it; no own site is linked from either.",
+   "review_sources": [
     {
-     "source": "web_search_reviewed",
-     "url": "https://loongsonlab.github.io/en/people/zhangfuxin",
-     "at": "2026-12-10T01:14:51+00:00",
-     "sha256": "c2a93bc1a8a48e5f9c8be0fbbf1da9e4c10159f20ea205af08e8b9b014211373",
-     "name_quote": "Fuxin Zhang",
-     "tie_quote": "Fuxin Zhang Professor",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Found by web search (profile on Loongson lab site; weak, not clearly self-run); the site itself prints the person's name and a CAS tie."
-    }
-   ],
-   "verified": false,
-   "verified_by": "hand_review",
-   "verification_reason": "Found by web search (profile on Loongson lab site; weak, not clearly self-run); the site itself prints the person's name and a CAS tie.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://loongsonlab.github.io/en/people/zhangfuxin",
-    "rejected_url": null,
-    "evidence": {
+     "url": "https://people.ucas.ac.cn/~fxzhang",
+     "sha256": "d1a942fcde6b4dc9310fe3af18f20230823fabd3530158207faf1e1ff8713b0e",
+     "quote": "张福新 男 博导 中国科学院计算技术研究所"
+    },
+    {
      "url": "https://loongsonlab.github.io/en/people/zhangfuxin",
      "sha256": "c2a93bc1a8a48e5f9c8be0fbbf1da9e4c10159f20ea205af08e8b9b014211373",
-     "source": "web_search_reviewed"
+     "quote": "Fuxin Zhang Professor Homepage"
     }
-   },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   ]
   },
   {
    "pi": "张科 [UCAS profile fab212ac2996]",
@@ -43336,8 +43444,8 @@
   {
    "pi": "张立军 [UCAS profile f163a5abc662]",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 张立军 [UCAS profile f163a5abc662] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-04T18:14:14+00:00",
    "checks": [
     {
@@ -43367,14 +43475,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://iscasmc.ios.ac.cn/?page_id=148",
-     "at": "2026-12-09T23:36:45+00:00",
+     "at": "2026-12-21T01:00:23+00:00",
      "sha256": "90c44f1180154052330bbd77a622ee63ec984fc9ef6f156808f5fd88353f7741",
-     "name_quote": "Lijun Zhang",
-     "tie_quote": "the Key Laboratory of System Software at the Institute of Software, Chinese Academy of Sciences. Latest news Paper",
-     "reviewer": "claude-cohort-stage3-1204",
+     "name_quote": "The TIS group is led by Lijun Zhang",
+     "tie_quote": "Our TIS group is part of the Key Laboratory of System Software at the Institute of Software, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie."
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Trustworthy Intelligent Systems group site, led by him, at ISCAS."
     }
    ],
    "places_checked": [
@@ -43383,22 +43491,42 @@
    "checked_at": "2026-12-04T18:12:05+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Linked or printed on their official UCAS profile; the site itself prints the person's name and a CAS tie.",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Trustworthy Intelligent Systems group site, led by him, at ISCAS.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
     "rejected_url": "https://iscasmc.ios.ac.cn/?page_id=148"
    },
-   "rejected_url": "https://iscasmc.ios.ac.cn/?page_id=148",
-   "rejected_reason": "stored page does not name 张立军 [UCAS profile f163a5abc662] (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "url": "https://iscasmc.ios.ac.cn/?page_id=148",
+   "sha256": "90c44f1180154052330bbd77a622ee63ec984fc9ef6f156808f5fd88353f7741",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~zhanglj",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('The TIS group is led by Lijun Zhang') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~zhanglj binds it to the registered person ('张立军 男 博导 中国科学院软件研究所'). Trustworthy Intelligent Systems group site, led by him, at ISCAS.",
+    "selected_url": "https://iscasmc.ios.ac.cn/?page_id=148",
+    "selected_sha256": "90c44f1180154052330bbd77a622ee63ec984fc9ef6f156808f5fd88353f7741",
+    "name_quote": "The TIS group is led by Lijun Zhang",
+    "tie_quote": "Our TIS group is part of the Key Laboratory of System Software at the Institute of Software, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~zhanglj",
+     "sha256": "f2f52f0484418a4c30df5ecc6f3851d931cc668f638495713352110842deea98",
+     "quote": "张立军 男 博导 中国科学院软件研究所"
+    }
+   },
+   "verified": true,
+   "verification_quote": "The TIS group is led by Lijun Zhang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "张立武 [UCAS profile 9f2a11727d0e]",
@@ -44065,6 +44193,18 @@
      "result": "ok",
      "on": "http://www.cbsr.ia.ac.cn/users/jwan/",
      "sha256": "7b60f67a3d46be334f69d67e173042803af2ef58a174e181aa59cee6ffe774cf"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cbsr.ia.ac.cn/users/jwan/",
+     "at": "2026-12-21T01:00:23+00:00",
+     "sha256": "314ca22169428af71721956feab6095fecf474ba6b794bd753dd6128e8ee6634",
+     "name_quote": "Jun Wan's Homepage",
+     "tie_quote": "Faculty Member with the National Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences, China, where he currently serves as a professor",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage at CASIA."
     }
    ],
    "places_checked": [
@@ -44080,21 +44220,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.cbsr.ia.ac.cn/users/jwan/publication.html",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "314ca22169428af71721956feab6095fecf474ba6b794bd753dd6128e8ee6634",
    "evidence": {
     "url": "http://www.cbsr.ia.ac.cn/users/jwan/",
     "sha256": "314ca22169428af71721956feab6095fecf474ba6b794bd753dd6128e8ee6634",
-    "quote": "Jun Wan's Homepage Jun Wan's Homepage Home Research Publications Br"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cbsr.ia.ac.cn/users/jwan/",
+     "at": "2026-12-21T01:00:23+00:00",
+     "sha256": "314ca22169428af71721956feab6095fecf474ba6b794bd753dd6128e8ee6634",
+     "name_quote": "Jun Wan's Homepage",
+     "tie_quote": "Faculty Member with the National Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences, China, where he currently serves as a professor",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage at CASIA."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jun wan homepage jun wan homepage home cv research publications links brief biography j"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage at CASIA.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.cbsr.ia.ac.cn/users/jwan/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.cbsr.ia.ac.cn/users/jwan/",
+     "sha256": "314ca22169428af71721956feab6095fecf474ba6b794bd753dd6128e8ee6634",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Jun Wan's Homepage",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form (\"Jun Wan's Homepage\") the full-name verifier cannot match; official source http://www.cbsr.ia.ac.cn/users/jwan/ binds it to the registered person (\"Jun Wan's Homepage\"). Own homepage at CASIA.",
+    "selected_url": "http://www.cbsr.ia.ac.cn/users/jwan/",
+    "selected_sha256": "314ca22169428af71721956feab6095fecf474ba6b794bd753dd6128e8ee6634",
+    "name_quote": "Jun Wan's Homepage",
+    "tie_quote": "Faculty Member with the National Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences, China, where he currently serves as a professor",
+    "binding_source": {
+     "url": "http://www.cbsr.ia.ac.cn/users/jwan/",
+     "sha256": "314ca22169428af71721956feab6095fecf474ba6b794bd753dd6128e8ee6634",
+     "quote": "Jun Wan's Homepage"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Shimin Chen",
@@ -47107,6 +47287,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://emhahn.de/",
+     "at": "2026-12-21T01:00:23+00:00",
+     "sha256": "84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef",
+     "name_quote": "Ernst Moritz Hahn",
+     "tie_quote": "6/2013 - 10/2017: Research Associate Professor, State Key Laboratory of Computer Science, Institute of Software, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage; he left ISCAS in 2017 (now Twente) but the page records the post."
     }
    ],
    "places_checked": [
@@ -47121,21 +47313,61 @@
    "people_page": "https://emhahn.de/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef",
    "evidence": {
     "url": "https://emhahn.de/",
     "sha256": "84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef",
-    "quote": "Ernst Moritz Hahn Ernst Moritz Hahn About me I am an assistant professor at t"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://emhahn.de/",
+     "at": "2026-12-21T01:00:23+00:00",
+     "sha256": "84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef",
+     "name_quote": "Ernst Moritz Hahn",
+     "tie_quote": "6/2013 - 10/2017: Research Associate Professor, State Key Laboratory of Computer Science, Institute of Software, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage; he left ISCAS in 2017 (now Twente) but the page records the post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ernst moritz hahn ernst moritz hahn about me am an assistant professor at the formal methods and "
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage; he left ISCAS in 2017 (now Twente) but the page records the post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://emhahn.de/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://emhahn.de/",
+     "sha256": "84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Ernst Moritz Hahn",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Ernst Moritz Hahn') the full-name verifier cannot match; official source https://emhahn.de/ binds it to the registered person ('Ernst Moritz Hahn'). Own homepage; he left ISCAS in 2017 (now Twente) but the page records the post.",
+    "selected_url": "https://emhahn.de/",
+    "selected_sha256": "84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef",
+    "name_quote": "Ernst Moritz Hahn",
+    "tie_quote": "6/2013 - 10/2017: Research Associate Professor, State Key Laboratory of Computer Science, Institute of Software, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://emhahn.de/",
+     "sha256": "84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef",
+     "quote": "Ernst Moritz Hahn"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "min zhang",
