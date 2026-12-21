@@ -1554,23 +1554,6 @@
    ]
   },
   {
-   "person": "John Jones",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-19",
-   "at": "2026-12-20T18:23:17+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "The official SFU profile page was read (ENSC emeriti faculty page); it lists a retired/emeritus professor with research and publications only and no personal or group website; no web search was run.",
-   "sources": [
-    {
-     "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/emeriti-faculty-members/john-jones.html",
-     "sha256": "bffb2c9bd564acf8efdc37f962db5f3b2baab68a83b079fa28d6808e4938fc6c",
-     "quote": "John Jones"
-    }
-   ]
-  },
-  {
    "person": "Marek Syrzycki",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-19",
@@ -2083,18 +2066,6 @@
    "reason": "Coordinator ownership review, not independent (retain): The official profile links linyil.com; the live site redirects and was not read, so the archived copy is used."
   },
   {
-   "person": "Jon Corbett",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-21",
-   "at": "2026-12-21T00:05:37+00:00",
-   "decision": "website_found",
-   "url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
-   "sha256": "868da3956fef01f7326987196b612f750770b6c79109f3d6a7adccd2f51700cc",
-   "name_quote": "Jon Michael Corbett Indigenous Computational Media Artist",
-   "tie_quote": "Jon Michael Corbett",
-   "reason": "Coordinator ownership review, not independent (retain): Own homepage; it predates the SFU post and does not print it, so the tie is the earlier SIAT profile that links www.joncorbett.ca."
-  },
-  {
    "person": "Robert Andrews",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-21",
@@ -2139,6 +2110,40 @@
    "name_quote": "Andrew Blaber, PhD - Director",
    "tie_quote": "Simon Fraser University Engaging the World Aerospace Physiology Laboratory",
    "reason": "Coordinator ownership review, not independent (retain): The SFU Aerospace Physiology Laboratory site names him as its director (found with one web search). The earlier pick, a podcast episode linked from his profile, was not a site of his."
+  },
+  {
+   "person": "John Jones",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-21",
+   "at": "2026-12-21T00:29:28+00:00",
+   "decision": "website_found",
+   "url": "https://www.sfu.ca/~jones/index.html",
+   "sha256": "4551929ed27fea977801c2a27cf91792ba1507d928694857fd8b8469eecd3997",
+   "name_quote": "John D. Jones",
+   "tie_quote": "School of Engineering Science, Simon Fraser University",
+   "reason": "Coordinator ownership review, not independent (retain): Their own page in their sfu.ca personal folder; it names them and the School of Engineering Science at SFU (independent audit, websites r1, found it after the row had recorded no site)."
+  },
+  {
+   "person": "Jon Corbett",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-21",
+   "at": "2026-12-21T00:29:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The SIAT faculty profile links www.joncorbett.ca, but every archived copy read is an artist portfolio that never names SFU or the SFU post, so it does not count as a site for this school; no other own or group site was found (independent audit, websites r1).",
+   "sources": [
+    {
+     "url": "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html",
+     "sha256": "42a9dbcd7c1f67b91f13bb7515ed193f78c0fde317f25526e28cd95eacf0cbc8",
+     "quote": "Jon Corbett"
+    },
+    {
+     "url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
+     "sha256": "868da3956fef01f7326987196b612f750770b6c79109f3d6a7adccd2f51700cc",
+     "quote": "Jon Michael Corbett Indigenous Computational Media Artist"
+    }
+   ]
   }
  ]
 }
