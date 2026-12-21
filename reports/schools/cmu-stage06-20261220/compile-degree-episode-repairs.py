@@ -129,6 +129,7 @@ def main():
     protected_episodes = {}
     for path in args.episode_facts:
         report = read(path)
+        report_binding = binding(path)
         for case in report['cases']:
             key = (case['pi'], case['person'])
             assert case['before_native_sha256'] == digest(native_members[key]), 'Episode preimage mismatch: ' + str(key)
@@ -151,7 +152,7 @@ def main():
                 sha = ref.get('original_sha256') or ref.get('sha256')
                 assert sha and re.fullmatch(r'[0-9a-f]{64}', sha), 'Source-family coverage needs an original hash'
                 covered_sources.setdefault(key, set()).add(sha)
-                episode_receipts.setdefault((key, sha), []).append(dict(report=binding(path), fact=ref,
+                episode_receipts.setdefault((key, sha), []).append(dict(report=report_binding, fact=ref,
                                                                        verification_limits=case.get('unresolved') or []))
     all_cases = {(c['pi'], c['person']): c for c in inventory['cases']}
     for key in episode_facts:
