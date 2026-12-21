@@ -666,6 +666,18 @@
      "result": "ok",
      "on": "https://people.ece.ubc.ca/~minchen/",
      "sha256": "8d8ef3c467adafe333743d3d7a383e4525b2924c9cb2719108a4a06a8a911594"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/~minchen/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+     "name_quote": "Prof. Min Chen's Home Page",
+     "tie_quote": "Director, Embedded and Pervasive Computing(EPIC) Lab, HUST",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -685,21 +697,61 @@
    "people_page": "https://people.ece.ubc.ca/~minchen/",
    "alumni_page": null,
    "pubs_page": "https://people.ece.ubc.ca/~minchen/min_htm/publications.htm",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
    "evidence": {
     "url": "https://people.ece.ubc.ca/~minchen/",
     "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
-    "quote": "机械工业出版社, IBSN: 978-7-111-58496-4, 2018. （37万字） [ cover ] 3 陈敏, \"5G移动缓存与大数据\", 华中科技大学出版社, ISBN9787568035613, April 2018. (3"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.ubc.ca/~minchen/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+     "name_quote": "Prof. Min Chen's Home Page",
+     "tie_quote": "Director, Embedded and Pervasive Computing(EPIC) Lab, HUST",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": ",2018.（37万字）[cover]3陈敏,\"5G移动缓存与大数据\",华中科技大学"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.ece.ubc.ca/~minchen/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://people.ece.ubc.ca/~minchen/",
+     "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Prof. Min Chen's Home Page",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form (\"Prof. Min Chen's Home Page\") the full-name verifier cannot match; official source https://people.ece.ubc.ca/~minchen/ binds it to the registered person ('Director, Embedded and Pervasive Computing(EPIC) Lab, HUST'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "https://people.ece.ubc.ca/~minchen/",
+    "selected_sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+    "name_quote": "Prof. Min Chen's Home Page",
+    "tie_quote": "Director, Embedded and Pervasive Computing(EPIC) Lab, HUST",
+    "binding_source": {
+     "url": "https://people.ece.ubc.ca/~minchen/",
+     "sha256": "085b376ebca1ef8ce5e63e19208706318fdd7899f9edf85af20a5497d30b3e84",
+     "quote": "Director, Embedded and Pervasive Computing(EPIC) Lab, HUST"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "崔永泉",
@@ -5037,6 +5089,18 @@
      "url": "https://orcid.org/0000-0003-4390-3819/person.json",
      "at": "2026-12-19T19:38:15+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://grid.hust.edu.cn/wzqiang/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "6e92cbac7f51aae70e4f30dc184f879e97ea72d06b6cc0dd0704cc98a18408a9",
+     "name_quote": "Weizhong Qiang's Home Page",
+     "tie_quote": "Weizhong Qiang School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -5055,17 +5119,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "6e92cbac7f51aae70e4f30dc184f879e97ea72d06b6cc0dd0704cc98a18408a9",
-   "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "evidence": {
+    "url": "http://grid.hust.edu.cn/wzqiang/",
+    "sha256": "6e92cbac7f51aae70e4f30dc184f879e97ea72d06b6cc0dd0704cc98a18408a9",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://grid.hust.edu.cn/wzqiang/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "6e92cbac7f51aae70e4f30dc184f879e97ea72d06b6cc0dd0704cc98a18408a9",
+     "name_quote": "Weizhong Qiang's Home Page",
+     "tie_quote": "Weizhong Qiang School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "weizhong qiang s home page weizhong qiang s home page weizhong qiang school of c"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://grid.hust.edu.cn/wzqiang/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://grid.hust.edu.cn/wzqiang/",
+     "sha256": "6e92cbac7f51aae70e4f30dc184f879e97ea72d06b6cc0dd0704cc98a18408a9",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Weizhong Qiang's Home Page",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form (\"Weizhong Qiang's Home Page\") the full-name verifier cannot match; official source http://grid.hust.edu.cn/wzqiang/ binds it to the registered person ('Weizhong Qiang School of Computer Science and Technology Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "http://grid.hust.edu.cn/wzqiang/",
+    "selected_sha256": "6e92cbac7f51aae70e4f30dc184f879e97ea72d06b6cc0dd0704cc98a18408a9",
+    "name_quote": "Weizhong Qiang's Home Page",
+    "tie_quote": "Weizhong Qiang School of Computer Science and Technology Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "http://grid.hust.edu.cn/wzqiang/",
+     "sha256": "6e92cbac7f51aae70e4f30dc184f879e97ea72d06b6cc0dd0704cc98a18408a9",
+     "quote": "Weizhong Qiang School of Computer Science and Technology Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "秦磊华",
@@ -6415,6 +6523,18 @@
      "url": "https://orcid.org/0000-0001-8690-127X/person.json",
      "at": "2026-12-19T21:54:30+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://grid.hust.edu.cn/wusong/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "62a1f77a7e690b8d64a36ec7edbcfb37447137907a87b4b19532e14bf0331ca4",
+     "name_quote": "Song Wu Professor",
+     "tie_quote": "Director of Parallel and Distributed Computing Institute Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -6432,17 +6552,61 @@
    "people_page": "http://grid.hust.edu.cn/wusong/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "62a1f77a7e690b8d64a36ec7edbcfb37447137907a87b4b19532e14bf0331ca4",
-   "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "evidence": {
+    "url": "http://grid.hust.edu.cn/wusong/",
+    "sha256": "62a1f77a7e690b8d64a36ec7edbcfb37447137907a87b4b19532e14bf0331ca4",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://grid.hust.edu.cn/wusong/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "62a1f77a7e690b8d64a36ec7edbcfb37447137907a87b4b19532e14bf0331ca4",
+     "name_quote": "Song Wu Professor",
+     "tie_quote": "Director of Parallel and Distributed Computing Institute Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "dr song wu s homepage hust song wu professor vice dean school of computer science a"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://grid.hust.edu.cn/wusong/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://grid.hust.edu.cn/wusong/",
+     "sha256": "62a1f77a7e690b8d64a36ec7edbcfb37447137907a87b4b19532e14bf0331ca4",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Song Wu Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Song Wu Professor') the full-name verifier cannot match; official source http://grid.hust.edu.cn/wusong/ binds it to the registered person ('Director of Parallel and Distributed Computing Institute Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "http://grid.hust.edu.cn/wusong/",
+    "selected_sha256": "62a1f77a7e690b8d64a36ec7edbcfb37447137907a87b4b19532e14bf0331ca4",
+    "name_quote": "Song Wu Professor",
+    "tie_quote": "Director of Parallel and Distributed Computing Institute Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "http://grid.hust.edu.cn/wusong/",
+     "sha256": "62a1f77a7e690b8d64a36ec7edbcfb37447137907a87b4b19532e14bf0331ca4",
+     "quote": "Director of Parallel and Distributed Computing Institute Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "万继光",
@@ -6906,6 +7070,18 @@
      "url": "https://orcid.org/0000-0003-4488-0102/person.json",
      "at": "2026-12-19T21:55:40+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.eric-weiwei.com/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+     "name_quote": "Wei Wei (魏巍) Professor",
+     "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -6923,21 +7099,61 @@
    "people_page": "http://www.eric-weiwei.com/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
    "evidence": {
     "url": "http://www.eric-weiwei.com/",
     "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
-    "quote": "dded Files Skip to main content Skip to navigation Wei Wei (魏巍) Professor (Ph.D. Supervisor) Director of Cognitive Computi"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.eric-weiwei.com/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+     "name_quote": "Wei Wei (魏巍) Professor",
+     "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ptonavigationWeiWei(魏巍)Professor(Ph.D.Supe"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.eric-weiwei.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.eric-weiwei.com/",
+     "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Wei Wei (魏巍) Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Wei Wei (魏巍) Professor') the full-name verifier cannot match; official source http://www.eric-weiwei.com/ binds it to the registered person ('School of Computer Science and Technology Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "http://www.eric-weiwei.com/",
+    "selected_sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+    "name_quote": "Wei Wei (魏巍) Professor",
+    "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "http://www.eric-weiwei.com/",
+     "sha256": "adbef9b0f38ca45dee439050f7c4067ffcf483233419e26be0e9fb74775a8423",
+     "quote": "School of Computer Science and Technology Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "向文",
@@ -9227,6 +9443,18 @@
      "url": "https://orcid.org/0000-0001-8534-5048/person.json",
      "at": "2026-12-19T22:01:15+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://grid.hust.edu.cn/deqingzou/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "6ad8f25c36e9be0776403b35cb585127f37ed1baad53ff247fbd37ebcf248c16",
+     "name_quote": "Deqing Zou, Dr., Associate Prof.",
+     "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -9244,22 +9472,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "6ad8f25c36e9be0776403b35cb585127f37ed1baad53ff247fbd37ebcf248c16",
    "evidence": {
     "url": "http://grid.hust.edu.cn/deqingzou/",
     "sha256": "6ad8f25c36e9be0776403b35cb585127f37ed1baad53ff247fbd37ebcf248c16",
-    "quote": "Welcome to Deqing Zou's Homepage Deqing Zou , Dr., Associate Prof . Cluster and G",
-    "capture_url": "https://web.archive.org/web/20080905171827id_/http://grid.hust.edu.cn/deqingzou/"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://grid.hust.edu.cn/deqingzou/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "6ad8f25c36e9be0776403b35cb585127f37ed1baad53ff247fbd37ebcf248c16",
+     "name_quote": "Deqing Zou, Dr., Associate Prof.",
+     "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "welcome to deqing zou s homepage deqing zou dr associate prof cluster and grid computing la"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://grid.hust.edu.cn/deqingzou/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://grid.hust.edu.cn/deqingzou/",
+     "sha256": "6ad8f25c36e9be0776403b35cb585127f37ed1baad53ff247fbd37ebcf248c16",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Deqing Zou, Dr., Associate Prof.",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Deqing Zou, Dr., Associate Prof.') the full-name verifier cannot match; official source http://grid.hust.edu.cn/deqingzou/ binds it to the registered person ('School of Computer Science and Technology Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "http://grid.hust.edu.cn/deqingzou/",
+    "selected_sha256": "6ad8f25c36e9be0776403b35cb585127f37ed1baad53ff247fbd37ebcf248c16",
+    "name_quote": "Deqing Zou, Dr., Associate Prof.",
+    "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "http://grid.hust.edu.cn/deqingzou/",
+     "sha256": "6ad8f25c36e9be0776403b35cb585127f37ed1baad53ff247fbd37ebcf248c16",
+     "quote": "School of Computer Science and Technology Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "邹复好",
@@ -9969,6 +10236,18 @@
      "result": "ok",
      "on": "https://dyao.netlify.app/",
      "sha256": "0c175f469f701e684608e2adf5f515a24838552ccc903248e4a58714ff125a61"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dyao.netlify.app/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "0c175f469f701e684608e2adf5f515a24838552ccc903248e4a58714ff125a61",
+     "name_quote": "Dezhong YAO (姚德中)",
+     "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -9988,21 +10267,61 @@
    "people_page": "https://dyao.netlify.app/#yao_students",
    "alumni_page": null,
    "pubs_page": "https://dyao.netlify.app/#yao_publications",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "0c175f469f701e684608e2adf5f515a24838552ccc903248e4a58714ff125a61",
    "evidence": {
     "url": "https://dyao.netlify.app/",
     "sha256": "0c175f469f701e684608e2adf5f515a24838552ccc903248e4a58714ff125a61",
-    "quote": "dents Teaching Post CV 中文 Light Dark Automatic Dezhong YAO (姚德中) Associate Professor School of Computer Science and Technol"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dyao.netlify.app/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "0c175f469f701e684608e2adf5f515a24838552ccc903248e4a58714ff125a61",
+     "name_quote": "Dezhong YAO (姚德中)",
+     "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "AutomaticDezhongYAO(姚德中)AssociateProfessorS"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://dyao.netlify.app/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://dyao.netlify.app/",
+     "sha256": "0c175f469f701e684608e2adf5f515a24838552ccc903248e4a58714ff125a61",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Dezhong YAO (姚德中)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Dezhong YAO (姚德中)') the full-name verifier cannot match; official source https://dyao.netlify.app/ binds it to the registered person ('School of Computer Science and Technology Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "https://dyao.netlify.app/",
+    "selected_sha256": "0c175f469f701e684608e2adf5f515a24838552ccc903248e4a58714ff125a61",
+    "name_quote": "Dezhong YAO (姚德中)",
+    "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "https://dyao.netlify.app/",
+     "sha256": "0c175f469f701e684608e2adf5f515a24838552ccc903248e4a58714ff125a61",
+     "quote": "School of Computer Science and Technology Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "邓贤君",
@@ -12191,6 +12510,18 @@
      "url": "https://orcid.org/0000-0001-5588-9618/person.json",
      "at": "2026-12-19T20:44:16+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://justinwm.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+     "name_quote": "Ming WEN (文明)",
+     "tie_quote": "School of Cyber Science and Engineering Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -12209,22 +12540,61 @@
    "people_page": "https://justinwm.github.io/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
    "evidence": {
     "url": "https://justinwm.github.io/",
     "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
-    "quote": "Welcome to Ming WEN's Homepage Ming WEN (文明) Associate Professor, Master Supervisor School of Cyber Sci",
-    "capture_url": "https://web.archive.org/web/20230405052502id_/https://justinwm.github.io/"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://justinwm.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+     "name_quote": "Ming WEN (文明)",
+     "tie_quote": "School of Cyber Science and Engineering Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "EN'sHomepageMingWEN(文明)AssociateProfessor,"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://justinwm.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://justinwm.github.io/",
+     "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Ming WEN (文明)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Ming WEN (文明)') the full-name verifier cannot match; official source https://justinwm.github.io/ binds it to the registered person ('School of Cyber Science and Engineering Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "https://justinwm.github.io/",
+    "selected_sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+    "name_quote": "Ming WEN (文明)",
+    "tie_quote": "School of Cyber Science and Engineering Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "https://justinwm.github.io/",
+     "sha256": "7d1b5f49a750fd9a1c6c8701b9139ffbcd38b628dd026fcf7cb604db29bcf903",
+     "quote": "School of Cyber Science and Engineering Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "王杰",
@@ -12756,6 +13126,18 @@
      "on": "https://qiankuntcs.github.io/",
      "capture_url": "https://web.archive.org/web/20241118213137id_/https://qiankuntcs.github.io/publications/",
      "sha256": "b9d2735e58b198fe8c18dc5797da5a6d50981e663fc0975bfd718dbc47a3a5f0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qiankuntcs.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "18e31dd4b965431e69e99dd8e1013a73b2cfa76f31efcf84052232c61e9737a2",
+     "name_quote": "Qiankun Zhang 张乾坤",
+     "tie_quote": "Associate Professor, Assistant Dean Follow Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -12774,21 +13156,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://qiankuntcs.github.io/publications/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "18e31dd4b965431e69e99dd8e1013a73b2cfa76f31efcf84052232c61e9737a2",
    "evidence": {
     "url": "https://qiankuntcs.github.io/",
     "sha256": "18e31dd4b965431e69e99dd8e1013a73b2cfa76f31efcf84052232c61e9737a2",
-    "quote": "Qiankun Zhang 张乾坤 - Qiankun Zhang Qiankun Zhang Publications Teaching Group Q"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qiankuntcs.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "18e31dd4b965431e69e99dd8e1013a73b2cfa76f31efcf84052232c61e9737a2",
+     "name_quote": "Qiankun Zhang 张乾坤",
+     "tie_quote": "Associate Professor, Assistant Dean Follow Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "QiankunZhang张乾坤-QiankunZhangYouareu"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://qiankuntcs.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://qiankuntcs.github.io/",
+     "sha256": "18e31dd4b965431e69e99dd8e1013a73b2cfa76f31efcf84052232c61e9737a2",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Qiankun Zhang 张乾坤",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Qiankun Zhang 张乾坤') the full-name verifier cannot match; official source https://qiankuntcs.github.io/ binds it to the registered person ('Associate Professor, Assistant Dean Follow Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "https://qiankuntcs.github.io/",
+    "selected_sha256": "18e31dd4b965431e69e99dd8e1013a73b2cfa76f31efcf84052232c61e9737a2",
+    "name_quote": "Qiankun Zhang 张乾坤",
+    "tie_quote": "Associate Professor, Assistant Dean Follow Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "https://qiankuntcs.github.io/",
+     "sha256": "18e31dd4b965431e69e99dd8e1013a73b2cfa76f31efcf84052232c61e9737a2",
+     "quote": "Associate Professor, Assistant Dean Follow Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "周威",
@@ -14416,8 +14838,8 @@
   {
    "pi": "Jinhua Cui",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T22:27:35+00:00",
    "checks": [
     {
@@ -14485,6 +14907,18 @@
      "result": "ok",
      "on": "https://csjhcui.github.io/",
      "sha256": "0ce05a8b032c8af8f9a74a831c897fc1f8a534f89e7f1fab59769361f1915d07"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://csjhcui.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "4d9980e8af7e58eabc31711630b4b0c726e26af7a89730501cfb757136faa290",
+     "name_quote": "Jinhua Cui Associate Professor",
+     "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -14500,25 +14934,65 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://csjhcui.github.io/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://csjhcui.github.io/people.html",
    "alumni_page": null,
    "pubs_page": "https://csjhcui.github.io/publications.html",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "4d9980e8af7e58eabc31711630b4b0c726e26af7a89730501cfb757136faa290",
    "evidence": {
     "url": "https://csjhcui.github.io/",
     "sha256": "4d9980e8af7e58eabc31711630b4b0c726e26af7a89730501cfb757136faa290",
-    "quote": "Jinhua Cui's Homepage Jinhua Cui Associate Professor School of Compute"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://csjhcui.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "4d9980e8af7e58eabc31711630b4b0c726e26af7a89730501cfb757136faa290",
+     "name_quote": "Jinhua Cui Associate Professor",
+     "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jinhua cui homepage jinhua cui associate professor school of computer science and technolo"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://csjhcui.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://csjhcui.github.io/",
+     "sha256": "4d9980e8af7e58eabc31711630b4b0c726e26af7a89730501cfb757136faa290",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Jinhua Cui Associate Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Jinhua Cui Associate Professor') the full-name verifier cannot match; official source https://csjhcui.github.io/ binds it to the registered person ('School of Computer Science and Technology Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "https://csjhcui.github.io/",
+    "selected_sha256": "4d9980e8af7e58eabc31711630b4b0c726e26af7a89730501cfb757136faa290",
+    "name_quote": "Jinhua Cui Associate Professor",
+    "tie_quote": "School of Computer Science and Technology Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "https://csjhcui.github.io/",
+     "sha256": "4d9980e8af7e58eabc31711630b4b0c726e26af7a89730501cfb757136faa290",
+     "quote": "School of Computer Science and Technology Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xiang Xiang",
@@ -15660,6 +16134,18 @@
      "result": "ok",
      "on": "https://zhenyu-liao.github.io/",
      "sha256": "73d6d4a2864c1216cc3e92a7e2202d339e42b8c69bd09df2998ed6739a226366"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhenyu-liao.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "3553934af53f197a544bd05e0cd30fa7b9f71bd3e4eeed375b4d7d38c67517e1",
+     "name_quote": "I am Zhenyu Liao (廖振宇)",
+     "tie_quote": "Huazhong University of Science & Technology (HUST)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -15676,21 +16162,61 @@
    "people_page": "https://zhenyu-liao.github.io/",
    "alumni_page": null,
    "pubs_page": "https://zhenyu-liao.github.io/publications/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "3553934af53f197a544bd05e0cd30fa7b9f71bd3e4eeed375b4d7d38c67517e1",
    "evidence": {
     "url": "https://zhenyu-liao.github.io/",
     "sha256": "3553934af53f197a544bd05e0cd30fa7b9f71bd3e4eeed375b4d7d38c67517e1",
-    "quote": "Home | Zhenyu Liao's Page Home Publications Book Grants Teaching Links Posts R"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhenyu-liao.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "3553934af53f197a544bd05e0cd30fa7b9f71bd3e4eeed375b4d7d38c67517e1",
+     "name_quote": "I am Zhenyu Liao (廖振宇)",
+     "tie_quote": "Huazhong University of Science & Technology (HUST)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "home zhenyu liao page home publications book grants teaching links posts rss subscribe about me "
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://zhenyu-liao.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://zhenyu-liao.github.io/",
+     "sha256": "3553934af53f197a544bd05e0cd30fa7b9f71bd3e4eeed375b4d7d38c67517e1",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "I am Zhenyu Liao (廖振宇)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('I am Zhenyu Liao (廖振宇)') the full-name verifier cannot match; official source https://zhenyu-liao.github.io/ binds it to the registered person ('Huazhong University of Science & Technology (HUST)'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "https://zhenyu-liao.github.io/",
+    "selected_sha256": "3553934af53f197a544bd05e0cd30fa7b9f71bd3e4eeed375b4d7d38c67517e1",
+    "name_quote": "I am Zhenyu Liao (廖振宇)",
+    "tie_quote": "Huazhong University of Science & Technology (HUST)",
+    "binding_source": {
+     "url": "https://zhenyu-liao.github.io/",
+     "sha256": "3553934af53f197a544bd05e0cd30fa7b9f71bd3e4eeed375b4d7d38c67517e1",
+     "quote": "Huazhong University of Science & Technology (HUST)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Chen Jiang",
@@ -16193,6 +16719,18 @@
      "url": "https://orcid.org/0000-0002-8132-6250/person.json",
      "at": "2026-12-19T22:32:01+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ruizhang.info/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "5d8d353b84e9cb0d1693d4f40b0f3839d15841083240aa6729420eed4d8809b5",
+     "name_quote": "Rui Zhang (Rui is pronounced as Ray)",
+     "tie_quote": "My group at Huazhong University of Science and Technology is hiring",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -16209,21 +16747,61 @@
    "people_page": "http://www.ruizhang.info/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "5d8d353b84e9cb0d1693d4f40b0f3839d15841083240aa6729420eed4d8809b5",
    "evidence": {
     "url": "http://www.ruizhang.info/",
     "sha256": "5d8d353b84e9cb0d1693d4f40b0f3839d15841083240aa6729420eed4d8809b5",
-    "quote": "Rui Zhang ¡¡ Rui Zhang ( Rui is pronounced as Ray ) ¡¡ Email: x @ y w"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ruizhang.info/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "5d8d353b84e9cb0d1693d4f40b0f3839d15841083240aa6729420eed4d8809b5",
+     "name_quote": "Rui Zhang (Rui is pronounced as Ray)",
+     "tie_quote": "My group at Huazhong University of Science and Technology is hiring",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "rui zhang rui zhang rui is pronounced as ray email where rayteam and yeah net preferred o"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.ruizhang.info/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.ruizhang.info/",
+     "sha256": "5d8d353b84e9cb0d1693d4f40b0f3839d15841083240aa6729420eed4d8809b5",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Rui Zhang (Rui is pronounced as Ray)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Rui Zhang (Rui is pronounced as Ray)') the full-name verifier cannot match; official source http://www.ruizhang.info/ binds it to the registered person ('My group at Huazhong University of Science and Technology is hiring'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "http://www.ruizhang.info/",
+    "selected_sha256": "5d8d353b84e9cb0d1693d4f40b0f3839d15841083240aa6729420eed4d8809b5",
+    "name_quote": "Rui Zhang (Rui is pronounced as Ray)",
+    "tie_quote": "My group at Huazhong University of Science and Technology is hiring",
+    "binding_source": {
+     "url": "http://www.ruizhang.info/",
+     "sha256": "5d8d353b84e9cb0d1693d4f40b0f3839d15841083240aa6729420eed4d8809b5",
+     "quote": "My group at Huazhong University of Science and Technology is hiring"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yihua Tan",
@@ -16430,6 +17008,18 @@
      "on": "http://wanyao.me/",
      "capture_url": "https://web.archive.org/web/20260213063706id_/https://wanyao.me/publication.html",
      "sha256": "bf6d462fb8747a2768d5fa83cd2574e89f8b7292b1428c2d178012d55ce89cdf"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://wanyao.me/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "dccaaec685854e86cc2f652ec7da6a76cbec42179c2a3771ce122b44b877c58f",
+     "name_quote": "Yao Wan 萬瑤",
+     "tie_quote": "Yao Wan@Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -16449,21 +17039,61 @@
    "people_page": "http://wanyao.me/student.html",
    "alumni_page": null,
    "pubs_page": "http://wanyao.me/publication.html",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "dccaaec685854e86cc2f652ec7da6a76cbec42179c2a3771ce122b44b877c58f",
    "evidence": {
     "url": "http://wanyao.me/",
     "sha256": "dccaaec685854e86cc2f652ec7da6a76cbec42179c2a3771ce122b44b877c58f",
-    "quote": "Yao Wan@Huazhong University of Science and Technology Home Publicat"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://wanyao.me/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "dccaaec685854e86cc2f652ec7da6a76cbec42179c2a3771ce122b44b877c58f",
+     "name_quote": "Yao Wan 萬瑤",
+     "tie_quote": "Yao Wan@Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yao wan huazhong university of science and technology endif home publications students "
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://wanyao.me/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://wanyao.me/",
+     "sha256": "dccaaec685854e86cc2f652ec7da6a76cbec42179c2a3771ce122b44b877c58f",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Yao Wan 萬瑤",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Yao Wan 萬瑤') the full-name verifier cannot match; official source http://wanyao.me/ binds it to the registered person ('Yao Wan@Huazhong University of Science and Technology'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "http://wanyao.me/",
+    "selected_sha256": "dccaaec685854e86cc2f652ec7da6a76cbec42179c2a3771ce122b44b877c58f",
+    "name_quote": "Yao Wan 萬瑤",
+    "tie_quote": "Yao Wan@Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "http://wanyao.me/",
+     "sha256": "dccaaec685854e86cc2f652ec7da6a76cbec42179c2a3771ce122b44b877c58f",
+     "quote": "Yao Wan@Huazhong University of Science and Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zhiwei Wang",
@@ -16500,6 +17130,18 @@
      "url": "https://orcid.org/0000-0002-1612-8573/person.json",
      "at": "2026-12-19T21:20:25+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://andysis.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "54d2dde26118055be691ce017ef882f527c1d7e7b3f5a81be8aced6a003cd5ad",
+     "name_quote": "王植炜 (Zhiwei Wang)",
+     "tie_quote": "生物医学光子学研究部，武汉光电国家研究中心，华中科技大学",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
     }
    ],
    "places_checked": [
@@ -16515,21 +17157,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "54d2dde26118055be691ce017ef882f527c1d7e7b3f5a81be8aced6a003cd5ad",
    "evidence": {
     "url": "https://andysis.github.io/",
     "sha256": "54d2dde26118055be691ce017ef882f527c1d7e7b3f5a81be8aced6a003cd5ad",
-    "quote": "王植炜 (Zhiwei Wang) - Homepage Homepage 关于我 教育背景 最新动态 发表论文 授权专利 科研项目 教材与软著 学术交"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://andysis.github.io/",
+     "at": "2026-12-21T00:29:53+00:00",
+     "sha256": "54d2dde26118055be691ce017ef882f527c1d7e7b3f5a81be8aced6a003cd5ad",
+     "name_quote": "王植炜 (Zhiwei Wang)",
+     "tie_quote": "生物医学光子学研究部，武汉光电国家研究中心，华中科技大学",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "zhiwei wang homepage you are using an outdated browser please upgrade your browser to impro"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://andysis.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://andysis.github.io/",
+     "sha256": "54d2dde26118055be691ce017ef882f527c1d7e7b3f5a81be8aced6a003cd5ad",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "王植炜 (Zhiwei Wang)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('王植炜 (Zhiwei Wang)') the full-name verifier cannot match; official source https://andysis.github.io/ binds it to the registered person ('生物医学光子学研究部，武汉光电国家研究中心，华中科技大学'). Their own homepage, found through their DBLP record; no official HUST page read links it, so the site binds itself (it names the person and their HUST post).",
+    "selected_url": "https://andysis.github.io/",
+    "selected_sha256": "54d2dde26118055be691ce017ef882f527c1d7e7b3f5a81be8aced6a003cd5ad",
+    "name_quote": "王植炜 (Zhiwei Wang)",
+    "tie_quote": "生物医学光子学研究部，武汉光电国家研究中心，华中科技大学",
+    "binding_source": {
+     "url": "https://andysis.github.io/",
+     "sha256": "54d2dde26118055be691ce017ef882f527c1d7e7b3f5a81be8aced6a003cd5ad",
+     "quote": "生物医学光子学研究部，武汉光电国家研究中心，华中科技大学"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wu Qiu",
