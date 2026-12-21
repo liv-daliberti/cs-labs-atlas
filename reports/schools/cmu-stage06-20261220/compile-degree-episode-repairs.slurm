@@ -26,6 +26,9 @@ CMU_EPISODE_ARGS=()
 while IFS= read -r CMU_FACT_PATH; do
   if [[ -n "$CMU_FACT_PATH" ]]; then CMU_EPISODE_ARGS+=(--episode-facts "$CMU_FACT_PATH"); fi
 done <<< "${CMU_EPISODE_FACTS:-}"
+if [[ -n "${CMU_PENDING_DISPOSITIONS:-}" ]]; then
+  CMU_EPISODE_ARGS+=(--pending-dispositions "$CMU_PENDING_DISPOSITIONS")
+fi
 PYTHONPATH="$CS_ATLAS_TOOLS" "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/schools/cmu-stage06-20261220/compile-degree-episode-repairs.py" \
   --inventory "$CMU_REPAIR_BASE/degree-episode-source-inventory.v1.json" \
   --metadata "$CMU_REPAIR_BASE/degree-independent-machine-facts.v1.json" \

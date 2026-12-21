@@ -100,6 +100,7 @@ def main():
     for key in ('inventory', 'metadata', 'source-facts', 'guards', 'out'):
         parser.add_argument('--' + key, type=Path, required=True)
     parser.add_argument('--episode-facts', type=Path, action='append', default=[])
+    parser.add_argument('--pending-dispositions', type=Path)
     args = parser.parse_args()
     assert not args.out.exists()
     inventory, metadata, guards = map(read, (args.inventory, args.metadata, args.guards))
@@ -115,14 +116,24 @@ def main():
     assert inventory['native_students_sha256'] == guards['native_students_sha256'] == binding(native)['sha256']
     facts = {(r['pi'], r['person']): r for r in metadata['cases']}
     before_guards = {(r['pi'], r['person']): r for r in guards['rows']}
+    pending_plans = {}
+    if args.pending_dispositions:
+        plan = read(args.pending_dispositions)
+        parent = Path(plan['proposal_binding']['path'])
+        assert binding(parent)['sha256'] == plan['proposal_binding']['sha256']
+        for entry in plan['cases']:
+            assert digest(entry['before_native']) == entry['before_native_sha256']
+            pending_plans[(entry['pi'], entry['person'])] = entry
     native_members = {(pi, r['person']): r for pi, members in read(native).items() for r in members}
-    episode_facts, covered_sources, episode_receipts = {}, {}, {}
+    episode_facts, covered_sources, episode_receipts, formal_contexts = {}, {}, {}, {}
     for path in args.episode_facts:
         report = read(path)
         for case in report['cases']:
             key = (case['pi'], case['person'])
             assert case['before_native_sha256'] == digest(native_members[key]), 'Episode preimage mismatch: ' + str(key)
             episode_facts.setdefault(key, []).extend(case.get('source_episodes') or [])
+            if case.get('held_literal_events'):
+                formal_contexts.setdefault(key, []).extend(case['held_literal_events'])
             refs = list(case.get('source_judgments') or []) + list(case.get('RI_source_refs') or [])
             refs += list(case.get('source_refs') or []) + list(case.get('source_episodes') or [])
             if case.get('original_sha256'):
@@ -144,13 +155,16 @@ def main():
         key = (case['pi'], case['person'])
         before = case['before_native']
         assert digest(before) == case['before_native_sha256']
+        pending_plan = pending_plans.get(key)
+        if pending_plan:
+            assert pending_plan['before_native'] == before
         source_facts = {s['sha256']: s for s in facts.get(key, {}).get('source_facts', [])}
         typed = {sha: sf for sha, sf in source_facts.items()
                  if sf.get('source_type') == 'independently_verified_structured_degree_metadata'}
         lti = {sha for pi, person, sha in lti_judgments if (pi, person) == key}
         if not typed and not lti and key not in episode_facts:
             continue
-        counts['degree_members'] += 1
+        counts['source_class_members'] += 1
         guard = before_guards[key]
         unresolved = []
         guard_hash = guard['before_corrections_sha256']
@@ -165,6 +179,14 @@ def main():
             other_sources = []
             for source in relation.get('sources') or []:
                 sha = source['sha256']
+                if pending_plan and sha not in covered_sources.get(key, set()) and any(ref['relation'] == index and ref['source'] == source
+                                        for ref in pending_plan['secondary_reference_dispositions']):
+                    # The separate review explicitly qualifies this exact
+                    # secondary reference as provenance, not another dated
+                    # student episode. Keep its full original in the journal.
+                    archive_sources.append(dict(original_relation=index, source=source,
+                                                reviewed_source_disposition=pending_plan['disposition']))
+                    continue
                 if sha in covered_sources.get(key, set()):
                     archive_sources.append(dict(original_relation=index, source=source,
                                                 reviewed_source_disposition=episode_receipts[(key, sha)]))
@@ -265,6 +287,10 @@ def main():
                 if quoted:
                     kept = copy.deepcopy(relation)
                     kept['sources'] = quoted
+                    if not kept.get('years') and not (kept.get('type') == 'researched_membership' and
+                                                      (kept.get('role') == 'visitor' or kept.get('role') == 'member' and kept.get('student_period_unproven') is True)):
+                        kept.update(type='researched_membership', role='member', years=[], student_period_unproven=True,
+                                    qualification='Preserved quoted advising/association history with no supported student year. An undated Student/alumnus label is not a dated student window.')
                     unaffected.append(kept)
         after_relations = points + unaffected + holds
         unique = []
@@ -279,7 +305,29 @@ def main():
             pending.append(coverage[-1])
             counts['pending_member_judgments'] += 1
             continue
-        if not after_relations and covered_sources.get(key):
+        allow_scoped_withdrawal = bool(pending_plan and pending_plan['disposition'].startswith('withdraw_'))
+        if not after_relations and pending_plan and pending_plan.get('proposed_qualified_hold') and not formal_contexts.get(key):
+            old_sources = [copy.deepcopy(s) for rel in before['relations'] for s in rel.get('sources') or []
+                           if (s.get('quote') or '').strip()]
+            if old_sources:
+                hold = {k: copy.deepcopy(v) for k, v in pending_plan['proposed_qualified_hold'].items() if k != 'source_policy'}
+                hold['sources'] = old_sources
+                hold['reviewed_verification_disposition'] = pending_plan['disposition']
+                after_relations = [hold]
+        if not after_relations and formal_contexts.get(key) and not allow_scoped_withdrawal:
+            context_sources = []
+            for event in formal_contexts[key]:
+                sha = event['source_sha256']
+                original_source = next(s for rel in before['relations'] for s in rel.get('sources') or [] if s['sha256'] == sha)
+                context_sources.append(dict(url=original_source['url'], sha256=sha,
+                                            quote=event['literal_academic_front_matter'], names_pi=False,
+                                            kind='formal_record_context_only_no_verified_target_adviser',
+                                            quote_basis='Actual normalized original front matter from the independent formal-source reader; no target-PI relationship or author-identity resolution inferred.'))
+            after_relations = [dict(type='researched_membership', role='member', years=[],
+                                    student_period_unproven=True, sources=context_sources,
+                                    qualification='Preserve the existing attribution as explicitly unverified historical context. The formal source has an ordinary committee role, unresolved name binding or internally conflicting adviser fields; it does not supply a newly verified target-PI membership, student status/year or absence conclusion.',
+                                    formal_source_scope_limits=formal_contexts[key])]
+        if not after_relations and covered_sources.get(key) and not allow_scoped_withdrawal:
             # A missing original or source-local adviser gap is not a positive
             # contradiction of the old documented association. Keep the old
             # quoted history, explicitly outside every student time window,
@@ -295,24 +343,24 @@ def main():
                 pending.append(coverage[-1])
                 counts['pending_member_judgments'] += 1
                 continue
-        if not after_relations:
+        if not after_relations and not allow_scoped_withdrawal:
             coverage[-1]['unresolved'].append(dict(reason='No positively reviewed surviving episode: every proposed pair withdrawal requires separate exact source judgment, not a missing/variant metadata inference'))
             pending.append(coverage[-1])
             counts['pending_member_judgments'] += 1
             continue
         roles = sorted({r.get('role') for r in after_relations if r.get('role')})
-        # An existing independently sourced nondegree role is retained for this
-        # initial proposal. The full mixed-role source review must explicitly
-        # approve any subsequent display-role replacement.
-        if unaffected:
-            roles = sorted(set(before.get('roles') or []) | set(roles))
+        # Roles belong to this PI's actual episodes. A person's global faculty,
+        # PhD or postdoc label from another context is not an independent role
+        # source here; keep explicit source-local roles instead.
+        if not roles and after_relations:
+            roles = ['member']
         assert roles or not after_relations
         reason = ('Whole source-family repair: selected academic degree Date replaces repository upload/capture years; '
                   'independent dated nondegree episodes and complete original preimage retained. No identity merge or inferred programme span.')
         decision = dict(school='cmu', pi=key[0], student=key[1], action='replace_relations' if after_relations else 'drop',
                         expected_member_sha256=guard_hash,
                         reason=reason,
-                        evidence=str(args.metadata.resolve()))
+                        evidence=str(args.out.resolve()))
         if after_relations:
             decision.update(relations=after_relations, roles=roles)
         else:
@@ -322,11 +370,15 @@ def main():
                              before_native_sha256=digest(before), before_native=before,
                              before_validation_member=guard_member,
                              after_decision=decision, point_sources=sorted(typed),
-                             other_source_history=archive_sources))
+                             other_source_history=archive_sources,
+                             independent_pending_disposition=pending_plan))
         counts['proposed_member_corrections'] += 1
-        counts['proposed_degree_points'] += len(points)
+        counts['proposed_relations'] += len(after_relations)
+        counts['proposed_qualified_history_relations'] += sum(bool(r.get('student_period_unproven')) for r in after_relations)
+        counts['proposed_scoped_withdrawals'] += decision['action'] == 'drop'
     result = dict(school='cmu', approval=False, scientific_inputs_changed=False,
-                  bindings=[binding(p) for p in (args.inventory, args.metadata, args.source_facts, args.guards, native, *args.episode_facts)],
+                  bindings=[binding(p) for p in (args.inventory, args.metadata, args.source_facts, args.guards, native, *args.episode_facts,
+                                                *([args.pending_dispositions] if args.pending_dispositions else []))],
                   counts=dict(counts), cases=proposed, pending=pending, complete_degree_coverage=coverage,
                   qualification='This is a proposal, never an accepted source review or authorization to apply. Pending cases block whole-class closeout.')
     args.out.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n')
