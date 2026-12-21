@@ -1208,6 +1208,18 @@
      "result": "ok",
      "on": "https://sites.google.com/site/mbetcke/",
      "sha256": "0f2cd5398b3ea675046870f07426c4b7f401e5c90479303b890bd33739c69a7f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/mbetcke/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "5c67310832e8d3dcc216021c8ac205d1a270b0fdb7722b7954d601bc922d3fdb",
+     "name_quote": "Marta M. Betcke",
+     "tie_quote": "Professor of Scientific Computing University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -1228,21 +1240,61 @@
    "people_page": "https://sites.google.com/site/mbetcke/",
    "alumni_page": null,
    "pubs_page": "https://sites.google.com/site/mbetcke/publications",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "5c67310832e8d3dcc216021c8ac205d1a270b0fdb7722b7954d601bc922d3fdb",
    "evidence": {
     "url": "https://sites.google.com/site/mbetcke/",
     "sha256": "5c67310832e8d3dcc216021c8ac205d1a270b0fdb7722b7954d601bc922d3fdb",
-    "quote": "Marta M. Betcke Search this site Embedded Files Skip to main content Skip t"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/mbetcke/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "5c67310832e8d3dcc216021c8ac205d1a270b0fdb7722b7954d601bc922d3fdb",
+     "name_quote": "Marta M. Betcke",
+     "tie_quote": "Professor of Scientific Computing University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "marta betcke search this site embedded files skip to main content skip to navigation marta b"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/mbetcke/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/site/mbetcke/",
+     "sha256": "5c67310832e8d3dcc216021c8ac205d1a270b0fdb7722b7954d601bc922d3fdb",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Marta M. Betcke",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Marta M. Betcke') the full-name verifier cannot match; official source https://sites.google.com/site/mbetcke/ binds it to the registered person ('Professor of Scientific Computing University College London'). their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://sites.google.com/site/mbetcke/",
+    "selected_sha256": "5c67310832e8d3dcc216021c8ac205d1a270b0fdb7722b7954d601bc922d3fdb",
+    "name_quote": "Marta M. Betcke",
+    "tie_quote": "Professor of Scientific Computing University College London",
+    "binding_source": {
+     "url": "https://sites.google.com/site/mbetcke/",
+     "sha256": "5c67310832e8d3dcc216021c8ac205d1a270b0fdb7722b7954d601bc922d3fdb",
+     "quote": "Professor of Scientific Computing University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ann Blandford",
@@ -2874,6 +2926,18 @@
      "result": "ok",
      "on": "https://emilianodc.com/",
      "sha256": "42d1b08ffd0a6c64002b0bc098b7c8b2cd7f4471d50f09cbecacea5ed29e457b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://emilianodc.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "27017033d07beed7e57aef37a325e94259215d5b7ee862918025748020793d59",
+     "name_quote": "Emiliano De Cristofaro",
+     "tie_quote": "From 2013 to 2023, I was at University College London (UCL)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the 2013-2023 UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -2894,21 +2958,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://emilianodc.com/publications/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "27017033d07beed7e57aef37a325e94259215d5b7ee862918025748020793d59",
    "evidence": {
     "url": "https://emilianodc.com/",
     "sha256": "27017033d07beed7e57aef37a325e94259215d5b7ee862918025748020793d59",
-    "quote": "About - Emiliano De Cristofaro Emiliano De Cristofaro Publications SPALab Service Teaching"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://emilianodc.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "27017033d07beed7e57aef37a325e94259215d5b7ee862918025748020793d59",
+     "name_quote": "Emiliano De Cristofaro",
+     "tie_quote": "From 2013 to 2023, I was at University College London (UCL)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the 2013-2023 UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "about emiliano de cristofaro you are using an outdated browser please upgrade your browser to improve your e"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the 2013-2023 UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://emilianodc.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://emilianodc.com/",
+     "sha256": "27017033d07beed7e57aef37a325e94259215d5b7ee862918025748020793d59",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Emiliano De Cristofaro",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Emiliano De Cristofaro') the full-name verifier cannot match; official source https://emilianodc.com/ binds it to the registered person ('From 2013 to 2023, I was at University College London (UCL)'). their own site; it states the 2013-2023 UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://emilianodc.com/",
+    "selected_sha256": "27017033d07beed7e57aef37a325e94259215d5b7ee862918025748020793d59",
+    "name_quote": "Emiliano De Cristofaro",
+    "tie_quote": "From 2013 to 2023, I was at University College London (UCL)",
+    "binding_source": {
+     "url": "https://emilianodc.com/",
+     "sha256": "27017033d07beed7e57aef37a325e94259215d5b7ee862918025748020793d59",
+     "quote": "From 2013 to 2023, I was at University College London (UCL)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "John Dowell",
@@ -6265,6 +6369,18 @@
      "url": "https://orcid.org/0000-0002-5473-2448/person.json",
      "at": "2026-12-19T21:16:57+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.nicolaimarquardt.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "6b0b246012e5b09b1fbbb06457d5d376a8b1da563b698d24a59df3662d97dded",
+     "name_quote": "Nicolai Marquardt",
+     "tie_quote": "I was Professor of Interaction Design and Innovation at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -6284,21 +6400,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "6b0b246012e5b09b1fbbb06457d5d376a8b1da563b698d24a59df3662d97dded",
    "evidence": {
     "url": "http://www.nicolaimarquardt.com/",
     "sha256": "6b0b246012e5b09b1fbbb06457d5d376a8b1da563b698d24a59df3662d97dded",
-    "quote": "Nicolai Marquardt | Principal Researcher, Microsoft Research PDF MD DOI DOI A"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.nicolaimarquardt.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "6b0b246012e5b09b1fbbb06457d5d376a8b1da563b698d24a59df3662d97dded",
+     "name_quote": "Nicolai Marquardt",
+     "tie_quote": "I was Professor of Interaction Design and Innovation at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "nicolai marquardt principal researcher microsoft research pdf md doi doi acm nicolai marquardt pr"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.nicolaimarquardt.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.nicolaimarquardt.com/",
+     "sha256": "6b0b246012e5b09b1fbbb06457d5d376a8b1da563b698d24a59df3662d97dded",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Nicolai Marquardt",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Nicolai Marquardt') the full-name verifier cannot match; official source http://www.nicolaimarquardt.com/ binds it to the registered person ('I was Professor of Interaction Design and Innovation at University College London'). their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.nicolaimarquardt.com/",
+    "selected_sha256": "6b0b246012e5b09b1fbbb06457d5d376a8b1da563b698d24a59df3662d97dded",
+    "name_quote": "Nicolai Marquardt",
+    "tie_quote": "I was Professor of Interaction Design and Innovation at University College London",
+    "binding_source": {
+     "url": "http://www.nicolaimarquardt.com/",
+     "sha256": "6b0b246012e5b09b1fbbb06457d5d376a8b1da563b698d24a59df3662d97dded",
+     "quote": "I was Professor of Interaction Design and Innovation at University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sarah Meiklejohn",
@@ -7486,6 +7642,18 @@
      "via": "department_listing_link",
      "final_url": "https://profiles.ucl.ac.uk/35553",
      "sha256": "5c38869933caf66204d09cadcf996824cb552f37a9051c865dfecb0eb8a1bf20"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.riedelcastro.org/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "c284cfeb1b409e02c8d818dd15603442f7c983e9771038adbd1ac5ae4d62b73b",
+     "name_quote": "Sebastian Riedel",
+     "tie_quote": "I am also a Professor at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -7504,21 +7672,61 @@
    "people_page": "http://www.riedelcastro.org/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "c284cfeb1b409e02c8d818dd15603442f7c983e9771038adbd1ac5ae4d62b73b",
    "evidence": {
     "url": "http://www.riedelcastro.org/",
     "sha256": "c284cfeb1b409e02c8d818dd15603442f7c983e9771038adbd1ac5ae4d62b73b",
-    "quote": "Sebastian Riedel Research Publications Software CV Other Links Contact I’m c"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.riedelcastro.org/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "c284cfeb1b409e02c8d818dd15603442f7c983e9771038adbd1ac5ae4d62b73b",
+     "name_quote": "Sebastian Riedel",
+     "tie_quote": "I am also a Professor at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "sebastian riedel research publications software cv other links contact currently researcher at d"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.riedelcastro.org/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.riedelcastro.org/",
+     "sha256": "c284cfeb1b409e02c8d818dd15603442f7c983e9771038adbd1ac5ae4d62b73b",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Sebastian Riedel",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Sebastian Riedel') the full-name verifier cannot match; official source http://www.riedelcastro.org/ binds it to the registered person ('I am also a Professor at University College London'). their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.riedelcastro.org/",
+    "selected_sha256": "c284cfeb1b409e02c8d818dd15603442f7c983e9771038adbd1ac5ae4d62b73b",
+    "name_quote": "Sebastian Riedel",
+    "tie_quote": "I am also a Professor at University College London",
+    "binding_source": {
+     "url": "http://www.riedelcastro.org/",
+     "sha256": "c284cfeb1b409e02c8d818dd15603442f7c983e9771038adbd1ac5ae4d62b73b",
+     "quote": "I am also a Professor at University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Tobias Ritschel",
@@ -7617,6 +7825,18 @@
      "url": "https://orcid.org/0009-0006-4660-7790/person.json",
      "at": "2026-12-19T21:32:21+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucactri/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "8a8b7e9c867eda89a02dc5bbc71b3c316202c43ffd800ab06ce279159205a0c3",
+     "name_quote": "Tobias Ritschel, Dr.-Ing.",
+     "tie_quote": "Professor of Computer Graphics University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -7637,21 +7857,61 @@
    "people_page": "https://www.homepages.ucl.ac.uk/~ucactri/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "8a8b7e9c867eda89a02dc5bbc71b3c316202c43ffd800ab06ce279159205a0c3",
    "evidence": {
     "url": "https://www.homepages.ucl.ac.uk/~ucactri/",
     "sha256": "8a8b7e9c867eda89a02dc5bbc71b3c316202c43ffd800ab06ce279159205a0c3",
-    "quote": "Tobias Ritschel, University College London Tobias Ritschel, Dr.-Ing. Profes"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucactri/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "8a8b7e9c867eda89a02dc5bbc71b3c316202c43ffd800ab06ce279159205a0c3",
+     "name_quote": "Tobias Ritschel, Dr.-Ing.",
+     "tie_quote": "Professor of Computer Graphics University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "tobias ritschel university college london tobias ritschel dr ing professor of computer graphics"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.homepages.ucl.ac.uk/~ucactri/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.homepages.ucl.ac.uk/~ucactri/",
+     "sha256": "8a8b7e9c867eda89a02dc5bbc71b3c316202c43ffd800ab06ce279159205a0c3",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Tobias Ritschel, Dr.-Ing.",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Tobias Ritschel, Dr.-Ing.') the full-name verifier cannot match; official source https://www.homepages.ucl.ac.uk/~ucactri/ binds it to the registered person ('Professor of Computer Graphics University College London'). their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://www.homepages.ucl.ac.uk/~ucactri/",
+    "selected_sha256": "8a8b7e9c867eda89a02dc5bbc71b3c316202c43ffd800ab06ce279159205a0c3",
+    "name_quote": "Tobias Ritschel, Dr.-Ing.",
+    "tie_quote": "Professor of Computer Graphics University College London",
+    "binding_source": {
+     "url": "https://www.homepages.ucl.ac.uk/~ucactri/",
+     "sha256": "8a8b7e9c867eda89a02dc5bbc71b3c316202c43ffd800ab06ce279159205a0c3",
+     "quote": "Professor of Computer Graphics University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Simone Severini",
@@ -7743,8 +8003,8 @@
   {
    "pi": "Alexandra Silva",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:26:35+00:00",
    "checks": [
     {
@@ -7845,6 +8105,18 @@
      "result": "ok",
      "on": "http://alexandrasilva.org/",
      "sha256": "cda1aecf8c0c85bf6b44ec7e3dd4f82fbf2b033e248af4ad8ffaa4d293cfff9a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://alexandrasilva.org/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "72f6d4b87f95a929bea748bcc9ee5f34a496fe33cc1e2cac43ffe66521834429",
+     "name_quote": "Alexandra Silva",
+     "tie_quote": "Part of my research group is still based at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site (now at Cornell); it states the UCL group and earlier post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -7863,25 +8135,65 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "http://alexandrasilva.org/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://alexandrasilva.org/group",
    "alumni_page": null,
    "pubs_page": "https://alexandrasilva.org/publications",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "72f6d4b87f95a929bea748bcc9ee5f34a496fe33cc1e2cac43ffe66521834429",
    "evidence": {
     "url": "http://alexandrasilva.org/",
     "sha256": "72f6d4b87f95a929bea748bcc9ee5f34a496fe33cc1e2cac43ffe66521834429",
-    "quote": "Welcome - Alexandra Silva Alexandra Silva About Me News Publications Talks Group Cale"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://alexandrasilva.org/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "72f6d4b87f95a929bea748bcc9ee5f34a496fe33cc1e2cac43ffe66521834429",
+     "name_quote": "Alexandra Silva",
+     "tie_quote": "Part of my research group is still based at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site (now at Cornell); it states the UCL group and earlier post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "welcome alexandra silva you are using an outdated browser please upgrade your browser to improve your e"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site (now at Cornell); it states the UCL group and earlier post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://alexandrasilva.org/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://alexandrasilva.org/",
+     "sha256": "72f6d4b87f95a929bea748bcc9ee5f34a496fe33cc1e2cac43ffe66521834429",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Alexandra Silva",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Alexandra Silva') the full-name verifier cannot match; official source http://alexandrasilva.org/ binds it to the registered person ('Part of my research group is still based at University College London'). their own site (now at Cornell); it states the UCL group and earlier post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://alexandrasilva.org/",
+    "selected_sha256": "72f6d4b87f95a929bea748bcc9ee5f34a496fe33cc1e2cac43ffe66521834429",
+    "name_quote": "Alexandra Silva",
+    "tie_quote": "Part of my research group is still based at University College London",
+    "binding_source": {
+     "url": "http://alexandrasilva.org/",
+     "sha256": "72f6d4b87f95a929bea748bcc9ee5f34a496fe33cc1e2cac43ffe66521834429",
+     "quote": "Part of my research group is still based at University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Anthony Steed",
@@ -11022,6 +11334,18 @@
      "url": "http://mkusner.github.io/alumni.html",
      "at": "2026-12-19T21:31:22+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://mkusner.github.io/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb",
+     "name_quote": "Matt Kusner",
+     "tie_quote": "Previously I was an Associate Professor at at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site (now at Polytechnique Montreal); it states the earlier UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -11041,21 +11365,61 @@
    "people_page": "http://mkusner.github.io/",
    "alumni_page": "http://mkusner.github.io/alumni.html",
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb",
    "evidence": {
     "url": "http://mkusner.github.io/",
     "sha256": "d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb",
-    "quote": "Matt Kusner Bio Curriculum Vitae matt.kusner@gmail.com Matt Kusner I am"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://mkusner.github.io/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb",
+     "name_quote": "Matt Kusner",
+     "tie_quote": "Previously I was an Associate Professor at at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site (now at Polytechnique Montreal); it states the earlier UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site (now at Polytechnique Montreal); it states the earlier UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://mkusner.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://mkusner.github.io/",
+     "sha256": "d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Matt Kusner') the full-name verifier cannot match; official source http://mkusner.github.io/ binds it to the registered person ('Previously I was an Associate Professor at at University College London'). their own site (now at Polytechnique Montreal); it states the earlier UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://mkusner.github.io/",
+    "selected_sha256": "d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb",
+    "name_quote": "Matt Kusner",
+    "tie_quote": "Previously I was an Associate Professor at at University College London",
+    "binding_source": {
+     "url": "http://mkusner.github.io/",
+     "sha256": "d61f196ce0ab9e6ba1753fc2634f5c56a31e62b85dff2f2f2a21c16b3a506aeb",
+     "quote": "Previously I was an Associate Professor at at University College London"
+    }
+   },
+   "verification_quote": "Matt Kusner",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Timothy Paige",
@@ -11335,6 +11699,18 @@
      "result": "ok",
      "on": "https://www.davidsilver.uk/",
      "sha256": "930fc478a468f4660f5b295c9c1739a3d9ce2d6c031d87b71b6e7bf2e70ad0bd"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.davidsilver.uk/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "58607f6056dbb3aea530779ac605a7a8915e3a2cb74343204770c1b4b052da45",
+     "name_quote": "David Silver",
+     "tie_quote": "I am also a professor at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -11354,21 +11730,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://davidstarsilver.wordpress.com/publications/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "58607f6056dbb3aea530779ac605a7a8915e3a2cb74343204770c1b4b052da45",
    "evidence": {
     "url": "https://www.davidsilver.uk/",
     "sha256": "58607f6056dbb3aea530779ac605a7a8915e3a2cb74343204770c1b4b052da45",
-    "quote": "David Silver Skip to content David Silver Home Applications Publications"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.davidsilver.uk/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "58607f6056dbb3aea530779ac605a7a8915e3a2cb74343204770c1b4b052da45",
+     "name_quote": "David Silver",
+     "tie_quote": "I am also a professor at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "david silver skip to content david silver home applications publications teaching perspectiv"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.davidsilver.uk/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.davidsilver.uk/",
+     "sha256": "58607f6056dbb3aea530779ac605a7a8915e3a2cb74343204770c1b4b052da45",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "David Silver",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('David Silver') the full-name verifier cannot match; official source https://www.davidsilver.uk/ binds it to the registered person ('I am also a professor at University College London'). their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://www.davidsilver.uk/",
+    "selected_sha256": "58607f6056dbb3aea530779ac605a7a8915e3a2cb74343204770c1b4b052da45",
+    "name_quote": "David Silver",
+    "tie_quote": "I am also a professor at University College London",
+    "binding_source": {
+     "url": "https://www.davidsilver.uk/",
+     "sha256": "58607f6056dbb3aea530779ac605a7a8915e3a2cb74343204770c1b4b052da45",
+     "quote": "I am also a professor at University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mandayam Srinivasan",
@@ -12219,6 +12635,18 @@
      "result": "ok",
      "on": "http://www.bbasat.com/",
      "sha256": "ef15851afa1b505b7d6d5d109635ce9cf3b7e8b327a285d8be0ea91b6b1cb669"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.bbasat.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "8bd423efa1094c380f11caf4f69f2d7056fda3c80590929fd2b164344936038d",
+     "name_quote": "Ran Ben Basat's Homepage",
+     "tie_quote": "I am an Associate Professor in the Computer Science department of University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -12240,21 +12668,61 @@
    "people_page": "https://www.bbasat.com/students/",
    "alumni_page": null,
    "pubs_page": "https://www.bbasat.com/publications/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "8bd423efa1094c380f11caf4f69f2d7056fda3c80590929fd2b164344936038d",
    "evidence": {
     "url": "http://www.bbasat.com/",
     "sha256": "8bd423efa1094c380f11caf4f69f2d7056fda3c80590929fd2b164344936038d",
-    "quote": "Ran Ben Basat's Homepage – My personal homepage Ran Ben Basat's Homepage"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.bbasat.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "8bd423efa1094c380f11caf4f69f2d7056fda3c80590929fd2b164344936038d",
+     "name_quote": "Ran Ben Basat's Homepage",
+     "tie_quote": "I am an Associate Professor in the Computer Science department of University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ran ben basat homepage my personal homepage ran ben basat homepage my personal homepage searc"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.bbasat.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.bbasat.com/",
+     "sha256": "8bd423efa1094c380f11caf4f69f2d7056fda3c80590929fd2b164344936038d",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Ran Ben Basat's Homepage",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form (\"Ran Ben Basat's Homepage\") the full-name verifier cannot match; official source http://www.bbasat.com/ binds it to the registered person ('I am an Associate Professor in the Computer Science department of University College London'). their own site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.bbasat.com/",
+    "selected_sha256": "8bd423efa1094c380f11caf4f69f2d7056fda3c80590929fd2b164344936038d",
+    "name_quote": "Ran Ben Basat's Homepage",
+    "tie_quote": "I am an Associate Professor in the Computer Science department of University College London",
+    "binding_source": {
+     "url": "http://www.bbasat.com/",
+     "sha256": "8bd423efa1094c380f11caf4f69f2d7056fda3c80590929fd2b164344936038d",
+     "quote": "I am an Associate Professor in the Computer Science department of University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mirco Musolesi",
@@ -12962,6 +13430,18 @@
      "result": "ok",
      "on": "https://sites.google.com/site/elainepimentel/",
      "sha256": "a55d5b57db52f118fcea2c9a6f45ef87c9a7664350bd85580746b6f0ff0a0e07"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/elainepimentel/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "0bb7260afa24dff124cc95c61074b0efba6f2ca0236e3f8c4bcdc0f5b952f19e",
+     "name_quote": "Elaine Pimentel",
+     "tie_quote": "Department of Computer Science University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it names the UCL CS department. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -12983,21 +13463,61 @@
    "people_page": "https://sites.google.com/site/elainepimentel/home/students",
    "alumni_page": null,
    "pubs_page": "https://sites.google.com/site/elainepimentel/home/publications---elaine-pimentel",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "0bb7260afa24dff124cc95c61074b0efba6f2ca0236e3f8c4bcdc0f5b952f19e",
    "evidence": {
     "url": "https://sites.google.com/site/elainepimentel/",
     "sha256": "0bb7260afa24dff124cc95c61074b0efba6f2ca0236e3f8c4bcdc0f5b952f19e",
-    "quote": "Elaine Pimentel Search this site Embedded Files Skip to main content Skip t"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/elainepimentel/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "0bb7260afa24dff124cc95c61074b0efba6f2ca0236e3f8c4bcdc0f5b952f19e",
+     "name_quote": "Elaine Pimentel",
+     "tie_quote": "Department of Computer Science University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it names the UCL CS department. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "elaine pimentel search this site embedded files skip to main content skip to navigation elaine "
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it names the UCL CS department. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/elainepimentel/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/site/elainepimentel/",
+     "sha256": "0bb7260afa24dff124cc95c61074b0efba6f2ca0236e3f8c4bcdc0f5b952f19e",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Elaine Pimentel",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Elaine Pimentel') the full-name verifier cannot match; official source https://sites.google.com/site/elainepimentel/ binds it to the registered person ('Department of Computer Science University College London'). their own site; it names the UCL CS department. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://sites.google.com/site/elainepimentel/",
+    "selected_sha256": "0bb7260afa24dff124cc95c61074b0efba6f2ca0236e3f8c4bcdc0f5b952f19e",
+    "name_quote": "Elaine Pimentel",
+    "tie_quote": "Department of Computer Science University College London",
+    "binding_source": {
+     "url": "https://sites.google.com/site/elainepimentel/",
+     "sha256": "0bb7260afa24dff124cc95c61074b0efba6f2ca0236e3f8c4bcdc0f5b952f19e",
+     "quote": "Department of Computer Science University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sobhan Yassipour Tehrani",
@@ -13699,6 +14219,18 @@
      "result": "ok",
      "on": "http://mariaperezortiz.com/",
      "sha256": "81e74d99b0d267ba4b54956c20c9b37a92a32278359740e2a2aca63b172330a5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://mariaperezortiz.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "a5ce373a83e30a3036894fd796020a70c1d4e1958e5d58e4ce867ef75e56be19",
+     "name_quote": "María Pérez-Ortiz",
+     "tie_quote": "Assistant Professor, AI Centre & Computer Science, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -13719,21 +14251,61 @@
    "people_page": "http://mariaperezortiz.com/",
    "alumni_page": null,
    "pubs_page": "https://www.mariaperezortiz.com/publications/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "a5ce373a83e30a3036894fd796020a70c1d4e1958e5d58e4ce867ef75e56be19",
    "evidence": {
     "url": "http://mariaperezortiz.com/",
     "sha256": "a5ce373a83e30a3036894fd796020a70c1d4e1958e5d58e4ce867ef75e56be19",
-    "quote": "María Pérez-Ortiz Toggle navigation About (current) Research Publications Tea"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://mariaperezortiz.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "a5ce373a83e30a3036894fd796020a70c1d4e1958e5d58e4ce867ef75e56be19",
+     "name_quote": "María Pérez-Ortiz",
+     "tie_quote": "Assistant Professor, AI Centre & Computer Science, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "maria perez ortiz toggle navigation about current research publications teaching poems maria pere"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://mariaperezortiz.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://mariaperezortiz.com/",
+     "sha256": "a5ce373a83e30a3036894fd796020a70c1d4e1958e5d58e4ce867ef75e56be19",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "María Pérez-Ortiz",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('María Pérez-Ortiz') the full-name verifier cannot match; official source http://mariaperezortiz.com/ binds it to the registered person ('Assistant Professor, AI Centre & Computer Science, University College London'). their own site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://mariaperezortiz.com/",
+    "selected_sha256": "a5ce373a83e30a3036894fd796020a70c1d4e1958e5d58e4ce867ef75e56be19",
+    "name_quote": "María Pérez-Ortiz",
+    "tie_quote": "Assistant Professor, AI Centre & Computer Science, University College London",
+    "binding_source": {
+     "url": "http://mariaperezortiz.com/",
+     "sha256": "a5ce373a83e30a3036894fd796020a70c1d4e1958e5d58e4ce867ef75e56be19",
+     "quote": "Assistant Professor, AI Centre & Computer Science, University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Waqas Rafique",
@@ -14358,8 +14930,8 @@
   {
    "pi": "Xiaoxuan Lu",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:50:42+00:00",
    "checks": [
     {
@@ -14431,6 +15003,18 @@
      "result": "ok",
      "on": "https://christopherlu.github.io/",
      "sha256": "ab4e560dce74a3ed64689c9a89fe90976f30074669ae151e5abc2222cbb2e843"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://christopherlu.github.io/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "31a443bf8e88d591c9a158aeabdbf7f32b83c1307bdd0ece2cd6ca714051fbd0",
+     "name_quote": "Chris Xiaoxuan Lu",
+     "tie_quote": "Associate Professor @ Department of Computer Science, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site with the team they lead at UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -14447,25 +15031,65 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://christopherlu.github.io/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://christopherlu.github.io/team/",
    "alumni_page": null,
    "pubs_page": "https://christopherlu.github.io/publications/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "31a443bf8e88d591c9a158aeabdbf7f32b83c1307bdd0ece2cd6ca714051fbd0",
    "evidence": {
     "url": "https://christopherlu.github.io/",
     "sha256": "31a443bf8e88d591c9a158aeabdbf7f32b83c1307bdd0ece2cd6ca714051fbd0",
-    "quote": "Chris Xiaoxuan Lu Chris Xiaoxuan Lu Toggle navigation about research publicat"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://christopherlu.github.io/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "31a443bf8e88d591c9a158aeabdbf7f32b83c1307bdd0ece2cd6ca714051fbd0",
+     "name_quote": "Chris Xiaoxuan Lu",
+     "tie_quote": "Associate Professor @ Department of Computer Science, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site with the team they lead at UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "chris xiaoxuan lu chris xiaoxuan lu toggle navigation about blog research publications team vacan"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site with the team they lead at UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://christopherlu.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://christopherlu.github.io/",
+     "sha256": "31a443bf8e88d591c9a158aeabdbf7f32b83c1307bdd0ece2cd6ca714051fbd0",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Chris Xiaoxuan Lu",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Chris Xiaoxuan Lu') the full-name verifier cannot match; official source https://christopherlu.github.io/ binds it to the registered person ('Associate Professor @ Department of Computer Science, University College London'). their own site with the team they lead at UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://christopherlu.github.io/",
+    "selected_sha256": "31a443bf8e88d591c9a158aeabdbf7f32b83c1307bdd0ece2cd6ca714051fbd0",
+    "name_quote": "Chris Xiaoxuan Lu",
+    "tie_quote": "Associate Professor @ Department of Computer Science, University College London",
+    "binding_source": {
+     "url": "https://christopherlu.github.io/",
+     "sha256": "31a443bf8e88d591c9a158aeabdbf7f32b83c1307bdd0ece2cd6ca714051fbd0",
+     "quote": "Associate Professor @ Department of Computer Science, University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "He Wang",
@@ -14601,8 +15225,8 @@
   {
    "pi": "Andreas Demosthenous",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T22:05:33+00:00",
    "checks": [
     {
@@ -14664,6 +15288,18 @@
      "on": "https://www.ee.ucl.ac.uk/~ademosth/",
      "capture_url": "https://web.archive.org/web/20060620041503id_/http://www.ee.ucl.ac.uk:80/~ademosth/Publications.html",
      "sha256": "1399b80a694fce41d92012b60297b0c9f11abc01062dc6dc492fb4ada5f354de"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ee.ucl.ac.uk/~ademosth/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "d9ab35a99c52d5d63c01df6cbefba81c8454441eaa31fd9d0ae1334bbe01520b",
+     "name_quote": "Dr Andreas Demosthenous",
+     "tie_quote": "Department of Electronic and Electrical Engineering University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL EE server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -14678,21 +15314,65 @@
    "students_page_status": "page_not_captured",
    "papers_page_status": "page_not_captured",
    "url": "https://www.ee.ucl.ac.uk/~ademosth/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "http://www.ee.ucl.ac.uk/~ademosth/analogue_group/people.html",
    "alumni_page": null,
    "pubs_page": "http://www.ee.ucl.ac.uk/~ademosth/Publications.html",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "d9ab35a99c52d5d63c01df6cbefba81c8454441eaa31fd9d0ae1334bbe01520b",
-   "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "evidence": {
+    "url": "https://www.ee.ucl.ac.uk/~ademosth/",
+    "sha256": "d9ab35a99c52d5d63c01df6cbefba81c8454441eaa31fd9d0ae1334bbe01520b",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ee.ucl.ac.uk/~ademosth/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "d9ab35a99c52d5d63c01df6cbefba81c8454441eaa31fd9d0ae1334bbe01520b",
+     "name_quote": "Dr Andreas Demosthenous",
+     "tie_quote": "Department of Electronic and Electrical Engineering University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL EE server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "andreas demosthenous home page andreas demosthenous normal andreas demosthenous 24 144 2007 04 26t18"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own page on the UCL EE server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.ee.ucl.ac.uk/~ademosth/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.ee.ucl.ac.uk/~ademosth/",
+     "sha256": "d9ab35a99c52d5d63c01df6cbefba81c8454441eaa31fd9d0ae1334bbe01520b",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Dr Andreas Demosthenous",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Dr Andreas Demosthenous') the full-name verifier cannot match; official source https://www.ee.ucl.ac.uk/~ademosth/ binds it to the registered person ('Department of Electronic and Electrical Engineering University College London'). their own page on the UCL EE server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://www.ee.ucl.ac.uk/~ademosth/",
+    "selected_sha256": "d9ab35a99c52d5d63c01df6cbefba81c8454441eaa31fd9d0ae1334bbe01520b",
+    "name_quote": "Dr Andreas Demosthenous",
+    "tie_quote": "Department of Electronic and Electrical Engineering University College London",
+    "binding_source": {
+     "url": "https://www.ee.ucl.ac.uk/~ademosth/",
+     "sha256": "d9ab35a99c52d5d63c01df6cbefba81c8454441eaa31fd9d0ae1334bbe01520b",
+     "quote": "Department of Electronic and Electrical Engineering University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Andrew M. Saxe",
@@ -15228,6 +15908,18 @@
      "result": "ok",
      "on": "https://www.ee.ucl.ac.uk/~jmitchel/",
      "sha256": "ceb800556d265f8730ffae557cc08d0b8cbbb75b2eb73a8959c420e3609a8c06"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ee.ucl.ac.uk/~jmitchel/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "08040124e192125f5ec46e828b0817d596716b48f8f1e7005db3a5df5be6fe06",
+     "name_quote": "Professor John Mitchell",
+     "tie_quote": "UCL Electronic and Electrical Engineering",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL EE server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -15245,21 +15937,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://www.ee.ucl.ac.uk/~jmitchel/publications.html",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "08040124e192125f5ec46e828b0817d596716b48f8f1e7005db3a5df5be6fe06",
    "evidence": {
     "url": "https://www.ee.ucl.ac.uk/~jmitchel/",
     "sha256": "08040124e192125f5ec46e828b0817d596716b48f8f1e7005db3a5df5be6fe06",
-    "quote": "John Mitchell's Home Page skip to navigation . skip to content . UCL Elec"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ee.ucl.ac.uk/~jmitchel/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "08040124e192125f5ec46e828b0817d596716b48f8f1e7005db3a5df5be6fe06",
+     "name_quote": "Professor John Mitchell",
+     "tie_quote": "UCL Electronic and Electrical Engineering",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL EE server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "john mitchell home page skip to navigation skip to content ucl electronic and electrical engi"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own page on the UCL EE server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.ee.ucl.ac.uk/~jmitchel/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.ee.ucl.ac.uk/~jmitchel/",
+     "sha256": "08040124e192125f5ec46e828b0817d596716b48f8f1e7005db3a5df5be6fe06",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Professor John Mitchell",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Professor John Mitchell') the full-name verifier cannot match; official source https://www.ee.ucl.ac.uk/~jmitchel/ binds it to the registered person ('UCL Electronic and Electrical Engineering'). their own page on the UCL EE server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://www.ee.ucl.ac.uk/~jmitchel/",
+    "selected_sha256": "08040124e192125f5ec46e828b0817d596716b48f8f1e7005db3a5df5be6fe06",
+    "name_quote": "Professor John Mitchell",
+    "tie_quote": "UCL Electronic and Electrical Engineering",
+    "binding_source": {
+     "url": "https://www.ee.ucl.ac.uk/~jmitchel/",
+     "sha256": "08040124e192125f5ec46e828b0817d596716b48f8f1e7005db3a5df5be6fe06",
+     "quote": "UCL Electronic and Electrical Engineering"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Miguel R. D. Rodrigues",
@@ -15641,6 +16373,18 @@
      "url": "https://orcid.org/0000-0002-6502-9563/person.json",
      "at": "2026-12-19T21:53:54+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucgtrbd/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "1c6d55ca18c902e7e235bd64a63bd8aa75610a02bd165939186abfa0461188f3",
+     "name_quote": "Ricardo Silva",
+     "tie_quote": "Department of Statistical Science, UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -15658,21 +16402,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "1c6d55ca18c902e7e235bd64a63bd8aa75610a02bd165939186abfa0461188f3",
    "evidence": {
     "url": "https://www.homepages.ucl.ac.uk/~ucgtrbd/",
     "sha256": "1c6d55ca18c902e7e235bd64a63bd8aa75610a02bd165939186abfa0461188f3",
-    "quote": "Ricardo@UCL Ricardo@UCL Ricardo Silva Department of Statistical Science, UCL Gower Street - Londo"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucgtrbd/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "1c6d55ca18c902e7e235bd64a63bd8aa75610a02bd165939186abfa0461188f3",
+     "name_quote": "Ricardo Silva",
+     "tie_quote": "Department of Statistical Science, UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ricardo ucl ricardo ucl ricardo silva department of statistical science ucl gower street london wc1e 6bt university c"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.homepages.ucl.ac.uk/~ucgtrbd/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.homepages.ucl.ac.uk/~ucgtrbd/",
+     "sha256": "1c6d55ca18c902e7e235bd64a63bd8aa75610a02bd165939186abfa0461188f3",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Ricardo Silva",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Ricardo Silva') the full-name verifier cannot match; official source https://www.homepages.ucl.ac.uk/~ucgtrbd/ binds it to the registered person ('Department of Statistical Science, UCL'). their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://www.homepages.ucl.ac.uk/~ucgtrbd/",
+    "selected_sha256": "1c6d55ca18c902e7e235bd64a63bd8aa75610a02bd165939186abfa0461188f3",
+    "name_quote": "Ricardo Silva",
+    "tie_quote": "Department of Statistical Science, UCL",
+    "binding_source": {
+     "url": "https://www.homepages.ucl.ac.uk/~ucgtrbd/",
+     "sha256": "1c6d55ca18c902e7e235bd64a63bd8aa75610a02bd165939186abfa0461188f3",
+     "quote": "Department of Statistical Science, UCL"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sarah K. Spurgeon",
@@ -15787,6 +16571,18 @@
      "url": "https://orcid.org/0000-0002-3910-3408/person.json",
      "at": "2026-12-19T22:02:42+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.homepages.ucl.ac.uk/~ucaksgu/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "6bc40b658a6df513813e471aeb1addc40dbc23c808a7da4c82d7233766de66d2",
+     "name_quote": "Dr. Serge Guillas",
+     "tie_quote": "Department of Statistical Science University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -15804,21 +16600,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "6bc40b658a6df513813e471aeb1addc40dbc23c808a7da4c82d7233766de66d2",
    "evidence": {
     "url": "http://www.homepages.ucl.ac.uk/~ucaksgu/",
     "sha256": "6bc40b658a6df513813e471aeb1addc40dbc23c808a7da4c82d7233766de66d2",
-    "quote": "Serge Guillas Dr. Serge Guillas Department of Statistical Science Univers"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.homepages.ucl.ac.uk/~ucaksgu/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "6bc40b658a6df513813e471aeb1addc40dbc23c808a7da4c82d7233766de66d2",
+     "name_quote": "Dr. Serge Guillas",
+     "tie_quote": "Department of Statistical Science University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "serge guillas dr serge guillas department of statistical science university college london my"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.homepages.ucl.ac.uk/~ucaksgu/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.homepages.ucl.ac.uk/~ucaksgu/",
+     "sha256": "6bc40b658a6df513813e471aeb1addc40dbc23c808a7da4c82d7233766de66d2",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Dr. Serge Guillas",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Dr. Serge Guillas') the full-name verifier cannot match; official source http://www.homepages.ucl.ac.uk/~ucaksgu/ binds it to the registered person ('Department of Statistical Science University College London'). their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.homepages.ucl.ac.uk/~ucaksgu/",
+    "selected_sha256": "6bc40b658a6df513813e471aeb1addc40dbc23c808a7da4c82d7233766de66d2",
+    "name_quote": "Dr. Serge Guillas",
+    "tie_quote": "Department of Statistical Science University College London",
+    "binding_source": {
+     "url": "http://www.homepages.ucl.ac.uk/~ucaksgu/",
+     "sha256": "6bc40b658a6df513813e471aeb1addc40dbc23c808a7da4c82d7233766de66d2",
+     "quote": "Department of Statistical Science University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yi Xu",
@@ -15873,6 +16709,18 @@
      "result": "ok",
      "on": "http://www.homepages.ucl.ac.uk/~uclyyix/",
      "sha256": "a3c858530b5682ab3220d7e8d5e8344105fee984d22670e4e1517f690c42181e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.homepages.ucl.ac.uk/~uclyyix/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "8cac9ee3a64ac4f1a4e35ed305b708ba8d215f8cb1df601b0a8248dbb0c57a4b",
+     "name_quote": "Yi Xu Professor of Speech Sciences",
+     "tie_quote": "Division of Psychology and Language Sciences, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -15890,21 +16738,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.homepages.ucl.ac.uk/~uclyyix/publications.html",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "8cac9ee3a64ac4f1a4e35ed305b708ba8d215f8cb1df601b0a8248dbb0c57a4b",
    "evidence": {
     "url": "http://www.homepages.ucl.ac.uk/~uclyyix/",
     "sha256": "8cac9ee3a64ac4f1a4e35ed305b708ba8d215f8cb1df601b0a8248dbb0c57a4b",
-    "quote": "Yi Xu's Homepage Yi Xu Professor of Speech Sciences Human Communi"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.homepages.ucl.ac.uk/~uclyyix/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "8cac9ee3a64ac4f1a4e35ed305b708ba8d215f8cb1df601b0a8248dbb0c57a4b",
+     "name_quote": "Yi Xu Professor of Speech Sciences",
+     "tie_quote": "Division of Psychology and Language Sciences, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yi xu homepage yi xu professor of speech sciences human communication sciences divisi"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.homepages.ucl.ac.uk/~uclyyix/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.homepages.ucl.ac.uk/~uclyyix/",
+     "sha256": "8cac9ee3a64ac4f1a4e35ed305b708ba8d215f8cb1df601b0a8248dbb0c57a4b",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Yi Xu Professor of Speech Sciences",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Yi Xu Professor of Speech Sciences') the full-name verifier cannot match; official source http://www.homepages.ucl.ac.uk/~uclyyix/ binds it to the registered person ('Division of Psychology and Language Sciences, University College London'). their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.homepages.ucl.ac.uk/~uclyyix/",
+    "selected_sha256": "8cac9ee3a64ac4f1a4e35ed305b708ba8d215f8cb1df601b0a8248dbb0c57a4b",
+    "name_quote": "Yi Xu Professor of Speech Sciences",
+    "tie_quote": "Division of Psychology and Language Sciences, University College London",
+    "binding_source": {
+     "url": "http://www.homepages.ucl.ac.uk/~uclyyix/",
+     "sha256": "8cac9ee3a64ac4f1a4e35ed305b708ba8d215f8cb1df601b0a8248dbb0c57a4b",
+     "quote": "Division of Psychology and Language Sciences, University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yu Wu",
@@ -19559,6 +20447,18 @@
      "url": "https://orcid.org/0000-0002-3511-3975/person.json",
      "at": "2026-12-20T01:28:40+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.jenniferarode.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "0c3c01aac79da81dcc134f688493b173deec8206d3fc1e502e861ccb2933cc7f",
+     "name_quote": "Jennifer A. Rode's Portfolio",
+     "tie_quote": "I am an Associate Professor at University College London's Knowledge Lab",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own portfolio site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -19577,21 +20477,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "0c3c01aac79da81dcc134f688493b173deec8206d3fc1e502e861ccb2933cc7f",
    "evidence": {
     "url": "http://www.jenniferarode.com/",
     "sha256": "0c3c01aac79da81dcc134f688493b173deec8206d3fc1e502e861ccb2933cc7f",
-    "quote": "Jennifer A. Rode's Portfolio Brief Bio I am an Associate Professor at Univer"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.jenniferarode.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "0c3c01aac79da81dcc134f688493b173deec8206d3fc1e502e861ccb2933cc7f",
+     "name_quote": "Jennifer A. Rode's Portfolio",
+     "tie_quote": "I am an Associate Professor at University College London's Knowledge Lab",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own portfolio site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own portfolio site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.jenniferarode.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.jenniferarode.com/",
+     "sha256": "0c3c01aac79da81dcc134f688493b173deec8206d3fc1e502e861ccb2933cc7f",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form (\"Jennifer A. Rode's Portfolio\") the full-name verifier cannot match; official source http://www.jenniferarode.com/ binds it to the registered person (\"I am an Associate Professor at University College London's Knowledge Lab\"). their own portfolio site; it states the UCL post. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.jenniferarode.com/",
+    "selected_sha256": "0c3c01aac79da81dcc134f688493b173deec8206d3fc1e502e861ccb2933cc7f",
+    "name_quote": "Jennifer A. Rode's Portfolio",
+    "tie_quote": "I am an Associate Professor at University College London's Knowledge Lab",
+    "binding_source": {
+     "url": "http://www.jenniferarode.com/",
+     "sha256": "0c3c01aac79da81dcc134f688493b173deec8206d3fc1e502e861ccb2933cc7f",
+     "quote": "I am an Associate Professor at University College London's Knowledge Lab"
+    }
+   },
+   "verification_quote": "Jennifer A. Rode's Portfolio",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Tao Cheng",
@@ -20504,6 +21444,18 @@
      "url": "https://orcid.org/0000-0002-3643-6493/person.json",
      "at": "2026-12-19T22:40:18+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.aldolipani.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "437bb5d2c36a98b8ca8061fcbf60e983e249f405bb5a83af997a6a15031350ee",
+     "name_quote": "Aldo Lipani",
+     "tie_quote": "Aldo is a Professor of ML at UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -20520,21 +21472,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "437bb5d2c36a98b8ca8061fcbf60e983e249f405bb5a83af997a6a15031350ee",
    "evidence": {
     "url": "https://www.aldolipani.com/",
     "sha256": "437bb5d2c36a98b8ca8061fcbf60e983e249f405bb5a83af997a6a15031350ee",
-    "quote": "Aldo Lipani Aldo Lipani Google Scholar DBLP ORCID LinkedIn X Aldo is a"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.aldolipani.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "437bb5d2c36a98b8ca8061fcbf60e983e249f405bb5a83af997a6a15031350ee",
+     "name_quote": "Aldo Lipani",
+     "tie_quote": "Aldo is a Professor of ML at UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "aldo lipani aldo lipani google scholar dblp orcid linkedin aldo is professor of ml at ucl a"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.aldolipani.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.aldolipani.com/",
+     "sha256": "437bb5d2c36a98b8ca8061fcbf60e983e249f405bb5a83af997a6a15031350ee",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Aldo Lipani",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Aldo Lipani') the full-name verifier cannot match; official source https://www.aldolipani.com/ binds it to the registered person ('Aldo is a Professor of ML at UCL'). their own site; it states the UCL professorship. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://www.aldolipani.com/",
+    "selected_sha256": "437bb5d2c36a98b8ca8061fcbf60e983e249f405bb5a83af997a6a15031350ee",
+    "name_quote": "Aldo Lipani",
+    "tie_quote": "Aldo is a Professor of ML at UCL",
+    "binding_source": {
+     "url": "https://www.aldolipani.com/",
+     "sha256": "437bb5d2c36a98b8ca8061fcbf60e983e249f405bb5a83af997a6a15031350ee",
+     "quote": "Aldo is a Professor of ML at UCL"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hervé Borrion",
@@ -21466,6 +22458,18 @@
      "result": "ok",
      "on": "http://markhuckvale.com/",
      "sha256": "1a2a5f05b8ca5402220de75cb71e60f9879e6d163ceb3a1e9a6b46faec590ba5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://markhuckvale.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "d2b97d3ce50f82c7134bc72dff5131d3d035d43875a81d315dca7777a05a7789",
+     "name_quote": "Mark Huckvale",
+     "tie_quote": "At UCL we are preparing to deliver lab classes",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it speaks of their UCL teaching. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -21482,21 +22486,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://markhuckvale.com/research/publications.php",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "d2b97d3ce50f82c7134bc72dff5131d3d035d43875a81d315dca7777a05a7789",
    "evidence": {
     "url": "http://markhuckvale.com/",
     "sha256": "d2b97d3ce50f82c7134bc72dff5131d3d035d43875a81d315dca7777a05a7789",
-    "quote": "Mark Huckvale - Speech, Phonetics, Computers MARK HUCKVALE Speech, Phonet"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://markhuckvale.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "d2b97d3ce50f82c7134bc72dff5131d3d035d43875a81d315dca7777a05a7789",
+     "name_quote": "Mark Huckvale",
+     "tie_quote": "At UCL we are preparing to deliver lab classes",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it speaks of their UCL teaching. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "mark huckvale speech phonetics computers mark huckvale speech phonetics computers home resear"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it speaks of their UCL teaching. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://markhuckvale.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://markhuckvale.com/",
+     "sha256": "d2b97d3ce50f82c7134bc72dff5131d3d035d43875a81d315dca7777a05a7789",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Mark Huckvale",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Mark Huckvale') the full-name verifier cannot match; official source http://markhuckvale.com/ binds it to the registered person ('At UCL we are preparing to deliver lab classes'). their own site; it speaks of their UCL teaching. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://markhuckvale.com/",
+    "selected_sha256": "d2b97d3ce50f82c7134bc72dff5131d3d035d43875a81d315dca7777a05a7789",
+    "name_quote": "Mark Huckvale",
+    "tie_quote": "At UCL we are preparing to deliver lab classes",
+    "binding_source": {
+     "url": "http://markhuckvale.com/",
+     "sha256": "d2b97d3ce50f82c7134bc72dff5131d3d035d43875a81d315dca7777a05a7789",
+     "quote": "At UCL we are preparing to deliver lab classes"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jan-Peter Muller",
@@ -23695,6 +24739,18 @@
      "on": "http://www.ucl.ac.uk/infostudies/rob-miller/",
      "capture_url": "https://web.archive.org/web/20240430111014id_/https://www.ucl.ac.uk/infostudies/rob-miller/publications/",
      "sha256": "e7bf10ecb7a45ac966c48f72ab99c729e0fc0d93298a819021f7d9e604b6ebb7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ucl.ac.uk/infostudies/rob-miller/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "ce19196dc1099e960396e11c293dfa0528202e595656356560a04179b47d476e",
+     "name_quote": "ROB MILLER HOME PAGE",
+     "tie_quote": "UCL online ›› Information Studies ›› Rob Miller",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own home page on the UCL server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -23713,22 +24769,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.ucl.ac.uk/infostudies/rob-miller/publications/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "ce19196dc1099e960396e11c293dfa0528202e595656356560a04179b47d476e",
    "evidence": {
     "url": "http://www.ucl.ac.uk/infostudies/rob-miller/",
     "sha256": "ce19196dc1099e960396e11c293dfa0528202e595656356560a04179b47d476e",
-    "quote": "Rob Miller: Home Page ROB MILLER HOME PAGE AND CONTACT DETAILS UCL onl",
-    "capture_url": "https://web.archive.org/web/20110805131634id_/http://www.ucl.ac.uk/infostudies/rob-miller/"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ucl.ac.uk/infostudies/rob-miller/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "ce19196dc1099e960396e11c293dfa0528202e595656356560a04179b47d476e",
+     "name_quote": "ROB MILLER HOME PAGE",
+     "tie_quote": "UCL online ›› Information Studies ›› Rob Miller",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own home page on the UCL server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "rob miller home page rob miller home page and contact details ucl online information studi"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own home page on the UCL server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.ucl.ac.uk/infostudies/rob-miller/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.ucl.ac.uk/infostudies/rob-miller/",
+     "sha256": "ce19196dc1099e960396e11c293dfa0528202e595656356560a04179b47d476e",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "ROB MILLER HOME PAGE",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('ROB MILLER HOME PAGE') the full-name verifier cannot match; official source http://www.ucl.ac.uk/infostudies/rob-miller/ binds it to the registered person ('UCL online ›› Information Studies ›› Rob Miller'). their own home page on the UCL server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.ucl.ac.uk/infostudies/rob-miller/",
+    "selected_sha256": "ce19196dc1099e960396e11c293dfa0528202e595656356560a04179b47d476e",
+    "name_quote": "ROB MILLER HOME PAGE",
+    "tie_quote": "UCL online ›› Information Studies ›› Rob Miller",
+    "binding_source": {
+     "url": "http://www.ucl.ac.uk/infostudies/rob-miller/",
+     "sha256": "ce19196dc1099e960396e11c293dfa0528202e595656356560a04179b47d476e",
+     "quote": "UCL online ›› Information Studies ›› Rob Miller"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Stephan Beck",
@@ -24025,6 +25120,18 @@
      "result": "ok",
      "on": "http://melissaterras.org/",
      "sha256": "77c7a9e449613f10d6da248f3763714afd6e9f2e5e5c1f31ce637fe86732b603"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://melissaterras.org/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "7b53811677b50df1c5f6c4a24059292e22fbc10ea9388ef45c639d5290dbc842",
+     "name_quote": "Professor Melissa Terras",
+     "tie_quote": "where I joined UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it tells of joining UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -24044,21 +25151,61 @@
    "people_page": "http://melissaterras.org/",
    "alumni_page": null,
    "pubs_page": "https://melissaterras.org/papers/",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "7b53811677b50df1c5f6c4a24059292e22fbc10ea9388ef45c639d5290dbc842",
    "evidence": {
     "url": "http://melissaterras.org/",
     "sha256": "7b53811677b50df1c5f6c4a24059292e22fbc10ea9388ef45c639d5290dbc842",
-    "quote": "Professor Melissa Terras MBE FReng | Adventures in Digital Cultural Heritage Skip to"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://melissaterras.org/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "7b53811677b50df1c5f6c4a24059292e22fbc10ea9388ef45c639d5290dbc842",
+     "name_quote": "Professor Melissa Terras",
+     "tie_quote": "where I joined UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it tells of joining UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "professor melissa terras mbe freng adventures in digital cultural heritage skip to content professor mel"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it tells of joining UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://melissaterras.org/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://melissaterras.org/",
+     "sha256": "7b53811677b50df1c5f6c4a24059292e22fbc10ea9388ef45c639d5290dbc842",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Professor Melissa Terras",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Professor Melissa Terras') the full-name verifier cannot match; official source http://melissaterras.org/ binds it to the registered person ('where I joined UCL'). their own site; it tells of joining UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://melissaterras.org/",
+    "selected_sha256": "7b53811677b50df1c5f6c4a24059292e22fbc10ea9388ef45c639d5290dbc842",
+    "name_quote": "Professor Melissa Terras",
+    "tie_quote": "where I joined UCL",
+    "binding_source": {
+     "url": "http://melissaterras.org/",
+     "sha256": "7b53811677b50df1c5f6c4a24059292e22fbc10ea9388ef45c639d5290dbc842",
+     "quote": "where I joined UCL"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Honghan Wu",
@@ -24304,6 +25451,18 @@
      "result": "ok",
      "on": "https://sebschu.com/",
      "sha256": "39c30c1938725f7c4f41236aa7eeb0f1342a83c4f9001d260a8db9d42773ae0e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sebschu.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "4802ce7799841911d621b6007f36ef6841de1ba028ea8526abb8c17132b99693",
+     "name_quote": "Sebastian Schuster",
+     "tie_quote": "I am also affiliated with the Linguistics Department at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL affiliation. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -24322,21 +25481,61 @@
    "people_page": "https://sebschu.com/",
    "alumni_page": null,
    "pubs_page": "https://sebschu.com/publications",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "4802ce7799841911d621b6007f36ef6841de1ba028ea8526abb8c17132b99693",
    "evidence": {
     "url": "https://sebschu.com/",
     "sha256": "4802ce7799841911d621b6007f36ef6841de1ba028ea8526abb8c17132b99693",
-    "quote": "Sebastian Schuster | University College London Home Publications Teaching CV T"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sebschu.com/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "4802ce7799841911d621b6007f36ef6841de1ba028ea8526abb8c17132b99693",
+     "name_quote": "Sebastian Schuster",
+     "tie_quote": "I am also affiliated with the Linguistics Department at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own site; it states the UCL affiliation. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "sebastian schuster university college london home publications teaching cv tools resources sebasti"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own site; it states the UCL affiliation. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sebschu.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sebschu.com/",
+     "sha256": "4802ce7799841911d621b6007f36ef6841de1ba028ea8526abb8c17132b99693",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Sebastian Schuster",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Sebastian Schuster') the full-name verifier cannot match; official source https://sebschu.com/ binds it to the registered person ('I am also affiliated with the Linguistics Department at University College London'). their own site; it states the UCL affiliation. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "https://sebschu.com/",
+    "selected_sha256": "4802ce7799841911d621b6007f36ef6841de1ba028ea8526abb8c17132b99693",
+    "name_quote": "Sebastian Schuster",
+    "tie_quote": "I am also affiliated with the Linguistics Department at University College London",
+    "binding_source": {
+     "url": "https://sebschu.com/",
+     "sha256": "4802ce7799841911d621b6007f36ef6841de1ba028ea8526abb8c17132b99693",
+     "quote": "I am also affiliated with the Linguistics Department at University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Julianne Nyhan",
@@ -25854,8 +27053,8 @@
   {
    "pi": "Andrew C. R. Martin",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:48:38+00:00",
    "checks": [
     {
@@ -25904,6 +27103,18 @@
      "url": "https://orcid.org/0000-0002-2835-2572/person.json",
      "at": "2026-12-20T01:48:38+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.bioinf.org.uk/index.html",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "0486ad2fc964306c240e1cf035f5820c92e76bdf0980afddde0b5e7b4f9c55f1",
+     "name_quote": "Andrew C.R. Martin, UCL",
+     "tie_quote": "I am an Emeritus Professor at UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): site of the bioinformatics group they lead at UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -25916,25 +27127,65 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://www.bioinf.org.uk/index.html",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "0486ad2fc964306c240e1cf035f5820c92e76bdf0980afddde0b5e7b4f9c55f1",
    "evidence": {
     "url": "http://www.bioinf.org.uk/index.html",
     "sha256": "0486ad2fc964306c240e1cf035f5820c92e76bdf0980afddde0b5e7b4f9c55f1",
-    "quote": "bioinf.org.uk - Prof. Andrew C.R. Martin's group at UCL www.bioinf.org.uk Prof Andrew C R Martin's G"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.bioinf.org.uk/index.html",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "0486ad2fc964306c240e1cf035f5820c92e76bdf0980afddde0b5e7b4f9c55f1",
+     "name_quote": "Andrew C.R. Martin, UCL",
+     "tie_quote": "I am an Emeritus Professor at UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): site of the bioinformatics group they lead at UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "bioinf org uk prof andrew martin group at ucl www bioinf org uk ucl prof andrew martin group home welcome resear"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): site of the bioinformatics group they lead at UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.bioinf.org.uk/index.html",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.bioinf.org.uk/index.html",
+     "sha256": "0486ad2fc964306c240e1cf035f5820c92e76bdf0980afddde0b5e7b4f9c55f1",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Andrew C.R. Martin, UCL",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Andrew C.R. Martin, UCL') the full-name verifier cannot match; official source http://www.bioinf.org.uk/index.html binds it to the registered person ('I am an Emeritus Professor at UCL'). site of the bioinformatics group they lead at UCL. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.bioinf.org.uk/index.html",
+    "selected_sha256": "0486ad2fc964306c240e1cf035f5820c92e76bdf0980afddde0b5e7b4f9c55f1",
+    "name_quote": "Andrew C.R. Martin, UCL",
+    "tie_quote": "I am an Emeritus Professor at UCL",
+    "binding_source": {
+     "url": "http://www.bioinf.org.uk/index.html",
+     "sha256": "0486ad2fc964306c240e1cf035f5820c92e76bdf0980afddde0b5e7b4f9c55f1",
+     "quote": "I am an Emeritus Professor at UCL"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Vasiliki Skreta",
@@ -26063,6 +27314,18 @@
      "on": "http://www.homepages.ucl.ac.uk/~ucaksc0/",
      "capture_url": "https://web.archive.org/web/20200313112232id_/http://www.homepages.ucl.ac.uk:80/~ucaksc0/sofiapublications.htm",
      "sha256": "ad566f7f1efe1382e967c47d5524b87fcf245e8ea31e1ec7bff09ce95334c15c"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.homepages.ucl.ac.uk/~ucaksc0/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "58f3a8ed278c25e5fb0b03d75bc2f6f40efe78a0b35b36553d794147e6d99e4a",
+     "name_quote": "Professor Sofia Charlotta Olhede",
+     "tie_quote": "Honorary Professor Department of Computer Sci",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
     }
    ],
    "places_checked": [
@@ -26080,17 +27343,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.homepages.ucl.ac.uk/~ucaksc0/sofiapublications.htm",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "58f3a8ed278c25e5fb0b03d75bc2f6f40efe78a0b35b36553d794147e6d99e4a",
-   "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "evidence": {
+    "url": "http://www.homepages.ucl.ac.uk/~ucaksc0/",
+    "sha256": "58f3a8ed278c25e5fb0b03d75bc2f6f40efe78a0b35b36553d794147e6d99e4a",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.homepages.ucl.ac.uk/~ucaksc0/",
+     "at": "2026-12-21T00:16:40+00:00",
+     "sha256": "58f3a8ed278c25e5fb0b03d75bc2f6f40efe78a0b35b36553d794147e6d99e4a",
+     "name_quote": "Professor Sofia Charlotta Olhede",
+     "tie_quote": "Honorary Professor Department of Computer Sci",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": " false en gb none none microsoftinternetexplorer4 professor sofia charlotta olhede professor department of statistical science honorary professor department of co"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.homepages.ucl.ac.uk/~ucaksc0/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.homepages.ucl.ac.uk/~ucaksc0/",
+     "sha256": "58f3a8ed278c25e5fb0b03d75bc2f6f40efe78a0b35b36553d794147e6d99e4a",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Professor Sofia Charlotta Olhede",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Professor Sofia Charlotta Olhede') the full-name verifier cannot match; official source http://www.homepages.ucl.ac.uk/~ucaksc0/ binds it to the registered person ('Honorary Professor Department of Computer Sci'). their own page on the UCL homepages server. Found through their DBLP record; no official UCL page read links it, so the site itself binds it (it names the person and their UCL post).",
+    "selected_url": "http://www.homepages.ucl.ac.uk/~ucaksc0/",
+    "selected_sha256": "58f3a8ed278c25e5fb0b03d75bc2f6f40efe78a0b35b36553d794147e6d99e4a",
+    "name_quote": "Professor Sofia Charlotta Olhede",
+    "tie_quote": "Honorary Professor Department of Computer Sci",
+    "binding_source": {
+     "url": "http://www.homepages.ucl.ac.uk/~ucaksc0/",
+     "sha256": "58f3a8ed278c25e5fb0b03d75bc2f6f40efe78a0b35b36553d794147e6d99e4a",
+     "quote": "Honorary Professor Department of Computer Sci"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Michael Veale",
