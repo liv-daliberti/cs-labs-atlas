@@ -13757,8 +13757,8 @@
   {
    "pi": "Bernhard Riecke",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T01:48:21+00:00",
    "checks": [
     {
@@ -13927,6 +13927,18 @@
      "url": "https://www.sfu.ca/siat/people/alumni.html",
      "at": "2026-12-19T01:48:21+00:00",
      "result": "1 of 1 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260929042235id_/http://ispace.iat.sfu.ca/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "771918b8e8dab9a810d091b149316bcea54c71d26c2732f55c2f98d7caf6d4f2",
+     "name_quote": "iSpace Team Prof. Bernhard Riecke and Students",
+     "tie_quote": "SIAT research col­lo­quium at Simon Fraser University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of the iSpace lab site on the SIAT host; it names Prof. Bernhard Riecke as the lead of the iSpace team. The SIAT profile links the lab (ispace.iat.sfu.ca/contact)."
     }
    ],
    "places_checked": [
@@ -13944,57 +13956,66 @@
    "checked_at": "2026-12-19T01:48:21+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/siat/people/research-faculty/bernhard-riecke.html",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260929042235id_/http://ispace.iat.sfu.ca/",
+   "kind": "pi_homepage",
    "people_page": "https://www.sfu.ca/siat/people.html",
    "alumni_page": "https://www.sfu.ca/siat/people/alumni.html",
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.sfu.ca/siat/people/research-faculty.html",
-   "sha256": "e01233d423734ccd119ebebb6a41158cd0971719b8d41e591720ee3ca4370f95",
+   "sha256": "771918b8e8dab9a810d091b149316bcea54c71d26c2732f55c2f98d7caf6d4f2",
    "evidence": {
-    "url": "https://www.sfu.ca/siat/people/research-faculty/bernhard-riecke.html",
-    "sha256": "e01233d423734ccd119ebebb6a41158cd0971719b8d41e591720ee3ca4370f95",
-    "quote": "Bernhard Riecke - School of Interactive Arts & Technology - Simon Fraser Un"
+    "url": "https://web.archive.org/web/20260929042235id_/http://ispace.iat.sfu.ca/",
+    "sha256": "771918b8e8dab9a810d091b149316bcea54c71d26c2732f55c2f98d7caf6d4f2",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/bernhard-riecke.html",
-     "at": "2026-12-19T01:34:25+00:00",
-     "result": "listed",
-     "anchor": "Bernhard Riecke",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/bernhard-riecke.html",
-     "at": "2026-12-19T01:34:25+00:00",
-     "result": "listed",
-     "anchor": "Bernhard Riecke",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/bernhard-riecke.html",
-     "at": "2026-12-19T01:34:25+00:00",
-     "result": "listed",
-     "anchor": "Bernhard Riecke",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260929042235id_/http://ispace.iat.sfu.ca/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "771918b8e8dab9a810d091b149316bcea54c71d26c2732f55c2f98d7caf6d4f2",
+     "name_quote": "iSpace Team Prof. Bernhard Riecke and Students",
+     "tie_quote": "SIAT research col­lo­quium at Simon Fraser University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of the iSpace lab site on the SIAT host; it names Prof. Bernhard Riecke as the lead of the iSpace team. The SIAT profile links the lab (ispace.iat.sfu.ca/contact)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "bernhard riecke school of interactive arts technology simon fraser university skip to content s"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of the iSpace lab site on the SIAT host; it names Prof. Bernhard Riecke as the lead of the iSpace team. The SIAT profile links the lab (ispace.iat.sfu.ca/contact).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260929042235id_/http://ispace.iat.sfu.ca/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260929042235id_/http://ispace.iat.sfu.ca/",
+     "sha256": "771918b8e8dab9a810d091b149316bcea54c71d26c2732f55c2f98d7caf6d4f2",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "iSpace Team Prof. Bernhard Riecke and Students",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('iSpace Team Prof. Bernhard Riecke and Students') the full-name verifier cannot match; official source https://www.sfu.ca/siat/people/research-faculty/bernhard-riecke.html binds it to the registered person ('Bernhard Riecke Professor'). Archived copy of the iSpace lab site on the SIAT host; it names Prof. Bernhard Riecke as the lead of the iSpace team. The SIAT profile links the lab (ispace.iat.sfu.ca/contact).",
+    "selected_url": "https://web.archive.org/web/20260929042235id_/http://ispace.iat.sfu.ca/",
+    "selected_sha256": "771918b8e8dab9a810d091b149316bcea54c71d26c2732f55c2f98d7caf6d4f2",
+    "name_quote": "iSpace Team Prof. Bernhard Riecke and Students",
+    "tie_quote": "SIAT research col­lo­quium at Simon Fraser University",
+    "binding_source": {
+     "url": "https://www.sfu.ca/siat/people/research-faculty/bernhard-riecke.html",
+     "sha256": "9ffe3f7d6b3fda4849ce89520006dc6a5ac592d4e92792de8f02d285f424736c",
+     "quote": "Bernhard Riecke Professor"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Thecla Schiphorst",
@@ -14645,9 +14666,9 @@
   },
   {
    "pi": "Ron Wakkary",
-   "status": "found",
+   "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T00:39:16+00:00",
    "checks": [
     {
@@ -14769,6 +14790,18 @@
      "url": "https://www.sfu.ca/siat/people/alumni.html",
      "at": "2026-12-19T00:39:16+00:00",
      "result": "1 of 1 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260808042105id_/http://eds.siat.sfu.ca",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "25e951970531f64d8db2ca36a6a9d126add4744e3c33d4f9c887b29e103f5ca3",
+     "name_quote": "Everyday Design Studio",
+     "tie_quote": "Everyday Design Studio Simon Fraser University School of Interactive Arts + Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived front page of the Everyday Design Studio on the SIAT host. The front page lists no people; the official SIAT profile says he founded this studio."
     }
    ],
    "places_checked": [
@@ -14783,63 +14816,47 @@
    "checked_at": "2026-12-19T00:39:16+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html",
-   "kind": "lab_site",
-   "people_page": "https://www.sfu.ca/siat/people.html",
-   "alumni_page": "https://www.sfu.ca/siat/people/alumni.html",
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.sfu.ca/siat/people/research-faculty.html",
-   "sha256": "3568edeacdaadebbf5e22ae3c744a310a640a8273fe83bb8b04ce168fc99eacc",
-   "evidence": {
-    "url": "https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html",
-    "sha256": "3568edeacdaadebbf5e22ae3c744a310a640a8273fe83bb8b04ce168fc99eacc",
-    "quote": "Ron Wakkary - School of Interactive Arts & Technology - Simon Fraser Un"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html",
-     "at": "2026-12-19T00:38:58+00:00",
-     "result": "listed",
-     "anchor": "Ron Wakkary",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html",
-     "at": "2026-12-19T00:38:58+00:00",
-     "result": "listed",
-     "anchor": "Ron Wakkary",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html",
-     "at": "2026-12-19T00:38:58+00:00",
-     "result": "listed",
-     "anchor": "Ron Wakkary",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    }
-   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived front page of the Everyday Design Studio on the SIAT host. The front page lists no people; the official SIAT profile says he founded this studio.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://web.archive.org/web/20260808042105id_/http://eds.siat.sfu.ca"
+   },
+   "url": "https://web.archive.org/web/20260808042105id_/http://eds.siat.sfu.ca",
+   "sha256": "25e951970531f64d8db2ca36a6a9d126add4744e3c33d4f9c887b29e103f5ca3",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "http://www.sfu.ca/siat/people/faculty/ron-wakkary.html",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Everyday Design Studio') the full-name verifier cannot match; official source http://www.sfu.ca/siat/people/faculty/ron-wakkary.html binds it to the registered person ('where he founded the Everyday Design Studio'). Archived front page of the Everyday Design Studio on the SIAT host. The front page lists no people; the official SIAT profile says he founded this studio.",
+    "selected_url": "https://web.archive.org/web/20260808042105id_/http://eds.siat.sfu.ca",
+    "selected_sha256": "25e951970531f64d8db2ca36a6a9d126add4744e3c33d4f9c887b29e103f5ca3",
+    "name_quote": "Everyday Design Studio",
+    "tie_quote": "Everyday Design Studio Simon Fraser University School of Interactive Arts + Technology",
+    "binding_source": {
+     "url": "http://www.sfu.ca/siat/people/faculty/ron-wakkary.html",
+     "sha256": "1b2dddbf45cba1d2233249db48d807cbd5e3c5afde5cf6ce6ae2720711522b93",
+     "quote": "where he founded the Everyday Design Studio"
+    }
+   },
    "verified": true,
-   "verification_quote": "ron wakkary school of interactive arts technology simon fraser university skip to content s"
+   "verification_quote": "Everyday Design Studio",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Robert Woodbury",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T05:54:22+00:00",
    "checks": [
     {
@@ -14977,6 +14994,18 @@
      "url": "https://www.sfu.ca/siat/people/alumni.html",
      "at": "2026-12-19T05:54:22+00:00",
      "result": "1 of 1 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260215081219id_/http://www.computationaldesign.ca",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "4781f33b16f2f4bb03d30f70dcf0511d19fdec680ac26837172ae973216877fb",
+     "name_quote": "Faculty Robert Woodbury University Professor",
+     "tie_quote": "Computational Design Group",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of the Computational Design Group site, which the SIAT profile gives as his personal site; it lists him as the faculty member."
     }
    ],
    "places_checked": [
@@ -14994,57 +15023,66 @@
    "checked_at": "2026-12-19T05:54:22+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/siat/people/emeritus-faculty/rob-woodbury.html",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260215081219id_/http://www.computationaldesign.ca",
+   "kind": "pi_homepage",
    "people_page": "https://www.sfu.ca/siat/people.html",
    "alumni_page": "https://www.sfu.ca/siat/people/alumni.html",
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.sfu.ca/siat/people/research-faculty.html",
-   "sha256": "20e9ba2863d1adb19de2d035a9d2c093c0c428568e1fa8a340a69e93b0545c70",
+   "sha256": "4781f33b16f2f4bb03d30f70dcf0511d19fdec680ac26837172ae973216877fb",
    "evidence": {
-    "url": "https://www.sfu.ca/siat/people/emeritus-faculty/rob-woodbury.html",
-    "sha256": "20e9ba2863d1adb19de2d035a9d2c093c0c428568e1fa8a340a69e93b0545c70",
-    "quote": "Robert Woodbury - School of Interactive Arts & Technology - Simon Fraser Un"
+    "url": "https://web.archive.org/web/20260215081219id_/http://www.computationaldesign.ca",
+    "sha256": "4781f33b16f2f4bb03d30f70dcf0511d19fdec680ac26837172ae973216877fb",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/emeritus-faculty/rob-woodbury.html",
-     "at": "2026-12-19T05:29:33+00:00",
-     "result": "listed",
-     "anchor": "Robert Woodbury",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/emeritus-faculty/rob-woodbury.html",
-     "at": "2026-12-19T05:29:33+00:00",
-     "result": "listed",
-     "anchor": "Robert Woodbury",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/emeritus-faculty/rob-woodbury.html",
-     "at": "2026-12-19T05:29:33+00:00",
-     "result": "listed",
-     "anchor": "Robert Woodbury",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260215081219id_/http://www.computationaldesign.ca",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "4781f33b16f2f4bb03d30f70dcf0511d19fdec680ac26837172ae973216877fb",
+     "name_quote": "Faculty Robert Woodbury University Professor",
+     "tie_quote": "Computational Design Group",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of the Computational Design Group site, which the SIAT profile gives as his personal site; it lists him as the faculty member."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "robert woodbury school of interactive arts technology simon fraser university skip to content s"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of the Computational Design Group site, which the SIAT profile gives as his personal site; it lists him as the faculty member.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260215081219id_/http://www.computationaldesign.ca",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260215081219id_/http://www.computationaldesign.ca",
+     "sha256": "4781f33b16f2f4bb03d30f70dcf0511d19fdec680ac26837172ae973216877fb",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Faculty Robert Woodbury University Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Faculty Robert Woodbury University Professor') the full-name verifier cannot match; official source http://www.sfu.ca/siat/people/faculty/rob-woodbury.html binds it to the registered person ('Personal site: http://www.computationaldesign.ca/'). Archived copy of the Computational Design Group site, which the SIAT profile gives as his personal site; it lists him as the faculty member.",
+    "selected_url": "https://web.archive.org/web/20260215081219id_/http://www.computationaldesign.ca",
+    "selected_sha256": "4781f33b16f2f4bb03d30f70dcf0511d19fdec680ac26837172ae973216877fb",
+    "name_quote": "Faculty Robert Woodbury University Professor",
+    "tie_quote": "Computational Design Group",
+    "binding_source": {
+     "url": "http://www.sfu.ca/siat/people/faculty/rob-woodbury.html",
+     "sha256": "8a3c330db4ea1bf2b6e754c30dee84a5f302049ffbee2e1a99fa60f83a83f1d6",
+     "quote": "Personal site: http://www.computationaldesign.ca/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "LEONID CHINDELEVITCH",
@@ -16850,8 +16888,8 @@
   {
    "pi": "Sylvain Moreno",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T05:59:57+00:00",
    "checks": [
     {
@@ -16973,6 +17011,18 @@
      "url": "https://www.sfu.ca/siat/people/alumni.html",
      "at": "2026-12-19T05:59:57+00:00",
      "result": "1 of 1 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251113075127id_/https://computationalgeronneuroscience.iat.sfu.ca/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "8ce627240233a04f53588c3eef122654a9021947174d5a92dbeb49dc79960ddd",
+     "name_quote": "Dr. Sylvain Moreno",
+     "tie_quote": "The Computational Neuroscience Research Laboratory belongs to the School of Interactive Arts and Technology at Simon Fraser University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of the lab site that the SIAT profile links."
     }
    ],
    "places_checked": [
@@ -16987,57 +17037,66 @@
    "checked_at": "2026-12-19T05:59:57+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20251113075127id_/https://computationalgeronneuroscience.iat.sfu.ca/",
+   "kind": "pi_homepage",
    "people_page": "https://www.sfu.ca/siat/people.html",
    "alumni_page": "https://www.sfu.ca/siat/people/alumni.html",
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.sfu.ca/siat/people/research-faculty.html",
-   "sha256": "f2dea29016be5d8557307422adcd39db7f66e78bb39936d4253f53c6bc5c95a5",
+   "sha256": "8ce627240233a04f53588c3eef122654a9021947174d5a92dbeb49dc79960ddd",
    "evidence": {
-    "url": "https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html",
-    "sha256": "f2dea29016be5d8557307422adcd39db7f66e78bb39936d4253f53c6bc5c95a5",
-    "quote": "Sylvain Moreno - School of Interactive Arts & Technology - Simon Fraser Un"
+    "url": "https://web.archive.org/web/20251113075127id_/https://computationalgeronneuroscience.iat.sfu.ca/",
+    "sha256": "8ce627240233a04f53588c3eef122654a9021947174d5a92dbeb49dc79960ddd",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html",
-     "at": "2026-12-19T05:58:20+00:00",
-     "result": "listed",
-     "anchor": "Sylvain Moreno",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html",
-     "at": "2026-12-19T05:58:20+00:00",
-     "result": "listed",
-     "anchor": "Sylvain Moreno",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html",
-     "at": "2026-12-19T05:58:20+00:00",
-     "result": "listed",
-     "anchor": "Sylvain Moreno",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251113075127id_/https://computationalgeronneuroscience.iat.sfu.ca/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "8ce627240233a04f53588c3eef122654a9021947174d5a92dbeb49dc79960ddd",
+     "name_quote": "Dr. Sylvain Moreno",
+     "tie_quote": "The Computational Neuroscience Research Laboratory belongs to the School of Interactive Arts and Technology at Simon Fraser University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of the lab site that the SIAT profile links."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "sylvain moreno school of interactive arts technology simon fraser university skip to content s"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of the lab site that the SIAT profile links.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20251113075127id_/https://computationalgeronneuroscience.iat.sfu.ca/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20251113075127id_/https://computationalgeronneuroscience.iat.sfu.ca/",
+     "sha256": "8ce627240233a04f53588c3eef122654a9021947174d5a92dbeb49dc79960ddd",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Dr. Sylvain Moreno",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Dr. Sylvain Moreno') the full-name verifier cannot match; official source https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html binds it to the registered person ('computationalgeronneuroscience.iat.sfu.ca/'). Archived copy of the lab site that the SIAT profile links.",
+    "selected_url": "https://web.archive.org/web/20251113075127id_/https://computationalgeronneuroscience.iat.sfu.ca/",
+    "selected_sha256": "8ce627240233a04f53588c3eef122654a9021947174d5a92dbeb49dc79960ddd",
+    "name_quote": "Dr. Sylvain Moreno",
+    "tie_quote": "The Computational Neuroscience Research Laboratory belongs to the School of Interactive Arts and Technology at Simon Fraser University",
+    "binding_source": {
+     "url": "https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html",
+     "sha256": "b8cc0149bbec9e2f415b3a2695bcf7b2877711a1bc00bea08c2e34504a264440",
+     "quote": "computationalgeronneuroscience.iat.sfu.ca/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Angelica Lim",
@@ -18109,8 +18168,8 @@
   {
    "pi": "Ryan Shea",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): The school lists him in memoriam. The staff list linked www.sfu.ca/~rws1, which now only forwards to a placeholder (\"follow this link to example\"); no archived copy with content was found.",
    "audited_at": "2026-12-19T01:59:55+00:00",
    "checks": [
     {
@@ -18202,6 +18261,14 @@
      "result": "ok",
      "on": "https://www.sfu.ca/fas/computing/people/faculty/in-memoriam/ryan-shea.html",
      "sha256": "81fbfcd86cc724cd71bcd2394d8380ecd9ad8150d3c6d2a3c7e868cca3c6002d"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://www.sfu.ca/~rws1",
+     "at": "2026-12-21T00:05:37+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "ad810474f952d1e269d9c3a3de9be5e2429782ee75e93fa12872a923c03804ba",
+     "quote": "If you are not redirected automatically"
     }
    ],
    "places_checked": [
@@ -18214,37 +18281,18 @@
    "checked_at": "2026-12-19T01:59:52+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/fas/computing/people/faculty/in-memoriam/ryan-shea.html",
-   "kind": "lab_site",
-   "people_page": "https://www.sfu.ca/fas/computing/people.html",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-   "sha256": "8db3263e477aa977fe6603f525e7dabc95a96ffc36c643a0b263934e1a85764a",
-   "evidence": {
-    "url": "https://www.sfu.ca/fas/computing/people/faculty/in-memoriam/ryan-shea.html",
-    "sha256": "8db3263e477aa977fe6603f525e7dabc95a96ffc36c643a0b263934e1a85764a",
-    "quote": "ds & Researchers Guides & Tips Print, Photocopy & Scan Ryan Shea Assistant Professor School of Computing Science About Peopl"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/in-memoriam/ryan-shea.html",
-     "at": "2026-12-19T01:38:16+00:00",
-     "result": "listed",
-     "anchor": "Shea, Ryan",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
-     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "rocesses grads researchers guides tips print photocopy scan ryan shea assistant professor school of computing science about people future students cu"
+   "rejected_url": "https://www.sfu.ca/fas/computing/people/faculty/in-memoriam/ryan-shea.html",
+   "rejected_reason": "The school lists him in memoriam. The staff list linked www.sfu.ca/~rws1, which now only forwards to a placeholder (\"follow this link to example\"); no archived copy with content was found.",
+   "reason_type": "site_unavailable",
+   "review_sources": [
+    {
+     "url": "http://www.sfu.ca/~rws1",
+     "sha256": "ad810474f952d1e269d9c3a3de9be5e2429782ee75e93fa12872a923c03804ba",
+     "quote": "If you are not redirected automatically"
+    }
+   ]
   },
   {
    "pi": "Zhenman Fang",
@@ -18610,8 +18658,8 @@
   {
    "pi": "Hang Ma",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T02:49:56+00:00",
    "checks": [
     {
@@ -18700,6 +18748,18 @@
      "result": "ok",
      "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html",
      "sha256": "81fbfcd86cc724cd71bcd2394d8380ecd9ad8150d3c6d2a3c7e868cca3c6002d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260906045124id_/https://www.cs.sfu.ca/~hangma/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "eb62727c9030acac598efd7cc3fdb14f87407dcd7f66957b1bc79c7aca12fbb5",
+     "name_quote": "Hang Ma (馬航) Assistant Professor",
+     "tie_quote": "TASC1 8223",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): The official profile links www.cs.sfu.ca/~hangma/; that host answers 403 to us, so the archived copy is used."
     }
    ],
    "places_checked": [
@@ -18712,37 +18772,66 @@
    "checked_at": "2026-12-19T02:49:55+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260906045124id_/https://www.cs.sfu.ca/~hangma/",
+   "kind": "pi_homepage",
    "people_page": "https://www.sfu.ca/fas/computing/people.html",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-   "sha256": "2b04f686896b0487262102abfb8805c35480e2a99d30d207bf74ec1b819ebc51",
+   "sha256": "eb62727c9030acac598efd7cc3fdb14f87407dcd7f66957b1bc79c7aca12fbb5",
    "evidence": {
-    "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html",
-    "sha256": "2b04f686896b0487262102abfb8805c35480e2a99d30d207bf74ec1b819ebc51",
-    "quote": "Hang Ma - School of Computing Science - Simon Fraser University Ski"
+    "url": "https://web.archive.org/web/20260906045124id_/https://www.cs.sfu.ca/~hangma/",
+    "sha256": "eb62727c9030acac598efd7cc3fdb14f87407dcd7f66957b1bc79c7aca12fbb5",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html",
-     "at": "2026-12-19T02:38:13+00:00",
-     "result": "listed",
-     "anchor": "Ma, Hang",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
-     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260906045124id_/https://www.cs.sfu.ca/~hangma/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "eb62727c9030acac598efd7cc3fdb14f87407dcd7f66957b1bc79c7aca12fbb5",
+     "name_quote": "Hang Ma (馬航) Assistant Professor",
+     "tie_quote": "TASC1 8223",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): The official profile links www.cs.sfu.ca/~hangma/; that host answers 403 to us, so the archived copy is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "hang ma school of computing science simon fraser university skip to content skip to mai"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official profile links www.cs.sfu.ca/~hangma/; that host answers 403 to us, so the archived copy is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260906045124id_/https://www.cs.sfu.ca/~hangma/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260906045124id_/https://www.cs.sfu.ca/~hangma/",
+     "sha256": "eb62727c9030acac598efd7cc3fdb14f87407dcd7f66957b1bc79c7aca12fbb5",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Hang Ma (馬航) Assistant Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Hang Ma (馬航) Assistant Professor') the full-name verifier cannot match; official source https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html binds it to the registered person ('www.cs.sfu.ca/~hangma/'). The official profile links www.cs.sfu.ca/~hangma/; that host answers 403 to us, so the archived copy is used.",
+    "selected_url": "https://web.archive.org/web/20260906045124id_/https://www.cs.sfu.ca/~hangma/",
+    "selected_sha256": "eb62727c9030acac598efd7cc3fdb14f87407dcd7f66957b1bc79c7aca12fbb5",
+    "name_quote": "Hang Ma (馬航) Assistant Professor",
+    "tie_quote": "TASC1 8223",
+    "binding_source": {
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html",
+     "sha256": "2b04f686896b0487262102abfb8805c35480e2a99d30d207bf74ec1b819ebc51",
+     "quote": "www.cs.sfu.ca/~hangma/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Donald Estep",
@@ -21496,8 +21585,8 @@
   {
    "pi": "Jon Corbett",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T06:03:37+00:00",
    "checks": [
     {
@@ -21618,6 +21707,18 @@
      "url": "https://www.sfu.ca/siat/people/alumni.html",
      "at": "2026-12-19T06:03:37+00:00",
      "result": "1 of 1 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "868da3956fef01f7326987196b612f750770b6c79109f3d6a7adccd2f51700cc",
+     "name_quote": "Jon Michael Corbett Indigenous Computational Media Artist",
+     "tie_quote": "Jon Michael Corbett",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage; it predates the SFU post and does not print it, so the tie is the earlier SIAT profile that links www.joncorbett.ca."
     }
    ],
    "places_checked": [
@@ -21633,57 +21734,66 @@
    "checked_at": "2026-12-19T06:03:37+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
+   "kind": "pi_homepage",
    "people_page": "https://www.sfu.ca/siat/people.html",
    "alumni_page": "https://www.sfu.ca/siat/people/alumni.html",
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.sfu.ca/siat/people/research-faculty.html",
-   "sha256": "414bb531658d72ffc5b0173eff7b88edf28d838aa2072a5f0083f72ed4bb556c",
+   "sha256": "868da3956fef01f7326987196b612f750770b6c79109f3d6a7adccd2f51700cc",
    "evidence": {
-    "url": "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html",
-    "sha256": "414bb531658d72ffc5b0173eff7b88edf28d838aa2072a5f0083f72ed4bb556c",
-    "quote": "Jon Corbett - School of Interactive Arts & Technology - Simon Fraser Un"
+    "url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
+    "sha256": "868da3956fef01f7326987196b612f750770b6c79109f3d6a7adccd2f51700cc",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html",
-     "at": "2026-12-19T06:01:53+00:00",
-     "result": "listed",
-     "anchor": "Jon Corbett",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html",
-     "at": "2026-12-19T06:01:53+00:00",
-     "result": "listed",
-     "anchor": "Jon Corbett",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html",
-     "at": "2026-12-19T06:01:53+00:00",
-     "result": "listed",
-     "anchor": "Jon Corbett",
-     "on": "https://www.sfu.ca/siat/people/research-faculty.html",
-     "sha256": "9bfb4c14c7df5861a39b41123199dd7968e2265cd3577b3975156e1aefe973a0",
-     "capture_url": "https://web.archive.org/web/20260416145610id_/https://www.sfu.ca/siat/people/research-faculty.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "868da3956fef01f7326987196b612f750770b6c79109f3d6a7adccd2f51700cc",
+     "name_quote": "Jon Michael Corbett Indigenous Computational Media Artist",
+     "tie_quote": "Jon Michael Corbett",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage; it predates the SFU post and does not print it, so the tie is the earlier SIAT profile that links www.joncorbett.ca."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jon corbett school of interactive arts technology simon fraser university skip to content s"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage; it predates the SFU post and does not print it, so the tie is the earlier SIAT profile that links www.joncorbett.ca.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
+     "sha256": "868da3956fef01f7326987196b612f750770b6c79109f3d6a7adccd2f51700cc",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Jon Michael Corbett Indigenous Computational Media Artist",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Jon Michael Corbett Indigenous Computational Media Artist') the full-name verifier cannot match; official source https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html binds it to the registered person ('Jon Corbett'). Own homepage; it predates the SFU post and does not print it, so the tie is the earlier SIAT profile that links www.joncorbett.ca.",
+    "selected_url": "https://web.archive.org/web/20260809072113id_/http://www.joncorbett.ca/",
+    "selected_sha256": "868da3956fef01f7326987196b612f750770b6c79109f3d6a7adccd2f51700cc",
+    "name_quote": "Jon Michael Corbett Indigenous Computational Media Artist",
+    "tie_quote": "Jon Michael Corbett",
+    "binding_source": {
+     "url": "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html",
+     "sha256": "42a9dbcd7c1f67b91f13bb7515ed193f78c0fde317f25526e28cd95eacf0cbc8",
+     "quote": "Jon Corbett"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Anders Miltner",
@@ -22954,8 +23064,8 @@
   {
    "pi": "LINYI LI",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T01:54:18+00:00",
    "checks": [
     {
@@ -23044,6 +23154,18 @@
      "result": "ok",
      "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html",
      "sha256": "81fbfcd86cc724cd71bcd2394d8380ecd9ad8150d3c6d2a3c7e868cca3c6002d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20241203054656id_/https://linyil.com/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "fbb070bd83951d8bbd7abe5160c2c1006e50f6c6dcb0b3a30f3c8076cdbb15a5",
+     "name_quote": "Linyi Li Assistant Professor, CS@SFU",
+     "tie_quote": "I am Linyi LI, assistant professor in School of Computing Science, Simon Fraser University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): The official profile links linyil.com; the live site redirects and was not read, so the archived copy is used."
     }
    ],
    "places_checked": [
@@ -23056,37 +23178,66 @@
    "checked_at": "2026-12-19T01:54:17+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20241203054656id_/https://linyil.com/",
+   "kind": "pi_homepage",
    "people_page": "https://www.sfu.ca/fas/computing/people.html",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-   "sha256": "68237864c1f0c69cb575e25f3b179a76c230046e826941ae5ee28b8789f66cd4",
+   "sha256": "fbb070bd83951d8bbd7abe5160c2c1006e50f6c6dcb0b3a30f3c8076cdbb15a5",
    "evidence": {
-    "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html",
-    "sha256": "68237864c1f0c69cb575e25f3b179a76c230046e826941ae5ee28b8789f66cd4",
-    "quote": "Linyi Li - School of Computing Science - Simon Fraser Universi"
+    "url": "https://web.archive.org/web/20241203054656id_/https://linyil.com/",
+    "sha256": "fbb070bd83951d8bbd7abe5160c2c1006e50f6c6dcb0b3a30f3c8076cdbb15a5",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html",
-     "at": "2026-12-19T01:49:08+00:00",
-     "result": "listed",
-     "anchor": "LI, LINYI",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-     "sha256": "1bff59ef23929b2b7b84f18d1bc9e08ec3ac9ab088d4d3d50d590a28cf62eb6f",
-     "capture_url": "https://web.archive.org/web/20260411104952id_/https://www.sfu.ca/fas/computing/people/faculty.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20241203054656id_/https://linyil.com/",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "fbb070bd83951d8bbd7abe5160c2c1006e50f6c6dcb0b3a30f3c8076cdbb15a5",
+     "name_quote": "Linyi Li Assistant Professor, CS@SFU",
+     "tie_quote": "I am Linyi LI, assistant professor in School of Computing Science, Simon Fraser University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): The official profile links linyil.com; the live site redirects and was not read, so the archived copy is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "linyi li school of computing science simon fraser university skip to content skip to mai"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official profile links linyil.com; the live site redirects and was not read, so the archived copy is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20241203054656id_/https://linyil.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20241203054656id_/https://linyil.com/",
+     "sha256": "fbb070bd83951d8bbd7abe5160c2c1006e50f6c6dcb0b3a30f3c8076cdbb15a5",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Linyi Li Assistant Professor, CS@SFU",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Linyi Li Assistant Professor, CS@SFU') the full-name verifier cannot match; official source https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html binds it to the registered person ('linyil.com/'). The official profile links linyil.com; the live site redirects and was not read, so the archived copy is used.",
+    "selected_url": "https://web.archive.org/web/20241203054656id_/https://linyil.com/",
+    "selected_sha256": "fbb070bd83951d8bbd7abe5160c2c1006e50f6c6dcb0b3a30f3c8076cdbb15a5",
+    "name_quote": "Linyi Li Assistant Professor, CS@SFU",
+    "tie_quote": "I am Linyi LI, assistant professor in School of Computing Science, Simon Fraser University",
+    "binding_source": {
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html",
+     "sha256": "68237864c1f0c69cb575e25f3b179a76c230046e826941ae5ee28b8789f66cd4",
+     "quote": "linyil.com/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mohammad Tayebi",
@@ -24061,8 +24212,8 @@
   {
    "pi": "Robert Andrews",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Read the official profile. It gives one site, www.cs.sfu.ca/~rgandrew/; that host answers 403 to us and the Wayback Machine holds no capture of the address. No other own or lab site is linked.",
    "audited_at": "2026-12-19T19:45:37+00:00",
    "checks": [
     {
@@ -24133,6 +24284,14 @@
      "result": "ok",
      "on": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/robert-andrews.html",
      "sha256": "81fbfcd86cc724cd71bcd2394d8380ecd9ad8150d3c6d2a3c7e868cca3c6002d"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/robert-andrews.html",
+     "at": "2026-12-21T00:05:37+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "d35c5ff3b529af6596fa753b18ca3403091491463e5433b5bd57cbba03ad5939",
+     "quote": "Robert Andrews Assistant Professor Computing Science"
     }
    ],
    "places_checked": [
@@ -24145,37 +24304,18 @@
    "checked_at": "2026-12-19T19:45:37+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/robert-andrews.html",
-   "kind": "lab_site",
-   "people_page": "https://www.sfu.ca/fas/computing/people.html",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-   "sha256": "d35c5ff3b529af6596fa753b18ca3403091491463e5433b5bd57cbba03ad5939",
-   "evidence": {
-    "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/robert-andrews.html",
-    "sha256": "d35c5ff3b529af6596fa753b18ca3403091491463e5433b5bd57cbba03ad5939",
-    "quote": "Robert Andrews - School of Computing Science - Simon Fraser University Ski"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/robert-andrews.html",
-     "at": "2026-12-19T19:45:34+00:00",
-     "result": "listed",
-     "anchor": "Andrews, Robert",
-     "on": "https://www.sfu.ca/fas/computing/people/faculty.html",
-     "sha256": "05f1e57bd96f0839733f40f545a72d82d71c9a3ad320da33e72cf86e26d59dfe",
-     "capture_url": "https://web.archive.org/web/20260808152858id_/https://www.sfu.ca/fas/computing/people/faculty.html"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "robert andrews school of computing science simon fraser university skip to content skip to mai"
+   "rejected_url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/robert-andrews.html",
+   "rejected_reason": "Read the official profile. It gives one site, www.cs.sfu.ca/~rgandrew/; that host answers 403 to us and the Wayback Machine holds no capture of the address. No other own or lab site is linked.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/robert-andrews.html",
+     "sha256": "d35c5ff3b529af6596fa753b18ca3403091491463e5433b5bd57cbba03ad5939",
+     "quote": "Robert Andrews Assistant Professor Computing Science"
+    }
+   ]
   },
   {
    "pi": "Cédric Chauve",
@@ -28600,6 +28740,18 @@
      "via": "school_profile_link",
      "sha256": "415a3a5def080a2ea5581b799d87a6c70461f4128b69a742f929edd69d1a14d5",
      "final_url": "https://ajpheart.podbean.com/e/cardio-postural-blood-pressure-control/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "7f9623f0410e1cd54b15682a8f4d5ab600c1b01cc1027d691b179db81e3ee999",
+     "name_quote": "Andrew Blaber, PhD - Director",
+     "tie_quote": "Simon Fraser University Engaging the World Aerospace Physiology Laboratory",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): The SFU Aerospace Physiology Laboratory site names him as its director (found with one web search). The earlier pick, a podcast episode linked from his profile, was not a site of his."
     }
    ],
    "places_checked": [
@@ -28612,35 +28764,66 @@
    "checked_at": "2026-12-19T02:07:42+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://ajpheart.podbean.com/e/cardio-postural-blood-pressure-control/",
+   "url": "https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.sfu.ca/bpk/about/people/faculty/andrew-blaber.html",
-   "sha256": "415a3a5def080a2ea5581b799d87a6c70461f4128b69a742f929edd69d1a14d5",
+   "sha256": "7f9623f0410e1cd54b15682a8f4d5ab600c1b01cc1027d691b179db81e3ee999",
    "evidence": {
-    "url": "http://ajpheart.podbean.com/e/cardio-postural-blood-pressure-control/",
-    "sha256": "415a3a5def080a2ea5581b799d87a6c70461f4128b69a742f929edd69d1a14d5",
-    "quote": "Kouhyar Tavakolian (University of North Dakota) and Andrew Blaber (Simon Fraser University), along with content expert Jerry"
+    "url": "https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html",
+    "sha256": "7f9623f0410e1cd54b15682a8f4d5ab600c1b01cc1027d691b179db81e3ee999",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://ajpheart.podbean.com/e/cardio-postural-blood-pressure-control/",
-     "at": "2026-12-19T02:07:33+00:00",
-     "result": "listed",
-     "anchor": "http://ajpheart.podbean.com/e/cardio-postural-blood-pressure-control/",
-     "on": "https://www.sfu.ca/bpk/about/people/faculty/andrew-blaber.html"
+     "source": "web_search_reviewed",
+     "url": "https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html",
+     "at": "2026-12-21T00:05:37+00:00",
+     "sha256": "7f9623f0410e1cd54b15682a8f4d5ab600c1b01cc1027d691b179db81e3ee999",
+     "name_quote": "Andrew Blaber, PhD - Director",
+     "tie_quote": "Simon Fraser University Engaging the World Aerospace Physiology Laboratory",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): The SFU Aerospace Physiology Laboratory site names him as its director (found with one web search). The earlier pick, a podcast episode linked from his profile, was not a site of his."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "s authors kouhyar tavakolian university of north dakota and andrew blaber simon fraser university along with content expert jerry collins alabama univers"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The SFU Aerospace Physiology Laboratory site names him as its director (found with one web search). The earlier pick, a podcast episode linked from his profile, was not a site of his.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html",
+     "sha256": "7f9623f0410e1cd54b15682a8f4d5ab600c1b01cc1027d691b179db81e3ee999",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Andrew Blaber, PhD - Director",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Andrew Blaber, PhD - Director') the full-name verifier cannot match; official source https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html binds it to the registered person ('Andrew Blaber, PhD - Director'). The SFU Aerospace Physiology Laboratory site names him as its director (found with one web search). The earlier pick, a podcast episode linked from his profile, was not a site of his.",
+    "selected_url": "https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html",
+    "selected_sha256": "7f9623f0410e1cd54b15682a8f4d5ab600c1b01cc1027d691b179db81e3ee999",
+    "name_quote": "Andrew Blaber, PhD - Director",
+    "tie_quote": "Simon Fraser University Engaging the World Aerospace Physiology Laboratory",
+    "binding_source": {
+     "url": "https://www.sfu.ca/aerospacelab/lab-members/alumni/present-members.html",
+     "sha256": "7f9623f0410e1cd54b15682a8f4d5ab600c1b01cc1027d691b179db81e3ee999",
+     "quote": "Andrew Blaber, PhD - Director"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jan Kietzmann",
