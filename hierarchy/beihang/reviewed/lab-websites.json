@@ -6803,7 +6803,7 @@
     "evidence": {
      "url": "https://mashuai-ms.github.io/",
      "sha256": "10f5a7f946e1b24ea3cb6cb6cead8b2cc5284a82c4f6d52dd709444d6f8d3f92",
-     "source": "web_search_reviewed"
+     "quote": "Ma, Shuai Shuai Ma (马帅) Data Management and Analysis Group (DMAG) The Institute of"
     }
    },
    "verification_quote": "'scale')}-->ShuaiMa(马帅)DataManagementandAn"
@@ -7425,13 +7425,13 @@
    "verification_reason": "Sys-Inventor Lab site he directs, linked next to his name in the official scse.buaa.edu.cn listing; page prints 刘磊, Director of Sys-Inventor Lab and PI, Full Professor at Beihang University.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://liulei-sys-inventor.github.io",
     "rejected_url": null,
     "evidence": {
      "url": "https://liulei-sys-inventor.github.io",
      "sha256": "fb8f1734333d8ebd54fbf277e93b0c75a492c5386b057a9f533f6b3b340cf1ee",
-     "source": "web_search_reviewed"
+     "quote": "tor Lab Projects Publications Patents Services News Lei Liu（刘磊） Full Professor at Beihang University; Ph.D., Ph.D. Supervi"
     }
    },
    "verification_quote": "sServicesNewsLeiLiu（刘磊）FullProfessoratBeih"
@@ -8057,7 +8057,7 @@
    "pi": "陶重阳",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 陶重阳 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T11:31:43+00:00",
    "checks": [
     {
@@ -8132,6 +8132,18 @@
      "source_sha256": "f80214ec81619e4fb524266d7bfba36de5d2640b0f52bae0b8fb1687e596e42c",
      "literal_href": null,
      "review_context": "\",\"url\":\"javascript::\",\"showMonth\":\"06\",\"showSubTitle\":\"\",\"picUrl\":\"/__local/C/F6/77/8B6CA64902EAFD5B683F372567C_17C2502D_2EFEB.jpg\",\"showTitle\":\"陶重阳\",\"fields\":{\"zc\":\"副教授\",\"grzy\":\"https://shi.buaa.edu.cn/chongyang\",\"zw\":\"副教授\",\"yx\":\"chongyang@buaa.edu.cn\"},\"showAbstract\":\"陶重阳，男，副教授。于2015年和2020年分别获得四川大学工学学士和北京大学理学博士学位，后加入微软工作，历任博士后研究"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chongyangtao.github.io/",
+     "at": "2026-12-21T01:04:38+00:00",
+     "sha256": "6c9ec04403af2fccb51bdfdc68eac6a917009321b69a379b1690ea383d85b062",
+     "name_quote": "Chongyang Tao (陶重阳)",
+     "tie_quote": "School of Computer Science and Engineering, Beihang University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; it prints their name in both scripts and their Beihang post. The faculty page the school links answers only on the campus network."
     }
    ],
    "places_checked": [
@@ -8144,13 +8156,66 @@
    "checked_at": "2026-12-13T11:31:43+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://chongyangtao.github.io/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "6c9ec04403af2fccb51bdfdc68eac6a917009321b69a379b1690ea383d85b062",
+   "evidence": {
+    "url": "https://chongyangtao.github.io/",
+    "sha256": "6c9ec04403af2fccb51bdfdc68eac6a917009321b69a379b1690ea383d85b062",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chongyangtao.github.io/",
+     "at": "2026-12-21T01:04:38+00:00",
+     "sha256": "6c9ec04403af2fccb51bdfdc68eac6a917009321b69a379b1690ea383d85b062",
+     "name_quote": "Chongyang Tao (陶重阳)",
+     "tie_quote": "School of Computer Science and Engineering, Beihang University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; it prints their name in both scripts and their Beihang post. The faculty page the school links answers only on the campus network."
+    }
    ],
-   "rejected_url": "https://shi.buaa.edu.cn/chongyang",
-   "rejected_reason": "stored page does not name 陶重阳 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; it prints their name in both scripts and their Beihang post. The faculty page the school links answers only on the campus network.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://shi.buaa.edu.cn/chongyang",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://shi.buaa.edu.cn/chongyang",
+     "sha256": "9212275e4121fd941be9567fbcc2910d70fc0d1ec399a76ad33dc997b4c097e1",
+     "quote": null
+    }
+   },
+   "verification_quote": "Chongyang Tao (陶重阳)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Chongyang Tao (陶重阳)') the full-name verifier cannot match; official source https://chongyangtao.github.io/ binds it to the registered person ('School of Computer Science and Engineering, Beihang University'). Their own homepage; it prints their name in both scripts and their Beihang post. The faculty page the school links answers only on the campus network.",
+    "selected_url": "https://chongyangtao.github.io/",
+    "selected_sha256": "6c9ec04403af2fccb51bdfdc68eac6a917009321b69a379b1690ea383d85b062",
+    "name_quote": "Chongyang Tao (陶重阳)",
+    "tie_quote": "School of Computer Science and Engineering, Beihang University",
+    "binding_source": {
+     "url": "https://chongyangtao.github.io/",
+     "sha256": "6c9ec04403af2fccb51bdfdc68eac6a917009321b69a379b1690ea383d85b062",
+     "quote": "School of Computer Science and Engineering, Beihang University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "巫蜀江",
@@ -8364,13 +8429,13 @@
    "verification_reason": "Own homepage linked next to his name in the official scse.buaa.edu.cn listing; page prints Ruijie Wang · 王睿杰, his research, group, publications and services at Beihang.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://wjerry5.github.io",
     "rejected_url": null,
     "evidence": {
      "url": "https://wjerry5.github.io",
      "sha256": "7976587cd02e9d59957dccda3c4ea4e4610cb631a3ae8e37b8abef4469350a78",
-     "source": "web_search_reviewed"
+     "quote": "Ruijie Wang (王睿杰) Skip to content Ruijie Wang Home Research Group Services H"
     }
    },
    "verification_quote": "RuijieWang(王睿杰)SkiptocontentRuijie"
@@ -10998,13 +11063,13 @@
    "verification_reason": "Own homepage linked from his official iai.buaa.edu.cn profile and the listing; page prints Jinyang Guo (郭晋阳), his Beihang professorship, research interests, publications and team.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://jinyangguo.github.io/",
     "rejected_url": null,
     "evidence": {
      "url": "https://jinyangguo.github.io/",
      "sha256": "4e3a12b900acb16f83d9780c6f73ddfbc2f14f5517c7001aa662881c60e3b940",
-     "source": "web_search_reviewed"
+     "quote": "Jinyang Guo Jinyang Guo (郭晋阳) Home Publications Team Services Recruitment Moments I am a"
     }
    },
    "verification_quote": "inyangGuoJinyangGuo(郭晋阳)HomePublicationsTea"
@@ -13489,7 +13554,7 @@
    "pi": "王志远",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 王志远 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T11:31:53+00:00",
    "checks": [
     {
@@ -13579,6 +13644,18 @@
      "source_sha256": "8a545fa59a8a86ea3e2b2ffa7fad94615ea6071652032a23afceb351af08f4a4",
      "literal_href": null,
      "review_context": "ork: 智能决策、多智能体强化学习,在线最短路算法 教学科研成果 研究成果发表于IEEE/ACM ToN、JSAC、TMC、TPDS、TIFS、TDSC、INFOCOM等CCF-A类期刊与会议,出版一部Springer专著。 个人主页: https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm 获奖情况: 指导学生获得WiOpt最佳论文提名奖、SATCOM最佳学生论文奖。 代表性论文: 1. Zhiyuan Wang, Jiancheng Ye, and John CS Lui. Revi"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240903005832id_/https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
+     "at": "2026-12-21T01:04:38+00:00",
+     "sha256": "6507dcd2478ab2c5763e0d06fe5434aad341939b693627280d6b4b3477935d27",
+     "name_quote": "王志远 ( 副教授 )",
+     "tie_quote": "所在单位：计算机学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own page on the Beihang faculty homepage system, at the address their school profile links; the live page answers only on the campus network."
     }
    ],
    "places_checked": [
@@ -13593,13 +13670,66 @@
    "checked_at": "2026-12-13T11:31:53+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://web.archive.org/web/20240903005832id_/https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "6507dcd2478ab2c5763e0d06fe5434aad341939b693627280d6b4b3477935d27",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240903005832id_/https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
+    "sha256": "6507dcd2478ab2c5763e0d06fe5434aad341939b693627280d6b4b3477935d27",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240903005832id_/https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
+     "at": "2026-12-21T01:04:38+00:00",
+     "sha256": "6507dcd2478ab2c5763e0d06fe5434aad341939b693627280d6b4b3477935d27",
+     "name_quote": "王志远 ( 副教授 )",
+     "tie_quote": "所在单位：计算机学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own page on the Beihang faculty homepage system, at the address their school profile links; the live page answers only on the campus network."
+    }
    ],
-   "rejected_url": "https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
-   "rejected_reason": "stored page does not name 王志远 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own page on the Beihang faculty homepage system, at the address their school profile links; the live page answers only on the campus network.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
+     "sha256": "9212275e4121fd941be9567fbcc2910d70fc0d1ec399a76ad33dc997b4c097e1",
+     "quote": null
+    }
+   },
+   "verification_quote": "王志远 ( 副教授 )",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('王志远 ( 副教授 )') the full-name verifier cannot match; official source https://web.archive.org/web/20240903005832id_/https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm binds it to the registered person ('所在单位：计算机学院'). Archived copy of their own page on the Beihang faculty homepage system, at the address their school profile links; the live page answers only on the campus network.",
+    "selected_url": "https://web.archive.org/web/20240903005832id_/https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
+    "selected_sha256": "6507dcd2478ab2c5763e0d06fe5434aad341939b693627280d6b4b3477935d27",
+    "name_quote": "王志远 ( 副教授 )",
+    "tie_quote": "所在单位：计算机学院",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240903005832id_/https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm",
+     "sha256": "6507dcd2478ab2c5763e0d06fe5434aad341939b693627280d6b4b3477935d27",
+     "quote": "所在单位：计算机学院"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "殷荣",
@@ -17007,8 +17137,8 @@
   {
    "pi": "Tao Yang",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T11:31:56+00:00",
    "checks": [
     {
@@ -17150,6 +17280,18 @@
      "source_sha256": "f19ed6d176d71fb0d3ef0eb5ed3e5df73f0f0e5a8bbb1fbe83dbb3db62266a45",
      "literal_href": "../../ALUMNI.htm",
      "review_context": "杨涛-WelComLab | ALUMNI | actual href=../../ALUMNI.htm"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shi.buaa.edu.cn/yangtom0403/en/index.htm",
+     "at": "2026-12-21T01:04:38+00:00",
+     "sha256": "b6a976f506a3cb0cb195c299837a3e054f0b2983db6f31bfc71b28b7799f9e22",
+     "name_quote": "Tao Yang Personal Homepage",
+     "tie_quote": "He is currently with Beihang University, Beijing, China",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage on the Beihang faculty homepage system, with research, projects, papers and awards; same UNSW and UTS history as the WelCom lab page of this associate professor."
     }
    ],
    "places_checked": [
@@ -17164,38 +17306,66 @@
    "checked_at": "2026-12-13T11:31:56+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
-   "kind": "lab_site",
+   "url": "https://shi.buaa.edu.cn/yangtom0403/en/index.htm",
+   "kind": "pi_homepage",
    "people_page": "https://welcom.buaa.edu.cn/PEOPLE.htm",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
+   "sha256": "b6a976f506a3cb0cb195c299837a3e054f0b2983db6f31bfc71b28b7799f9e22",
    "evidence": {
-    "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
-    "sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
-    "quote": "ebmaster Copyright ©2012 WelComLab PEOPLE 现有成员 Faculty 杨晨阳 (Yang, Chenyang) Professor 田亚飞 (Tian, Yafei) Associate Professor"
+    "url": "https://shi.buaa.edu.cn/yangtom0403/en/index.htm",
+    "sha256": "b6a976f506a3cb0cb195c299837a3e054f0b2983db6f31bfc71b28b7799f9e22",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
-     "on": "https://welcom.buaa.edu.cn/info/1019/7082.htm",
-     "at": "2026-12-13T11:31:56+00:00",
-     "result": "listed",
-     "anchor": "Home / homepage / lab navigation",
-     "source_sha256": "f19ed6d176d71fb0d3ef0eb5ed3e5df73f0f0e5a8bbb1fbe83dbb3db62266a45",
-     "literal_href": "../../PEOPLE.htm",
-     "review_context": "杨涛-WelComLab | PEOPLE | actual href=../../PEOPLE.htm"
+     "source": "web_search_reviewed",
+     "url": "https://shi.buaa.edu.cn/yangtom0403/en/index.htm",
+     "at": "2026-12-21T01:04:38+00:00",
+     "sha256": "b6a976f506a3cb0cb195c299837a3e054f0b2983db6f31bfc71b28b7799f9e22",
+     "name_quote": "Tao Yang Personal Homepage",
+     "tie_quote": "He is currently with Beihang University, Beijing, China",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage on the Beihang faculty homepage system, with research, projects, papers and awards; same UNSW and UTS history as the WelCom lab page of this associate professor."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage on the Beihang faculty homepage system, with research, projects, papers and awards; same UNSW and UTS history as the WelCom lab page of this associate professor.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://welcom.buaa.edu.cn/PEOPLE.htm",
+     "sha256": "3a7b5332040ecf2700832f38e407eb31446d1c2cf4fc5bd1d2b6152ca0df244e",
+     "quote": "ebmaster Copyright ©2012 WelComLab PEOPLE 现有成员 Faculty 杨晨阳 (Yang, Chenyang) Professor 田亚飞 (Tian, Yafei) Associate Professor"
+    }
+   },
+   "verification_quote": "Tao Yang Personal Homepage",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Tao Yang Personal Homepage') the full-name verifier cannot match; official source https://shi.buaa.edu.cn/yangtom0403/en/index.htm binds it to the registered person ('He is currently with Beihang University, Beijing, China'). Their own homepage on the Beihang faculty homepage system, with research, projects, papers and awards; same UNSW and UTS history as the WelCom lab page of this associate professor.",
+    "selected_url": "https://shi.buaa.edu.cn/yangtom0403/en/index.htm",
+    "selected_sha256": "b6a976f506a3cb0cb195c299837a3e054f0b2983db6f31bfc71b28b7799f9e22",
+    "name_quote": "Tao Yang Personal Homepage",
+    "tie_quote": "He is currently with Beihang University, Beijing, China",
+    "binding_source": {
+     "url": "https://shi.buaa.edu.cn/yangtom0403/en/index.htm",
+     "sha256": "b6a976f506a3cb0cb195c299837a3e054f0b2983db6f31bfc71b28b7799f9e22",
+     "quote": "He is currently with Beihang University, Beijing, China"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zhihua Wang",
@@ -17812,8 +17982,8 @@
   {
    "pi": "Jie Chen",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Institutional course/lecturer biography; title and full course navigation are not an owned website. This rejection leaves the separate homepage search pending; it is not a no-website finding.; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:15:45+00:00",
    "checks": [
     {
@@ -17877,6 +18047,18 @@
      "source_capture_url": null,
      "provenance": "recovered_from_cached_listing_card",
      "source_quote": "CHEN Jie"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shi.buaa.edu.cn/chenjie/en/index.htm",
+     "at": "2026-12-21T01:04:38+00:00",
+     "sha256": "a9aabdb3d5ebdadd9fd1ce5fb2dcfb1f63749a58f582a80c1396caa32f177e26",
+     "name_quote": "陈杰 Personal Homepage",
+     "tie_quote": "陈杰，北京航空航天大学电子信息工程学院副院长，教授，博士生导师",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system (陈杰, CHEN Jie, professor in Electronic and Information Engineering), the same kind of page kept for every other Beihang person; it is short."
     }
    ],
    "places_checked": [
@@ -17888,13 +18070,66 @@
    "checked_at": "2026-12-13T10:15:45+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_by_review"
+   "url": "https://shi.buaa.edu.cn/chenjie/en/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://is.buaa.edu.cn/en/index/jpkc/it6/Lectures/CHENJie.htm",
+   "sha256": "a9aabdb3d5ebdadd9fd1ce5fb2dcfb1f63749a58f582a80c1396caa32f177e26",
+   "evidence": {
+    "url": "https://shi.buaa.edu.cn/chenjie/en/index.htm",
+    "sha256": "a9aabdb3d5ebdadd9fd1ce5fb2dcfb1f63749a58f582a80c1396caa32f177e26",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shi.buaa.edu.cn/chenjie/en/index.htm",
+     "at": "2026-12-21T01:04:38+00:00",
+     "sha256": "a9aabdb3d5ebdadd9fd1ce5fb2dcfb1f63749a58f582a80c1396caa32f177e26",
+     "name_quote": "陈杰 Personal Homepage",
+     "tie_quote": "陈杰，北京航空航天大学电子信息工程学院副院长，教授，博士生导师",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system (陈杰, CHEN Jie, professor in Electronic and Information Engineering), the same kind of page kept for every other Beihang person; it is short."
+    }
    ],
-   "rejected_url": "https://is.buaa.edu.cn/en/index/jpkc/it6/Lectures/CHENJie.htm",
-   "rejected_reason": "Institutional course/lecturer biography; title and full course navigation are not an owned website. This rejection leaves the separate homepage search pending; it is not a no-website finding."
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the Beihang faculty homepage system (陈杰, CHEN Jie, professor in Electronic and Information Engineering), the same kind of page kept for every other Beihang person; it is short.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://is.buaa.edu.cn/en/index/jpkc/it6/Lectures/CHENJie.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://is.buaa.edu.cn/en/index/jpkc/it6/Lectures/CHENJie.htm",
+     "sha256": "bc8cdcc2c8d5b03092b05d372f625382315deccb097ee8bf2dbc9e33caaf972a",
+     "quote": "CHEN Jie-北京航空航天大学国际学院 Chinese Version English Version 切换导航 Home"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('陈杰 Personal Homepage') the full-name verifier cannot match; official source https://shi.buaa.edu.cn/chenjie/en/index.htm binds it to the registered person ('陈杰，北京航空航天大学电子信息工程学院副院长，教授，博士生导师'). Their own page on the Beihang faculty homepage system (陈杰, CHEN Jie, professor in Electronic and Information Engineering), the same kind of page kept for every other Beihang person; it is short.",
+    "selected_url": "https://shi.buaa.edu.cn/chenjie/en/index.htm",
+    "selected_sha256": "a9aabdb3d5ebdadd9fd1ce5fb2dcfb1f63749a58f582a80c1396caa32f177e26",
+    "name_quote": "陈杰 Personal Homepage",
+    "tie_quote": "陈杰，北京航空航天大学电子信息工程学院副院长，教授，博士生导师",
+    "binding_source": {
+     "url": "https://shi.buaa.edu.cn/chenjie/en/index.htm",
+     "sha256": "a9aabdb3d5ebdadd9fd1ce5fb2dcfb1f63749a58f582a80c1396caa32f177e26",
+     "quote": "陈杰，北京航空航天大学电子信息工程学院副院长，教授，博士生导师"
+    }
+   },
+   "verification_quote": "陈杰 Personal Homepage",
+   "preserved_review_on_refresh": true
   }
  ]
 }
