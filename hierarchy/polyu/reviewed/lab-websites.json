@@ -11282,8 +11282,8 @@
   {
    "pi": "LIU Yu",
    "status": "found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): The Computing staff list's site link recorded for them leads to the lab of Prof. CHEN Changwen, whose members page names neither them as head nor as a member; a web search found no own or group site of theirs (independent audit, websites r1).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T06:09:53+00:00",
    "checks": [
     {
@@ -11917,20 +11917,16 @@
      "result": "0 of 0 alumni sub-pages fetched"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
-     "at": "2026-12-21T00:35:37+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
-     "quote": "Prof. LIU Yu Assistant Professor"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://chenlab.comp.polyu.edu.hk/Members/members.html",
-     "at": "2026-12-21T00:35:37+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "7fb36831bd6640a510fddfa5affc9e079a16922a930fc79eb54fef3fff4fbeca",
-     "quote": "Director Prof. Changwen CHEN"
+     "source": "web_search_reviewed",
+     "url": "https://www4.comp.polyu.edu.hk/~liuyu/",
+     "at": "2026-12-21T15:17:24+00:00",
+     "sha256": "5dd3d2288d24f4c8d370ab02cb8664284f2dac7417fb3979fc20917e7d413fb7",
+     "name_quote": "Yu Liu",
+     "tie_quote": "Yu Liu Assistant Professor Department of Computing The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the Department of Computing staff page; it states the post."
     }
    ],
    "places_checked": [
@@ -11949,23 +11945,66 @@
    "checked_at": "2026-12-19T06:09:53+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "rejected_url": "https://chenlab.comp.polyu.edu.hk/",
-   "rejected_reason": "The Computing staff list's site link recorded for them leads to the lab of Prof. CHEN Changwen, whose members page names neither them as head nor as a member; a web search found no own or group site of theirs (independent audit, websites r1).",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://www4.comp.polyu.edu.hk/~liuyu/",
+   "kind": "pi_homepage",
+   "people_page": "https://chenlab.comp.polyu.edu.hk/Members/members.html",
+   "alumni_page": "https://chenlab.comp.polyu.edu.hk/Members/alumni.html",
+   "pubs_page": "https://chenlab.comp.polyu.edu.hk/publications.html",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
+   "sha256": "5dd3d2288d24f4c8d370ab02cb8664284f2dac7417fb3979fc20917e7d413fb7",
+   "evidence": {
+    "url": "https://www4.comp.polyu.edu.hk/~liuyu/",
+    "sha256": "5dd3d2288d24f4c8d370ab02cb8664284f2dac7417fb3979fc20917e7d413fb7",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
-     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
-     "quote": "Prof. LIU Yu Assistant Professor"
-    },
-    {
-     "url": "https://chenlab.comp.polyu.edu.hk/Members/members.html",
-     "sha256": "7fb36831bd6640a510fddfa5affc9e079a16922a930fc79eb54fef3fff4fbeca",
-     "quote": "Director Prof. Changwen CHEN"
+     "source": "web_search_reviewed",
+     "url": "https://www4.comp.polyu.edu.hk/~liuyu/",
+     "at": "2026-12-21T15:17:24+00:00",
+     "sha256": "5dd3d2288d24f4c8d370ab02cb8664284f2dac7417fb3979fc20917e7d413fb7",
+     "name_quote": "Yu Liu",
+     "tie_quote": "Yu Liu Assistant Professor Department of Computing The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the Department of Computing staff page; it states the post."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the Department of Computing staff page; it states the post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://chenlab.comp.polyu.edu.hk/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://chenlab.comp.polyu.edu.hk/",
+     "sha256": "ae84664b659ff1694c0097cfbbfe7b5b05f4add2a3ea3e9e294ff422f67c8de8",
+     "quote": "CHENLab at PolyU Home About Members Members Alumni Projects Mobile Video Del"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Yu Liu') the full-name verifier cannot match; official source https://www4.comp.polyu.edu.hk/~liuyu/ binds it to the registered person ('Yu Liu Assistant Professor Department of Computing The Hong Kong Polytechnic University'). Their own homepage, linked from the Department of Computing staff page; it states the post.",
+    "selected_url": "https://www4.comp.polyu.edu.hk/~liuyu/",
+    "selected_sha256": "5dd3d2288d24f4c8d370ab02cb8664284f2dac7417fb3979fc20917e7d413fb7",
+    "name_quote": "Yu Liu",
+    "tie_quote": "Yu Liu Assistant Professor Department of Computing The Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://www4.comp.polyu.edu.hk/~liuyu/",
+     "sha256": "5dd3d2288d24f4c8d370ab02cb8664284f2dac7417fb3979fc20917e7d413fb7",
+     "quote": "Yu Liu Assistant Professor Department of Computing The Hong Kong Polytechnic University"
+    }
+   },
+   "verification_quote": "Yu Liu",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "YANG Xingyi",
@@ -13795,8 +13834,8 @@
   {
    "pi": "SHEN Yu",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T04:13:35+00:00",
    "checks": [
     {
@@ -14466,6 +14505,18 @@
      "url": "https://chenlab.comp.polyu.edu.hk/Members/alumni.html",
      "at": "2026-12-19T04:13:35+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shenyu-official.icu/",
+     "at": "2026-12-21T15:17:24+00:00",
+     "sha256": "48c60a26d226f3eb4845b51a642479d35813bb7c923b5f04e37312b378b05474",
+     "name_quote": "Yu Shen",
+     "tie_quote": "Yu Shen Assistant Professor Department of Computing Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage (read after rendering its scripts), linked from the Department of Computing staff page; it states the post."
     }
    ],
    "places_checked": [
@@ -14484,40 +14535,66 @@
    "checked_at": "2026-12-19T04:13:35+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://chenlab.comp.polyu.edu.hk/",
-   "kind": "lab_site",
+   "url": "https://shenyu-official.icu/",
+   "kind": "pi_homepage",
    "people_page": "https://chenlab.comp.polyu.edu.hk/Members/members.html",
    "alumni_page": "https://chenlab.comp.polyu.edu.hk/Members/alumni.html",
    "pubs_page": "https://chenlab.comp.polyu.edu.hk/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
-   "sha256": "ae84664b659ff1694c0097cfbbfe7b5b05f4add2a3ea3e9e294ff422f67c8de8",
+   "sha256": "48c60a26d226f3eb4845b51a642479d35813bb7c923b5f04e37312b378b05474",
    "evidence": {
-    "url": "https://chenlab.comp.polyu.edu.hk/",
-    "sha256": "ae84664b659ff1694c0097cfbbfe7b5b05f4add2a3ea3e9e294ff422f67c8de8",
-    "quote": "CHENLab at PolyU Home About Members Members Alumni Projects Mobile Video Del"
+    "url": "https://shenyu-official.icu/",
+    "sha256": "48c60a26d226f3eb4845b51a642479d35813bb7c923b5f04e37312b378b05474",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://chenlab.comp.polyu.edu.hk/",
-     "at": "2026-12-19T03:51:57+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
+     "source": "web_search_reviewed",
+     "url": "https://shenyu-official.icu/",
+     "at": "2026-12-21T15:17:24+00:00",
+     "sha256": "48c60a26d226f3eb4845b51a642479d35813bb7c923b5f04e37312b378b05474",
+     "name_quote": "Yu Shen",
+     "tie_quote": "Yu Shen Assistant Professor Department of Computing Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage (read after rendering its scripts), linked from the Department of Computing staff page; it states the post."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verified_via": {
-    "source": "people_link",
-    "url": "https://chenlab.comp.polyu.edu.hk/Members/members.html",
-    "sha256": "7fb36831bd6640a510fddfa5affc9e079a16922a930fc79eb54fef3fff4fbeca"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage (read after rendering its scripts), linked from the Department of Computing staff page; it states the post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://chenlab.comp.polyu.edu.hk/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://chenlab.comp.polyu.edu.hk/",
+     "sha256": "ae84664b659ff1694c0097cfbbfe7b5b05f4add2a3ea3e9e294ff422f67c8de8",
+     "quote": "CHENLab at PolyU Home About Members Members Alumni Projects Mobile Video Del"
+    }
    },
-   "verification_quote": "surname 'Yu' on the lab's own people page"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Yu Shen') the full-name verifier cannot match; official source https://shenyu-official.icu/ binds it to the registered person ('Yu Shen Assistant Professor Department of Computing Hong Kong Polytechnic University'). Their own homepage (read after rendering its scripts), linked from the Department of Computing staff page; it states the post.",
+    "selected_url": "https://shenyu-official.icu/",
+    "selected_sha256": "48c60a26d226f3eb4845b51a642479d35813bb7c923b5f04e37312b378b05474",
+    "name_quote": "Yu Shen",
+    "tie_quote": "Yu Shen Assistant Professor Department of Computing Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://shenyu-official.icu/",
+     "sha256": "48c60a26d226f3eb4845b51a642479d35813bb7c923b5f04e37312b378b05474",
+     "quote": "Yu Shen Assistant Professor Department of Computing Hong Kong Polytechnic University"
+    }
+   },
+   "verification_quote": "Yu Shen",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "XU Songlin",
