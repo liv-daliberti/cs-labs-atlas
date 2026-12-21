@@ -15,6 +15,7 @@ import re
 import sqlite3
 import zlib
 
+from bs4 import BeautifulSoup
 import atlas_paths as P
 
 
@@ -187,11 +188,28 @@ def main():
                     sj, mj = lti_judgments[(*key, sha)]
                     archive_sources.append(dict(original_relation=index, source=source,
                                                 reviewed_source_disposition=mj))
-                    originals.get(sha, sj['original_receipt'])
+                    profile_raw = originals.get(sha, sj['original_receipt'])
                     if not mj['existing_person_matches_subject'] or not mj['existing_PI_matches_literal_adviser']:
                         continue
                     quote_parts = list(sj['subject_h1']) + [el['text'] for el in sj['original_HTML_elements']
                                                           if re.search(r'Academic Advis(?:or|er)s?\s*:', el['text'])]
+                    if len(quote_parts) == len(sj['subject_h1']):
+                        # Some old profiles put the adviser outside the degree
+                        # divs retained by the source-review excerpt inventory.
+                        # Use actual verified original text, never synthesize a
+                        # quote from the parsed adviser value.
+                        soup = BeautifulSoup(profile_raw, 'html.parser')
+                        for node in soup.select('script,style,noscript,nav,footer'):
+                            node.decompose()
+                        visible = re.sub(r'\s+', ' ', soup.get_text(' ', strip=True)).strip()
+                        match = re.search(r'Academic Advis(?:or|er)s?\s*:', visible, re.I)
+                        assert match, 'Reviewed adviser literal not found in original: ' + sha
+                        quote_parts.append(visible[match.start():match.end() + len(sj['literal_academic_adviser']) + 40])
+                        for label in sj['literal_degree_labels']:
+                            literal = label['literal_label']
+                            position = visible.find(literal)
+                            assert position >= 0, 'Reviewed degree label not found in original: ' + sha
+                            quote_parts.append(visible[position:position + len(literal) + 12])
                     assert len(quote_parts) > len(sj['subject_h1'])
                     proof = copy.deepcopy(source)
                     proof.update(quote=' … '.join(quote_parts), names_pi=True,
