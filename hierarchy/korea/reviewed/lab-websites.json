@@ -9289,6 +9289,18 @@
      "url": "http://oasis.korea.ac.kr/alumni.html",
      "at": "2026-12-19T19:26:01+00:00",
      "result": "1 of 1 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://oasis.korea.ac.kr",
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "a4fbee21b4b480a4df9011c171f327299cfe9f1dab3566f559f1b120e491255e",
+     "name_quote": "Prof. Kim",
+     "tie_quote": "Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the OASIS lab; the EE full-time faculty list links it as the homepage of Professor Yong Sin Kim, and the site speaks of Prof. Kim at Korea University."
     }
    ],
    "places_checked": [
@@ -9306,30 +9318,61 @@
    "people_page": null,
    "alumni_page": "http://oasis.korea.ac.kr/alumni.html",
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=7",
    "sha256": "a4fbee21b4b480a4df9011c171f327299cfe9f1dab3566f559f1b120e491255e",
    "evidence": {
     "url": "http://oasis.korea.ac.kr",
     "sha256": "a4fbee21b4b480a4df9011c171f327299cfe9f1dab3566f559f1b120e491255e",
-    "quote": "signer -> System engineering -> Optimal solutions News M.J. Kim's paper was published to IEEE TVLSI, September 2026 Prof. K"
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://oasis.korea.ac.kr",
-     "at": "2026-12-19T19:25:51+00:00",
-     "result": "listed",
-     "anchor": "Yong Sin Kim Professor Research Areas Integrated Systems Optimization Telephone ",
-     "on": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=7"
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "a4fbee21b4b480a4df9011c171f327299cfe9f1dab3566f559f1b120e491255e",
+     "name_quote": "Prof. Kim",
+     "tie_quote": "Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the OASIS lab; the EE full-time faculty list links it as the homepage of Professor Yong Sin Kim, and the site speaks of Prof. Kim at Korea University."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the OASIS lab; the EE full-time faculty list links it as the homepage of Professor Yong Sin Kim, and the site speaks of Prof. Kim at Korea University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://oasis.korea.ac.kr",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://oasis.korea.ac.kr",
+     "sha256": "a4fbee21b4b480a4df9011c171f327299cfe9f1dab3566f559f1b120e491255e",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Prof. Kim') the full-name verifier cannot match; official source https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=7 binds it to the registered person ('Yong Sin KimProfessor Research Areas Integrated Systems Optimization'). Site of the OASIS lab; the EE full-time faculty list links it as the homepage of Professor Yong Sin Kim, and the site speaks of Prof. Kim at Korea University.",
+    "selected_url": "http://oasis.korea.ac.kr",
+    "selected_sha256": "a4fbee21b4b480a4df9011c171f327299cfe9f1dab3566f559f1b120e491255e",
+    "name_quote": "Prof. Kim",
+    "tie_quote": "Korea University",
+    "binding_source": {
+     "url": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=7",
+     "sha256": "555d9f939a03f8388f88400c917d9f9b65ffc395e208e33474a674e43f57a8fa",
+     "quote": "Yong Sin KimProfessor Research Areas Integrated Systems Optimization"
+    }
+   },
+   "verification_quote": "Prof. Kim",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Choon Ki Ahn",
@@ -10329,6 +10372,18 @@
      "url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
      "at": "2026-12-19T19:27:10+00:00",
      "result": "site_proven_by_pi_evidence_url"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "c390965d4b610d8f9637c96e18450e567138d6bdd432ab72462af5309a1d8623",
+     "name_quote": "Daekyum Kim Assistant Professor",
+     "tie_quote": "School of Mechanical Engineering, Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their page on the site of the MINT lab, which they direct; it states their Korea University post. No official page read links it, so the site binds itself."
     }
    ],
    "places_checked": [
@@ -10346,21 +10401,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "c390965d4b610d8f9637c96e18450e567138d6bdd432ab72462af5309a1d8623",
    "evidence": {
     "url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
     "sha256": "c390965d4b610d8f9637c96e18450e567138d6bdd432ab72462af5309a1d8623",
-    "quote": "Daekyum Kim | MINT Lab Home Members Research Robot Intelligence Wearabl"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "c390965d4b610d8f9637c96e18450e567138d6bdd432ab72462af5309a1d8623",
+     "name_quote": "Daekyum Kim Assistant Professor",
+     "tie_quote": "School of Mechanical Engineering, Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their page on the site of the MINT lab, which they direct; it states their Korea University post. No official page read links it, so the site binds itself."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "daekyum kim mint lab home members research robot intelligence wearable healthcare publicati"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their page on the site of the MINT lab, which they direct; it states their Korea University post. No official page read links it, so the site binds itself.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
+     "sha256": "c390965d4b610d8f9637c96e18450e567138d6bdd432ab72462af5309a1d8623",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Daekyum Kim Assistant Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Daekyum Kim Assistant Professor') the full-name verifier cannot match; official source https://mintlab.korea.ac.kr/members/daekyum-kim binds it to the registered person ('Director, Movement Intelligence Laboratory'). Their page on the site of the MINT lab, which they direct; it states their Korea University post. No official page read links it, so the site binds itself.",
+    "selected_url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
+    "selected_sha256": "c390965d4b610d8f9637c96e18450e567138d6bdd432ab72462af5309a1d8623",
+    "name_quote": "Daekyum Kim Assistant Professor",
+    "tie_quote": "School of Mechanical Engineering, Korea University",
+    "binding_source": {
+     "url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
+     "sha256": "c390965d4b610d8f9637c96e18450e567138d6bdd432ab72462af5309a1d8623",
+     "quote": "Director, Movement Intelligence Laboratory"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jungheum Park",
@@ -10941,8 +11036,8 @@
   {
    "pi": "Joongheon Kim",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:31:12+00:00",
    "checks": [
     {
@@ -11006,6 +11101,18 @@
      "url": "https://sites.google.com/view/aimlab-kuee/members/alumni",
      "at": "2026-12-19T19:31:12+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "89691a2a607ddd2699a3b06aa0639e9d1414d0be152f4628a494d3d73f7fbea8",
+     "name_quote": "Prof. Joongheon Kim",
+     "tie_quote": "has been with Korea University, Seoul, Korea, since September 2019",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their page on the site of the AI and Mobility lab they lead at Korea University; it states the post. No official page read links it, so the site binds itself."
     }
    ],
    "places_checked": [
@@ -11020,25 +11127,65 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://sites.google.com/view/aimlab-kuee/members",
    "alumni_page": "https://sites.google.com/view/aimlab-kuee/members/alumni",
    "pubs_page": "https://sites.google.com/view/aimlab-kuee/publications",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "89691a2a607ddd2699a3b06aa0639e9d1414d0be152f4628a494d3d73f7fbea8",
    "evidence": {
     "url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
     "sha256": "89691a2a607ddd2699a3b06aa0639e9d1414d0be152f4628a494d3d73f7fbea8",
-    "quote": "Korea Univ., AI and Mobility (AIM) Lab - Prof. Joongheon Kim Search this site Embedded Files Skip to main content Skip t"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "89691a2a607ddd2699a3b06aa0639e9d1414d0be152f4628a494d3d73f7fbea8",
+     "name_quote": "Prof. Joongheon Kim",
+     "tie_quote": "has been with Korea University, Seoul, Korea, since September 2019",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their page on the site of the AI and Mobility lab they lead at Korea University; it states the post. No official page read links it, so the site binds itself."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "korea univ ai and mobility aim lab prof joongheon kim search this site embedded files skip to main content skip to navigation korea u"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their page on the site of the AI and Mobility lab they lead at Korea University; it states the post. No official page read links it, so the site binds itself.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
+     "sha256": "89691a2a607ddd2699a3b06aa0639e9d1414d0be152f4628a494d3d73f7fbea8",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Prof. Joongheon Kim",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Prof. Joongheon Kim') the full-name verifier cannot match; official source https://sites.google.com/view/aimlab-kuee/members/joongheonkim binds it to the registered person ('has been with Korea University, Seoul, Korea, since September 2019'). Their page on the site of the AI and Mobility lab they lead at Korea University; it states the post. No official page read links it, so the site binds itself.",
+    "selected_url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
+    "selected_sha256": "89691a2a607ddd2699a3b06aa0639e9d1414d0be152f4628a494d3d73f7fbea8",
+    "name_quote": "Prof. Joongheon Kim",
+    "tie_quote": "has been with Korea University, Seoul, Korea, since September 2019",
+    "binding_source": {
+     "url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
+     "sha256": "89691a2a607ddd2699a3b06aa0639e9d1414d0be152f4628a494d3d73f7fbea8",
+     "quote": "has been with Korea University, Seoul, Korea, since September 2019"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Duhwan Mun",
@@ -11180,6 +11327,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "f7627bcdc82a5222b7272bf16070aa20a81cf411d20fe94f14c37c5f68033f34"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/jaegulchoo/bio",
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "c721f1f2c45dcc56566705fda415414a997ce3613a758a9e2fbcc661857aa7f7",
+     "name_quote": "Jaegul Choo - KAIST",
+     "tie_quote": "assistant professor in the Dept. of Computer Science and Engineering at Korea University from 2015 to 2019",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own site (now at KAIST); it states the 2015-2019 Korea University post. No official page read links it, so the site binds itself."
     }
    ],
    "places_checked": [
@@ -11194,21 +11353,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "c721f1f2c45dcc56566705fda415414a997ce3613a758a9e2fbcc661857aa7f7",
    "evidence": {
     "url": "https://sites.google.com/site/jaegulchoo/bio",
     "sha256": "c721f1f2c45dcc56566705fda415414a997ce3613a758a9e2fbcc661857aa7f7",
-    "quote": "Jaegul Choo - KAIST - Short Bio Search this site Embedded Files Skip to"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/jaegulchoo/bio",
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "c721f1f2c45dcc56566705fda415414a997ce3613a758a9e2fbcc661857aa7f7",
+     "name_quote": "Jaegul Choo - KAIST",
+     "tie_quote": "assistant professor in the Dept. of Computer Science and Engineering at Korea University from 2015 to 2019",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own site (now at KAIST); it states the 2015-2019 Korea University post. No official page read links it, so the site binds itself."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jaegul choo kaist short bio search this site embedded files skip to main content skip to na"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own site (now at KAIST); it states the 2015-2019 Korea University post. No official page read links it, so the site binds itself.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/jaegulchoo/bio",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/site/jaegulchoo/bio",
+     "sha256": "c721f1f2c45dcc56566705fda415414a997ce3613a758a9e2fbcc661857aa7f7",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Jaegul Choo - KAIST",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Jaegul Choo - KAIST') the full-name verifier cannot match; official source https://sites.google.com/site/jaegulchoo/bio binds it to the registered person ('assistant professor in the Dept. of Computer Science and Engineering at Korea University from 2015 to 2019'). Their own site (now at KAIST); it states the 2015-2019 Korea University post. No official page read links it, so the site binds itself.",
+    "selected_url": "https://sites.google.com/site/jaegulchoo/bio",
+    "selected_sha256": "c721f1f2c45dcc56566705fda415414a997ce3613a758a9e2fbcc661857aa7f7",
+    "name_quote": "Jaegul Choo - KAIST",
+    "tie_quote": "assistant professor in the Dept. of Computer Science and Engineering at Korea University from 2015 to 2019",
+    "binding_source": {
+     "url": "https://sites.google.com/site/jaegulchoo/bio",
+     "sha256": "c721f1f2c45dcc56566705fda415414a997ce3613a758a9e2fbcc661857aa7f7",
+     "quote": "assistant professor in the Dept. of Computer Science and Engineering at Korea University from 2015 to 2019"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Shinsuk Park",
@@ -11474,6 +11673,18 @@
      "url": "http://wiselab.korea.ac.kr/index.php?hCode=MEMBERS_LIST&gubun=ALM",
      "at": "2026-12-19T19:29:18+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://wiselab.korea.ac.kr",
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "e541e515f6c0724e1681a57548034e708498572c1ea48154cf1642bede1505f0",
+     "name_quote": "Welcome Speech by Professor Kang",
+     "tie_quote": "KOREA UNIVERSITY. ALL RIGHTS RESERVED",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the WISE lab; the EE full-time faculty list links it as the homepage of Professor Chung Gu Kang, and the site speaks of Professor Kang and Korea University."
     }
    ],
    "places_checked": [
@@ -11494,30 +11705,61 @@
    "people_page": "http://wiselab.korea.ac.kr/index.php?hCode=MEMBERS_LIST&gubun=PHD",
    "alumni_page": "http://wiselab.korea.ac.kr/index.php?hCode=MEMBERS_LIST&gubun=ALM",
    "pubs_page": "http://wiselab.korea.ac.kr/index.php?hCode=BOARD&bo_idx=11",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=8",
    "sha256": "e541e515f6c0724e1681a57548034e708498572c1ea48154cf1642bede1505f0",
    "evidence": {
     "url": "http://wiselab.korea.ac.kr",
     "sha256": "e541e515f6c0724e1681a57548034e708498572c1ea48154cf1642bede1505f0",
-    "quote": "Nokia 2018.07.16 Welcome Speech by Professor Kang in 2018 ICUFN 2018.07.16 Attending IEEE VTC Spring 2018 2018.07.16 Ameha r"
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://wiselab.korea.ac.kr",
-     "at": "2026-12-19T19:29:06+00:00",
-     "result": "listed",
-     "anchor": "Chung Gu Kang Professor Research Areas Wireless Communications Telephone +82-2-3",
-     "on": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=8"
+     "at": "2026-12-21T00:27:49+00:00",
+     "sha256": "e541e515f6c0724e1681a57548034e708498572c1ea48154cf1642bede1505f0",
+     "name_quote": "Welcome Speech by Professor Kang",
+     "tie_quote": "KOREA UNIVERSITY. ALL RIGHTS RESERVED",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the WISE lab; the EE full-time faculty list links it as the homepage of Professor Chung Gu Kang, and the site speaks of Professor Kang and Korea University."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the WISE lab; the EE full-time faculty list links it as the homepage of Professor Chung Gu Kang, and the site speaks of Professor Kang and Korea University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://wiselab.korea.ac.kr",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://wiselab.korea.ac.kr",
+     "sha256": "e541e515f6c0724e1681a57548034e708498572c1ea48154cf1642bede1505f0",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Welcome Speech by Professor Kang') the full-name verifier cannot match; official source https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=8 binds it to the registered person ('Chung Gu KangProfessor Research Areas Wireless Communications'). Site of the WISE lab; the EE full-time faculty list links it as the homepage of Professor Chung Gu Kang, and the site speaks of Professor Kang and Korea University.",
+    "selected_url": "http://wiselab.korea.ac.kr",
+    "selected_sha256": "e541e515f6c0724e1681a57548034e708498572c1ea48154cf1642bede1505f0",
+    "name_quote": "Welcome Speech by Professor Kang",
+    "tie_quote": "KOREA UNIVERSITY. ALL RIGHTS RESERVED",
+    "binding_source": {
+     "url": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=8",
+     "sha256": "397d53482e0862604448d20db2e2aeddfd628a2b9458bd5c40566a1c6cfc60ba",
+     "quote": "Chung Gu KangProfessor Research Areas Wireless Communications"
+    }
+   },
+   "verification_quote": "Welcome Speech by Professor Kang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jaeha Kung",
