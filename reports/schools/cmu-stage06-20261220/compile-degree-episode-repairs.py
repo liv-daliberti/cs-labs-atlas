@@ -178,6 +178,16 @@ def main():
     originals = Originals()
     proposed, pending, coverage = [], [], []
     counts = collections.Counter()
+    nonaffirmative_episode_bases = {
+        'unverified_legacy_attribution_context_only',
+        'unverified_legacy_attribution_and_author_spelling_context_only',
+        'unverified_legacy_attribution_with_site_search_name_context_only',
+    }
+    nonaffirmative_plan_dispositions = {
+        'preserve_unverified_existing_attribution_with_explicit_name_variant_limit',
+        'preserve_unverified_prior_attribution_as_nondated_context',
+        'preserve_documented_quoted_adviser_history_as_undated_qualified_member',
+    }
     for case in all_cases.values():
         key = (case['pi'], case['person'])
         before = case['before_native']
@@ -232,6 +242,10 @@ def main():
                                            years_basis=episode['year_basis'], qualification=episode.get('qualification') or '')
                         if episode.get('student_period_unproven'):
                             replacement['student_period_unproven'] = True
+                        if episode['year_basis'] in nonaffirmative_episode_bases:
+                            assert replacement['role'] == 'member' and replacement['years'] == []
+                            assert replacement.get('student_period_unproven') is True
+                            replacement['unverified_legacy_context'] = True
                         if episode.get('outside_2016_2026_window'):
                             replacement.update(type='researched_membership', role='member', years=[], student_period_unproven=True)
                             replacement['qualification'] += ' Printed outside-window academic date is preserved in source proof, not an in-window student period.'
@@ -344,6 +358,8 @@ def main():
                 hold = {k: copy.deepcopy(v) for k, v in pending_plan['proposed_qualified_hold'].items() if k != 'source_policy'}
                 hold['sources'] = old_sources
                 hold['reviewed_verification_disposition'] = pending_plan['disposition']
+                if pending_plan['disposition'] in nonaffirmative_plan_dispositions:
+                    hold['unverified_legacy_context'] = True
                 after_relations = [hold]
         if not after_relations and formal_contexts.get(key) and not allow_scoped_withdrawal:
             context_sources = []
@@ -355,7 +371,7 @@ def main():
                                             kind='formal_record_context_only_no_verified_target_adviser',
                                             quote_basis='Actual normalized original front matter from the independent formal-source reader; no target-PI relationship or author-identity resolution inferred.'))
             after_relations = [dict(type='researched_membership', role='member', years=[],
-                                    student_period_unproven=True, sources=context_sources,
+                                    student_period_unproven=True, unverified_legacy_context=True, sources=context_sources,
                                     qualification='Preserve the existing attribution as explicitly unverified historical context. The formal source has an ordinary committee role, unresolved name binding or internally conflicting adviser fields; it does not supply a newly verified target-PI membership, student status/year or absence conclusion.',
                                     formal_source_scope_limits=formal_contexts[key])]
         if not after_relations and covered_sources.get(key) and not allow_scoped_withdrawal:
@@ -367,7 +383,7 @@ def main():
                            if (s.get('quote') or '').strip() and s['sha256'] not in typed]
             if old_sources:
                 after_relations = [dict(type='researched_membership', role='member', years=[],
-                                        student_period_unproven=True, sources=old_sources,
+                                        student_period_unproven=True, unverified_legacy_context=True, sources=old_sources,
                                         qualification='Preserved prior attribution as explicitly unverified historical context only. No positively verified target-PI membership, current/former student status, doctoral phase, student year or absence is asserted. Original source flags are retained; complete source-specific verification limits remain in the reviewed repair journal.')]
             else:
                 coverage[-1]['unresolved'].append(dict(reason='No quoted historical proof remains; source verification gap cannot authorize pair deletion'))
@@ -406,6 +422,7 @@ def main():
         counts['proposed_member_corrections'] += 1
         counts['proposed_relations'] += len(after_relations)
         counts['proposed_qualified_history_relations'] += sum(bool(r.get('student_period_unproven')) for r in after_relations)
+        counts['proposed_unverified_legacy_context_relations'] += sum(bool(r.get('unverified_legacy_context')) for r in after_relations)
         counts['proposed_scoped_withdrawals'] += decision['action'] == 'drop'
     result = dict(school='cmu', approval=False, scientific_inputs_changed=False,
                   bindings=[binding(p) for p in (args.inventory, args.metadata, args.source_facts, args.guards, native, *args.episode_facts,
