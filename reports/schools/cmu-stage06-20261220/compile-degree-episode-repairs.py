@@ -87,7 +87,7 @@ def point_source(source, metadata, raw):
             break
     assert author_literal, 'No literal author field'
     fragments = [author_literal] + [literal_selected_field(raw, name, fields[name])
-                                    for name in ('Advisor(s)', 'Date', 'Degree Name')]
+                                    for name in ('Advisor(s)', 'Date', 'Degree Name') if name in fields]
     result.update(quote=' … '.join(fragments), names_pi=True,
                   degree_date=metadata['actual_academic_date'],
                   quote_basis='Literal selected author and custom-field excerpts; ellipses separate excerpts.')
@@ -96,11 +96,18 @@ def point_source(source, metadata, raw):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for key in ('inventory', 'metadata', 'guards', 'out'):
+    for key in ('inventory', 'metadata', 'source-facts', 'guards', 'out'):
         parser.add_argument('--' + key, type=Path, required=True)
     args = parser.parse_args()
     assert not args.out.exists()
     inventory, metadata, guards = map(read, (args.inventory, args.metadata, args.guards))
+    judgments = read(args.source_facts)
+    assert judgments['machine_facts_binding']['sha256'] == binding(args.metadata)['sha256']
+    pair_judgments = {(r['pi'], r['person'], r['sha256']): r for r in judgments['typed_pair_dispositions']}
+    lti_judgments = {}
+    for source in judgments['LTI_source_and_member_dispositions']:
+        for member in source['member_source_dispositions']:
+            lti_judgments[(member['pi'], member['person'], source['sha256'])] = (source, member)
     assert metadata['inventory_binding']['sha256'] == binding(args.inventory)['sha256']
     native = P.data('students.json', 'cmu')
     assert inventory['native_students_sha256'] == guards['native_students_sha256'] == binding(native)['sha256']
@@ -116,29 +123,62 @@ def main():
         source_facts = {s['sha256']: s for s in facts[key]['source_facts']}
         typed = {sha: sf for sha, sf in source_facts.items()
                  if sf.get('source_type') == 'independently_verified_structured_degree_metadata'}
-        if not typed:
+        lti = {sha for pi, person, sha in lti_judgments if (pi, person) == key}
+        if not typed and not lti:
             continue
         counts['degree_members'] += 1
         guard = before_guards[key]
         unresolved = []
         if not guard['before_corrections_sha256']:
             unresolved.append(dict(reason='Existing rename needs validation-time guard after prior rename'))
-        after_relations, points, unaffected, archive_sources = [], [], [], []
+        after_relations, points, unaffected, holds, archive_sources = [], [], [], [], []
         for index, relation in enumerate(before['relations']):
             other_sources = []
             for source in relation.get('sources') or []:
                 sha = source['sha256']
+                if sha in lti:
+                    sj, mj = lti_judgments[(*key, sha)]
+                    archive_sources.append(dict(original_relation=index, source=source,
+                                                reviewed_source_disposition=mj))
+                    originals.get(sha, sj['original_receipt'])
+                    if not mj['existing_person_matches_subject'] or not mj['existing_PI_matches_literal_adviser']:
+                        continue
+                    quote_parts = list(sj['subject_h1']) + [el['text'] for el in sj['original_HTML_elements']
+                                                          if 'Academic Advisor:' in el['text']]
+                    assert len(quote_parts) > len(sj['subject_h1'])
+                    proof = copy.deepcopy(source)
+                    proof.update(quote=' … '.join(quote_parts), names_pi=True,
+                                 quote_basis='Literal person heading and degree/adviser block; ellipses separate excerpts.')
+                    dp = mj['degree_point']
+                    if dp:
+                        points.append(dict(type='researched_advising', years=[dp['year']], role=dp['neutral_role'],
+                                           sources=[proof], years_basis='literal_single_degree_record_point',
+                                           qualification='One printed degree-record point, not capture year, programme interval or current status.'))
+                    else:
+                        holds.append(dict(type='researched_membership', years=[], role='member',
+                                          student_period_unproven=True, sources=[proof],
+                                          qualification='Positive named advising history retained; multiple or undated degree labels do not establish a target-PI student period.'))
+                    continue
                 if sha not in typed:
                     other_sources.append(copy.deepcopy(source))
                     continue
-                sf = typed[sha]
-                if sf['source_exceptions']:
-                    unresolved.append(dict(relation=index, sha256=sha,
-                                           reason='Independent source exception requires exact judgment',
-                                           exceptions=sf['source_exceptions']))
-                    continue
+                sf = pair_judgments[(*key, sha)]
+                archive_sources.append(dict(original_relation=index, source=source,
+                                            reviewed_source_disposition=sf))
                 md = metadata['sources'][sha]
                 raw = originals.get(sha, md['original_receipt'])
+                if sf['disposition'] != 'positive_named_author_adviser_academic_degree_point':
+                    date_only = {'missing_or_invalid_academic_Date', 'academic_degree_point_before_school_window',
+                                 'academic_degree_point_after_school_window'}
+                    problems = set(sf['remaining_exceptions'])
+                    if problems and problems <= date_only:
+                        proof = point_source(source, md, raw)
+                        holds.append(dict(type='researched_membership', years=[], role='member',
+                                          student_period_unproven=True, sources=[proof],
+                                          qualification='Positive named degree-advising history, without a proven student period inside 2016–2026. Exact source date retained; upload and capture dates confer no student year.'))
+                    # A source naming another author/adviser is retained in the
+                    # journal, never silently attributed to this PI/person.
+                    continue
                 proof = point_source(source, md, raw)
                 level, = sf['neutral_degree_levels']
                 point = dict(type='researched_advising', years=[sf['actual_academic_year']], role=level,
@@ -161,7 +201,7 @@ def main():
                     kept = copy.deepcopy(relation)
                     kept['sources'] = quoted
                     unaffected.append(kept)
-        after_relations = points + unaffected
+        after_relations = points + unaffected + holds
         unique = []
         for relation in after_relations:
             if digest(relation) not in {digest(r) for r in unique}:
@@ -180,13 +220,18 @@ def main():
         # approve any subsequent display-role replacement.
         if unaffected:
             roles = sorted(set(before.get('roles') or []) | set(roles))
-        assert roles and after_relations
+        assert roles or not after_relations
         reason = ('Whole source-family repair: selected academic degree Date replaces repository upload/capture years; '
                   'independent dated nondegree episodes and complete original preimage retained. No identity merge or inferred programme span.')
-        decision = dict(school='cmu', pi=key[0], student=key[1], action='replace_relations',
+        decision = dict(school='cmu', pi=key[0], student=key[1], action='replace_relations' if after_relations else 'drop',
                         expected_member_sha256=guard['before_corrections_sha256'],
-                        relations=after_relations, roles=roles, reason=reason,
+                        reason=reason,
                         evidence=str(args.metadata.resolve()))
+        if after_relations:
+            decision.update(relations=after_relations, roles=roles)
+        else:
+            decision['reason'] = ('Withhold this own-PI member assertion: every claimed source fails positive same-author/target-adviser binding. '
+                                  'All source metadata and preimages remain in the reviewed journal; no global person exclusion or absence finding.')
         proposed.append(dict(pi=key[0], person=key[1], name=case['name'],
                              before_native_sha256=digest(before), before_native=before,
                              before_validation_member=guard['before_corrections'],
@@ -195,7 +240,7 @@ def main():
         counts['proposed_member_corrections'] += 1
         counts['proposed_degree_points'] += len(points)
     result = dict(school='cmu', approval=False, scientific_inputs_changed=False,
-                  bindings=[binding(p) for p in (args.inventory, args.metadata, args.guards, native)],
+                  bindings=[binding(p) for p in (args.inventory, args.metadata, args.source_facts, args.guards, native)],
                   counts=dict(counts), cases=proposed, pending=pending, complete_degree_coverage=coverage,
                   qualification='This is a proposal, never an accepted source review or authorization to apply. Pending cases block whole-class closeout.')
     args.out.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n')

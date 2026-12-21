@@ -25,5 +25,6 @@ CMU_REPAIR_BASE="$(dirname "$CMU_CANDIDATE_ROOT")"
 PYTHONPATH="$CS_ATLAS_TOOLS" "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/schools/cmu-stage06-20261220/compile-degree-episode-repairs.py" \
   --inventory "$CMU_REPAIR_BASE/degree-episode-source-inventory.v1.json" \
   --metadata "$CMU_REPAIR_BASE/degree-independent-machine-facts.v1.json" \
+  --source-facts "$CS_ATLAS_SNAPSHOT/reports/schools/cmu-stage06-20261220/degree-episode-source-facts.v1.json" \
   --guards "$CMU_REPAIR_BASE/student-repair-validation-guards.v1.json" \
   --out "$CMU_DEGREE_PROPOSAL_OUT"
