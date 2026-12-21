@@ -1164,6 +1164,11 @@ One relation tying the student to the PI: an advising context, a lab membership,
 | `corroborated` | boolean | no | The lab-page student relation passed the role, capture and full-name coauthorship checks of R-STU-20. | always `true` | R-STU-20 |
 | `role_withheld` | boolean | no | The lab-page audit withheld this entry's role (its role round failed); the entry is a plain lab member, possibly a postdoc or visitor, and the record's roles are ['member']. | always `true` | R-STU-01 |
 | `student_period_unproven` | boolean | no | A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing. |  |  |
+| `qualification` | string | no | Source-local limits on the asserted role, relationship or period. |  |  |
+| `years_basis` | string | no | The reviewed source-local basis for the listed years; a point does not imply an interval. |  |  |
+| `formal_source_scope_limits` | array of object | no | Preserved source-specific author and adviser binding limits; not affirmative membership proof. |  |  |
+| `reviewed_verification_disposition` | string | no | The independently reviewed qualification of retained source context. |  |  |
+| `unverified_legacy_context` | boolean | no | Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim. | always `true` |  |
 
 ### students: shape `source`
 
@@ -2871,6 +2876,11 @@ The file is an array of items.
 | `[].relations[].role` | string \| null | no | replace_sources: the role. |  |  |
 | `[].relations[].sources` | array of any | yes |  | at least 1 item(s) |  |
 | `[].relations[].student_period_unproven` | boolean | no | A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing. |  |  |
+| `[].relations[].qualification` | string | no | Source-local limits on the asserted role, relationship or period. |  |  |
+| `[].relations[].years_basis` | string | no | The reviewed source-local basis for the listed years; a point does not imply an interval. |  |  |
+| `[].relations[].formal_source_scope_limits` | array of object | no | Preserved source-specific author and adviser binding limits; not affirmative membership proof. |  |  |
+| `[].relations[].reviewed_verification_disposition` | string | no | The independently reviewed qualification of retained source context. |  |  |
+| `[].relations[].unverified_legacy_context` | boolean | no | Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim. | always `true` |  |
 | `[].roles` | array of string | no | Optional complete displayed role replacement, permitted only with a guarded evidence replacement. | at least 1 item(s); items: pattern `\S` |  |
 
 ### student-corrections: shape `evidence`

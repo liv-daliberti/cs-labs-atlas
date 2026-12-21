@@ -796,6 +796,9 @@ def corrections(ctx, stu):
                     and (type(relation['student_period_unproven']) is not bool
                          or relation['student_period_unproven'] and relation.get('role') != 'member')):
                 raise ValueError('student correction replace_relations needs a boolean generic-member student-period hold')
+            if (isinstance(relation, dict) and 'unverified_legacy_context' in relation
+                    and not unverified_legacy_context(relation)):
+                raise ValueError('student correction needs an explicit undated nonaffirmative legacy context')
             if (not isinstance(relation, dict) or not isinstance(relation.get('type'), str)
                     or not re.fullmatch(r'(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)', relation['type'])
                     or not isinstance(relation.get('years'), list) or not relation['years'] and not undated_nonstudent
@@ -925,6 +928,14 @@ def gather(ctx):
     ctx.stu, ctx.self_listed = stu, self_listed
 
 
+def unverified_legacy_context(relation):
+    """A retained provenance record that affirms no membership or student period."""
+    return (relation.get('unverified_legacy_context') is True
+            and relation.get('type') == 'researched_membership'
+            and relation.get('role') == 'member' and relation.get('years') == []
+            and relation.get('student_period_unproven') is True)
+
+
 def drop_weak(ctx, sp):
     """R-STU-02, R-STU-09, R-STU-10: a student none of the lab's papers links whose every relation is weak (a reader or
     program heading, a program-wide academic adviser, a quote naming another adviser, or the student's own roster entry
@@ -936,6 +947,12 @@ def drop_weak(ctx, sp):
     weak_dropped = []
     for p in pis:
         for sid, s in list(stu[p['pi']].items()):
+            if s['relations'] and all(unverified_legacy_context(r) for r in s['relations']):
+                # Keep explicitly nonaffirmative provenance, including original
+                # weak/source flags. This creates no student window or link and
+                # cannot rescue a record with affirmative programme claims.
+                n['unverified_legacy_context_records_retained'] += 1
+                continue
             nms_ = [s['name']] + list(s.get('aliases') or [])
             if (p['pi'], sid) not in linked and s['relations'] and all(relation_is_weak(r, nms_) or r.get('weak') == 'program_adviser'
                                                                        or relation_names_other_adviser(r, p.get('names') or [p['pi']])

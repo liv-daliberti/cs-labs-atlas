@@ -158,6 +158,30 @@
       "student_period_unproven": {
        "description": "A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing.",
        "type": "boolean"
+      },
+      "qualification": {
+       "type": "string",
+       "description": "Source-local limits on the asserted role, relationship or period."
+      },
+      "years_basis": {
+       "type": "string",
+       "description": "The reviewed source-local basis for the listed years; a point does not imply an interval."
+      },
+      "formal_source_scope_limits": {
+       "type": "array",
+       "items": {
+        "type": "object"
+       },
+       "description": "Preserved source-specific author and adviser binding limits; not affirmative membership proof."
+      },
+      "reviewed_verification_disposition": {
+       "type": "string",
+       "description": "The independently reviewed qualification of retained source context."
+      },
+      "unverified_legacy_context": {
+       "type": "boolean",
+       "const": true,
+       "description": "Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim."
       }
      },
      "allOf": [
@@ -217,6 +241,43 @@
           },
           "role": {
            "const": "member"
+          },
+          "student_period_unproven": {
+           "const": true
+          }
+         }
+        }
+       ]
+      },
+      {
+       "anyOf": [
+        {
+         "properties": {
+          "unverified_legacy_context": {
+           "const": false
+          }
+         }
+        },
+        {
+         "required": [
+          "unverified_legacy_context",
+          "type",
+          "role",
+          "years",
+          "student_period_unproven"
+         ],
+         "properties": {
+          "unverified_legacy_context": {
+           "const": true
+          },
+          "type": {
+           "const": "researched_membership"
+          },
+          "role": {
+           "const": "member"
+          },
+          "years": {
+           "const": []
           },
           "student_period_unproven": {
            "const": true
