@@ -962,6 +962,33 @@ different measurements. Pilot each new source layout before scaling it, and
 keep document/capture dates, degree dates, and membership periods separate.
 Batch a template correction across all affected rows before the final review.
 
+Before sampling a changed lab-page pool, use the existing evidence rules to check
+the complete affected source formats:
+
+- Distinguish a PI's own roster, a co-led research group, and a departmental
+  umbrella. Shared-group membership is positive evidence; it does not establish
+  every individual PI's advising or training relationship. Preserve qualified
+  group facts and hold optional individual assignments that remain unsupported.
+- Read destination jobs and mixed historical student lists before assigning an
+  observation year or school. A capture date and a job at another institution
+  do not establish a dated role in the target PI's lab.
+- Keep institutional titles and lab categories together when compatible. A
+  professional rank is not by itself a contradiction of an owned postdoc label.
+  Preserve literal role and date qualifications rather than normalizing them away.
+- Compare historical current labels with already evidenced programme endpoints.
+  Retain the original snapshots and separate positive phases; do not extend an
+  older programme from a later generic membership observation.
+- Inspect every identity join exposed by the real proposed gather. Nicknames,
+  prefixes, the same adviser, and the same cohort alone do not establish a new
+  identity bridge (R-STU-13). Reuse immutable originals when reviewing a narrow
+  successor; a metadata inventory or successful gather is not source acceptance.
+
+A numerical lab-page check can pass while a known source correctness finding
+still holds application. Preserve that numerical result and its separate source
+disposition. Resolve the complete affected class, then use the required fresh
+sample on the changed pool within the recorded owner limit; retain every round.
+This checklist adds no gate or evidence threshold.
+
 During closeout, stop adding unrelated scope to that candidate. Record new
 leads separately for the next batch. A genuine correctness error still stops
 closeout, preserves its failed reviews, and starts a new repaired candidate.
