@@ -56,11 +56,15 @@
     "minLength": 1
    },
    "evidence": {
-    "description": "Evidence items.",
-    "type": "array",
+    "description": "Evidence items or a hash-bound review artifact reference.",
+    "type": [
+     "array",
+     "string"
+    ],
     "items": {
      "$ref": "#/$defs/evidence"
-    }
+    },
+    "minLength": 1
    },
    "name": {
     "description": "rename: the new name.",

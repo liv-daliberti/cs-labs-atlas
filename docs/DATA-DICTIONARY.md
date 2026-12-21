@@ -1137,9 +1137,9 @@ One student record of one lab (a person may have records in several labs; never 
 | `rekeyedFrom` | array of string | no | A PI's person id this record was keyed by before re-keying to an ext: id. |  | R-STU-07 |
 | `corrections` | array of object | no | Reviewed corrections applied (hierarchy/student-corrections.json). |  | R-STU-04 |
 | `corrections[]` | object | — | A correction applied. | no other keys |  |
-| `corrections[].action` | string | yes | What was done. | one of `rename`, `replace_sources` |  |
+| `corrections[].action` | string | yes | What was done. | one of `rename`, `replace_sources`, `replace_relations` |  |
 | `corrections[].reason` | string | yes | Reviewer reason. |  |  |
-| `corrections[].evidence` | array \| null | yes | Evidence items. |  |  |
+| `corrections[].evidence` | array \| string \| null | yes | Evidence items or a hash-bound review artifact reference. | non-empty |  |
 | `auto` | boolean | no | The record holds an automatic, unreviewed lab-page relation. | always `true` | R-STU-01 |
 | `atlasId` | string | no | The student's atlas person id (ids stage). | pattern `^atl:p:[0-9a-f]{12}$` | R-ID-01, R-ID-03 |
 | `alsoPi` | array of object | no | The PI appointments of a student who is also an atlas PI. |  | R-ID-03 |
@@ -1183,9 +1183,11 @@ A relation source: evidence item, possibly re-captured (R-STU-08). Collection so
 | `names_pi` | boolean | no | Re-captured: whether the quote also names the PI or the PI's lab (false = student-only quote). |  | R-STU-08, R-AUD-09 |
 | `original_sha256` | string \| null \| array of string | no | The source's earlier sha256 when the re-capture replaced it; a list when the earlier source cited several captures (2026-10-31: no longer comma-joined). |  |  |
 | `recaptured` | object | no | How the source was re-captured. | no other keys | R-STU-08 |
-| `recaptured.observed` | string \| null | yes | Capture date. |  |  |
+| `recaptured.observed` | string \| null | no | Capture date. |  |  |
 | `recaptured.method` | string \| null | yes | Capture method. | e.g. `local`, `api`, `live`, `wayback`, `oai` |  |
 | `recaptured.matches_original` | boolean \| null | yes | The new capture hashes to the original sha256. |  |  |
+| `recaptured.original_sha256` | string | no | Original source hash retained when a separately verified owned cached version is used. | pattern `^[0-9a-f]{64}$` |  |
+| `recaptured.fetched_at` | string | no | Actual saved alternate capture timestamp; not an inferred membership year. | non-empty |  |
 | `kind` | string \| null | no | Source kind (collection vocabulary). |  |  |
 | `quote_field` | string | no | 'statement' when best_sources took the quote from the collection's statement field. | one of `statement` | R-LNK-05 |
 
@@ -2861,7 +2863,7 @@ The file is an array of items.
 | `[].student` | string | yes | The record id (or a merged id). |  |  |
 | `[].action` | string | yes | What to do. | one of `drop`, `rename`, `replace_sources`, `replace_relations` | R-STU-04 |
 | `[].reason` | string | yes | Why. | non-empty |  |
-| `[].evidence` | array of `evidence` | no | Evidence items. |  |  |
+| `[].evidence` | array of `evidence` \| string | no | Evidence items or a hash-bound review artifact reference. | non-empty |  |
 | `[].name` | string | no | rename: the new name. |  |  |
 | `[].person` | string | no | rename: the new record id. |  |  |
 | `[].type` | string | no | replace_sources: the relation type (default researched_advising). | pattern `^(direct_lab_membership\|researched_membership\|[a-z_]*advis[a-z_]*)$` |  |

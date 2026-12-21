@@ -158,7 +158,8 @@
         "type": "string",
         "enum": [
          "rename",
-         "replace_sources"
+         "replace_sources",
+         "replace_relations"
         ]
        },
        "reason": {
@@ -166,11 +167,13 @@
         "type": "string"
        },
        "evidence": {
-        "description": "Evidence items.",
+        "description": "Evidence items or a hash-bound review artifact reference.",
         "type": [
          "array",
+         "string",
          "null"
-        ]
+        ],
+        "minLength": 1
        }
       },
       "required": [
@@ -512,17 +515,39 @@
         "boolean",
         "null"
        ]
+      },
+      "original_sha256": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$",
+       "description": "Original source hash retained when a separately verified owned cached version is used."
+      },
+      "fetched_at": {
+       "type": "string",
+       "minLength": 1,
+       "description": "Actual saved alternate capture timestamp; not an inferred membership year."
       }
      },
      "x-rules": [
       "R-STU-08"
      ],
      "required": [
-      "observed",
       "method",
       "matches_original"
      ],
-     "additionalProperties": false
+     "additionalProperties": false,
+     "anyOf": [
+      {
+       "required": [
+        "observed"
+       ]
+      },
+      {
+       "required": [
+        "original_sha256",
+        "fetched_at"
+       ]
+      }
+     ]
     },
     "kind": {
      "description": "Source kind (collection vocabulary).",
