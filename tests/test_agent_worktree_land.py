@@ -74,7 +74,7 @@ def test_success_runs_through_srun_and_lands(tmp_path):
     assert 'stub tests run on' in r.stdout and 'fast-forwarded' in r.stdout
     assert _main_head(main) != before
     args = (tmp_path / 'srun.args').read_text()
-    for want in ('--partition=all', '--exclude=node302,node014,node805,node808', '--cpus-per-task=2', '--mem=8G', '--time=00:50:00', '--job-name=land-tests'):
+    for want in ('--partition=all', '--exclude=node302,node014,node805,node807,node808', '--cpus-per-task=2', '--mem=8G', '--time=00:50:00', '--job-name=land-tests'):
         assert want in args
     assert 'srun wait' in r.stderr
 
