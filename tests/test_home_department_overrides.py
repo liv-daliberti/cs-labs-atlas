@@ -395,6 +395,26 @@ def test_current_non_pi_and_historical_pi_share_one_home_and_accepted_aliases_do
     assert json.loads((tmp_path / 'census-faculty.json').read_text())['faculty'] == faculty
 
 
+def test_an_added_spelling_of_a_reviewed_merge_gets_no_home_row(monkeypatch, tmp_path):
+    import json
+    import atlas_paths as P
+    import census_overrides as CO
+    import home_departments_school as H
+
+    src = dict(url='https://u.edu/a', sha256='a' * 64, quote='Chris Lu, Associate Professor, Computer Science')
+    additions = [dict(name='Chris Lu', is_pi=True, departments=['Computer Science'], pi_basis=src), dict(name='Ann Other', is_pi=True, departments=['Computer Science'], pi_basis=src)]
+    merges = {'native_pi_merges': [dict(canonical='Lu', aliases=['Chris Lu'], gate_counts_once=True)]}
+    for name, value in {'census-faculty.json': {'faculty': [dict(name='Lu', is_pi=True)]}, 'rows.json': [], 'census-additions.json': additions, 'census-name-aliases.json': merges}.items():
+        (tmp_path / name).write_text(json.dumps(value))
+    monkeypatch.setattr(H.S, 'get', lambda key: {'departments': [], 'affiliated_units': [], 'census': {}})
+    monkeypatch.setattr(P, 'data', lambda name, key=None: tmp_path / name)
+    monkeypatch.setattr(P, 'data_w', lambda name, key=None: tmp_path / name)
+    monkeypatch.setattr(CO, 'section', lambda key: {})
+    H.main('ucl')
+    names = [r['name'] for r in json.loads((tmp_path / 'home-departments-school.json').read_text())]
+    assert 'Chris Lu' not in names and 'Ann Other' in names
+
+
 @pytest.mark.parametrize('builder', ['protocol', 'released', 'composed'])
 def test_existing_native_pi_home_survives_missing_census_row_without_admitting_other_reviews(monkeypatch, tmp_path, builder):
     import json

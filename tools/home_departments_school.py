@@ -454,7 +454,7 @@ def main(key, write_shared=False):
     census_pis = {x['name'] for x in census if x.get('is_pi')}
     census_source_keys = {sourced_pi_key(x) for x in census if x.get('is_pi')}
     for x in adds:  # accepted CS-related faculty of other units: the unit whose faculty listing proves the appointment
-        if not x.get('is_pi'):
+        if not x.get('is_pi') or x['name'] in merged_aliases:   # a reviewed merged spelling: the canonical PI carries the home (UCL 2026-12-21)
             continue
         if len(alias_targets.get(x['name'], set())) == 1:
             continue
