@@ -124,6 +124,8 @@ def main():
             episode_facts.setdefault(key, []).extend(case.get('source_episodes') or [])
             refs = list(case.get('source_judgments') or []) + list(case.get('RI_source_refs') or [])
             refs += list(case.get('source_refs') or []) + list(case.get('source_episodes') or [])
+            if case.get('original_sha256'):
+                refs.append(dict(original_sha256=case['original_sha256'], disposition=case.get('recommended_handling')))
             for ref in refs:
                 sha = ref.get('original_sha256') or ref.get('sha256')
                 assert sha and re.fullmatch(r'[0-9a-f]{64}', sha), 'Source-family coverage needs an original hash'
@@ -254,6 +256,22 @@ def main():
             pending.append(coverage[-1])
             counts['pending_member_judgments'] += 1
             continue
+        if not after_relations and covered_sources.get(key):
+            # A missing original or source-local adviser gap is not a positive
+            # contradiction of the old documented association. Keep the old
+            # quoted history, explicitly outside every student time window,
+            # rather than deleting the person to improve an accuracy sample.
+            old_sources = [copy.deepcopy(s) for rel in before['relations'] for s in rel.get('sources') or []
+                           if (s.get('quote') or '').strip()]
+            if old_sources:
+                after_relations = [dict(type='researched_membership', role='member', years=[],
+                                        student_period_unproven=True, sources=old_sources,
+                                        qualification='Preserved previously documented association with an explicit source verification limit. No current student status, doctoral phase, in-window student year, new own-adviser claim or absence conclusion is asserted. Complete source-specific findings remain in the reviewed repair journal.')]
+            else:
+                coverage[-1]['unresolved'].append(dict(reason='No quoted historical proof remains; source verification gap cannot authorize pair deletion'))
+                pending.append(coverage[-1])
+                counts['pending_member_judgments'] += 1
+                continue
         roles = sorted({r.get('role') for r in after_relations if r.get('role')})
         # An existing independently sourced nondegree role is retained for this
         # initial proposal. The full mixed-role source review must explicitly

@@ -39,8 +39,12 @@ def main():
     pis = {p['pi']: p for p in json.loads(P.data('pis.json', 'cmu').read_text())}
     doctoral_years = {}
     for fact in degree_facts['typed_pair_dispositions']:
-        if fact['disposition'] == 'positive_named_author_adviser_academic_degree_point' and fact['neutral_degree_levels'] == ['phd']:
-            doctoral_years.setdefault((fact['pi'], fact['person']), []).append(fact['actual_academic_year'])
+        # A known earlier doctoral phase is a person-local fact even when that
+        # degree named a different adviser. Reusing the same existing person ID
+        # is not permission to join a new person or invent a later doctorate.
+        if (fact['neutral_degree_levels'] == ['phd'] and type(fact['actual_academic_year']) is int
+                and 'member_not_uniquely_bound_as_full_given_degree_author' not in fact['remaining_exceptions']):
+            doctoral_years.setdefault(fact['person'], []).append(fact['actual_academic_year'])
     cases = {}
     for sha, entry in inspection.items():
         raw = Path(entry['raw_path']).read_bytes() if entry['original_verified'] else None
@@ -97,7 +101,7 @@ def main():
             # Archive year is a roster observation, never a span from capture.
             level = 'phd' if re.search(r'Ph\.?\s*D\.?', block, re.I) else 'masters' if re.search(r'Master', block, re.I) else 'student'
             year = int(archived.group(1)) if archived else entry['receipt']['year']
-            previous_doctorate = [y for y in doctoral_years.get(key, []) if y < year]
+            previous_doctorate = [y for y in doctoral_years.get(key[1], []) if y < year]
             if not archived and previous_doctorate:
                 episode = dict(original_sha256=sha, source=proof, role='member', years=[],
                                student_period_unproven=True, relationship='membership',
