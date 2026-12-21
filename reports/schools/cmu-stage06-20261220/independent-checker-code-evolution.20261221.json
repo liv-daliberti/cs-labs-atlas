@@ -1,0 +1,56 @@
+{
+  "school": "cmu",
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "made": "2026-12-21T17:14:41.280007+00:00",
+  "change": "Mechanical unused-import cleanup and landing of unchanged native3 checker; historical executed code remains preserved by exact SHA.",
+  "originals_receipt": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/native3-executed-checker-originals/before-import-cleanup-receipt.json",
+    "sha256": "0240be333d63e34f36610ae48d53f656caf8c3a5dc0bef7fffd6dfdc2f6c94b6"
+  },
+  "files": [
+    {
+      "file": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/independent-adviser-parser-functional-check.py",
+      "original_sha256": "e123ab2c68a72aa825757bd9578483a8cb4ca577a431c0094b92649e1f52e502",
+      "preserved_original": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/native3-executed-checker-originals/independent-adviser-parser-functional-check.py",
+      "preserved_sha256": "e123ab2c68a72aa825757bd9578483a8cb4ca577a431c0094b92649e1f52e502",
+      "after_sha256": "0f9b8ef801bba60179f044e1de5ecc9e1052e9d9e8598d216d29d22dec6d4010",
+      "removed_unused_imports": [
+        "re",
+        "sys"
+      ],
+      "otherwise_AST_exact": true,
+      "syntax_compiles": true
+    },
+    {
+      "file": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/independent-native2-conservation-check.py",
+      "original_sha256": "e226d1e3e473494311e592769b3623a3932d7677d2b4a6ebf03b809039a54b3c",
+      "preserved_original": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/native3-executed-checker-originals/independent-native2-conservation-check.py",
+      "preserved_sha256": "e226d1e3e473494311e592769b3623a3932d7677d2b4a6ebf03b809039a54b3c",
+      "after_sha256": "70ac6c5f862d6a31e504eb759be4d0fdff2d66a2fa1355f0974fbe00b91fcd7b",
+      "removed_unused_imports": [
+        "copy"
+      ],
+      "otherwise_AST_exact": true,
+      "syntax_compiles": true
+    },
+    {
+      "file": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/independent-native3-conservation-check.py",
+      "original_sha256": "5d3203d033ca139998e7275d86d46cbb66e10a18301e0507156411fa6f55938c",
+      "preserved_original": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/native3-executed-checker-originals/independent-native3-conservation-check.py",
+      "preserved_sha256": "5d3203d033ca139998e7275d86d46cbb66e10a18301e0507156411fa6f55938c",
+      "after_sha256": "5d3203d033ca139998e7275d86d46cbb66e10a18301e0507156411fa6f55938c",
+      "removed_unused_imports": [],
+      "otherwise_AST_exact": true,
+      "syntax_compiles": true
+    }
+  ],
+  "verification": {
+    "all_three_syntax_compile": true,
+    "AST_equal_except_named_unused_imports": true,
+    "native3_checker_byte_unchanged": true,
+    "ruff": "Project Python reports No module named ruff on this login host; no package installed. Full CI/hook lint remains separate."
+  },
+  "historical_scientific_review_JSON_modified": false,
+  "scientific_native_or_audit_data_writes": false,
+  "qualification": "Old scientific verdicts and source receipts retain their original hashes. Reproducing an old execution uses its preserved original or historical commit; this import-only cleanup does not claim a new execution of the historical pipelines."
+}

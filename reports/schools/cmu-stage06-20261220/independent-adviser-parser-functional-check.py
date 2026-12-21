@@ -1,5 +1,5 @@
 """Independent whole-class functional check; reads only approved source metadata."""
-import copy,hashlib,importlib.util,json,re,sys,collections
+import copy,hashlib,importlib.util,json,collections
 from pathlib import Path
 from pihier import identity as I,links as L,students as S
 B=Path('/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220');D=Path('/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220');WT=D.parents[2]

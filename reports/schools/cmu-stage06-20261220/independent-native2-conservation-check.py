@@ -1,5 +1,5 @@
 """Read-only conservation check of the final CMU native outputs against approved preimages."""
-import collections,copy,gzip,hashlib,json,sys
+import collections,gzip,hashlib,json,sys
 from pathlib import Path
 from pihier import students as S,links as L
 B=Path('/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220');D=Path('/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220')
