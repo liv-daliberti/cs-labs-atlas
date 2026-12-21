@@ -1,0 +1,3551 @@
+{
+  "school": "princeton",
+  "round": 5,
+  "kind": "labpage_students",
+  "sampled": 30,
+  "seed": 3783073129,
+  "seed_basis": "SHA256(exact_proposal_SHA256|princeton|labpage-membership|round5) first32bits",
+  "proposal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-20261220/finite-repair-proposal-1221/proposed-finite-student-repairs.v6.json",
+    "sha256": "a89d08543018a0db3ba0947d9770dc1d513223283d3cc30f091aad4b70509b2e"
+  },
+  "apply_journal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-20261220/finite-repair-proposal-1221/apply-journal-33058023.json",
+    "sha256": "d77eabf8db63f34f6fce47e02db8168c2c1fcbd2d4627ae4a734c3f97b5a908b"
+  },
+  "additions": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-20261220/candidate/school-data/princeton/reviewed/labpage-additions.json",
+    "sha256": "50778128bf43a440af0658065542cdad2ee47a4d5d0112eca74079c9b86c9c14",
+    "population": 93
+  },
+  "acceptance_before": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-20261220/candidate/school-data/princeton/reviewed/labpage-acceptance.json",
+    "sha256": "70da9fc6b6fe0dd000e727385adbc4f8a85a55ac3f6b49418f5c815115480325"
+  },
+  "prior_rounds": [
+    {
+      "id": 784,
+      "record": {
+        "round": 1,
+        "date": "2026-10-30",
+        "label": "first audit (before the strict rules)",
+        "students": {
+          "sampled": 22,
+          "seed": 7,
+          "membership_errors": 1,
+          "doubtful_count": 0,
+          "role_or_year_errors": 6
+        },
+        "papers": {
+          "sampled": 22,
+          "seed": 7,
+          "errors": 0,
+          "doubtful_count": 0
+        },
+        "items": {
+          "membership": [
+            "Maya Malaviya (Lombrozo): undated list mixing Berkeley and Princeton eras"
+          ],
+          "role_or_year": [
+            "roles from bio words (Juho Park, Zijian Shao, Xiaolong Huang, Dhruv Kohli, Daniel Greenidge, Jie (Lucy) Lu)"
+          ]
+        },
+        "membership_score": 1.0,
+        "role_year_errors": 6,
+        "paper_score": 0.0,
+        "result": "fail"
+      }
+    },
+    {
+      "id": 785,
+      "record": {
+        "round": 2,
+        "date": "2026-10-30",
+        "label": "strict rules",
+        "students": {
+          "sampled": 20,
+          "seed": 23,
+          "membership_errors": 1,
+          "doubtful_count": 1,
+          "role_or_year_errors": 1
+        },
+        "papers": null,
+        "items": {
+          "membership": [
+            "Jacob Yates (Pillow): 'Ph.D. student in Neuroscience at UT Austin'"
+          ],
+          "doubtful": [
+            "Geoffrey Mon (Raphael): mixed Brown/Princeton list"
+          ],
+          "role_or_year": [
+            "Shaunak Bhandarkar (Hanin): postdoc for a PhD student"
+          ]
+        },
+        "membership_score": 1.5,
+        "role_year_errors": 1,
+        "paper_score": null,
+        "result": "fail"
+      }
+    },
+    {
+      "id": 786,
+      "record": {
+        "round": 3,
+        "date": "2026-10-31",
+        "label": "after the role/year, other-institution, older-lab and not-paper rules",
+        "additions_generated_at": "2026-10-31T16:00:55+00:00",
+        "students": {
+          "sampled": 20,
+          "seed": 71,
+          "membership_errors": 3,
+          "doubtful_count": 0,
+          "role_or_year_errors": 1
+        },
+        "papers": null,
+        "items": {
+          "membership": [
+            "Michael Beck and Ahmet Gurer (Mulvey): an undated all-era 'M.S.E. & M.F. Students' list on a 2025 capture",
+            "Mark Gilzenrat (Cohen): an undated name in Cohen's all-era 'Graduate Students' list"
+          ],
+          "role_or_year": [
+            "Andres Goza (Rowley): '(2017-18)' read as [2017, None]"
+          ]
+        },
+        "membership_score": 3,
+        "role_year_errors": 1,
+        "paper_score": null,
+        "result": "fail",
+        "note": "third failed round: Princeton stopped and reported (acceptance bar rule 5). Cause: the 2025-26-page exception for undated names of older labs admitted bare names; now it needs the entry's own role words. Not re-sampled until the coordinator says so."
+      }
+    },
+    {
+      "id": 787,
+      "record": {
+        "round": 4,
+        "date": "2026-10-31",
+        "label": "strict undated rule (explicit current marker); last round",
+        "additions_generated_at": "2026-10-31T17:16:02+00:00",
+        "additions_sha256": "99f1bb866087208dc1d354cc00574cc98febbc1e78ba62a36f1e6b2c181de460",
+        "students": {
+          "sampled": 20,
+          "seed": 81,
+          "membership_errors": 1,
+          "doubtful_count": 1,
+          "role_or_year_errors": 0
+        },
+        "papers": {
+          "sampled": 20,
+          "seed": 81,
+          "errors": 0,
+          "doubtful_count": 0,
+          "metadata_errors": 0
+        },
+        "items": {
+          "membership": [
+            "Ashley Conard (Raphael): 'Sc.M. Computational Biology ... 2018', a Brown master's student on a mixed Brown/Princeton page"
+          ],
+          "doubtful": [
+            "Andy Su (Mulvey): 'Andy Su, Tech Startup' under a current-and-former heading; can't be placed in time"
+          ]
+        },
+        "membership_score": 1.5,
+        "role_year_errors": 0,
+        "paper_score": 0.0,
+        "result": "students_fail_papers_pass"
+      }
+    }
+  ],
+  "protected_paper_array_sha256": "1d5cc3051da5dd1e9bfae4550b723ce26d1c997e4b16bbe83437b30b8c28a1b0",
+  "sample": [
+    "Jonathan W. Pillow | Emily Huang",
+    "Naomi Ehrich Leonard | Giovanna Amorim",
+    "Jonathan W. Pillow | Ning Wang",
+    "Naveen Verma | Yasmin Afsar",
+    "Jonathan W. Pillow | Mikio Aoi",
+    "Niraj K. Jha | Yuval Kansal",
+    "Tania Lombrozo | Francisco Cruz",
+    "Naveen Verma | Josue Sanz-Robinson",
+    "Kaushik Sengupta | Xinyu Zhou",
+    "Tania Lombrozo | Mel Andrews",
+    "Tania Lombrozo | Anna Tsvetkov",
+    "Tania Lombrozo | Casey Lewry",
+    "Jonathan W. Pillow | Anushri Arora",
+    "Naomi Ehrich Leonard | María Santos",
+    "Niraj K. Jha | Hee Yun Suh",
+    "Naomi Ehrich Leonard | Mallory E. Gaspard",
+    "James C. Sturm | Zhiwu Zheng",
+    "Naomi Ehrich Leonard | Marcela Ordorica Arango",
+    "Niraj K. Jha | Martha Kunicki",
+    "Jonathan W. Pillow | Zhiyu \"Melissa\" Tian",
+    "Jonathan W. Pillow | Dean Pospisil",
+    "Jonathan W. Pillow | Alexander \"Sasha\" Lanine",
+    "Matias D. Cattaneo | Filippo Palomba",
+    "Boris Hanin | Shaunak Bhandarkar",
+    "Jonathan W. Pillow | Bichan Wu",
+    "Jonathan W. Pillow | Alejandro Tlaie Boria",
+    "Naomi Ehrich Leonard | Ian Xul Belaustegui",
+    "Jason Klusowski | Xialu Zheng",
+    "Niraj K. Jha | Chang Yue",
+    "Jason Klusowski | Omar Hagrass"
+  ],
+  "items": [
+    {
+      "sample_index_zero_based": 0,
+      "pool_index_zero_based": 53,
+      "id": "Jonathan W. Pillow | Emily Huang",
+      "row": {
+        "name": "Emily Huang",
+        "role": "undergraduate",
+        "years": [
+          2016,
+          2016
+        ],
+        "url": "http://pillowlab.princeton.edu:80/people.html",
+        "capture_url": "https://web.archive.org/web/20160315033303id_/http://pillowlab.princeton.edu:80/people.html",
+        "sha256": "d152f17521dd01001659cb4f6473588cd9aec9e00ab2a4d764cb8451feb2fe54",
+        "quote": "Emily\n  Huang</A> - ORFE 2017",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. ORFE2017 is a degree/class year. Own current undergraduate membership is observed in the2016archive, not automatically2017membership.",
+        "pi": "Jonathan W. Pillow",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "undergraduate",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 58,
+        "qualification": "ORFE2017 is a degree/class year. Own current undergraduate membership is observed in the2016archive, not automatically2017membership.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20160315033303id_/http://pillowlab.princeton.edu:80/people.html",
+            "sha256": "d152f17521dd01001659cb4f6473588cd9aec9e00ab2a4d764cb8451feb2fe54",
+            "quote": "Undergraduate researchers"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Emily\n  Huang</A> - ORFE 2017",
+            "start_byte": 7109,
+            "end_byte": 7138,
+            "encoding": "utf-8",
+            "metadata_reading": "Emily Huang - ORFE 2017",
+            "rendered_offset": 2695
+          },
+          {
+            "text": "Undergraduate researchers",
+            "start_byte": 6991,
+            "end_byte": 7016,
+            "encoding": "utf-8",
+            "metadata_reading": "Undergraduate researchers",
+            "rendered_offset": 2669
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "undergraduate",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Emily Huang - ORFE 2017"
+        ],
+        "headings": [
+          "Undergraduate researchers"
+        ],
+        "qualifications": [
+          "ORFE2017 is a degree/class year. Own current undergraduate membership is observed in the2016archive, not automatically2017membership."
+        ],
+        "years": [
+          2016
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "stated_degree_class_year": 2017,
+        "observation_year": 2016,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20160315033303id_/http://pillowlab.princeton.edu:80/people.html",
+        "sha256": "d152f17521dd01001659cb4f6473588cd9aec9e00ab2a4d764cb8451feb2fe54",
+        "quote": "Emily\n  Huang</A> - ORFE 2017 … Undergraduate researchers",
+        "fetched_at": "2026-10-30T17:15:01+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Emily\n  Huang</A> - ORFE 2017",
+          "start_byte": 7109,
+          "end_byte": 7138,
+          "encoding": "utf-8",
+          "metadata_reading": "Emily Huang - ORFE 2017",
+          "rendered_offset": 2695
+        },
+        {
+          "text": "Undergraduate researchers",
+          "start_byte": 6991,
+          "end_byte": 7016,
+          "encoding": "utf-8",
+          "metadata_reading": "Undergraduate researchers",
+          "rendered_offset": 2669
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 1,
+      "pool_index_zero_based": 70,
+      "id": "Naomi Ehrich Leonard | Giovanna Amorim",
+      "row": {
+        "name": "Giovanna Amorim",
+        "role": "student",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://naomi.princeton.edu/research-group/",
+        "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+        "quote": "Giovanna Amorim",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "pi": "Naomi Ehrich Leonard",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "graduate_student_degree_unspecified",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 78,
+        "qualification": "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://naomi.princeton.edu/research-group/",
+            "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+            "quote": "Current Graduate Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Giovanna Amorim",
+            "start_byte": 147307,
+            "end_byte": 147322,
+            "encoding": "utf-8",
+            "metadata_reading": "Giovanna Amorim",
+            "rendered_offset": 3883
+          },
+          {
+            "text": "Current Graduate Students",
+            "start_byte": 145746,
+            "end_byte": 145771,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Graduate Students",
+            "rendered_offset": 3857
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "graduate_student_degree_unspecified",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Giovanna Amorim"
+        ],
+        "headings": [
+          "Current Graduate Students"
+        ],
+        "qualifications": [
+          "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "degree_level_unproven": true,
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://naomi.princeton.edu/research-group/",
+        "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+        "quote": "Giovanna Amorim … Current Graduate Students",
+        "fetched_at": "2026-10-30T17:57:37+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Giovanna Amorim",
+          "start_byte": 147307,
+          "end_byte": 147322,
+          "encoding": "utf-8",
+          "metadata_reading": "Giovanna Amorim",
+          "rendered_offset": 3883
+        },
+        {
+          "text": "Current Graduate Students",
+          "start_byte": 145746,
+          "end_byte": 145771,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Graduate Students",
+          "rendered_offset": 3857
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 2,
+      "pool_index_zero_based": 39,
+      "id": "Jonathan W. Pillow | Ning Wang",
+      "row": {
+        "name": "Ning Wang",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Ning Wang",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. ",
+        "pi": "Jonathan W. Pillow",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 44,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Ning is a 3rd-year Ph.D. student in PNI."
+          },
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Ning Wang",
+            "start_byte": 13464,
+            "end_byte": 13473,
+            "encoding": "utf-8",
+            "metadata_reading": "Ning Wang",
+            "rendered_offset": 7934
+          },
+          {
+            "text": "Ning is a 3rd-year Ph.D. student in PNI.",
+            "start_byte": 13561,
+            "end_byte": 13601,
+            "encoding": "utf-8",
+            "metadata_reading": "Ning is a 3rd-year Ph.D. student in PNI.",
+            "rendered_offset": 7972
+          },
+          {
+            "text": "Students",
+            "start_byte": 9033,
+            "end_byte": 9041,
+            "encoding": "utf-8",
+            "metadata_reading": "Students",
+            "rendered_offset": 4749
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Ning Wang",
+          "Ning is a 3rd-year Ph.D. student in PNI."
+        ],
+        "headings": [
+          "Students"
+        ],
+        "qualifications": [],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Ning Wang … Ning is a 3rd-year Ph.D. student in PNI. … Students",
+        "fetched_at": "2026-10-30T17:14:49+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Ning Wang",
+          "start_byte": 13464,
+          "end_byte": 13473,
+          "encoding": "utf-8",
+          "metadata_reading": "Ning Wang",
+          "rendered_offset": 7934
+        },
+        {
+          "text": "Ning is a 3rd-year Ph.D. student in PNI.",
+          "start_byte": 13561,
+          "end_byte": 13601,
+          "encoding": "utf-8",
+          "metadata_reading": "Ning is a 3rd-year Ph.D. student in PNI.",
+          "rendered_offset": 7972
+        },
+        {
+          "text": "Students",
+          "start_byte": 9033,
+          "end_byte": 9041,
+          "encoding": "utf-8",
+          "metadata_reading": "Students",
+          "rendered_offset": 4749
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 3,
+      "pool_index_zero_based": 2,
+      "id": "Naveen Verma | Yasmin Afsar",
+      "row": {
+        "name": "Yasmin Afsar",
+        "role": "student",
+        "years": [
+          2018,
+          2018
+        ],
+        "url": "https://nverma.princeton.edu/group-members",
+        "capture_url": "https://web.archive.org/web/20250912001548id_/https://nverma.princeton.edu/group-members",
+        "sha256": "f4e3b75bb8d68272b76f05531b4bba398a930c0169591abf5628243d9682db4e",
+        "quote": "Yasmin Afsar</strong>, 2018, Apple.",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_previous_graduate_member_year_unspecified_endpoint. Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "pi": "Naveen Verma",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_previous_graduate_member_year_unspecified_endpoint",
+        "relationship": "membership",
+        "literal_role": "graduate_student_degree_unspecified",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 7,
+        "qualification": "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20250912001548id_/https://nverma.princeton.edu/group-members",
+            "sha256": "f4e3b75bb8d68272b76f05531b4bba398a930c0169591abf5628243d9682db4e",
+            "quote": "Previous Graduate Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Yasmin Afsar</strong>, 2018, Apple.",
+            "start_byte": 36886,
+            "end_byte": 36921,
+            "encoding": "utf-8",
+            "metadata_reading": "Yasmin Afsar , 2018, Apple.",
+            "rendered_offset": 6021
+          },
+          {
+            "text": "Previous Graduate Students",
+            "start_byte": 36368,
+            "end_byte": 36394,
+            "encoding": "utf-8",
+            "metadata_reading": "Previous Graduate Students",
+            "rendered_offset": 5981
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "graduate_student_degree_unspecified",
+        "status": "former",
+        "student_wording": true,
+        "phrases": [
+          "Yasmin Afsar , 2018, Apple."
+        ],
+        "headings": [
+          "Previous Graduate Students"
+        ],
+        "qualifications": [
+          "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header."
+        ],
+        "years": [
+          2018
+        ],
+        "year_basis": "literal_previous_graduate_member_year_unspecified_endpoint",
+        "signals": [],
+        "degree_level_unproven": true,
+        "observation_year": 2025,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20250912001548id_/https://nverma.princeton.edu/group-members",
+        "sha256": "f4e3b75bb8d68272b76f05531b4bba398a930c0169591abf5628243d9682db4e",
+        "quote": "Yasmin Afsar</strong>, 2018, Apple. … Previous Graduate Students",
+        "fetched_at": "2026-10-30T17:12:17+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Yasmin Afsar</strong>, 2018, Apple.",
+          "start_byte": 36886,
+          "end_byte": 36921,
+          "encoding": "utf-8",
+          "metadata_reading": "Yasmin Afsar , 2018, Apple.",
+          "rendered_offset": 6021
+        },
+        {
+          "text": "Previous Graduate Students",
+          "start_byte": 36368,
+          "end_byte": 36394,
+          "encoding": "utf-8",
+          "metadata_reading": "Previous Graduate Students",
+          "rendered_offset": 5981
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 4,
+      "pool_index_zero_based": 42,
+      "id": "Jonathan W. Pillow | Mikio Aoi",
+      "row": {
+        "name": "Mikio Aoi",
+        "role": "postdoc",
+        "years": [
+          2015,
+          2020
+        ],
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Mikio Aoi</A>\n  (Postdoc, 2015-2020)",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_postdoc_membership_interval. Nonstudent lab membership; no doctoral/student eligibility inferred. ",
+        "pi": "Jonathan W. Pillow",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_postdoc_membership_interval",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 47,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Alumni"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Mikio Aoi</A>\n  (Postdoc, 2015-2020)",
+            "start_byte": 16320,
+            "end_byte": 16356,
+            "encoding": "utf-8",
+            "metadata_reading": "Mikio Aoi (Postdoc, 2015-2020)",
+            "rendered_offset": 9537
+          },
+          {
+            "text": "Alumni",
+            "start_byte": 15901,
+            "end_byte": 15907,
+            "encoding": "utf-8",
+            "metadata_reading": "Alumni",
+            "rendered_offset": 9352
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "former",
+        "student_wording": false,
+        "phrases": [
+          "Mikio Aoi (Postdoc, 2015-2020)"
+        ],
+        "headings": [
+          "Alumni"
+        ],
+        "qualifications": [],
+        "years": [
+          2015,
+          2020
+        ],
+        "year_basis": "literal_postdoc_membership_interval",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Mikio Aoi</A>\n  (Postdoc, 2015-2020) … Alumni",
+        "fetched_at": "2026-10-30T17:14:49+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Mikio Aoi</A>\n  (Postdoc, 2015-2020)",
+          "start_byte": 16320,
+          "end_byte": 16356,
+          "encoding": "utf-8",
+          "metadata_reading": "Mikio Aoi (Postdoc, 2015-2020)",
+          "rendered_offset": 9537
+        },
+        {
+          "text": "Alumni",
+          "start_byte": 15901,
+          "end_byte": 15907,
+          "encoding": "utf-8",
+          "metadata_reading": "Alumni",
+          "rendered_offset": 9352
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 5,
+      "pool_index_zero_based": 16,
+      "id": "Niraj K. Jha | Yuval Kansal",
+      "row": {
+        "name": "Yuval Kansal",
+        "role": "phd",
+        "years": [
+          2025,
+          2025
+        ],
+        "url": "https://www.princeton.edu/~jha/files/students.html",
+        "capture_url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+        "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+        "quote": "Yuval Kansal",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. 2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation.",
+        "pi": "Niraj K. Jha",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 21,
+        "qualification": "2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+            "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+            "quote": "Current Ph.D. Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Yuval Kansal",
+            "start_byte": 15647,
+            "end_byte": 15659,
+            "encoding": "utf-8",
+            "metadata_reading": "Yuval Kansal",
+            "rendered_offset": 9478
+          },
+          {
+            "text": "Current Ph.D. Students",
+            "start_byte": 14997,
+            "end_byte": 15019,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Ph.D. Students",
+            "rendered_offset": 9358
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Yuval Kansal"
+        ],
+        "headings": [
+          "Current Ph.D. Students"
+        ],
+        "qualifications": [
+          "2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation."
+        ],
+        "years": [
+          2025
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "observation_year": 2025,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+        "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+        "quote": "Yuval Kansal … Current Ph.D. Students",
+        "fetched_at": "2026-10-30T17:46:04+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Yuval Kansal",
+          "start_byte": 15647,
+          "end_byte": 15659,
+          "encoding": "utf-8",
+          "metadata_reading": "Yuval Kansal",
+          "rendered_offset": 9478
+        },
+        {
+          "text": "Current Ph.D. Students",
+          "start_byte": 14997,
+          "end_byte": 15019,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Ph.D. Students",
+          "rendered_offset": 9358
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 6,
+      "pool_index_zero_based": 63,
+      "id": "Tania Lombrozo | Francisco Cruz",
+      "row": {
+        "name": "Francisco Cruz",
+        "role": "visiting",
+        "years": [
+          2023,
+          2024
+        ],
+        "url": "https://cognition.princeton.edu/people",
+        "capture_url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+        "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+        "quote": "Francisco Cruz is a graduate student from the University of Lisbon, and joined our lab as a visiting student during the 2023-2024 academic year.",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_2023_2024_visiting_student_interval. A named visiting student is a positive own-lab student visit. Preserve Lisbon home institution and explicit2023–2024visit; do not infer full Princeton PhD enrollment or an unbounded2026visit.",
+        "pi": "Tania Lombrozo",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2018,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_2023_2024_visiting_student_interval",
+        "relationship": "membership",
+        "literal_role": "visiting_student",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 68,
+        "qualification": "A named visiting student is a positive own-lab student visit. Preserve Lisbon home institution and explicit2023–2024visit; do not infer full Princeton PhD enrollment or an unbounded2026visit.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+            "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+            "quote": "Lab Visitors"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Francisco Cruz is a graduate student from the University of Lisbon, and joined our lab as a visiting student during the 2023-2024 academic year.",
+            "start_byte": 33258,
+            "end_byte": 33402,
+            "encoding": "utf-8",
+            "metadata_reading": "Francisco Cruz is a graduate student from the University of Lisbon, and joined our lab as a visiting student during the 2023-2024 academic year.",
+            "rendered_offset": 6163
+          },
+          {
+            "text": "Lab Visitors",
+            "start_byte": 32287,
+            "end_byte": 32299,
+            "encoding": "utf-8",
+            "metadata_reading": "Lab Visitors",
+            "rendered_offset": 6135
+          }
+        ],
+        "external_home_institution": "University of Lisbon"
+      },
+      "source_fact": {
+        "role": "visiting_student",
+        "status": "historical_stated_visit",
+        "student_wording": true,
+        "phrases": [
+          "Francisco Cruz is a graduate student from the University of Lisbon, and joined our lab as a visiting student during the 2023-2024 academic year."
+        ],
+        "headings": [
+          "Lab Visitors"
+        ],
+        "qualifications": [
+          "A named visiting student is a positive own-lab student visit. Preserve Lisbon home institution and explicit2023–2024visit; do not infer full Princeton PhD enrollment or an unbounded2026visit."
+        ],
+        "years": [
+          2023,
+          2024
+        ],
+        "year_basis": "literal_2023_2024_visiting_student_interval",
+        "signals": [
+          "external_graduate_student_is_positive_own_lab_visit_not_absence"
+        ],
+        "external_home_institution": "University of Lisbon",
+        "observation_year": 2026,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+        "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+        "quote": "Francisco Cruz is a graduate student from the University of Lisbon, and joined our lab as a visiting student during the 2023-2024 academic year. … Lab Visitors",
+        "fetched_at": "2026-10-30T17:55:17+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Francisco Cruz is a graduate student from the University of Lisbon, and joined our lab as a visiting student during the 2023-2024 academic year.",
+          "start_byte": 33258,
+          "end_byte": 33402,
+          "encoding": "utf-8",
+          "metadata_reading": "Francisco Cruz is a graduate student from the University of Lisbon, and joined our lab as a visiting student during the 2023-2024 academic year.",
+          "rendered_offset": 6163
+        },
+        {
+          "text": "Lab Visitors",
+          "start_byte": 32287,
+          "end_byte": 32299,
+          "encoding": "utf-8",
+          "metadata_reading": "Lab Visitors",
+          "rendered_offset": 6135
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 7,
+      "pool_index_zero_based": 3,
+      "id": "Naveen Verma | Josue Sanz-Robinson",
+      "row": {
+        "name": "Josue Sanz-Robinson",
+        "role": "student",
+        "years": [
+          2016,
+          2016
+        ],
+        "url": "https://nverma.princeton.edu/group-members",
+        "capture_url": "https://web.archive.org/web/20250912001548id_/https://nverma.princeton.edu/group-members",
+        "sha256": "f4e3b75bb8d68272b76f05531b4bba398a930c0169591abf5628243d9682db4e",
+        "quote": "Josue Sanz-Robinson</strong>, 2016, Pindrop Security.",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_previous_graduate_member_year_unspecified_endpoint. Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "pi": "Naveen Verma",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_previous_graduate_member_year_unspecified_endpoint",
+        "relationship": "membership",
+        "literal_role": "graduate_student_degree_unspecified",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 8,
+        "qualification": "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20250912001548id_/https://nverma.princeton.edu/group-members",
+            "sha256": "f4e3b75bb8d68272b76f05531b4bba398a930c0169591abf5628243d9682db4e",
+            "quote": "Previous Graduate Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Josue Sanz-Robinson</strong>, 2016, Pindrop Security.",
+            "start_byte": 38803,
+            "end_byte": 38856,
+            "encoding": "utf-8",
+            "metadata_reading": "Josue Sanz-Robinson , 2016, Pindrop Security.",
+            "rendered_offset": 6214
+          },
+          {
+            "text": "Previous Graduate Students",
+            "start_byte": 36368,
+            "end_byte": 36394,
+            "encoding": "utf-8",
+            "metadata_reading": "Previous Graduate Students",
+            "rendered_offset": 5981
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "graduate_student_degree_unspecified",
+        "status": "former",
+        "student_wording": true,
+        "phrases": [
+          "Josue Sanz-Robinson , 2016, Pindrop Security."
+        ],
+        "headings": [
+          "Previous Graduate Students"
+        ],
+        "qualifications": [
+          "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header."
+        ],
+        "years": [
+          2016
+        ],
+        "year_basis": "literal_previous_graduate_member_year_unspecified_endpoint",
+        "signals": [],
+        "degree_level_unproven": true,
+        "observation_year": 2025,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20250912001548id_/https://nverma.princeton.edu/group-members",
+        "sha256": "f4e3b75bb8d68272b76f05531b4bba398a930c0169591abf5628243d9682db4e",
+        "quote": "Josue Sanz-Robinson</strong>, 2016, Pindrop Security. … Previous Graduate Students",
+        "fetched_at": "2026-10-30T17:12:17+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Josue Sanz-Robinson</strong>, 2016, Pindrop Security.",
+          "start_byte": 38803,
+          "end_byte": 38856,
+          "encoding": "utf-8",
+          "metadata_reading": "Josue Sanz-Robinson , 2016, Pindrop Security.",
+          "rendered_offset": 6214
+        },
+        {
+          "text": "Previous Graduate Students",
+          "start_byte": 36368,
+          "end_byte": 36394,
+          "encoding": "utf-8",
+          "metadata_reading": "Previous Graduate Students",
+          "rendered_offset": 5981
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 8,
+      "pool_index_zero_based": 7,
+      "id": "Kaushik Sengupta | Xinyu Zhou",
+      "row": {
+        "name": "Xinyu Zhou",
+        "role": "postdoc",
+        "years": [
+          2020,
+          2021
+        ],
+        "url": "https://www.princeton.edu/~kaushiks/pages/People.html",
+        "capture_url": "https://web.archive.org/web/20250520131616id_/https://www.princeton.edu/~kaushiks/pages/People.html",
+        "sha256": "0f9b9490a8fe663d42187ce32ce86171df71a17c2bd82809de44928672eb6831",
+        "quote": "Xinyu Zhou (2020-21)",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_postdoc_membership_interval. Nonstudent lab membership; no doctoral/student eligibility inferred. ",
+        "pi": "Kaushik Sengupta",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_postdoc_membership_interval",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 12,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20250520131616id_/https://www.princeton.edu/~kaushiks/pages/People.html",
+            "sha256": "0f9b9490a8fe663d42187ce32ce86171df71a17c2bd82809de44928672eb6831",
+            "quote": "Post-doctoral Scholars"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Xinyu Zhou (2020-21)",
+            "start_byte": 22316,
+            "end_byte": 22336,
+            "encoding": "utf-8",
+            "metadata_reading": "Xinyu Zhou (2020-21)",
+            "rendered_offset": 13697
+          },
+          {
+            "text": "Post-doctoral Scholars",
+            "start_byte": 18463,
+            "end_byte": 18485,
+            "encoding": "utf-8",
+            "metadata_reading": "Post-doctoral Scholars",
+            "rendered_offset": 10919
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "former",
+        "student_wording": false,
+        "phrases": [
+          "Xinyu Zhou (2020-21)"
+        ],
+        "headings": [
+          "Post-doctoral Scholars"
+        ],
+        "qualifications": [],
+        "years": [
+          2020,
+          2021
+        ],
+        "year_basis": "literal_postdoc_membership_interval",
+        "signals": [],
+        "observation_year": 2025,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20250520131616id_/https://www.princeton.edu/~kaushiks/pages/People.html",
+        "sha256": "0f9b9490a8fe663d42187ce32ce86171df71a17c2bd82809de44928672eb6831",
+        "quote": "Xinyu Zhou (2020-21) … Post-doctoral Scholars",
+        "fetched_at": "2026-10-30T17:44:45+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Xinyu Zhou (2020-21)",
+          "start_byte": 22316,
+          "end_byte": 22336,
+          "encoding": "utf-8",
+          "metadata_reading": "Xinyu Zhou (2020-21)",
+          "rendered_offset": 13697
+        },
+        {
+          "text": "Post-doctoral Scholars",
+          "start_byte": 18463,
+          "end_byte": 18485,
+          "encoding": "utf-8",
+          "metadata_reading": "Post-doctoral Scholars",
+          "rendered_offset": 10919
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 9,
+      "pool_index_zero_based": 57,
+      "id": "Tania Lombrozo | Mel Andrews",
+      "row": {
+        "name": "Mel Andrews",
+        "role": "postdoc",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://cognition.princeton.edu/people",
+        "capture_url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+        "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+        "quote": "Mel Andrews",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. Nonstudent lab membership; no doctoral/student eligibility inferred. Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode.",
+        "pi": "Tania Lombrozo",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2018,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 62,
+        "qualification": "Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+            "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+            "quote": "Postdoctoral Scholars"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Mel Andrews",
+            "start_byte": 21677,
+            "end_byte": 21688,
+            "encoding": "utf-8",
+            "metadata_reading": "Mel Andrews",
+            "rendered_offset": 1584
+          },
+          {
+            "text": "Postdoctoral Scholars",
+            "start_byte": 20831,
+            "end_byte": 20852,
+            "encoding": "utf-8",
+            "metadata_reading": "Postdoctoral Scholars",
+            "rendered_offset": 1562
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "current",
+        "student_wording": false,
+        "phrases": [
+          "Mel Andrews"
+        ],
+        "headings": [
+          "Postdoctoral Scholars"
+        ],
+        "qualifications": [
+          "Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+        "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+        "quote": "Mel Andrews … Postdoctoral Scholars",
+        "fetched_at": "2026-10-30T17:55:17+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Mel Andrews",
+          "start_byte": 21677,
+          "end_byte": 21688,
+          "encoding": "utf-8",
+          "metadata_reading": "Mel Andrews",
+          "rendered_offset": 1584
+        },
+        {
+          "text": "Postdoctoral Scholars",
+          "start_byte": 20831,
+          "end_byte": 20852,
+          "encoding": "utf-8",
+          "metadata_reading": "Postdoctoral Scholars",
+          "rendered_offset": 1562
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 10,
+      "pool_index_zero_based": 60,
+      "id": "Tania Lombrozo | Anna Tsvetkov",
+      "row": {
+        "name": "Anna Tsvetkov",
+        "role": "postdoc",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://cognition.princeton.edu/people",
+        "capture_url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+        "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+        "quote": "Anna Tsvetkov",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. Nonstudent lab membership; no doctoral/student eligibility inferred. Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode.",
+        "pi": "Tania Lombrozo",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2018,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 65,
+        "qualification": "Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+            "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+            "quote": "Postdoctoral Scholars"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Anna Tsvetkov",
+            "start_byte": 27624,
+            "end_byte": 27637,
+            "encoding": "utf-8",
+            "metadata_reading": "Anna Tsvetkov",
+            "rendered_offset": 4705
+          },
+          {
+            "text": "Postdoctoral Scholars",
+            "start_byte": 20831,
+            "end_byte": 20852,
+            "encoding": "utf-8",
+            "metadata_reading": "Postdoctoral Scholars",
+            "rendered_offset": 1562
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "current",
+        "student_wording": false,
+        "phrases": [
+          "Anna Tsvetkov"
+        ],
+        "headings": [
+          "Postdoctoral Scholars"
+        ],
+        "qualifications": [
+          "Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+        "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+        "quote": "Anna Tsvetkov … Postdoctoral Scholars",
+        "fetched_at": "2026-10-30T17:55:17+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Anna Tsvetkov",
+          "start_byte": 27624,
+          "end_byte": 27637,
+          "encoding": "utf-8",
+          "metadata_reading": "Anna Tsvetkov",
+          "rendered_offset": 4705
+        },
+        {
+          "text": "Postdoctoral Scholars",
+          "start_byte": 20831,
+          "end_byte": 20852,
+          "encoding": "utf-8",
+          "metadata_reading": "Postdoctoral Scholars",
+          "rendered_offset": 1562
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 11,
+      "pool_index_zero_based": 62,
+      "id": "Tania Lombrozo | Casey Lewry",
+      "row": {
+        "name": "Casey Lewry",
+        "role": "student",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://cognition.princeton.edu/people",
+        "capture_url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+        "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+        "quote": "Casey Lewry",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "pi": "Tania Lombrozo",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2018,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "graduate_student_degree_unspecified",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 67,
+        "qualification": "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+            "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+            "quote": "Graduate Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Casey Lewry",
+            "start_byte": 31028,
+            "end_byte": 31039,
+            "encoding": "utf-8",
+            "metadata_reading": "Casey Lewry",
+            "rendered_offset": 5557
+          },
+          {
+            "text": "Graduate Students",
+            "start_byte": 28696,
+            "end_byte": 28713,
+            "encoding": "utf-8",
+            "metadata_reading": "Graduate Students",
+            "rendered_offset": 5104
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "graduate_student_degree_unspecified",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Casey Lewry"
+        ],
+        "headings": [
+          "Graduate Students"
+        ],
+        "qualifications": [
+          "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "degree_level_unproven": true,
+        "observation_year": 2026,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20260312055830id_/https://cognition.princeton.edu/people",
+        "sha256": "4a91c40524e3978604d351f7906a5e4f3a800225ffff2ba17cc1fa31c50b9742",
+        "quote": "Casey Lewry … Graduate Students",
+        "fetched_at": "2026-10-30T17:55:17+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Casey Lewry",
+          "start_byte": 31028,
+          "end_byte": 31039,
+          "encoding": "utf-8",
+          "metadata_reading": "Casey Lewry",
+          "rendered_offset": 5557
+        },
+        {
+          "text": "Graduate Students",
+          "start_byte": 28696,
+          "end_byte": 28713,
+          "encoding": "utf-8",
+          "metadata_reading": "Graduate Students",
+          "rendered_offset": 5104
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 12,
+      "pool_index_zero_based": 35,
+      "id": "Jonathan W. Pillow | Anushri Arora",
+      "row": {
+        "name": "Anushri Arora",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Anushri Arora",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. ",
+        "pi": "Jonathan W. Pillow",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 40,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Anushri is a 4th-year Ph.D. Student in Computer Science"
+          },
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Anushri Arora",
+            "start_byte": 9192,
+            "end_byte": 9205,
+            "encoding": "utf-8",
+            "metadata_reading": "Anushri Arora",
+            "rendered_offset": 4758
+          },
+          {
+            "text": "Anushri is a 4th-year Ph.D. Student in Computer Science",
+            "start_byte": 9225,
+            "end_byte": 9280,
+            "encoding": "utf-8",
+            "metadata_reading": "Anushri is a 4th-year Ph.D. Student in Computer Science",
+            "rendered_offset": 4772
+          },
+          {
+            "text": "Students",
+            "start_byte": 9033,
+            "end_byte": 9041,
+            "encoding": "utf-8",
+            "metadata_reading": "Students",
+            "rendered_offset": 4749
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Anushri Arora",
+          "Anushri is a 4th-year Ph.D. Student in Computer Science"
+        ],
+        "headings": [
+          "Students"
+        ],
+        "qualifications": [],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Anushri Arora … Anushri is a 4th-year Ph.D. Student in Computer Science … Students",
+        "fetched_at": "2026-10-30T17:14:49+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Anushri Arora",
+          "start_byte": 9192,
+          "end_byte": 9205,
+          "encoding": "utf-8",
+          "metadata_reading": "Anushri Arora",
+          "rendered_offset": 4758
+        },
+        {
+          "text": "Anushri is a 4th-year Ph.D. Student in Computer Science",
+          "start_byte": 9225,
+          "end_byte": 9280,
+          "encoding": "utf-8",
+          "metadata_reading": "Anushri is a 4th-year Ph.D. Student in Computer Science",
+          "rendered_offset": 4772
+        },
+        {
+          "text": "Students",
+          "start_byte": 9033,
+          "end_byte": 9041,
+          "encoding": "utf-8",
+          "metadata_reading": "Students",
+          "rendered_offset": 4749
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 13,
+      "pool_index_zero_based": 78,
+      "id": "Naomi Ehrich Leonard | María Santos",
+      "row": {
+        "name": "María Santos",
+        "role": "postdoc",
+        "years": [
+          2024,
+          2024
+        ],
+        "url": "https://naomi.princeton.edu/research-group/",
+        "capture_url": "https://web.archive.org/web/20240528050532id_/https://naomi.princeton.edu/research-group/",
+        "sha256": "86173677bca69daf56e36f512f25704a25f7f06b5d37ebec7306e8ec1285d57f",
+        "quote": "María Santos",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. Nonstudent lab membership; no doctoral/student eligibility inferred. Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode.",
+        "pi": "Naomi Ehrich Leonard",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 86,
+        "qualification": "Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20240528050532id_/https://naomi.princeton.edu/research-group/",
+            "sha256": "86173677bca69daf56e36f512f25704a25f7f06b5d37ebec7306e8ec1285d57f",
+            "quote": "Current Post-docs"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "María Santos",
+            "start_byte": 93960,
+            "end_byte": 93973,
+            "encoding": "utf-8",
+            "metadata_reading": "María Santos",
+            "rendered_offset": 2423
+          },
+          {
+            "text": "Current Post-docs",
+            "start_byte": 91050,
+            "end_byte": 91067,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Post-docs",
+            "rendered_offset": 1555
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "current",
+        "student_wording": false,
+        "phrases": [
+          "María Santos"
+        ],
+        "headings": [
+          "Current Post-docs"
+        ],
+        "qualifications": [
+          "Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode."
+        ],
+        "years": [
+          2024
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "observation_year": 2024,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20240528050532id_/https://naomi.princeton.edu/research-group/",
+        "sha256": "86173677bca69daf56e36f512f25704a25f7f06b5d37ebec7306e8ec1285d57f",
+        "quote": "María Santos … Current Post-docs",
+        "fetched_at": "2026-10-30T17:57:52+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "María Santos",
+          "start_byte": 93960,
+          "end_byte": 93973,
+          "encoding": "utf-8",
+          "metadata_reading": "María Santos",
+          "rendered_offset": 2423
+        },
+        {
+          "text": "Current Post-docs",
+          "start_byte": 91050,
+          "end_byte": 91067,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Post-docs",
+          "rendered_offset": 1555
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 14,
+      "pool_index_zero_based": 17,
+      "id": "Niraj K. Jha | Hee Yun Suh",
+      "row": {
+        "name": "Hee Yun Suh",
+        "role": "phd",
+        "years": [
+          2025,
+          2025
+        ],
+        "url": "https://www.princeton.edu/~jha/files/students.html",
+        "capture_url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+        "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+        "quote": "Hee Yun Suh",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. 2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation.",
+        "pi": "Niraj K. Jha",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 22,
+        "qualification": "2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+            "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+            "quote": "Current Ph.D. Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Hee Yun Suh",
+            "start_byte": 15725,
+            "end_byte": 15736,
+            "encoding": "utf-8",
+            "metadata_reading": "Hee Yun Suh",
+            "rendered_offset": 9491
+          },
+          {
+            "text": "Current Ph.D. Students",
+            "start_byte": 14997,
+            "end_byte": 15019,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Ph.D. Students",
+            "rendered_offset": 9358
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Hee Yun Suh"
+        ],
+        "headings": [
+          "Current Ph.D. Students"
+        ],
+        "qualifications": [
+          "2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation."
+        ],
+        "years": [
+          2025
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "observation_year": 2025,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+        "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+        "quote": "Hee Yun Suh … Current Ph.D. Students",
+        "fetched_at": "2026-10-30T17:46:04+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Hee Yun Suh",
+          "start_byte": 15725,
+          "end_byte": 15736,
+          "encoding": "utf-8",
+          "metadata_reading": "Hee Yun Suh",
+          "rendered_offset": 9491
+        },
+        {
+          "text": "Current Ph.D. Students",
+          "start_byte": 14997,
+          "end_byte": 15019,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Ph.D. Students",
+          "rendered_offset": 9358
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 15,
+      "pool_index_zero_based": 69,
+      "id": "Naomi Ehrich Leonard | Mallory E. Gaspard",
+      "row": {
+        "name": "Mallory E. Gaspard",
+        "role": "postdoc",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://naomi.princeton.edu/research-group/",
+        "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+        "quote": "Mallory E. Gaspard",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. Nonstudent lab membership; no doctoral/student eligibility inferred. Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode.",
+        "pi": "Naomi Ehrich Leonard",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 77,
+        "qualification": "Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://naomi.princeton.edu/research-group/",
+            "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+            "quote": "Current Post-docs"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Mallory E. Gaspard",
+            "start_byte": 143905,
+            "end_byte": 143923,
+            "encoding": "utf-8",
+            "metadata_reading": "Mallory E. Gaspard",
+            "rendered_offset": 2385
+          },
+          {
+            "text": "Current Post-docs",
+            "start_byte": 139334,
+            "end_byte": 139351,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Post-docs",
+            "rendered_offset": 1555
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "current",
+        "student_wording": false,
+        "phrases": [
+          "Mallory E. Gaspard"
+        ],
+        "headings": [
+          "Current Post-docs"
+        ],
+        "qualifications": [
+          "Source role is postdoc; previously earned PhD degrees and graduate research biographies do not turn this own-lab postdoc episode into a student episode."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://naomi.princeton.edu/research-group/",
+        "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+        "quote": "Mallory E. Gaspard … Current Post-docs",
+        "fetched_at": "2026-10-30T17:57:37+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Mallory E. Gaspard",
+          "start_byte": 143905,
+          "end_byte": 143923,
+          "encoding": "utf-8",
+          "metadata_reading": "Mallory E. Gaspard",
+          "rendered_offset": 2385
+        },
+        {
+          "text": "Current Post-docs",
+          "start_byte": 139334,
+          "end_byte": 139351,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Post-docs",
+          "rendered_offset": 1555
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 16,
+      "pool_index_zero_based": 20,
+      "id": "James C. Sturm | Zhiwu Zheng",
+      "row": {
+        "name": "Zhiwu Zheng",
+        "role": "phd",
+        "years": [
+          2023,
+          2023
+        ],
+        "url": "https://sturm.scholar.princeton.edu/alumni",
+        "capture_url": "https://web.archive.org/web/20250914211456id_/https://sturm.scholar.princeton.edu/alumni",
+        "sha256": "e6e5eccf79d4530564b4acdbfdda7d4a4bc046d5212ca7c7f67f8c762dc8d0e0",
+        "quote": "Zhiwu Zheng</td><td>P.h.D. 2023</td><td>Senior Research Analyst with Analog Devices",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_PhD_completion_point. ",
+        "pi": "James C. Sturm",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_PhD_completion_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 25,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20250914211456id_/https://sturm.scholar.princeton.edu/alumni",
+            "sha256": "e6e5eccf79d4530564b4acdbfdda7d4a4bc046d5212ca7c7f67f8c762dc8d0e0",
+            "quote": "Alumni"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Zhiwu Zheng</td><td>P.h.D. 2023</td><td>Senior Research Analyst with Analog Devices",
+            "start_byte": 22154,
+            "end_byte": 22237,
+            "encoding": "utf-8",
+            "metadata_reading": "Zhiwu Zheng P.h.D. 2023 Senior Research Analyst with Analog Devices",
+            "rendered_offset": 571
+          },
+          {
+            "text": "Alumni",
+            "start_byte": 21308,
+            "end_byte": 21314,
+            "encoding": "utf-8",
+            "metadata_reading": "Alumni",
+            "rendered_offset": 564
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "completed",
+        "student_wording": true,
+        "phrases": [
+          "Zhiwu Zheng P.h.D. 2023 Senior Research Analyst with Analog Devices"
+        ],
+        "headings": [
+          "Alumni"
+        ],
+        "qualifications": [],
+        "years": [
+          2023
+        ],
+        "year_basis": "literal_PhD_completion_point",
+        "signals": [],
+        "observation_year": 2025,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20250914211456id_/https://sturm.scholar.princeton.edu/alumni",
+        "sha256": "e6e5eccf79d4530564b4acdbfdda7d4a4bc046d5212ca7c7f67f8c762dc8d0e0",
+        "quote": "Zhiwu Zheng</td><td>P.h.D. 2023</td><td>Senior Research Analyst with Analog Devices … Alumni",
+        "fetched_at": "2026-10-30T17:48:34+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Zhiwu Zheng</td><td>P.h.D. 2023</td><td>Senior Research Analyst with Analog Devices",
+          "start_byte": 22154,
+          "end_byte": 22237,
+          "encoding": "utf-8",
+          "metadata_reading": "Zhiwu Zheng P.h.D. 2023 Senior Research Analyst with Analog Devices",
+          "rendered_offset": 571
+        },
+        {
+          "text": "Alumni",
+          "start_byte": 21308,
+          "end_byte": 21314,
+          "encoding": "utf-8",
+          "metadata_reading": "Alumni",
+          "rendered_offset": 564
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 17,
+      "pool_index_zero_based": 73,
+      "id": "Naomi Ehrich Leonard | Marcela Ordorica Arango",
+      "row": {
+        "name": "Marcela Ordorica Arango",
+        "role": "student",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://naomi.princeton.edu/research-group/",
+        "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+        "quote": "Marcela Ordorica Arango",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "pi": "Naomi Ehrich Leonard",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "graduate_student_degree_unspecified",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 81,
+        "qualification": "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://naomi.princeton.edu/research-group/",
+            "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+            "quote": "Current Graduate Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Marcela Ordorica Arango",
+            "start_byte": 152615,
+            "end_byte": 152638,
+            "encoding": "utf-8",
+            "metadata_reading": "Marcela Ordorica Arango",
+            "rendered_offset": 5314
+          },
+          {
+            "text": "Current Graduate Students",
+            "start_byte": 145746,
+            "end_byte": 145771,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Graduate Students",
+            "rendered_offset": 3857
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "graduate_student_degree_unspecified",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Marcela Ordorica Arango"
+        ],
+        "headings": [
+          "Current Graduate Students"
+        ],
+        "qualifications": [
+          "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "degree_level_unproven": true,
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://naomi.princeton.edu/research-group/",
+        "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+        "quote": "Marcela Ordorica Arango … Current Graduate Students",
+        "fetched_at": "2026-10-30T17:57:37+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Marcela Ordorica Arango",
+          "start_byte": 152615,
+          "end_byte": 152638,
+          "encoding": "utf-8",
+          "metadata_reading": "Marcela Ordorica Arango",
+          "rendered_offset": 5314
+        },
+        {
+          "text": "Current Graduate Students",
+          "start_byte": 145746,
+          "end_byte": 145771,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Graduate Students",
+          "rendered_offset": 3857
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 18,
+      "pool_index_zero_based": 18,
+      "id": "Niraj K. Jha | Martha Kunicki",
+      "row": {
+        "name": "Martha Kunicki",
+        "role": "postdoc",
+        "years": [
+          2025,
+          2025
+        ],
+        "url": "https://www.princeton.edu/~jha/files/students.html",
+        "capture_url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+        "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+        "quote": "Martha Kunicki",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. Nonstudent lab membership; no doctoral/student eligibility inferred. 2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation.",
+        "pi": "Niraj K. Jha",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 23,
+        "qualification": "2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+            "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+            "quote": "Current Post-doctoral Researcher"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Martha Kunicki",
+            "start_byte": 16261,
+            "end_byte": 16275,
+            "encoding": "utf-8",
+            "metadata_reading": "Martha Kunicki",
+            "rendered_offset": 9688
+          },
+          {
+            "text": "Current Post-doctoral Researcher",
+            "start_byte": 16155,
+            "end_byte": 16187,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Post-doctoral Researcher",
+            "rendered_offset": 9655
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "current",
+        "student_wording": false,
+        "phrases": [
+          "Martha Kunicki"
+        ],
+        "headings": [
+          "Current Post-doctoral Researcher"
+        ],
+        "qualifications": [
+          "2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation."
+        ],
+        "years": [
+          2025
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "observation_year": 2025,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+        "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+        "quote": "Martha Kunicki … Current Post-doctoral Researcher",
+        "fetched_at": "2026-10-30T17:46:04+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Martha Kunicki",
+          "start_byte": 16261,
+          "end_byte": 16275,
+          "encoding": "utf-8",
+          "metadata_reading": "Martha Kunicki",
+          "rendered_offset": 9688
+        },
+        {
+          "text": "Current Post-doctoral Researcher",
+          "start_byte": 16155,
+          "end_byte": 16187,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Post-doctoral Researcher",
+          "rendered_offset": 9655
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 19,
+      "pool_index_zero_based": 38,
+      "id": "Jonathan W. Pillow | Zhiyu \"Melissa\" Tian",
+      "row": {
+        "name": "Zhiyu \"Melissa\" Tian",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Zhiyu \"Melissa\" Tian",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. ",
+        "pi": "Jonathan W. Pillow",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 43,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Melissa is a 2nd-year PhD student in PNI."
+          },
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Zhiyu \"Melissa\" Tian",
+            "start_byte": 12473,
+            "end_byte": 12493,
+            "encoding": "utf-8",
+            "metadata_reading": "Zhiyu \"Melissa\" Tian",
+            "rendered_offset": 7180
+          },
+          {
+            "text": "Melissa is a 2nd-year PhD student in PNI.",
+            "start_byte": 12596,
+            "end_byte": 12637,
+            "encoding": "utf-8",
+            "metadata_reading": "Melissa is a 2nd-year PhD student in PNI.",
+            "rendered_offset": 7227
+          },
+          {
+            "text": "Students",
+            "start_byte": 9033,
+            "end_byte": 9041,
+            "encoding": "utf-8",
+            "metadata_reading": "Students",
+            "rendered_offset": 4749
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Zhiyu \"Melissa\" Tian",
+          "Melissa is a 2nd-year PhD student in PNI."
+        ],
+        "headings": [
+          "Students"
+        ],
+        "qualifications": [],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Zhiyu \"Melissa\" Tian … Melissa is a 2nd-year PhD student in PNI. … Students",
+        "fetched_at": "2026-10-30T17:14:49+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Zhiyu \"Melissa\" Tian",
+          "start_byte": 12473,
+          "end_byte": 12493,
+          "encoding": "utf-8",
+          "metadata_reading": "Zhiyu \"Melissa\" Tian",
+          "rendered_offset": 7180
+        },
+        {
+          "text": "Melissa is a 2nd-year PhD student in PNI.",
+          "start_byte": 12596,
+          "end_byte": 12637,
+          "encoding": "utf-8",
+          "metadata_reading": "Melissa is a 2nd-year PhD student in PNI.",
+          "rendered_offset": 7227
+        },
+        {
+          "text": "Students",
+          "start_byte": 9033,
+          "end_byte": 9041,
+          "encoding": "utf-8",
+          "metadata_reading": "Students",
+          "rendered_offset": 4749
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 20,
+      "pool_index_zero_based": 47,
+      "id": "Jonathan W. Pillow | Dean Pospisil",
+      "row": {
+        "name": "Dean Pospisil",
+        "role": "postdoc",
+        "years": [
+          2021,
+          2025
+        ],
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Dean\n     Pospisil</A> (2021-2025)",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_postdoc_membership_interval_from_Alumni_Postdocs_subsection. Nonstudent lab membership; no doctoral/student eligibility inferred. Role comes from Alumni > Postdocs subsection, not from current faculty job.",
+        "pi": "Jonathan W. Pillow",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_postdoc_membership_interval_from_Alumni_Postdocs_subsection",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 52,
+        "qualification": "Role comes from Alumni > Postdocs subsection, not from current faculty job.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Alumni"
+          },
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Postdocs"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Dean\n     Pospisil</A> (2021-2025)",
+            "start_byte": 17398,
+            "end_byte": 17432,
+            "encoding": "utf-8",
+            "metadata_reading": "Dean Pospisil (2021-2025)",
+            "rendered_offset": 10131
+          },
+          {
+            "text": "Alumni",
+            "start_byte": 15901,
+            "end_byte": 15907,
+            "encoding": "utf-8",
+            "metadata_reading": "Alumni",
+            "rendered_offset": 9352
+          },
+          {
+            "text": "Postdocs",
+            "start_byte": 15964,
+            "end_byte": 15972,
+            "encoding": "utf-8",
+            "metadata_reading": "Postdocs",
+            "rendered_offset": 9359
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "former",
+        "student_wording": false,
+        "phrases": [
+          "Dean Pospisil (2021-2025)"
+        ],
+        "headings": [
+          "Alumni",
+          "Postdocs"
+        ],
+        "qualifications": [
+          "Role comes from Alumni > Postdocs subsection, not from current faculty job."
+        ],
+        "years": [
+          2021,
+          2025
+        ],
+        "year_basis": "literal_postdoc_membership_interval_from_Alumni_Postdocs_subsection",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Dean\n     Pospisil</A> (2021-2025) … Alumni … Postdocs",
+        "fetched_at": "2026-10-30T17:14:49+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Dean\n     Pospisil</A> (2021-2025)",
+          "start_byte": 17398,
+          "end_byte": 17432,
+          "encoding": "utf-8",
+          "metadata_reading": "Dean Pospisil (2021-2025)",
+          "rendered_offset": 10131
+        },
+        {
+          "text": "Alumni",
+          "start_byte": 15901,
+          "end_byte": 15907,
+          "encoding": "utf-8",
+          "metadata_reading": "Alumni",
+          "rendered_offset": 9352
+        },
+        {
+          "text": "Postdocs",
+          "start_byte": 15964,
+          "end_byte": 15972,
+          "encoding": "utf-8",
+          "metadata_reading": "Postdocs",
+          "rendered_offset": 9359
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 21,
+      "pool_index_zero_based": 37,
+      "id": "Jonathan W. Pillow | Alexander \"Sasha\" Lanine",
+      "row": {
+        "name": "Alexander \"Sasha\" Lanine",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Alexander \"Sasha\" Lanine",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. ",
+        "pi": "Jonathan W. Pillow",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 42,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Sasha is a 2nd-year PhD student in the Program in Applied and Computational Mathematics (PACM)."
+          },
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Alexander \"Sasha\" Lanine",
+            "start_byte": 11593,
+            "end_byte": 11617,
+            "encoding": "utf-8",
+            "metadata_reading": "Alexander \"Sasha\" Lanine",
+            "rendered_offset": 6481
+          },
+          {
+            "text": "Sasha is a 2nd-year PhD student in the Program in Applied and Computational Mathematics (PACM).",
+            "start_byte": 11632,
+            "end_byte": 11727,
+            "encoding": "utf-8",
+            "metadata_reading": "Sasha is a 2nd-year PhD student in the Program in Applied and Computational Mathematics (PACM).",
+            "rendered_offset": 6506
+          },
+          {
+            "text": "Students",
+            "start_byte": 9033,
+            "end_byte": 9041,
+            "encoding": "utf-8",
+            "metadata_reading": "Students",
+            "rendered_offset": 4749
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Alexander \"Sasha\" Lanine",
+          "Sasha is a 2nd-year PhD student in the Program in Applied and Computational Mathematics (PACM)."
+        ],
+        "headings": [
+          "Students"
+        ],
+        "qualifications": [],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Alexander \"Sasha\" Lanine … Sasha is a 2nd-year PhD student in the Program in Applied and Computational Mathematics (PACM). … Students",
+        "fetched_at": "2026-10-30T17:14:49+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Alexander \"Sasha\" Lanine",
+          "start_byte": 11593,
+          "end_byte": 11617,
+          "encoding": "utf-8",
+          "metadata_reading": "Alexander \"Sasha\" Lanine",
+          "rendered_offset": 6481
+        },
+        {
+          "text": "Sasha is a 2nd-year PhD student in the Program in Applied and Computational Mathematics (PACM).",
+          "start_byte": 11632,
+          "end_byte": 11727,
+          "encoding": "utf-8",
+          "metadata_reading": "Sasha is a 2nd-year PhD student in the Program in Applied and Computational Mathematics (PACM).",
+          "rendered_offset": 6506
+        },
+        {
+          "text": "Students",
+          "start_byte": 9033,
+          "end_byte": 9041,
+          "encoding": "utf-8",
+          "metadata_reading": "Students",
+          "rendered_offset": 4749
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 22,
+      "pool_index_zero_based": 23,
+      "id": "Matias D. Cattaneo | Filippo Palomba",
+      "row": {
+        "name": "Filippo Palomba",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://mdcattaneo.github.io/students/",
+        "sha256": "5a0288efef94a60202b4a58dc9eaaa7d76e55f6e8f19ad190875a9c70196e41e",
+        "quote": "Filippo Palomba</a><br>\n        Ph.D. in Economics, Princeton University, expected 2027.",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. Expected completion is a forecast, never actual alumni/completion evidence or the start/end of an active programme interval.",
+        "pi": "Matias D. Cattaneo",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2019,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 28,
+        "qualification": "Expected completion is a forecast, never actual alumni/completion evidence or the start/end of an active programme interval.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://mdcattaneo.github.io/students/",
+            "sha256": "5a0288efef94a60202b4a58dc9eaaa7d76e55f6e8f19ad190875a9c70196e41e",
+            "quote": "Current and Former Ph.D. Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Filippo Palomba</a><br>\n        Ph.D. in Economics, Princeton University, expected 2027.",
+            "start_byte": 3742,
+            "end_byte": 3830,
+            "encoding": "utf-8",
+            "metadata_reading": "Filippo Palomba Ph.D. in Economics, Princeton University, expected 2027.",
+            "rendered_offset": 339
+          },
+          {
+            "text": "Current and Former Ph.D. Students",
+            "start_byte": 3078,
+            "end_byte": 3111,
+            "encoding": "utf-8",
+            "metadata_reading": "Current and Former Ph.D. Students",
+            "rendered_offset": 130
+          }
+        ],
+        "expected_completion_year": 2027
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current_expected_completion",
+        "student_wording": true,
+        "phrases": [
+          "Filippo Palomba Ph.D. in Economics, Princeton University, expected 2027."
+        ],
+        "headings": [
+          "Current and Former Ph.D. Students"
+        ],
+        "qualifications": [
+          "Expected completion is a forecast, never actual alumni/completion evidence or the start/end of an active programme interval."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "expected_completion_year": 2027,
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://mdcattaneo.github.io/students/",
+        "sha256": "5a0288efef94a60202b4a58dc9eaaa7d76e55f6e8f19ad190875a9c70196e41e",
+        "quote": "Filippo Palomba</a><br>\n        Ph.D. in Economics, Princeton University, expected 2027. … Current and Former Ph.D. Students",
+        "fetched_at": "2026-10-30T17:53:05+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Filippo Palomba</a><br>\n        Ph.D. in Economics, Princeton University, expected 2027.",
+          "start_byte": 3742,
+          "end_byte": 3830,
+          "encoding": "utf-8",
+          "metadata_reading": "Filippo Palomba Ph.D. in Economics, Princeton University, expected 2027.",
+          "rendered_offset": 339
+        },
+        {
+          "text": "Current and Former Ph.D. Students",
+          "start_byte": 3078,
+          "end_byte": 3111,
+          "encoding": "utf-8",
+          "metadata_reading": "Current and Former Ph.D. Students",
+          "rendered_offset": 130
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 23,
+      "pool_index_zero_based": 91,
+      "id": "Boris Hanin | Shaunak Bhandarkar",
+      "row": {
+        "name": "Shaunak Bhandarkar",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://hanin.princeton.edu",
+        "sha256": "13bec6ea84818e20dc950a29a04dc8b85cef18a8823a0f5c71155e0727d8ce65",
+        "quote": "I am fortunate to supervise several excellent PhD students: <a href=\"https://orfe.princeton.edu/people/boris-shigida\">Boris Shigida</a> (joint with Matias Cattaneo), <a href=\"https://alexnegron.com/\">Alex Negron</a>, <a href=\"https://orfe.princeton.edu/people/jake-freeman\">Jake Freeman</a>, <a href=\"https://petyrrrrr.github.io/\">Tianze Jiang</a>, <a href=\"https://caporali.github.io/\">Francesco Caporali</a>, <a href=\"https://pni.princeton.edu/people/shaunak-bhandarkar\">Shaunak Bhandarkar</a> (joint with Jonathan Pillow).",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. ",
+        "pi": "Boris Hanin",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2020,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 100,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://hanin.princeton.edu",
+            "sha256": "13bec6ea84818e20dc950a29a04dc8b85cef18a8823a0f5c71155e0727d8ce65",
+            "quote": "Research Group"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "I am fortunate to supervise several excellent PhD students: <a href=\"https://orfe.princeton.edu/people/boris-shigida\">Boris Shigida</a> (joint with Matias Cattaneo), <a href=\"https://alexnegron.com/\">Alex Negron</a>, <a href=\"https://orfe.princeton.edu/people/jake-freeman\">Jake Freeman</a>, <a href=\"https://petyrrrrr.github.io/\">Tianze Jiang</a>, <a href=\"https://caporali.github.io/\">Francesco Caporali</a>, <a href=\"https://pni.princeton.edu/people/shaunak-bhandarkar\">Shaunak Bhandarkar</a> (joint with Jonathan Pillow).",
+            "start_byte": 5717,
+            "end_byte": 6242,
+            "encoding": "utf-8",
+            "metadata_reading": "I am fortunate to supervise several excellent PhD students: Boris Shigida (joint with Matias Cattaneo), Alex Negron , Jake Freeman , Tianze Jiang , Francesco Caporali , Shaunak Bhandarkar (joint with Jonathan Pillow).",
+            "rendered_offset": 1134
+          },
+          {
+            "text": "Research Group",
+            "start_byte": 5669,
+            "end_byte": 5683,
+            "encoding": "utf-8",
+            "metadata_reading": "Research Group",
+            "rendered_offset": 1119
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "I am fortunate to supervise several excellent PhD students: Boris Shigida (joint with Matias Cattaneo), Alex Negron , Jake Freeman , Tianze Jiang , Francesco Caporali , Shaunak Bhandarkar (joint with Jonathan Pillow)."
+        ],
+        "headings": [
+          "Research Group"
+        ],
+        "qualifications": [],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://hanin.princeton.edu",
+        "sha256": "13bec6ea84818e20dc950a29a04dc8b85cef18a8823a0f5c71155e0727d8ce65",
+        "quote": "I am fortunate to supervise several excellent PhD students: <a href=\"https://orfe.princeton.edu/people/boris-shigida\">Boris Shigida</a> (joint with Matias Cattaneo), <a href=\"https://alexnegron.com/\">Alex Negron</a>, <a href=\"https://orfe.princeton.edu/people/jake-freeman\">Jake Freeman</a>, <a href=\"https://petyrrrrr.github.io/\">Tianze Jiang</a>, <a href=\"https://caporali.github.io/\">Francesco Caporali</a>, <a href=\"https://pni.princeton.edu/people/shaunak-bhandarkar\">Shaunak Bhandarkar</a> (joint with Jonathan Pillow). … Research Group",
+        "fetched_at": "2026-10-30T18:05:40+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "I am fortunate to supervise several excellent PhD students: <a href=\"https://orfe.princeton.edu/people/boris-shigida\">Boris Shigida</a> (joint with Matias Cattaneo), <a href=\"https://alexnegron.com/\">Alex Negron</a>, <a href=\"https://orfe.princeton.edu/people/jake-freeman\">Jake Freeman</a>, <a href=\"https://petyrrrrr.github.io/\">Tianze Jiang</a>, <a href=\"https://caporali.github.io/\">Francesco Caporali</a>, <a href=\"https://pni.princeton.edu/people/shaunak-bhandarkar\">Shaunak Bhandarkar</a> (joint with Jonathan Pillow).",
+          "start_byte": 5717,
+          "end_byte": 6242,
+          "encoding": "utf-8",
+          "metadata_reading": "I am fortunate to supervise several excellent PhD students: Boris Shigida (joint with Matias Cattaneo), Alex Negron , Jake Freeman , Tianze Jiang , Francesco Caporali , Shaunak Bhandarkar (joint with Jonathan Pillow).",
+          "rendered_offset": 1134
+        },
+        {
+          "text": "Research Group",
+          "start_byte": 5669,
+          "end_byte": 5683,
+          "encoding": "utf-8",
+          "metadata_reading": "Research Group",
+          "rendered_offset": 1119
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 24,
+      "pool_index_zero_based": 40,
+      "id": "Jonathan W. Pillow | Bichan Wu",
+      "row": {
+        "name": "Bichan Wu",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Bichan Wu",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. ",
+        "pi": "Jonathan W. Pillow",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 45,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Bichan is a 5th-year Ph.D. student in PNI."
+          },
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Bichan Wu",
+            "start_byte": 14693,
+            "end_byte": 14702,
+            "encoding": "utf-8",
+            "metadata_reading": "Bichan Wu",
+            "rendered_offset": 8941
+          },
+          {
+            "text": "Bichan is a 5th-year Ph.D. student in PNI.",
+            "start_byte": 14784,
+            "end_byte": 14826,
+            "encoding": "utf-8",
+            "metadata_reading": "Bichan is a 5th-year Ph.D. student in PNI.",
+            "rendered_offset": 8978
+          },
+          {
+            "text": "Students",
+            "start_byte": 9033,
+            "end_byte": 9041,
+            "encoding": "utf-8",
+            "metadata_reading": "Students",
+            "rendered_offset": 4749
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Bichan Wu",
+          "Bichan is a 5th-year Ph.D. student in PNI."
+        ],
+        "headings": [
+          "Students"
+        ],
+        "qualifications": [],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Bichan Wu … Bichan is a 5th-year Ph.D. student in PNI. … Students",
+        "fetched_at": "2026-10-30T17:14:49+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Bichan Wu",
+          "start_byte": 14693,
+          "end_byte": 14702,
+          "encoding": "utf-8",
+          "metadata_reading": "Bichan Wu",
+          "rendered_offset": 8941
+        },
+        {
+          "text": "Bichan is a 5th-year Ph.D. student in PNI.",
+          "start_byte": 14784,
+          "end_byte": 14826,
+          "encoding": "utf-8",
+          "metadata_reading": "Bichan is a 5th-year Ph.D. student in PNI.",
+          "rendered_offset": 8978
+        },
+        {
+          "text": "Students",
+          "start_byte": 9033,
+          "end_byte": 9041,
+          "encoding": "utf-8",
+          "metadata_reading": "Students",
+          "rendered_offset": 4749
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 25,
+      "pool_index_zero_based": 50,
+      "id": "Jonathan W. Pillow | Alejandro Tlaie Boria",
+      "row": {
+        "name": "Alejandro Tlaie Boria",
+        "role": "postdoc",
+        "years": [
+          2023,
+          2023
+        ],
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Alejandro Tlaie Boria</A>\n  (visiting postdoc, May-July 2023)",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_May_July2023_visiting_postdoc_interval. Nonstudent lab membership; no doctoral/student eligibility inferred. ",
+        "pi": "Jonathan W. Pillow",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2014,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_May_July2023_visiting_postdoc_interval",
+        "relationship": "membership",
+        "literal_role": "visiting_postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 55,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://pillowlab.princeton.edu/people.html",
+            "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+            "quote": "Alumni"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Alejandro Tlaie Boria</A>\n  (visiting postdoc, May-July 2023)",
+            "start_byte": 21226,
+            "end_byte": 21287,
+            "encoding": "utf-8",
+            "metadata_reading": "Alejandro Tlaie Boria (visiting postdoc, May-July 2023)",
+            "rendered_offset": 11995
+          },
+          {
+            "text": "Alumni",
+            "start_byte": 15901,
+            "end_byte": 15907,
+            "encoding": "utf-8",
+            "metadata_reading": "Alumni",
+            "rendered_offset": 9352
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "visiting_postdoc",
+        "status": "former",
+        "student_wording": false,
+        "phrases": [
+          "Alejandro Tlaie Boria (visiting postdoc, May-July 2023)"
+        ],
+        "headings": [
+          "Alumni"
+        ],
+        "qualifications": [],
+        "years": [
+          2023
+        ],
+        "year_basis": "literal_May_July2023_visiting_postdoc_interval",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://pillowlab.princeton.edu/people.html",
+        "sha256": "8d7b18a942b1b715cb3e6f591c78e14e5c8279e715d94468bea0084ea0901213",
+        "quote": "Alejandro Tlaie Boria</A>\n  (visiting postdoc, May-July 2023) … Alumni",
+        "fetched_at": "2026-10-30T17:14:49+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Alejandro Tlaie Boria</A>\n  (visiting postdoc, May-July 2023)",
+          "start_byte": 21226,
+          "end_byte": 21287,
+          "encoding": "utf-8",
+          "metadata_reading": "Alejandro Tlaie Boria (visiting postdoc, May-July 2023)",
+          "rendered_offset": 11995
+        },
+        {
+          "text": "Alumni",
+          "start_byte": 15901,
+          "end_byte": 15907,
+          "encoding": "utf-8",
+          "metadata_reading": "Alumni",
+          "rendered_offset": 9352
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 26,
+      "pool_index_zero_based": 71,
+      "id": "Naomi Ehrich Leonard | Ian Xul Belaustegui",
+      "row": {
+        "name": "Ian Xul Belaustegui",
+        "role": "student",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://naomi.princeton.edu/research-group/",
+        "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+        "quote": "Ian Xul Belaustegui",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "pi": "Naomi Ehrich Leonard",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "graduate_student_degree_unspecified",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 79,
+        "qualification": "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://naomi.princeton.edu/research-group/",
+            "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+            "quote": "Current Graduate Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Ian Xul Belaustegui",
+            "start_byte": 148963,
+            "end_byte": 148982,
+            "encoding": "utf-8",
+            "metadata_reading": "Ian Xul Belaustegui",
+            "rendered_offset": 4579
+          },
+          {
+            "text": "Current Graduate Students",
+            "start_byte": 145746,
+            "end_byte": 145771,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Graduate Students",
+            "rendered_offset": 3857
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "graduate_student_degree_unspecified",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Ian Xul Belaustegui"
+        ],
+        "headings": [
+          "Current Graduate Students"
+        ],
+        "qualifications": [
+          "Source proves graduate-student wording; no PhD-versus-masters degree label is supplied in the selected own entry/header."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "degree_level_unproven": true,
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://naomi.princeton.edu/research-group/",
+        "sha256": "0092fd216d79adcbf83b1fb9a8b5fa8132e5fd05a8459b96f60259d06b62d31f",
+        "quote": "Ian Xul Belaustegui … Current Graduate Students",
+        "fetched_at": "2026-10-30T17:57:37+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Ian Xul Belaustegui",
+          "start_byte": 148963,
+          "end_byte": 148982,
+          "encoding": "utf-8",
+          "metadata_reading": "Ian Xul Belaustegui",
+          "rendered_offset": 4579
+        },
+        {
+          "text": "Current Graduate Students",
+          "start_byte": 145746,
+          "end_byte": 145771,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Graduate Students",
+          "rendered_offset": 3857
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 27,
+      "pool_index_zero_based": 26,
+      "id": "Jason Klusowski | Xialu Zheng",
+      "row": {
+        "name": "Xialu Zheng",
+        "role": "phd",
+        "years": [
+          2026,
+          2026
+        ],
+        "url": "https://klusowski.princeton.edu/students/",
+        "sha256": "28d985d91c4bc6aba39e25b86fef104986c18f2c42e29b9b91dcdd627683b891",
+        "quote": "Xialu Zheng</a> (co-advised with Jianqing Fan)<ul><li>Ph.D. in Operations Research and Financial Engineering, Princeton University, expected 2030",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; live_current_observation_point. Expected completion is a forecast, never actual alumni/completion evidence or the start/end of an active programme interval.",
+        "pi": "Jason Klusowski",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2020,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_live_current_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 31,
+        "qualification": "Expected completion is a forecast, never actual alumni/completion evidence or the start/end of an active programme interval.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://klusowski.princeton.edu/students/",
+            "sha256": "28d985d91c4bc6aba39e25b86fef104986c18f2c42e29b9b91dcdd627683b891",
+            "quote": "Doctoral Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Xialu Zheng</a> (co-advised with Jianqing Fan)<ul><li>Ph.D. in Operations Research and Financial Engineering, Princeton University, expected 2030",
+            "start_byte": 15079,
+            "end_byte": 15224,
+            "encoding": "utf-8",
+            "metadata_reading": "Xialu Zheng (co-advised with Jianqing Fan) Ph.D. in Operations Research and Financial Engineering, Princeton University, expected 2030",
+            "rendered_offset": 570
+          },
+          {
+            "text": "Doctoral Students",
+            "start_byte": 14766,
+            "end_byte": 14783,
+            "encoding": "utf-8",
+            "metadata_reading": "Doctoral Students",
+            "rendered_offset": 411
+          }
+        ],
+        "expected_completion_year": 2030
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current_expected_completion",
+        "student_wording": true,
+        "phrases": [
+          "Xialu Zheng (co-advised with Jianqing Fan) Ph.D. in Operations Research and Financial Engineering, Princeton University, expected 2030"
+        ],
+        "headings": [
+          "Doctoral Students"
+        ],
+        "qualifications": [
+          "Expected completion is a forecast, never actual alumni/completion evidence or the start/end of an active programme interval."
+        ],
+        "years": [
+          2026
+        ],
+        "year_basis": "live_current_observation_point",
+        "signals": [],
+        "expected_completion_year": 2030,
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://klusowski.princeton.edu/students/",
+        "sha256": "28d985d91c4bc6aba39e25b86fef104986c18f2c42e29b9b91dcdd627683b891",
+        "quote": "Xialu Zheng</a> (co-advised with Jianqing Fan)<ul><li>Ph.D. in Operations Research and Financial Engineering, Princeton University, expected 2030 … Doctoral Students",
+        "fetched_at": "2026-10-30T17:53:42+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Xialu Zheng</a> (co-advised with Jianqing Fan)<ul><li>Ph.D. in Operations Research and Financial Engineering, Princeton University, expected 2030",
+          "start_byte": 15079,
+          "end_byte": 15224,
+          "encoding": "utf-8",
+          "metadata_reading": "Xialu Zheng (co-advised with Jianqing Fan) Ph.D. in Operations Research and Financial Engineering, Princeton University, expected 2030",
+          "rendered_offset": 570
+        },
+        {
+          "text": "Doctoral Students",
+          "start_byte": 14766,
+          "end_byte": 14783,
+          "encoding": "utf-8",
+          "metadata_reading": "Doctoral Students",
+          "rendered_offset": 411
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 28,
+      "pool_index_zero_based": 10,
+      "id": "Niraj K. Jha | Chang Yue",
+      "row": {
+        "name": "Chang Yue",
+        "role": "phd",
+        "years": [
+          2025,
+          2025
+        ],
+        "url": "https://www.princeton.edu/~jha/files/students.html",
+        "capture_url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+        "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+        "quote": "Chang Yue",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; archived_observation_point. 2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation.",
+        "pi": "Niraj K. Jha",
+        "alumni": false,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": null,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_archived_observation_point",
+        "relationship": "membership",
+        "literal_role": "phd",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 15,
+        "qualification": "2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation.",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+            "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+            "quote": "Current Ph.D. Students"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Chang Yue",
+            "start_byte": 15164,
+            "end_byte": 15173,
+            "encoding": "utf-8",
+            "metadata_reading": "Chang Yue",
+            "rendered_offset": 9396
+          },
+          {
+            "text": "Current Ph.D. Students",
+            "start_byte": 14997,
+            "end_byte": 15019,
+            "encoding": "utf-8",
+            "metadata_reading": "Current Ph.D. Students",
+            "rendered_offset": 9358
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "phd",
+        "status": "current",
+        "student_wording": true,
+        "phrases": [
+          "Chang Yue"
+        ],
+        "headings": [
+          "Current Ph.D. Students"
+        ],
+        "qualifications": [
+          "2025archived current-role observation only; fetched2026 is not a new2026 student/postdoc observation."
+        ],
+        "years": [
+          2025
+        ],
+        "year_basis": "archived_observation_point",
+        "signals": [],
+        "observation_year": 2025,
+        "observation_basis": "archived_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://web.archive.org/web/20250214152211id_/https://www.princeton.edu/~jha/files/students.html",
+        "sha256": "2153833df1b284e451c06967e9fe87acfa7acdbc360c772e263a0836459b8cff",
+        "quote": "Chang Yue … Current Ph.D. Students",
+        "fetched_at": "2026-10-30T17:46:04+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Chang Yue",
+          "start_byte": 15164,
+          "end_byte": 15173,
+          "encoding": "utf-8",
+          "metadata_reading": "Chang Yue",
+          "rendered_offset": 9396
+        },
+        {
+          "text": "Current Ph.D. Students",
+          "start_byte": 14997,
+          "end_byte": 15019,
+          "encoding": "utf-8",
+          "metadata_reading": "Current Ph.D. Students",
+          "rendered_offset": 9358
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    },
+    {
+      "sample_index_zero_based": 29,
+      "pool_index_zero_based": 31,
+      "id": "Jason Klusowski | Omar Hagrass",
+      "row": {
+        "name": "Omar Hagrass",
+        "role": "postdoc",
+        "years": [
+          2024,
+          2026
+        ],
+        "url": "https://klusowski.princeton.edu/students/",
+        "sha256": "28d985d91c4bc6aba39e25b86fef104986c18f2c42e29b9b91dcdd627683b891",
+        "quote": "Omar Hagrass</a><ul><li>DataX Postdoctoral Research Associate, Princeton University, July 2024-August 2026",
+        "note": "Reviewed finite repair proposal: literal person-local role/date metadata; literal_July2024_August2026_postdoc_interval. Nonstudent lab membership; no doctoral/student eligibility inferred. ",
+        "pi": "Jason Klusowski",
+        "alumni": true,
+        "rule": "LP-STU-01",
+        "auto": true,
+        "pi_first_year": 2020,
+        "role_basis": "reviewed_person_local_role",
+        "years_basis": "reviewed_source_local_literal_July2024_August2026_postdoc_interval",
+        "relationship": "membership",
+        "literal_role": "postdoc",
+        "source_fact_review": "/n/fs/resemble/homogenizing-science/worktrees/princeton-stage06-1220/reports/schools/princeton-stage06-20261220/independent-student102-source-facts.v1.json",
+        "source_fact_case": 36,
+        "qualification": "",
+        "quote_basis": "literal_original_HTML_contiguous_person_local_fragment",
+        "additional_sources": [
+          {
+            "url": "https://klusowski.princeton.edu/students/",
+            "sha256": "28d985d91c4bc6aba39e25b86fef104986c18f2c42e29b9b91dcdd627683b891",
+            "quote": "Former Members"
+          }
+        ],
+        "literal_fragment_receipts": [
+          {
+            "text": "Omar Hagrass</a><ul><li>DataX Postdoctoral Research Associate, Princeton University, July 2024-August 2026",
+            "start_byte": 16103,
+            "end_byte": 16209,
+            "encoding": "utf-8",
+            "metadata_reading": "Omar Hagrass DataX Postdoctoral Research Associate, Princeton University, July 2024-August 2026",
+            "rendered_offset": 1177
+          },
+          {
+            "text": "Former Members",
+            "start_byte": 16034,
+            "end_byte": 16048,
+            "encoding": "utf-8",
+            "metadata_reading": "Former Members",
+            "rendered_offset": 1162
+          }
+        ]
+      },
+      "source_fact": {
+        "role": "postdoc",
+        "status": "former",
+        "student_wording": false,
+        "phrases": [
+          "Omar Hagrass DataX Postdoctoral Research Associate, Princeton University, July 2024-August 2026"
+        ],
+        "headings": [
+          "Former Members"
+        ],
+        "qualifications": [],
+        "years": [
+          2024,
+          2026
+        ],
+        "year_basis": "literal_July2024_August2026_postdoc_interval",
+        "signals": [],
+        "observation_year": 2026,
+        "observation_basis": "live_current_observation_point",
+        "relationship": "direct_PI_lab_membership_metadata",
+        "source_facts_only_no_admission_or_removal_approval": true
+      },
+      "source": {
+        "url": "https://klusowski.princeton.edu/students/",
+        "sha256": "28d985d91c4bc6aba39e25b86fef104986c18f2c42e29b9b91dcdd627683b891",
+        "quote": "Omar Hagrass</a><ul><li>DataX Postdoctoral Research Associate, Princeton University, July 2024-August 2026 … Former Members",
+        "fetched_at": "2026-10-30T17:53:42+00:00",
+        "quote_basis": "literal_original_HTML_byte_excerpts_with_editorial_ellipsis"
+      },
+      "literal_fragments": [
+        {
+          "text": "Omar Hagrass</a><ul><li>DataX Postdoctoral Research Associate, Princeton University, July 2024-August 2026",
+          "start_byte": 16103,
+          "end_byte": 16209,
+          "encoding": "utf-8",
+          "metadata_reading": "Omar Hagrass DataX Postdoctoral Research Associate, Princeton University, July 2024-August 2026",
+          "rendered_offset": 1177
+        },
+        {
+          "text": "Former Members",
+          "start_byte": 16034,
+          "end_byte": 16048,
+          "encoding": "utf-8",
+          "metadata_reading": "Former Members",
+          "rendered_offset": 1162
+        }
+      ],
+      "membership": null,
+      "role_year": null,
+      "note": "",
+      "verdict_author": null
+    }
+  ],
+  "reviewer_required_distinct_from_repair_author": "codex-cmu-four-sources-20261220",
+  "verdicts_unjudged": true,
+  "scientific_or_acceptance_state_written": false,
+  "bar": "Existing review_page.labpage_spec; scaled30/20, no threshold changes; doubtful membership0.5"
+}
