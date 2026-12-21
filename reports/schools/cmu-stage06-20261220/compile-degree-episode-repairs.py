@@ -98,6 +98,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ('inventory', 'metadata', 'source-facts', 'guards', 'out'):
         parser.add_argument('--' + key, type=Path, required=True)
+    parser.add_argument('--episode-facts', type=Path, action='append', default=[])
     args = parser.parse_args()
     assert not args.out.exists()
     inventory, metadata, guards = map(read, (args.inventory, args.metadata, args.guards))
@@ -113,29 +114,68 @@ def main():
     assert inventory['native_students_sha256'] == guards['native_students_sha256'] == binding(native)['sha256']
     facts = {(r['pi'], r['person']): r for r in metadata['cases']}
     before_guards = {(r['pi'], r['person']): r for r in guards['rows']}
+    native_members = {(pi, r['person']): r for pi, members in read(native).items() for r in members}
+    episode_facts, covered_sources, episode_receipts = {}, {}, {}
+    for path in args.episode_facts:
+        report = read(path)
+        for case in report['cases']:
+            key = (case['pi'], case['person'])
+            assert case['before_native_sha256'] == digest(native_members[key]), 'Episode preimage mismatch: ' + str(key)
+            episode_facts.setdefault(key, []).extend(case.get('source_episodes') or [])
+            refs = list(case.get('source_judgments') or []) + list(case.get('RI_source_refs') or [])
+            refs += list(case.get('source_refs') or []) + list(case.get('source_episodes') or [])
+            for ref in refs:
+                sha = ref.get('original_sha256') or ref.get('sha256')
+                assert sha and re.fullmatch(r'[0-9a-f]{64}', sha), 'Source-family coverage needs an original hash'
+                covered_sources.setdefault(key, set()).add(sha)
+                episode_receipts.setdefault((key, sha), []).append(dict(report=binding(path), fact=ref,
+                                                                       verification_limits=case.get('unresolved') or []))
+    all_cases = {(c['pi'], c['person']): c for c in inventory['cases']}
+    for key in episode_facts:
+        all_cases.setdefault(key, dict(pi=key[0], person=key[1], name=native_members[key]['name'],
+                                       before_native=native_members[key], before_native_sha256=digest(native_members[key])))
     originals = Originals()
     proposed, pending, coverage = [], [], []
     counts = collections.Counter()
-    for case in inventory['cases']:
+    for case in all_cases.values():
         key = (case['pi'], case['person'])
         before = case['before_native']
         assert digest(before) == case['before_native_sha256']
-        source_facts = {s['sha256']: s for s in facts[key]['source_facts']}
+        source_facts = {s['sha256']: s for s in facts.get(key, {}).get('source_facts', [])}
         typed = {sha: sf for sha, sf in source_facts.items()
                  if sf.get('source_type') == 'independently_verified_structured_degree_metadata'}
         lti = {sha for pi, person, sha in lti_judgments if (pi, person) == key}
-        if not typed and not lti:
+        if not typed and not lti and key not in episode_facts:
             continue
         counts['degree_members'] += 1
         guard = before_guards[key]
         unresolved = []
-        if not guard['before_corrections_sha256']:
+        guard_hash = guard['before_corrections_sha256']
+        guard_member = guard['before_corrections']
+        if not guard_hash and guard.get('after_existing_hook_before_source_resolution_sha256'):
+            guard_hash = guard['after_existing_hook_before_source_resolution_sha256']
+            guard_member = guard['after_existing_hook_before_source_resolution']
+        if not guard_hash:
             unresolved.append(dict(reason='Existing rename needs validation-time guard after prior rename'))
         after_relations, points, unaffected, holds, archive_sources = [], [], [], [], []
         for index, relation in enumerate(before['relations']):
             other_sources = []
             for source in relation.get('sources') or []:
                 sha = source['sha256']
+                if sha in covered_sources.get(key, set()):
+                    archive_sources.append(dict(original_relation=index, source=source,
+                                                reviewed_source_disposition=episode_receipts[(key, sha)]))
+                    for episode in episode_facts.get(key, []):
+                        if episode['original_sha256'] != sha:
+                            continue
+                        proof = copy.deepcopy(episode['source'])
+                        replacement = dict(type='researched_advising' if episode['relationship'] == 'advising' else 'researched_membership',
+                                           role=episode['role'], years=episode['years'], sources=[proof],
+                                           years_basis=episode['year_basis'], qualification=episode.get('qualification') or '')
+                        if episode.get('student_period_unproven'):
+                            replacement['student_period_unproven'] = True
+                        points.append(replacement)
+                    continue
                 if sha in lti:
                     sj, mj = lti_judgments[(*key, sha)]
                     archive_sources.append(dict(original_relation=index, source=source,
@@ -224,7 +264,7 @@ def main():
         reason = ('Whole source-family repair: selected academic degree Date replaces repository upload/capture years; '
                   'independent dated nondegree episodes and complete original preimage retained. No identity merge or inferred programme span.')
         decision = dict(school='cmu', pi=key[0], student=key[1], action='replace_relations' if after_relations else 'drop',
-                        expected_member_sha256=guard['before_corrections_sha256'],
+                        expected_member_sha256=guard_hash,
                         reason=reason,
                         evidence=str(args.metadata.resolve()))
         if after_relations:
@@ -234,13 +274,13 @@ def main():
                                   'All source metadata and preimages remain in the reviewed journal; no global person exclusion or absence finding.')
         proposed.append(dict(pi=key[0], person=key[1], name=case['name'],
                              before_native_sha256=digest(before), before_native=before,
-                             before_validation_member=guard['before_corrections'],
+                             before_validation_member=guard_member,
                              after_decision=decision, point_sources=sorted(typed),
                              other_source_history=archive_sources))
         counts['proposed_member_corrections'] += 1
         counts['proposed_degree_points'] += len(points)
     result = dict(school='cmu', approval=False, scientific_inputs_changed=False,
-                  bindings=[binding(p) for p in (args.inventory, args.metadata, args.source_facts, args.guards, native)],
+                  bindings=[binding(p) for p in (args.inventory, args.metadata, args.source_facts, args.guards, native, *args.episode_facts)],
                   counts=dict(counts), cases=proposed, pending=pending, complete_degree_coverage=coverage,
                   qualification='This is a proposal, never an accepted source review or authorization to apply. Pending cases block whole-class closeout.')
     args.out.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n')
