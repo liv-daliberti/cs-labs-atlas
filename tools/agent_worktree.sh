@@ -5,7 +5,7 @@
 #   tools/agent_worktree.sh <name>                 the same (shorthand)
 #   tools/agent_worktree.sh land <name>            rebase <kind>/<name> onto main, run the full tests, fast-forward main
 #                                                  The test gate runs on a Slurm compute node (srun: partition all, 2 CPUs, 8G, 50 min,
-#                                                  excluding node302,node014,node805,node808) because the login host's /tmp is shared and
+#                                                  excluding node302,node014,node805,node807,node808) because the login host's /tmp is shared and
 #                                                  often nearly full. Same env as before; only WHERE the tests run moves. Exit codes: 1 tests
 #                                                  failed (main unchanged), 3 srun gave no test result (allocation failure, cancel, time limit:
 #                                                  main unchanged, nothing skipped). While waiting for the allocation and during the run the
@@ -53,7 +53,7 @@ case "$cmd" in
       renew & renewer=$!
       echo "land: running the full tests on a compute node (srun, partition all); waiting for the allocation..." >&2
       t0=$(date +%s)
-      srun --partition=all --exclude=node302,node014,node805,node808 --cpus-per-task=2 --mem=8G --time=00:50:00 --job-name=land-tests --export=ALL \
+      srun --partition=all --exclude=node302,node014,node805,node807,node808 --cpus-per-task=2 --mem=8G --time=00:50:00 --job-name=land-tests --export=ALL \
         bash -c 'cd "$1" || exit 99; { [ -n "${TMPDIR:-}" ] && [ -d "$TMPDIR" ] && [ -w "$TMPDIR" ]; } || unset TMPDIR
                  [ -d "$3" ] && export LD_LIBRARY_PATH="$3${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
                  date +%s > "$2.start"; echo "land: tests started on $(hostname)" >&2
