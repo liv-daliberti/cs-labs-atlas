@@ -474,6 +474,18 @@
      "url": "https://orcid.org/0000-0003-3804-5450/person.json",
      "at": "2026-12-20T01:40:20+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "9b3fb50a8b9e53d054e9023ac7ddac52828c180e2b5a93687d031600eb30eda2",
+     "name_quote": "Alan Fekete",
+     "tie_quote": "School of Information Technologies, building J12 University of Sydney NSW 2006 Australia I am Professor of En",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "places_checked": [
@@ -489,49 +501,72 @@
    "checked_at": "2026-12-20T01:40:20+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.it.usyd.edu.au/~fekete",
+   "url": "https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete",
    "kind": "pi_homepage",
    "people_page": "http://www.it.usyd.edu.au/~fekete",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://profiles.sydney.edu.au/alan.fekete?nsh",
-   "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
+   "sha256": "9b3fb50a8b9e53d054e9023ac7ddac52828c180e2b5a93687d031600eb30eda2",
    "evidence": {
-    "url": "http://www.it.usyd.edu.au/~fekete",
-    "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
-    "quote": null
+    "url": "https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete",
+    "sha256": "9b3fb50a8b9e53d054e9023ac7ddac52828c180e2b5a93687d031600eb30eda2",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.it.usyd.edu.au/~fekete",
-     "at": "2026-12-20T01:40:19+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage (opens in a new tab) ⁠",
-     "on": "https://profiles.sydney.edu.au/alan.fekete?nsh"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www.it.usyd.edu.au/~fekete",
-     "at": "2026-12-20T01:40:20+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage (opens in a new tab) ⁠",
-     "on": "https://www.sydney.edu.au/engineering/about/our-people/academic-staff/alan-fekete.html"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "9b3fb50a8b9e53d054e9023ac7ddac52828c180e2b5a93687d031600eb30eda2",
+     "name_quote": "Alan Fekete",
+     "tie_quote": "School of Information Technologies, building J12 University of Sydney NSW 2006 Australia I am Professor of En",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete",
+     "sha256": "9b3fb50a8b9e53d054e9023ac7ddac52828c180e2b5a93687d031600eb30eda2",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Alan Fekete",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Alan Fekete') the full-name verifier cannot match; official source https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete binds it to the registered person ('School of Information Technologies, building J12 University of Sydney NSW 2006 Australia I am Professor of En'). Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+    "selected_url": "https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete",
+    "selected_sha256": "9b3fb50a8b9e53d054e9023ac7ddac52828c180e2b5a93687d031600eb30eda2",
+    "name_quote": "Alan Fekete",
+    "tie_quote": "School of Information Technologies, building J12 University of Sydney NSW 2006 Australia I am Professor of En",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20200402031339id_/http://www.it.usyd.edu.au/~fekete",
+     "sha256": "9b3fb50a8b9e53d054e9023ac7ddac52828c180e2b5a93687d031600eb30eda2",
+     "quote": "School of Information Technologies, building J12 University of Sydney NSW 2006 Australia I am Professor of En"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "David Feng",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T20:53:09+00:00",
    "checks": [
     {
@@ -618,6 +653,18 @@
      "result": "ok",
      "on": "https://tc.ifac-control.org/8/2/members/davidfeng",
      "sha256": "b0df5e633a8bb085c92a41f7141cbbcaecb481124c42dbd91fe545876e3c4305"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "7bbfce52e6c760614841ffb4b3df10456fd694678c4ccec5f6071206df5b66fa",
+     "name_quote": "Dagan Feng",
+     "tie_quote": "as assistant professor in USA, he joined the University of Sydney, Australia, as lecturer, senior lecture",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "places_checked": [
@@ -632,26 +679,66 @@
    "checked_at": "2026-12-19T20:53:08+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://tc.ifac-control.org/8/2/members/davidfeng",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/",
+   "kind": "pi_homepage",
    "people_page": "https://tc.ifac-control.org/8/2/members",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "cf4b6fd1177d32c453a5a9c061edc844d452ef4ba084a305fb4e43de31c50006",
+   "sha256": "7bbfce52e6c760614841ffb4b3df10456fd694678c4ccec5f6071206df5b66fa",
    "evidence": {
-    "url": "https://tc.ifac-control.org/8/2/members/davidfeng",
-    "sha256": "cf4b6fd1177d32c453a5a9c061edc844d452ef4ba084a305fb4e43de31c50006",
-    "quote": "Prof. David Dagan Feng — Plone site Search Site only in current section Advanced S"
+    "url": "https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/",
+    "sha256": "7bbfce52e6c760614841ffb4b3df10456fd694678c4ccec5f6071206df5b66fa",
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "7bbfce52e6c760614841ffb4b3df10456fd694678c4ccec5f6071206df5b66fa",
+     "name_quote": "Dagan Feng",
+     "tie_quote": "as assistant professor in USA, he joined the University of Sydney, Australia, as lecturer, senior lecture",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "prof david dagan feng plone site search site only in current section advanced search log in navigatio"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/",
+     "sha256": "7bbfce52e6c760614841ffb4b3df10456fd694678c4ccec5f6071206df5b66fa",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Dagan Feng",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Dagan Feng') the full-name verifier cannot match; official source https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/ binds it to the registered person ('as assistant professor in USA, he joined the University of Sydney, Australia, as lecturer, senior lecture'). Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+    "selected_url": "https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/",
+    "selected_sha256": "7bbfce52e6c760614841ffb4b3df10456fd694678c4ccec5f6071206df5b66fa",
+    "name_quote": "Dagan Feng",
+    "tie_quote": "as assistant professor in USA, he joined the University of Sydney, Australia, as lecturer, senior lecture",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20130926071747id_/http://www.eie.polyu.edu.hk:80/~enfeng/",
+     "sha256": "7bbfce52e6c760614841ffb4b3df10456fd694678c4ccec5f6071206df5b66fa",
+     "quote": "as assistant professor in USA, he joined the University of Sydney, Australia, as lecturer, senior lecture"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Seokhee Hong",
@@ -737,6 +824,18 @@
      "url": "https://orcid.org/0000-0003-1698-3868/person.json",
      "at": "2026-12-20T01:40:13+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "c3d93c24047609f2e70da873be31f7f64d5676e127d0e27520bb20040661dc95",
+     "name_quote": "Seokhee Hong",
+     "tie_quote": "au Address: School of Information Technologies, University of Sydney, NSW 2006, Australia. Office: SIT Build",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "places_checked": [
@@ -752,26 +851,66 @@
    "checked_at": "2026-12-20T01:40:13+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.cs.usyd.edu.au/~shhong/",
+   "url": "https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/",
    "kind": "pi_homepage",
    "people_page": "http://www.cs.usyd.edu.au/~shhong/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
+   "sha256": "c3d93c24047609f2e70da873be31f7f64d5676e127d0e27520bb20040661dc95",
    "evidence": {
-    "url": "http://www.cs.usyd.edu.au/~shhong/",
-    "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
-    "quote": null
+    "url": "https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/",
+    "sha256": "c3d93c24047609f2e70da873be31f7f64d5676e127d0e27520bb20040661dc95",
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "c3d93c24047609f2e70da873be31f7f64d5676e127d0e27520bb20040661dc95",
+     "name_quote": "Seokhee Hong",
+     "tie_quote": "au Address: School of Information Technologies, University of Sydney, NSW 2006, Australia. Office: SIT Build",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/",
+     "sha256": "c3d93c24047609f2e70da873be31f7f64d5676e127d0e27520bb20040661dc95",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Seokhee Hong",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Seokhee Hong') the full-name verifier cannot match; official source https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/ binds it to the registered person ('au Address: School of Information Technologies, University of Sydney, NSW 2006, Australia. Office: SIT Build'). Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+    "selected_url": "https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/",
+    "selected_sha256": "c3d93c24047609f2e70da873be31f7f64d5676e127d0e27520bb20040661dc95",
+    "name_quote": "Seokhee Hong",
+    "tie_quote": "au Address: School of Information Technologies, University of Sydney, NSW 2006, Australia. Office: SIT Build",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20180226102939id_/http://www.cs.usyd.edu.au/~shhong/",
+     "sha256": "c3d93c24047609f2e70da873be31f7f64d5676e127d0e27520bb20040661dc95",
+     "quote": "au Address: School of Information Technologies, University of Sydney, NSW 2006, Australia. Office: SIT Build"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Judy Kay",
@@ -3370,6 +3509,18 @@
      "url": "https://orcid.org/0000-0001-9479-4187/person.json",
      "at": "2026-12-20T01:45:03+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "00a7937db0a17612c6b5b9fd9d1d5e05a6b94dc7e5aa3adb1e26e2930664cdc3",
+     "name_quote": "Irena Koprinska",
+     "tie_quote": "Skip to main content The University of Sydney - Irena Koprinska Irena Koprinska Schoo",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "places_checked": [
@@ -3386,30 +3537,33 @@
    "checked_at": "2026-12-20T01:45:03+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.it.usyd.edu.au/~irena/",
+   "url": "https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://profiles.sydney.edu.au/irena.koprinska?nsh",
-   "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
+   "sha256": "00a7937db0a17612c6b5b9fd9d1d5e05a6b94dc7e5aa3adb1e26e2930664cdc3",
    "evidence": {
-    "url": "http://www.it.usyd.edu.au/~irena/",
-    "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
-    "quote": null
+    "url": "https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/",
+    "sha256": "00a7937db0a17612c6b5b9fd9d1d5e05a6b94dc7e5aa3adb1e26e2930664cdc3",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.it.usyd.edu.au/~irena/",
-     "at": "2026-12-20T01:44:02+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage (opens in a new tab) ⁠",
-     "on": "https://profiles.sydney.edu.au/irena.koprinska?nsh"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "00a7937db0a17612c6b5b9fd9d1d5e05a6b94dc7e5aa3adb1e26e2930664cdc3",
+     "name_quote": "Irena Koprinska",
+     "tie_quote": "Skip to main content The University of Sydney - Irena Koprinska Irena Koprinska Schoo",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://www.cs.usyd.edu.au/~irena/",
     "replaced_sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
@@ -3420,8 +3574,36 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/",
+     "sha256": "00a7937db0a17612c6b5b9fd9d1d5e05a6b94dc7e5aa3adb1e26e2930664cdc3",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Irena Koprinska",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Irena Koprinska') the full-name verifier cannot match; official source https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/ binds it to the registered person ('Skip to main content The University of Sydney - Irena Koprinska Irena Koprinska Schoo'). Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+    "selected_url": "https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/",
+    "selected_sha256": "00a7937db0a17612c6b5b9fd9d1d5e05a6b94dc7e5aa3adb1e26e2930664cdc3",
+    "name_quote": "Irena Koprinska",
+    "tie_quote": "Skip to main content The University of Sydney - Irena Koprinska Irena Koprinska Schoo",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20180320180154id_/http://www.it.usyd.edu.au/~irena/",
+     "sha256": "00a7937db0a17612c6b5b9fd9d1d5e05a6b94dc7e5aa3adb1e26e2930664cdc3",
+     "quote": "Skip to main content The University of Sydney - Irena Koprinska Irena Koprinska Schoo"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Simon Poon",
@@ -3519,6 +3701,18 @@
      "source_sha256": "7d115a9f45a6a1fb2822c3d942d23fcdd61fc7a14f3c3ccd1026fb6fb4b6bc2c",
      "source_capture_url": "https://web.archive.org/web/20160405190814id_/http://sydney.edu.au:80/engineering/it/about/people/assocprofessors.shtml",
      "provenance": "recovered_from_archived_department_listing"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "996ef6df084250fb57c9cb9dd7eedf4178edc4851bfc0ca9ed474c438dd528e5",
+     "name_quote": "Simon Poon",
+     "tie_quote": "The University of Sydney - Simon K. Poon Simon K. Poon Charles P",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "places_checked": [
@@ -3534,40 +3728,66 @@
    "checked_at": "2026-12-20T01:45:14+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.it.usyd.edu.au/~spoon/",
+   "url": "https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/",
    "kind": "pi_homepage",
    "people_page": "http://www.it.usyd.edu.au/~spoon/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": "http://sydney.edu.au:80/engineering/it/about/people/assocprofessors.shtml",
-   "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
+   "sha256": "996ef6df084250fb57c9cb9dd7eedf4178edc4851bfc0ca9ed474c438dd528e5",
    "evidence": {
-    "url": "http://www.it.usyd.edu.au/~spoon/",
-    "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
-    "quote": null
+    "url": "https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/",
+    "sha256": "996ef6df084250fb57c9cb9dd7eedf4178edc4851bfc0ca9ed474c438dd528e5",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://www.it.usyd.edu.au/~spoon/",
-     "on": "http://sydney.edu.au:80/engineering/it/about/people/assocprofessors.shtml",
-     "at": "20160405190814",
-     "result": "listed",
-     "anchor": "Simon Poon",
-     "linked_url": "http://www.it.usyd.edu.au/~spoon",
-     "source_quote": "Simon Poon",
-     "source_sha256": "7d115a9f45a6a1fb2822c3d942d23fcdd61fc7a14f3c3ccd1026fb6fb4b6bc2c",
-     "source_capture_url": "https://web.archive.org/web/20160405190814id_/http://sydney.edu.au:80/engineering/it/about/people/assocprofessors.shtml",
-     "provenance": "recovered_from_archived_department_listing"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "996ef6df084250fb57c9cb9dd7eedf4178edc4851bfc0ca9ed474c438dd528e5",
+     "name_quote": "Simon Poon",
+     "tie_quote": "The University of Sydney - Simon K. Poon Simon K. Poon Charles P",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/",
+     "sha256": "996ef6df084250fb57c9cb9dd7eedf4178edc4851bfc0ca9ed474c438dd528e5",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Simon Poon",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Simon Poon') the full-name verifier cannot match; official source https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/ binds it to the registered person ('The University of Sydney - Simon K. Poon Simon K. Poon Charles P'). Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+    "selected_url": "https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/",
+    "selected_sha256": "996ef6df084250fb57c9cb9dd7eedf4178edc4851bfc0ca9ed474c438dd528e5",
+    "name_quote": "Simon Poon",
+    "tie_quote": "The University of Sydney - Simon K. Poon Simon K. Poon Charles P",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20191115144531id_/http://www.it.usyd.edu.au/~spoon/",
+     "sha256": "996ef6df084250fb57c9cb9dd7eedf4178edc4851bfc0ca9ed474c438dd528e5",
+     "quote": "The University of Sydney - Simon K. Poon Simon K. Poon Charles P"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Fabio Ramos",
@@ -4374,6 +4594,18 @@
      "url": "https://orcid.org/0000-0003-4820-5112/person.json",
      "at": "2026-12-19T22:14:37+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "b1c6b27890804690daa134f0dfc399e78c8515b619f0e0adc3d3128eed1893bf",
+     "name_quote": "Peter Eades",
+     "tie_quote": "Peter Eades School of Information Technologies University of Sydney Sydney NSW 2007 Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
     }
    ],
    "places_checked": [
@@ -4386,26 +4618,66 @@
    "checked_at": "2026-12-19T22:14:37+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.cs.usyd.edu.au/~peter/",
+   "url": "https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/",
    "kind": "pi_homepage",
    "people_page": "http://www.cs.usyd.edu.au/~peter/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
+   "sha256": "b1c6b27890804690daa134f0dfc399e78c8515b619f0e0adc3d3128eed1893bf",
    "evidence": {
-    "url": "http://www.cs.usyd.edu.au/~peter/",
-    "sha256": "9dead2725fb058b771e6169b5ec26f183b8c7477fb84e92f51325ca80fbb987e",
-    "quote": null
+    "url": "https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/",
+    "sha256": "b1c6b27890804690daa134f0dfc399e78c8515b619f0e0adc3d3128eed1893bf",
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/",
+     "at": "2026-12-21T01:05:01+00:00",
+     "sha256": "b1c6b27890804690daa134f0dfc399e78c8515b619f0e0adc3d3128eed1893bf",
+     "name_quote": "Peter Eades",
+     "tie_quote": "Peter Eades School of Information Technologies University of Sydney Sydney NSW 2007 Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/",
+     "sha256": "b1c6b27890804690daa134f0dfc399e78c8515b619f0e0adc3d3128eed1893bf",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Peter Eades",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Peter Eades') the full-name verifier cannot match; official source https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/ binds it to the registered person ('Peter Eades School of Information Technologies University of Sydney Sydney NSW 2007 Australia'). Archived copy of their own homepage; the live address is dead. The page names them and their University of Sydney post.",
+    "selected_url": "https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/",
+    "selected_sha256": "b1c6b27890804690daa134f0dfc399e78c8515b619f0e0adc3d3128eed1893bf",
+    "name_quote": "Peter Eades",
+    "tie_quote": "Peter Eades School of Information Technologies University of Sydney Sydney NSW 2007 Australia",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20171019121159id_/http://www.cs.usyd.edu.au/~peter/",
+     "sha256": "b1c6b27890804690daa134f0dfc399e78c8515b619f0e0adc3d3128eed1893bf",
+     "quote": "Peter Eades School of Information Technologies University of Sydney Sydney NSW 2007 Australia"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Bob Kummerfeld",
@@ -10535,8 +10807,8 @@
   {
    "pi": "Dong Xu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived Sydney staff page (2019) names him Chair in Computer Engineering and links no personal site. Web search \"Dong Xu University of Sydney professor homepage OR lab\" showed he moved to the University of Hong Kong in 2022; his HKU address answered with a 302 redirect and was not read. The recorded url is a ResearcherID entry, not a site.",
    "audited_at": "2026-12-19T21:52:16+00:00",
    "checks": [
     {
@@ -10595,6 +10867,14 @@
      "url": "https://orcid.org/0000-0003-1165-0183/person.json",
      "at": "2026-12-19T21:52:16+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190718022918id_/https://sydney.edu.au/engineering/people/dong.xu.php",
+     "at": "2026-12-21T01:05:01+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "c8967e945e84388bc9dde7e360529e1c7ed11fbf5630b142f905d9c71d1a4d82",
+     "quote": "Professor Dong Xu B.Eng. PhD University of Science and Technology of China IEEE Fellow Chair in Computer Engineering"
     }
    ],
    "places_checked": [
@@ -10606,27 +10886,18 @@
    "checked_at": "2026-12-19T21:52:16+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.researcherid.com/rid/A-3694-2011",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "36c70a836b229a94502771e94675c25f1355799e411a958071ec9b47ed5bf850",
-   "evidence": {
-    "url": "http://www.researcherid.com/rid/A-3694-2011",
-    "sha256": "36c70a836b229a94502771e94675c25f1355799e411a958071ec9b47ed5bf850",
-    "quote": "Dong Xu A-3694-2011 - ResearcherID.com ResearcherID.com Home Login",
-    "capture_url": "https://web.archive.org/web/20190328100848id_/http://www.researcherid.com/rid/A-3694-2011"
-   },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "dong xu 3694 2011 researcherid com researcherid com home login search interactive map e"
+   "rejected_url": "https://www.researcherid.com/rid/A-3694-2011",
+   "rejected_reason": "Archived Sydney staff page (2019) names him Chair in Computer Engineering and links no personal site. Web search \"Dong Xu University of Sydney professor homepage OR lab\" showed he moved to the University of Hong Kong in 2022; his HKU address answered with a 302 redirect and was not read. The recorded url is a ResearcherID entry, not a site.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190718022918id_/https://sydney.edu.au/engineering/people/dong.xu.php",
+     "sha256": "c8967e945e84388bc9dde7e360529e1c7ed11fbf5630b142f905d9c71d1a4d82",
+     "quote": "Professor Dong Xu B.Eng. PhD University of Science and Technology of China IEEE Fellow Chair in Computer Engineering"
+    }
+   ]
   },
   {
    "pi": "Dong Yuan",
