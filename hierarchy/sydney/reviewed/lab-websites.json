@@ -9915,8 +9915,8 @@
   {
    "pi": "Liyi Zhou",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): pi_evidence_url https://profiles.sydney.edu.au/liyi.zhou?nsh: listed.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:42:21+00:00",
    "checks": [
     {
@@ -9942,6 +9942,18 @@
      "url": "https://profiles.sydney.edu.au/liyi.zhou?nsh",
      "at": "2026-12-19T19:42:21+00:00",
      "result": "listed"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lzhou1110.github.io/",
+     "at": "2026-12-21T15:25:28+00:00",
+     "sha256": "9bcd1f289fe6b21ad7c0992dc14e8a00a38d20dad65c34c689a5f32c373882f1",
+     "name_quote": "Liyi Zhou",
+     "tie_quote": "I am now at the University of Sydney, where I supervise students in their research",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the official staff profile; it states the post."
     }
    ],
    "places_checked": [
@@ -9950,11 +9962,58 @@
    "checked_at": "2026-12-19T19:42:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://lzhou1110.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "9bcd1f289fe6b21ad7c0992dc14e8a00a38d20dad65c34c689a5f32c373882f1",
+   "evidence": {
+    "url": "https://lzhou1110.github.io/",
+    "sha256": "9bcd1f289fe6b21ad7c0992dc14e8a00a38d20dad65c34c689a5f32c373882f1",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lzhou1110.github.io/",
+     "at": "2026-12-21T15:25:28+00:00",
+     "sha256": "9bcd1f289fe6b21ad7c0992dc14e8a00a38d20dad65c34c689a5f32c373882f1",
+     "name_quote": "Liyi Zhou",
+     "tie_quote": "I am now at the University of Sydney, where I supervise students in their research",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the official staff profile; it states the post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the official staff profile; it states the post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Liyi Zhou",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Liyi Zhou') the full-name verifier cannot match; official source https://lzhou1110.github.io/ binds it to the registered person ('I am now at the University of Sydney, where I supervise students in their research'). Their own homepage, linked from the official staff profile; it states the post.",
+    "selected_url": "https://lzhou1110.github.io/",
+    "selected_sha256": "9bcd1f289fe6b21ad7c0992dc14e8a00a38d20dad65c34c689a5f32c373882f1",
+    "name_quote": "Liyi Zhou",
+    "tie_quote": "I am now at the University of Sydney, where I supervise students in their research",
+    "binding_source": {
+     "url": "https://lzhou1110.github.io/",
+     "sha256": "9bcd1f289fe6b21ad7c0992dc14e8a00a38d20dad65c34c689a5f32c373882f1",
+     "quote": "I am now at the University of Sydney, where I supervise students in their research"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Abbas Jamalipour",
@@ -20564,8 +20623,8 @@
   {
    "pi": "Y. X. Rachel Wang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): pi_evidence_url https://profiles.sydney.edu.au/rachel.wang?nsh: listed.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:09:30+00:00",
    "checks": [
     {
@@ -20591,6 +20650,18 @@
      "url": "https://profiles.sydney.edu.au/rachel.wang?nsh",
      "at": "2026-12-19T21:09:30+00:00",
      "result": "listed"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ryxwang.github.io/index.html",
+     "at": "2026-12-21T15:25:28+00:00",
+     "sha256": "17ea69cf2defacada9729db7432f2dbddbe81fdae31735b74bb7ca3c8472678f",
+     "name_quote": "Y. X. Rachel Wang",
+     "tie_quote": "I am an Associate Professor in the School of Mathematics and Statistics at the University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the official staff profile; it states the post."
     }
    ],
    "places_checked": [
@@ -20599,11 +20670,58 @@
    "checked_at": "2026-12-19T21:09:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ryxwang.github.io/index.html",
+   "kind": "pi_homepage",
+   "sha256": "17ea69cf2defacada9729db7432f2dbddbe81fdae31735b74bb7ca3c8472678f",
+   "evidence": {
+    "url": "https://ryxwang.github.io/index.html",
+    "sha256": "17ea69cf2defacada9729db7432f2dbddbe81fdae31735b74bb7ca3c8472678f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ryxwang.github.io/index.html",
+     "at": "2026-12-21T15:25:28+00:00",
+     "sha256": "17ea69cf2defacada9729db7432f2dbddbe81fdae31735b74bb7ca3c8472678f",
+     "name_quote": "Y. X. Rachel Wang",
+     "tie_quote": "I am an Associate Professor in the School of Mathematics and Statistics at the University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the official staff profile; it states the post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the official staff profile; it states the post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Y. X. Rachel Wang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Y. X. Rachel Wang') the full-name verifier cannot match; official source https://ryxwang.github.io/index.html binds it to the registered person ('I am an Associate Professor in the School of Mathematics and Statistics at the University of Sydney'). Their own homepage, linked from the official staff profile; it states the post.",
+    "selected_url": "https://ryxwang.github.io/index.html",
+    "selected_sha256": "17ea69cf2defacada9729db7432f2dbddbe81fdae31735b74bb7ca3c8472678f",
+    "name_quote": "Y. X. Rachel Wang",
+    "tie_quote": "I am an Associate Professor in the School of Mathematics and Statistics at the University of Sydney",
+    "binding_source": {
+     "url": "https://ryxwang.github.io/index.html",
+     "sha256": "17ea69cf2defacada9729db7432f2dbddbe81fdae31735b74bb7ca3c8472678f",
+     "quote": "I am an Associate Professor in the School of Mathematics and Statistics at the University of Sydney"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wei Chen",
