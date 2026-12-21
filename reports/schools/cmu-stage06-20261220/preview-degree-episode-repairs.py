@@ -57,6 +57,8 @@ def main():
     assert not baseline_native_differences, 'Original gather no longer reproduces every previously native member'
     after = {(pi, person): row for pi, group in ctx.stu.items() for person, row in group.items()}
     intended = {(case['pi'], case['person']): case for case in proposal['cases']}
+    programme_groups = S.program_adviser_groups(ctx.stu)
+    derived_programme_annotations = []
     checks, unrelated_changes, dropped, unchanged = [], [], [], 0
     for key in sorted(set(baseline_gather) | set(after)):
         previous, current = before.get(key), after.get(key)
@@ -73,6 +75,13 @@ def main():
         if decision['action'] == 'replace_relations':
             expected = copy.deepcopy(previous)
             expected.update(relations=decision['relations'], roles=decision['roles'])
+            expected['relations'] = copy.deepcopy(expected['relations'])
+            for index, relation in enumerate(expected['relations']):
+                if S.relation_is_program_advising(relation, programme_groups):
+                    if relation.get('weak') != 'program_adviser':
+                        derived_programme_annotations.append(dict(pi=key[0], person=key[1], relation=index,
+                                                                  rule='R-STU-09', weak='program_adviser'))
+                    relation['weak'] = 'program_adviser'
             expected.setdefault('corrections', []).append(dict(action=decision['action'], reason=decision['reason'], evidence=decision.get('evidence')))
         checks.append(dict(pi=key[0], person=key[1], action=decision['action'],
                            expected_after_sha256=digest(expected) if expected else None,
@@ -88,6 +97,8 @@ def main():
                   original_gather_count=len(baseline_gather), proposed_gather_count=len(after),
                   preexisting_gather_only_pairs=[dict(pi=k[0], person=k[1]) for k in sorted(set(baseline_gather) - set(before))],
                   correction_checks=checks, unrelated_changes=unrelated_changes, dropped=dropped,
+                  derived_programme_annotations=derived_programme_annotations,
+                  programme_adviser_groups=[list(group) for group in sorted(programme_groups)],
                   pending_source_judgments=proposal['pending'], scientific_inputs_changed=False,
                   native_written=False, network_used=False,
                   qualification='The real original and proposed gather/correction guards ran against a scratch-only shared-file substitution. Preexisting raw candidates excluded later by the native weak-link cleanup are compared to their original gather postimages, never counted as new accepted members. Projected native counts omit exactly those preexisting candidates; final native conservation must recheck the real link cleanup. This is a replay, not source approval or a native build; no papers or links were rebuilt.')

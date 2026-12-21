@@ -95,6 +95,23 @@ def point_source(source, metadata, raw):
     return result
 
 
+def episode_source(source):
+    """Expose actual LTI card text to the existing programme-adviser reader.
+
+    Keep the independently checked literal HTML and byte excerpts alongside
+    its normalized visible text. Tags must not hide programme/adviser labels.
+    """
+    result = copy.deepcopy(source)
+    if (result.get('kind', '').startswith('independent_LTI') and
+            result.get('quote_basis') == 'literal_original_HTML_byte_excerpts_joined_by_editorial_ellipsis'):
+        literal = result['quote']
+        result['quote'] = re.sub(r'\s+', ' ', BeautifulSoup(literal, 'html.parser').get_text(' ', strip=True)).strip()
+        result['original_literal_html_quote'] = literal
+        result['quote_basis'] = ('Normalized visible text of the independently verified literal HTML excerpts. '
+                                 'Original HTML, byte offsets and editorial excerpt separators remain attached; no labels are added.')
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ('inventory', 'metadata', 'source-facts', 'guards', 'out'):
@@ -207,7 +224,7 @@ def main():
                     for episode in episode_facts.get(key, []):
                         if episode['original_sha256'] != sha:
                             continue
-                        proof = copy.deepcopy(episode['source'])
+                        proof = episode_source(episode['source'])
                         level = {'phd_alumnus': 'phd', 'phd_student': 'phd', 'masters_alumnus': 'masters',
                                  'masters_student': 'masters'}.get(episode['role'], episode['role'])
                         replacement = dict(type='researched_advising' if 'advis' in episode['relationship'] else 'researched_membership',
