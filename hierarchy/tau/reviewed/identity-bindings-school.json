@@ -3102,5 +3102,59 @@
    }
   ],
   "why_openalex": "Reviewed PI field, full byline names, school authorship and ORCID/bibliographic context. unique name match under family name and first given name among the school's OpenAlex authors: 21 school works 2016-2026, raw names ['Roni Katzir', 'Katzir, Roni', 'RONI KATZIR'], ORCID ['0000-0002-0241-1896'], venues ['Linguistic Inquiry', 'Journal of Language Modelling', 'Behavioral and Brain Sciences', 'Syntax']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)"
+ },
+ "Ilana Dubovi": {
+  "openalex": [
+   "https://openalex.org/A5071261609"
+  ],
+  "why_openalex": "2026-12-21 batchB strict default-bind identity protocol: one full-name candidate, one source ORCID (0000-0002-7087-856X), 7 original own-author school records across listing years [2024, 2026]. Original source bytes and current canonical author profile independently replayed. Identity only: every paper still passes normal affiliation, appointment, genre and edition rules.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4390666154",
+    "sha256": "bae4cb0d390476a83e094833419536feab95bd413cf8510bfb05067e8fcf06c4",
+    "quote": "Ilana Dubovi | Nursing Department, The Stanley Steyer School of Health Professions, Faculty of Medicine, Tel Aviv University, Tel Aviv-Yafo, Israel",
+    "observed": "2024-01-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/tau/raw/openalex-sweep.sqlite",
+    "source_year": 2024,
+    "source_page": 0
+   },
+   {
+    "url": "https://api.openalex.org/works/W7128474725",
+    "sha256": "a7fb929400a11d78d719443edcac399dd18117d27c173e0b71f00c59ff1845e5",
+    "quote": "Ilana Dubovi | Department of Nursing Sciences, Gray Faculty of Medical & Health Sciences, Tel Aviv University, Tel Aviv-Yafo, Israel",
+    "observed": "2026-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/tau/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 6
+   }
+  ],
+  "identity_evidence": [
+   {
+    "kind": "ladder_faculty",
+    "url": "https://cris.tau.ac.il/en/persons/ilana-dubovi/",
+    "sha256": "97cf67149d0bb3a008ea57cc1feca7673892116dfb9ae0c3b951357eab853848",
+    "quote": "Ilana Dubovi Doctor Senior Lecturer , Faculty of Medicine , Department of Nursing sciences",
+    "observed": "2026-12-03T22:15:57",
+    "role": "source-stated ordinary professor or explicitly equivalent local academic rank",
+    "cs_related": {
+     "dblp": [],
+     "dblp_window": 0,
+     "openalex": [
+      "https://openalex.org/A5071261609"
+     ],
+     "share": 0.29
+    }
+   },
+   {
+    "url": "https://api.openalex.org/authors/A5071261609",
+    "sha256": "3b60ea081c6a2238e555d9a9ca23a61d6997575e04a414d6f89127de2acc7f8d",
+    "quote": "Ilana Dubovi | https://orcid.org/0000-0002-7087-856X",
+    "source_cache": "/n/fs/resemble/homogenizing-science/reports/paper-gaps100b-20261221/tau-fresh.sqlite",
+    "source_table": "profiles",
+    "reviewed_by": "codex-paper-gaps100b-20261221"
+   }
+  ],
+  "reviewed_by": "codex-paper-gaps100b-20261221",
+  "reviewed_on": "2026-12-21"
  }
 }

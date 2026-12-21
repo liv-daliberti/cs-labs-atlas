@@ -2892,5 +2892,60 @@
     }
    ]
   }
+ },
+ "姚鹏晖": {
+  "openalex": [
+   "https://openalex.org/A5022043412"
+  ],
+  "why_openalex": "2026-12-21 batchB strict default-bind identity protocol: one full-name candidate, one source ORCID (0000-0002-4104-2069), 24 original own-author school records across listing years [2018, 2021, 2022, 2023, 2024, 2025, 2026]. Original source bytes and current canonical author profile independently replayed. Identity only: every paper still passes normal affiliation, appointment, genre and edition rules.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2808949610",
+    "sha256": "cd8bc0cac7b8459829e7741349ad03ab1e206bb4d2b560b6e71c7caf532d28d4",
+    "quote": "Penghui Yao | Nanjing University, China",
+    "observed": "2018-06-20",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2018,
+    "source_page": 18
+   },
+   {
+    "url": "https://api.openalex.org/works/W3166728854",
+    "sha256": "87d209ab39b26ea020b1d860bfc52b2075ce519ad9f3ecf8195ef5fe49ca412d",
+    "quote": "Penghui Yao | Institute for Quantum Computing (IQC), University of Waterloo, Waterloo, ON, Canada; Perimeter Institute for Theoretical Physics (PI), Waterloo, ON, Canada; State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2021-06-08",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2021,
+    "source_page": 21
+   },
+   {
+    "url": "https://api.openalex.org/works/W3170786875",
+    "sha256": "636cbd71d5106eb25ec8d2d8c6027668e50a2df137de42ce73cc7c474014be6a",
+    "quote": "Penghui Yao | Nanjing University, China",
+    "observed": "2022-06-09",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2022,
+    "source_page": 0
+   }
+  ],
+  "identity_evidence": [
+   {
+    "kind": "ladder_faculty",
+    "url": "https://web.archive.org/web/20181010013521id_/http://cs.nju.edu.cn:80/1651/list.htm",
+    "sha256": "c56cb7126ff3f2b0aca3c75045dd62a61c472e247e0d8e78c3fa55db77862543",
+    "quote": "姚鹏晖（博士） [...] 副教授",
+    "observed": "20181010013521",
+    "role": ""
+   },
+   {
+    "url": "https://api.openalex.org/authors/A5022043412",
+    "sha256": "c9dd4d6668dacaec5f4f4e4d34d6e4602d4838ea75124470aa5c38187ec13294",
+    "quote": "Penghui Yao | https://orcid.org/0000-0002-4104-2069",
+    "source_cache": "/n/fs/resemble/homogenizing-science/reports/paper-gaps100b-20261221/nju-fresh.sqlite",
+    "source_table": "profiles",
+    "reviewed_by": "codex-paper-gaps100b-20261221"
+   }
+  ],
+  "reviewed_by": "codex-paper-gaps100b-20261221",
+  "reviewed_on": "2026-12-21"
  }
 }

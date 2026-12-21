@@ -3233,5 +3233,60 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/umass/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Mohit N. Iyyer": {
+  "openalex": [
+   "https://openalex.org/A5082767919"
+  ],
+  "why_openalex": "2026-12-21 batchB strict default-bind identity protocol: one full-name candidate, one source ORCID (0000-0001-7340-0804), 63 original own-author school records across listing years [2019, 2020, 2021, 2022, 2023, 2024, 2025]. Original source bytes and current canonical author profile independently replayed. Identity only: every paper still passes normal affiliation, appointment, genre and edition rules.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2932376173",
+    "sha256": "d3f0c518ffa587815e91628fc1dc9fc734ac80b365da56e10e0440a1ca37ca5d",
+    "quote": "Mohit Iyyer | College of Information and Computer Sciences University of Massachusetts Amherst",
+    "observed": "2019-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/umass/raw/openalex-sweep.sqlite",
+    "source_year": 2019,
+    "source_page": 4
+   },
+   {
+    "url": "https://api.openalex.org/works/W3028892299",
+    "sha256": "3e507844c1bf57c2d1f482f22127eda7281c1bf4aa08f8a92d9b5df94d0056f1",
+    "quote": "Mohit Iyyer | University of Massachusetts Amherst, Amherst Center, United States",
+    "observed": "2020-05-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/umass/raw/openalex-sweep.sqlite",
+    "source_year": 2020,
+    "source_page": 9
+   },
+   {
+    "url": "https://api.openalex.org/works/W3134521268",
+    "sha256": "c5094f70b3438b3479777aa823d9fb84521bbc0ea8fea0019ed35f6858f6a0e9",
+    "quote": "Mohit Iyyer | University of Massachusetts Amherst , ♦ Google Research; Google,,,,,",
+    "observed": "2021-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/umass/raw/openalex-sweep.sqlite",
+    "source_year": 2021,
+    "source_page": 6
+   }
+  ],
+  "identity_evidence": [
+   {
+    "kind": "ladder_faculty",
+    "url": "https://catalog.umass.edu/undergradguide/2019-2020/Page15354.html",
+    "sha256": "2c32e802ede049c74c4668a2d7157e68d9a3df628fd01717eb1f3a1f4fa2dfa0",
+    "quote": "Mohit N. Iyyer [...] Assistant Professor",
+    "observed": "20190701",
+    "role": ""
+   },
+   {
+    "url": "https://api.openalex.org/authors/A5082767919",
+    "sha256": "001dcf2f9abe1439689458d7b69aa3bbe00cc9b5a548e08bd6d9243c712c76cd",
+    "quote": "Mohit Iyyer | https://orcid.org/0000-0001-7340-0804",
+    "source_cache": "/n/fs/resemble/homogenizing-science/reports/paper-gaps100b-20261221/umass-fresh.sqlite",
+    "source_table": "profiles",
+    "reviewed_by": "codex-paper-gaps100b-20261221"
+   }
+  ],
+  "reviewed_by": "codex-paper-gaps100b-20261221",
+  "reviewed_on": "2026-12-21"
  }
 }

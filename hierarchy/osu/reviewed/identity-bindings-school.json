@@ -152,5 +152,68 @@
       "scope": "Only the existing native osu_fac_hyunwoo-park Fisher College accepted source record; inherited DBLP72/564-3 is evidenced, not assigned from a same-name candidate. No OpenAlex/person merge/period/paper/student decision.",
       "source_only_admission_is_separate_from_provider_identity": true
     }
+  },
+  "Matthew T. Pratola": {
+    "openalex": [
+      "https://openalex.org/A5017663051"
+    ],
+    "why_openalex": "2026-12-21 batchB strict default-bind identity protocol: one full-name candidate, one source ORCID (0000-0003-4146-2861), 9 original own-author school records across listing years [2021, 2022, 2023, 2024]. Original source bytes and current canonical author profile independently replayed. Identity only: every paper still passes normal affiliation, appointment, genre and edition rules.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W3198126803",
+        "sha256": "9a7ee91a3cae321b1c29c7774d4ea5cf9913e1a0b99626222cddc852f6eb1236",
+        "quote": "Pratola, Matthew T. | Department of Statistics The Ohio State University Cockins Hall 1958 Neil Ave. Columbus , OH 43210",
+        "observed": "2021-01-04",
+        "source": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+        "source_year": 2021,
+        "source_page": 43
+      },
+      {
+        "url": "https://api.openalex.org/works/W3182190454",
+        "sha256": "d5a144957009eb935f630af845d1ecbe31af33c98ea04611d6c2177da0010b88",
+        "quote": "Matthew T. Pratola | Department of Statistics, The Ohio State University, Columbus, OH, USA",
+        "observed": "2022-09-29",
+        "source": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+        "source_year": 2022,
+        "source_page": 0
+      },
+      {
+        "url": "https://api.openalex.org/works/W4313910281",
+        "sha256": "e5da228a2d6e8758e6902f75aad00509c127bd393d6b992f9ff7319e46a3fd7b",
+        "quote": "Pratola, Matthew T. | The Ohio State University",
+        "observed": "2023-01-01",
+        "source": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+        "source_year": 2023,
+        "source_page": 2
+      }
+    ],
+    "identity_evidence": [
+      {
+        "kind": "ladder_faculty",
+        "url": "https://web.archive.org/web/20210104225552id_/https://stat.osu.edu/people",
+        "sha256": "8a35e718620a1842f72f9c7551389e5da39e7377adc5c61b8b98487c5d5a54d5",
+        "quote": "Matthew Pratola Associate Professor of Statistics ",
+        "observed": "20210104225552",
+        "role": "professor title on the unit faculty listing",
+        "cs_related": {
+          "dblp": [],
+          "dblp_window": 0,
+          "openalex": [
+            "https://openalex.org/A5017663051"
+          ],
+          "share": 0.542
+        }
+      },
+      {
+        "url": "https://api.openalex.org/authors/A5017663051",
+        "sha256": "fc742e0f9537a4ac1af46ec18ccb6d5a1af694ebce262cec0c6032d4439f8654",
+        "quote": "Matthew T. Pratola | https://orcid.org/0000-0003-4146-2861",
+        "source_cache": "/n/fs/resemble/homogenizing-science/reports/paper-gaps100b-20261221/osu-fresh.sqlite",
+        "source_table": "profiles",
+        "reviewed_by": "codex-paper-gaps100b-20261221"
+      }
+    ],
+    "reviewed_by": "codex-paper-gaps100b-20261221",
+    "reviewed_on": "2026-12-21"
   }
 }

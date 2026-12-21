@@ -3238,5 +3238,60 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uci/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Bo Ruberg": {
+  "openalex": [
+   "https://openalex.org/A5069211289"
+  ],
+  "why_openalex": "2026-12-21 batchB strict default-bind identity protocol: one full-name candidate, one source ORCID (0000-0003-2759-7233), 14 original own-author school records across listing years [2019, 2020, 2021, 2022, 2025]. Original source bytes and current canonical author profile independently replayed. Identity only: every paper still passes normal affiliation, appointment, genre and edition rules.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2921332213",
+    "sha256": "4c575c60a99805cc26ce6ee86de990248eb4863de13c2b55b370432963e5481b",
+    "quote": "Bonnie Ruberg | Department of Informatics, University of California, Irvine, Irvine, CA, USA",
+    "observed": "2019-03-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/uci/raw/openalex-sweep.sqlite",
+    "source_year": 2019,
+    "source_page": 6
+   },
+   {
+    "url": "https://api.openalex.org/works/W3029216170",
+    "sha256": "46029faa779cf8dcc4f089b15b013ba3ffd5403c5e786ce6453f647fbc62c0ce",
+    "quote": "Bonnie Ruberg | University of California, Irvine, Irvine, CA, USA",
+    "observed": "2020-04-21",
+    "source": "/n/fs/resemble/homogenizing-science/schools/uci/raw/openalex-sweep.sqlite",
+    "source_year": 2020,
+    "source_page": 13
+   },
+   {
+    "url": "https://api.openalex.org/works/W3170373050",
+    "sha256": "1a96ba060d1dac8a6ba0835b0f9cad4a398351586f5dddc017d3e088f2d6fe2b",
+    "quote": "Bonnie Ruberg | Department of Film and Media Studies, University of California, Irvine, USA",
+    "observed": "2021-06-14",
+    "source": "/n/fs/resemble/homogenizing-science/schools/uci/raw/openalex-sweep.sqlite",
+    "source_year": 2021,
+    "source_page": 17
+   }
+  ],
+  "identity_evidence": [
+   {
+    "kind": "ladder_faculty",
+    "url": "https://web.archive.org/web/20251002205307id_/https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/",
+    "sha256": "c67a673b67d6f3bac2c158306d022b004ce658410fe4b83fc960fba4fc134957",
+    "quote": "Bo Ruberg [...] Professor [...] Film and Media Studies [...] Informatics",
+    "observed": "20251002205307",
+    "role": "Informatics"
+   },
+   {
+    "url": "https://api.openalex.org/authors/A5069211289",
+    "sha256": "65eef8fcc338ef7b603d97116a470da2846b7f699f19eff7a1e375480f28148f",
+    "quote": "Bonnie Ruberg | https://orcid.org/0000-0003-2759-7233",
+    "source_cache": "/n/fs/resemble/homogenizing-science/reports/paper-gaps100b-20261221/uci-fresh.sqlite",
+    "source_table": "profiles",
+    "reviewed_by": "codex-paper-gaps100b-20261221"
+   }
+  ],
+  "reviewed_by": "codex-paper-gaps100b-20261221",
+  "reviewed_on": "2026-12-21"
  }
 }
