@@ -69,7 +69,7 @@ def academic_fields(raw):
     if match:
         tail = rendered[match.start():]
         # The post-abstract committee section contains names/roles. End at admin head/dean.
-        stop = re.search(r'\b(?:Head,|Dean,|Dean of|Department Head|Interim Dean)', tail)
+        stop = re.search(r'\b(?:Head,|Dean,|Dean of|Department Head|Interim Dean)', tail, re.I)
         committee = tail[:stop.start()].strip() if stop else tail[:1200].strip()
         if len(committee) > 1200:
             committee = None
@@ -77,7 +77,7 @@ def academic_fields(raw):
     if committee:
         previous = re.sub(r'^Thesis\s+Committee\s*:\s*', '', committee, flags=re.I)
         start = 0
-        for chair in re.finditer(r'\((Co[-\s]?)?Chair\)', previous, re.I):
+        for chair in re.finditer(r'\((Co[-\s]?)?(?:C\s*hair|Advis[oe]r)(?:\s*,[^)]*)?\)', previous, re.I):
             name = previous[start:chair.start()].strip(' ,;')
             chairs.append(dict(literal_name=name, literal_role=chair[0]))
             start = chair.end()
@@ -89,9 +89,9 @@ def academic_fields(raw):
                 literal_academic_front_matter=prefix, literal_degree_labels=label_matches,
                 neutral_role=role, printed_academic_dates=printed_dates,
                 printed_year_candidates=years, literal_committee_metadata=committee,
-                literal_chair_cochair_fields=chairs, ordinary_committee_not_adviser=True,
+                literal_chair_cochair_fields=chairs, chair_field_includes_explicit_Advisor_CoAdvisor=True, ordinary_committee_not_adviser=True,
                 quote_checks=quote_checks,
-                qualification='Academic issue/thesis metadata event only; not programme start/span, unique conferral, repository capture time or current role. Only literal Chair/Co-Chair may support an adviser event; ordinary committee membership is not personal advising.')
+                qualification='Academic issue/thesis metadata event only; not programme start/span, unique conferral, repository capture time or current role. Only literal Chair/Co-Chair/Advisor/Co-Advisor may support an adviser event; ordinary committee membership is not personal advising.')
 
 
 def main():
