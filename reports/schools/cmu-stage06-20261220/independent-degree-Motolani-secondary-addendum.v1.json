@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "school": "cmu",
+  "reviewer": "codex-cmu-homes-review-20261220",
+  "reviewed_on": "2026-12-21T02:30:44.014881+00:00",
+  "decision": "one_exact_secondary_provenance_journal_disposition_no_new_episode",
+  "proposal_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/proposed-degree-episode-repairs.combined.v3.json",
+    "sha256": "9f8ef739216f826719f29f12aba2c9135074ddeedb5787282bcbaa5e361abc6d"
+  },
+  "native_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cmu-stage06-20261220/candidate/school-data/cmu/derived/students.json",
+    "sha256": "e992724e122bfd4ce6f7ba1c80cfd9c0970e69b234bc7c6ac25cbfebd46d61d5"
+  },
+  "cases": [
+    {
+      "pi": "Robert E Kass",
+      "person": "cmu_person_36d5753f5505a0eecc1f",
+      "name": "Motolani Olarinre",
+      "before_native_sha256": "a147c03c1e958c9d148a0f76717e63ac3770fa445c6956edfe0cb16a7138f438",
+      "source_judgments": [
+        {
+          "original_sha256": "1c7f86347a4e41fc5322bbde838802233c614bea829875174944d8008529d0d1",
+          "disposition": "journal_only_secondary_legacy_MLD_JSON_reference_no_additional_student_year",
+          "original_native_source_object": {
+            "url": "https://ml.cmu.edu/peopleindexes/alumni-phd-index.v1.json",
+            "sha256": "1c7f86347a4e41fc5322bbde838802233c614bea829875174944d8008529d0d1",
+            "observedAt": "2026-10-17T18:46:06.263825+00:00",
+            "capture": null,
+            "quote": "{\"id\": \"molarinr\", \"n\": \"Motolani Olarinre\", \"href\": \"https://ml.cmu.edu/people/alumni-phd-people/molarinr\", \"advisor\": \"Robert Kass\", \"degree\": \"PhD in Statistics & Machine Learning, 2025\"}",
+            "kind": "official_MLD_named_JSON_record",
+            "sourceDatabase": "/n/fs/similarity/maxent-grpo/.research-sweeps/claude-cmu-20261017/raw/pages_people_current.sqlite",
+            "recordPointer": "data/205",
+            "date": "2026-10-17T18:46:06.263825+00:00"
+          },
+          "original_native_relation_index": 0,
+          "literal_old_normalized_record": {
+            "id": "molarinr",
+            "n": "Motolani Olarinre",
+            "href": "https://ml.cmu.edu/people/alumni-phd-people/molarinr",
+            "advisor": "Robert Kass",
+            "degree": "PhD in Statistics & Machine Learning, 2025"
+          },
+          "secondary_raw_original_independently_reverified": false,
+          "qualification": "Preserve this exact previously recorded secondary reference and full native preimage in the immutable repair journal. It supplies no new2026 student year, current/alumnus status or new2025 degree point in this closeout. A separately read exact2019 official person/adviser source retains the positive native association; no absence or history deletion is inferred."
+        }
+      ],
+      "source_episodes": [],
+      "unresolved": [],
+      "retained_positive_own_PI_source_fact_binding": {
+        "path": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/independent-2019-mld-roster-source-addendum.json",
+        "sha256": "fda099fb2ee687b792efd414f1660ec1d230d954d6fb503e8a27105c93c1e982",
+        "source_sha256": "b37ef6db26759e39b0a341576a89b0770b6a03cda453153df07919345207dfb1",
+        "literal_person_local_metadata": "Motolani Olarinre Contact Address 5000 Forbes Avenue Pittsburgh, PA 15213 Bio New Jersey Institute of Technology MS in Computational Biology Advisor: Robert Kass",
+        "role": "phd",
+        "years": [
+          2019
+        ],
+        "year_basis": "2019_archive_observation_not_capture_year",
+        "independently_read_again": true
+      },
+      "no_new_year_or_PI_identity_claim": true,
+      "no_pair_drop_approved": true
+    }
+  ],
+  "counts": {
+    "native_pairs": 1,
+    "secondary_references_journaled": 1,
+    "new_student_episodes": 0,
+    "positive_2019_source_reverified": 1,
+    "pair_drops_approved": 0
+  },
+  "scientific_native_identity_or_audit_writes": false,
+  "exact_mutation_approved": false
+}
