@@ -947,6 +947,13 @@ same repair board, including paper-link findings and identity holds. Group
 related findings into one investigated cause. This does not change the
 scientific evidence requirements or make unreadable sources negative evidence.
 
+For store-sourced schools, the environment preflight and seal compare the
+actual candidate's reviewed files and shared-school slices with the evidence
+store. A mismatch stops sealing before any native work. Preserve both versions,
+diagnose their scientific differences and review the combined repair effects
+before recording decisions and regenerating the views; do not blindly sync an
+unexpected population change or discard authoritative observations.
+
 The initial source pass should cover complete eligible rosters, not aim to add
 one student to each empty lab. Toronto's November 14 repair deliberately added
 30 relationships to improve the number of covered PIs; the final recall gate

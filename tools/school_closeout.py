@@ -190,10 +190,19 @@ def source_preflight(school, evaluate=None):
     return results
 
 
+def evidence_view_findings(school):
+    """Check the actual candidate against its scientific source before building."""
+    import evidence_store as E
+    if E.source_of(school) != 'store':
+        return []
+    return E.check_view(school, root=P.CODE)
+
+
 def environment_preflight(school, tests=False):
     """Find missing build inputs and test prerequisites before spending a job."""
     from pihier import preflight
     findings = [f'{path}: {why}' for path, why in preflight.problems(school)]
+    findings.extend(evidence_view_findings(school))
     if tests:
         import data_dictionary
         git = subprocess.run(['git', '-C', str(CODE), 'rev-parse', '--is-inside-work-tree'],
@@ -321,6 +330,10 @@ def seal_run(school, directory, repairs, through=None):
     elif S.get(school).get('status') != 'onboarding':
         raise ValueError('Closeout writes only onboarding schools')
     preflight.check(school)
+    view_findings = evidence_view_findings(school)
+    if view_findings:
+        raise ValueError('Candidate differs from its scientific evidence store; reconcile and review the source inputs before sealing: '
+                         + '; '.join(view_findings))
     sources = source_preflight(school)
     failed = [stage for stage, result in sources.items() if result.get('gate') not in ('pass', 'waived')]
     if failed:

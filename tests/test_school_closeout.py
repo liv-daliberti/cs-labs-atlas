@@ -455,6 +455,41 @@ def test_environment_preflight_catches_the_three_expensive_suite_setup_failures(
     assert any('lexicon' in value for value in result['findings'])
 
 
+def test_store_view_drift_stops_sealing_before_repairs_or_native_work(tmp_path, monkeypatch):
+    import evidence_store as E
+    import school_config as S
+    from pihier import preflight
+    candidate = tmp_path / 'candidate'
+    monkeypatch.setattr(C.P, 'CODE', candidate)
+    monkeypatch.setattr(S, 'get', lambda school: {'status': 'onboarding'})
+    monkeypatch.setattr(preflight, 'check', lambda school: None)
+    monkeypatch.setattr(preflight, 'problems', lambda school: [])
+    monkeypatch.setattr(E, 'source_of', lambda school: 'store')
+    seen = []
+
+    def drift(school, root=None):
+        seen.append((school, root))
+        return ['labpage-evidence.json differs: candidate has one group, source has 347']
+
+    monkeypatch.setattr(E, 'check_view', drift)
+    monkeypatch.setattr(C, 'source_preflight', lambda school: pytest.fail('Checked gates despite known source drift'))
+    monkeypatch.setattr(C, 'repair_cases', lambda *args: pytest.fail('Hashed repairs despite known source drift'))
+    result = C.environment_preflight('cmu')
+    assert not result['ready'] and '347' in result['findings'][0]
+    directory = tmp_path / 'run'
+    with pytest.raises(ValueError, match='reconcile and review'):
+        C.seal_run('cmu', directory, tmp_path / 'repairs.json')
+    assert seen == [('cmu', candidate), ('cmu', candidate)]
+    assert not directory.exists()
+
+
+def test_json_sourced_preflight_does_not_require_an_evidence_store(monkeypatch):
+    import evidence_store as E
+    monkeypatch.setattr(E, 'source_of', lambda school: 'json')
+    monkeypatch.setattr(E, 'check_view', lambda *args, **kwargs: pytest.fail('JSON source needs no store'))
+    assert C.evidence_view_findings('u') == []
+
+
 def test_stage06_draw_refuses_to_write_a_canonical_audit_store(case, monkeypatch):
     import evidence_store as E
     import stage_audit as A
