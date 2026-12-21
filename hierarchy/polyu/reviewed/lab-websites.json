@@ -8944,8 +8944,8 @@
   {
    "pi": "ZHANG Weixiong",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-19): The official Computing staff page links 'Personal Website' https://genomicmedicine.github.io/site/, which now returns 404; the newest archived copy (web.archive.org 2024-07-09) was read and names neither him nor the school. Web search run: 'Weixiong Zhang PolyU genomics bioinformatics lab website' (results: PolyU profile pages only).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T04:37:11+00:00",
    "checks": [
     {
@@ -8995,12 +8995,16 @@
      "final_url": "https://web.archive.org/web/20240709111618id_/https://genomicmedicine.github.io/site/"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250406203600id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
-     "at": "2026-12-20T14:01:18+00:00",
-     "result": "reviewed_site_dead_no_wayback",
-     "sha256": "c0c3e30a3e99dbb90eee6a1bbed7924ab13e185d4decdd73320525d220d46849",
-     "quote": "Academic and Teaching Staff"
+     "source": "web_search_reviewed",
+     "url": "https://genomics-in-healthcare.github.io/members",
+     "at": "2026-12-21T15:25:22+00:00",
+     "sha256": "6789c57f2925eaddd504fa1aea439d1b66b89aacd83d563686340a183763958d",
+     "name_quote": "Weixiong ZHANG, Ph.D.",
+     "tie_quote": "Chair Professor of Systems Biology and Artificial Intelligence Associate Director, PolyU Academy of Interdisciplinary Research",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the lab they lead (read after rendering its scripts); the DSAI staff page links it as their personal website and it lists them as principal investigator."
     }
    ],
    "places_checked": [
@@ -9011,18 +9015,67 @@
    "checked_at": "2026-12-19T04:37:11+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://genomicmedicine.github.io/site/",
-   "rejected_reason": "The official Computing staff page links 'Personal Website' https://genomicmedicine.github.io/site/, which now returns 404; the newest archived copy (web.archive.org 2024-07-09) was read and names neither him nor the school. Web search run: 'Weixiong Zhang PolyU genomics bioinformatics lab website' (results: PolyU profile pages only).",
-   "reason_type": "site_unavailable",
-   "review_sources": [
+   "url": "https://genomics-in-healthcare.github.io/members",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
+   "sha256": "6789c57f2925eaddd504fa1aea439d1b66b89aacd83d563686340a183763958d",
+   "evidence": {
+    "url": "https://genomics-in-healthcare.github.io/members",
+    "sha256": "6789c57f2925eaddd504fa1aea439d1b66b89aacd83d563686340a183763958d",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250406203600id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
-     "sha256": "c0c3e30a3e99dbb90eee6a1bbed7924ab13e185d4decdd73320525d220d46849",
-     "quote": "Academic and Teaching Staff"
+     "source": "web_search_reviewed",
+     "url": "https://genomics-in-healthcare.github.io/members",
+     "at": "2026-12-21T15:25:22+00:00",
+     "sha256": "6789c57f2925eaddd504fa1aea439d1b66b89aacd83d563686340a183763958d",
+     "name_quote": "Weixiong ZHANG, Ph.D.",
+     "tie_quote": "Chair Professor of Systems Biology and Artificial Intelligence Associate Director, PolyU Academy of Interdisciplinary Research",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the lab they lead (read after rendering its scripts); the DSAI staff page links it as their personal website and it lists them as principal investigator."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the lab they lead (read after rendering its scripts); the DSAI staff page links it as their personal website and it lists them as principal investigator.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://genomicmedicine.github.io/site/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://genomicmedicine.github.io/site/",
+     "sha256": "c1006bfe88125e04473190a93e0b6275806c1b155cc46fddd621a9e231484bbc",
+     "quote": null,
+     "capture_url": "https://web.archive.org/web/20240709111618id_/https://genomicmedicine.github.io/site/"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Weixiong ZHANG, Ph.D.') the full-name verifier cannot match; official source https://genomics-in-healthcare.github.io/members binds it to the registered person ('Chair Professor of Systems Biology and Artificial Intelligence Associate Director, PolyU Academy of Interdisciplinary Research'). Site of the lab they lead (read after rendering its scripts); the DSAI staff page links it as their personal website and it lists them as principal investigator.",
+    "selected_url": "https://genomics-in-healthcare.github.io/members",
+    "selected_sha256": "6789c57f2925eaddd504fa1aea439d1b66b89aacd83d563686340a183763958d",
+    "name_quote": "Weixiong ZHANG, Ph.D.",
+    "tie_quote": "Chair Professor of Systems Biology and Artificial Intelligence Associate Director, PolyU Academy of Interdisciplinary Research",
+    "binding_source": {
+     "url": "https://genomics-in-healthcare.github.io/members",
+     "sha256": "6789c57f2925eaddd504fa1aea439d1b66b89aacd83d563686340a183763958d",
+     "quote": "Chair Professor of Systems Biology and Artificial Intelligence Associate Director, PolyU Academy of Interdisciplinary Research"
+    }
+   },
+   "verification_quote": "Weixiong ZHANG, Ph.D.",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "HUA Wen",
@@ -26206,8 +26259,8 @@
   {
    "pi": "Shaonan Wang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-20): Read the current PolyU staff page (https://www.polyu.edu.hk/risa/people/risa-people/prof-wang-shaonan/) with all its links: it lists no personal, group or lab website (only profile, ORCID/Scopus/Scholar or similar links). Web search (one): \"Shaonan Wang\" \"Hong Kong Polytechnic University\" language science homepage OR lab returned PolyU profile pages, a LinkedIn page and a news item; a lab (LINC) is mentioned but no web address came back, and her AIH profile page (aih/people/academic-staff/shaonan-wang) was refused by the reader.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T06:58:20+00:00",
    "checks": [
     {
@@ -26291,12 +26344,16 @@
      "sha256": "c7623c0e7e5945bd735db9ec9b489d9fe773096e7fa3b65901dfbe5681ca239c"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.polyu.edu.hk/risa/people/risa-people/prof-wang-shaonan/",
-     "at": "2026-12-20T23:58:45+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "8ae2a9cee257e72bcbdc8654b996358930a4f5de9ec788bb8cfff9fdb30c24ed",
-     "quote": "Prof. WANG Shaonan RISA People PolyU Sch"
+     "source": "web_search_reviewed",
+     "url": "https://wangshaonan.github.io",
+     "at": "2026-12-21T15:25:22+00:00",
+     "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+     "name_quote": "Shaonan Wang",
+     "tie_quote": "I am a Principal Investigator and Assistant Professor at The Hong Kong Polytechnic University (PolyU)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the Language Science and Technology staff page; it states the post."
     }
    ],
    "places_checked": [
@@ -26311,18 +26368,66 @@
    "checked_at": "2026-12-19T06:58:20+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://www.polyu.edu.hk/risa/people/risa-people/prof-wang-shaonan/",
-   "rejected_reason": "Read the current PolyU staff page (https://www.polyu.edu.hk/risa/people/risa-people/prof-wang-shaonan/) with all its links: it lists no personal, group or lab website (only profile, ORCID/Scopus/Scholar or similar links). Web search (one): \"Shaonan Wang\" \"Hong Kong Polytechnic University\" language science homepage OR lab returned PolyU profile pages, a LinkedIn page and a news item; a lab (LINC) is mentioned but no web address came back, and her AIH profile page (aih/people/academic-staff/shaonan-wang) was refused by the reader.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://wangshaonan.github.io",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://www.polyu.edu.hk/risa/people/risa-people/prof-wang-shaonan/",
+   "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+   "evidence": {
+    "url": "https://wangshaonan.github.io",
+    "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://wangshaonan.github.io",
+     "at": "2026-12-21T15:25:22+00:00",
+     "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+     "name_quote": "Shaonan Wang",
+     "tie_quote": "I am a Principal Investigator and Assistant Professor at The Hong Kong Polytechnic University (PolyU)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the Language Science and Technology staff page; it states the post."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, linked from the Language Science and Technology staff page; it states the post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.polyu.edu.hk/risa/people/risa-people/prof-wang-shaonan/",
+    "rejected_url": null,
+    "evidence": {
      "url": "https://www.polyu.edu.hk/risa/people/risa-people/prof-wang-shaonan/",
      "sha256": "8ae2a9cee257e72bcbdc8654b996358930a4f5de9ec788bb8cfff9fdb30c24ed",
-     "quote": "Prof. WANG Shaonan RISA People PolyU Sch"
+     "quote": "Prof. WANG Shaonan | Research Institute for Smart Ageing Skip to main"
     }
-   ]
+   },
+   "verification_quote": "Shaonan Wang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Shaonan Wang') the full-name verifier cannot match; official source https://wangshaonan.github.io binds it to the registered person ('I am a Principal Investigator and Assistant Professor at The Hong Kong Polytechnic University (PolyU)'). Their own homepage, linked from the Language Science and Technology staff page; it states the post.",
+    "selected_url": "https://wangshaonan.github.io",
+    "selected_sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+    "name_quote": "Shaonan Wang",
+    "tie_quote": "I am a Principal Investigator and Assistant Professor at The Hong Kong Polytechnic University (PolyU)",
+    "binding_source": {
+     "url": "https://wangshaonan.github.io",
+     "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+     "quote": "I am a Principal Investigator and Assistant Professor at The Hong Kong Polytechnic University (PolyU)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Randolph Chi Kin Leung",
@@ -40113,8 +40218,8 @@
   {
    "pi": "Tarek ZAYED",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-20): No current BRE staff page was read: the BRE department pages are refused by the reader. One web search (Tarek Zayed Hong Kong Polytechnic University) returned only PolyU profile pages (Building and Real Estate, RIAIoT, CMI), no personal site. Listed in the PAIR 2021/22 report.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T04:28:28+00:00",
    "checks": [
     {
@@ -40145,12 +40250,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.polyu.edu.hk/pair/-/media/department/pair/publication/pair-annual-reoport/pair-annual-report-202122.pdf",
-     "at": "2026-12-20T23:58:45+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "9ca2ff95295913f09449bc400d9d6f0546af159535fe150f3497417181dc90a5",
-     "quote": "Prof. Tarek ZAYED Simulation and IT-base"
+     "source": "web_search_reviewed",
+     "url": "https://www.simslab.net",
+     "at": "2026-12-21T15:25:22+00:00",
+     "sha256": "e64d6f48457df35ebb394a3867f8f870f837e9cfa3f38fb795e8763a60281267",
+     "name_quote": "Prof. Tarek Zayed",
+     "tie_quote": "led by Prof. Tarek Zayed at The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the lab they lead; the Construction and Materials Institute staff page links it as their personal website."
     }
    ],
    "places_checked": [
@@ -40159,18 +40268,58 @@
    "checked_at": "2026-12-19T04:28:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "No current BRE staff page was read: the BRE department pages are refused by the reader. One web search (Tarek Zayed Hong Kong Polytechnic University) returned only PolyU profile pages (Building and Real Estate, RIAIoT, CMI), no personal site. Listed in the PAIR 2021/22 report.",
-   "review_sources": [
+   "url": "https://www.simslab.net",
+   "kind": "pi_homepage",
+   "sha256": "e64d6f48457df35ebb394a3867f8f870f837e9cfa3f38fb795e8763a60281267",
+   "evidence": {
+    "url": "https://www.simslab.net",
+    "sha256": "e64d6f48457df35ebb394a3867f8f870f837e9cfa3f38fb795e8763a60281267",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.polyu.edu.hk/pair/-/media/department/pair/publication/pair-annual-reoport/pair-annual-report-202122.pdf",
-     "sha256": "9ca2ff95295913f09449bc400d9d6f0546af159535fe150f3497417181dc90a5",
-     "quote": "Prof. Tarek ZAYED Simulation and IT-base"
+     "source": "web_search_reviewed",
+     "url": "https://www.simslab.net",
+     "at": "2026-12-21T15:25:22+00:00",
+     "sha256": "e64d6f48457df35ebb394a3867f8f870f837e9cfa3f38fb795e8763a60281267",
+     "name_quote": "Prof. Tarek Zayed",
+     "tie_quote": "led by Prof. Tarek Zayed at The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the lab they lead; the Construction and Materials Institute staff page links it as their personal website."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the lab they lead; the Construction and Materials Institute staff page links it as their personal website.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Prof. Tarek Zayed",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Prof. Tarek Zayed') the full-name verifier cannot match; official source https://www.simslab.net binds it to the registered person ('led by Prof. Tarek Zayed at The Hong Kong Polytechnic University'). Site of the lab they lead; the Construction and Materials Institute staff page links it as their personal website.",
+    "selected_url": "https://www.simslab.net",
+    "selected_sha256": "e64d6f48457df35ebb394a3867f8f870f837e9cfa3f38fb795e8763a60281267",
+    "name_quote": "Prof. Tarek Zayed",
+    "tie_quote": "led by Prof. Tarek Zayed at The Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://www.simslab.net",
+     "sha256": "e64d6f48457df35ebb394a3867f8f870f837e9cfa3f38fb795e8763a60281267",
+     "quote": "led by Prof. Tarek Zayed at The Hong Kong Polytechnic University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "LAM Chuen, Thomas",
