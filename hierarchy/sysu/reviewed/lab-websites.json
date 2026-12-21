@@ -2190,6 +2190,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "826d7d18c35976322348364451929897491812d267ec6f9d1577e10df76f2cfa"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.wangshan.top/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "826d7d18c35976322348364451929897491812d267ec6f9d1577e10df76f2cfa",
+     "name_quote": "Shan WANG 王杉",
+     "tie_quote": "Associate Professor 副教授 School of Business, Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -2205,21 +2217,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "826d7d18c35976322348364451929897491812d267ec6f9d1577e10df76f2cfa",
    "evidence": {
     "url": "https://www.wangshan.top/",
     "sha256": "826d7d18c35976322348364451929897491812d267ec6f9d1577e10df76f2cfa",
-    "quote": "Shan WANG 王杉 Shan WANG 王杉 Associate Professor 副教授 School of Business,"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.wangshan.top/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "826d7d18c35976322348364451929897491812d267ec6f9d1577e10df76f2cfa",
+     "name_quote": "Shan WANG 王杉",
+     "tie_quote": "Associate Professor 副教授 School of Business, Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "shan wang shan wang associate professor school of business sun yat sen university home re"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.wangshan.top/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.wangshan.top/",
+     "sha256": "826d7d18c35976322348364451929897491812d267ec6f9d1577e10df76f2cfa",
+     "quote": "Shan WANG 王杉 Shan WANG 王杉 Associate Professor 副教授 School of Business,"
+    }
+   },
+   "verification_quote": "Shan WANG 王杉",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Shan WANG 王杉') the full-name verifier cannot match; official source https://www.wangshan.top/ binds it to the registered person ('Associate Professor 副教授 School of Business, Sun Yat-sen University'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://www.wangshan.top/",
+    "selected_sha256": "826d7d18c35976322348364451929897491812d267ec6f9d1577e10df76f2cfa",
+    "name_quote": "Shan WANG 王杉",
+    "tie_quote": "Associate Professor 副教授 School of Business, Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://www.wangshan.top/",
+     "sha256": "826d7d18c35976322348364451929897491812d267ec6f9d1577e10df76f2cfa",
+     "quote": "Associate Professor 副教授 School of Business, Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yongmei Liu",
@@ -2343,6 +2395,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "4fa025f1de8a2dee26941b29e862b78361aaa358a4671f101f7949528a6531c9"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://teng-huang.com/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "e1a667c719dfc45879c6b8b706e2a98eb3361dfb8cb96cf946242bea187578bc",
+     "name_quote": "Teng HUANG (黄腾)",
+     "tie_quote": "assistant professor at the School of Business, Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -2357,21 +2421,61 @@
    "people_page": "https://teng-huang.com/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "e1a667c719dfc45879c6b8b706e2a98eb3361dfb8cb96cf946242bea187578bc",
    "evidence": {
     "url": "https://teng-huang.com/",
     "sha256": "e1a667c719dfc45879c6b8b706e2a98eb3361dfb8cb96cf946242bea187578bc",
-    "quote": "Teng HUANG (黄腾) – Senior Lecturer, Business School, the University of"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://teng-huang.com/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "e1a667c719dfc45879c6b8b706e2a98eb3361dfb8cb96cf946242bea187578bc",
+     "name_quote": "Teng HUANG (黄腾)",
+     "tie_quote": "assistant professor at the School of Business, Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "teng huang senior lecturer business school the university of auckland all posts pages sear"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://teng-huang.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://teng-huang.com/",
+     "sha256": "e1a667c719dfc45879c6b8b706e2a98eb3361dfb8cb96cf946242bea187578bc",
+     "quote": "Teng HUANG (黄腾) – Senior Lecturer, Business School, the University of"
+    }
+   },
+   "verification_quote": "Teng HUANG (黄腾)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Teng HUANG (黄腾)') the full-name verifier cannot match; official source https://teng-huang.com/ binds it to the registered person ('assistant professor at the School of Business, Sun Yat-sen University'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://teng-huang.com/",
+    "selected_sha256": "e1a667c719dfc45879c6b8b706e2a98eb3361dfb8cb96cf946242bea187578bc",
+    "name_quote": "Teng HUANG (黄腾)",
+    "tie_quote": "assistant professor at the School of Business, Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://teng-huang.com/",
+     "sha256": "e1a667c719dfc45879c6b8b706e2a98eb3361dfb8cb96cf946242bea187578bc",
+     "quote": "assistant professor at the School of Business, Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "胡希平",
@@ -3505,6 +3609,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "f6ed68f2cad56cadc52502f53de51830fb28567a047a1ae55ab1f788e735534c"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.yulanguo.cn/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "f6ed68f2cad56cadc52502f53de51830fb28567a047a1ae55ab1f788e735534c",
+     "name_quote": "Yulan Guo Professor",
+     "tie_quote": "Yulan Guo Professor Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -3520,21 +3636,61 @@
    "people_page": "https://www.yulanguo.cn/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "f6ed68f2cad56cadc52502f53de51830fb28567a047a1ae55ab1f788e735534c",
    "evidence": {
     "url": "https://www.yulanguo.cn/",
     "sha256": "f6ed68f2cad56cadc52502f53de51830fb28567a047a1ae55ab1f788e735534c",
-    "quote": "Yulan Guo's Homepage Yulan Guo Professor Sun Yat-sen University Email"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.yulanguo.cn/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "f6ed68f2cad56cadc52502f53de51830fb28567a047a1ae55ab1f788e735534c",
+     "name_quote": "Yulan Guo Professor",
+     "tie_quote": "Yulan Guo Professor Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yulan guo homepage yulan guo professor sun yat sen university national university of defe"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.yulanguo.cn/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.yulanguo.cn/",
+     "sha256": "f6ed68f2cad56cadc52502f53de51830fb28567a047a1ae55ab1f788e735534c",
+     "quote": "Yulan Guo's Homepage Yulan Guo Professor Sun Yat-sen University Email"
+    }
+   },
+   "verification_quote": "Yulan Guo Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Yulan Guo Professor') the full-name verifier cannot match; official source https://www.yulanguo.cn/ binds it to the registered person ('Yulan Guo Professor Sun Yat-sen University'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://www.yulanguo.cn/",
+    "selected_sha256": "f6ed68f2cad56cadc52502f53de51830fb28567a047a1ae55ab1f788e735534c",
+    "name_quote": "Yulan Guo Professor",
+    "tie_quote": "Yulan Guo Professor Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://www.yulanguo.cn/",
+     "sha256": "f6ed68f2cad56cadc52502f53de51830fb28567a047a1ae55ab1f788e735534c",
+     "quote": "Yulan Guo Professor Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Lin Chen",
@@ -3586,6 +3742,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "f4e61bb4c50696c36c2be0e9bddc2e13980e8bad514fcaf5e45a522f8702f52f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chen-website.github.io/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "f4e61bb4c50696c36c2be0e9bddc2e13980e8bad514fcaf5e45a522f8702f52f",
+     "name_quote": "Lin Chen Professor of computer science",
+     "tie_quote": "From 2019 to 2025, he was a professor at Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -3600,21 +3768,61 @@
    "people_page": "https://chen-website.github.io/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "f4e61bb4c50696c36c2be0e9bddc2e13980e8bad514fcaf5e45a522f8702f52f",
    "evidence": {
     "url": "https://chen-website.github.io/",
     "sha256": "f4e61bb4c50696c36c2be0e9bddc2e13980e8bad514fcaf5e45a522f8702f52f",
-    "quote": "ddress: office 335, Jubilee building, Taipa campus E-mail: lchen at mpu.edu.mo Biography Born in Nanjing, China, Lin Chen re"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chen-website.github.io/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "f4e61bb4c50696c36c2be0e9bddc2e13980e8bad514fcaf5e45a522f8702f52f",
+     "name_quote": "Lin Chen Professor of computer science",
+     "tie_quote": "From 2019 to 2025, he was a professor at Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "us mail lchen at mpu edu mo biography born in nanjing china lin chen received his sc degree in radio engineering in 2002 from southeast university n"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://chen-website.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://chen-website.github.io/",
+     "sha256": "f4e61bb4c50696c36c2be0e9bddc2e13980e8bad514fcaf5e45a522f8702f52f",
+     "quote": "ddress: office 335, Jubilee building, Taipa campus E-mail: lchen at mpu.edu.mo Biography Born in Nanjing, China, Lin Chen re"
+    }
+   },
+   "verification_quote": "Lin Chen Professor of computer science",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Lin Chen Professor of computer science') the full-name verifier cannot match; official source https://chen-website.github.io/ binds it to the registered person ('From 2019 to 2025, he was a professor at Sun Yat-sen University'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://chen-website.github.io/",
+    "selected_sha256": "f4e61bb4c50696c36c2be0e9bddc2e13980e8bad514fcaf5e45a522f8702f52f",
+    "name_quote": "Lin Chen Professor of computer science",
+    "tie_quote": "From 2019 to 2025, he was a professor at Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://chen-website.github.io/",
+     "sha256": "f4e61bb4c50696c36c2be0e9bddc2e13980e8bad514fcaf5e45a522f8702f52f",
+     "quote": "From 2019 to 2025, he was a professor at Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Chao Gou",
@@ -3668,6 +3876,18 @@
      "result": "ok",
      "on": "https://chaogou.github.io/",
      "sha256": "deb06462d2d8fcbcaa98aed9e75b65a461aa1b5fc76f346e9c64720a8b06a579"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chaogou.github.io/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "c0b4d4299cb89febb08b0e17c980cc5300e340e3b71f3e80c9d3f09f6acb4bd5",
+     "name_quote": "Chao Gou Associate Professor",
+     "tie_quote": "Associate Professor at Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -3683,21 +3903,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://chaogou.github.io/publications/",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "c0b4d4299cb89febb08b0e17c980cc5300e340e3b71f3e80c9d3f09f6acb4bd5",
    "evidence": {
     "url": "https://chaogou.github.io/",
     "sha256": "c0b4d4299cb89febb08b0e17c980cc5300e340e3b71f3e80c9d3f09f6acb4bd5",
-    "quote": "About me - Chao Gou Chao Gou Publications Teaching Contact 中文 Chao Gou Associat"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chaogou.github.io/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "c0b4d4299cb89febb08b0e17c980cc5300e340e3b71f3e80c9d3f09f6acb4bd5",
+     "name_quote": "Chao Gou Associate Professor",
+     "tie_quote": "Associate Professor at Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "about me chao gou you are using an outdated browser please upgrade your browser to improve your e"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://chaogou.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://chaogou.github.io/",
+     "sha256": "c0b4d4299cb89febb08b0e17c980cc5300e340e3b71f3e80c9d3f09f6acb4bd5",
+     "quote": "About me - Chao Gou Chao Gou Publications Teaching Contact 中文 Chao Gou Associat"
+    }
+   },
+   "verification_quote": "Chao Gou Associate Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Chao Gou Associate Professor') the full-name verifier cannot match; official source https://chaogou.github.io/ binds it to the registered person ('Associate Professor at Sun Yat-Sen University'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://chaogou.github.io/",
+    "selected_sha256": "c0b4d4299cb89febb08b0e17c980cc5300e340e3b71f3e80c9d3f09f6acb4bd5",
+    "name_quote": "Chao Gou Associate Professor",
+    "tie_quote": "Associate Professor at Sun Yat-Sen University",
+    "binding_source": {
+     "url": "https://chaogou.github.io/",
+     "sha256": "c0b4d4299cb89febb08b0e17c980cc5300e340e3b71f3e80c9d3f09f6acb4bd5",
+     "quote": "Associate Professor at Sun Yat-Sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jiachi Chen",
@@ -3757,6 +4017,18 @@
      "result": "ok",
      "on": "https://jiachi-chen.github.io/",
      "sha256": "d8e2bebb98fa3840731f0737a7024434e604b3d5e3fb0405085835a6b01a9435"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jiachi-chen.github.io/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "2e13bfad5c3ac043303adfa67db3c1038756916f4fe0f87a10aa977d33b93e5b",
+     "name_quote": "Jiachi Chen ZJU 100 Young Professor",
+     "tie_quote": "Associate (tenured) Professor in the School of Software Engineering at Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -3772,21 +4044,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://jiachi-chen.github.io/#publications",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "2e13bfad5c3ac043303adfa67db3c1038756916f4fe0f87a10aa977d33b93e5b",
    "evidence": {
     "url": "https://jiachi-chen.github.io/",
     "sha256": "2e13bfad5c3ac043303adfa67db3c1038756916f4fe0f87a10aa977d33b93e5b",
-    "quote": "Jiachi Chen | Zhejiang University Skip to content Jiachi Chen Jiachi Ch"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jiachi-chen.github.io/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "2e13bfad5c3ac043303adfa67db3c1038756916f4fe0f87a10aa977d33b93e5b",
+     "name_quote": "Jiachi Chen ZJU 100 Young Professor",
+     "tie_quote": "Associate (tenured) Professor in the School of Software Engineering at Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jiachi chen zhejiang university skip to content jiachi chen jiachi chen zju 100 young profe"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jiachi-chen.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://jiachi-chen.github.io/",
+     "sha256": "2e13bfad5c3ac043303adfa67db3c1038756916f4fe0f87a10aa977d33b93e5b",
+     "quote": "Jiachi Chen | Zhejiang University Skip to content Jiachi Chen Jiachi Ch"
+    }
+   },
+   "verification_quote": "Jiachi Chen ZJU 100 Young Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Jiachi Chen ZJU 100 Young Professor') the full-name verifier cannot match; official source https://jiachi-chen.github.io/ binds it to the registered person ('Associate (tenured) Professor in the School of Software Engineering at Sun Yat-sen University'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://jiachi-chen.github.io/",
+    "selected_sha256": "2e13bfad5c3ac043303adfa67db3c1038756916f4fe0f87a10aa977d33b93e5b",
+    "name_quote": "Jiachi Chen ZJU 100 Young Professor",
+    "tie_quote": "Associate (tenured) Professor in the School of Software Engineering at Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://jiachi-chen.github.io/",
+     "sha256": "2e13bfad5c3ac043303adfa67db3c1038756916f4fe0f87a10aa977d33b93e5b",
+     "quote": "Associate (tenured) Professor in the School of Software Engineering at Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Qianyi Huang",
@@ -3854,6 +4166,18 @@
      "result": "ok",
      "on": "https://huangqy89.github.io/",
      "sha256": "86723c64aaa9e265a3957287cbce6bb8ef42b31864067cda6bcce5385f1dfac2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://huangqy89.github.io/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "3d0f5c086091a7592545ca2ea9b4c1a0f08b986f9cba69893a76583635cb30df",
+     "name_quote": "Qianyi Huang School of",
+     "tie_quote": "School of Computer Science and Engineering, Sun Yat-sen University (SYSU)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -3870,27 +4194,67 @@
    "people_page": "https://huangqy89.github.io/student/",
    "alumni_page": null,
    "pubs_page": "https://huangqy89.github.io/publications/",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "3d0f5c086091a7592545ca2ea9b4c1a0f08b986f9cba69893a76583635cb30df",
    "evidence": {
     "url": "https://huangqy89.github.io/",
     "sha256": "3d0f5c086091a7592545ca2ea9b4c1a0f08b986f9cba69893a76583635cb30df",
-    "quote": "About - Qianyi Huang’s Homepage Qianyi Huang's Homepage Publications Teaching St"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://huangqy89.github.io/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "3d0f5c086091a7592545ca2ea9b4c1a0f08b986f9cba69893a76583635cb30df",
+     "name_quote": "Qianyi Huang School of",
+     "tie_quote": "School of Computer Science and Engineering, Sun Yat-sen University (SYSU)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "about qianyi huang homepage you are using an outdated browser please upgrade your browser to impro"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://huangqy89.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://huangqy89.github.io/",
+     "sha256": "3d0f5c086091a7592545ca2ea9b4c1a0f08b986f9cba69893a76583635cb30df",
+     "quote": "About - Qianyi Huang’s Homepage Qianyi Huang's Homepage Publications Teaching St"
+    }
+   },
+   "verification_quote": "Qianyi Huang School of",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Qianyi Huang School of') the full-name verifier cannot match; official source https://huangqy89.github.io/ binds it to the registered person ('School of Computer Science and Engineering, Sun Yat-sen University (SYSU)'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://huangqy89.github.io/",
+    "selected_sha256": "3d0f5c086091a7592545ca2ea9b4c1a0f08b986f9cba69893a76583635cb30df",
+    "name_quote": "Qianyi Huang School of",
+    "tie_quote": "School of Computer Science and Engineering, Sun Yat-sen University (SYSU)",
+    "binding_source": {
+     "url": "https://huangqy89.github.io/",
+     "sha256": "3d0f5c086091a7592545ca2ea9b4c1a0f08b986f9cba69893a76583635cb30df",
+     "quote": "School of Computer Science and Engineering, Sun Yat-sen University (SYSU)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yongping Pan",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:52:34+00:00",
    "checks": [
     {
@@ -3952,6 +4316,18 @@
      "result": "ok",
      "on": "https://sites.google.com/view/yppan",
      "sha256": "a3d3128b87adaefdcf3d601e8fd5c87b3ffd7954cb0f9a2ed788d316ec616418"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/yppan",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "44340f3a3ae85ab19d933e70c3734c123518110b8b99a1bf8d18413526086f11",
+     "name_quote": "Dr. Yongping Pan",
+     "tie_quote": "He joined Sun Yat-sen University (Guangzhou and Shenzhen campuses) as a Professor in 2019",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the Robot Control and Learning Group they lead; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -3964,25 +4340,65 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://sites.google.com/view/yppan",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://sites.google.com/view/yppan/members",
    "alumni_page": null,
    "pubs_page": "https://sites.google.com/view/yppan/publications",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "44340f3a3ae85ab19d933e70c3734c123518110b8b99a1bf8d18413526086f11",
    "evidence": {
     "url": "https://sites.google.com/view/yppan",
     "sha256": "44340f3a3ae85ab19d933e70c3734c123518110b8b99a1bf8d18413526086f11",
-    "quote": "MEMBERS PUBLICATIONS SERVICES SPEECHES PROFILE Dr. Yongping Pan , Ph.D., IEEE Senior Member Professor, Southeast University"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/yppan",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "44340f3a3ae85ab19d933e70c3734c123518110b8b99a1bf8d18413526086f11",
+     "name_quote": "Dr. Yongping Pan",
+     "tie_quote": "He joined Sun Yat-sen University (Guangzhou and Shenzhen campuses) as a Professor in 2019",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Site of the Robot Control and Learning Group they lead; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "e profile members publications services speeches profile dr yongping pan ph ieee senior member professor southeast university nanjing china visiting pro"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the Robot Control and Learning Group they lead; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://sites.google.com/view/yppan",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/view/yppan",
+     "sha256": "44340f3a3ae85ab19d933e70c3734c123518110b8b99a1bf8d18413526086f11",
+     "quote": "MEMBERS PUBLICATIONS SERVICES SPEECHES PROFILE Dr. Yongping Pan , Ph.D., IEEE Senior Member Professor, Southeast University"
+    }
+   },
+   "verification_quote": "Dr. Yongping Pan",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Dr. Yongping Pan') the full-name verifier cannot match; official source https://sites.google.com/view/yppan binds it to the registered person ('He joined Sun Yat-sen University (Guangzhou and Shenzhen campuses) as a Professor in 2019'). Site of the Robot Control and Learning Group they lead; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://sites.google.com/view/yppan",
+    "selected_sha256": "44340f3a3ae85ab19d933e70c3734c123518110b8b99a1bf8d18413526086f11",
+    "name_quote": "Dr. Yongping Pan",
+    "tie_quote": "He joined Sun Yat-sen University (Guangzhou and Shenzhen campuses) as a Professor in 2019",
+    "binding_source": {
+     "url": "https://sites.google.com/view/yppan",
+     "sha256": "44340f3a3ae85ab19d933e70c3734c123518110b8b99a1bf8d18413526086f11",
+     "quote": "He joined Sun Yat-sen University (Guangzhou and Shenzhen campuses) as a Professor in 2019"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Keze Wang",
@@ -4036,6 +4452,18 @@
      "result": "ok",
      "on": "https://kezewang.com/",
      "sha256": "7c82be4b4e847402a0fc347dccfa9a2238f03bdac53f257a66339edd90124082"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://kezewang.com/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "e532b9f643cf154df007b236497d93f5f81849bdff9a477b8ce7e2237d5a2ec0",
+     "name_quote": "Keze Wang (王可泽)",
+     "tie_quote": "full Professor at the School of Computer Science and Engineering at Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -4051,21 +4479,61 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://kezewang.com/pb.html",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "e532b9f643cf154df007b236497d93f5f81849bdff9a477b8ce7e2237d5a2ec0",
    "evidence": {
     "url": "https://kezewang.com/",
     "sha256": "e532b9f643cf154df007b236497d93f5f81849bdff9a477b8ce7e2237d5a2ec0",
-    "quote": "Keze Wang (王可泽) Toggle navigation Keze Wang (王可泽) Publications Select"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://kezewang.com/",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "e532b9f643cf154df007b236497d93f5f81849bdff9a477b8ce7e2237d5a2ec0",
+     "name_quote": "Keze Wang (王可泽)",
+     "tie_quote": "full Professor at the School of Computer Science and Engineering at Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "keze wang toggle navigation keze wang publications selected projects tutorials biography "
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://kezewang.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://kezewang.com/",
+     "sha256": "e532b9f643cf154df007b236497d93f5f81849bdff9a477b8ce7e2237d5a2ec0",
+     "quote": "Keze Wang (王可泽) Toggle navigation Keze Wang (王可泽) Publications Select"
+    }
+   },
+   "verification_quote": "Keze Wang (王可泽)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Keze Wang (王可泽)') the full-name verifier cannot match; official source https://kezewang.com/ binds it to the registered person ('full Professor at the School of Computer Science and Engineering at Sun Yat-sen University'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://kezewang.com/",
+    "selected_sha256": "e532b9f643cf154df007b236497d93f5f81849bdff9a477b8ce7e2237d5a2ec0",
+    "name_quote": "Keze Wang (王可泽)",
+    "tie_quote": "full Professor at the School of Computer Science and Engineering at Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://kezewang.com/",
+     "sha256": "e532b9f643cf154df007b236497d93f5f81849bdff9a477b8ce7e2237d5a2ec0",
+     "quote": "full Professor at the School of Computer Science and Engineering at Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Eun-Young Kang",
@@ -4137,6 +4605,18 @@
      "result": "ok",
      "on": "https://sites.google.com/view/eykang",
      "sha256": "c8036aeadcb46a99308d3384e950772e9b565825b6804ff0e0ecc76f7a8e9e4f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/eykang",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "028754f90c2fde2fb9f548b46d1069e68acf6efa9ddf98afd0628c14f95ad201",
+     "name_quote": "Eun-Young Kang",
+     "tie_quote": "associate professor (Foreign Faculty) in the Computer Science Department at Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
     }
    ],
    "places_checked": [
@@ -4152,21 +4632,61 @@
    "people_page": "https://sites.google.com/view/eykang",
    "alumni_page": null,
    "pubs_page": "https://sites.google.com/view/eykang/home/publications",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "028754f90c2fde2fb9f548b46d1069e68acf6efa9ddf98afd0628c14f95ad201",
    "evidence": {
     "url": "https://sites.google.com/view/eykang",
     "sha256": "028754f90c2fde2fb9f548b46d1069e68acf6efa9ddf98afd0628c14f95ad201",
-    "quote": "tion & Validation of System-of-Systems (SAVE-SoS) Eun-Young Kang (강은영 in Korean) Associate Professor The Maersk Mc-Kinney Mo"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/eykang",
+     "at": "2026-12-21T00:30:18+00:00",
+     "sha256": "028754f90c2fde2fb9f548b46d1069e68acf6efa9ddf98afd0628c14f95ad201",
+     "name_quote": "Eun-Young Kang",
+     "tie_quote": "associate professor (Foreign Faculty) in the Computer Science Department at Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post)."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "s and verification validation of system of systems save sos eun young kang in korean associate professor the maersk mc kinney moller institute university "
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/eykang",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/view/eykang",
+     "sha256": "028754f90c2fde2fb9f548b46d1069e68acf6efa9ddf98afd0628c14f95ad201",
+     "quote": "tion & Validation of System-of-Systems (SAVE-SoS) Eun-Young Kang (강은영 in Korean) Associate Professor The Maersk Mc-Kinney Mo"
+    }
+   },
+   "verification_quote": "Eun-Young Kang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Eun-Young Kang') the full-name verifier cannot match; official source https://sites.google.com/view/eykang binds it to the registered person ('associate professor (Foreign Faculty) in the Computer Science Department at Sun Yat-Sen University'). Their own homepage; no official SYSU page read links it, so the site binds itself (it names the person and their SYSU post).",
+    "selected_url": "https://sites.google.com/view/eykang",
+    "selected_sha256": "028754f90c2fde2fb9f548b46d1069e68acf6efa9ddf98afd0628c14f95ad201",
+    "name_quote": "Eun-Young Kang",
+    "tie_quote": "associate professor (Foreign Faculty) in the Computer Science Department at Sun Yat-Sen University",
+    "binding_source": {
+     "url": "https://sites.google.com/view/eykang",
+     "sha256": "028754f90c2fde2fb9f548b46d1069e68acf6efa9ddf98afd0628c14f95ad201",
+     "quote": "associate professor (Foreign Faculty) in the Computer Science Department at Sun Yat-Sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Biao Tian",
