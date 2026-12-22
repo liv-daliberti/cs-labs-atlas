@@ -10758,8 +10758,8 @@
   {
    "pi": "Simone Righi",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCL Computer Science academic staff page (Wayback copy of the department listing): it lists the person with a role but no personal or group website link. Web search run: \"Simone Righi\" UCL homepage OR lab -> only unrelated UCL pages; no site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:32:19+00:00",
    "checks": [
     {
@@ -10826,12 +10826,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20261016232644id_/http://www0.cs.ucl.ac.uk/people/",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "f232348b8f3b1d9b4656d4325c08aaa3fb50f7952fb3f4a7e3436a30864e97d6",
-     "quote": "Simone Righi, Room"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/simone-righi",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "ca820f16afb7623129e8ad7a4a506c4677c09cd258cd1ae2dde8c34a7f9abac5",
+     "name_quote": "Welcome to my home page! I am Associate Professor of Economic Policy",
+     "tie_quote": "I am honorary lecturer at the University College London (Department of Computer Science, Financial Computing and Analytics group)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites home page; states an honorary lecturer post in UCL Computer Science (Financial Computing and Analytics group)."
     }
    ],
    "places_checked": [
@@ -10845,18 +10849,58 @@
    "checked_at": "2026-12-19T21:32:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official UCL Computer Science academic staff page (Wayback copy of the department listing): it lists the person with a role but no personal or group website link. Web search run: \"Simone Righi\" UCL homepage OR lab -> only unrelated UCL pages; no site.",
-   "review_sources": [
+   "url": "https://sites.google.com/view/simone-righi",
+   "kind": "pi_homepage",
+   "sha256": "ca820f16afb7623129e8ad7a4a506c4677c09cd258cd1ae2dde8c34a7f9abac5",
+   "evidence": {
+    "url": "https://sites.google.com/view/simone-righi",
+    "sha256": "ca820f16afb7623129e8ad7a4a506c4677c09cd258cd1ae2dde8c34a7f9abac5",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20261016232644id_/http://www0.cs.ucl.ac.uk/people/",
-     "sha256": "f232348b8f3b1d9b4656d4325c08aaa3fb50f7952fb3f4a7e3436a30864e97d6",
-     "quote": "Simone Righi, Room"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/simone-righi",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "ca820f16afb7623129e8ad7a4a506c4677c09cd258cd1ae2dde8c34a7f9abac5",
+     "name_quote": "Welcome to my home page! I am Associate Professor of Economic Policy",
+     "tie_quote": "I am honorary lecturer at the University College London (Department of Computer Science, Financial Computing and Analytics group)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites home page; states an honorary lecturer post in UCL Computer Science (Financial Computing and Analytics group)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own Google Sites home page; states an honorary lecturer post in UCL Computer Science (Financial Computing and Analytics group).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Welcome to my home page! I am Associate Professor of Economic Policy",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Welcome to my home page! I am Associate Professor of Economic Policy') the full-name verifier cannot match; official source https://sites.google.com/view/simone-righi binds it to the registered person ('I am honorary lecturer at the University College London (Department of Computer Science, Financial Computing and Analytics group)'). Own Google Sites home page; states an honorary lecturer post in UCL Computer Science (Financial Computing and Analytics group).",
+    "selected_url": "https://sites.google.com/view/simone-righi",
+    "selected_sha256": "ca820f16afb7623129e8ad7a4a506c4677c09cd258cd1ae2dde8c34a7f9abac5",
+    "name_quote": "Welcome to my home page! I am Associate Professor of Economic Policy",
+    "tie_quote": "I am honorary lecturer at the University College London (Department of Computer Science, Financial Computing and Analytics group)",
+    "binding_source": {
+     "url": "https://sites.google.com/view/simone-righi",
+     "sha256": "ca820f16afb7623129e8ad7a4a506c4677c09cd258cd1ae2dde8c34a7f9abac5",
+     "quote": "I am honorary lecturer at the University College London (Department of Computer Science, Financial Computing and Analytics group)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Pontus Stenetorp",
@@ -14966,8 +15010,8 @@
   {
    "pi": "Silvia Bartolucci",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCL Computer Science academic staff page (Wayback copy of the department listing): it lists the person with a role but no personal or group website link. Web search run: \"Silvia Bartolucci\" UCL homepage OR lab -> CSH Vienna, researchr and Oxford-talks profiles, UCL IRIS profile (not opened; reader refuses it); no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:07:58+00:00",
    "checks": [
     {
@@ -15034,12 +15078,16 @@
      "sha256": "5c38869933caf66204d09cadcf996824cb552f37a9051c865dfecb0eb8a1bf20"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250521055452id_/https://www.ucl.ac.uk/computer-science/people/computer-science-academic-staff",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "c57b6f455d4c49a9c5047ad8d235245716ca20fa4b075c47a529ceccd43595d1",
-     "quote": "Dr Silvia Bartolucci Lecturer"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/silvia-bartolucci/about",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "6b498d77cfd6efa488eadeca02812dcc05e2530d0550ab59f7dcac19d12a7bfe",
+     "name_quote": "Silvia Bartolucci Home About Research Projects supervision Talks & Media Teaching",
+     "tie_quote": "I have joined UCL as a lecturer in September 2020 working in the Department of Computer Science within the Financial Computing and Analytics Group.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites page; states the UCL Computer Science lecturer post."
     }
    ],
    "places_checked": [
@@ -15052,18 +15100,58 @@
    "checked_at": "2026-12-19T21:07:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official UCL Computer Science academic staff page (Wayback copy of the department listing): it lists the person with a role but no personal or group website link. Web search run: \"Silvia Bartolucci\" UCL homepage OR lab -> CSH Vienna, researchr and Oxford-talks profiles, UCL IRIS profile (not opened; reader refuses it); no own site.",
-   "review_sources": [
+   "url": "https://sites.google.com/view/silvia-bartolucci/about",
+   "kind": "pi_homepage",
+   "sha256": "6b498d77cfd6efa488eadeca02812dcc05e2530d0550ab59f7dcac19d12a7bfe",
+   "evidence": {
+    "url": "https://sites.google.com/view/silvia-bartolucci/about",
+    "sha256": "6b498d77cfd6efa488eadeca02812dcc05e2530d0550ab59f7dcac19d12a7bfe",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250521055452id_/https://www.ucl.ac.uk/computer-science/people/computer-science-academic-staff",
-     "sha256": "c57b6f455d4c49a9c5047ad8d235245716ca20fa4b075c47a529ceccd43595d1",
-     "quote": "Dr Silvia Bartolucci Lecturer"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/silvia-bartolucci/about",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "6b498d77cfd6efa488eadeca02812dcc05e2530d0550ab59f7dcac19d12a7bfe",
+     "name_quote": "Silvia Bartolucci Home About Research Projects supervision Talks & Media Teaching",
+     "tie_quote": "I have joined UCL as a lecturer in September 2020 working in the Department of Computer Science within the Financial Computing and Analytics Group.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Sites page; states the UCL Computer Science lecturer post."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own Google Sites page; states the UCL Computer Science lecturer post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Silvia Bartolucci Home About Research Projects supervision Talks & Media Teaching",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Silvia Bartolucci Home About Research Projects supervision Talks & Media Teaching') the full-name verifier cannot match; official source https://sites.google.com/view/silvia-bartolucci/about binds it to the registered person ('I have joined UCL as a lecturer in September 2020 working in the Department of Computer Science within the Financial Computing and Analytics Group.'). Own Google Sites page; states the UCL Computer Science lecturer post.",
+    "selected_url": "https://sites.google.com/view/silvia-bartolucci/about",
+    "selected_sha256": "6b498d77cfd6efa488eadeca02812dcc05e2530d0550ab59f7dcac19d12a7bfe",
+    "name_quote": "Silvia Bartolucci Home About Research Projects supervision Talks & Media Teaching",
+    "tie_quote": "I have joined UCL as a lecturer in September 2020 working in the Department of Computer Science within the Financial Computing and Analytics Group.",
+    "binding_source": {
+     "url": "https://sites.google.com/view/silvia-bartolucci/about",
+     "sha256": "6b498d77cfd6efa488eadeca02812dcc05e2530d0550ab59f7dcac19d12a7bfe",
+     "quote": "I have joined UCL as a lecturer in September 2020 working in the Department of Computer Science within the Financial Computing and Analytics Group."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Geoff Goodell",
@@ -18044,8 +18132,8 @@
   {
    "pi": "Giampiero Marra",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T22:22:23+00:00",
    "checks": [
     {
@@ -18108,6 +18196,18 @@
      "result": "ok",
      "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-giampiero-marra",
      "sha256": "06a333a417b7b1d477b26e32526352c188ea965a034f8a35462ecf863c6abcd9"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucakgm0/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "06ea6c9a67a36b3ba6f4670b35167304599df150ff4e65013aa908dec558b1cb",
+     "name_quote": "Giampiero Marra - Professor of Statistics",
+     "tie_quote": "Department of Statistical Science University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server, linked as \"Personal webpage\" from their official statistics staff page (replaces that staff page, which is not their own site)."
     }
    ],
    "places_checked": [
@@ -18121,45 +18221,66 @@
    "checked_at": "2026-12-19T22:22:23+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-giampiero-marra",
-   "kind": "lab_site",
+   "url": "https://www.homepages.ucl.ac.uk/~ucakgm0/",
+   "kind": "pi_homepage",
    "people_page": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-   "sha256": "ae292ec3ea32700a90e45928fe97be2801bc63ca980ebbe77a519786bab8fe85",
+   "sha256": "06ea6c9a67a36b3ba6f4670b35167304599df150ff4e65013aa908dec558b1cb",
    "evidence": {
-    "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-giampiero-marra",
-    "sha256": "ae292ec3ea32700a90e45928fe97be2801bc63ca980ebbe77a519786bab8fe85",
-    "quote": "Professor Giampiero Marra | Faculty of Mathematical & Physical Sciences Skip to main"
+    "url": "https://www.homepages.ucl.ac.uk/~ucakgm0/",
+    "sha256": "06ea6c9a67a36b3ba6f4670b35167304599df150ff4e65013aa908dec558b1cb",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-giampiero-marra",
-     "at": "2026-12-19T22:10:06+00:00",
-     "result": "listed",
-     "anchor": "Professor Giampiero Marra",
-     "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-     "sha256": "0446fb1e3565be1b4b581d996a1baf5afe5623cc9645039933eebc6479f0b3b0"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-giampiero-marra",
-     "at": "2026-12-19T22:10:06+00:00",
-     "result": "listed",
-     "anchor": "Professor Giampiero Marra",
-     "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-     "sha256": "0446fb1e3565be1b4b581d996a1baf5afe5623cc9645039933eebc6479f0b3b0"
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucakgm0/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "06ea6c9a67a36b3ba6f4670b35167304599df150ff4e65013aa908dec558b1cb",
+     "name_quote": "Giampiero Marra - Professor of Statistics",
+     "tie_quote": "Department of Statistical Science University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server, linked as \"Personal webpage\" from their official statistics staff page (replaces that staff page, which is not their own site)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "professor giampiero marra faculty of mathematical physical sciences skip to main content navigate back to"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server, linked as \"Personal webpage\" from their official statistics staff page (replaces that staff page, which is not their own site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-giampiero-marra",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-giampiero-marra",
+     "sha256": "ae292ec3ea32700a90e45928fe97be2801bc63ca980ebbe77a519786bab8fe85",
+     "quote": "Professor Giampiero Marra | Faculty of Mathematical & Physical Sciences Skip to main"
+    }
+   },
+   "verification_quote": "Giampiero Marra - Professor of Statistics",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Giampiero Marra - Professor of Statistics') the full-name verifier cannot match; official source https://www.homepages.ucl.ac.uk/~ucakgm0/ binds it to the registered person ('Department of Statistical Science University College London'). Their own page on the UCL homepages server, linked as \"Personal webpage\" from their official statistics staff page (replaces that staff page, which is not their own site).",
+    "selected_url": "https://www.homepages.ucl.ac.uk/~ucakgm0/",
+    "selected_sha256": "06ea6c9a67a36b3ba6f4670b35167304599df150ff4e65013aa908dec558b1cb",
+    "name_quote": "Giampiero Marra - Professor of Statistics",
+    "tie_quote": "Department of Statistical Science University College London",
+    "binding_source": {
+     "url": "https://www.homepages.ucl.ac.uk/~ucakgm0/",
+     "sha256": "06ea6c9a67a36b3ba6f4670b35167304599df150ff4e65013aa908dec558b1cb",
+     "quote": "Department of Statistical Science University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hao Ni",
@@ -19830,8 +19951,8 @@
   {
    "pi": "Christos Masouros",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Opened the stored UCL Electronic and Electrical Engineering academic staff page, which names the person; it links no personal or group website. Web search run: \"Christos Masouros\" UCL homepage OR lab -> ICCS profile card, IEEE ComSoc bio, the EEE Information and Communication Engineering group page, UCL Discovery; no own or lab site. A lead, www.ee.ucl.ac.uk/~cmasouro/, was opened and answered 404 (no page).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T23:38:58+00:00",
    "checks": [
     {
@@ -19863,12 +19984,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.ucl.ac.uk/engineering/electronic-electrical-engineering/people/academic-staff",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "4e19fc1ef405138d405a205064f2685c558d6c9348e102af69af547ba7ae982d",
-     "quote": "Christos Masouros"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/christos-masouros",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "5242ac0d261461ef3b36cfa0c8e79972bd19b6d17b6a9ed3d5e97878fab8c8f5",
+     "name_quote": "Christos Masouros PhD, FIEEE, FIET, FAAIA",
+     "tie_quote": "Professor of Signal Processing and Wireless Communications | Dept. Electronic & Electrical Eng. | University College London (UCL)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, with research group, projects and teaching; it names their UCL post. Found by the independent website audit."
     }
    ],
    "places_checked": [
@@ -19879,24 +20004,64 @@
    "checked_at": "2026-12-19T23:38:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Opened the stored UCL Electronic and Electrical Engineering academic staff page, which names the person; it links no personal or group website. Web search run: \"Christos Masouros\" UCL homepage OR lab -> ICCS profile card, IEEE ComSoc bio, the EEE Information and Communication Engineering group page, UCL Discovery; no own or lab site. A lead, www.ee.ucl.ac.uk/~cmasouro/, was opened and answered 404 (no page).",
-   "review_sources": [
+   "url": "https://sites.google.com/view/christos-masouros",
+   "kind": "pi_homepage",
+   "sha256": "5242ac0d261461ef3b36cfa0c8e79972bd19b6d17b6a9ed3d5e97878fab8c8f5",
+   "evidence": {
+    "url": "https://sites.google.com/view/christos-masouros",
+    "sha256": "5242ac0d261461ef3b36cfa0c8e79972bd19b6d17b6a9ed3d5e97878fab8c8f5",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.ucl.ac.uk/engineering/electronic-electrical-engineering/people/academic-staff",
-     "sha256": "4e19fc1ef405138d405a205064f2685c558d6c9348e102af69af547ba7ae982d",
-     "quote": "Christos Masouros"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/christos-masouros",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "5242ac0d261461ef3b36cfa0c8e79972bd19b6d17b6a9ed3d5e97878fab8c8f5",
+     "name_quote": "Christos Masouros PhD, FIEEE, FIET, FAAIA",
+     "tie_quote": "Professor of Signal Processing and Wireless Communications | Dept. Electronic & Electrical Eng. | University College London (UCL)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage, with research group, projects and teaching; it names their UCL post. Found by the independent website audit."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage, with research group, projects and teaching; it names their UCL post. Found by the independent website audit.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Christos Masouros PhD, FIEEE, FIET, FAAIA",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Christos Masouros PhD, FIEEE, FIET, FAAIA') the full-name verifier cannot match; official source https://sites.google.com/view/christos-masouros binds it to the registered person ('Professor of Signal Processing and Wireless Communications | Dept. Electronic & Electrical Eng. | University College London (UCL)'). Their own homepage, with research group, projects and teaching; it names their UCL post. Found by the independent website audit.",
+    "selected_url": "https://sites.google.com/view/christos-masouros",
+    "selected_sha256": "5242ac0d261461ef3b36cfa0c8e79972bd19b6d17b6a9ed3d5e97878fab8c8f5",
+    "name_quote": "Christos Masouros PhD, FIEEE, FIET, FAAIA",
+    "tie_quote": "Professor of Signal Processing and Wireless Communications | Dept. Electronic & Electrical Eng. | University College London (UCL)",
+    "binding_source": {
+     "url": "https://sites.google.com/view/christos-masouros",
+     "sha256": "5242ac0d261461ef3b36cfa0c8e79972bd19b6d17b6a9ed3d5e97878fab8c8f5",
+     "quote": "Professor of Signal Processing and Wireless Communications | Dept. Electronic & Electrical Eng. | University College London (UCL)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jing-Hao Xue",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T22:30:28+00:00",
    "checks": [
     {
@@ -19959,6 +20124,18 @@
      "result": "ok",
      "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-jinghao-xue",
      "sha256": "06a333a417b7b1d477b26e32526352c188ea965a034f8a35462ecf863c6abcd9"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucakjxu/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "00554ffed010e982040dcc24fe41749a2752c51da97715aaaa4c0dafc132c635",
+     "name_quote": "Dr Jing-Hao Xue (J.-H. Xue)",
+     "tie_quote": "Professor of Statistical Pattern Recognition, Department of Statistical Science, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server, linked as \"Personal webpage\" from their official statistics staff page (replaces that staff page, which is not their own site)."
     }
    ],
    "places_checked": [
@@ -19971,45 +20148,66 @@
    "checked_at": "2026-12-19T22:30:28+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-jinghao-xue",
-   "kind": "lab_site",
+   "url": "https://www.homepages.ucl.ac.uk/~ucakjxu/",
+   "kind": "pi_homepage",
    "people_page": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-   "sha256": "de43270d38d7a2e7ed57994cae63f966cd537ba8806e6b1501e38cbf9b62a98c",
+   "sha256": "00554ffed010e982040dcc24fe41749a2752c51da97715aaaa4c0dafc132c635",
    "evidence": {
-    "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-jinghao-xue",
-    "sha256": "de43270d38d7a2e7ed57994cae63f966cd537ba8806e6b1501e38cbf9b62a98c",
-    "quote": "Professor Jinghao Xue | Faculty of Mathematical & Physical Sciences Skip to main"
+    "url": "https://www.homepages.ucl.ac.uk/~ucakjxu/",
+    "sha256": "00554ffed010e982040dcc24fe41749a2752c51da97715aaaa4c0dafc132c635",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-jinghao-xue",
-     "at": "2026-12-19T22:16:09+00:00",
-     "result": "listed",
-     "anchor": "Professor Jinghao Xue",
-     "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-     "sha256": "0446fb1e3565be1b4b581d996a1baf5afe5623cc9645039933eebc6479f0b3b0"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-jinghao-xue",
-     "at": "2026-12-19T22:16:09+00:00",
-     "result": "listed",
-     "anchor": "Professor Jinghao Xue",
-     "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-     "sha256": "0446fb1e3565be1b4b581d996a1baf5afe5623cc9645039933eebc6479f0b3b0"
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucakjxu/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "00554ffed010e982040dcc24fe41749a2752c51da97715aaaa4c0dafc132c635",
+     "name_quote": "Dr Jing-Hao Xue (J.-H. Xue)",
+     "tie_quote": "Professor of Statistical Pattern Recognition, Department of Statistical Science, University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server, linked as \"Personal webpage\" from their official statistics staff page (replaces that staff page, which is not their own site)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "professor jinghao xue faculty of mathematical physical sciences skip to main content navigate back to"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server, linked as \"Personal webpage\" from their official statistics staff page (replaces that staff page, which is not their own site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-jinghao-xue",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-jinghao-xue",
+     "sha256": "de43270d38d7a2e7ed57994cae63f966cd537ba8806e6b1501e38cbf9b62a98c",
+     "quote": "Professor Jinghao Xue | Faculty of Mathematical & Physical Sciences Skip to main"
+    }
+   },
+   "verification_quote": "Dr Jing-Hao Xue (J.-H. Xue)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Dr Jing-Hao Xue (J.-H. Xue)') the full-name verifier cannot match; official source https://www.homepages.ucl.ac.uk/~ucakjxu/ binds it to the registered person ('Professor of Statistical Pattern Recognition, Department of Statistical Science, University College London'). Their own page on the UCL homepages server, linked as \"Personal webpage\" from their official statistics staff page (replaces that staff page, which is not their own site).",
+    "selected_url": "https://www.homepages.ucl.ac.uk/~ucakjxu/",
+    "selected_sha256": "00554ffed010e982040dcc24fe41749a2752c51da97715aaaa4c0dafc132c635",
+    "name_quote": "Dr Jing-Hao Xue (J.-H. Xue)",
+    "tie_quote": "Professor of Statistical Pattern Recognition, Department of Statistical Science, University College London",
+    "binding_source": {
+     "url": "https://www.homepages.ucl.ac.uk/~ucakjxu/",
+     "sha256": "00554ffed010e982040dcc24fe41749a2752c51da97715aaaa4c0dafc132c635",
+     "quote": "Professor of Statistical Pattern Recognition, Department of Statistical Science, University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Izzat Darwazeh",
@@ -21511,8 +21709,8 @@
   {
    "pi": "Alexandros Beskos",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T22:00:44+00:00",
    "checks": [
     {
@@ -21583,6 +21781,18 @@
      "result": "ok",
      "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-alexandros-beskos",
      "sha256": "1adc6d4660fe916a54954f14c7604db2c9039604008a082d91ee440d00b9dfb6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucakabe/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "86c66712f10621f114703c653c83b33b187e7eb439829364d44a5830bc739c95",
+     "name_quote": "Dr Alexandros Beskos",
+     "tie_quote": "I am a Reader at the Department of Statistical Science, at University College of London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server (replaces their official statistics staff page, which is not their own site)."
     }
    ],
    "places_checked": [
@@ -21595,45 +21805,66 @@
    "checked_at": "2026-12-19T22:00:44+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-alexandros-beskos",
-   "kind": "lab_site",
+   "url": "https://www.homepages.ucl.ac.uk/~ucakabe/",
+   "kind": "pi_homepage",
    "people_page": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people",
    "alumni_page": null,
    "pubs_page": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-alexandros-beskos#Publications",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-   "sha256": "1cc286bd037d5884e9ba5281852d706d477e3314de0e9609258480255a638cf6",
+   "sha256": "86c66712f10621f114703c653c83b33b187e7eb439829364d44a5830bc739c95",
    "evidence": {
-    "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-alexandros-beskos",
-    "sha256": "1cc286bd037d5884e9ba5281852d706d477e3314de0e9609258480255a638cf6",
-    "quote": "Professor Alexandros Beskos | Faculty of Mathematical & Physical Sciences Skip to main"
+    "url": "https://www.homepages.ucl.ac.uk/~ucakabe/",
+    "sha256": "86c66712f10621f114703c653c83b33b187e7eb439829364d44a5830bc739c95",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-alexandros-beskos",
-     "at": "2026-12-19T21:57:14+00:00",
-     "result": "listed",
-     "anchor": "Professor Alexandros Beskos",
-     "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-     "sha256": "0446fb1e3565be1b4b581d996a1baf5afe5623cc9645039933eebc6479f0b3b0"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-alexandros-beskos",
-     "at": "2026-12-19T21:57:14+00:00",
-     "result": "listed",
-     "anchor": "Professor Alexandros Beskos",
-     "on": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff",
-     "sha256": "0446fb1e3565be1b4b581d996a1baf5afe5623cc9645039933eebc6479f0b3b0"
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucakabe/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "86c66712f10621f114703c653c83b33b187e7eb439829364d44a5830bc739c95",
+     "name_quote": "Dr Alexandros Beskos",
+     "tie_quote": "I am a Reader at the Department of Statistical Science, at University College of London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server (replaces their official statistics staff page, which is not their own site)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "professor alexandros beskos faculty of mathematical physical sciences skip to main content navigate back to"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on the UCL homepages server (replaces their official statistics staff page, which is not their own site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-alexandros-beskos",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/professor-alexandros-beskos",
+     "sha256": "1cc286bd037d5884e9ba5281852d706d477e3314de0e9609258480255a638cf6",
+     "quote": "Professor Alexandros Beskos | Faculty of Mathematical & Physical Sciences Skip to main"
+    }
+   },
+   "verification_quote": "Dr Alexandros Beskos",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Dr Alexandros Beskos') the full-name verifier cannot match; official source https://www.homepages.ucl.ac.uk/~ucakabe/ binds it to the registered person ('I am a Reader at the Department of Statistical Science, at University College of London'). Their own page on the UCL homepages server (replaces their official statistics staff page, which is not their own site).",
+    "selected_url": "https://www.homepages.ucl.ac.uk/~ucakabe/",
+    "selected_sha256": "86c66712f10621f114703c653c83b33b187e7eb439829364d44a5830bc739c95",
+    "name_quote": "Dr Alexandros Beskos",
+    "tie_quote": "I am a Reader at the Department of Statistical Science, at University College of London",
+    "binding_source": {
+     "url": "https://www.homepages.ucl.ac.uk/~ucakabe/",
+     "sha256": "86c66712f10621f114703c653c83b33b187e7eb439829364d44a5830bc739c95",
+     "quote": "I am a Reader at the Department of Statistical Science, at University College of London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "François-Xavier Briol",
@@ -21939,8 +22170,8 @@
   {
    "pi": "Yasemin Bekiroglu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Opened the stored Wayback copy (16 Oct 2026) of the UCL Computer Science people list, which names the person; it links no personal or group website. Web search run: \"Yasemin Bekiroglu\" UCL homepage OR lab -> nothing for their name; only unrelated UCL lab pages.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:30:37+00:00",
    "checks": [
     {
@@ -21970,12 +22201,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20261016232644id_/http://www0.cs.ucl.ac.uk/people/",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "f232348b8f3b1d9b4656d4325c08aaa3fb50f7952fb3f4a7e3436a30864e97d6",
-     "quote": "Yasemin Bekiroglu"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240619203558id_/https://yaseminb.github.io/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "80e04794377d3d1477ec7412946a7ae28e0a121b8425014edee82d9d76fb41d4",
+     "name_quote": "Yasemin Bekiroğlu",
+     "tie_quote": "She held a position of Senior Research Fellow in Machine Learning for Autonomous Robots in Statistical Machine Learning Group at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage (archived copy of 2024-06-19; the live address now answers 404); it names their past UCL post. Found by the independent website audit."
     }
    ],
    "places_checked": [
@@ -21986,18 +22221,58 @@
    "checked_at": "2026-12-20T01:30:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Opened the stored Wayback copy (16 Oct 2026) of the UCL Computer Science people list, which names the person; it links no personal or group website. Web search run: \"Yasemin Bekiroglu\" UCL homepage OR lab -> nothing for their name; only unrelated UCL lab pages.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20240619203558id_/https://yaseminb.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "80e04794377d3d1477ec7412946a7ae28e0a121b8425014edee82d9d76fb41d4",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240619203558id_/https://yaseminb.github.io/",
+    "sha256": "80e04794377d3d1477ec7412946a7ae28e0a121b8425014edee82d9d76fb41d4",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20261016232644id_/http://www0.cs.ucl.ac.uk/people/",
-     "sha256": "f232348b8f3b1d9b4656d4325c08aaa3fb50f7952fb3f4a7e3436a30864e97d6",
-     "quote": "Yasemin Bekiroglu"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240619203558id_/https://yaseminb.github.io/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "80e04794377d3d1477ec7412946a7ae28e0a121b8425014edee82d9d76fb41d4",
+     "name_quote": "Yasemin Bekiroğlu",
+     "tie_quote": "She held a position of Senior Research Fellow in Machine Learning for Autonomous Robots in Statistical Machine Learning Group at University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage (archived copy of 2024-06-19; the live address now answers 404); it names their past UCL post. Found by the independent website audit."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage (archived copy of 2024-06-19; the live address now answers 404); it names their past UCL post. Found by the independent website audit.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yasemin Bekiroğlu",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Yasemin Bekiroğlu') the full-name verifier cannot match; official source https://web.archive.org/web/20240619203558id_/https://yaseminb.github.io/ binds it to the registered person ('She held a position of Senior Research Fellow in Machine Learning for Autonomous Robots in Statistical Machine Learning Group at University College London'). Their own homepage (archived copy of 2024-06-19; the live address now answers 404); it names their past UCL post. Found by the independent website audit.",
+    "selected_url": "https://web.archive.org/web/20240619203558id_/https://yaseminb.github.io/",
+    "selected_sha256": "80e04794377d3d1477ec7412946a7ae28e0a121b8425014edee82d9d76fb41d4",
+    "name_quote": "Yasemin Bekiroğlu",
+    "tie_quote": "She held a position of Senior Research Fellow in Machine Learning for Autonomous Robots in Statistical Machine Learning Group at University College London",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240619203558id_/https://yaseminb.github.io/",
+     "sha256": "80e04794377d3d1477ec7412946a7ae28e0a121b8425014edee82d9d76fb41d4",
+     "quote": "She held a position of Senior Research Fellow in Machine Learning for Autonomous Robots in Statistical Machine Learning Group at University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Alan D. Sokal",
@@ -24467,8 +24742,8 @@
   {
    "pi": "Tao Cheng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official UCL profile (rendered copy), which names the person and links no personal or group website. Web search run: Tao Cheng UCL personal website geoinformatics civil environmental geomatic engineering -> SpaceTimeLab pages on ucl.ac.uk (they founded it), ae-info.org page, ACSS page; no standalone personal site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T02:20:55+00:00",
    "checks": [
     {
@@ -24510,12 +24785,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.ucl.ac.uk/10774",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "c1866a63f529c34a1e3bd21e99079f41966ce169e2173ba5f1d260ae933e324a",
-     "quote": "All experts Prof Tao ChengProfile page Professor of Geoinformatics Dept of Civil, Environ &Geomatic Eng"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20241108184642id_/https://www.ucl.ac.uk/civil-environmental-geomatic-engineering/research/groups-centres-and-sections/spacetimelab/people-0",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "b8c2e4aa4901048f4ce38eeca4d4799080ab6b47fbccdfcb3a8c6b60ae175e9c",
+     "name_quote": "Prof Tao Cheng Director & Founder of Space Time Lab",
+     "tie_quote": "Prof Tao Cheng Director & Founder of Space Time Lab, Professor in Geoinformatics",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Site of the SpaceTimeLab at UCL Civil, Environmental and Geomatic Engineering, which they founded and direct; its people page names them as Director & Founder (archived copy of 2024-11-08)."
     }
    ],
    "places_checked": [
@@ -24527,18 +24806,58 @@
    "checked_at": "2026-12-20T02:20:55+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the stored official UCL profile (rendered copy), which names the person and links no personal or group website. Web search run: Tao Cheng UCL personal website geoinformatics civil environmental geomatic engineering -> SpaceTimeLab pages on ucl.ac.uk (they founded it), ae-info.org page, ACSS page; no standalone personal site.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20241108184642id_/https://www.ucl.ac.uk/civil-environmental-geomatic-engineering/research/groups-centres-and-sections/spacetimelab/people-0",
+   "kind": "pi_homepage",
+   "sha256": "b8c2e4aa4901048f4ce38eeca4d4799080ab6b47fbccdfcb3a8c6b60ae175e9c",
+   "evidence": {
+    "url": "https://web.archive.org/web/20241108184642id_/https://www.ucl.ac.uk/civil-environmental-geomatic-engineering/research/groups-centres-and-sections/spacetimelab/people-0",
+    "sha256": "b8c2e4aa4901048f4ce38eeca4d4799080ab6b47fbccdfcb3a8c6b60ae175e9c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.ucl.ac.uk/10774",
-     "sha256": "c1866a63f529c34a1e3bd21e99079f41966ce169e2173ba5f1d260ae933e324a",
-     "quote": "All experts Prof Tao ChengProfile page Professor of Geoinformatics Dept of Civil, Environ &Geomatic Eng"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20241108184642id_/https://www.ucl.ac.uk/civil-environmental-geomatic-engineering/research/groups-centres-and-sections/spacetimelab/people-0",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "b8c2e4aa4901048f4ce38eeca4d4799080ab6b47fbccdfcb3a8c6b60ae175e9c",
+     "name_quote": "Prof Tao Cheng Director & Founder of Space Time Lab",
+     "tie_quote": "Prof Tao Cheng Director & Founder of Space Time Lab, Professor in Geoinformatics",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Site of the SpaceTimeLab at UCL Civil, Environmental and Geomatic Engineering, which they founded and direct; its people page names them as Director & Founder (archived copy of 2024-11-08)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the SpaceTimeLab at UCL Civil, Environmental and Geomatic Engineering, which they founded and direct; its people page names them as Director & Founder (archived copy of 2024-11-08).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Prof Tao Cheng Director & Founder of Space Time Lab",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Prof Tao Cheng Director & Founder of Space Time Lab') the full-name verifier cannot match; official source https://web.archive.org/web/20241108184642id_/https://www.ucl.ac.uk/civil-environmental-geomatic-engineering/research/groups-centres-and-sections/spacetimelab/people-0 binds it to the registered person ('Prof Tao Cheng Director & Founder of Space Time Lab, Professor in Geoinformatics'). Site of the SpaceTimeLab at UCL Civil, Environmental and Geomatic Engineering, which they founded and direct; its people page names them as Director & Founder (archived copy of 2024-11-08).",
+    "selected_url": "https://web.archive.org/web/20241108184642id_/https://www.ucl.ac.uk/civil-environmental-geomatic-engineering/research/groups-centres-and-sections/spacetimelab/people-0",
+    "selected_sha256": "b8c2e4aa4901048f4ce38eeca4d4799080ab6b47fbccdfcb3a8c6b60ae175e9c",
+    "name_quote": "Prof Tao Cheng Director & Founder of Space Time Lab",
+    "tie_quote": "Prof Tao Cheng Director & Founder of Space Time Lab, Professor in Geoinformatics",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20241108184642id_/https://www.ucl.ac.uk/civil-environmental-geomatic-engineering/research/groups-centres-and-sections/spacetimelab/people-0",
+     "sha256": "b8c2e4aa4901048f4ce38eeca4d4799080ab6b47fbccdfcb3a8c6b60ae175e9c",
+     "quote": "Prof Tao Cheng Director & Founder of Space Time Lab, Professor in Geoinformatics"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Parashkev Nachev",
@@ -25069,8 +25388,8 @@
   {
    "pi": "Sarah Wise",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Opened the stored UCL profile page (rendered copy), which names the person and links no personal or group website. Web search run: Sarah Wise UCL personal website CASA spatial analysis agent-based -> CASA staff pages and CASA working papers; neither links a personal site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T00:35:41+00:00",
    "checks": [
     {
@@ -25113,12 +25432,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.ucl.ac.uk/42176-sarah-wise",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "08add8559e9d248def5e44b63c7fb6a5648daa156d127f42fe9b2afb87a1ecaf",
-     "quote": "All experts Dr Sarah WiseProfile page Associate"
+     "source": "web_search_reviewed",
+     "url": "https://computationalsocialscience.blogspot.com/p/about.html",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "116dce960c13bcce440fb7e05cc1da800fc35a48cc0806dfb9abed5028f3270d",
+     "name_quote": "I'm Dr Sarah Wise",
+     "tie_quote": "an associate professor in the Centre for Advanced Spatial Analysis, under the Bartlett of University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own site (about page of their blog, with publications and research); it names their UCL post. Found by the independent website audit."
     }
    ],
    "places_checked": [
@@ -25131,18 +25454,58 @@
    "checked_at": "2026-12-20T00:35:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Opened the stored UCL profile page (rendered copy), which names the person and links no personal or group website. Web search run: Sarah Wise UCL personal website CASA spatial analysis agent-based -> CASA staff pages and CASA working papers; neither links a personal site.",
-   "review_sources": [
+   "url": "https://computationalsocialscience.blogspot.com/p/about.html",
+   "kind": "pi_homepage",
+   "sha256": "116dce960c13bcce440fb7e05cc1da800fc35a48cc0806dfb9abed5028f3270d",
+   "evidence": {
+    "url": "https://computationalsocialscience.blogspot.com/p/about.html",
+    "sha256": "116dce960c13bcce440fb7e05cc1da800fc35a48cc0806dfb9abed5028f3270d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.ucl.ac.uk/42176-sarah-wise",
-     "sha256": "08add8559e9d248def5e44b63c7fb6a5648daa156d127f42fe9b2afb87a1ecaf",
-     "quote": "All experts Dr Sarah WiseProfile page Associate"
+     "source": "web_search_reviewed",
+     "url": "https://computationalsocialscience.blogspot.com/p/about.html",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "116dce960c13bcce440fb7e05cc1da800fc35a48cc0806dfb9abed5028f3270d",
+     "name_quote": "I'm Dr Sarah Wise",
+     "tie_quote": "an associate professor in the Centre for Advanced Spatial Analysis, under the Bartlett of University College London",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own site (about page of their blog, with publications and research); it names their UCL post. Found by the independent website audit."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own site (about page of their blog, with publications and research); it names their UCL post. Found by the independent website audit.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "I'm Dr Sarah Wise",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form (\"I'm Dr Sarah Wise\") the full-name verifier cannot match; official source https://computationalsocialscience.blogspot.com/p/about.html binds it to the registered person ('an associate professor in the Centre for Advanced Spatial Analysis, under the Bartlett of University College London'). Their own site (about page of their blog, with publications and research); it names their UCL post. Found by the independent website audit.",
+    "selected_url": "https://computationalsocialscience.blogspot.com/p/about.html",
+    "selected_sha256": "116dce960c13bcce440fb7e05cc1da800fc35a48cc0806dfb9abed5028f3270d",
+    "name_quote": "I'm Dr Sarah Wise",
+    "tie_quote": "an associate professor in the Centre for Advanced Spatial Analysis, under the Bartlett of University College London",
+    "binding_source": {
+     "url": "https://computationalsocialscience.blogspot.com/p/about.html",
+     "sha256": "116dce960c13bcce440fb7e05cc1da800fc35a48cc0806dfb9abed5028f3270d",
+     "quote": "an associate professor in the Centre for Advanced Spatial Analysis, under the Bartlett of University College London"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jan Böhm",
@@ -28357,8 +28720,8 @@
   {
    "pi": "David A. Lagnado",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Their official UCL profile links the Causal Cognition Lab site, causalcognitionlab.com. That site's robots file bars our reader, so neither it nor an archived copy was read, and it is not adopted.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T00:07:08+00:00",
    "checks": [
     {
@@ -28401,12 +28764,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.ucl.ac.uk/10496-david-lagnado",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_host_blocked_by_robots",
-     "sha256": "7490db9100956a6dc6ba29b660eb78965373090724f79a31c33f15602620f103",
-     "quote": "All experts Prof David LagnadoProfile page Professor of Cognitive and Decision Sciences Experimental Psychology"
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucjtdla/index.html",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "6220ee5fb88d6b2392c3ab3b4d4b515595415a1a611afc242d8079ddce53e93d",
+     "name_quote": "David Lagnado",
+     "tie_quote": "David Lagnado Lecturer in Cognitive and Decision Sciences, UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own UCL-hosted homepage (homepages.ucl.ac.uk), states the UCL post (older page, updated 2008); found via the search for the person."
     }
    ],
    "places_checked": [
@@ -28419,18 +28786,58 @@
    "checked_at": "2026-12-20T00:07:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UCL profile links the Causal Cognition Lab site, causalcognitionlab.com. That site's robots file bars our reader, so neither it nor an archived copy was read, and it is not adopted.",
-   "review_sources": [
+   "url": "https://www.homepages.ucl.ac.uk/~ucjtdla/index.html",
+   "kind": "pi_homepage",
+   "sha256": "6220ee5fb88d6b2392c3ab3b4d4b515595415a1a611afc242d8079ddce53e93d",
+   "evidence": {
+    "url": "https://www.homepages.ucl.ac.uk/~ucjtdla/index.html",
+    "sha256": "6220ee5fb88d6b2392c3ab3b4d4b515595415a1a611afc242d8079ddce53e93d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.ucl.ac.uk/10496-david-lagnado",
-     "sha256": "7490db9100956a6dc6ba29b660eb78965373090724f79a31c33f15602620f103",
-     "quote": "All experts Prof David LagnadoProfile page Professor of Cognitive and Decision Sciences Experimental Psychology"
+     "source": "web_search_reviewed",
+     "url": "https://www.homepages.ucl.ac.uk/~ucjtdla/index.html",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "6220ee5fb88d6b2392c3ab3b4d4b515595415a1a611afc242d8079ddce53e93d",
+     "name_quote": "David Lagnado",
+     "tie_quote": "David Lagnado Lecturer in Cognitive and Decision Sciences, UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own UCL-hosted homepage (homepages.ucl.ac.uk), states the UCL post (older page, updated 2008); found via the search for the person."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own UCL-hosted homepage (homepages.ucl.ac.uk), states the UCL post (older page, updated 2008); found via the search for the person.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "David Lagnado",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('David Lagnado') the full-name verifier cannot match; official source https://www.homepages.ucl.ac.uk/~ucjtdla/index.html binds it to the registered person ('David Lagnado Lecturer in Cognitive and Decision Sciences, UCL'). Own UCL-hosted homepage (homepages.ucl.ac.uk), states the UCL post (older page, updated 2008); found via the search for the person.",
+    "selected_url": "https://www.homepages.ucl.ac.uk/~ucjtdla/index.html",
+    "selected_sha256": "6220ee5fb88d6b2392c3ab3b4d4b515595415a1a611afc242d8079ddce53e93d",
+    "name_quote": "David Lagnado",
+    "tie_quote": "David Lagnado Lecturer in Cognitive and Decision Sciences, UCL",
+    "binding_source": {
+     "url": "https://www.homepages.ucl.ac.uk/~ucjtdla/index.html",
+     "sha256": "6220ee5fb88d6b2392c3ab3b4d4b515595415a1a611afc242d8079ddce53e93d",
+     "quote": "David Lagnado Lecturer in Cognitive and Decision Sciences, UCL"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "David Thomas",
@@ -29494,8 +29901,8 @@
   {
    "pi": "Yukun Zhou",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Opened the stored UCL profile page (rendered copy), which names the person and links no personal or group website. Web search run: Yukun Zhou UCL personal website retinal imaging AI oculomics -> UCL news and case-study pages about RETFound; no personal site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:02:12+00:00",
    "checks": [
     {
@@ -29538,12 +29945,16 @@
      "result": "listed"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.ucl.ac.uk/75789-yukun-zhou",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "311b37769dfc36343cf0d5dc92bd95a5f65bfaf0be5c94ccbb77f66a700c872a",
-     "quote": "All experts Dr Yukun ZhouProfile page Senior Res"
+     "source": "web_search_reviewed",
+     "url": "https://rmaphoh.github.io",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "4d32fe08ff33af9adfab70a6fa9e06b561c312dd14c1d8bcc65a1af07afb7e56",
+     "name_quote": "Yukun Zhou Wellcome Research Fellow University College London",
+     "tie_quote": "Yukun Zhou is a Wellcome Early-Career Research Fellow (5-year fellowship) and Principal Investigator at UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io academic page; states the UCL fellowship and PI post."
     }
    ],
    "places_checked": [
@@ -29555,18 +29966,58 @@
    "checked_at": "2026-12-20T01:02:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Opened the stored UCL profile page (rendered copy), which names the person and links no personal or group website. Web search run: Yukun Zhou UCL personal website retinal imaging AI oculomics -> UCL news and case-study pages about RETFound; no personal site.",
-   "review_sources": [
+   "url": "https://rmaphoh.github.io",
+   "kind": "pi_homepage",
+   "sha256": "4d32fe08ff33af9adfab70a6fa9e06b561c312dd14c1d8bcc65a1af07afb7e56",
+   "evidence": {
+    "url": "https://rmaphoh.github.io",
+    "sha256": "4d32fe08ff33af9adfab70a6fa9e06b561c312dd14c1d8bcc65a1af07afb7e56",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.ucl.ac.uk/75789-yukun-zhou",
-     "sha256": "311b37769dfc36343cf0d5dc92bd95a5f65bfaf0be5c94ccbb77f66a700c872a",
-     "quote": "All experts Dr Yukun ZhouProfile page Senior Res"
+     "source": "web_search_reviewed",
+     "url": "https://rmaphoh.github.io",
+     "at": "2026-12-22T11:15:54+00:00",
+     "sha256": "4d32fe08ff33af9adfab70a6fa9e06b561c312dd14c1d8bcc65a1af07afb7e56",
+     "name_quote": "Yukun Zhou Wellcome Research Fellow University College London",
+     "tie_quote": "Yukun Zhou is a Wellcome Early-Career Research Fellow (5-year fellowship) and Principal Investigator at UCL",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io academic page; states the UCL fellowship and PI post."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io academic page; states the UCL fellowship and PI post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yukun Zhou Wellcome Research Fellow University College London",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Yukun Zhou Wellcome Research Fellow University College London') the full-name verifier cannot match; official source https://rmaphoh.github.io binds it to the registered person ('Yukun Zhou is a Wellcome Early-Career Research Fellow (5-year fellowship) and Principal Investigator at UCL'). Own github.io academic page; states the UCL fellowship and PI post.",
+    "selected_url": "https://rmaphoh.github.io",
+    "selected_sha256": "4d32fe08ff33af9adfab70a6fa9e06b561c312dd14c1d8bcc65a1af07afb7e56",
+    "name_quote": "Yukun Zhou Wellcome Research Fellow University College London",
+    "tie_quote": "Yukun Zhou is a Wellcome Early-Career Research Fellow (5-year fellowship) and Principal Investigator at UCL",
+    "binding_source": {
+     "url": "https://rmaphoh.github.io",
+     "sha256": "4d32fe08ff33af9adfab70a6fa9e06b561c312dd14c1d8bcc65a1af07afb7e56",
+     "quote": "Yukun Zhou is a Wellcome Early-Career Research Fellow (5-year fellowship) and Principal Investigator at UCL"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Temitayo Olugbade",
@@ -33211,8 +33662,8 @@
   {
    "pi": "Peter Dayan",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): The page recorded before was a Max Planck Society staff profile, which is not their own site. Their old Gatsby Unit homepage (gatsby.ucl.ac.uk/~dayan/, archived copy of 2026-10-13) now says only that they have moved to the Max Planck Institute for Biological Cybernetics, so no own site of their UCL years can be read.",
    "audited_at": "2026-12-20T02:44:12+00:00",
    "checks": [
     {
@@ -33261,6 +33712,14 @@
      "url": "https://orcid.org/0000-0003-3476-1839/person.json",
      "at": "2026-12-20T02:44:12+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20261013024406id_/http://www.gatsby.ucl.ac.uk/~dayan/",
+     "at": "2026-12-22T11:15:54+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "9283ab0d2a6d8f647d17e2452e116f87029a56e067e22898cfaf1dd72e298585",
+     "quote": "Peter Dayan has moved to the Max Planck Institute for Biological Cybernetics"
     }
    ],
    "places_checked": [
@@ -33273,36 +33732,18 @@
    "checked_at": "2026-12-20T02:44:12+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.mpg.de/12309370/biological-cybernetics-dayan",
-   "kind": "pi_homepage",
-   "people_page": "https://www.mpg.de/12309370/biological-cybernetics-dayan",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.ucl.ac.uk/life-sciences/gatsby/people",
-   "sha256": "29e83b6d32fc620cef820cb892fec42b4b4eb4f63dd77cf8319ddeaf83e749eb",
-   "evidence": {
-    "url": "https://www.mpg.de/12309370/biological-cybernetics-dayan",
-    "sha256": "29e83b6d32fc620cef820cb892fec42b4b4eb4f63dd77cf8319ddeaf83e749eb",
-    "quote": "Peter Dayan | Max-Planck-Gesellschaft Main-Content Deutsch Toggle navig"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://www.mpg.de/12309370/biological-cybernetics-dayan",
-     "at": "2026-12-20T02:37:53+00:00",
-     "result": "listed",
-     "anchor": "Peter Dayan",
-     "on": "https://www.ucl.ac.uk/life-sciences/gatsby/people",
-     "sha256": "f413e7ba10743be67243cbad3a96d4343e041013d881bac32f9b5ea5ce9df6d3"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "peter dayan max planck gesellschaft main content deutsch toggle navigation about us support"
+   "rejected_url": "https://www.mpg.de/12309370/biological-cybernetics-dayan",
+   "rejected_reason": "The page recorded before was a Max Planck Society staff profile, which is not their own site. Their old Gatsby Unit homepage (gatsby.ucl.ac.uk/~dayan/, archived copy of 2026-10-13) now says only that they have moved to the Max Planck Institute for Biological Cybernetics, so no own site of their UCL years can be read.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20261013024406id_/http://www.gatsby.ucl.ac.uk/~dayan/",
+     "sha256": "9283ab0d2a6d8f647d17e2452e116f87029a56e067e22898cfaf1dd72e298585",
+     "quote": "Peter Dayan has moved to the Max Planck Institute for Biological Cybernetics"
+    }
+   ]
   }
  ]
 }
