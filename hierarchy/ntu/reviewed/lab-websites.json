@@ -10846,8 +10846,8 @@
   {
    "pi": "Stefano V. Albrecht",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:25:23+00:00",
    "checks": [
     {
@@ -10911,6 +10911,18 @@
      "url": "https://orcid.org/0000-0002-8735-1465/person.json",
      "at": "2026-12-22T14:25:23+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.agents-lab.org/stefano-albrecht/",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "cade66dceec4dfd85755fc13bde8903da0abfce4faf931c8124c7b7261f7be43",
+     "name_quote": "Prof. Stefano V. Albrecht",
+     "tie_quote": "I am Associate Professor in the College of Computing and Data Science at Nanyang Technological University (NTU) Singapore, where I lead the Autonomous Agents Research Group.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own page of the group he leads; states NTU post."
     }
    ],
    "places_checked": [
@@ -10925,25 +10937,65 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://www.agents-lab.org/stefano-albrecht/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://www.agents-lab.org/stefano-albrecht/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "cade66dceec4dfd85755fc13bde8903da0abfce4faf931c8124c7b7261f7be43",
    "evidence": {
     "url": "https://www.agents-lab.org/stefano-albrecht/",
     "sha256": "cade66dceec4dfd85755fc13bde8903da0abfce4faf931c8124c7b7261f7be43",
-    "quote": "Stefano V. Albrecht - Autonomous Agents Research Group Skip to content Autonomo"
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.agents-lab.org/stefano-albrecht/",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "cade66dceec4dfd85755fc13bde8903da0abfce4faf931c8124c7b7261f7be43",
+     "name_quote": "Prof. Stefano V. Albrecht",
+     "tie_quote": "I am Associate Professor in the College of Computing and Data Science at Nanyang Technological University (NTU) Singapore, where I lead the Autonomous Agents Research Group.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own page of the group he leads; states NTU post."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "stefano albrecht autonomous agents research group skip to content autonomous agents research gro"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page of the group he leads; states NTU post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.agents-lab.org/stefano-albrecht/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.agents-lab.org/stefano-albrecht/",
+     "sha256": "cade66dceec4dfd85755fc13bde8903da0abfce4faf931c8124c7b7261f7be43",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Prof. Stefano V. Albrecht",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Prof. Stefano V. Albrecht') the full-name verifier cannot match; official source https://www.agents-lab.org/stefano-albrecht/ binds it to the registered person ('I am Associate Professor in the College of Computing and Data Science at Nanyang Technological University (NTU) Singapore, where I lead the Autonomous Agents Research Group.'). Own page of the group he leads; states NTU post.",
+    "selected_url": "https://www.agents-lab.org/stefano-albrecht/",
+    "selected_sha256": "cade66dceec4dfd85755fc13bde8903da0abfce4faf931c8124c7b7261f7be43",
+    "name_quote": "Prof. Stefano V. Albrecht",
+    "tie_quote": "I am Associate Professor in the College of Computing and Data Science at Nanyang Technological University (NTU) Singapore, where I lead the Autonomous Agents Research Group.",
+    "binding_source": {
+     "url": "https://www.agents-lab.org/stefano-albrecht/",
+     "sha256": "cade66dceec4dfd85755fc13bde8903da0abfce4faf931c8124c7b7261f7be43",
+     "quote": "I am Associate Professor in the College of Computing and Data Science at Nanyang Technological University (NTU) Singapore, where I lead the Autonomous Agents Research Group."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yoonchang Sung",
@@ -12204,8 +12256,8 @@
   {
    "pi": "Changyun Wen",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Candidate https://personal.ntu.edu.sg/ecywen answers 301 to /ecywen/ which live returns 403 (kit refusal); the Wayback copy of 2024-04-17 is only a frame stub pointing to a generic hashed address with no page text. Ownership and NTU post could not be read from the site; no search run. The official EEE faculty list names him as Professor.",
    "audited_at": "2026-12-22T14:34:12+00:00",
    "checks": [
     {
@@ -12278,6 +12330,14 @@
      "at": "2026-12-22T14:34:12+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "at": "2026-12-22T15:42:08+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Prof Wen Changyun Professor"
     }
    ],
    "places_checked": [
@@ -12291,36 +12351,18 @@
    "checked_at": "2026-12-22T14:34:12+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://personal.ntu.edu.sg/ecywen",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.ntu.edu.sg/eee/about-us/our-people",
-   "sha256": "8d50260ccdb0abae96ab6da4bed2f76467341a732651fd7f310640557f630b99",
-   "evidence": {
-    "url": "https://personal.ntu.edu.sg/ecywen/",
-    "sha256": "8d50260ccdb0abae96ab6da4bed2f76467341a732651fd7f310640557f630b99",
-    "quote": "Wen Changyun <body> <p>This page uses frames, but your browser",
-    "capture_url": "https://web.archive.org/web/20240417212526id_/https://personal.ntu.edu.sg/ecywen/"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://personal.ntu.edu.sg/ecywen",
-     "at": "2026-12-22T14:31:56+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.ntu.edu.sg/eee/about-us/our-people"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "rejected_url": "https://personal.ntu.edu.sg/ecywen",
+   "rejected_reason": "Candidate https://personal.ntu.edu.sg/ecywen answers 301 to /ecywen/ which live returns 403 (kit refusal); the Wayback copy of 2024-04-17 is only a frame stub pointing to a generic hashed address with no page text. Ownership and NTU post could not be read from the site; no search run. The official EEE faculty list names him as Professor.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Prof Wen Changyun Professor"
+    }
+   ]
   },
   {
    "pi": "Chau Yuen",
@@ -12831,8 +12873,8 @@
   {
    "pi": "Gary R. W. Greaves",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:34:23+00:00",
    "checks": [
     {
@@ -12877,6 +12919,18 @@
      "via": "department_listing_link",
      "sha256": "a20229b1460a523f15e56a29e2af96a91c73b93ed474a618aedc7549dbfeacc7",
      "final_url": "https://personal.ntu.edu.sg/gary/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://grwgrvs.github.io/",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "fe24f9af60c96af3cea3420b9f31da9050659142eefbc25d2c78966f555be841",
+     "name_quote": "Gary Greaves",
+     "tie_quote": "I am an Assistant Professor of the Division of Mathematical Sciences in the School of Physical and Mathematical Sciences at Nanyang Technological University - NTU Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): personal.ntu.edu.sg/gary only redirects to this github.io page; the target is his own homepage."
     }
    ],
    "places_checked": [
@@ -12888,35 +12942,66 @@
    "checked_at": "2026-12-22T14:34:23+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://personal.ntu.edu.sg/gary",
-   "kind": "lab_site",
+   "url": "https://grwgrvs.github.io/",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
-   "sha256": "a20229b1460a523f15e56a29e2af96a91c73b93ed474a618aedc7549dbfeacc7",
+   "sha256": "fe24f9af60c96af3cea3420b9f31da9050659142eefbc25d2c78966f555be841",
    "evidence": {
-    "url": "https://personal.ntu.edu.sg/gary",
-    "sha256": "a20229b1460a523f15e56a29e2af96a91c73b93ed474a618aedc7549dbfeacc7",
-    "quote": null
+    "url": "https://grwgrvs.github.io/",
+    "sha256": "fe24f9af60c96af3cea3420b9f31da9050659142eefbc25d2c78966f555be841",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://personal.ntu.edu.sg/gary",
-     "at": "2026-12-22T14:34:16+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://grwgrvs.github.io/",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "fe24f9af60c96af3cea3420b9f31da9050659142eefbc25d2c78966f555be841",
+     "name_quote": "Gary Greaves",
+     "tie_quote": "I am an Assistant Professor of the Division of Mathematical Sciences in the School of Physical and Mathematical Sciences at Nanyang Technological University - NTU Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): personal.ntu.edu.sg/gary only redirects to this github.io page; the target is his own homepage."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): personal.ntu.edu.sg/gary only redirects to this github.io page; the target is his own homepage.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://grwgrvs.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://grwgrvs.github.io/",
+     "sha256": "fe24f9af60c96af3cea3420b9f31da9050659142eefbc25d2c78966f555be841",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Gary Greaves",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Gary Greaves') the full-name verifier cannot match; official source https://grwgrvs.github.io/ binds it to the registered person ('I am an Assistant Professor of the Division of Mathematical Sciences in the School of Physical and Mathematical Sciences at Nanyang Technological University - NTU Singapore.'). personal.ntu.edu.sg/gary only redirects to this github.io page; the target is his own homepage.",
+    "selected_url": "https://grwgrvs.github.io/",
+    "selected_sha256": "fe24f9af60c96af3cea3420b9f31da9050659142eefbc25d2c78966f555be841",
+    "name_quote": "Gary Greaves",
+    "tie_quote": "I am an Assistant Professor of the Division of Mathematical Sciences in the School of Physical and Mathematical Sciences at Nanyang Technological University - NTU Singapore.",
+    "binding_source": {
+     "url": "https://grwgrvs.github.io/",
+     "sha256": "fe24f9af60c96af3cea3420b9f31da9050659142eefbc25d2c78966f555be841",
+     "quote": "I am an Assistant Professor of the Division of Mathematical Sciences in the School of Physical and Mathematical Sciences at Nanyang Technological University - NTU Singapore."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Guoqiang Hu",
@@ -13489,6 +13574,18 @@
      "on": "http://www.ntu.edu.sg/home/ekvling/",
      "capture_url": "https://web.archive.org/web/20071022115928id_/http://www.ntu.edu.sg:80/home/ekvling/publication.htm",
      "sha256": "979349e8a66d0d27ff190754accd692265d216d32091d4f993c5e6a160ac514b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20181106065402id_/http://www.ntu.edu.sg/home/ekvling/",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "581022a1c7c9e995e3d3c0b00932231fbc4e79b8e93092b7db296d56735d3acc",
+     "name_quote": "LING Keck Voon",
+     "tie_quote": "Electrical and Electronic Engineering, Division of Control & Instrumentation",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Live address 404s; archived 2018 copy on www.ntu.edu.sg/home; EEE faculty list (2025) still lists him."
     }
    ],
    "places_checked": [
@@ -13503,22 +13600,66 @@
    "checked_at": "2026-12-22T14:31:57+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "http://www.ntu.edu.sg/home/ekvling/",
+   "url": "https://web.archive.org/web/20181106065402id_/http://www.ntu.edu.sg/home/ekvling/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.ntu.edu.sg:80/home/ekvling/publication.htm",
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "581022a1c7c9e995e3d3c0b00932231fbc4e79b8e93092b7db296d56735d3acc",
-   "evidence": {},
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "evidence": {
+    "url": "https://web.archive.org/web/20181106065402id_/http://www.ntu.edu.sg/home/ekvling/",
+    "sha256": "581022a1c7c9e995e3d3c0b00932231fbc4e79b8e93092b7db296d56735d3acc",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20181106065402id_/http://www.ntu.edu.sg/home/ekvling/",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "581022a1c7c9e995e3d3c0b00932231fbc4e79b8e93092b7db296d56735d3acc",
+     "name_quote": "LING Keck Voon",
+     "tie_quote": "Electrical and Electronic Engineering, Division of Control & Instrumentation",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Live address 404s; archived 2018 copy on www.ntu.edu.sg/home; EEE faculty list (2025) still lists him."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ling keck voon ling keck voon associate professor electrical and electronic engineering division of"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Live address 404s; archived 2018 copy on www.ntu.edu.sg/home; EEE faculty list (2025) still lists him.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20181106065402id_/http://www.ntu.edu.sg/home/ekvling/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20181106065402id_/http://www.ntu.edu.sg/home/ekvling/",
+     "sha256": "581022a1c7c9e995e3d3c0b00932231fbc4e79b8e93092b7db296d56735d3acc",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "LING Keck Voon",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('LING Keck Voon') the full-name verifier cannot match; official source https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty binds it to the registered person ('Assoc Prof Ling Keck Voon'). Live address 404s; archived 2018 copy on www.ntu.edu.sg/home; EEE faculty list (2025) still lists him.",
+    "selected_url": "https://web.archive.org/web/20181106065402id_/http://www.ntu.edu.sg/home/ekvling/",
+    "selected_sha256": "581022a1c7c9e995e3d3c0b00932231fbc4e79b8e93092b7db296d56735d3acc",
+    "name_quote": "LING Keck Voon",
+    "tie_quote": "Electrical and Electronic Engineering, Division of Control & Instrumentation",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Assoc Prof Ling Keck Voon"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Kezhi Mao",
@@ -15080,6 +15221,18 @@
      "at": "2026-12-22T14:49:32+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/tonykimntu",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "eb8e3812b842de7e603fbadc2ead4164f1f765e7764d5085b870db8fcd5f14e7",
+     "name_quote": "Tony's NICE LAB @ NTU",
+     "tie_quote": "Welcome to the NICE Lab at Nanyang Technological University, Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Current url was an IEEE CAS contact page (not his own); official EEE links list this Google Site as his Website."
     }
    ],
    "places_checked": [
@@ -15094,26 +15247,66 @@
    "checked_at": "2026-12-22T14:49:32+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://ieee-cas.org/contact/tony-tae-hyoung-kim",
+   "url": "https://sites.google.com/view/tonykimntu",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "626cc71d9b15c30de458260c0d1894c15b1d7cca2bbbfb5b59b8a309779ff62a",
+   "sha256": "eb8e3812b842de7e603fbadc2ead4164f1f765e7764d5085b870db8fcd5f14e7",
    "evidence": {
-    "url": "https://ieee-cas.org/contact/tony-tae-hyoung-kim",
-    "sha256": "626cc71d9b15c30de458260c0d1894c15b1d7cca2bbbfb5b59b8a309779ff62a",
-    "quote": "Tony Tae-Hyoung Kim | IEEE CASS Skip to main content IEEE.org IEEE Xplore Digit"
+    "url": "https://sites.google.com/view/tonykimntu",
+    "sha256": "eb8e3812b842de7e603fbadc2ead4164f1f765e7764d5085b870db8fcd5f14e7",
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/tonykimntu",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "eb8e3812b842de7e603fbadc2ead4164f1f765e7764d5085b870db8fcd5f14e7",
+     "name_quote": "Tony's NICE LAB @ NTU",
+     "tie_quote": "Welcome to the NICE Lab at Nanyang Technological University, Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Current url was an IEEE CAS contact page (not his own); official EEE links list this Google Site as his Website."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "tony tae hyoung kim ieee cass skip to main content 50 true false ieee org ieee xplore digital libra"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Current url was an IEEE CAS contact page (not his own); official EEE links list this Google Site as his Website.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/tonykimntu",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/view/tonykimntu",
+     "sha256": "eb8e3812b842de7e603fbadc2ead4164f1f765e7764d5085b870db8fcd5f14e7",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form (\"Tony's NICE LAB @ NTU\") the full-name verifier cannot match; official source https://sites.google.com/view/tonykimntu binds it to the registered person ('Welcome to the NICE Lab at Nanyang Technological University, Singapore.'). Current url was an IEEE CAS contact page (not his own); official EEE links list this Google Site as his Website.",
+    "selected_url": "https://sites.google.com/view/tonykimntu",
+    "selected_sha256": "eb8e3812b842de7e603fbadc2ead4164f1f765e7764d5085b870db8fcd5f14e7",
+    "name_quote": "Tony's NICE LAB @ NTU",
+    "tie_quote": "Welcome to the NICE Lab at Nanyang Technological University, Singapore.",
+    "binding_source": {
+     "url": "https://sites.google.com/view/tonykimntu",
+     "sha256": "eb8e3812b842de7e603fbadc2ead4164f1f765e7764d5085b870db8fcd5f14e7",
+     "quote": "Welcome to the NICE Lab at Nanyang Technological University, Singapore."
+    }
+   },
+   "verification_quote": "Tony's NICE LAB @ NTU",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Tupei Chen",
@@ -17366,9 +17559,9 @@
   },
   {
    "pi": "Hen-Wei Huang",
-   "status": "found",
+   "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Hen-Wei Huang (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-22T14:51:40+00:00",
    "checks": [
     {
@@ -17422,6 +17615,31 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "department_listing_link",
      "sha256": "6f92c6c272eb45eda4a1bea19309734a55a128f317f69619acf69e6f254b02f7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dare-lab.com/index.html",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "6f92c6c272eb45eda4a1bea19309734a55a128f317f69619acf69e6f254b02f7",
+     "name_quote": "The Digital, AI, Robotics, and Electronics (DARE) Lab integrates robotics and AI",
+     "tie_quote": "The Digital, AI, Robotics, and Electronics (DARE) Lab integrates robotics and AI",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): DARE Lab people page names him Principal Investigator, Assistant Professor NTU EEE."
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://dare-lab.com/index.html",
+     "on": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "at": null,
+     "result": "listed",
+     "anchor": "Website",
+     "linked_url": "https://dare-lab.com/index.html",
+     "href": "https://dare-lab.com/index.html",
+     "source_sha256": "13b29bdd0f5fffc5554a66b8b11fa5f295319c5d0a7eba1ebc3b78e918ea3a97",
+     "source_capture_url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "provenance": "recovered_from_archived_official_profile"
     }
    ],
    "places_checked": [
@@ -17434,13 +17652,57 @@
    "checked_at": "2026-12-22T14:51:40+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
-   "rejected_url": "https://dare-lab.com/index.html",
-   "rejected_reason": "stored page does not name Hen-Wei Huang (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): DARE Lab people page names him Principal Investigator, Assistant Professor NTU EEE.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://dare-lab.com/index.html"
+   },
+   "url": "https://dare-lab.com/index.html",
+   "sha256": "6f92c6c272eb45eda4a1bea19309734a55a128f317f69619acf69e6f254b02f7",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://www.ntu.edu.sg/eee/about-us/our-people",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('The Digital, AI, Robotics, and Electronics (DARE) Lab integrates robotics and AI') the full-name verifier cannot match; official source https://dare-lab.com/people.html binds it to the registered person ('Principal Investigator Dr. Huang Hen-Wei'). DARE Lab people page names him Principal Investigator, Assistant Professor NTU EEE.",
+    "selected_url": "https://dare-lab.com/index.html",
+    "selected_sha256": "6f92c6c272eb45eda4a1bea19309734a55a128f317f69619acf69e6f254b02f7",
+    "name_quote": "The Digital, AI, Robotics, and Electronics (DARE) Lab integrates robotics and AI",
+    "tie_quote": "The Digital, AI, Robotics, and Electronics (DARE) Lab integrates robotics and AI",
+    "binding_source": {
+     "url": "https://dare-lab.com/people.html",
+     "sha256": "5abd9285f1f48ab1417e2b3287252f39c34a1a15f7be34209f3e06f8ac771f04",
+     "quote": "Principal Investigator Dr. Huang Hen-Wei"
+    }
+   },
+   "verified": true,
+   "verification_quote": "The Digital, AI, Robotics, and Electronics (DARE) Lab integrates robotics and AI",
+   "preserved_review_on_refresh": true,
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://dare-lab.com/index.html",
+     "on": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "at": null,
+     "result": "listed",
+     "anchor": "Website",
+     "linked_url": "https://dare-lab.com/index.html",
+     "href": "https://dare-lab.com/index.html",
+     "source_sha256": "13b29bdd0f5fffc5554a66b8b11fa5f295319c5d0a7eba1ebc3b78e918ea3a97",
+     "source_capture_url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "provenance": "recovered_from_archived_official_profile"
+    }
+   ]
   },
   {
    "pi": "Anamitra Makur",
@@ -28805,14 +29067,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://personal.ntu.edu.sg/qjwang/home.html",
-     "at": "2026-12-02T00:00:00+00:00",
+     "at": "2026-12-22T15:42:08+00:00",
      "sha256": "5b5213923690b8495f2b2a9bde5ca637134c28d57a429bfdfa4e30ba459b4338",
-     "name_quote": "Qi Jie WANG President Chair Professor School of Electrical and Electronic Engineering & School of Physical and Mathematical Sciences",
-     "tie_quote": "Qi Jie WANG President Chair Professor School of Electrical and Electronic Engineering & School of Physical and Mathematical Sciences",
-     "reviewer": "claude-s3-ntu-1201",
+     "name_quote": "Welcome to professor Wang Qijie’s research group",
+     "tie_quote": "Nanyang Technological University",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-02",
-     "note": "Official profile https://www.ntu.edu.sg/eee/eee-people/faculty-staff (read 2026-12-02) links own site https://personal.ntu.edu.sg/qjwang/home.html via its card's Website link (Website)."
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own group page on NTU personal host."
     }
    ],
    "places_checked": [],
@@ -28835,19 +29097,19 @@
     {
      "source": "web_search_reviewed",
      "url": "https://personal.ntu.edu.sg/qjwang/home.html",
-     "at": "2026-12-02T00:00:00+00:00",
+     "at": "2026-12-22T15:42:08+00:00",
      "sha256": "5b5213923690b8495f2b2a9bde5ca637134c28d57a429bfdfa4e30ba459b4338",
-     "name_quote": "Qi Jie WANG President Chair Professor School of Electrical and Electronic Engineering & School of Physical and Mathematical Sciences",
-     "tie_quote": "Qi Jie WANG President Chair Professor School of Electrical and Electronic Engineering & School of Physical and Mathematical Sciences",
-     "reviewer": "claude-s3-ntu-1201",
+     "name_quote": "Welcome to professor Wang Qijie’s research group",
+     "tie_quote": "Nanyang Technological University",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-02",
-     "note": "Official profile https://www.ntu.edu.sg/eee/eee-people/faculty-staff (read 2026-12-02) links own site https://personal.ntu.edu.sg/qjwang/home.html via its card's Website link (Website)."
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own group page on NTU personal host."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official profile https://www.ntu.edu.sg/eee/eee-people/faculty-staff (read 2026-12-02) links own site https://personal.ntu.edu.sg/qjwang/home.html via its card's Website link (Website).",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own group page on NTU personal host.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
@@ -28859,7 +29121,22 @@
      "source": "web_search_reviewed"
     }
    },
-   "unverified_reason": "no stored capture with matching original bytes to check against"
+   "verification_quote": "Welcome to professor Wang Qijie’s research group",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Welcome to professor Wang Qijie’s research group') the full-name verifier cannot match; official source https://personal.ntu.edu.sg/qjwang/home.html binds it to the registered person ('Welcome to professor Wang Qijie’s research group in School of Electrical and Electronic Engineering, and School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore.'). Own group page on NTU personal host.",
+    "selected_url": "https://personal.ntu.edu.sg/qjwang/home.html",
+    "selected_sha256": "5b5213923690b8495f2b2a9bde5ca637134c28d57a429bfdfa4e30ba459b4338",
+    "name_quote": "Welcome to professor Wang Qijie’s research group",
+    "tie_quote": "Nanyang Technological University",
+    "binding_source": {
+     "url": "https://personal.ntu.edu.sg/qjwang/home.html",
+     "sha256": "5b5213923690b8495f2b2a9bde5ca637134c28d57a429bfdfa4e30ba459b4338",
+     "quote": "Welcome to professor Wang Qijie’s research group in School of Electrical and Electronic Engineering, and School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "GARBET, Xavier",
@@ -29325,8 +29602,8 @@
   {
    "pi": "PANAGOPOULOS, Christos",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:57:20+00:00",
    "checks": [
     {
@@ -29402,6 +29679,18 @@
      "result": "ok",
      "on": "http://phynelab.org/",
      "sha256": "280cf62a9fe2f843b04632a5ade2f807285932a289ce7eea73cd6f30d58e0dcc"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://phynelab.org/contact/",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "114cddccfe6cbae664a0c2c3698f98c9885f78ce6c6b1675e7be312d0d85dd99",
+     "name_quote": "Christos Panagopoulos",
+     "tie_quote": "Nanyang Technological University, SPMS-PAP-04-11, 21 Nanyang Link, Singapore 637371",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Lab site; contact page names him with the NTU address."
     }
    ],
    "places_checked": [
@@ -29414,35 +29703,66 @@
    "checked_at": "2026-12-02T03:57:20+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://phynelab.org/",
-   "kind": "lab_site",
+   "url": "https://phynelab.org/contact/",
+   "kind": "pi_homepage",
    "people_page": "http://phynelab.org/people/",
    "alumni_page": null,
    "pubs_page": "http://phynelab.org/publications/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
-   "sha256": "f9b6f78dd218a37e1429e53277cea31d5172559f9aa1b5f579f36e44eef8fb8d",
+   "sha256": "114cddccfe6cbae664a0c2c3698f98c9885f78ce6c6b1675e7be312d0d85dd99",
    "evidence": {
-    "url": "http://phynelab.org/",
-    "sha256": "f9b6f78dd218a37e1429e53277cea31d5172559f9aa1b5f579f36e44eef8fb8d",
-    "quote": "Review Letters with our collaborator Christina Psaroudaki, Christos theoretically demonstrates the possibility of using the hel"
+    "url": "https://phynelab.org/contact/",
+    "sha256": "114cddccfe6cbae664a0c2c3698f98c9885f78ce6c6b1675e7be312d0d85dd99",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://phynelab.org/",
-     "at": "2026-12-02T03:56:55+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://phynelab.org/contact/",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "114cddccfe6cbae664a0c2c3698f98c9885f78ce6c6b1675e7be312d0d85dd99",
+     "name_quote": "Christos Panagopoulos",
+     "tie_quote": "Nanyang Technological University, SPMS-PAP-04-11, 21 Nanyang Link, Singapore 637371",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Lab site; contact page names him with the NTU address."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Lab site; contact page names him with the NTU address.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://phynelab.org/contact/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://phynelab.org/contact/",
+     "sha256": "114cddccfe6cbae664a0c2c3698f98c9885f78ce6c6b1675e7be312d0d85dd99",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Christos Panagopoulos",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Christos Panagopoulos') the full-name verifier cannot match; official source https://phynelab.org/contact/ binds it to the registered person ('Nanyang Technological University, SPMS-PAP-04-11, 21 Nanyang Link, Singapore 637371'). Lab site; contact page names him with the NTU address.",
+    "selected_url": "https://phynelab.org/contact/",
+    "selected_sha256": "114cddccfe6cbae664a0c2c3698f98c9885f78ce6c6b1675e7be312d0d85dd99",
+    "name_quote": "Christos Panagopoulos",
+    "tie_quote": "Nanyang Technological University, SPMS-PAP-04-11, 21 Nanyang Link, Singapore 637371",
+    "binding_source": {
+     "url": "https://phynelab.org/contact/",
+     "sha256": "114cddccfe6cbae664a0c2c3698f98c9885f78ce6c6b1675e7be312d0d85dd99",
+     "quote": "Nanyang Technological University, SPMS-PAP-04-11, 21 Nanyang Link, Singapore 637371"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "SU Rui",
@@ -30178,6 +30498,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.ntu.edu.sg%2Fcomputing%2Four-people%2Ffaculty&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-02T03:29:32+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.quantumx.science/about-ilya",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "400f4451870cab00e63e9eb0036386faed4c666fea01e5c636ea04592fb28eb5",
+     "name_quote": "Ilya Belopolski",
+     "tie_quote": "Nanyang Technological University, Singapore",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Group site; about page states his NTU post."
     }
    ],
    "places_checked": [
@@ -30189,35 +30521,66 @@
    "checked_at": "2026-12-02T03:29:32+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.quantumx.science/",
+   "url": "https://www.quantumx.science/about-ilya",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
-   "sha256": "16426669873ac6f222cc3a718218e360a1b45729279b38443d33a84aebe48342",
+   "sha256": "400f4451870cab00e63e9eb0036386faed4c666fea01e5c636ea04592fb28eb5",
    "evidence": {
-    "url": "https://www.quantumx.science/",
-    "sha256": "16426669873ac6f222cc3a718218e360a1b45729279b38443d33a84aebe48342",
-    "quote": "ip to navigation Semimetals Belopolski Singapore Home About Ilya Our Collaborators Join us! Semimetals Belopolski Singapore"
+    "url": "https://www.quantumx.science/about-ilya",
+    "sha256": "400f4451870cab00e63e9eb0036386faed4c666fea01e5c636ea04592fb28eb5",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.quantumx.science/",
-     "at": "2026-12-02T03:29:19+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://www.quantumx.science/about-ilya",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "400f4451870cab00e63e9eb0036386faed4c666fea01e5c636ea04592fb28eb5",
+     "name_quote": "Ilya Belopolski",
+     "tie_quote": "Nanyang Technological University, Singapore",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Group site; about page states his NTU post."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Group site; about page states his NTU post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.quantumx.science/about-ilya",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.quantumx.science/about-ilya",
+     "sha256": "400f4451870cab00e63e9eb0036386faed4c666fea01e5c636ea04592fb28eb5",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Ilya Belopolski') the full-name verifier cannot match; official source https://www.quantumx.science/about-ilya binds it to the registered person ('Nanyang Assistant Professor School of Electrical & Electronic Engineering Nanyang Technological University, Singapore'). Group site; about page states his NTU post.",
+    "selected_url": "https://www.quantumx.science/about-ilya",
+    "selected_sha256": "400f4451870cab00e63e9eb0036386faed4c666fea01e5c636ea04592fb28eb5",
+    "name_quote": "Ilya Belopolski",
+    "tie_quote": "Nanyang Technological University, Singapore",
+    "binding_source": {
+     "url": "https://www.quantumx.science/about-ilya",
+     "sha256": "400f4451870cab00e63e9eb0036386faed4c666fea01e5c636ea04592fb28eb5",
+     "quote": "Nanyang Assistant Professor School of Electrical & Electronic Engineering Nanyang Technological University, Singapore"
+    }
+   },
+   "verification_quote": "Ilya Belopolski",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Maode Ma",
@@ -32019,15 +32382,10 @@
    "verified_by": "hand_review",
    "verification_reason": "Official profile https://www.ntu.edu.sg/eee/eee-people/faculty-staff (read 2026-12-02) links own site https://ndl-ntu.github.io/ via its card's Website link (Website).",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://ndl-ntu.github.io/",
-    "rejected_url": null,
-    "evidence": {
-     "url": "https://ndl-ntu.github.io/",
-     "sha256": "ae4db92b28f9f62afa5d2722fb011119b9f6cd763d0bf89c8548d3d2872ab8f5",
-     "source": "web_search_reviewed"
-    }
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
    },
    "verification_quote": "s selected recent publications jiayi li yuxi guo xin ju and diing shenp ang hyperpolarizing photoreceptor inspired biomimetic energy saving sensor for dyna"
   },
@@ -32294,14 +32652,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://ntunedl.weebly.com/",
-     "at": "2026-12-02T00:00:00+00:00",
-     "sha256": "a2f45e30918a5b5904bd51ccc33df58e83e86ad1d6c511cc8c52d90890f2197e",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "275785c4c3b123f5c167fd8414140bd5eb4185d369ed1b45e87d0dd9d53cd1c0",
      "name_quote": "Welcome to Kim Group, Nano Engineering Device Laboratory at Nanyang Technological University (NTU), Singapore!",
-     "tie_quote": "Welcome to Kim Group, Nano Engineering Device Laboratory at Nanyang Technological University (NTU), Singapore!",
-     "reviewer": "claude-s3-ntu-1201",
+     "tie_quote": "Nanyang Technological University (NTU), Singapore",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-02",
-     "note": "Official profile https://www.ntu.edu.sg/eee/eee-people/faculty-staff (read 2026-12-02) links own site https://ntunedl.weebly.com/ via its card's Website link (Website)."
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Members page names Munho KIM as principal investigator."
     }
    ],
    "places_checked": [],
@@ -32312,10 +32670,10 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "url": "https://ntunedl.weebly.com/",
    "kind": "pi_homepage",
-   "sha256": "a2f45e30918a5b5904bd51ccc33df58e83e86ad1d6c511cc8c52d90890f2197e",
+   "sha256": "275785c4c3b123f5c167fd8414140bd5eb4185d369ed1b45e87d0dd9d53cd1c0",
    "evidence": {
     "url": "https://ntunedl.weebly.com/",
-    "sha256": "a2f45e30918a5b5904bd51ccc33df58e83e86ad1d6c511cc8c52d90890f2197e",
+    "sha256": "275785c4c3b123f5c167fd8414140bd5eb4185d369ed1b45e87d0dd9d53cd1c0",
     "source": "web_search_reviewed"
    },
    "found_via": "web_search_reviewed",
@@ -32324,19 +32682,19 @@
     {
      "source": "web_search_reviewed",
      "url": "https://ntunedl.weebly.com/",
-     "at": "2026-12-02T00:00:00+00:00",
-     "sha256": "a2f45e30918a5b5904bd51ccc33df58e83e86ad1d6c511cc8c52d90890f2197e",
+     "at": "2026-12-22T15:42:08+00:00",
+     "sha256": "275785c4c3b123f5c167fd8414140bd5eb4185d369ed1b45e87d0dd9d53cd1c0",
      "name_quote": "Welcome to Kim Group, Nano Engineering Device Laboratory at Nanyang Technological University (NTU), Singapore!",
-     "tie_quote": "Welcome to Kim Group, Nano Engineering Device Laboratory at Nanyang Technological University (NTU), Singapore!",
-     "reviewer": "claude-s3-ntu-1201",
+     "tie_quote": "Nanyang Technological University (NTU), Singapore",
+     "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-02",
-     "note": "Official profile https://www.ntu.edu.sg/eee/eee-people/faculty-staff (read 2026-12-02) links own site https://ntunedl.weebly.com/ via its card's Website link (Website)."
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Members page names Munho KIM as principal investigator."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official profile https://www.ntu.edu.sg/eee/eee-people/faculty-staff (read 2026-12-02) links own site https://ntunedl.weebly.com/ via its card's Website link (Website).",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Members page names Munho KIM as principal investigator.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -32344,11 +32702,26 @@
     "rejected_url": null,
     "evidence": {
      "url": "https://ntunedl.weebly.com/",
-     "sha256": "a2f45e30918a5b5904bd51ccc33df58e83e86ad1d6c511cc8c52d90890f2197e",
+     "sha256": "275785c4c3b123f5c167fd8414140bd5eb4185d369ed1b45e87d0dd9d53cd1c0",
      "source": "web_search_reviewed"
     }
    },
-   "unverified_reason": "no stored capture with matching original bytes to check against"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Welcome to Kim Group, Nano Engineering Device Laboratory at Nanyang Technological University (NTU), Singapore!') the full-name verifier cannot match; official source https://ntunedl.weebly.com/members.html binds it to the registered person ('He is currently an Assistant Professor in the school of Electrical and Electronic Engineering at NTU, Singapore.'). Members page names Munho KIM as principal investigator.",
+    "selected_url": "https://ntunedl.weebly.com/",
+    "selected_sha256": "275785c4c3b123f5c167fd8414140bd5eb4185d369ed1b45e87d0dd9d53cd1c0",
+    "name_quote": "Welcome to Kim Group, Nano Engineering Device Laboratory at Nanyang Technological University (NTU), Singapore!",
+    "tie_quote": "Nanyang Technological University (NTU), Singapore",
+    "binding_source": {
+     "url": "https://ntunedl.weebly.com/members.html",
+     "sha256": "248209678afcf25d137f9e6a1a86aa91d0e0c6701d862e153f0bfcec163d69c0",
+     "quote": "He is currently an Assistant Professor in the school of Electrical and Electronic Engineering at NTU, Singapore."
+    }
+   },
+   "verification_quote": "Welcome to Kim Group, Nano Engineering Device Laboratory at Nanyang Technological University (NTU), Singapore!",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "LIEW, Timothy C.H",
