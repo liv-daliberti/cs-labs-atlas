@@ -2602,8 +2602,8 @@
   {
    "pi": "Arun Konagurthu",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.monash.edu/it/research/find-a-researcher: ok_wayback; department_listing https://www.monash.edu/it/our-research/A-Z-research-staff: ok_wayback; school_profile https://research.monash.edu/en/persons/arun-konagurthu: ok_wayback; school_profile_link http://lcb.infotech.monash.edu.au/~karun: listed; 3 further dated checks retained.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Monash research profile links http://lcb.infotech.monash.edu.au/~karun (homepage) and http://lcb.infotech.monash.edu.au (lab); page.py refuses both on robots grounds, so not read. A search ('\"Arun Konagurthu\" Monash homepage OR lab') showed the same site under another hostname, not used per the no-hostname-swap rule.",
    "audited_at": "2026-12-19T06:26:16+00:00",
    "checks": [
     {
@@ -2681,6 +2681,14 @@
      "at": "2026-12-19T06:26:16+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260410235449id_/https://research.monash.edu/en/persons/arun-konagurthu/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "1c84c27bdfa9cb1c880c842c23b461c881934fa4697adc9be736688042c39c36",
+     "quote": "Associate Professor, Department of Data Science & AI"
     }
    ],
    "places_checked": [
@@ -2696,7 +2704,14 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Monash research profile links http://lcb.infotech.monash.edu.au/~karun (homepage) and http://lcb.infotech.monash.edu.au (lab); page.py refuses both on robots grounds, so not read. A search ('\"Arun Konagurthu\" Monash homepage OR lab') showed the same site under another hostname, not used per the no-hostname-swap rule.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260410235449id_/https://research.monash.edu/en/persons/arun-konagurthu/",
+     "sha256": "1c84c27bdfa9cb1c880c842c23b461c881934fa4697adc9be736688042c39c36",
+     "quote": "Associate Professor, Department of Data Science & AI"
+    }
+   ]
   },
   {
    "pi": "Mahbubur Rahim",
@@ -3996,8 +4011,8 @@
   {
    "pi": "Marc Cheong",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/it/our-research/A-Z-research-staff: ok_wayback; school_profile https://research.monash.edu/en/persons/marc-cheong: wayback_only_host.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Left Monash for the University of Melbourne (web search 'Marc Cheong Monash OR Melbourne homepage' found caffeinator.gitlab.io/index.html, which page.py refuses on robots grounds, so it was not read or worked around). research.marccheong.com: no Wayback capture, live fetch timed out; marccheong.com redirects with no content. Unit lab listings and Monash profile (404 capture) show no site.",
    "audited_at": "2026-12-19T07:42:57+00:00",
    "checks": [
     {
@@ -4033,6 +4048,14 @@
      "url": "https://openalex.org/A5016340527",
      "at": "2026-12-19T07:42:57+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190415091859id_/https://www.monash.edu/it/our-research/A-Z-research-staff",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "bf66d6df4a62976b6f1484debd6c2866fb778485ba7f25146384e498c76b838e",
+     "quote": "Marc Cheong"
     }
    ],
    "places_checked": [
@@ -4044,9 +4067,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Left Monash for the University of Melbourne (web search 'Marc Cheong Monash OR Melbourne homepage' found caffeinator.gitlab.io/index.html, which page.py refuses on robots grounds, so it was not read or worked around). research.marccheong.com: no Wayback capture, live fetch timed out; marccheong.com redirects with no content. Unit lab listings and Monash profile (404 capture) show no site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190415091859id_/https://www.monash.edu/it/our-research/A-Z-research-staff",
+     "sha256": "bf66d6df4a62976b6f1484debd6c2866fb778485ba7f25146384e498c76b838e",
+     "quote": "Marc Cheong"
+    }
+   ]
   },
   {
    "pi": "Pari Delir Haghighi",
@@ -9575,8 +9605,8 @@
   {
    "pi": "Jarrod Knibbe",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/it/research/find-a-researcher: ok_wayback; department_listing https://www.monash.edu/it/our-research/A-Z-research-staff: ok_wayback; school_profile https://research.monash.edu/en/persons/jarrod-knibbe: wayback_only_host.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Monash research profile (archived) links http://www.jarrodknibbe.com, which page.py refuses on robots grounds, so not read. Brief says he is now at UQ; no readable site printing his Monash post. Unit lab listings checked via profile (Computer Human Interaction and Creativity); no other site.",
    "audited_at": "2026-12-19T06:37:58+00:00",
    "checks": [
     {
@@ -9622,6 +9652,14 @@
      "url": "https://openalex.org/A5014071324",
      "at": "2026-12-19T06:37:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20191205201850id_/https://research.monash.edu/en/persons/jarrod-knibbe",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "36c446b8cb668125a181ccb996cf3bfaf1e57a5f4280330e394adccb3c19cfcb",
+     "quote": "Jarrod Knibbe Dr Lecturer, Computer Human Interaction and Creativity (CHIC)"
     }
    ],
    "places_checked": [
@@ -9633,9 +9671,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Monash research profile (archived) links http://www.jarrodknibbe.com, which page.py refuses on robots grounds, so not read. Brief says he is now at UQ; no readable site printing his Monash post. Unit lab listings checked via profile (Computer Human Interaction and Creativity); no other site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20191205201850id_/https://research.monash.edu/en/persons/jarrod-knibbe",
+     "sha256": "36c446b8cb668125a181ccb996cf3bfaf1e57a5f4280330e394adccb3c19cfcb",
+     "quote": "Jarrod Knibbe Dr Lecturer, Computer Human Interaction and Creativity (CHIC)"
+    }
+   ]
   },
   {
    "pi": "Levin Kuhlmann",
@@ -13020,8 +13065,8 @@
   {
    "pi": "Simon Angus",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/: ok_wayback; school_profile https://research.monash.edu/en/persons/simon-angus: wayback_only_host.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): His Monash research profile says he directs the Monash IP Observatory and links ip-observatory.org; that site renders only through JavaScript: the live copy and the Wayback capture of 2026-08-02 both store 0 characters, so no page of it naming him can be read.",
    "audited_at": "2026-12-19T09:36:06+00:00",
    "checks": [
     {
@@ -13057,6 +13102,14 @@
      "url": "https://openalex.org/A5078279167",
      "at": "2026-12-19T09:36:06+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260502060553id_/https://research.monash.edu/en/persons/simon-angus",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "32b7589a9b83902c2d5101b6534457400c2988135fb2a6d5903e0062f9383fb0",
+     "quote": "Today I serve as the Director of the Observatory"
     }
    ],
    "places_checked": [
@@ -13068,9 +13121,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "His Monash research profile says he directs the Monash IP Observatory and links ip-observatory.org; that site renders only through JavaScript: the live copy and the Wayback capture of 2026-08-02 both store 0 characters, so no page of it naming him can be read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260502060553id_/https://research.monash.edu/en/persons/simon-angus",
+     "sha256": "32b7589a9b83902c2d5101b6534457400c2988135fb2a6d5903e0062f9383fb0",
+     "quote": "Today I serve as the Director of the Observatory"
+    }
+   ]
   },
   {
    "pi": "Santiago Badia",
@@ -15053,8 +15113,8 @@
   {
    "pi": "Yan Tat Wong",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people: ok_wayback; department_listing_link https://www.monash.edu/engineering/yanwong: listed; department_listing https://research.monash.edu/en/persons/yan-wong: ok_wayback; school_profile https://research.monash.edu/en/persons/yan-wong#main-navigation: ok_wayback; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:31:23+00:00",
    "checks": [
     {
@@ -15135,6 +15195,18 @@
      "at": "2026-12-19T09:31:23+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "5abd92c23eb7a675edba0e2f673056b97fd6a7dcbddbba2e488a9cb391082a5c",
+     "name_quote": "Welcome to the Yan Wong Lab",
+     "tie_quote": "Monash Biomedicine Discovery Institute",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own lab site (Yan Wong Laboratory, Monash BDI), archived 2020; the live address was not re-read."
     }
    ],
    "places_checked": [
@@ -15146,11 +15218,63 @@
    "checked_at": "2026-12-19T09:31:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home",
+   "kind": "pi_homepage",
+   "sha256": "5abd92c23eb7a675edba0e2f673056b97fd6a7dcbddbba2e488a9cb391082a5c",
+   "evidence": {
+    "url": "https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home",
+    "sha256": "5abd92c23eb7a675edba0e2f673056b97fd6a7dcbddbba2e488a9cb391082a5c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "5abd92c23eb7a675edba0e2f673056b97fd6a7dcbddbba2e488a9cb391082a5c",
+     "name_quote": "Welcome to the Yan Wong Lab",
+     "tie_quote": "Monash Biomedicine Discovery Institute",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own lab site (Yan Wong Laboratory, Monash BDI), archived 2020; the live address was not re-read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own lab site (Yan Wong Laboratory, Monash BDI), archived 2020; the live address was not re-read.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home",
+     "sha256": "5abd92c23eb7a675edba0e2f673056b97fd6a7dcbddbba2e488a9cb391082a5c",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Welcome to the Yan Wong Lab",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Welcome to the Yan Wong Lab') the full-name verifier cannot match; official source https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home binds it to the registered person ('Yan Wong Laboratory'). Own lab site (Yan Wong Laboratory, Monash BDI), archived 2020; the live address was not re-read.",
+    "selected_url": "https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home",
+    "selected_sha256": "5abd92c23eb7a675edba0e2f673056b97fd6a7dcbddbba2e488a9cb391082a5c",
+    "name_quote": "Welcome to the Yan Wong Lab",
+    "tie_quote": "Monash Biomedicine Discovery Institute",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20201028155332id_/https://www.monash.edu/discovery-institute/yan-wong-lab/home",
+     "sha256": "5abd92c23eb7a675edba0e2f673056b97fd6a7dcbddbba2e488a9cb391082a5c",
+     "quote": "Yan Wong Laboratory"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yi Hong",
@@ -16407,8 +16531,8 @@
   {
    "pi": "Bijan Shirinzadeh",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:35:09+00:00",
    "checks": [
     {
@@ -16428,24 +16552,86 @@
      "url": "https://openalex.org/A5081891660",
      "at": "2026-12-19T09:35:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "92eb8b9e1627d907325b7f00fde9c5a5ff6fb308114926345703f58f459d0f82",
+     "name_quote": "Prof. Bijan Shirinzadeh Director and Founder",
+     "tie_quote": "Professor Shirinzadeh is currently a full professor in the Department of Mechanical and Aerospace Engineering, Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Robotics and Mechatronics Research Laboratory (RMRL), which he founded and directs; archived people page."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people",
+   "kind": "pi_homepage",
+   "sha256": "92eb8b9e1627d907325b7f00fde9c5a5ff6fb308114926345703f58f459d0f82",
+   "evidence": {
+    "url": "https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people",
+    "sha256": "92eb8b9e1627d907325b7f00fde9c5a5ff6fb308114926345703f58f459d0f82",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "92eb8b9e1627d907325b7f00fde9c5a5ff6fb308114926345703f58f459d0f82",
+     "name_quote": "Prof. Bijan Shirinzadeh Director and Founder",
+     "tie_quote": "Professor Shirinzadeh is currently a full professor in the Department of Mechanical and Aerospace Engineering, Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Robotics and Mechatronics Research Laboratory (RMRL), which he founded and directs; archived people page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Robotics and Mechatronics Research Laboratory (RMRL), which he founded and directs; archived people page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people",
+     "sha256": "92eb8b9e1627d907325b7f00fde9c5a5ff6fb308114926345703f58f459d0f82",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Prof. Bijan Shirinzadeh Director and Founder",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Prof. Bijan Shirinzadeh Director and Founder') the full-name verifier cannot match; official source https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people binds it to the registered person ('He is also the director of Robotics & Mechatronics Research Laboratory, which he established in 1994.'). Robotics and Mechatronics Research Laboratory (RMRL), which he founded and directs; archived people page.",
+    "selected_url": "https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people",
+    "selected_sha256": "92eb8b9e1627d907325b7f00fde9c5a5ff6fb308114926345703f58f459d0f82",
+    "name_quote": "Prof. Bijan Shirinzadeh Director and Founder",
+    "tie_quote": "Professor Shirinzadeh is currently a full professor in the Department of Mechanical and Aerospace Engineering, Monash University",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20210925151830id_/https://www.monash.edu/engineering/rmrl/people",
+     "sha256": "92eb8b9e1627d907325b7f00fde9c5a5ff6fb308114926345703f58f459d0f82",
+     "quote": "He is also the director of Robotics & Mechatronics Research Laboratory, which he established in 1994."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Rob J. Hyndman",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://research.monash.edu/en/organisations/econometrics-business-statistics/persons/: ok_wayback; school_profile https://research.monash.edu/en/persons/rob-hyndman: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:31:37+00:00",
    "checks": [
     {
@@ -16481,6 +16667,18 @@
      "url": "https://openalex.org/A5009379140",
      "at": "2026-12-19T09:31:37+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://robjhyndman.com",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "b52808fc5406d72f5fca0071595e7e6d3268415b0c4d483dd431ac5c1d339f43",
+     "name_quote": "Professor Rob J Hyndman FAA FASSA",
+     "tie_quote": "Monash University, Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own domain, linked from his Monash research profile; page prints his Monash post."
     }
    ],
    "places_checked": [
@@ -16490,11 +16688,63 @@
    "checked_at": "2026-12-19T09:31:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://robjhyndman.com",
+   "kind": "pi_homepage",
+   "sha256": "b52808fc5406d72f5fca0071595e7e6d3268415b0c4d483dd431ac5c1d339f43",
+   "evidence": {
+    "url": "https://robjhyndman.com",
+    "sha256": "b52808fc5406d72f5fca0071595e7e6d3268415b0c4d483dd431ac5c1d339f43",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://robjhyndman.com",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "b52808fc5406d72f5fca0071595e7e6d3268415b0c4d483dd431ac5c1d339f43",
+     "name_quote": "Professor Rob J Hyndman FAA FASSA",
+     "tie_quote": "Monash University, Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own domain, linked from his Monash research profile; page prints his Monash post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own domain, linked from his Monash research profile; page prints his Monash post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://robjhyndman.com",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://robjhyndman.com",
+     "sha256": "b52808fc5406d72f5fca0071595e7e6d3268415b0c4d483dd431ac5c1d339f43",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Professor Rob J Hyndman FAA FASSA",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Professor Rob J Hyndman FAA FASSA') the full-name verifier cannot match; official source https://web.archive.org/web/20230314043517id_/https://research.monash.edu/en/persons/rob-hyndman binds it to the registered person (\"Rob Hyndman's personal website\"). Own domain, linked from his Monash research profile; page prints his Monash post.",
+    "selected_url": "https://robjhyndman.com",
+    "selected_sha256": "b52808fc5406d72f5fca0071595e7e6d3268415b0c4d483dd431ac5c1d339f43",
+    "name_quote": "Professor Rob J Hyndman FAA FASSA",
+    "tie_quote": "Monash University, Australia",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20230314043517id_/https://research.monash.edu/en/persons/rob-hyndman",
+     "sha256": "85a8697fd890511d176ea95cdb3237fcbfffe1f047e60986d9358d2d0b4e48f5",
+     "quote": "Rob Hyndman's personal website"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hoam Chung",
@@ -16695,8 +16945,8 @@
   {
    "pi": "Jean Armstrong",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/engineering/departments/ecse/about-us/our-people/ecse-people: ok_wayback; department_listing_link https://www.monash.edu/engineering/jeanarmstrong: listed; candidate_site https://www.monash.edu/engineering/jeanarmstrong: wayback_only_host.",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Web search 'Jean Armstrong Monash University electrical engineering homepage OR lab' showed her listed as emeritus staff in ECSE and found no homepage or lab site; monash.edu/engineering/jeanarmstrong is a profile card (not a site). Archived ECSE people list shows only the staff entry. Emeritus-staff page itself is robots-refused so not read.",
    "audited_at": "2026-12-19T09:37:30+00:00",
    "checks": [
     {
@@ -16743,6 +16993,14 @@
      "at": "2026-12-19T09:37:30+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190411073937id_/https://www.monash.edu/engineering/departments/ecse/about-us/our-people/ecse-people",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "298a1937a8a9c8bdb08836486b070f72d9e718c27da9d760b505eb0bb946d1bb",
+     "quote": "Professor Jean Armstrong Professor Department of Electrical and Computer Systems Engineering"
     }
    ],
    "places_checked": [
@@ -16755,9 +17013,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Web search 'Jean Armstrong Monash University electrical engineering homepage OR lab' showed her listed as emeritus staff in ECSE and found no homepage or lab site; monash.edu/engineering/jeanarmstrong is a profile card (not a site). Archived ECSE people list shows only the staff entry. Emeritus-staff page itself is robots-refused so not read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190411073937id_/https://www.monash.edu/engineering/departments/ecse/about-us/our-people/ecse-people",
+     "sha256": "298a1937a8a9c8bdb08836486b070f72d9e718c27da9d760b505eb0bb946d1bb",
+     "quote": "Professor Jean Armstrong Professor Department of Electrical and Computer Systems Engineering"
+    }
+   ]
   },
   {
    "pi": "Amrik Sohal",
@@ -16858,8 +17123,8 @@
   {
    "pi": "Rajendran Parthiban",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people: ok_wayback; department_listing_link https://www.monash.edu/engineering/rajendranparthiban: listed; department_listing https://www.monash.edu/engineering/departments/ecse/about-us/our-people/ecse-people: ok_wayback; department_listing_link https://www.monash.edu/engineering/rajendranparthiban: listed; 1 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the ECSE people list (archived 2026) and the monash.edu/engineering profile card (a card, not a site); ECSE lab/group listings name no lab led by them. Web search '\"Rajendran Parthiban\" Monash Malaysia homepage OR lab' found only Monash profile cards and aggregators; no own site or led group site.",
    "audited_at": "2026-12-19T09:37:17+00:00",
    "checks": [
     {
@@ -16926,6 +17191,14 @@
      "at": "2026-12-19T09:37:17+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260323232817id_/https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2dea93c9dd80125eeb66b07e8ee3c0db706de36b3dd1e700b3bc7b5d68bc1d1a",
+     "quote": "Professor Rajendran Parthiban Professor and Deputy Dean Education Department of Electrical and Computer Systems Engineering"
     }
    ],
    "places_checked": [
@@ -16938,15 +17211,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the ECSE people list (archived 2026) and the monash.edu/engineering profile card (a card, not a site); ECSE lab/group listings name no lab led by them. Web search '\"Rajendran Parthiban\" Monash Malaysia homepage OR lab' found only Monash profile cards and aggregators; no own site or led group site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260323232817id_/https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people",
+     "sha256": "2dea93c9dd80125eeb66b07e8ee3c0db706de36b3dd1e700b3bc7b5d68bc1d1a",
+     "quote": "Professor Rajendran Parthiban Professor and Deputy Dean Education Department of Electrical and Computer Systems Engineering"
+    }
+   ]
   },
   {
    "pi": "Fatemeh Babaeian",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people: ok_wayback; department_listing_link https://www.monash.edu/engineering/fatemehbabaeian: listed; candidate_site https://www.monash.edu/engineering/fatemehbabaeian: wayback_only_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the ECSE people list (archived 2026) and the monash.edu/engineering profile card (a card, not a site); ECSE lab/group listings name no lab led by them. Web search '\"Fatemeh Babaeian\" Monash homepage OR lab' found only Monash profile cards and aggregators; no own site or led group site.",
    "audited_at": "2026-12-19T09:31:52+00:00",
    "checks": [
     {
@@ -16993,6 +17273,14 @@
      "at": "2026-12-19T09:31:52+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260323232817id_/https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2dea93c9dd80125eeb66b07e8ee3c0db706de36b3dd1e700b3bc7b5d68bc1d1a",
+     "quote": "Dr. Fatemeh Babaeian Senior Lecturer Department of Electrical and Computer Systems Engineering"
     }
    ],
    "places_checked": [
@@ -17005,9 +17293,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the ECSE people list (archived 2026) and the monash.edu/engineering profile card (a card, not a site); ECSE lab/group listings name no lab led by them. Web search '\"Fatemeh Babaeian\" Monash homepage OR lab' found only Monash profile cards and aggregators; no own site or led group site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260323232817id_/https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people",
+     "sha256": "2dea93c9dd80125eeb66b07e8ee3c0db706de36b3dd1e700b3bc7b5d68bc1d1a",
+     "quote": "Dr. Fatemeh Babaeian Senior Lecturer Department of Electrical and Computer Systems Engineering"
+    }
+   ]
   },
   {
    "pi": "Elizabeth Ann Maharaj",
@@ -17176,8 +17471,8 @@
   {
    "pi": "Bonsoo Koo",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://research.monash.edu/en/persons/bonsoo-koo/: ok_wayback; department_listing https://research.monash.edu/en/organisations/econometrics-business-statistics/persons/: ok_wayback; school_profile https://research.monash.edu/en/persons/bonsoo-koo/#main-navigation: wayback_only_host; school_profile https://research.monash.edu/en/persons/bonsoo-koo/#main-search: wayback_only_host; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:32:12+00:00",
    "checks": [
     {
@@ -17247,6 +17542,18 @@
      "url": "https://research.monash.edu/en/persons/bonsoo-koo/",
      "at": "2026-12-19T09:32:12+00:00",
      "result": "listed"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/bonsookoo/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "3b817fc089a72786e6417fbebd0eba9453ac6c71587f0dac96923fb3db8b238a",
+     "name_quote": "Bonsoo Koo",
+     "tie_quote": "Position: Professor, Department of Econometrics and Business Statistics, Monash Business School",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Google Site found by web search; names Monash post."
     }
    ],
    "places_checked": [
@@ -17257,17 +17564,69 @@
    "checked_at": "2026-12-19T09:32:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/site/bonsookoo/",
+   "kind": "pi_homepage",
+   "sha256": "3b817fc089a72786e6417fbebd0eba9453ac6c71587f0dac96923fb3db8b238a",
+   "evidence": {
+    "url": "https://sites.google.com/site/bonsookoo/",
+    "sha256": "3b817fc089a72786e6417fbebd0eba9453ac6c71587f0dac96923fb3db8b238a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/bonsookoo/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "3b817fc089a72786e6417fbebd0eba9453ac6c71587f0dac96923fb3db8b238a",
+     "name_quote": "Bonsoo Koo",
+     "tie_quote": "Position: Professor, Department of Econometrics and Business Statistics, Monash Business School",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Google Site found by web search; names Monash post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Google Site found by web search; names Monash post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/bonsookoo/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/site/bonsookoo/",
+     "sha256": "3b817fc089a72786e6417fbebd0eba9453ac6c71587f0dac96923fb3db8b238a",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Bonsoo Koo",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Bonsoo Koo') the full-name verifier cannot match; official source https://sites.google.com/site/bonsookoo/ binds it to the registered person ('Position: Professor, Department of Econometrics and Business Statistics, Monash Business School'). Google Site found by web search; names Monash post.",
+    "selected_url": "https://sites.google.com/site/bonsookoo/",
+    "selected_sha256": "3b817fc089a72786e6417fbebd0eba9453ac6c71587f0dac96923fb3db8b238a",
+    "name_quote": "Bonsoo Koo",
+    "tie_quote": "Position: Professor, Department of Econometrics and Business Statistics, Monash Business School",
+    "binding_source": {
+     "url": "https://sites.google.com/site/bonsookoo/",
+     "sha256": "3b817fc089a72786e6417fbebd0eba9453ac6c71587f0dac96923fb3db8b238a",
+     "quote": "Position: Professor, Department of Econometrics and Business Statistics, Monash Business School"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wynita M. Griggs",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people: ok_wayback; department_listing_link https://www.monash.edu/engineering/wynitagriggs: listed; candidate_site https://www.monash.edu/engineering/wynitagriggs: wayback_only_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the ECSE people list (archived 2026) and the monash.edu/engineering profile card (a card, not a site); ECSE lab/group listings name no lab led by them. Web search '\"Wynita Griggs\" Monash homepage OR lab' found only Monash profile cards and aggregators; no own site or led group site.",
    "audited_at": "2026-12-19T09:35:46+00:00",
    "checks": [
     {
@@ -17314,6 +17673,14 @@
      "at": "2026-12-19T09:35:46+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260323232817id_/https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2dea93c9dd80125eeb66b07e8ee3c0db706de36b3dd1e700b3bc7b5d68bc1d1a",
+     "quote": "Dr. Wynita Griggs Lecturer Deputy Director of Education (3rd & 4th Year) ECSE Department of Electrical and Computer Systems Engineering"
     }
    ],
    "places_checked": [
@@ -17326,9 +17693,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the ECSE people list (archived 2026) and the monash.edu/engineering profile card (a card, not a site); ECSE lab/group listings name no lab led by them. Web search '\"Wynita Griggs\" Monash homepage OR lab' found only Monash profile cards and aggregators; no own site or led group site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260323232817id_/https://www.monash.edu/engineering/departments/ecse/our-people/ecse-people",
+     "sha256": "2dea93c9dd80125eeb66b07e8ee3c0db706de36b3dd1e700b3bc7b5d68bc1d1a",
+     "quote": "Dr. Wynita Griggs Lecturer Deputy Director of Education (3rd & 4th Year) ECSE Department of Electrical and Computer Systems Engineering"
+    }
+   ]
   },
   {
    "pi": "Klaus Ackermann",
@@ -17383,8 +17757,8 @@
   {
    "pi": "Wing Kong Chiu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://research.monash.edu/en/organisations/mechanical-aerospace-engineering/persons/: ok_wayback; school_profile https://research.monash.edu/en/persons/wing-chiu: wayback_only_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Wing Kong Chiu\" Monash aerospace homepage OR lab': only Monash cards, aggregators or namesakes.",
    "audited_at": "2026-12-19T09:32:24+00:00",
    "checks": [
     {
@@ -17420,6 +17794,14 @@
      "url": "https://openalex.org/A5087170181",
      "at": "2026-12-19T09:32:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20261005051241id_/https://research.monash.edu/en/persons/wing-chiu",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "782f6a843dd3c02133841267c7439d2ab7a9cbf5cb17799bfa844ded3b5fc0ea",
+     "quote": "Professor, Mechanical & Aerospace Engineering"
     }
    ],
    "places_checked": [
@@ -17431,15 +17813,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Wing Kong Chiu\" Monash aerospace homepage OR lab': only Monash cards, aggregators or namesakes.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20261005051241id_/https://research.monash.edu/en/persons/wing-chiu",
+     "sha256": "782f6a843dd3c02133841267c7439d2ab7a9cbf5cb17799bfa844ded3b5fc0ea",
+     "quote": "Professor, Mechanical & Aerospace Engineering"
+    }
+   ]
   },
   {
    "pi": "Xin Ma",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://research.monash.edu/en/organisations/department-of-management/persons/: ok_wayback; school_profile https://research.monash.edu/en/persons/xin-ma: wayback_only_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Xin Ma\" Monash management associate professor homepage': only Monash cards, aggregators or namesakes.",
    "audited_at": "2026-12-19T09:32:40+00:00",
    "checks": [
     {
@@ -17475,6 +17864,14 @@
      "url": "https://openalex.org/A5023346211",
      "at": "2026-12-19T09:32:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260612104305id_/https://research.monash.edu/en/persons/xin-ma",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "40e1b40eccd69a2a8d3b24b1503fec82aaaf7a3db6119f6f79e5dd99303d8638",
+     "quote": "Associate Professor, Department of Management Impact Labs"
     }
    ],
    "places_checked": [
@@ -17486,15 +17883,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Xin Ma\" Monash management associate professor homepage': only Monash cards, aggregators or namesakes.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260612104305id_/https://research.monash.edu/en/persons/xin-ma",
+     "sha256": "40e1b40eccd69a2a8d3b24b1503fec82aaaf7a3db6119f6f79e5dd99303d8638",
+     "quote": "Associate Professor, Department of Management Impact Labs"
+    }
+   ]
   },
   {
    "pi": "Nicholas C. Wormald",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2: ok_wayback; school_profile https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/nick-wormald: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:37:55+00:00",
    "checks": [
     {
@@ -17530,6 +17934,18 @@
      "url": null,
      "at": "2026-12-19T09:37:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu.au/~nwormald/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "d5232ad40ba66525342ced0e60094e6b6f2319067645c0de9be956ec0c8b0733",
+     "name_quote": "Nick Wormald Emeritus Professor",
+     "tie_quote": "School of Mathematics Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Emeritus; own page on Monash users host, linked from his school staff page."
     }
    ],
    "places_checked": [
@@ -17539,17 +17955,69 @@
    "checked_at": "2026-12-19T09:37:55+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://users.monash.edu.au/~nwormald/",
+   "kind": "pi_homepage",
+   "sha256": "d5232ad40ba66525342ced0e60094e6b6f2319067645c0de9be956ec0c8b0733",
+   "evidence": {
+    "url": "https://users.monash.edu.au/~nwormald/",
+    "sha256": "d5232ad40ba66525342ced0e60094e6b6f2319067645c0de9be956ec0c8b0733",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu.au/~nwormald/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "d5232ad40ba66525342ced0e60094e6b6f2319067645c0de9be956ec0c8b0733",
+     "name_quote": "Nick Wormald Emeritus Professor",
+     "tie_quote": "School of Mathematics Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Emeritus; own page on Monash users host, linked from his school staff page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Emeritus; own page on Monash users host, linked from his school staff page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://users.monash.edu.au/~nwormald/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://users.monash.edu.au/~nwormald/",
+     "sha256": "d5232ad40ba66525342ced0e60094e6b6f2319067645c0de9be956ec0c8b0733",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Nick Wormald Emeritus Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Nick Wormald Emeritus Professor') the full-name verifier cannot match; official source https://web.archive.org/web/20220628122558id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/nick-wormald binds it to the registered person ('Personal Website'). Emeritus; own page on Monash users host, linked from his school staff page.",
+    "selected_url": "https://users.monash.edu.au/~nwormald/",
+    "selected_sha256": "d5232ad40ba66525342ced0e60094e6b6f2319067645c0de9be956ec0c8b0733",
+    "name_quote": "Nick Wormald Emeritus Professor",
+    "tie_quote": "School of Mathematics Monash University",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220628122558id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/nick-wormald",
+     "sha256": "9577577066b76d2b7bcf0d12e81685c676940ba61fdf775cd9b243ffede75049",
+     "quote": "Personal Website"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "David R. Wood",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2: ok_wayback; school_profile https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/david-wood: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:38:07+00:00",
    "checks": [
     {
@@ -17585,6 +18053,18 @@
      "url": null,
      "at": "2026-12-19T09:38:07+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://davidwooddavid.github.io",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "e697afd254e56ef0f84012c6952e66169af6c05b80f1427e46270ad3ca1ca86d",
+     "name_quote": "Professor David Wood",
+     "tie_quote": "School of Mathematics at Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Old users.monash.edu/~davidwo page (read live) says it moved to this github.io site."
     }
    ],
    "places_checked": [
@@ -17594,11 +18074,63 @@
    "checked_at": "2026-12-19T09:38:07+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://davidwooddavid.github.io",
+   "kind": "pi_homepage",
+   "sha256": "e697afd254e56ef0f84012c6952e66169af6c05b80f1427e46270ad3ca1ca86d",
+   "evidence": {
+    "url": "https://davidwooddavid.github.io",
+    "sha256": "e697afd254e56ef0f84012c6952e66169af6c05b80f1427e46270ad3ca1ca86d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://davidwooddavid.github.io",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "e697afd254e56ef0f84012c6952e66169af6c05b80f1427e46270ad3ca1ca86d",
+     "name_quote": "Professor David Wood",
+     "tie_quote": "School of Mathematics at Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Old users.monash.edu/~davidwo page (read live) says it moved to this github.io site."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Old users.monash.edu/~davidwo page (read live) says it moved to this github.io site.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://davidwooddavid.github.io",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://davidwooddavid.github.io",
+     "sha256": "e697afd254e56ef0f84012c6952e66169af6c05b80f1427e46270ad3ca1ca86d",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Professor David Wood",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Professor David Wood') the full-name verifier cannot match; official source https://web.archive.org/web/20220627091305id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/david-wood binds it to the registered person ('Personal Website'). Old users.monash.edu/~davidwo page (read live) says it moved to this github.io site.",
+    "selected_url": "https://davidwooddavid.github.io",
+    "selected_sha256": "e697afd254e56ef0f84012c6952e66169af6c05b80f1427e46270ad3ca1ca86d",
+    "name_quote": "Professor David Wood",
+    "tie_quote": "School of Mathematics at Monash University",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220627091305id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/david-wood",
+     "sha256": "e4f621e11748c410bff9eef844bf114b498ee1da2586749075b23885754cf640",
+     "quote": "Personal Website"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jérôme Droniou",
@@ -17721,8 +18253,8 @@
   {
    "pi": "Daniel Horsley",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2: ok_wayback; school_profile https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/daniel-horsley: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:38:19+00:00",
    "checks": [
     {
@@ -17758,6 +18290,18 @@
      "url": "https://openalex.org/A5028146693",
      "at": "2026-12-19T09:38:19+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu/~dhorsley/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "1e30fe81adfd79cb419c72d6abc3eb8767e79677a79086aa4bdb4b22bc25d935",
+     "name_quote": "Daniel Horsley",
+     "tie_quote": "I'm an Associate Professor in the School of Mathematical Sciences at Monash.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Personal page on users.monash.edu found by web search."
     }
    ],
    "places_checked": [
@@ -17767,11 +18311,63 @@
    "checked_at": "2026-12-19T09:38:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://users.monash.edu/~dhorsley/",
+   "kind": "pi_homepage",
+   "sha256": "1e30fe81adfd79cb419c72d6abc3eb8767e79677a79086aa4bdb4b22bc25d935",
+   "evidence": {
+    "url": "https://users.monash.edu/~dhorsley/",
+    "sha256": "1e30fe81adfd79cb419c72d6abc3eb8767e79677a79086aa4bdb4b22bc25d935",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu/~dhorsley/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "1e30fe81adfd79cb419c72d6abc3eb8767e79677a79086aa4bdb4b22bc25d935",
+     "name_quote": "Daniel Horsley",
+     "tie_quote": "I'm an Associate Professor in the School of Mathematical Sciences at Monash.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Personal page on users.monash.edu found by web search."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Personal page on users.monash.edu found by web search.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://users.monash.edu/~dhorsley/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://users.monash.edu/~dhorsley/",
+     "sha256": "1e30fe81adfd79cb419c72d6abc3eb8767e79677a79086aa4bdb4b22bc25d935",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Daniel Horsley",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Daniel Horsley') the full-name verifier cannot match; official source https://users.monash.edu/~dhorsley/ binds it to the registered person (\"I'm an Associate Professor in the School of Mathematical Sciences at Monash.\"). Personal page on users.monash.edu found by web search.",
+    "selected_url": "https://users.monash.edu/~dhorsley/",
+    "selected_sha256": "1e30fe81adfd79cb419c72d6abc3eb8767e79677a79086aa4bdb4b22bc25d935",
+    "name_quote": "Daniel Horsley",
+    "tie_quote": "I'm an Associate Professor in the School of Mathematical Sciences at Monash.",
+    "binding_source": {
+     "url": "https://users.monash.edu/~dhorsley/",
+     "sha256": "1e30fe81adfd79cb419c72d6abc3eb8767e79677a79086aa4bdb4b22bc25d935",
+     "quote": "I'm an Associate Professor in the School of Mathematical Sciences at Monash."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ian M. Wanless",
@@ -18028,8 +18624,8 @@
   {
    "pi": "Tiangang Cui",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2: ok_wayback; school_profile https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/tiangang-cui: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:35:41+00:00",
    "checks": [
     {
@@ -18065,6 +18661,18 @@
      "url": "https://openalex.org/A5067931953",
      "at": "2026-12-19T09:35:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.fastfins.org/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "c7e73e7f711d7424a87c9a3d62f07be7f0e438a60e9b0d7efb719787713bd5c5",
+     "name_quote": "T Cui",
+     "tie_quote": "2016–2023: Lecturer, Senior Lecturer, School of Mathematics, Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Departed to Univ. of Sydney; site prints Monash post 2016-2023."
     }
    ],
    "places_checked": [
@@ -18074,17 +18682,69 @@
    "checked_at": "2026-12-19T09:35:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.fastfins.org/",
+   "kind": "pi_homepage",
+   "sha256": "c7e73e7f711d7424a87c9a3d62f07be7f0e438a60e9b0d7efb719787713bd5c5",
+   "evidence": {
+    "url": "https://www.fastfins.org/",
+    "sha256": "c7e73e7f711d7424a87c9a3d62f07be7f0e438a60e9b0d7efb719787713bd5c5",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.fastfins.org/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "c7e73e7f711d7424a87c9a3d62f07be7f0e438a60e9b0d7efb719787713bd5c5",
+     "name_quote": "T Cui",
+     "tie_quote": "2016–2023: Lecturer, Senior Lecturer, School of Mathematics, Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Departed to Univ. of Sydney; site prints Monash post 2016-2023."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Departed to Univ. of Sydney; site prints Monash post 2016-2023.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.fastfins.org/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.fastfins.org/",
+     "sha256": "c7e73e7f711d7424a87c9a3d62f07be7f0e438a60e9b0d7efb719787713bd5c5",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "T Cui",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('T Cui') the full-name verifier cannot match; official source https://web.archive.org/web/20220522150108id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/tiangang-cui binds it to the registered person ('Dr Tiangang Cui'). Departed to Univ. of Sydney; site prints Monash post 2016-2023.",
+    "selected_url": "https://www.fastfins.org/",
+    "selected_sha256": "c7e73e7f711d7424a87c9a3d62f07be7f0e438a60e9b0d7efb719787713bd5c5",
+    "name_quote": "T Cui",
+    "tie_quote": "2016–2023: Lecturer, Senior Lecturer, School of Mathematics, Monash University",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220522150108id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/tiangang-cui",
+     "sha256": "9ecb453e4a7717c43bbfa3fbf16b723ca82dff891028e43098304654dd8ad30f",
+     "quote": "Dr Tiangang Cui"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Janosch Rieger",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2: ok_wayback; school_profile https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/janosch-rieger: wayback_only_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Janosch Rieger\" Monash homepage': only Monash cards, aggregators or namesakes.",
    "audited_at": "2026-12-19T09:32:54+00:00",
    "checks": [
     {
@@ -18120,6 +18780,14 @@
      "url": "https://openalex.org/A5056042309",
      "at": "2026-12-19T09:32:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220625015338id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/janosch-rieger",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "df7c673c18e4f4b9e957f6a5801b798c4a6d00b3e9d48a4de17c050db53bb139",
+     "quote": "Dr Janosch Rieger"
     }
    ],
    "places_checked": [
@@ -18131,15 +18799,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Janosch Rieger\" Monash homepage': only Monash cards, aggregators or namesakes.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220625015338id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/janosch-rieger",
+     "sha256": "df7c673c18e4f4b9e957f6a5801b798c4a6d00b3e9d48a4de17c050db53bb139",
+     "quote": "Dr Janosch Rieger"
+    }
+   ]
   },
   {
    "pi": "Ricardo Ruiz-Baier",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2: ok_wayback; school_profile https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/ricardo-ruiz-baier: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T09:37:48+00:00",
    "checks": [
     {
@@ -18175,6 +18850,18 @@
      "url": "https://openalex.org/A5042374611",
      "at": "2026-12-19T09:37:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ruizbaier.github.io/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "18a9ccbcd87619fea65624ba6446880d1bf0adf7fdc3d6ed90c631703b1b3edf",
+     "name_quote": "Ricardo Ruiz Baier",
+     "tie_quote": "I am a Professor of Computational Mathematics at Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by web search."
     }
    ],
    "places_checked": [
@@ -18184,17 +18871,69 @@
    "checked_at": "2026-12-19T09:37:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ruizbaier.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "18a9ccbcd87619fea65624ba6446880d1bf0adf7fdc3d6ed90c631703b1b3edf",
+   "evidence": {
+    "url": "https://ruizbaier.github.io/",
+    "sha256": "18a9ccbcd87619fea65624ba6446880d1bf0adf7fdc3d6ed90c631703b1b3edf",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ruizbaier.github.io/",
+     "at": "2026-12-22T21:38:57+00:00",
+     "sha256": "18a9ccbcd87619fea65624ba6446880d1bf0adf7fdc3d6ed90c631703b1b3edf",
+     "name_quote": "Ricardo Ruiz Baier",
+     "tie_quote": "I am a Professor of Computational Mathematics at Monash University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by web search."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): github.io page found by web search.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ruizbaier.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://ruizbaier.github.io/",
+     "sha256": "18a9ccbcd87619fea65624ba6446880d1bf0adf7fdc3d6ed90c631703b1b3edf",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Ricardo Ruiz Baier",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Ricardo Ruiz Baier') the full-name verifier cannot match; official source https://ruizbaier.github.io/ binds it to the registered person ('I am a Professor of Computational Mathematics at Monash University'). github.io page found by web search.",
+    "selected_url": "https://ruizbaier.github.io/",
+    "selected_sha256": "18a9ccbcd87619fea65624ba6446880d1bf0adf7fdc3d6ed90c631703b1b3edf",
+    "name_quote": "Ricardo Ruiz Baier",
+    "tie_quote": "I am a Professor of Computational Mathematics at Monash University",
+    "binding_source": {
+     "url": "https://ruizbaier.github.io/",
+     "sha256": "18a9ccbcd87619fea65624ba6446880d1bf0adf7fdc3d6ed90c631703b1b3edf",
+     "quote": "I am a Professor of Computational Mathematics at Monash University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Theodore Vo",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2: ok_wayback; school_profile https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/theodore-vo: wayback_only_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Theodore Vo\" Monash mathematics homepage': only Monash cards, aggregators or namesakes.",
    "audited_at": "2026-12-19T09:36:31+00:00",
    "checks": [
     {
@@ -18230,6 +18969,14 @@
      "url": "https://openalex.org/A5072290038",
      "at": "2026-12-19T09:36:31+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250910220631id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/theodore-vo",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c2f40f7272a850d8e79dec2f70a72b8b7284d1e92efdbd0e62532c0f97cfb4ab",
+     "quote": "Dr Theodore Vo"
     }
    ],
    "places_checked": [
@@ -18241,15 +18988,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Theodore Vo\" Monash mathematics homepage': only Monash cards, aggregators or namesakes.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250910220631id_/https://www.monash.edu/science/schools/school-of-mathematics/Our-People/staff/theodore-vo",
+     "sha256": "c2f40f7272a850d8e79dec2f70a72b8b7284d1e92efdbd0e62532c0f97cfb4ab",
+     "quote": "Dr Theodore Vo"
+    }
+   ]
   },
   {
    "pi": "Balasubramaniam Srinivasan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/cybersecurity-lab: ok_wayback; department_listing https://www.monash.edu/it/our-research/A-Z-research-staff: ok_wayback; school_profile http://monash.edu/research/explore/en/persons/balasubramaniam-srinivasan(6a75b48c-6276-4090-90c9-0d784c16c78d).html: wayback_only_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Balasubramaniam Srinivasan\" Monash homepage OR lab': only Monash cards, aggregators or namesakes.",
    "audited_at": "2026-12-19T09:38:30+00:00",
    "checks": [
     {
@@ -18295,6 +19049,14 @@
      "url": null,
      "at": "2026-12-19T09:38:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20181117001611id_/https://www.monash.edu/cybersecurity-lab",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a8e1ee656375cd78a17c754c0062fb2e57a8543bb74b8e237cdb78fffd431170",
+     "quote": "Balasubramaniam Srinivasan, Professor"
     }
    ],
    "places_checked": [
@@ -18306,15 +19068,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Balasubramaniam Srinivasan\" Monash homepage OR lab': only Monash cards, aggregators or namesakes.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20181117001611id_/https://www.monash.edu/cybersecurity-lab",
+     "sha256": "a8e1ee656375cd78a17c754c0062fb2e57a8543bb74b8e237cdb78fffd431170",
+     "quote": "Balasubramaniam Srinivasan, Professor"
+    }
+   ]
   },
   {
    "pi": "Jean-Guy Schneider",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.monash.edu/it/about-us/our-people: ok_wayback; school_profile https://research.monash.edu/en/persons/jean-guy-schneider: wayback_only_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Jean-Guy Schneider\" Monash homepage': only Monash cards, aggregators or namesakes.",
    "audited_at": "2026-12-19T09:33:09+00:00",
    "checks": [
     {
@@ -18350,6 +19119,14 @@
      "url": null,
      "at": "2026-12-19T09:33:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260719094244id_/https://research.monash.edu/en/persons/jean-guy-schneider",
+     "at": "2026-12-22T21:38:57+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7b36dc3f21172c8f7fe5356625a16ba618c5721c6513ef81f52a49b1ddb53acf",
+     "quote": "Professor, Department of Software Systems & Cybersecurity"
     }
    ],
    "places_checked": [
@@ -18361,9 +19138,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Monash research profile / staff page and its links (no personal or lab site linked), the unit listing (for Srinivasan the archived Monash Cybersecurity Lab people list, where he is listed staff, not lead), and ran web search '\"Jean-Guy Schneider\" Monash homepage': only Monash cards, aggregators or namesakes.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260719094244id_/https://research.monash.edu/en/persons/jean-guy-schneider",
+     "sha256": "7b36dc3f21172c8f7fe5356625a16ba618c5721c6513ef81f52a49b1ddb53acf",
+     "quote": "Professor, Department of Software Systems & Cybersecurity"
+    }
+   ]
   },
   {
    "pi": "Qiuhong Ke",
