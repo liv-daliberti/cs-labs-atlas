@@ -339,6 +339,22 @@ def cached_audit_sources(path, urls, original_paths=()):
                 parts = urlsplit(actual)
                 if parts.hostname in ('archive.org', 'web.archive.org') and parts.path.startswith('/cdx/'):
                     continue
+                if parts.hostname in ('archive.org', 'web.archive.org') and parts.path in ('', '/'):
+                    # Calendar and fragment navigation is not a page capture.
+                    # Retain the bad pointer and transport history, but never
+                    # date it from fetched_at or expose its body as source bytes.
+                    source = dict(kind='archive_navigation', status=999 if error == 'bot-challenge' else status,
+                                  capture_year='', capture_error='not_a_page_capture')
+                    if sha:
+                        source['recorded_transport_sha256'] = sha
+                    if error:
+                        source['transport_error'] = error if error in ('bot-challenge', 'robots-disallowed', 'robots-unknown',
+                                                                       'host-challenged-skip', 'off-limits-host') else 'transport_error'
+                    if error == 'bot-challenge':
+                        source['http_status'] = status
+                    for target in {url, capture} & requested:
+                        merge_cached_version(versions, target, source)
+                    continue
                 archive = re.match(r'^https?://(?:web\.)?archive\.org/web/(\d{4})', actual)
                 if (urlsplit(actual).hostname or '') in ('archive.org', 'web.archive.org') and not archive:
                     raise ValueError('Audit archive URL has no dated timestamp: ' + actual)
@@ -511,6 +527,7 @@ def plan(school, pis, students, leads, versions, blocked, policy, contexts, inpu
             case = dict(id=case_id, binding=binding, status='pending',
                         native_members=len(students.get(pi, [])),
                         next_action='inspect_saved_source' if has_source_bytes(source) else 'respect_recorded_refusal' if refusal else
+                                    'correct_non_document_source_pointer' if source.get('kind') == 'archive_navigation' else
                                     'recover_exact_source_or_research_lead' if url else 'find_owned_roster',
                         coverage='', outcome='', reviewer='', date='', why='', receipt={})
             old = old_cases.get(case_id)

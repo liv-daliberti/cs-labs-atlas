@@ -609,6 +609,52 @@ def test_undated_archive_url_cannot_be_presented_as_later_fetch_year(tmp_path):
         Q.cached_audit_sources(audit, {url})
 
 
+@pytest.mark.parametrize('navigation', [
+    'https://web.archive.org/#relatedItems%20%7Bbackground-color:%20%23EFEFEF;',
+    'https://archive.org/',
+    'https://web.archive.org/?url=https://lab.example/people#calendar',
+])
+def test_archive_navigation_stays_an_undated_pointer_without_hiding_real_sources(tmp_path, navigation):
+    audit = tmp_path / 'audit.sqlite'
+    url, other = 'https://lab.example/people', 'https://other.example/people'
+    raw = b'<html>Transport page, not a dated roster capture</html>'
+    make_audit_cache(audit, [dict(url=url, capture_url=navigation, final_url=navigation, raw=raw),
+                             dict(url=other)])
+    before = audit.read_bytes()
+    versions, refusals = Q.cached_audit_sources(audit, {url, navigation, other})
+    for target in (url, navigation):
+        source = versions[target]
+        assert source['kind'] == 'archive_navigation'
+        assert source['capture_year'] == ''
+        assert source['recorded_transport_sha256'] == hashlib.sha256(raw).hexdigest()
+        assert not Q.has_source_bytes(source)
+        assert not Q.has_readable_source(source)
+    assert Q.has_readable_source(versions[other])
+    board = Q.plan('u', [dict(pi='Ada')], {}, {'Ada': {url, navigation, other}},
+                   versions, refusals, 'policy', {}, {})
+    by_url = {case['binding']['url']: case for case in board['cases']}
+    assert by_url[url]['next_action'] == 'correct_non_document_source_pointer'
+    assert by_url[navigation]['next_action'] == 'correct_non_document_source_pointer'
+    assert by_url[other]['next_action'] == 'inspect_saved_source'
+    assert all(case['status'] == 'pending' for case in board['cases'])
+    assert audit.read_bytes() == before
+
+
+def test_archive_navigation_keeps_recorded_transport_refusal(tmp_path):
+    audit = tmp_path / 'audit.sqlite'
+    navigation = 'https://web.archive.org/#calendar'
+    make_audit_cache(audit, [dict(url=navigation, status=403, raw=None, error='robots-disallowed')])
+    before = audit.read_bytes()
+    versions, refusals = Q.cached_audit_sources(audit, {navigation})
+    assert versions[navigation]['transport_error'] == 'robots-disallowed'
+    assert not Q.has_source_bytes(versions[navigation])
+    assert 'robots-disallowed' in refusals['web.archive.org']
+    board = Q.plan('u', [dict(pi='Ada')], {}, {'Ada': {navigation}},
+                   versions, refusals, 'policy', {}, {})
+    assert board['cases'][0]['next_action'] == 'respect_recorded_refusal'
+    assert audit.read_bytes() == before
+
+
 def test_absent_audit_cache_is_not_created_and_existing_unknown_schema_is_rejected(tmp_path):
     audit = tmp_path / 'audit.sqlite'
     assert Q.cached_audit_sources(audit, {'https://lab.example/'}) == ({}, {})
