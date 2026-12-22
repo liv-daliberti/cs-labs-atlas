@@ -220,8 +220,8 @@
   {
    "pi": "Dr. Ulas Bagci",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): His old UCF homepage http://www.cs.ucf.edu/~bagci (Wayback copy https://web.archive.org/web/20220516152204id_/http://www.cs.ucf.edu/~bagci, stored by the coordinator's prefetch) now reads only that he moved to Northwestern keeping a courtesy appointment at UCF, and points elsewhere. Web searches on 2026-12-18 ('\"Ulas Bagci\" University of Central Florida homepage' and a second lab/group search) returned only third-party profiles, UCF-era CRCV news and his Northwestern lab site (Machine and Hybrid Intelligence), which is the site at his new institution and does not describe a UCF post.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): The archived 2019 UCF CS people page links his old homepage http://www.cs.ucf.edu/~bagci; page.py refuses www.cs.ucf.edu/~ paths on robots grounds (also refused: /~lboloni, /~sharma), so the page was not read and no archived copy was requested. Search 'Ulas Bagci University of Central Florida homepage OR lab' found only UCF news, CRCV pages and a Northwestern profile (he left UCF, now Northwestern Radiology); no own site printing a UCF post surfaced. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:46:40+00:00",
    "checks": [
     {
@@ -586,11 +586,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "http://www.cs.ucf.edu/~bagci",
-     "at": "2026-12-18T22:23:57+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "ca688c5665ef0e3cbed158e183fcdddec54d085488683eb117d53237ac0e9c81",
-     "quote": "I moved to Northwestern, keeping courtesy appointment at UCF"
+     "url": "https://web.archive.org/web/20190318211217id_/http://www.cs.ucf.edu:80/people/index.php",
+     "at": "2026-12-22T20:26:02+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "9e47cb7ffcbb3e40f504037a7d251183ccdf2a5a079c808805350743be4293e5",
+     "quote": "Ulas Bagci Ulas Bagci Assistant Professor"
     }
    ],
    "places_checked": [
@@ -614,13 +614,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "http://www.ece.ucf.edu/~ewetz/",
-   "rejected_reason": "His old UCF homepage http://www.cs.ucf.edu/~bagci (Wayback copy https://web.archive.org/web/20220516152204id_/http://www.cs.ucf.edu/~bagci, stored by the coordinator's prefetch) now reads only that he moved to Northwestern keeping a courtesy appointment at UCF, and points elsewhere. Web searches on 2026-12-18 ('\"Ulas Bagci\" University of Central Florida homepage' and a second lab/group search) returned only third-party profiles, UCF-era CRCV news and his Northwestern lab site (Machine and Hybrid Intelligence), which is the site at his new institution and does not describe a UCF post.",
-   "reason_type": "other_institution",
+   "rejected_reason": "The archived 2019 UCF CS people page links his old homepage http://www.cs.ucf.edu/~bagci; page.py refuses www.cs.ucf.edu/~ paths on robots grounds (also refused: /~lboloni, /~sharma), so the page was not read and no archived copy was requested. Search 'Ulas Bagci University of Central Florida homepage OR lab' found only UCF news, CRCV pages and a Northwestern profile (he left UCF, now Northwestern Radiology); no own site printing a UCF post surfaced. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
+   "reason_type": "access_blocked",
    "review_sources": [
     {
-     "url": "http://www.cs.ucf.edu/~bagci",
-     "sha256": "ca688c5665ef0e3cbed158e183fcdddec54d085488683eb117d53237ac0e9c81",
-     "quote": "I moved to Northwestern, keeping courtesy appointment at UCF"
+     "url": "https://web.archive.org/web/20190318211217id_/http://www.cs.ucf.edu:80/people/index.php",
+     "sha256": "9e47cb7ffcbb3e40f504037a7d251183ccdf2a5a079c808805350743be4293e5",
+     "quote": "Ulas Bagci Ulas Bagci Assistant Professor"
     }
    ]
   },
@@ -628,7 +628,7 @@
    "pi": "Dr. Mostafa A. Bassiouni",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived UCF CS faculty list (2024) shows him Professor Emeritus. Web search \"Mostafa Bassiouni UCF homepage OR lab\" found only bibliographic and grant listings.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): UCF CS archived faculty lists (2021-2025) show him Professor Emeritus (not active ladder faculty). His old page http://www.cs.ucf.edu/csdept/faculty/bassi.html (linked in the 2019 CS people page) is dead: live 404, and its only Wayback capture (20191118) is also a 404. Search 'Mostafa Bassiouni University of Central Florida professor emeritus homepage' found only bibliographic and grant records and an ECE page of other people. No lab or center listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:49:29+00:00",
    "checks": [
     {
@@ -968,7 +968,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240411025128id_/https://www.cs.ucf.edu/people/all-faculty/",
-     "at": "2026-12-21T01:00:25+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "57a3a171440378a5496d08d97d1972e07067da27dde2ac75459addc1507cfa52",
      "quote": "Dr. Mostafa A. Bassiouni Professor Emeritus"
@@ -994,7 +994,7 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "http://www.ece.ucf.edu/~ewetz/",
-   "rejected_reason": "Archived UCF CS faculty list (2024) shows him Professor Emeritus. Web search \"Mostafa Bassiouni UCF homepage OR lab\" found only bibliographic and grant listings.",
+   "rejected_reason": "UCF CS archived faculty lists (2021-2025) show him Professor Emeritus (not active ladder faculty). His old page http://www.cs.ucf.edu/csdept/faculty/bassi.html (linked in the 2019 CS people page) is dead: live 404, and its only Wayback capture (20191118) is also a 404. Search 'Mostafa Bassiouni University of Central Florida professor emeritus homepage' found only bibliographic and grant records and an ECE page of other people. No lab or center listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
@@ -1007,8 +1007,8 @@
   {
    "pi": "Ladislau Boloni",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official CS directory lists him; live ~lboloni returned 403. Archived captures of http://www.cs.ucf.edu/~lboloni (20260609 empty; 20201203 and its menu.html 20210624) are a frameset and a menu (Home Teaching Classes Advising Research Publications ...) that never print his name or UCF, so no name/tie quote is possible.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): His personal page http://www.cs.ucf.edu/~lboloni (linked as Faculty Homepage on the UCF CS directory page) and the AI Things Lab page he co-manages with Damla Turgut (www.cs.ucf.edu/aithings/, cs.ucf.edu/research/ai-things-lab) are on www.cs.ucf.edu, which page.py refuses on robots grounds for /~ paths, /aithings/, /lab-directory/ and /research/research-labs/; no archived copy was requested for a robots-excluded host. Search 'Ladislau Boloni UCF homepage OR lab' returned the same addresses. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T11:35:57+00:00",
    "checks": [
     {
@@ -1156,10 +1156,10 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty-directory/",
-     "at": "2026-12-22T18:55:44+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
+     "url": "https://www.cs.ucf.edu/faculty-directory/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
      "quote": "Ladislau Boloni Professor"
     }
    ],
@@ -1178,11 +1178,11 @@
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official CS directory lists him; live ~lboloni returned 403. Archived captures of http://www.cs.ucf.edu/~lboloni (20260609 empty; 20201203 and its menu.html 20210624) are a frameset and a menu (Home Teaching Classes Advising Research Publications ...) that never print his name or UCF, so no name/tie quote is possible.",
+   "rejected_reason": "His personal page http://www.cs.ucf.edu/~lboloni (linked as Faculty Homepage on the UCF CS directory page) and the AI Things Lab page he co-manages with Damla Turgut (www.cs.ucf.edu/aithings/, cs.ucf.edu/research/ai-things-lab) are on www.cs.ucf.edu, which page.py refuses on robots grounds for /~ paths, /aithings/, /lab-directory/ and /research/research-labs/; no archived copy was requested for a robots-excluded host. Search 'Ladislau Boloni UCF homepage OR lab' returned the same addresses. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
-     "url": "https://www.cecs.ucf.edu/faculty-directory/",
-     "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
+     "url": "https://www.cs.ucf.edu/faculty-directory/",
+     "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
      "quote": "Ladislau Boloni Professor"
     }
    ]
@@ -2702,8 +2702,8 @@
   {
    "pi": "Boqing Gong",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Archived UCF CS people page (2017) lists Boqing Gong as Assistant Professor. Web search \"Boqing Gong\" University of Central Florida homepage OR lab found only his CV (UCF 2015-2017, then Tencent) and boqinggong.info (robots refused) / boqinggong.github.io (start page names no UCF post). Archived UCF lab links (crcv/cal etc.) belong to other people.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:54:45+00:00",
    "checks": [
     {
@@ -2958,12 +2958,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20170415113935id_/http://www.cs.ucf.edu/people/index.php",
-     "at": "2026-12-22T17:08:31+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "4f4e34e45b1be4085bf636c3ce32232cf14492e857a309c926757020bf8ab3c0",
-     "quote": "Boqing Gong Boqing Gong Assistant Professor"
+     "source": "web_search_reviewed",
+     "url": "https://boqinggong.github.io/teaching.html",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "ea94d214c310b12d8c65fd87d9e39d6a8d382077f04ba49b8d655f6d5013547d",
+     "name_quote": "Dr. Boqing Gong",
+     "tie_quote": "2017 Fall at University of Central Florida: CAP 4453: Robot Vision",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io site (home page now says Boston University). Its teaching page prints his UCF courses 2016-2017; the CV it links (CV_BGong.pdf, a PDF page.py cannot decode) reportedly lists the UCF Assistant Professor post. Departed-person rule: site read prints the UCF tie. Search 'Boqing Gong University of Central Florida homepage github.io' returned this site."
     }
    ],
    "places_checked": [
@@ -2980,24 +2984,64 @@
    "checked_at": "2026-12-13T09:54:45+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived UCF CS people page (2017) lists Boqing Gong as Assistant Professor. Web search \"Boqing Gong\" University of Central Florida homepage OR lab found only his CV (UCF 2015-2017, then Tencent) and boqinggong.info (robots refused) / boqinggong.github.io (start page names no UCF post). Archived UCF lab links (crcv/cal etc.) belong to other people.",
-   "review_sources": [
+   "url": "https://boqinggong.github.io/teaching.html",
+   "kind": "pi_homepage",
+   "sha256": "ea94d214c310b12d8c65fd87d9e39d6a8d382077f04ba49b8d655f6d5013547d",
+   "evidence": {
+    "url": "https://boqinggong.github.io/teaching.html",
+    "sha256": "ea94d214c310b12d8c65fd87d9e39d6a8d382077f04ba49b8d655f6d5013547d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20170415113935id_/http://www.cs.ucf.edu/people/index.php",
-     "sha256": "4f4e34e45b1be4085bf636c3ce32232cf14492e857a309c926757020bf8ab3c0",
-     "quote": "Boqing Gong Boqing Gong Assistant Professor"
+     "source": "web_search_reviewed",
+     "url": "https://boqinggong.github.io/teaching.html",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "ea94d214c310b12d8c65fd87d9e39d6a8d382077f04ba49b8d655f6d5013547d",
+     "name_quote": "Dr. Boqing Gong",
+     "tie_quote": "2017 Fall at University of Central Florida: CAP 4453: Robot Vision",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io site (home page now says Boston University). Its teaching page prints his UCF courses 2016-2017; the CV it links (CV_BGong.pdf, a PDF page.py cannot decode) reportedly lists the UCF Assistant Professor post. Departed-person rule: site read prints the UCF tie. Search 'Boqing Gong University of Central Florida homepage github.io' returned this site."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io site (home page now says Boston University). Its teaching page prints his UCF courses 2016-2017; the CV it links (CV_BGong.pdf, a PDF page.py cannot decode) reportedly lists the UCF Assistant Professor post. Departed-person rule: site read prints the UCF tie. Search 'Boqing Gong University of Central Florida homepage github.io' returned this site.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. Boqing Gong",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Dr. Boqing Gong') the full-name verifier cannot match; official source https://boqinggong.github.io/teaching.html binds it to the registered person ('2016 Spring at University of Central Florida: CAP 6412: Advanced Computer Vision'). Own github.io site (home page now says Boston University). Its teaching page prints his UCF courses 2016-2017; the CV it links (CV_BGong.pdf, a PDF page.py cannot decode) reportedly lists the UCF Assistant Professor post. Departed-person rule: site read prints the UCF tie. Search 'Boqing Gong University of Central Florida homepage github.io' returned this site.",
+    "selected_url": "https://boqinggong.github.io/teaching.html",
+    "selected_sha256": "ea94d214c310b12d8c65fd87d9e39d6a8d382077f04ba49b8d655f6d5013547d",
+    "name_quote": "Dr. Boqing Gong",
+    "tie_quote": "2017 Fall at University of Central Florida: CAP 4453: Robot Vision",
+    "binding_source": {
+     "url": "https://boqinggong.github.io/teaching.html",
+     "sha256": "ea94d214c310b12d8c65fd87d9e39d6a8d382077f04ba49b8d655f6d5013547d",
+     "quote": "2016 Spring at University of Central Florida: CAP 6412: Advanced Computer Vision"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Dr. Avelino J. Gonzalez",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived UCF CS faculty list (2024) shows him Professor Emeritus. Web search \"Avelino Gonzalez UCF homepage OR lab\" found only publication listings.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): UCF CS archived faculty lists (2024, 2025) show him Professor Emeritus. Search 'Avelino Gonzalez University of Central Florida emeritus homepage OR lab' found only publication listings and ASEE papers. No lab or center listing names him; his old www.cs.ucf.edu page would be on a robots-blocked host. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:57:51+00:00",
    "checks": [
     {
@@ -3335,7 +3379,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240411025128id_/https://www.cs.ucf.edu/people/all-faculty/",
-     "at": "2026-12-21T01:00:25+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "57a3a171440378a5496d08d97d1972e07067da27dde2ac75459addc1507cfa52",
      "quote": "Dr. Avelino J. Gonzalez Professor Emeritus"
@@ -3361,7 +3405,7 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "http://www.ece.ucf.edu/~ewetz/",
-   "rejected_reason": "Archived UCF CS faculty list (2024) shows him Professor Emeritus. Web search \"Avelino Gonzalez UCF homepage OR lab\" found only publication listings.",
+   "rejected_reason": "UCF CS archived faculty lists (2024, 2025) show him Professor Emeritus. Search 'Avelino Gonzalez University of Central Florida emeritus homepage OR lab' found only publication listings and ASEE papers. No lab or center listing names him; his old www.cs.ucf.edu page would be on a robots-blocked host. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
@@ -4921,7 +4965,7 @@
    "pi": "Dr. Sheau-Dong Lang",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Archived UCF CS people list shows Adjunct. Web search \"Sheau-Dong Lang\" University of Central Florida homepage found only bibliographic databases; no personal or lab site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Listed Adjunct (not ladder faculty) on the archived 2021 UCF CS list. Search 'Sheau-Dong Lang University of Central Florida homepage' found only bibliographic databases. No lab listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:48:36+00:00",
    "checks": [
     {
@@ -5190,7 +5234,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20210414013308id_/https://www.cs.ucf.edu/people/all-faculty/",
-     "at": "2026-12-22T17:08:31+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "2d965856d436f391f3121fa39f4153f13ebdaa2a09a59aac602f93c2cc0cd587",
      "quote": "Dr. Sheau-Dong Lang Adjunct"
@@ -5214,7 +5258,7 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived UCF CS people list shows Adjunct. Web search \"Sheau-Dong Lang\" University of Central Florida homepage found only bibliographic databases; no personal or lab site.",
+   "rejected_reason": "Listed Adjunct (not ladder faculty) on the archived 2021 UCF CS list. Search 'Sheau-Dong Lang University of Central Florida homepage' found only bibliographic databases. No lab listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20210414013308id_/https://www.cs.ucf.edu/people/all-faculty/",
@@ -5879,8 +5923,8 @@
   {
    "pi": "Niels da Vitoria Lobo",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/niels-da-vitoria-lobo/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Niels da Vitoria Lobo\" OR \"Niels Lobo\" UCF homepage: only UCF profile pages (CS, CECS, expert directory, CRCV person page) and index pages; no personal site; (2) \"Niels da Vitoria Lobo\" lab OR group homepage: No result mentioned him; only an unrelated UMBC Lobo lab and other unrelated labs appeared. Nothing was found that is the person's own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:48:42+00:00",
    "checks": [
     {
@@ -5952,12 +5996,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty/niels-da-vitoria-lobo/",
-     "at": "2026-12-18T22:23:45+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "f3e92211d38da39facf349bc3f45e56c719fdacdc811abef7a2c2b773c412c4b",
-     "quote": "Niels Da Vitoria Lobo"
+     "source": "web_search_reviewed",
+     "url": "https://www.crcv.ucf.edu/person/niels-lobo/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "890257a3a4ea3157f9f3a3169904d5996920b82b4bcac94c6d89253f7ee7aa64",
+     "name_quote": "Niels da Vitoria Lobo",
+     "tie_quote": "My graduate students reside in the Computer Vision Laboratory",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The archived official UCF CS people page (2019) lists 'Faculty Homepage' crcv.ucf.edu/people/faculty/nielslobo.html in the faculty rows, the predecessor of this crcv.ucf.edu/person/niels-lobo/ page; the page is written in first person ('My graduate students reside in the Computer Vision Laboratory') and names UCF. His cs.ucf.edu person page is robots-blocked so the current link could not be read."
     }
    ],
    "places_checked": [
@@ -5968,18 +6016,58 @@
    "checked_at": "2026-12-13T09:48:42+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/niels-da-vitoria-lobo/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Niels da Vitoria Lobo\" OR \"Niels Lobo\" UCF homepage: only UCF profile pages (CS, CECS, expert directory, CRCV person page) and index pages; no personal site; (2) \"Niels da Vitoria Lobo\" lab OR group homepage: No result mentioned him; only an unrelated UMBC Lobo lab and other unrelated labs appeared. Nothing was found that is the person's own site.",
-   "review_sources": [
+   "url": "https://www.crcv.ucf.edu/person/niels-lobo/",
+   "kind": "pi_homepage",
+   "sha256": "890257a3a4ea3157f9f3a3169904d5996920b82b4bcac94c6d89253f7ee7aa64",
+   "evidence": {
+    "url": "https://www.crcv.ucf.edu/person/niels-lobo/",
+    "sha256": "890257a3a4ea3157f9f3a3169904d5996920b82b4bcac94c6d89253f7ee7aa64",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.cecs.ucf.edu/faculty/niels-da-vitoria-lobo/",
-     "sha256": "f3e92211d38da39facf349bc3f45e56c719fdacdc811abef7a2c2b773c412c4b",
-     "quote": "Niels Da Vitoria Lobo"
+     "source": "web_search_reviewed",
+     "url": "https://www.crcv.ucf.edu/person/niels-lobo/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "890257a3a4ea3157f9f3a3169904d5996920b82b4bcac94c6d89253f7ee7aa64",
+     "name_quote": "Niels da Vitoria Lobo",
+     "tie_quote": "My graduate students reside in the Computer Vision Laboratory",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The archived official UCF CS people page (2019) lists 'Faculty Homepage' crcv.ucf.edu/people/faculty/nielslobo.html in the faculty rows, the predecessor of this crcv.ucf.edu/person/niels-lobo/ page; the page is written in first person ('My graduate students reside in the Computer Vision Laboratory') and names UCF. His cs.ucf.edu person page is robots-blocked so the current link could not be read."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The archived official UCF CS people page (2019) lists 'Faculty Homepage' crcv.ucf.edu/people/faculty/nielslobo.html in the faculty rows, the predecessor of this crcv.ucf.edu/person/niels-lobo/ page; the page is written in first person ('My graduate students reside in the Computer Vision Laboratory') and names UCF. His cs.ucf.edu person page is robots-blocked so the current link could not be read.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Niels da Vitoria Lobo",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Niels da Vitoria Lobo') the full-name verifier cannot match; official source https://web.archive.org/web/20190318211217id_/http://www.cs.ucf.edu:80/people/index.php binds it to the registered person ('Niels da Vitoria Lobo Associate Professor'). The archived official UCF CS people page (2019) lists 'Faculty Homepage' crcv.ucf.edu/people/faculty/nielslobo.html in the faculty rows, the predecessor of this crcv.ucf.edu/person/niels-lobo/ page; the page is written in first person ('My graduate students reside in the Computer Vision Laboratory') and names UCF. His cs.ucf.edu person page is robots-blocked so the current link could not be read.",
+    "selected_url": "https://www.crcv.ucf.edu/person/niels-lobo/",
+    "selected_sha256": "890257a3a4ea3157f9f3a3169904d5996920b82b4bcac94c6d89253f7ee7aa64",
+    "name_quote": "Niels da Vitoria Lobo",
+    "tie_quote": "My graduate students reside in the Computer Vision Laboratory",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20190318211217id_/http://www.cs.ucf.edu:80/people/index.php",
+     "sha256": "9e47cb7ffcbb3e40f504037a7d251183ccdf2a5a079c808805350743be4293e5",
+     "quote": "Niels da Vitoria Lobo Associate Professor"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Dr. Dan C. Marinescu",
@@ -6188,8 +6276,8 @@
   {
    "pi": "Ali Orooji",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Archived UCF CS directory (2024) lists him as Professor Emeritus. Web search \"Ali Orooji\" University of Central Florida homepage OR lab found only the faculty list, no site.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): The archived UCF CS people page (2019) links his own page http://www.cs.ucf.edu/csdept/faculty/orooji.html; page.py refuses it on robots grounds, so it was not read and no archived copy was requested. UCF CS lists him Professor Emeritus (2024 archive). Search 'Ali Orooji University of Central Florida homepage' found only department pages and a publication list. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:54:58+00:00",
    "checks": [
     {
@@ -6239,8 +6327,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240411025128id_/https://www.cs.ucf.edu/people/all-faculty/",
-     "at": "2026-12-22T17:08:31+00:00",
-     "result": "reviewed_emeritus_or_admin_no_lab",
+     "at": "2026-12-22T20:26:02+00:00",
+     "result": "reviewed_host_blocked_by_robots",
      "sha256": "57a3a171440378a5496d08d97d1972e07067da27dde2ac75459addc1507cfa52",
      "quote": "Dr. Ali Orooji Professor Emeritus"
     }
@@ -6254,9 +6342,9 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived UCF CS directory (2024) lists him as Professor Emeritus. Web search \"Ali Orooji\" University of Central Florida homepage OR lab found only the faculty list, no site.",
+   "rejected_reason": "The archived UCF CS people page (2019) links his own page http://www.cs.ucf.edu/csdept/faculty/orooji.html; page.py refuses it on robots grounds, so it was not read and no archived copy was requested. UCF CS lists him Professor Emeritus (2024 archive). Search 'Ali Orooji University of Central Florida homepage' found only department pages and a publication list. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20240411025128id_/https://www.cs.ucf.edu/people/all-faculty/",
@@ -8929,8 +9017,8 @@
   {
    "pi": "Dr. Sharma Thankachan",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): His UCF profile listed ~sharma, whose archived copy only says to visit a new webpage that points to an NC State profile card; web search \"Sharma Thankachan\" University of Central Florida homepage OR lab found only the NC State profile (not a personal site).",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): The UCF CS page links his homepage http://www.cs.ucf.edu/~sharma, refused by page.py on robots grounds, so not read and no archive requested. He left UCF for NC State in 2022 (search 'Sharma Thankachan University of Central Florida homepage OR lab' returned his NC State profile card and no own site). Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T11:36:05+00:00",
    "checks": [
     {
@@ -9055,19 +9143,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20241105034329id_/https://www.cs.ucf.edu/person/sharma-thankachan/",
-     "at": "2026-12-22T17:08:31+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "d68842e438831c304a56e2a2716111ff656619e592a2744f95299795d4fd89d9",
-     "quote": "Home Page http://www.cs.ucf.edu/~sharma"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240729104037id_/http://www.cs.ucf.edu/~sharma",
-     "at": "2026-12-22T17:08:31+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "60f314b8ba2affb392c2d9a735109827153a271ec9dae12d1cde3166db590c97",
-     "quote": "Click here to visit my new webpage."
+     "url": "https://web.archive.org/web/20210414013308id_/https://www.cs.ucf.edu/people/all-faculty/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "2d965856d436f391f3121fa39f4153f13ebdaa2a09a59aac602f93c2cc0cd587",
+     "quote": "Dr. Sharma Thankachan Assistant Professor"
     }
    ],
    "places_checked": [
@@ -9084,19 +9164,14 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "other_institution",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "His UCF profile listed ~sharma, whose archived copy only says to visit a new webpage that points to an NC State profile card; web search \"Sharma Thankachan\" University of Central Florida homepage OR lab found only the NC State profile (not a personal site).",
+   "rejected_reason": "The UCF CS page links his homepage http://www.cs.ucf.edu/~sharma, refused by page.py on robots grounds, so not read and no archive requested. He left UCF for NC State in 2022 (search 'Sharma Thankachan University of Central Florida homepage OR lab' returned his NC State profile card and no own site). Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20241105034329id_/https://www.cs.ucf.edu/person/sharma-thankachan/",
-     "sha256": "d68842e438831c304a56e2a2716111ff656619e592a2744f95299795d4fd89d9",
-     "quote": "Home Page http://www.cs.ucf.edu/~sharma"
-    },
-    {
-     "url": "https://web.archive.org/web/20240729104037id_/http://www.cs.ucf.edu/~sharma",
-     "sha256": "60f314b8ba2affb392c2d9a735109827153a271ec9dae12d1cde3166db590c97",
-     "quote": "Click here to visit my new webpage."
+     "url": "https://web.archive.org/web/20210414013308id_/https://www.cs.ucf.edu/people/all-faculty/",
+     "sha256": "2d965856d436f391f3121fa39f4153f13ebdaa2a09a59aac602f93c2cc0cd587",
+     "quote": "Dr. Sharma Thankachan Assistant Professor"
     }
    ]
   },
@@ -10166,7 +10241,7 @@
    "pi": "Dr. Abhijit Mahalanobis",
    "status": "none_found",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived UCF CS faculty list names him Associate Professor (2022). Web search \"Abhijit Mahalanobis UCF homepage OR lab\" found a CRCV person card at UCF (not his own site) and his current University of Arizona pages (ISPL lab, not shown to name UCF).",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Left UCF (now University of Arizona). Only a CRCV profile card at https://www.crcv.ucf.edu/person/abhijit-mahalanobis/ and University of Arizona profile cards found; no own site. Search 'Abhijit Mahalanobis University of Central Florida homepage OR lab'. Not listed with a homepage link on the archived UCF CS people pages. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T10:09:26+00:00",
    "checks": [
     {
@@ -10511,11 +10586,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220303184445id_/http://www.cs.ucf.edu/people/all-faculty/",
-     "at": "2026-12-21T01:00:25+00:00",
+     "url": "https://web.archive.org/web/20190318211217id_/http://www.cs.ucf.edu:80/people/index.php",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "643285d39349c94ee4dba044cbdbfa4500b772d28e2a7d8aedbd828873db3826",
-     "quote": "Dr. Abhijit Mahalanobis Associate Professor"
+     "sha256": "9e47cb7ffcbb3e40f504037a7d251183ccdf2a5a079c808805350743be4293e5",
+     "quote": "Abhijit Mahalonobis Abhijit Mahalonobis Assistant Professor"
     }
    ],
    "places_checked": [
@@ -10539,13 +10614,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "http://www.ece.ucf.edu/~ewetz/",
-   "rejected_reason": "Archived UCF CS faculty list names him Associate Professor (2022). Web search \"Abhijit Mahalanobis UCF homepage OR lab\" found a CRCV person card at UCF (not his own site) and his current University of Arizona pages (ISPL lab, not shown to name UCF).",
+   "rejected_reason": "Left UCF (now University of Arizona). Only a CRCV profile card at https://www.crcv.ucf.edu/person/abhijit-mahalanobis/ and University of Arizona profile cards found; no own site. Search 'Abhijit Mahalanobis University of Central Florida homepage OR lab'. Not listed with a homepage link on the archived UCF CS people pages. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "reason_type": "other_institution",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20220303184445id_/http://www.cs.ucf.edu/people/all-faculty/",
-     "sha256": "643285d39349c94ee4dba044cbdbfa4500b772d28e2a7d8aedbd828873db3826",
-     "quote": "Dr. Abhijit Mahalanobis Associate Professor"
+     "url": "https://web.archive.org/web/20190318211217id_/http://www.cs.ucf.edu:80/people/index.php",
+     "sha256": "9e47cb7ffcbb3e40f504037a7d251183ccdf2a5a079c808805350743be4293e5",
+     "quote": "Abhijit Mahalonobis Abhijit Mahalonobis Assistant Professor"
     }
    ]
   },
@@ -10724,7 +10799,7 @@
    "pi": "Elaine Weyuker",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Archived http://elaineweyuker.yolasite.com/ (20180315) is her personal Yola page but names Malardalen University and prior posts, never UCF, so it fails the UCF-tie rule. Directory lists her as Professor.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official UCF CS directory lists her Professor. Her personal Yola page (elaineweyuker.yolasite.com) names Malardalen University and earlier posts, not UCF. Search 'Elaine Weyuker University of Central Florida homepage' found only profile cards and a Rutgers alumni piece. Her ~weyuker address is on a robots-blocked host. No lab or center she leads. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T10:01:01+00:00",
    "checks": [
     {
@@ -10797,10 +10872,10 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty-directory/",
-     "at": "2026-12-22T18:55:44+00:00",
+     "url": "https://www.cs.ucf.edu/faculty-directory/",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
+     "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
      "quote": "Elaine Weyuker Professor"
     }
    ],
@@ -10816,11 +10891,11 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived http://elaineweyuker.yolasite.com/ (20180315) is her personal Yola page but names Malardalen University and prior posts, never UCF, so it fails the UCF-tie rule. Directory lists her as Professor.",
+   "rejected_reason": "Official UCF CS directory lists her Professor. Her personal Yola page (elaineweyuker.yolasite.com) names Malardalen University and earlier posts, not UCF. Search 'Elaine Weyuker University of Central Florida homepage' found only profile cards and a Rutgers alumni piece. Her ~weyuker address is on a robots-blocked host. No lab or center she leads. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
-     "url": "https://www.cecs.ucf.edu/faculty-directory/",
-     "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
+     "url": "https://www.cs.ucf.edu/faculty-directory/",
+     "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
      "quote": "Elaine Weyuker Professor"
     }
    ]
@@ -10829,7 +10904,7 @@
    "pi": "Dr. Yanjie Fu",
    "status": "none_found",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived UCF CS faculty list names him Assistant Professor (2023); the web search \"Yanjie Fu UCF homepage OR lab\" found only his current ASU faculty page (School of Computing and AI), which names UCF only for a 2023 talk, and no UCF-era own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Left UCF for Arizona State (2023-24). Search 'Yanjie Fu University of Central Florida homepage OR lab' returned his ASU directory entry and no own site printing a UCF post. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T10:08:23+00:00",
    "checks": [
     {
@@ -11174,10 +11249,10 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20230413031818id_/http://www.cs.ucf.edu/people/all-faculty/",
-     "at": "2026-12-21T01:00:25+00:00",
+     "url": "https://web.archive.org/web/20220925042131id_/https://www.cs.ucf.edu/people/all-faculty/",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "3ac20fc874f17d01fc9a03c3a021635add0e96b684597482a271ca777f5b53e4",
+     "sha256": "299f4dcd766f95ca192ae1f989b5a96a9725ab80fae9a923eaf32da3ded60503",
      "quote": "Dr. Yanjie Fu Assistant Professor"
     }
    ],
@@ -11202,12 +11277,12 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "http://www.ece.ucf.edu/~ewetz/",
-   "rejected_reason": "Archived UCF CS faculty list names him Assistant Professor (2023); the web search \"Yanjie Fu UCF homepage OR lab\" found only his current ASU faculty page (School of Computing and AI), which names UCF only for a 2023 talk, and no UCF-era own site.",
+   "rejected_reason": "Left UCF for Arizona State (2023-24). Search 'Yanjie Fu University of Central Florida homepage OR lab' returned his ASU directory entry and no own site printing a UCF post. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "reason_type": "other_institution",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20230413031818id_/http://www.cs.ucf.edu/people/all-faculty/",
-     "sha256": "3ac20fc874f17d01fc9a03c3a021635add0e96b684597482a271ca777f5b53e4",
+     "url": "https://web.archive.org/web/20220925042131id_/https://www.cs.ucf.edu/people/all-faculty/",
+     "sha256": "299f4dcd766f95ca192ae1f989b5a96a9725ab80fae9a923eaf32da3ded60503",
      "quote": "Dr. Yanjie Fu Assistant Professor"
     }
    ]
@@ -11656,7 +11731,7 @@
    "pi": "James Baker",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Archived UCF profile has no home page and the 2026 faculty directory lists him under Emeritus Faculty. Web search \"James K. Baker\" University of Central Florida computer science homepage found no personal site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): UCF CS 2026 directory lists James Baker under Emeritus Faculty. Search 'James K. Baker University of Central Florida emeritus homepage' found no UCF page of his own. No lab listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:55:48+00:00",
    "checks": [
     {
@@ -11718,7 +11793,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20260308032130id_/https://www.cs.ucf.edu/faculty-directory/",
-     "at": "2026-12-22T17:08:31+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "dc57d027dc192a7e9f94a73ba0dfd0860ee3b9e8ab8cb774bbd7bb27c7801a8a",
      "quote": "James Baker Professor Emeritus"
@@ -11736,7 +11811,7 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived UCF profile has no home page and the 2026 faculty directory lists him under Emeritus Faculty. Web search \"James K. Baker\" University of Central Florida computer science homepage found no personal site.",
+   "rejected_reason": "UCF CS 2026 directory lists James Baker under Emeritus Faculty. Search 'James K. Baker University of Central Florida emeritus homepage' found no UCF page of his own. No lab listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20260308032130id_/https://www.cs.ucf.edu/faculty-directory/",
@@ -11918,8 +11993,8 @@
   {
    "pi": "Dirk Reiners",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Archived https://www.cs.ucf.edu/~reiners (20250511) reads only \"Hello, World!\"; official CS profile page now 404. Directory still lists him.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): His old page http://www.cs.ucf.edu/~reiners is on www.cs.ucf.edu, refused by page.py on robots grounds (not requested again, no archive). The VARLab site https://varlab.cs.ucf.edu/team/ lists him as faculty but does not say he leads it (Cruz-Neira is listed first), so not counted. Search 'Dirk Reiners University of Central Florida homepage OR lab' found only profile cards and the IST page. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:53:45+00:00",
    "checks": [
     {
@@ -11992,10 +12067,10 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty-directory/",
-     "at": "2026-12-22T18:55:44+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
+     "url": "https://www.cs.ucf.edu/faculty-directory/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
      "quote": "Dirk Reiners Associate Professor"
     }
    ],
@@ -12009,13 +12084,13 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived https://www.cs.ucf.edu/~reiners (20250511) reads only \"Hello, World!\"; official CS profile page now 404. Directory still lists him.",
+   "rejected_reason": "His old page http://www.cs.ucf.edu/~reiners is on www.cs.ucf.edu, refused by page.py on robots grounds (not requested again, no archive). The VARLab site https://varlab.cs.ucf.edu/team/ lists him as faculty but does not say he leads it (Cruz-Neira is listed first), so not counted. Search 'Dirk Reiners University of Central Florida homepage OR lab' found only profile cards and the IST page. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
-     "url": "https://www.cecs.ucf.edu/faculty-directory/",
-     "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
+     "url": "https://www.cs.ucf.edu/faculty-directory/",
+     "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
      "quote": "Dirk Reiners Associate Professor"
     }
    ]
@@ -12023,8 +12098,8 @@
   {
    "pi": "Johnathan Mell",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/johnathan-mell/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Johnathan Mell\" University of Central Florida lab homepage: only UCF CS and IST profile pages (he leads the ScionAI Lab per IST) and no lab address indexed; (2) \"Johnathan Mell\" lab OR group homepage: No result mentioned him; only unrelated labs appeared. Nothing was found that is the person's own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:01:02+00:00",
    "checks": [
     {
@@ -12096,12 +12171,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty/johnathan-mell/",
-     "at": "2026-12-18T22:23:45+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "b2f4647ce9deb6d100aa34ae8d5c9127857fbfe1272d6a07f51fc81821f2d569",
-     "quote": "Johnathan Mell"
+     "source": "web_search_reviewed",
+     "url": "https://jtmell.com/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "b3bceddfb325a19bc4fd02a21576cc870ca0592e41090850e025303e28bedc50",
+     "name_quote": "Dr. Johnathan Mell",
+     "tie_quote": "Assistant Professor, University of Central Florida",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The official CECS profile links https://jtmell.com/ under his name; the site is his own and prints his UCF post ('My lab at the University of Central Florida'). Search 'Johnathan Mell UCF homepage OR lab' also showed the ScionAI Lab he leads."
     }
    ],
    "places_checked": [
@@ -12112,18 +12191,58 @@
    "checked_at": "2026-12-13T10:01:02+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/johnathan-mell/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Johnathan Mell\" University of Central Florida lab homepage: only UCF CS and IST profile pages (he leads the ScionAI Lab per IST) and no lab address indexed; (2) \"Johnathan Mell\" lab OR group homepage: No result mentioned him; only unrelated labs appeared. Nothing was found that is the person's own site.",
-   "review_sources": [
+   "url": "https://jtmell.com/",
+   "kind": "pi_homepage",
+   "sha256": "b3bceddfb325a19bc4fd02a21576cc870ca0592e41090850e025303e28bedc50",
+   "evidence": {
+    "url": "https://jtmell.com/",
+    "sha256": "b3bceddfb325a19bc4fd02a21576cc870ca0592e41090850e025303e28bedc50",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://jtmell.com/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "b3bceddfb325a19bc4fd02a21576cc870ca0592e41090850e025303e28bedc50",
+     "name_quote": "Dr. Johnathan Mell",
+     "tie_quote": "Assistant Professor, University of Central Florida",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The official CECS profile links https://jtmell.com/ under his name; the site is his own and prints his UCF post ('My lab at the University of Central Florida'). Search 'Johnathan Mell UCF homepage OR lab' also showed the ScionAI Lab he leads."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The official CECS profile links https://jtmell.com/ under his name; the site is his own and prints his UCF post ('My lab at the University of Central Florida'). Search 'Johnathan Mell UCF homepage OR lab' also showed the ScionAI Lab he leads.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. Johnathan Mell",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Dr. Johnathan Mell') the full-name verifier cannot match; official source https://www.cecs.ucf.edu/faculty/johnathan-mell/ binds it to the registered person ('Johnathan Mell is an assistant professor of computer science at the University of Central Florida'). The official CECS profile links https://jtmell.com/ under his name; the site is his own and prints his UCF post ('My lab at the University of Central Florida'). Search 'Johnathan Mell UCF homepage OR lab' also showed the ScionAI Lab he leads.",
+    "selected_url": "https://jtmell.com/",
+    "selected_sha256": "b3bceddfb325a19bc4fd02a21576cc870ca0592e41090850e025303e28bedc50",
+    "name_quote": "Dr. Johnathan Mell",
+    "tie_quote": "Assistant Professor, University of Central Florida",
+    "binding_source": {
      "url": "https://www.cecs.ucf.edu/faculty/johnathan-mell/",
      "sha256": "b2f4647ce9deb6d100aa34ae8d5c9127857fbfe1272d6a07f51fc81821f2d569",
-     "quote": "Johnathan Mell"
+     "quote": "Johnathan Mell is an assistant professor of computer science at the University of Central Florida"
     }
-   ]
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jongouk Choi",
@@ -12302,7 +12421,7 @@
    "pi": "Dr. Qian (Ken) Luo",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Only a 2022 archived UCF CS directory lists him (Assistant Professor). Web search \"Qian Luo\" OR \"Ken Luo\" University of Central Florida computer science homepage found nothing for him (results were Qian Lou and others).",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Listed only on the archived 2022 UCF CS people page as Assistant Professor; absent from the 2024-26 lists. Search 'Qian Luo OR Ken Luo University of Central Florida computer science homepage' returned only Qian Lou, a different person (qianlou.github.io, not this person). No lab listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:52:44+00:00",
    "checks": [
     {
@@ -12342,7 +12461,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220925042131id_/https://www.cs.ucf.edu/people/all-faculty/",
-     "at": "2026-12-22T17:08:31+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "299f4dcd766f95ca192ae1f989b5a96a9725ab80fae9a923eaf32da3ded60503",
      "quote": "Dr. Qian (Ken) Luo Assistant Professor"
@@ -12359,7 +12478,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Only a 2022 archived UCF CS directory lists him (Assistant Professor). Web search \"Qian Luo\" OR \"Ken Luo\" University of Central Florida computer science homepage found nothing for him (results were Qian Lou and others).",
+   "rejected_reason": "Listed only on the archived 2022 UCF CS people page as Assistant Professor; absent from the 2024-26 lists. Search 'Qian Luo OR Ken Luo University of Central Florida computer science homepage' returned only Qian Lou, a different person (qianlou.github.io, not this person). No lab listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220925042131id_/https://www.cs.ucf.edu/people/all-faculty/",
@@ -12372,7 +12491,7 @@
    "pi": "Mesut Ozdag",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Archived UCF CS profile (2025) has no home page link. Web search \"Mesut Ozdag\" University of Central Florida homepage found only UCF profile pages and LinkedIn.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Listed Visiting Assistant Professor (2024) then Assistant Professor (2026-03 archive); not on the current directory. Official profile has no home page. Search 'Mesut Ozdag UCF homepage OR lab' found only UCF profile pages and LinkedIn. No lab names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T10:06:17+00:00",
    "checks": [
     {
@@ -12445,11 +12564,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250123203025id_/https://www.cs.ucf.edu/person/mesut-ozdag/",
-     "at": "2026-12-22T17:08:31+00:00",
+     "url": "https://web.archive.org/web/20260308032130id_/https://www.cs.ucf.edu/faculty-directory/",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "305c192683699f75fdaabac6ab0a6da8760ba90c921e81e8751f5bc3c4e12db8",
-     "quote": "Mesut Ozdag Mesut Ozdag Assistant Professor Ph.D., Computer Science University of Central Florida, 2020"
+     "sha256": "dc57d027dc192a7e9f94a73ba0dfd0860ee3b9e8ab8cb774bbd7bb27c7801a8a",
+     "quote": "Mesut Ozdag Assistant Professor"
     }
    ],
    "places_checked": [
@@ -12464,12 +12583,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived UCF CS profile (2025) has no home page link. Web search \"Mesut Ozdag\" University of Central Florida homepage found only UCF profile pages and LinkedIn.",
+   "rejected_reason": "Listed Visiting Assistant Professor (2024) then Assistant Professor (2026-03 archive); not on the current directory. Official profile has no home page. Search 'Mesut Ozdag UCF homepage OR lab' found only UCF profile pages and LinkedIn. No lab names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20250123203025id_/https://www.cs.ucf.edu/person/mesut-ozdag/",
-     "sha256": "305c192683699f75fdaabac6ab0a6da8760ba90c921e81e8751f5bc3c4e12db8",
-     "quote": "Mesut Ozdag Mesut Ozdag Assistant Professor Ph.D., Computer Science University of Central Florida, 2020"
+     "url": "https://web.archive.org/web/20260308032130id_/https://www.cs.ucf.edu/faculty-directory/",
+     "sha256": "dc57d027dc192a7e9f94a73ba0dfd0860ee3b9e8ab8cb774bbd7bb27c7801a8a",
+     "quote": "Mesut Ozdag Assistant Professor"
     }
    ]
   },
@@ -12775,7 +12894,7 @@
    "pi": "Ser Nam Lim",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/ser-nam-lim/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Ser Nam Lim\" University of Central Florida homepage: only UCF CS/CECS/expert/AI-initiative profile pages and citation indexes; no personal site; (2) \"Ser Nam Lim\" lab OR group homepage: No result related to him; only unrelated Lim labs appeared. Nothing was found that is the person's own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official CECS and IAI profiles (read) link no personal or lab site. Search 'Ser-Nam Lim University of Central Florida homepage OR lab' found only profile cards; the Computational Imaging Lab result is not his. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:55:50+00:00",
    "checks": [
     {
@@ -12837,10 +12956,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.cecs.ucf.edu/faculty/ser-nam-lim/",
-     "at": "2026-12-18T22:23:45+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "8a5c425658a0493f41841f1e50942460b8e91e4ba87dfe73d78f33b120bf78f3",
-     "quote": "Ser Nam Lim"
+     "quote": "Ser Nam Lim is an associate professor in the UCF Department of Computer Science"
     }
    ],
    "places_checked": [
@@ -12855,12 +12974,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/ser-nam-lim/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Ser Nam Lim\" University of Central Florida homepage: only UCF CS/CECS/expert/AI-initiative profile pages and citation indexes; no personal site; (2) \"Ser Nam Lim\" lab OR group homepage: No result related to him; only unrelated Lim labs appeared. Nothing was found that is the person's own site.",
+   "rejected_reason": "Official CECS and IAI profiles (read) link no personal or lab site. Search 'Ser-Nam Lim University of Central Florida homepage OR lab' found only profile cards; the Computational Imaging Lab result is not his. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
      "url": "https://www.cecs.ucf.edu/faculty/ser-nam-lim/",
      "sha256": "8a5c425658a0493f41841f1e50942460b8e91e4ba87dfe73d78f33b120bf78f3",
-     "quote": "Ser Nam Lim"
+     "quote": "Ser Nam Lim is an associate professor in the UCF Department of Computer Science"
     }
    ]
   },
@@ -13590,7 +13709,7 @@
    "pi": "Gerd Bruder",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Archived UCF CS profile has no personal home page. SREAL site lists him as Research Associate Professor, not a lead (Hughes and Welch are co-directors). Web search \"Gerd Bruder\" University of Central Florida homepage OR lab found only UCF profile pages.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): IST profile (read) lists him Associate Research Professor, lab VARLAB; the VARLab team page lists him as faculty without naming him a leader, and SREAL lists Hughes and Welch as directors. Search 'Gerd Bruder University of Central Florida homepage OR lab' found only profile cards. No own site. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:53:50+00:00",
    "checks": [
     {
@@ -13651,11 +13770,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20261202030906id_/http://www.cs.ucf.edu/person/gerdbruder/",
-     "at": "2026-12-22T17:08:31+00:00",
+     "url": "https://www.ist.ucf.edu/faculty/bruder-gerd/",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "a3f7f8181630cb4207d7e058ba3113f74be8a579c9e4aaedd09ffa8415a531d6",
-     "quote": "Gerd Bruder Associate Professor EMAIL"
+     "sha256": "309f557fb2d590ba8adbe47a783127e12c57e77e896cab3157e5b8a87d3e8ae4",
+     "quote": "Gerd Bruder is a Research Associate Professor for Virtual and Augmented Reality"
     }
    ],
    "places_checked": [
@@ -13670,12 +13789,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived UCF CS profile has no personal home page. SREAL site lists him as Research Associate Professor, not a lead (Hughes and Welch are co-directors). Web search \"Gerd Bruder\" University of Central Florida homepage OR lab found only UCF profile pages.",
+   "rejected_reason": "IST profile (read) lists him Associate Research Professor, lab VARLAB; the VARLab team page lists him as faculty without naming him a leader, and SREAL lists Hughes and Welch as directors. Search 'Gerd Bruder University of Central Florida homepage OR lab' found only profile cards. No own site. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20261202030906id_/http://www.cs.ucf.edu/person/gerdbruder/",
-     "sha256": "a3f7f8181630cb4207d7e058ba3113f74be8a579c9e4aaedd09ffa8415a531d6",
-     "quote": "Gerd Bruder Associate Professor EMAIL"
+     "url": "https://www.ist.ucf.edu/faculty/bruder-gerd/",
+     "sha256": "309f557fb2d590ba8adbe47a783127e12c57e77e896cab3157e5b8a87d3e8ae4",
+     "quote": "Gerd Bruder is a Research Associate Professor for Virtual and Augmented Reality"
     }
    ]
   },
@@ -13848,8 +13967,8 @@
   {
    "pi": "Wu Lin",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/wu-lin/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Wu Lin\" University of Central Florida computer science homepage: only UCF CS/CECS/expert profile pages; no separate personal site; (2) \"Wu Lin\" lab OR group homepage: No result clearly matched this person; only unrelated Wu/Lin labs appeared. Nothing was found that is the person's own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:01:04+00:00",
    "checks": [
     {
@@ -13905,12 +14024,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty/wu-lin/",
-     "at": "2026-12-18T22:23:45+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "924267671e33b7910b60b6e9a5d348e5b8e7aa524753a3157e679810704d06b0",
-     "quote": "Wu Lin"
+     "source": "web_search_reviewed",
+     "url": "https://yorkerlin.github.io/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "eda654af4397dbaf9acf84c5ed25cd767a4c0d26e47d7825120af2d6d27863f4",
+     "name_quote": "Wu Lin",
+     "tie_quote": "Institute of Artificial Intelligence, University of Central Florida, Orlando (2026 - Present) Assistant Professor in Computer Science",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page; names the UCF post from 2026. The 2026-12-18 reason row missed it. Search 'Wu Lin Vector Institute UCF assistant professor machine learning yorkerlin'; page itself states the post."
     }
    ],
    "places_checked": [
@@ -13921,18 +14044,58 @@
    "checked_at": "2026-12-13T10:01:04+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/wu-lin/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Wu Lin\" University of Central Florida computer science homepage: only UCF CS/CECS/expert profile pages; no separate personal site; (2) \"Wu Lin\" lab OR group homepage: No result clearly matched this person; only unrelated Wu/Lin labs appeared. Nothing was found that is the person's own site.",
-   "review_sources": [
+   "url": "https://yorkerlin.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "eda654af4397dbaf9acf84c5ed25cd767a4c0d26e47d7825120af2d6d27863f4",
+   "evidence": {
+    "url": "https://yorkerlin.github.io/",
+    "sha256": "eda654af4397dbaf9acf84c5ed25cd767a4c0d26e47d7825120af2d6d27863f4",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.cecs.ucf.edu/faculty/wu-lin/",
-     "sha256": "924267671e33b7910b60b6e9a5d348e5b8e7aa524753a3157e679810704d06b0",
-     "quote": "Wu Lin"
+     "source": "web_search_reviewed",
+     "url": "https://yorkerlin.github.io/",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "eda654af4397dbaf9acf84c5ed25cd767a4c0d26e47d7825120af2d6d27863f4",
+     "name_quote": "Wu Lin",
+     "tie_quote": "Institute of Artificial Intelligence, University of Central Florida, Orlando (2026 - Present) Assistant Professor in Computer Science",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page; names the UCF post from 2026. The 2026-12-18 reason row missed it. Search 'Wu Lin Vector Institute UCF assistant professor machine learning yorkerlin'; page itself states the post."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page; names the UCF post from 2026. The 2026-12-18 reason row missed it. Search 'Wu Lin Vector Institute UCF assistant professor machine learning yorkerlin'; page itself states the post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Wu Lin",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Wu Lin') the full-name verifier cannot match; official source https://yorkerlin.github.io/ binds it to the registered person ('Institute of Artificial Intelligence, University of Central Florida, Orlando (2026 - Present) Assistant Professor in Computer Science'). Own github.io page; names the UCF post from 2026. The 2026-12-18 reason row missed it. Search 'Wu Lin Vector Institute UCF assistant professor machine learning yorkerlin'; page itself states the post.",
+    "selected_url": "https://yorkerlin.github.io/",
+    "selected_sha256": "eda654af4397dbaf9acf84c5ed25cd767a4c0d26e47d7825120af2d6d27863f4",
+    "name_quote": "Wu Lin",
+    "tie_quote": "Institute of Artificial Intelligence, University of Central Florida, Orlando (2026 - Present) Assistant Professor in Computer Science",
+    "binding_source": {
+     "url": "https://yorkerlin.github.io/",
+     "sha256": "eda654af4397dbaf9acf84c5ed25cd767a4c0d26e47d7825120af2d6d27863f4",
+     "quote": "Institute of Artificial Intelligence, University of Central Florida, Orlando (2026 - Present) Assistant Professor in Computer Science"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Kirill Medvedev",
@@ -14391,8 +14554,8 @@
   {
    "pi": "Shashank Sonkar",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/shashank-sonkar/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Shashank Sonkar\" University of Central Florida homepage: UCF profile pages and an older Google Sites page that describes him as a Rice University student; (2) \"Shashank Sonkar\" lab OR group homepage: No result mentioned him; only unrelated Shashank-named labs appeared. Nothing was found that is the person's own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:03:09+00:00",
    "checks": [
     {
@@ -14448,12 +14611,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty/shashank-sonkar/",
-     "at": "2026-12-18T22:23:45+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "0e3a069e61987a9c3d29ea12c2b78f0d4825f807c1d7b08ba3bab0e209e69ea3",
-     "quote": "Shashank Sonkar"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/shashanksonkar",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "9dd2a5ef844307ed67b09116816163c6c1c8efcd58898943b0a8f810f8f3cce1",
+     "name_quote": "Sonkar-Lab",
+     "tie_quote": "Shashank Sonkar is an Assistant Professor in the Department of Computer Science at the University of Central Florida",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Site titled Sonkar-Lab, bio names UCF post; found via search 'Shashank Sonkar University of Central Florida homepage'. The earlier reason row missed it."
     }
    ],
    "places_checked": [
@@ -14464,18 +14631,58 @@
    "checked_at": "2026-12-13T10:03:09+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/shashank-sonkar/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Shashank Sonkar\" University of Central Florida homepage: UCF profile pages and an older Google Sites page that describes him as a Rice University student; (2) \"Shashank Sonkar\" lab OR group homepage: No result mentioned him; only unrelated Shashank-named labs appeared. Nothing was found that is the person's own site.",
-   "review_sources": [
+   "url": "https://sites.google.com/view/shashanksonkar",
+   "kind": "pi_homepage",
+   "sha256": "9dd2a5ef844307ed67b09116816163c6c1c8efcd58898943b0a8f810f8f3cce1",
+   "evidence": {
+    "url": "https://sites.google.com/view/shashanksonkar",
+    "sha256": "9dd2a5ef844307ed67b09116816163c6c1c8efcd58898943b0a8f810f8f3cce1",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.cecs.ucf.edu/faculty/shashank-sonkar/",
-     "sha256": "0e3a069e61987a9c3d29ea12c2b78f0d4825f807c1d7b08ba3bab0e209e69ea3",
-     "quote": "Shashank Sonkar"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/shashanksonkar",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "9dd2a5ef844307ed67b09116816163c6c1c8efcd58898943b0a8f810f8f3cce1",
+     "name_quote": "Sonkar-Lab",
+     "tie_quote": "Shashank Sonkar is an Assistant Professor in the Department of Computer Science at the University of Central Florida",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own Google Site titled Sonkar-Lab, bio names UCF post; found via search 'Shashank Sonkar University of Central Florida homepage'. The earlier reason row missed it."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own Google Site titled Sonkar-Lab, bio names UCF post; found via search 'Shashank Sonkar University of Central Florida homepage'. The earlier reason row missed it.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Sonkar-Lab",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Sonkar-Lab') the full-name verifier cannot match; official source https://sites.google.com/view/shashanksonkar binds it to the registered person ('Shashank Sonkar is an Assistant Professor in the Department of Computer Science at the University of Central Florida'). Own Google Site titled Sonkar-Lab, bio names UCF post; found via search 'Shashank Sonkar University of Central Florida homepage'. The earlier reason row missed it.",
+    "selected_url": "https://sites.google.com/view/shashanksonkar",
+    "selected_sha256": "9dd2a5ef844307ed67b09116816163c6c1c8efcd58898943b0a8f810f8f3cce1",
+    "name_quote": "Sonkar-Lab",
+    "tie_quote": "Shashank Sonkar is an Assistant Professor in the Department of Computer Science at the University of Central Florida",
+    "binding_source": {
+     "url": "https://sites.google.com/view/shashanksonkar",
+     "sha256": "9dd2a5ef844307ed67b09116816163c6c1c8efcd58898943b0a8f810f8f3cce1",
+     "quote": "Shashank Sonkar is an Assistant Professor in the Department of Computer Science at the University of Central Florida"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yu Tian",
@@ -14647,7 +14854,7 @@
    "pi": "Rohith Venkatakrishnan",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/rohith-venkatakrishnan/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Roshan Venkatakrishnan\" OR \"Rohith Venkatakrishnan\" University of Central Florida homepage: only UCF CS/CECS profile pages and index pages; no personal site; (2) \"Rohith Venkatakrishnan\" lab OR group homepage: No result mentioned this name; only unrelated labs appeared. Nothing was found that is the person's own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official CECS profile (read) links no site; search 'Rohith Venkatakrishnan UCF homepage OR lab' found only profile cards (a rohithv.myportfolio.com result concerns a University of Florida research associate, not shown to be him). No lab listing names him as leader. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T10:05:22+00:00",
    "checks": [
     {
@@ -14705,7 +14912,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.cecs.ucf.edu/faculty/rohith-venkatakrishnan/",
-     "at": "2026-12-18T22:23:45+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "66c3874b62a672a02f5cd55b2b122ef0fe655b5dd025a37b49837149f6a2ea20",
      "quote": "Rohith Venkatakrishnan"
@@ -14723,7 +14930,7 @@
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/rohith-venkatakrishnan/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Roshan Venkatakrishnan\" OR \"Rohith Venkatakrishnan\" University of Central Florida homepage: only UCF CS/CECS profile pages and index pages; no personal site; (2) \"Rohith Venkatakrishnan\" lab OR group homepage: No result mentioned this name; only unrelated labs appeared. Nothing was found that is the person's own site.",
+   "rejected_reason": "Official CECS profile (read) links no site; search 'Rohith Venkatakrishnan UCF homepage OR lab' found only profile cards (a rohithv.myportfolio.com result concerns a University of Florida research associate, not shown to be him). No lab listing names him as leader. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
      "url": "https://www.cecs.ucf.edu/faculty/rohith-venkatakrishnan/",
@@ -14736,7 +14943,7 @@
    "pi": "Roshan Venkatakrishnan",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/roshan-venkatakrishnan/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Roshan Venkatakrishnan\" OR \"Rohith Venkatakrishnan\" University of Central Florida homepage: only UCF CS/CECS profile pages and index pages; no personal site; (2) \"Roshan Venkatakrishnan\" lab OR group homepage: Only Frontiers Loop profile pages (listing UCF assistant professor) appeared; no personal or lab site. Nothing was found that is the person's own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official CECS profile (read) links no site; searches 'Roshan Venkatakrishnan UCF homepage OR lab' and a second query with his Clemson PhD found only profile cards. No lab listing names him as leader. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:55:52+00:00",
    "checks": [
     {
@@ -14794,7 +15001,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.cecs.ucf.edu/faculty/roshan-venkatakrishnan/",
-     "at": "2026-12-18T22:23:45+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "56b5a19b707a1dcd8693c2867374a7757bbe28486ea10ba4b0cb2bbb3ce9e7ba",
      "quote": "Roshan Venkatakrishnan"
@@ -14812,7 +15019,7 @@
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/roshan-venkatakrishnan/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Roshan Venkatakrishnan\" OR \"Rohith Venkatakrishnan\" University of Central Florida homepage: only UCF CS/CECS profile pages and index pages; no personal site; (2) \"Roshan Venkatakrishnan\" lab OR group homepage: Only Frontiers Loop profile pages (listing UCF assistant professor) appeared; no personal or lab site. Nothing was found that is the person's own site.",
+   "rejected_reason": "Official CECS profile (read) links no site; searches 'Roshan Venkatakrishnan UCF homepage OR lab' and a second query with his Clemson PhD found only profile cards. No lab listing names him as leader. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
      "url": "https://www.cecs.ucf.edu/faculty/roshan-venkatakrishnan/",
@@ -14825,7 +15032,7 @@
    "pi": "Song Wang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/song-wang/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Song Wang\" University of Central Florida computer science homepage lab: only the UCF CECS/CS profile pages and a third-party profile; no personal or lab site; (2) \"Song Wang\" lab OR group homepage University of Central Florida software engineering: Results show UCF profile pages (cecs.ucf.edu, cs.ucf.edu) and a York University Song Wang homepage (a different person); no UCF personal or lab site. Nothing was found that is the person's own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official CECS and CS profiles link no site; searches 'Song Wang University of Central Florida computer science assistant professor homepage OR lab' and a second query with his Tsinghua/UVA background found only profile cards and a Scholar mirror. No lab listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T09:53:53+00:00",
    "checks": [
     {
@@ -14883,7 +15090,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.cecs.ucf.edu/faculty/song-wang/",
-     "at": "2026-12-18T22:23:45+00:00",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "f3a2cf6206302ad6d9128d4e736dbc311873aae2baf4e50d305b998270b36217",
      "quote": "Song Wang"
@@ -14901,7 +15108,7 @@
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/song-wang/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Song Wang\" University of Central Florida computer science homepage lab: only the UCF CECS/CS profile pages and a third-party profile; no personal or lab site; (2) \"Song Wang\" lab OR group homepage University of Central Florida software engineering: Results show UCF profile pages (cecs.ucf.edu, cs.ucf.edu) and a York University Song Wang homepage (a different person); no UCF personal or lab site. Nothing was found that is the person's own site.",
+   "rejected_reason": "Official CECS and CS profiles link no site; searches 'Song Wang University of Central Florida computer science assistant professor homepage OR lab' and a second query with his Tsinghua/UVA background found only profile cards and a Scholar mirror. No lab listing names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
      "url": "https://www.cecs.ucf.edu/faculty/song-wang/",
@@ -15031,8 +15238,8 @@
   {
    "pi": "Aashish Yadavally",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/aashish-yadavally/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Aashish Yadavally\" University of Central Florida homepage: only UCF CECS/CS profile pages and the faculty directory; the CECS profile says he leads SAIL@UCF but no lab address is given; (2) \"Aashish Yadavally\" lab OR group homepage: No result mentioned him; only unrelated labs appeared. Nothing was found that is the person's own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:06:18+00:00",
    "checks": [
     {
@@ -15088,12 +15295,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty/aashish-yadavally/",
-     "at": "2026-12-18T22:23:45+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "bae7c5a10dcfadad8b11dcea6b169e376bf3d8840a69b654a3f910edc0f9074e",
-     "quote": "Aashish Yadavally"
+     "source": "web_search_reviewed",
+     "url": "https://aashishyadavally.github.io",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "c484c09f85072921d1a64ff64cee7eabdfbad743f4e0cfbad1fd6e05f9e0e30a",
+     "name_quote": "Aashish Yadavally",
+     "tie_quote": "Assistant Professor Department of Computer Science, University of Central Florida",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page naming his UCF post; also hosts SAIL@UCF (aashishyadavally.github.io/sail/), the lab he leads per the CECS profile. Found via search 'Aashish Yadavally University of Central Florida homepage'."
     }
    ],
    "places_checked": [
@@ -15104,18 +15315,58 @@
    "checked_at": "2026-12-13T10:06:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/aashish-yadavally/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Aashish Yadavally\" University of Central Florida homepage: only UCF CECS/CS profile pages and the faculty directory; the CECS profile says he leads SAIL@UCF but no lab address is given; (2) \"Aashish Yadavally\" lab OR group homepage: No result mentioned him; only unrelated labs appeared. Nothing was found that is the person's own site.",
-   "review_sources": [
+   "url": "https://aashishyadavally.github.io",
+   "kind": "pi_homepage",
+   "sha256": "c484c09f85072921d1a64ff64cee7eabdfbad743f4e0cfbad1fd6e05f9e0e30a",
+   "evidence": {
+    "url": "https://aashishyadavally.github.io",
+    "sha256": "c484c09f85072921d1a64ff64cee7eabdfbad743f4e0cfbad1fd6e05f9e0e30a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://aashishyadavally.github.io",
+     "at": "2026-12-22T20:26:02+00:00",
+     "sha256": "c484c09f85072921d1a64ff64cee7eabdfbad743f4e0cfbad1fd6e05f9e0e30a",
+     "name_quote": "Aashish Yadavally",
+     "tie_quote": "Assistant Professor Department of Computer Science, University of Central Florida",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page naming his UCF post; also hosts SAIL@UCF (aashishyadavally.github.io/sail/), the lab he leads per the CECS profile. Found via search 'Aashish Yadavally University of Central Florida homepage'."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page naming his UCF post; also hosts SAIL@UCF (aashishyadavally.github.io/sail/), the lab he leads per the CECS profile. Found via search 'Aashish Yadavally University of Central Florida homepage'.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Aashish Yadavally",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Aashish Yadavally') the full-name verifier cannot match; official source https://www.cecs.ucf.edu/faculty/aashish-yadavally/ binds it to the registered person ('Aashish Yadavally is an assistant professor of computer science at the University of Central Florida, where he leads the Software Engineering and Artificial Intelligence Research Lab (SAIL@UCF)'). Own github.io page naming his UCF post; also hosts SAIL@UCF (aashishyadavally.github.io/sail/), the lab he leads per the CECS profile. Found via search 'Aashish Yadavally University of Central Florida homepage'.",
+    "selected_url": "https://aashishyadavally.github.io",
+    "selected_sha256": "c484c09f85072921d1a64ff64cee7eabdfbad743f4e0cfbad1fd6e05f9e0e30a",
+    "name_quote": "Aashish Yadavally",
+    "tie_quote": "Assistant Professor Department of Computer Science, University of Central Florida",
+    "binding_source": {
      "url": "https://www.cecs.ucf.edu/faculty/aashish-yadavally/",
      "sha256": "bae7c5a10dcfadad8b11dcea6b169e376bf3d8840a69b654a3f910edc0f9074e",
-     "quote": "Aashish Yadavally"
+     "quote": "Aashish Yadavally is an assistant professor of computer science at the University of Central Florida, where he leads the Software Engineering and Artificial Intelligence Research Lab (SAIL@UCF)"
     }
-   ]
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yadi Cao",
@@ -15226,7 +15477,7 @@
    "pi": "Karthik Gajulapalli",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3b-1218-websites-C, 2026-12-18): Read with the kit: https://www.cecs.ucf.edu/faculty/karthik-gajulapalli/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Karthik Gajulapalli\" University of Central Florida: only the UCF CS profile page and an earlier Simons Institute page; no personal site; (2) \"Karthik Gajulapalli\" lab OR group homepage: Only his cs.ucf.edu faculty profile appeared; no personal or lab site. Nothing was found that is the person's own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official CS profile (cs.ucf.edu person pages are robots-refused; the directory listing was read) lists no site; search 'Karthik Gajulapalli University of Central Florida homepage' found only profile cards and his Simons Institute pages as a Berkeley/UC Irvine student. No lab names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "audited_at": "2026-12-13T10:01:05+00:00",
    "checks": [
     {
@@ -15271,11 +15522,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.cecs.ucf.edu/faculty/karthik-gajulapalli/",
-     "at": "2026-12-18T22:23:45+00:00",
+     "url": "https://www.cs.ucf.edu/faculty-directory/",
+     "at": "2026-12-22T20:26:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "1889fdb0106f04bd70bec4f709bee55780eaf23445da1afa81cf8bd1d72d1b79",
-     "quote": "Karthik Gajulapalli"
+     "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
+     "quote": "Karthik Gajulapalli Assistant Professor"
     }
    ],
    "places_checked": [
@@ -15289,12 +15540,12 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/karthik-gajulapalli/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Karthik Gajulapalli\" University of Central Florida: only the UCF CS profile page and an earlier Simons Institute page; no personal site; (2) \"Karthik Gajulapalli\" lab OR group homepage: Only his cs.ucf.edu faculty profile appeared; no personal or lab site. Nothing was found that is the person's own site.",
+   "rejected_reason": "Official CS profile (cs.ucf.edu person pages are robots-refused; the directory listing was read) lists no site; search 'Karthik Gajulapalli University of Central Florida homepage' found only profile cards and his Simons Institute pages as a Berkeley/UC Irvine student. No lab names him. Checked the four places: unit lab listings (cs.ucf.edu faculty directory and its Lab Directory link; the lab-directory, research-labs and person pages on www.cs.ucf.edu are refused by robots), the person's directory profile, the live root of dead addresses, and archived copies.",
    "review_sources": [
     {
-     "url": "https://www.cecs.ucf.edu/faculty/karthik-gajulapalli/",
-     "sha256": "1889fdb0106f04bd70bec4f709bee55780eaf23445da1afa81cf8bd1d72d1b79",
-     "quote": "Karthik Gajulapalli"
+     "url": "https://www.cs.ucf.edu/faculty-directory/",
+     "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
+     "quote": "Karthik Gajulapalli Assistant Professor"
     }
    ]
   },
