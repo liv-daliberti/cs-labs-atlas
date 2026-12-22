@@ -11,5 +11,18 @@
     "census listings 2016-2026 (ranks_by_year): emeritus, 2026 only"
    ]
   }
+ },
+ "Moshe Unger": {
+  "papers": {
+   "code": "no_dated_appointment_year",
+   "why": "Coller School of Management assistant professor whose only appointment evidence is an undated profile (TAU Center for AI and Data Science, captured 2026-12-12: 'He is currently an assistant professor at the Coller School of Management, Tel Aviv University'), which states no start year; the census has no dated listing year for him. His DBLP person 151/0222 (bound 2026-12-22) and the 15 TAU-affiliated works of his in the sweep (2022-2026, recommender systems, ORCID 0000-0001-5512-0331) are therefore all outside any proven appointment window (R-PAP-01), and before joining TAU he was a postdoc at NYU Stern. Next step to attribute them: a dated Coller faculty listing (or archived copy) per year; a census rebuild currently also drifts unrelated TAU rows, so it was not run here.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://datascience.tau.ac.il/moshe-unger (sha256 c1754d1a..., captured 2026-12-12): current-tense role, no dates",
+    "schools/tau/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): 15 identity-tied TAU works 2022-2026, all outside_appointment (no listing year)",
+    "DBLP dump dblp-2026-09-01 person 151/0222: 28 records"
+   ]
+  }
  }
 }
