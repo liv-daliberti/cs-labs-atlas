@@ -539,7 +539,33 @@
         }
       ],
       "why": "The standard source resolver selected this exact original DBLP person by the stated school/homepage or source-coauthor rule. Whole-source-class independent review and a frozen seeded audit remain required before canonical promotion."
-    }
+    },
+    "openalex": [
+      "https://openalex.org/A5075773750"
+    ],
+    "why_openalex": "2026-12-22 (claude-s5-1222): hand OpenAlex identity review. Author A5075773750 'Werner Purgathofer' (alternatives 'W. Purgathofer', 'Purgathofer, Werner') holds 150+ works 1987-2018 on rendering, radiosity, visualization and tactile reliefs with TU Wien and VRVis affiliations, the field and institute of this TU Wien Institute of Visual Computing professor (DBLP 86/3719, ORCID 0000-0003-2516-7467 already bound); its 2016-2018 works are the same four tactile-relief papers his DBLP record lists. Namesakes are separate authors: Peter Purgathofer (A5033548431, HCI, ORCID 0000-0001-5453-5631) and A. Purgathofer (A5029126522, University of Vienna). The id's one TU Wien-affiliated in-window work is W2774880571 (2017, Scientific Visualization; byline 'W. Purgathofer', TU-Wien) while he was listed as Univ.-Prof. Identity only: appointment, affiliation and type gates still apply.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/authors/A5075773750",
+        "sha256": "e6c40ccf2d01d1fe1315da27087edfa929320d7fc23e6a58cf4aab17b4794f5d",
+        "quote": "Werner Purgathofer | Purgathofer, W. | Purgathofer, Werner | W. Purgathofer",
+        "stored": "/n/fs/resemble/homogenizing-science/scratch/s5-1222/evidence/openalex-A5075773750.json"
+      },
+      {
+        "url": "https://api.openalex.org/works/W2774880571",
+        "sha256": "68d82745b5dd9009f6dc8fa71c29e081e1df18ff40e2846434734523a81181b0",
+        "quote": "W. Purgathofer | TU-Wien – Vienna University of Technology",
+        "stored": "/n/fs/resemble/homogenizing-science/scratch/s5-1222/evidence/openalex-W2774880571.json"
+      },
+      {
+        "url": "https://api.openalex.org/works?filter=author.id:A5075773750",
+        "sha256": "f786003411aaa2b0e478dccc40d7c95b8453ab7017f75080402a5d2f286b68be",
+        "quote": "Gesture-Based Interactive Audio Guide on Tactile Reliefs | Werner Purgathofer | VRVis GmbH (Austria)",
+        "stored": "/n/fs/resemble/homogenizing-science/scratch/s5-1222/evidence/openalex-works-A5075773750-p1.json"
+      }
+    ],
+    "openalex_reviewed_by": "claude-s5-1222",
+    "openalex_reviewed_on": "2026-12-22"
   },
   "Ulrich Schmid": {
     "orcid": [
