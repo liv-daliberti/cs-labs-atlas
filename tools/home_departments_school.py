@@ -453,10 +453,16 @@ def main(key, write_shared=False):
         out.append(row); n[row['status']] += 1; n['home:' + str(home)] += 1
     census_pis = {x['name'] for x in census if x.get('is_pi')}
     census_source_keys = {sourced_pi_key(x) for x in census if x.get('is_pi')}
+    # An addition whose name the built PI list files as another PI's alias ('Adan Vela' under 'Adan Ernesto Vela', 'Xueqiang Wang' under
+    # 'Xueqiang "Brandon" Wang') is that PI, not a second person: the canonical PI carries the home (UCF homes audit r2 2026-12-22: 2 duplicates).
+    pi_names = {p['pi'] for p in existing_pis}
+    alias_of_pi = {a: p['pi'] for p in existing_pis for a in (p.get('names') or []) if a != p['pi']}
     for x in adds:  # accepted CS-related faculty of other units: the unit whose faculty listing proves the appointment
         if not x.get('is_pi') or x['name'] in merged_aliases:   # a reviewed merged spelling: the canonical PI carries the home (UCL 2026-12-21)
             continue
         if len(alias_targets.get(x['name'], set())) == 1:
+            continue
+        if x['name'] in merged_aliases or (x['name'] not in pi_names and alias_of_pi.get(x['name']) in (census_pis | addition_pi_names)):
             continue
         if x['name'] in census_pis or (sourced_pi_key(x) is not None and sourced_pi_key(x) in census_source_keys):
             continue  # the dated school census already supplied this person's home
