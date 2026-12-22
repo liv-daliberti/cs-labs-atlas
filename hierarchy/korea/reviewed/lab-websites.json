@@ -174,8 +174,8 @@
   {
    "pi": "Seong-Whan Lee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10: ok; department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:27:52+00:00",
    "checks": [
     {
@@ -213,6 +213,18 @@
      "url": null,
      "at": "2026-12-19T19:27:52+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250802191803id_/http://pr.korea.ac.kr/",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "a314aede6fc1e0f1fcc057d62657e5684a0412a3a60b8781b99464e7541af6bc",
+     "name_quote": "이성환 고려대 교수",
+     "tie_quote": "Pattern Recognition & Machine Learning Lab Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official AI-faculty row for Lee prints this as his lab homepage; live host did not answer, archived 2025-08 copy names him and Korea University."
     }
    ],
    "places_checked": [
@@ -221,11 +233,63 @@
    "checked_at": "2026-12-19T19:27:52+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20250802191803id_/http://pr.korea.ac.kr/",
+   "kind": "pi_homepage",
+   "sha256": "a314aede6fc1e0f1fcc057d62657e5684a0412a3a60b8781b99464e7541af6bc",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250802191803id_/http://pr.korea.ac.kr/",
+    "sha256": "a314aede6fc1e0f1fcc057d62657e5684a0412a3a60b8781b99464e7541af6bc",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250802191803id_/http://pr.korea.ac.kr/",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "a314aede6fc1e0f1fcc057d62657e5684a0412a3a60b8781b99464e7541af6bc",
+     "name_quote": "이성환 고려대 교수",
+     "tie_quote": "Pattern Recognition & Machine Learning Lab Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official AI-faculty row for Lee prints this as his lab homepage; live host did not answer, archived 2025-08 copy names him and Korea University."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Official AI-faculty row for Lee prints this as his lab homepage; live host did not answer, archived 2025-08 copy names him and Korea University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20250802191803id_/http://pr.korea.ac.kr/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20250802191803id_/http://pr.korea.ac.kr/",
+     "sha256": "a314aede6fc1e0f1fcc057d62657e5684a0412a3a60b8781b99464e7541af6bc",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('이성환 고려대 교수') the full-name verifier cannot match; official source https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10 binds it to the registered person ('Seong-Whan Lee http://pr.korea.ac.kr/ Patten Recognition & Machine Learning Lab'). Official AI-faculty row for Lee prints this as his lab homepage; live host did not answer, archived 2025-08 copy names him and Korea University.",
+    "selected_url": "https://web.archive.org/web/20250802191803id_/http://pr.korea.ac.kr/",
+    "selected_sha256": "a314aede6fc1e0f1fcc057d62657e5684a0412a3a60b8781b99464e7541af6bc",
+    "name_quote": "이성환 고려대 교수",
+    "tie_quote": "Pattern Recognition & Machine Learning Lab Korea University",
+    "binding_source": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10",
+     "sha256": "0a1ad2d5f15ecd9ffbd1e85de42bb4fdd0458d84d41cfe90e40b6262106caf5f",
+     "quote": "Seong-Whan Lee http://pr.korea.ac.kr/ Patten Recognition & Machine Learning Lab"
+    }
+   },
+   "verification_quote": "이성환 고려대 교수",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "SangKeun Lee",
@@ -586,8 +650,8 @@
   {
    "pi": "Joon-Kyung Seong",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10: ok; department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:27:53+00:00",
    "checks": [
     {
@@ -625,6 +689,18 @@
      "url": null,
      "at": "2026-12-19T19:27:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250802191822id_/http://brein.korea.ac.kr/lab/",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "6181574ae67fa1aa4dfee39a06850c0c2da97b7bb1cf13a9cdbd24fd16a600b7",
+     "name_quote": "Joon-Kyung Seong",
+     "tie_quote": "Brain Reverse Engineering by Intelligent Neuroimaging (BREIN) Group at Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official AI-faculty row prints the BREIN lab site beside his name; live host unreachable, archived 2025-08 copy lists his papers and names Korea University."
     }
    ],
    "places_checked": [
@@ -633,11 +709,63 @@
    "checked_at": "2026-12-19T19:27:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20250802191822id_/http://brein.korea.ac.kr/lab/",
+   "kind": "pi_homepage",
+   "sha256": "6181574ae67fa1aa4dfee39a06850c0c2da97b7bb1cf13a9cdbd24fd16a600b7",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250802191822id_/http://brein.korea.ac.kr/lab/",
+    "sha256": "6181574ae67fa1aa4dfee39a06850c0c2da97b7bb1cf13a9cdbd24fd16a600b7",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250802191822id_/http://brein.korea.ac.kr/lab/",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "6181574ae67fa1aa4dfee39a06850c0c2da97b7bb1cf13a9cdbd24fd16a600b7",
+     "name_quote": "Joon-Kyung Seong",
+     "tie_quote": "Brain Reverse Engineering by Intelligent Neuroimaging (BREIN) Group at Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official AI-faculty row prints the BREIN lab site beside his name; live host unreachable, archived 2025-08 copy lists his papers and names Korea University."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Official AI-faculty row prints the BREIN lab site beside his name; live host unreachable, archived 2025-08 copy lists his papers and names Korea University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20250802191822id_/http://brein.korea.ac.kr/lab/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20250802191822id_/http://brein.korea.ac.kr/lab/",
+     "sha256": "6181574ae67fa1aa4dfee39a06850c0c2da97b7bb1cf13a9cdbd24fd16a600b7",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Joon-Kyung Seong",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Joon-Kyung Seong') the full-name verifier cannot match; official source https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10 binds it to the registered person ('http://brein.korea.ac.kr/lab/ Brain Reverse Engineering by Intelligent Neuroimaging Lab'). Official AI-faculty row prints the BREIN lab site beside his name; live host unreachable, archived 2025-08 copy lists his papers and names Korea University.",
+    "selected_url": "https://web.archive.org/web/20250802191822id_/http://brein.korea.ac.kr/lab/",
+    "selected_sha256": "6181574ae67fa1aa4dfee39a06850c0c2da97b7bb1cf13a9cdbd24fd16a600b7",
+    "name_quote": "Joon-Kyung Seong",
+    "tie_quote": "Brain Reverse Engineering by Intelligent Neuroimaging (BREIN) Group at Korea University",
+    "binding_source": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10",
+     "sha256": "0a1ad2d5f15ecd9ffbd1e85de42bb4fdd0458d84d41cfe90e40b6262106caf5f",
+     "quote": "http://brein.korea.ac.kr/lab/ Brain Reverse Engineering by Intelligent Neuroimaging Lab"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sungjoon Choi",
@@ -899,7 +1027,7 @@
    "pi": "ChangHun Kim",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Chang-Hun Kim\" Korea University graphics lab homepage; no personal or lab site found (only DBLP/csauthors-type pages; media.korea.ac.kr is JungHyun Han's lab).",
    "audited_at": "2026-12-19T19:25:40+00:00",
    "checks": [
     {
@@ -928,6 +1056,14 @@
      "url": null,
      "at": "2026-12-19T19:25:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "at": "2026-12-22T16:33:29+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "그래픽스 김창헌"
     }
    ],
    "places_checked": [
@@ -940,7 +1076,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Chang-Hun Kim\" Korea University graphics lab homepage; no personal or lab site found (only DBLP/csauthors-type pages; media.korea.ac.kr is JungHyun Han's lab).",
+   "review_sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "그래픽스 김창헌"
+    }
+   ]
   },
   {
    "pi": "Sung-Gi Min",
@@ -1257,8 +1400,8 @@
   {
    "pi": "DONGSUK YOOK",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.korea.edu/en_info/about/fulltime_computer.do: ok; department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:26:26+00:00",
    "checks": [
     {
@@ -1296,6 +1439,18 @@
      "url": null,
      "at": "2026-12-19T19:26:26+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240424004410id_/http://ai.korea.ac.kr/~yook/",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "6080c0a0433c728e12a58d4b53c91ea249b10da7ac89aeeed2782dfcf7cdc125",
+     "name_quote": "육동석 (DONGSUK YOOK) Professor",
+     "tie_quote": "Department of Computer Science and Engineering College of Informatics Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage printed in official CSE row; live host unreachable, archived 2024-04 copy is a placeholder page that names him and his post."
     }
    ],
    "places_checked": [
@@ -1304,17 +1459,69 @@
    "checked_at": "2026-12-19T19:26:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20240424004410id_/http://ai.korea.ac.kr/~yook/",
+   "kind": "pi_homepage",
+   "sha256": "6080c0a0433c728e12a58d4b53c91ea249b10da7ac89aeeed2782dfcf7cdc125",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240424004410id_/http://ai.korea.ac.kr/~yook/",
+    "sha256": "6080c0a0433c728e12a58d4b53c91ea249b10da7ac89aeeed2782dfcf7cdc125",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240424004410id_/http://ai.korea.ac.kr/~yook/",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "6080c0a0433c728e12a58d4b53c91ea249b10da7ac89aeeed2782dfcf7cdc125",
+     "name_quote": "육동석 (DONGSUK YOOK) Professor",
+     "tie_quote": "Department of Computer Science and Engineering College of Informatics Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage printed in official CSE row; live host unreachable, archived 2024-04 copy is a placeholder page that names him and his post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage printed in official CSE row; live host unreachable, archived 2024-04 copy is a placeholder page that names him and his post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20240424004410id_/http://ai.korea.ac.kr/~yook/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20240424004410id_/http://ai.korea.ac.kr/~yook/",
+     "sha256": "6080c0a0433c728e12a58d4b53c91ea249b10da7ac89aeeed2782dfcf7cdc125",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "육동석 (DONGSUK YOOK) Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('육동석 (DONGSUK YOOK) Professor') the full-name verifier cannot match; official source https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=0 binds it to the registered person ('http://ai.korea.ac.kr/~yook/ Artificial intelligence Lab'). Own homepage printed in official CSE row; live host unreachable, archived 2024-04 copy is a placeholder page that names him and his post.",
+    "selected_url": "https://web.archive.org/web/20240424004410id_/http://ai.korea.ac.kr/~yook/",
+    "selected_sha256": "6080c0a0433c728e12a58d4b53c91ea249b10da7ac89aeeed2782dfcf7cdc125",
+    "name_quote": "육동석 (DONGSUK YOOK) Professor",
+    "tie_quote": "Department of Computer Science and Engineering College of Informatics Korea University",
+    "binding_source": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=0",
+     "sha256": "97e90d2fdb74735568f86b91ab8d2c4915388307eb7466fc88d9542e08bd286f",
+     "quote": "http://ai.korea.ac.kr/~yook/ Artificial intelligence Lab"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "WonGyu Lee",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Won Gyu Lee\" Korea University computer science homepage; only DBLP/csauthors/Pure listings, no own site.",
    "audited_at": "2026-12-19T19:25:43+00:00",
    "checks": [
     {
@@ -1343,6 +1550,14 @@
      "url": null,
      "at": "2026-12-19T19:25:43+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "at": "2026-12-22T16:33:29+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "정보.컴퓨팅 이원규"
     }
    ],
    "places_checked": [
@@ -1355,7 +1570,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Won Gyu Lee\" Korea University computer science homepage; only DBLP/csauthors/Pure listings, no own site.",
+   "review_sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "정보.컴퓨팅 이원규"
+    }
+   ]
   },
   {
    "pi": "Jaehoon LEE",
@@ -1616,8 +1838,8 @@
   {
    "pi": "SungDeok Cha",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Sung Deok Cha\" Korea University software homepage; a VinUni profile says professor at Korea University 2008-2025, now emeritus; researchr lists dependable.korea.ac.kr, whose live and Wayback fetches returned nothing.",
    "audited_at": "2026-12-19T19:25:40+00:00",
    "checks": [
     {
@@ -1646,6 +1868,14 @@
      "url": null,
      "at": "2026-12-19T19:25:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "at": "2026-12-22T16:33:29+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "고신뢰소프트웨어 차성덕"
     }
    ],
    "places_checked": [
@@ -1658,7 +1888,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Sung Deok Cha\" Korea University software homepage; a VinUni profile says professor at Korea University 2008-2025, now emeritus; researchr lists dependable.korea.ac.kr, whose live and Wayback fetches returned nothing.",
+   "review_sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "고신뢰소프트웨어 차성덕"
+    }
+   ]
   },
   {
    "pi": "Jounghyun Kim",
@@ -1819,8 +2056,8 @@
   {
    "pi": "Hyogon Kim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=10: ok; department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official info.korea.edu row prints http://widen.korea.ac.kr; live fetch failed (status -1); Wayback copy 2024-07-06 returned an empty page (0 chars), so no readable content naming him.",
    "audited_at": "2026-12-19T19:28:43+00:00",
    "checks": [
     {
@@ -1858,6 +2095,14 @@
      "url": null,
      "at": "2026-12-19T19:28:43+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=10",
+     "at": "2026-12-22T16:33:29+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "c5aa52873de9ca67d7cd905b70037270d5696a14dcb758e91fb26971d2f74596",
+     "quote": "http://widen.korea.ac.kr"
     }
    ],
    "places_checked": [
@@ -1868,9 +2113,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official info.korea.edu row prints http://widen.korea.ac.kr; live fetch failed (status -1); Wayback copy 2024-07-06 returned an empty page (0 chars), so no readable content naming him.",
+   "review_sources": [
+    {
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=10",
+     "sha256": "c5aa52873de9ca67d7cd905b70037270d5696a14dcb758e91fb26971d2f74596",
+     "quote": "http://widen.korea.ac.kr"
+    }
+   ]
   },
   {
    "pi": "Taeweon Suh",
@@ -2032,7 +2284,7 @@
    "pi": "Hyuck YOO",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Hyuck Yoo\" Korea University operating systems lab homepage; found only ss.korea.ac.kr, which is another professor's lab (Gyeongsik Yang), not his.",
    "audited_at": "2026-12-19T19:27:53+00:00",
    "checks": [
     {
@@ -2061,6 +2313,14 @@
      "url": null,
      "at": "2026-12-19T19:27:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "at": "2026-12-22T16:33:29+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "운영체제 유혁"
     }
    ],
    "places_checked": [
@@ -2073,7 +2333,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Hyuck Yoo\" Korea University operating systems lab homepage; found only ss.korea.ac.kr, which is another professor's lab (Gyeongsik Yang), not his.",
+   "review_sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "운영체제 유혁"
+    }
+   ]
   },
   {
    "pi": "Hoh In",
@@ -2302,8 +2569,8 @@
   {
    "pi": "Sung Woo Chung",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=30: ok; department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:27:54+00:00",
    "checks": [
     {
@@ -2341,6 +2608,18 @@
      "url": null,
      "at": "2026-12-19T19:27:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240617235333id_/http://smrl.korea.ac.kr",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "b47a2e4f9b78c87c0832ebe6a098bec6520e42e4951c70ea17dabfe3bc8c8195",
+     "name_quote": "Sung Woo Chung",
+     "tie_quote": "SoC(System on Chip) & Microprocessor Research Laboratory, Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official CSE row prints SMRL site beside him; live host unreachable, archived 2024-06 copy names him and Korea University."
     }
    ],
    "places_checked": [
@@ -2349,11 +2628,63 @@
    "checked_at": "2026-12-19T19:27:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20240617235333id_/http://smrl.korea.ac.kr",
+   "kind": "pi_homepage",
+   "sha256": "b47a2e4f9b78c87c0832ebe6a098bec6520e42e4951c70ea17dabfe3bc8c8195",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240617235333id_/http://smrl.korea.ac.kr",
+    "sha256": "b47a2e4f9b78c87c0832ebe6a098bec6520e42e4951c70ea17dabfe3bc8c8195",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240617235333id_/http://smrl.korea.ac.kr",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "b47a2e4f9b78c87c0832ebe6a098bec6520e42e4951c70ea17dabfe3bc8c8195",
+     "name_quote": "Sung Woo Chung",
+     "tie_quote": "SoC(System on Chip) & Microprocessor Research Laboratory, Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official CSE row prints SMRL site beside him; live host unreachable, archived 2024-06 copy names him and Korea University."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Official CSE row prints SMRL site beside him; live host unreachable, archived 2024-06 copy names him and Korea University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20240617235333id_/http://smrl.korea.ac.kr",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20240617235333id_/http://smrl.korea.ac.kr",
+     "sha256": "b47a2e4f9b78c87c0832ebe6a098bec6520e42e4951c70ea17dabfe3bc8c8195",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Sung Woo Chung",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Sung Woo Chung') the full-name verifier cannot match; official source https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=30 binds it to the registered person ('http://smrl.korea.ac.kr SMRL (SoC and Microprocessor Research Lab.)'). Official CSE row prints SMRL site beside him; live host unreachable, archived 2024-06 copy names him and Korea University.",
+    "selected_url": "https://web.archive.org/web/20240617235333id_/http://smrl.korea.ac.kr",
+    "selected_sha256": "b47a2e4f9b78c87c0832ebe6a098bec6520e42e4951c70ea17dabfe3bc8c8195",
+    "name_quote": "Sung Woo Chung",
+    "tie_quote": "SoC(System on Chip) & Microprocessor Research Laboratory, Korea University",
+    "binding_source": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=30",
+     "sha256": "0f246ea69b72180abeb55226759912810a41157eee3633bdaeb429ae58f22d73",
+     "quote": "http://smrl.korea.ac.kr SMRL (SoC and Microprocessor Research Lab.)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yon Dohn Chung",
@@ -2558,8 +2889,8 @@
   {
    "pi": "JungHyun Han",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=20: ok; department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T19:26:55+00:00",
    "checks": [
     {
@@ -2597,6 +2928,18 @@
      "url": null,
      "at": "2026-12-19T19:26:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://media.korea.ac.kr/people/",
+     "at": "2026-12-22T16:33:29+00:00",
+     "sha256": "c9889bfcb92be70ca8326c60eb7bc3bda912d35ec41e9d900ea11fc87350b5f6",
+     "name_quote": "People Professor 한정현",
+     "tie_quote": "media lab korea university",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Media Lab people page lists Han as Professor; official CSE row links the lab site."
     }
    ],
    "places_checked": [
@@ -2605,11 +2948,42 @@
    "checked_at": "2026-12-19T19:26:55+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Media Lab people page lists Han as Professor; official CSE row links the lab site.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "lab_site",
+    "url": null,
+    "rejected_url": "http://media.korea.ac.kr/people/"
+   },
+   "url": "http://media.korea.ac.kr/people/",
+   "sha256": "c9889bfcb92be70ca8326c60eb7bc3bda912d35ec41e9d900ea11fc87350b5f6",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=20",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('People Professor 한정현') the full-name verifier cannot match; official source https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=20 binds it to the registered person ('http://media.korea.ac.kr media lab'). Media Lab people page lists Han as Professor; official CSE row links the lab site.",
+    "selected_url": "http://media.korea.ac.kr/people/",
+    "selected_sha256": "c9889bfcb92be70ca8326c60eb7bc3bda912d35ec41e9d900ea11fc87350b5f6",
+    "name_quote": "People Professor 한정현",
+    "tie_quote": "media lab korea university",
+    "binding_source": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=20",
+     "sha256": "36b629ce1b8bdc4c1c6984976e6d8a4b8cc6c01a90ef838d26a4478158be861f",
+     "quote": "http://media.korea.ac.kr media lab"
+    }
+   },
+   "verified": true,
+   "verification_quote": "People Professor 한정현",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Changhee Joo",
@@ -2814,8 +3188,8 @@
   {
    "pi": "Seungryong Kim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=: ok.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Seungryong Kim\" Korea University computer vision homepage; shows Korea University 2024.03 then KAIST associate professor from 2024.08 (cvlab.kaist.ac.kr). cvlab.korea.ac.kr is refused by robots; seungryong.github.io is empty (live and Wayback 2025-09).",
    "audited_at": "2026-12-19T19:25:43+00:00",
    "checks": [
     {
@@ -2844,6 +3218,14 @@
      "url": null,
      "at": "2026-12-19T19:25:43+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "at": "2026-12-22T16:33:29+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "컴퓨터 비전 연구실 김승룡"
     }
    ],
    "places_checked": [
@@ -2854,9 +3236,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Seungryong Kim\" Korea University computer vision homepage; shows Korea University 2024.03 then KAIST associate professor from 2024.08 (cvlab.kaist.ac.kr). cvlab.korea.ac.kr is refused by robots; seungryong.github.io is empty (live and Wayback 2025-09).",
+   "review_sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "컴퓨터 비전 연구실 김승룡"
+    }
+   ]
   },
   {
    "pi": "Won-Ki Jeong",
