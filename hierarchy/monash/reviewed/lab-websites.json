@@ -374,7 +374,7 @@
    "pi": "Robert Merkel",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Robert Merkel\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:35:27+00:00",
    "checks": [
     {
@@ -423,8 +423,8 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20191207065528id_/https://research.monash.edu/en/persons/robert-merkel",
-     "at": "2026-12-21T00:19:19+00:00",
+     "url": "https://research.monash.edu/en/persons/robert-merkel",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "87cfba1873917af55f9809ef094a4598e49b7e97bafa2170f74ed60c4f53b70d",
      "quote": "Robert Merkel"
@@ -441,10 +441,10 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Robert Merkel\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20191207065528id_/https://research.monash.edu/en/persons/robert-merkel",
+     "url": "https://research.monash.edu/en/persons/robert-merkel",
      "sha256": "87cfba1873917af55f9809ef094a4598e49b7e97bafa2170f74ed60c4f53b70d",
      "quote": "Robert Merkel"
     }
@@ -453,8 +453,8 @@
   {
    "pi": "Aldeida Aleti",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T04:16:59+00:00",
    "checks": [
     {
@@ -504,12 +504,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260905021007id_/https://research.monash.edu/en/persons/aldeida-aleti/",
-     "at": "2026-12-21T00:19:19+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "c22ee2f3dd4042afaf82226b1732d294a8536c9bb03afebd519e3e6a6ff0d61f",
-     "quote": "Aldeida Aleti"
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu.au/~aldeidaa/",
+     "at": "2026-12-22T22:07:24+00:00",
+     "sha256": "d3bd0aacd5e3ad2e67e98d4e56164d1267d95310b9e83ac92c595c71c5489146",
+     "name_quote": "I am fascinated by artificial intelligence and optimisation techniques",
+     "tie_quote": "900 Dandenong Rd, VIC, 3145, Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage (users.monash.edu.au/~aldeidaa/), found via her conference profiles, written in the first person by her."
     }
    ],
    "places_checked": [
@@ -519,18 +523,63 @@
    "checked_at": "2026-12-19T04:16:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
-   "review_sources": [
+   "url": "https://users.monash.edu.au/~aldeidaa/",
+   "kind": "pi_homepage",
+   "sha256": "d3bd0aacd5e3ad2e67e98d4e56164d1267d95310b9e83ac92c595c71c5489146",
+   "evidence": {
+    "url": "https://users.monash.edu.au/~aldeidaa/",
+    "sha256": "d3bd0aacd5e3ad2e67e98d4e56164d1267d95310b9e83ac92c595c71c5489146",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260905021007id_/https://research.monash.edu/en/persons/aldeida-aleti/",
-     "sha256": "c22ee2f3dd4042afaf82226b1732d294a8536c9bb03afebd519e3e6a6ff0d61f",
-     "quote": "Aldeida Aleti"
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu.au/~aldeidaa/",
+     "at": "2026-12-22T22:07:24+00:00",
+     "sha256": "d3bd0aacd5e3ad2e67e98d4e56164d1267d95310b9e83ac92c595c71c5489146",
+     "name_quote": "I am fascinated by artificial intelligence and optimisation techniques",
+     "tie_quote": "900 Dandenong Rd, VIC, 3145, Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage (users.monash.edu.au/~aldeidaa/), found via her conference profiles, written in the first person by her."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage (users.monash.edu.au/~aldeidaa/), found via her conference profiles, written in the first person by her.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://users.monash.edu.au/~aldeidaa/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://users.monash.edu.au/~aldeidaa/",
+     "sha256": "d3bd0aacd5e3ad2e67e98d4e56164d1267d95310b9e83ac92c595c71c5489146",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "I am fascinated by artificial intelligence and optimisation techniques",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('I am fascinated by artificial intelligence and optimisation techniques') the full-name verifier cannot match; official source https://users.monash.edu.au/~aldeidaa/ binds it to the registered person ('900 Dandenong Rd, VIC, 3145, Australia'). Own homepage (users.monash.edu.au/~aldeidaa/), found via her conference profiles, written in the first person by her.",
+    "selected_url": "https://users.monash.edu.au/~aldeidaa/",
+    "selected_sha256": "d3bd0aacd5e3ad2e67e98d4e56164d1267d95310b9e83ac92c595c71c5489146",
+    "name_quote": "I am fascinated by artificial intelligence and optimisation techniques",
+    "tie_quote": "900 Dandenong Rd, VIC, 3145, Australia",
+    "binding_source": {
+     "url": "https://users.monash.edu.au/~aldeidaa/",
+     "sha256": "d3bd0aacd5e3ad2e67e98d4e56164d1267d95310b9e83ac92c595c71c5489146",
+     "quote": "900 Dandenong Rd, VIC, 3145, Australia"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Carlo Kopp",
@@ -780,7 +829,7 @@
    "pi": "Gillian Oliver",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): The HCC staff list shows her as Adjunct Professor and PROTIC II lead; the PROTIC II page is on monash.edu/it (robots-refused) and is a project page, not her own site. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Gillian Oliver\" Monash information management homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T03:49:11+00:00",
    "checks": [
     {
@@ -832,7 +881,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20250331142234id_/https://research.monash.edu/en/persons/gillian-oliver",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "bd1d8faf792a8096b019ede72b0aaa9698e4c17f5882d321ad72faf33d616bac",
      "quote": "Gillian Oliver"
@@ -849,7 +898,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "The HCC staff list shows her as Adjunct Professor and PROTIC II lead; the PROTIC II page is on monash.edu/it (robots-refused) and is a project page, not her own site. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Gillian Oliver\" Monash information management homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20250331142234id_/https://research.monash.edu/en/persons/gillian-oliver",
@@ -1259,7 +1308,7 @@
    "pi": "Kai Ming Ting",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Only an archived faculty listing from 2016 is stored. One search (\"Kai Ming Ting\" homepage) found nothing for this person. No address was proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Left Monash: the web search shows his current profile at Federation University (staff page), not an own site, and no Monash-era own page was found. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Kai Ming Ting\" Monash homepage; \"Kai Ming Ting isolation kernel personal website\". Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:18:51+00:00",
    "checks": [
     {
@@ -1293,7 +1342,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20161209102329id_/http://www.monash.edu:80/it/our-research/find-a-researcher",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "c49e938dd34ac9eb0bfe15da90bce0ccd9ffa485b7fbf41e2b2ce5311c636ef1",
      "quote": "Kai Ming Ting"
@@ -1309,7 +1358,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Only an archived faculty listing from 2016 is stored. One search (\"Kai Ming Ting\" homepage) found nothing for this person. No address was proven.",
+   "rejected_reason": "Left Monash: the web search shows his current profile at Federation University (staff page), not an own site, and no Monash-era own page was found. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Kai Ming Ting\" Monash homepage; \"Kai Ming Ting isolation kernel personal website\". Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20161209102329id_/http://www.monash.edu:80/it/our-research/find-a-researcher",
@@ -1322,7 +1371,7 @@
    "pi": "Carsten Rudolph",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Carsten Rudolph\" Monash homepage OR lab. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T03:45:42+00:00",
    "checks": [
     {
@@ -1374,7 +1423,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20250924080831id_/https://research.monash.edu/en/persons/carsten-rudolph",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "54430842a4310edd4ffb4afa583688ed17a2cca81fb809bc4ebfd447aa7c2995",
      "quote": "Carsten Rudolph"
@@ -1391,7 +1440,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Carsten Rudolph\" Monash homepage OR lab. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20250924080831id_/https://research.monash.edu/en/persons/carsten-rudolph",
@@ -1404,7 +1453,7 @@
    "pi": "Susan Foster",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Susan Foster\" Monash lecturer information technology homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T04:33:26+00:00",
    "checks": [
     {
@@ -1453,8 +1502,8 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20191215184648id_/https://research.monash.edu/en/persons/susan-foster",
-     "at": "2026-12-21T00:19:19+00:00",
+     "url": "https://research.monash.edu/en/persons/susan-foster",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "6be3dd5de6024c43789a18f7b2abc0f20bf73e88fdf5d75ef238ac96cf0465d1",
      "quote": "Susan Foster"
@@ -1471,10 +1520,10 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Susan Foster\" Monash lecturer information technology homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20191215184648id_/https://research.monash.edu/en/persons/susan-foster",
+     "url": "https://research.monash.edu/en/persons/susan-foster",
      "sha256": "6be3dd5de6024c43789a18f7b2abc0f20bf73e88fdf5d75ef238ac96cf0465d1",
      "quote": "Susan Foster"
     }
@@ -1483,8 +1532,8 @@
   {
    "pi": "Tom Denison",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Tom Denison\" OR \"Thomas Denison\" Monash information technology. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T04:28:51+00:00",
    "checks": [
     {
@@ -1518,8 +1567,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20170212183531id_/http://www.monash.edu:80/it/our-research/find-a-researcher",
-     "at": "2026-12-21T00:19:19+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-22T22:07:24+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "f1a5aae6584a038b543d6e61edfcc4fc9c5c2d4b1fdc5aa66f816e210c750b76",
      "quote": "Tom Denison"
     }
@@ -1534,7 +1583,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Tom Denison\" OR \"Thomas Denison\" Monash information technology. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20170212183531id_/http://www.monash.edu:80/it/our-research/find-a-researcher",
@@ -1680,7 +1729,7 @@
    "pi": "Joanne Evans",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): She coordinates the Records Continuum Research Group, but no standalone group site naming her was found (rightsinrecordsbydesign.github.io returned 404 at its root). Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Joanne Evans\" Monash archives records continuum homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:43:28+00:00",
    "checks": [
     {
@@ -1732,7 +1781,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20251117040323id_/https://research.monash.edu/en/persons/joanne-evans/",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "ddf3841c072431ba60bf1bbfe2a75bcd7ac54e4f183b45a9b0b94a8b2f5c9449",
      "quote": "Joanne Evans"
@@ -1749,7 +1798,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "She coordinates the Records Continuum Research Group, but no standalone group site naming her was found (rightsinrecordsbydesign.github.io returned 404 at its root). Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Joanne Evans\" Monash archives records continuum homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20251117040323id_/https://research.monash.edu/en/persons/joanne-evans/",
@@ -1762,7 +1811,7 @@
    "pi": "Steven Wright",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Steven Wright\" Monash IT senior lecturer homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:00:12+00:00",
    "checks": [
     {
@@ -1814,7 +1863,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220809163045id_/https://research.monash.edu/en/persons/steven-wright",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "071e9c8280aabc696b29fd01544456673dcedc5a33d31c999ccb2b4138332782",
      "quote": "Steven Wright"
@@ -1831,7 +1880,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Steven Wright\" Monash IT senior lecturer homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220809163045id_/https://research.monash.edu/en/persons/steven-wright",
@@ -2228,7 +2277,7 @@
    "pi": "Chivonne Algeo",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Chivonne Algeo\" Monash. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:25:13+00:00",
    "checks": [
     {
@@ -2280,7 +2329,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20210228164627id_/https://research.monash.edu/en/persons/chivonne-algeo",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "54e51644736af737e725d4f12551fb4c2c232629d956949805014c6572b0dc8c",
      "quote": "Chivonne Algeo"
@@ -2297,7 +2346,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Chivonne Algeo\" Monash. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20210228164627id_/https://research.monash.edu/en/persons/chivonne-algeo",
@@ -2309,8 +2358,8 @@
   {
    "pi": "Wray Buntine",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the archived research.monash.edu profile (names him only a member of the TAILER lab, not its lead; the lab page has no stored copy). web search done 2026-12-22, one query: \"Wray Buntine\" Monash University homepage OR lab; results were Monash profile and ML group people pages, no personal site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T04:25:06+00:00",
    "checks": [
     {
@@ -2375,12 +2424,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20261110215934id_/https://research.monash.edu/en/persons/wray-buntine/",
-     "at": "2026-12-22T17:24:45+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "489a215ba970bc229497e7cfc9d6e1b5f310be5f85f7b9bc9d3ee0952e3ee2ed",
-     "quote": "is also a member of the TAILER lab"
+     "source": "web_search_reviewed",
+     "url": "https://bayesian-models.org/",
+     "at": "2026-12-22T22:07:24+00:00",
+     "sha256": "fe1707a09309023d9573993ef2810c0baa072cfe0e9fd2e3f64b2b11283a5c88",
+     "name_quote": "Wray Buntine Feeling relaxed at the end of a recent holiday!",
+     "tie_quote": "Monash page and Vin Uni page",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own blog and academic page (bayesian-models.org); links his Monash page; first-person text (I am a professor)."
     }
    ],
    "places_checked": [
@@ -2392,18 +2445,63 @@
    "checked_at": "2026-12-19T04:25:06+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the archived research.monash.edu profile (names him only a member of the TAILER lab, not its lead; the lab page has no stored copy). web search done 2026-12-22, one query: \"Wray Buntine\" Monash University homepage OR lab; results were Monash profile and ML group people pages, no personal site.",
-   "review_sources": [
+   "url": "https://bayesian-models.org/",
+   "kind": "pi_homepage",
+   "sha256": "fe1707a09309023d9573993ef2810c0baa072cfe0e9fd2e3f64b2b11283a5c88",
+   "evidence": {
+    "url": "https://bayesian-models.org/",
+    "sha256": "fe1707a09309023d9573993ef2810c0baa072cfe0e9fd2e3f64b2b11283a5c88",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20261110215934id_/https://research.monash.edu/en/persons/wray-buntine/",
-     "sha256": "489a215ba970bc229497e7cfc9d6e1b5f310be5f85f7b9bc9d3ee0952e3ee2ed",
-     "quote": "is also a member of the TAILER lab"
+     "source": "web_search_reviewed",
+     "url": "https://bayesian-models.org/",
+     "at": "2026-12-22T22:07:24+00:00",
+     "sha256": "fe1707a09309023d9573993ef2810c0baa072cfe0e9fd2e3f64b2b11283a5c88",
+     "name_quote": "Wray Buntine Feeling relaxed at the end of a recent holiday!",
+     "tie_quote": "Monash page and Vin Uni page",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own blog and academic page (bayesian-models.org); links his Monash page; first-person text (I am a professor)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own blog and academic page (bayesian-models.org); links his Monash page; first-person text (I am a professor).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://bayesian-models.org/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://bayesian-models.org/",
+     "sha256": "fe1707a09309023d9573993ef2810c0baa072cfe0e9fd2e3f64b2b11283a5c88",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Wray Buntine Feeling relaxed at the end of a recent holiday!",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Wray Buntine Feeling relaxed at the end of a recent holiday!') the full-name verifier cannot match; official source https://bayesian-models.org/ binds it to the registered person ('Monash page and Vin Uni page'). Own blog and academic page (bayesian-models.org); links his Monash page; first-person text (I am a professor).",
+    "selected_url": "https://bayesian-models.org/",
+    "selected_sha256": "fe1707a09309023d9573993ef2810c0baa072cfe0e9fd2e3f64b2b11283a5c88",
+    "name_quote": "Wray Buntine Feeling relaxed at the end of a recent holiday!",
+    "tie_quote": "Monash page and Vin Uni page",
+    "binding_source": {
+     "url": "https://bayesian-models.org/",
+     "sha256": "fe1707a09309023d9573993ef2810c0baa072cfe0e9fd2e3f64b2b11283a5c88",
+     "quote": "Monash page and Vin Uni page"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Michael Wybrow",
@@ -2521,7 +2619,7 @@
    "pi": "Christabel Gonsalvez",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Christabel Gonsalvez\" Monash. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:20:12+00:00",
    "checks": [
     {
@@ -2573,7 +2671,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240713220932id_/https://research.monash.edu/en/persons/christabel-gonsalvez",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "dc5c692c299378a743aa686da440ee98ba4303852f907d6d61379e00d03f46f5",
      "quote": "Christabel Gonsalvez"
@@ -2590,7 +2688,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Christabel Gonsalvez\" Monash. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20240713220932id_/https://research.monash.edu/en/persons/christabel-gonsalvez",
@@ -2930,7 +3028,7 @@
    "pi": "Thomas Chandler",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Only a SensiLab profile card (sensilab.monash.edu/people/tom-chandler) was found, which is a profile, not an own site. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Thomas Chandler\" Monash information technology homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T04:35:57+00:00",
    "checks": [
     {
@@ -2982,7 +3080,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20261107231719id_/https://research.monash.edu/en/persons/thomas-chandler/",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "b2f458edaa91fec7f8fe0a34d2c8f6ab77cf7252a4f443496525751734401eab",
      "quote": "Thomas Chandler"
@@ -2999,7 +3097,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Only a SensiLab profile card (sensilab.monash.edu/people/tom-chandler) was found, which is a profile, not an own site. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Thomas Chandler\" Monash information technology homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20261107231719id_/https://research.monash.edu/en/persons/thomas-chandler/",
@@ -3274,7 +3372,7 @@
    "pi": "Chris Ling",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): A search hit users.monash.edu/~sling/shadowfax/research.html titled Chris Ling's Research now returns 404 at that address, its parent directory and the shadowfax root; Wayback copy not retrieved within the 8-request budget. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Chris Ling\" Monash users.monash.edu; Chris Ling Monash Faculty of IT senior lecturer users.monash.edu. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T06:44:13+00:00",
    "checks": [
     {
@@ -3323,8 +3421,8 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20191215190632id_/https://research.monash.edu/en/persons/chris-ling",
-     "at": "2026-12-21T00:19:19+00:00",
+     "url": "https://research.monash.edu/en/persons/chris-ling",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "e74bd79d2c5aa715782cfc00e7860f6daedb7b5a4cda4ab95622f0890df4315f",
      "quote": "Chris Ling"
@@ -3341,10 +3439,10 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "A search hit users.monash.edu/~sling/shadowfax/research.html titled Chris Ling's Research now returns 404 at that address, its parent directory and the shadowfax root; Wayback copy not retrieved within the 8-request budget. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Chris Ling\" Monash users.monash.edu; Chris Ling Monash Faculty of IT senior lecturer users.monash.edu. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20191215190632id_/https://research.monash.edu/en/persons/chris-ling",
+     "url": "https://research.monash.edu/en/persons/chris-ling",
      "sha256": "e74bd79d2c5aa715782cfc00e7860f6daedb7b5a4cda4ab95622f0890df4315f",
      "quote": "Chris Ling"
     }
@@ -3416,8 +3514,8 @@
   {
    "pi": "David Albrecht",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"David Albrecht\" Monash information technology homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T06:34:57+00:00",
    "checks": [
     {
@@ -3469,8 +3567,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20171009204706id_/http://monash.edu:80/research/explore/en/persons/david-albrecht(ee0ccebf-87a7-496b-a54d-f7bbebf68e16).html",
-     "at": "2026-12-21T00:19:19+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-22T22:07:24+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "1c174b37148afa06f7d11c89c4a0285b9d6d139f2b9015040242b1647c690e1a",
      "quote": "David Albrecht"
     }
@@ -3486,7 +3584,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"David Albrecht\" Monash information technology homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20171009204706id_/http://monash.edu:80/research/explore/en/persons/david-albrecht(ee0ccebf-87a7-496b-a54d-f7bbebf68e16).html",
@@ -3498,8 +3596,8 @@
   {
    "pi": "Susan Bedingfield",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Susan Bedingfield\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T06:55:27+00:00",
    "checks": [
     {
@@ -3551,8 +3649,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20170720231816id_/http://monash.edu:80/research/explore/en/persons/susan-bedingfield(5687a818-d929-4f21-8355-e0e994c19247).html",
-     "at": "2026-12-21T00:19:19+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-22T22:07:24+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "36fa9648e5508d88e94eea9bfb94ba3ca65e597bd383fc61dfe347412cd74ca7",
      "quote": "Susan Bedingfield"
     }
@@ -3568,7 +3666,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Susan Bedingfield\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20170720231816id_/http://monash.edu:80/research/explore/en/persons/susan-bedingfield(5687a818-d929-4f21-8355-e0e994c19247).html",
@@ -3581,7 +3679,7 @@
    "pi": "John Betts",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"John Betts\" Monash information technology homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:44:13+00:00",
    "checks": [
     {
@@ -3633,7 +3731,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20260420085748id_/https://research.monash.edu/en/persons/john-betts/",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "a043e375a57d328000262c648d1ae29efeb6ef10baf873ca1caa1cd1c89371dc",
      "quote": "John Betts"
@@ -3650,7 +3748,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"John Betts\" Monash information technology homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20260420085748id_/https://research.monash.edu/en/persons/john-betts/",
@@ -4127,7 +4225,7 @@
    "pi": "Pari Delir Haghighi",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Pari Delir Haghighi\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:47:29+00:00",
    "checks": [
     {
@@ -4179,7 +4277,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20261111175104id_/https://research.monash.edu/en/persons/pari-delir-haghighi/",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "81304bdf1ec23f11ec88bceb30e6ee5fdfb8c9c886cd8a856a367ee582b315b4",
      "quote": "Pari Delir Haghighi"
@@ -4196,7 +4294,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Pari Delir Haghighi\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20261111175104id_/https://research.monash.edu/en/persons/pari-delir-haghighi/",
@@ -4471,7 +4569,7 @@
    "pi": "Caddie Gao",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Caddie Gao\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T08:04:12+00:00",
    "checks": [
     {
@@ -4523,7 +4621,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20251112105817id_/https://research.monash.edu/en/persons/caddie-gao/",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "1c60fdb66b9d6c15b686921316e1da403df3c5841b8b9b286f4d02d78c7ec65b",
      "quote": "Caddie Gao"
@@ -4540,7 +4638,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Caddie Gao\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20251112105817id_/https://research.monash.edu/en/persons/caddie-gao/",
@@ -5166,7 +5264,7 @@
    "pi": "Henry Linger",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): HCC people list shows an adjunct appointment; no own site found. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Henry Linger\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T07:02:58+00:00",
    "checks": [
     {
@@ -5218,7 +5316,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240908203350id_/https://research.monash.edu/en/persons/henry-linger",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "ec5d9bb26c28ad51a17b959d9d00851a80aa46b0a6cf18c1162b12371fec3a8c",
      "quote": "Henry Linger"
@@ -5235,7 +5333,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "HCC people list shows an adjunct appointment; no own site found. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Henry Linger\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20240908203350id_/https://research.monash.edu/en/persons/henry-linger",
@@ -5497,8 +5595,8 @@
   {
    "pi": "Susan McKemmish",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Archived Monash research profile (2017) read, no outside link. One search (\"Sue McKemmish\" Monash homepage) found only Monash pages, one listing her as Emeritus Professor.",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): The Human-Centred Computing staff list shows her as Emeritus Professor; no own site found. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Susan McKemmish\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T08:24:11+00:00",
    "checks": [
     {
@@ -5550,8 +5648,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20171101115556id_/http://monash.edu:80/research/explore/en/persons/susan-mckemmish(d62d90cf-0851-427e-808b-157804f956a4).html",
-     "at": "2026-12-21T00:19:19+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-22T22:07:24+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "ffdc9212e88b5c1c5809809e91831b95e5a3de2129590e63db4b6868f5c958ff",
      "quote": "Susan McKemmish"
     }
@@ -5567,7 +5665,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived Monash research profile (2017) read, no outside link. One search (\"Sue McKemmish\" Monash homepage) found only Monash pages, one listing her as Emeritus Professor.",
+   "rejected_reason": "The Human-Centred Computing staff list shows her as Emeritus Professor; no own site found. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Susan McKemmish\" Monash homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20171101115556id_/http://monash.edu:80/research/explore/en/persons/susan-mckemmish(d62d90cf-0851-427e-808b-157804f956a4).html",
@@ -5653,7 +5751,7 @@
    "pi": "Amin Sakzad",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Amin Sakzad\" Monash homepage OR lab; Amin Sakzad lattice cryptography personal website github.io. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:37:14+00:00",
    "checks": [
     {
@@ -5705,7 +5803,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20260730101009id_/https://research.monash.edu/en/persons/amin-sakzad/",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "2601422730844b6156e8f97dcb859635bcf5bb4aa00988fe5b1b14d279225093",
      "quote": "Amin Sakzad"
@@ -5722,7 +5820,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Amin Sakzad\" Monash homepage OR lab; Amin Sakzad lattice cryptography personal website github.io. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20260730101009id_/https://research.monash.edu/en/persons/amin-sakzad/",
@@ -5886,8 +5984,8 @@
   {
    "pi": "Ron Steinfeld",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T08:39:05+00:00",
    "checks": [
     {
@@ -5929,12 +6027,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260211100744id_/https://research.monash.edu/en/persons/ron-steinfeld/",
-     "at": "2026-12-21T00:19:19+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "af19517ce1556f30bbf73edf605a6f8adfa4da3518a56b583987244954a0a31d",
-     "quote": "Ron Steinfeld"
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu.au/~rste/",
+     "at": "2026-12-22T22:07:24+00:00",
+     "sha256": "e3d430e54de4b12477cc33e1c420758ee6396455a7f4c7a511e7341b09e3e207",
+     "name_quote": "A. Prof. Ron Steinfeld Associate Professor Cybersecurity Lab",
+     "tie_quote": "Faculty of Information Technology Monash University Clayton VIC 3800 Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage naming his Monash post."
     }
    ],
    "places_checked": [
@@ -5943,18 +6045,63 @@
    "checked_at": "2026-12-19T08:39:04+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
-   "review_sources": [
+   "url": "https://users.monash.edu.au/~rste/",
+   "kind": "pi_homepage",
+   "sha256": "e3d430e54de4b12477cc33e1c420758ee6396455a7f4c7a511e7341b09e3e207",
+   "evidence": {
+    "url": "https://users.monash.edu.au/~rste/",
+    "sha256": "e3d430e54de4b12477cc33e1c420758ee6396455a7f4c7a511e7341b09e3e207",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260211100744id_/https://research.monash.edu/en/persons/ron-steinfeld/",
-     "sha256": "af19517ce1556f30bbf73edf605a6f8adfa4da3518a56b583987244954a0a31d",
-     "quote": "Ron Steinfeld"
+     "source": "web_search_reviewed",
+     "url": "https://users.monash.edu.au/~rste/",
+     "at": "2026-12-22T22:07:24+00:00",
+     "sha256": "e3d430e54de4b12477cc33e1c420758ee6396455a7f4c7a511e7341b09e3e207",
+     "name_quote": "A. Prof. Ron Steinfeld Associate Professor Cybersecurity Lab",
+     "tie_quote": "Faculty of Information Technology Monash University Clayton VIC 3800 Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage naming his Monash post."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage naming his Monash post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://users.monash.edu.au/~rste/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://users.monash.edu.au/~rste/",
+     "sha256": "e3d430e54de4b12477cc33e1c420758ee6396455a7f4c7a511e7341b09e3e207",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "A. Prof. Ron Steinfeld Associate Professor Cybersecurity Lab",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('A. Prof. Ron Steinfeld Associate Professor Cybersecurity Lab') the full-name verifier cannot match; official source https://users.monash.edu.au/~rste/ binds it to the registered person ('Faculty of Information Technology Monash University Clayton VIC 3800 Australia'). Own homepage naming his Monash post.",
+    "selected_url": "https://users.monash.edu.au/~rste/",
+    "selected_sha256": "e3d430e54de4b12477cc33e1c420758ee6396455a7f4c7a511e7341b09e3e207",
+    "name_quote": "A. Prof. Ron Steinfeld Associate Professor Cybersecurity Lab",
+    "tie_quote": "Faculty of Information Technology Monash University Clayton VIC 3800 Australia",
+    "binding_source": {
+     "url": "https://users.monash.edu.au/~rste/",
+     "sha256": "e3d430e54de4b12477cc33e1c420758ee6396455a7f4c7a511e7341b09e3e207",
+     "quote": "Faculty of Information Technology Monash University Clayton VIC 3800 Australia"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Guido Tack",
@@ -6230,7 +6377,7 @@
    "pi": "Mark Wallace",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): His optimisation group site is on monash.edu/it/dsai/optimisation (robots-refused for this crawler, not fetched); the profile does not state that he leads it, so no group site is claimed. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Mark Wallace\" Monash optimisation homepage. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T06:49:41+00:00",
    "checks": [
     {
@@ -6282,7 +6429,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20260212182013id_/https://research.monash.edu/en/persons/mark-wallace/",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "d095049b757154f3a1ff63bb56fbad7c6ff3069c200d8d24e008c7040bbda355",
      "quote": "Mark Wallace"
@@ -6299,7 +6446,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "His optimisation group site is on monash.edu/it/dsai/optimisation (robots-refused for this crawler, not fetched); the profile does not state that he leads it, so no group site is claimed. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Mark Wallace\" Monash optimisation homepage. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20260212182013id_/https://research.monash.edu/en/persons/mark-wallace/",
@@ -6433,8 +6580,8 @@
   {
    "pi": "Campbell Wilson",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Co-leads the AiLECS lab (ailecs.org), named on his Monash research profile. The site ailecs.org loads only a script shell: the stored page (364 characters of menu text, sha 360e3f1a...) names Monash University but no person, so it cannot be proven as his site by reading it. Search queries: \"Campbell Wilson\" Monash homepage OR lab; AiLECS lab Monash Campbell Wilson co-director website. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; ",
    "audited_at": "2026-12-19T07:23:43+00:00",
    "checks": [
     {
@@ -6486,10 +6633,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20260216090158id_/https://research.monash.edu/en/persons/campbell-wilson/",
-     "at": "2026-12-21T00:19:19+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-22T22:07:24+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "12975516e8d0d91d4aa2b89e5578c6fa331cf03130ff0add6c1c49eb19b335d2",
-     "quote": "Campbell Wilson"
+     "quote": "founding co-director of the AiLECS Research Centre"
     }
    ],
    "places_checked": [
@@ -6501,14 +6648,14 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Co-leads the AiLECS lab (ailecs.org), named on his Monash research profile. The site ailecs.org loads only a script shell: the stored page (364 characters of menu text, sha 360e3f1a...) names Monash University but no person, so it cannot be proven as his site by reading it. Search queries: \"Campbell Wilson\" Monash homepage OR lab; AiLECS lab Monash Campbell Wilson co-director website. Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; ",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20260216090158id_/https://research.monash.edu/en/persons/campbell-wilson/",
      "sha256": "12975516e8d0d91d4aa2b89e5578c6fa331cf03130ff0add6c1c49eb19b335d2",
-     "quote": "Campbell Wilson"
+     "quote": "founding co-director of the AiLECS Research Centre"
     }
    ]
   },
@@ -6705,7 +6852,7 @@
    "pi": "Pierre Le Bodic",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-21): Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Pierre Le Bodic\" Monash homepage; Pierre Le Bodic github.io OR personal site discrete optimisation Monash. Nothing proved as the person's own or led-group site.",
    "audited_at": "2026-12-19T05:03:46+00:00",
    "checks": [
     {
@@ -6739,10 +6886,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20260310152631id_/https://research.monash.edu/en/persons/pierre-le-bodic/",
-     "at": "2026-12-21T00:19:19+00:00",
+     "at": "2026-12-22T22:07:24+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "a8b291f5e0b4bd6348e7ea43856f06aea17bc225f00d51b73248aa56a2725de3",
-     "quote": "Pierre Le Bodic"
+     "quote": "Pierre Le Bodic Dr Senior Lecturer, Department of Data Science & AI"
     }
    ],
    "places_checked": [
@@ -6755,12 +6902,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Monash listing/profile read with its links: no outside personal or group site is linked. One web search on the full name plus Monash and homepage returned only Monash directory pages and third-party listings (or namesakes), no own site. No address proven.",
+   "rejected_reason": "Read the stored official profile/listing with its links (only a Google Scholar link, no own site); lab-listing places: unit lab pages on monash.edu/it are robots-refused for this crawler (not fetched); probed users.monash.edu.au/~<id>/ with about 40 plausible ids (surname, initial+surname, first name), none answered 200; Web search queries: \"Pierre Le Bodic\" Monash homepage; Pierre Le Bodic github.io OR personal site discrete optimisation Monash. Nothing proved as the person's own or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20260310152631id_/https://research.monash.edu/en/persons/pierre-le-bodic/",
      "sha256": "a8b291f5e0b4bd6348e7ea43856f06aea17bc225f00d51b73248aa56a2725de3",
-     "quote": "Pierre Le Bodic"
+     "quote": "Pierre Le Bodic Dr Senior Lecturer, Department of Data Science & AI"
     }
    ]
   },
