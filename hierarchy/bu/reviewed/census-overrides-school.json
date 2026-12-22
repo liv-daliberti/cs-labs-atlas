@@ -2383,7 +2383,26 @@
   "primary_unresolved": [
    "Earth and Environment",
    "Faculty of Computing & Data Sciences"
-  ]
+  ],
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "no_advising_or_lab_evidence",
+  "review_note": "D-0009 2026-12-22 (claude-s5-1222): BU's University Provost and Chief Academic Officer 2011-2023 (own CDS profile). Since 2024 she has been listed by Computing & Data Sciences as 'Professor of Earth and Environment + Computing and Data Sciences + Inaugural Director of CDS Mentorship Programs'. The profile describes the current role as mentoring (PhD candidates through the DS 590/599 seminars, junior faculty), and her research in the past tense ('Her scientific research focused on the evolution of the earth's crust'). The stage-3 lab-page audit found no lab site ('none_found', profile only). No DBLP person exists, and the BU-affiliated OpenAlex 'Jean Morrison' record (A5109628400) is mixed with a USGS namesake. Faculty status alone is not a PI. Same treatment as Cornell's Martha E. Pollack and NC State's Helen Chen. Revisit if a dated advising or lab source appears.",
+  "why": "D-0009: former BU University Provost (2011-2023), now Professor + Inaugural Director of CDS Mentorship Programs; no PhD-advising or own-lab evidence for 2016-2026 (lab-page audit none_found). Reversible.",
+  "evidence": [
+   {
+    "url": "https://www.bu.edu/cds-faculty/profile/jean-morrison/",
+    "sha256": "945529ab1fd4508c5907dcdb3a4b18ec2eebbcccf7052c3fb92c6fb618f52e8e",
+    "quote": "Prior to her CDS appointments, Jean served as BU’s University Provost and Chief Academic Officer from 2011 to 2023."
+   },
+   {
+    "url": "https://web.archive.org/web/20241202184404id_/https://www.bu.edu/cds-faculty/culture-community/faculty/",
+    "sha256": "ca078eec625c0b69888739849f4482d698fc3c44687fb93cc0e0179a0a164ac1",
+    "quote": "Jean Morrison Professor of Earth and Environment + Computing and Data Sciences + Inaugural Director of CDS Mentorship Programs"
+   }
+  ],
+  "reviewed_by": "claude-s5-1222",
+  "reviewed_on": "2026-12-22"
  },
  "Joshua Campbell": {
   "home_department": "Medicine",
@@ -3766,6 +3785,55 @@
     "observed": "2022-05-31",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/bu/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_bu_jesse_shore_2018",
+    "start": "2018",
+    "end": "2021",
+    "asof": null,
+    "datePrecision": "year",
+    "endPrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181203045150id_/https://www.bu.edu/questrom/profile/jesse-shore/",
+      "sha256": "97b822b7b2346006eae92c6159798b664546ca18537d7afdde8e55713021dd86",
+      "quote": "Jesse Shore Assistant Professor, Information Systems",
+      "observed": "20181203045150",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20191226091223id_/https://www.bu.edu/questrom/profile/jesse-shore/",
+      "sha256": "7b8d5feaf43548062f150981689ff29a806cc2525346379483bedd7178f14379",
+      "quote": "Jesse Shore Assistant Professor, Information Systems",
+      "observed": "20191226091223",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20200505080121id_/https://www.bu.edu/questrom/profile/jesse-shore/",
+      "sha256": "4b7cd000b1d5d31a92ecfabb390c1c3c2c1e62f5e35fc91b672743c4bc501ce9",
+      "quote": "Jesse Shore Assistant Professor, Information Systems",
+      "observed": "20200505080121",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20210514185239id_/https://www.bu.edu/questrom/profile/jesse-shore/",
+      "sha256": "e537fb684da60e2851ec5101aee8f5f4c159552fc0057890863f5e456fb23bad",
+      "quote": "Jesse Shore Assistant Professor, Information Systems",
+      "observed": "20210514185239",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://jesseshore.com/",
+      "sha256": "879ec57204ca780dfbf39d4425f377e26e1679a38c0c9da6074f9f9756d63702",
+      "quote": "Jesse Shore Research Scientist, Facebook",
+      "observed": "2026-12-22",
+      "kind": "faculty_end_moved"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): Questrom's own profile page of the PI is archived in December 2018, December 2019, May 2020 and May 2021, each time 'Assistant Professor, Information Systems' (same-year official listings). CDX found no capture in 2016-2017 or from 2022 on, and his own site now gives his post as 'Research Scientist, Facebook'. The period spans the dated observations 2018-2021 and claims nothing outside them."
+   }
   ]
  },
  "John Byers": {
@@ -4065,6 +4133,34 @@
     "quote": "Kinsy, Michel A. | Boston Univ",
     "observed": "2020-02-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/bu/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_bu_michel_kinsy_2016",
+    "start": "2016",
+    "end": "2020",
+    "asof": null,
+    "datePrecision": "year",
+    "endPrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20251215194455id_/http://ascslab.org/mkinsy/kinsy-cv.pdf",
+      "sha256": "b73691917056c47884a63af56da6ec286708f042931c926b26401314826cd425",
+      "quote": "2016–2020 Assistant Professor, Department of Electrical and Computer Engineering, Boston University.",
+      "observed": "20251215194455",
+      "kind": "owned_cv_appointment"
+     },
+     {
+      "url": "https://sites.bu.edu/mkinsy/",
+      "sha256": "63fbb7095bf51401c37a685effec06b3f89762c64799532d805e4ea96f5dd999",
+      "quote": "Assistant Professor Director, Adaptive and Secure Computing Systems Laboratory (ASCS Lab) Department of Electrical and Computer Engineering Boston University",
+      "observed": "2020",
+      "kind": "owned_faculty_homepage"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): the PI's own CV, linked as 'CV' from his BU site (pdftotext -raw), lists '2016–2020 Assistant Professor, Department of Electrical and Computer Engineering, Boston University', followed by '2020–2021 Tenured Associate Professor, ... Texas A&M University'. The CV host returns 403 on robots.txt and names no AI agent, so the Wayback copy was used under the challenged-host rule."
    }
   ]
  },
@@ -4498,6 +4594,40 @@
     "observed": "2026-09-28",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/bu/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_bu_uri_eden_2006",
+    "start": "2006",
+    "end": null,
+    "asof": "2026-12-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.bu.edu/articles/2006/230-scholars-join-bu-faculty",
+      "sha256": "d41ff020507a6b7840d842262c12b1aab714a774d7de75b97c2068d404a154bd",
+      "quote": "Mathematics and Statistics Alvard Arazyan, lecturer Uri Eden, assistant professor",
+      "observed": "2006",
+      "kind": "faculty_start"
+     },
+     {
+      "url": "https://www.bu.edu/articles/2012/tenure-awarded-to-24-professors/",
+      "sha256": "6267f91f02b92f27ca0971cc3cdbd89ef51bc78fd0714f3dbfd02d6f5d84c9dd",
+      "quote": "Eden has been promoted to associate professor of mathematics and statistics at CAS",
+      "observed": "2012-05-22",
+      "kind": "dated_official_news"
+     },
+     {
+      "url": "https://www.bu.edu/math/people/complete-directory/",
+      "sha256": "4cc435a888574a3e153a67c50ad76526c07e80ddc456eaafdd32a43b9faa4770",
+      "quote": "Uri Eden Professor; Associate Chair of the Department of Mathematics and Statistics",
+      "observed": "2026-12-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): BU's own 2006 new-faculty article lists him among Mathematics and Statistics hires ('Uri Eden, assistant professor'). BU's 2012 tenure article records his promotion to associate professor, and the current department directory lists him as Professor. Open period from 2006; nothing inferred from publications."
+   }
   ]
  },
  "Vasiliki Kalavri": {
@@ -4602,6 +4732,33 @@
     "quote": "Steven Kou | Questrom School of Business, Boston University, Boston, Massachusetts 02215",
     "observed": "2025-10-21",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/bu/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_bu_steven_kou_2018",
+    "start": "2018-08",
+    "end": null,
+    "asof": "2026-12-22",
+    "datePrecision": "month",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/site/stevenkousg/",
+      "sha256": "18bc19b9dfcb303024b7ab275e25c503bf1ec397c1333158be6374be0b27546b",
+      "quote": "August 2018 - Now, Allen and Kelli Questrom Professor in Finance, Questrom School of Business, Boston University.",
+      "observed": "2026-12-22",
+      "kind": "owned_cv_appointment"
+     },
+     {
+      "url": "https://www.bu.edu/questrom/profiles/steven-kou/",
+      "sha256": "5f8e188ef4cf79c2b9904a7ba849c10e51db055a696644ede8d698dd973bc518",
+      "quote": "Steven Kou Allen and Kelli Questrom Professor in Finance",
+      "observed": "2026-12-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): the PI's own website (linked from his Questrom profile as 'Visit Website') dates the appointment 'August 2018 - Now'; before it he was at the National University of Singapore (to July 2018). The CV linked from the Questrom profile is under a robots.txt disallow (questromapps.bu.edu /faculty/), so it was not read."
    }
   ]
  },
@@ -4786,6 +4943,41 @@
     "sha256": "c6f20ec291f350b3ee854a19d48509b0b3121c627f7ae6c19b45bb991b23cf6c",
     "quote": "Gene Stanley's Home Page",
     "why": "Owned page names Gene and H.Eugene Stanley and BU Physics contact; official HIC Eugene Stanley profile directly links this same page."
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_bu_eugene_stanley_2021",
+    "start": "2021",
+    "end": "2024",
+    "asof": null,
+    "datePrecision": "year",
+    "endPrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20211109121002id_/https://www.bu.edu/physics/profile/h-eugene-stanley/",
+      "sha256": "963889bfe8b166a1afc3b25cd892c7c1435383bc069c2d6561a323b501b45cc8",
+      "quote": "H. Eugene Stanley Emeritus Research Interests: Puzzles of Interdisciplinary Science",
+      "observed": "20211109121002",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20230419061846id_/https://www.bu.edu/physics/profile/h-eugene-stanley/",
+      "sha256": "3196b17566cea50f254c58b24e38e92a8f253917be615e06c38a6eaf08105578",
+      "quote": "H. Eugene Stanley Emeritus Research Interests: Puzzles of Interdisciplinary Science",
+      "observed": "20230419061846",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20240720060727id_/https://www.bu.edu/physics/profile/h-eugene-stanley/",
+      "sha256": "202d72dba75dec7bc5f4a406672914831f47e588b4444e40e246e47fc001c52a",
+      "quote": "H. Eugene Stanley Emeritus Research Interests: Puzzles of Interdisciplinary Science",
+      "observed": "20240720060727",
+      "kind": "dated_archived_official_faculty_listing"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): BU Physics' own profile of the PI is archived in 2021, 2023 and 2024, each time with the title 'Emeritus' and an active research statement ('I work in collaboration with students and colleagues'). The census has him only on the 2026 Hariri Institute directory. CDX found no capture of this profile in 2016-2020 or 2022, so the period spans the dated observations 2021-2024 and claims nothing outside them. The 2026 listing stands on its own."
    }
   ]
  }
