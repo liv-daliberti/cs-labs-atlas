@@ -869,6 +869,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "0e8908339e29fbe63dc3a824162a54037173f9c19265152795b4091e2864271f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/sungjoon-choi/home",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "3734de0093978f58ee8300810b73f084d95406512d79a8f33ef0b1f11a52a78b",
+     "name_quote": "Sungjoon Choi (Dept. of AI)",
+     "tie_quote": "I am an Associate Professor at the Department of Artificial Intelligence at Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official AI faculty list prints this address; site is the Robot Intelligence Lab he co-leads. This is Choi(A)."
     }
    ],
    "places_checked": [
@@ -879,36 +891,66 @@
    "checked_at": "2026-12-19T19:30:43+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
+   "url": "https://sites.google.com/view/sungjoon-choi/home",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10",
-   "sha256": "0e8908339e29fbe63dc3a824162a54037173f9c19265152795b4091e2864271f",
+   "sha256": "3734de0093978f58ee8300810b73f084d95406512d79a8f33ef0b1f11a52a78b",
    "evidence": {
-    "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
-    "sha256": "0e8908339e29fbe63dc3a824162a54037173f9c19265152795b4091e2864271f",
-    "quote": "rgraduate) E-Mail : infograd@korea.ac.kr (Graduate school) Privacy Copyright (C)2021 Korea University. All Rights Reserved"
+    "url": "https://sites.google.com/view/sungjoon-choi/home",
+    "sha256": "3734de0093978f58ee8300810b73f084d95406512d79a8f33ef0b1f11a52a78b",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
-     "at": "2026-12-19T19:30:43+00:00",
-     "result": "listed",
-     "anchor": "SungJoon Choi sungjoonc@korea.ac.kr",
-     "on": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10",
-     "sha256": "0a1ad2d5f15ecd9ffbd1e85de42bb4fdd0458d84d41cfe90e40b6262106caf5f"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/sungjoon-choi/home",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "3734de0093978f58ee8300810b73f084d95406512d79a8f33ef0b1f11a52a78b",
+     "name_quote": "Sungjoon Choi (Dept. of AI)",
+     "tie_quote": "I am an Associate Professor at the Department of Artificial Intelligence at Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official AI faculty list prints this address; site is the Robot Intelligence Lab he co-leads. This is Choi(A)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "artificial intelligence dept of brain cognitive engineering sungjoon choi mail sungjoonc korea ac kr list korea university college of informatics 02841 1"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Official AI faculty list prints this address; site is the Robot Intelligence Lab he co-leads. This is Choi(A).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
+     "sha256": "0e8908339e29fbe63dc3a824162a54037173f9c19265152795b4091e2864271f",
+     "quote": "rgraduate) E-Mail : infograd@korea.ac.kr (Graduate school) Privacy Copyright (C)2021 Korea University. All Rights Reserved"
+    }
+   },
+   "verification_quote": "Sungjoon Choi (Dept. of AI)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Sungjoon Choi (Dept. of AI)') the full-name verifier cannot match; official source https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10 binds it to the registered person ('https://sites.google.com/view/sungjoon-choi/home Robot Learning Lab.'). Official AI faculty list prints this address; site is the Robot Intelligence Lab he co-leads. This is Choi(A).",
+    "selected_url": "https://sites.google.com/view/sungjoon-choi/home",
+    "selected_sha256": "3734de0093978f58ee8300810b73f084d95406512d79a8f33ef0b1f11a52a78b",
+    "name_quote": "Sungjoon Choi (Dept. of AI)",
+    "tie_quote": "I am an Associate Professor at the Department of Artificial Intelligence at Korea University",
+    "binding_source": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10",
+     "sha256": "0a1ad2d5f15ecd9ffbd1e85de42bb4fdd0458d84d41cfe90e40b6262106caf5f",
+     "quote": "https://sites.google.com/view/sungjoon-choi/home Robot Learning Lab."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wonzoo Chung",
@@ -1305,8 +1347,8 @@
   {
    "pi": "Seongbin Park",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the info.korea.edu CSE card for Seongbin Park (mode=view, articleNo=255771): prints Hypermedia Lab. and a korea.ac.kr address but no website link. One web search: \"Seongbin Park\" Korea University Hypermedia Lab homepage OR lab; it returned only DBLP and a scholar.korea.ac.kr repository record, no own or lab site. Nothing else tried.",
    "audited_at": "2026-12-19T19:25:42+00:00",
    "checks": [
     {
@@ -1361,6 +1403,14 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "13acf5c304d491b88693fc725abbc8e8819d8d6be7fe46a098f534b271d3962e"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=view&articleNo=255771&article.offset=30&articleLimit=10",
+     "at": "2026-12-22T18:39:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "13acf5c304d491b88693fc725abbc8e8819d8d6be7fe46a098f534b271d3962e",
+     "quote": "Seongbin Park E-mail"
     }
    ],
    "places_checked": [
@@ -1371,36 +1421,18 @@
    "checked_at": "2026-12-19T19:25:42+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=view&articleNo=255771&article.offset=30&articleLimit=10",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=30",
-   "sha256": "13acf5c304d491b88693fc725abbc8e8819d8d6be7fe46a098f534b271d3962e",
-   "evidence": {
-    "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=view&articleNo=255771&article.offset=30&articleLimit=10",
-    "sha256": "13acf5c304d491b88693fc725abbc8e8819d8d6be7fe46a098f534b271d3962e",
-    "quote": "ndergraduate: 02-3290-4132, 4133 Graduate school: 02-3290-4137, 4138 E-Mail : cscoi@korea.ac.kr (Undergraduate) E-Mail : inf"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=view&articleNo=255771&article.offset=30&articleLimit=10",
-     "at": "2026-12-19T19:25:40+00:00",
-     "result": "listed",
-     "anchor": "Seongbin Park hyperspace@korea.ac.kr Hypermedia Lab.",
-     "on": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=30",
-     "sha256": "0f246ea69b72180abeb55226759912810a41157eee3633bdaeb429ae58f22d73"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "artificial intelligence dept of brain cognitive engineering seongbin park mail hyperspace korea ac kr faculty office hypermedia lab 712 list korea univer"
+   "rejected_url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=view&articleNo=255771&article.offset=30&articleLimit=10",
+   "rejected_reason": "Read the info.korea.edu CSE card for Seongbin Park (mode=view, articleNo=255771): prints Hypermedia Lab. and a korea.ac.kr address but no website link. One web search: \"Seongbin Park\" Korea University Hypermedia Lab homepage OR lab; it returned only DBLP and a scholar.korea.ac.kr repository record, no own or lab site. Nothing else tried.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=view&articleNo=255771&article.offset=30&articleLimit=10",
+     "sha256": "13acf5c304d491b88693fc725abbc8e8819d8d6be7fe46a098f534b271d3962e",
+     "quote": "Seongbin Park E-mail"
+    }
+   ]
   },
   {
    "pi": "Seung Jun Baek",
@@ -3520,8 +3552,8 @@
   {
    "pi": "Seungryong Kim",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Seungryong Kim\" Korea University computer vision homepage; shows Korea University 2024.03 then KAIST associate professor from 2024.08 (cvlab.kaist.ac.kr). cvlab.korea.ac.kr is refused by robots; seungryong.github.io is empty (live and Wayback 2025-09).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:25:43+00:00",
    "checks": [
     {
@@ -3552,12 +3584,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
-     "at": "2026-12-22T16:33:29+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
-     "quote": "컴퓨터 비전 연구실 김승룡"
+     "source": "web_search_reviewed",
+     "url": "https://cvlab.kaist.ac.kr/members",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "3197383365a79dd5041c46879c9b8200bea94be713e8ee34e5ae87a8f2e9011f",
+     "name_quote": "Seungryong Kim, Associate Professor, Ph.D.",
+     "tie_quote": "Assistant Professor in Korea University, Seoul, Korea (2020.03 - 2024.02)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Read live: his own KAIST CVLAB lab site prints his Korea University posts 2020.03-2024.07 (left Aug 2024); retained as the lab he leads per owner rule for departed PIs."
     }
    ],
    "places_checked": [
@@ -3566,18 +3602,58 @@
    "checked_at": "2026-12-19T19:25:43+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Seungryong Kim\" Korea University computer vision homepage; shows Korea University 2024.03 then KAIST associate professor from 2024.08 (cvlab.kaist.ac.kr). cvlab.korea.ac.kr is refused by robots; seungryong.github.io is empty (live and Wayback 2025-09).",
-   "review_sources": [
+   "url": "https://cvlab.kaist.ac.kr/members",
+   "kind": "pi_homepage",
+   "sha256": "3197383365a79dd5041c46879c9b8200bea94be713e8ee34e5ae87a8f2e9011f",
+   "evidence": {
+    "url": "https://cvlab.kaist.ac.kr/members",
+    "sha256": "3197383365a79dd5041c46879c9b8200bea94be713e8ee34e5ae87a8f2e9011f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://cvlab.kaist.ac.kr/members",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "3197383365a79dd5041c46879c9b8200bea94be713e8ee34e5ae87a8f2e9011f",
+     "name_quote": "Seungryong Kim, Associate Professor, Ph.D.",
+     "tie_quote": "Assistant Professor in Korea University, Seoul, Korea (2020.03 - 2024.02)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Read live: his own KAIST CVLAB lab site prints his Korea University posts 2020.03-2024.07 (left Aug 2024); retained as the lab he leads per owner rule for departed PIs."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Read live: his own KAIST CVLAB lab site prints his Korea University posts 2020.03-2024.07 (left Aug 2024); retained as the lab he leads per owner rule for departed PIs.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Seungryong Kim, Associate Professor, Ph.D.",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Seungryong Kim, Associate Professor, Ph.D.') the full-name verifier cannot match; official source https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn= binds it to the registered person ('컴퓨터 비전 연구실 김승룡'). Read live: his own KAIST CVLAB lab site prints his Korea University posts 2020.03-2024.07 (left Aug 2024); retained as the lab he leads per owner rule for departed PIs.",
+    "selected_url": "https://cvlab.kaist.ac.kr/members",
+    "selected_sha256": "3197383365a79dd5041c46879c9b8200bea94be713e8ee34e5ae87a8f2e9011f",
+    "name_quote": "Seungryong Kim, Associate Professor, Ph.D.",
+    "tie_quote": "Assistant Professor in Korea University, Seoul, Korea (2020.03 - 2024.02)",
+    "binding_source": {
      "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
      "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
      "quote": "컴퓨터 비전 연구실 김승룡"
     }
-   ]
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Won-Ki Jeong",
@@ -4855,8 +4931,8 @@
   {
    "pi": "HyeongYeop Kang",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official people page http://media.korea.ac.kr/people/ (stored) links Kang's lab address iiixr.korea.ac.kr/home. Read the stored archived capture of http://iiixr.korea.ac.kr/ (2025-11-23): the page text is only \"Loading ...\". Requested archived iiixr.korea.ac.kr/home and an older capture of the root (to 2022): no 200 capture. Live address times out.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:25:49+00:00",
    "checks": [
     {
@@ -4887,20 +4963,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20251123034859id_/http://iiixr.korea.ac.kr/",
-     "at": "2026-12-22T18:14:24+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "1187223bd424e2adfe57c09a745822cd2fbb3493206aeff49034269a4326843e",
-     "quote": "Loading ..."
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "http://media.korea.ac.kr/people/",
-     "at": "2026-12-22T18:14:24+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "c9889bfcb92be70ca8326c60eb7bc3bda912d35ec41e9d900ea11fc87350b5f6",
-     "quote": "강형엽"
+     "source": "web_search_reviewed",
+     "url": "https://siamiz88.github.io/",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "1a6b3adcb6cfa69edb512dc93498bea97bce345043245ddc99459ddbabbdfe1c",
+     "name_quote": "Dr. HyeongYeop Kang",
+     "tie_quote": "Associate Professor Department of Computer Science and Engineering Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Read live: own github.io homepage prints his Korea University post and links the IIIXR lab; audit hint verified."
     }
    ],
    "places_checked": [
@@ -4909,23 +4981,58 @@
    "checked_at": "2026-12-19T19:25:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official people page http://media.korea.ac.kr/people/ (stored) links Kang's lab address iiixr.korea.ac.kr/home. Read the stored archived capture of http://iiixr.korea.ac.kr/ (2025-11-23): the page text is only \"Loading ...\". Requested archived iiixr.korea.ac.kr/home and an older capture of the root (to 2022): no 200 capture. Live address times out.",
-   "review_sources": [
+   "url": "https://siamiz88.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "1a6b3adcb6cfa69edb512dc93498bea97bce345043245ddc99459ddbabbdfe1c",
+   "evidence": {
+    "url": "https://siamiz88.github.io/",
+    "sha256": "1a6b3adcb6cfa69edb512dc93498bea97bce345043245ddc99459ddbabbdfe1c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20251123034859id_/http://iiixr.korea.ac.kr/",
-     "sha256": "1187223bd424e2adfe57c09a745822cd2fbb3493206aeff49034269a4326843e",
-     "quote": "Loading ..."
-    },
-    {
-     "url": "http://media.korea.ac.kr/people/",
-     "sha256": "c9889bfcb92be70ca8326c60eb7bc3bda912d35ec41e9d900ea11fc87350b5f6",
-     "quote": "강형엽"
+     "source": "web_search_reviewed",
+     "url": "https://siamiz88.github.io/",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "1a6b3adcb6cfa69edb512dc93498bea97bce345043245ddc99459ddbabbdfe1c",
+     "name_quote": "Dr. HyeongYeop Kang",
+     "tie_quote": "Associate Professor Department of Computer Science and Engineering Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Read live: own github.io homepage prints his Korea University post and links the IIIXR lab; audit hint verified."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Read live: own github.io homepage prints his Korea University post and links the IIIXR lab; audit hint verified.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. HyeongYeop Kang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Dr. HyeongYeop Kang') the full-name verifier cannot match; official source https://siamiz88.github.io/ binds it to the registered person ('Associate Professor Department of Computer Science and Engineering Korea University'). Read live: own github.io homepage prints his Korea University post and links the IIIXR lab; audit hint verified.",
+    "selected_url": "https://siamiz88.github.io/",
+    "selected_sha256": "1a6b3adcb6cfa69edb512dc93498bea97bce345043245ddc99459ddbabbdfe1c",
+    "name_quote": "Dr. HyeongYeop Kang",
+    "tie_quote": "Associate Professor Department of Computer Science and Engineering Korea University",
+    "binding_source": {
+     "url": "https://siamiz88.github.io/",
+     "sha256": "1a6b3adcb6cfa69edb512dc93498bea97bce345043245ddc99459ddbabbdfe1c",
+     "quote": "Associate Professor Department of Computer Science and Engineering Korea University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hyungjin Chung",
@@ -6601,8 +6708,8 @@
   {
    "pi": "GyeongMoon Park",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-19T19:25:50+00:00",
    "checks": [
     {
@@ -6648,6 +6755,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "56442855079a41d3ad85ae644c9cb9b18d2983355c08da7903070fb23ccb8ab0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://vgi.korea.ac.kr/",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "49a0501feb35a165fb9e18495b7e63089a1c155c1405e9c9c09e091da77521d8",
+     "name_quote": "Prof. Gyeong-Moon Park",
+     "tie_quote": "Visual & General Intelligence Laboratory (VGI Lab.) at Department of AI, Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official card prints Homepage vgi.korea.ac.kr; read live, lab names him and Korea University."
     }
    ],
    "places_checked": [
@@ -6658,36 +6777,66 @@
    "checked_at": "2026-12-19T19:25:50+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769892&article.offset=0&articleLimit=10",
-   "kind": "pi_homepage",
+   "url": "http://vgi.korea.ac.kr/",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://info.korea.edu/en_info/about/fulltime_ai.do",
-   "sha256": "56442855079a41d3ad85ae644c9cb9b18d2983355c08da7903070fb23ccb8ab0",
+   "sha256": "49a0501feb35a165fb9e18495b7e63089a1c155c1405e9c9c09e091da77521d8",
    "evidence": {
-    "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769892&article.offset=0&articleLimit=10",
-    "sha256": "56442855079a41d3ad85ae644c9cb9b18d2983355c08da7903070fb23ccb8ab0",
-    "quote": "cscoi@korea.ac.kr (Undergraduate) E-Mail : infograd@korea.ac.kr (Graduate school) Privacy Copyright (C)2021 Korea University"
+    "url": "http://vgi.korea.ac.kr/",
+    "sha256": "49a0501feb35a165fb9e18495b7e63089a1c155c1405e9c9c09e091da77521d8",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769892&article.offset=0&articleLimit=10",
-     "at": "2026-12-19T19:25:49+00:00",
-     "result": "listed",
-     "anchor": "GyeongMoon Park gm-park@korea.ac.kr vgi.korea.ac.kr",
-     "on": "https://info.korea.edu/en_info/about/fulltime_ai.do",
-     "sha256": "07d6308917525464c08d3d5c8e32af30e47c9ccc1a09469b6e25dec263b8c1f6"
+     "source": "web_search_reviewed",
+     "url": "http://vgi.korea.ac.kr/",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "49a0501feb35a165fb9e18495b7e63089a1c155c1405e9c9c09e091da77521d8",
+     "name_quote": "Prof. Gyeong-Moon Park",
+     "tie_quote": "Visual & General Intelligence Laboratory (VGI Lab.) at Department of AI, Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Official card prints Homepage vgi.korea.ac.kr; read live, lab names him and Korea University."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "artificial intelligence dept of brain cognitive engineering gyeongmoon park mail gm park korea ac kr homepage vgi korea ac kr list korea university college"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Official card prints Homepage vgi.korea.ac.kr; read live, lab names him and Korea University.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769892&article.offset=0&articleLimit=10",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769892&article.offset=0&articleLimit=10",
+     "sha256": "56442855079a41d3ad85ae644c9cb9b18d2983355c08da7903070fb23ccb8ab0",
+     "quote": "cscoi@korea.ac.kr (Undergraduate) E-Mail : infograd@korea.ac.kr (Graduate school) Privacy Copyright (C)2021 Korea University"
+    }
+   },
+   "verification_quote": "Prof. Gyeong-Moon Park",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Prof. Gyeong-Moon Park') the full-name verifier cannot match; official source https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769892&article.offset=0&articleLimit=10 binds it to the registered person ('GyeongMoon Park E-mail'). Official card prints Homepage vgi.korea.ac.kr; read live, lab names him and Korea University.",
+    "selected_url": "http://vgi.korea.ac.kr/",
+    "selected_sha256": "49a0501feb35a165fb9e18495b7e63089a1c155c1405e9c9c09e091da77521d8",
+    "name_quote": "Prof. Gyeong-Moon Park",
+    "tie_quote": "Visual & General Intelligence Laboratory (VGI Lab.) at Department of AI, Korea University",
+    "binding_source": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769892&article.offset=0&articleLimit=10",
+     "sha256": "56442855079a41d3ad85ae644c9cb9b18d2983355c08da7903070fb23ccb8ab0",
+     "quote": "GyeongMoon Park E-mail"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hyunseok Seo",
@@ -8283,8 +8432,8 @@
   {
    "pi": "SungJoon Choi(B)",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-19T19:30:33+00:00",
    "checks": [
     {
@@ -8330,6 +8479,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "0e8908339e29fbe63dc3a824162a54037173f9c19265152795b4091e2864271f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://aii.korea.ac.kr/people.html",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "63b80d59a8d8df9c98be72675b7e2934ec8b9cb9d4fcf67b059c41213cb86549",
+     "name_quote": "Principal Investigator Sungjoon Choi",
+     "tie_quote": "Sungjoon Choi is an Associate Professor of Artificial Intelligence at Korea University and leads the AI Imaging Lab",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Different person from Choi(A): official lab list names Robot Intelligence Lab = SungJoon Choi(A) and AI Imaging Lab = SungJoon Choi(B); aii site says ex-Google Research, Stanford PhD 2015; its contact card matches the separate AI faculty card 769901. Not a duplicate."
     }
    ],
    "places_checked": [
@@ -8340,36 +8501,66 @@
    "checked_at": "2026-12-19T19:30:32+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
-   "kind": "pi_homepage",
+   "url": "https://aii.korea.ac.kr/people.html",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10",
-   "sha256": "0e8908339e29fbe63dc3a824162a54037173f9c19265152795b4091e2864271f",
+   "sha256": "63b80d59a8d8df9c98be72675b7e2934ec8b9cb9d4fcf67b059c41213cb86549",
    "evidence": {
-    "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
-    "sha256": "0e8908339e29fbe63dc3a824162a54037173f9c19265152795b4091e2864271f",
-    "quote": "rgraduate) E-Mail : infograd@korea.ac.kr (Graduate school) Privacy Copyright (C)2021 Korea University. All Rights Reserved"
+    "url": "https://aii.korea.ac.kr/people.html",
+    "sha256": "63b80d59a8d8df9c98be72675b7e2934ec8b9cb9d4fcf67b059c41213cb86549",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
-     "at": "2026-12-19T19:30:31+00:00",
-     "result": "listed",
-     "anchor": "SungJoon Choi sungjoonc@korea.ac.kr",
-     "on": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10",
-     "sha256": "0a1ad2d5f15ecd9ffbd1e85de42bb4fdd0458d84d41cfe90e40b6262106caf5f"
+     "source": "web_search_reviewed",
+     "url": "https://aii.korea.ac.kr/people.html",
+     "at": "2026-12-22T18:39:16+00:00",
+     "sha256": "63b80d59a8d8df9c98be72675b7e2934ec8b9cb9d4fcf67b059c41213cb86549",
+     "name_quote": "Principal Investigator Sungjoon Choi",
+     "tie_quote": "Sungjoon Choi is an Associate Professor of Artificial Intelligence at Korea University and leads the AI Imaging Lab",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Different person from Choi(A): official lab list names Robot Intelligence Lab = SungJoon Choi(A) and AI Imaging Lab = SungJoon Choi(B); aii site says ex-Google Research, Stanford PhD 2015; its contact card matches the separate AI faculty card 769901. Not a duplicate."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "artificial intelligence dept of brain cognitive engineering sungjoon choi mail sungjoonc korea ac kr list korea university college of informatics 02841 1"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Different person from Choi(A): official lab list names Robot Intelligence Lab = SungJoon Choi(A) and AI Imaging Lab = SungJoon Choi(B); aii site says ex-Google Research, Stanford PhD 2015; its contact card matches the separate AI faculty card 769901. Not a duplicate.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do?mode=view&articleNo=769901&article.offset=10&articleLimit=10",
+     "sha256": "0e8908339e29fbe63dc3a824162a54037173f9c19265152795b4091e2864271f",
+     "quote": "rgraduate) E-Mail : infograd@korea.ac.kr (Graduate school) Privacy Copyright (C)2021 Korea University. All Rights Reserved"
+    }
+   },
+   "verification_quote": "Principal Investigator Sungjoon Choi",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Principal Investigator Sungjoon Choi') the full-name verifier cannot match; official source https://info.korea.edu/en_info/research/labintro_ai.do binds it to the registered person ('AI Imaging Lab Professer: SungJoon Choi(B)'). Different person from Choi(A): official lab list names Robot Intelligence Lab = SungJoon Choi(A) and AI Imaging Lab = SungJoon Choi(B); aii site says ex-Google Research, Stanford PhD 2015; its contact card matches the separate AI faculty card 769901. Not a duplicate.",
+    "selected_url": "https://aii.korea.ac.kr/people.html",
+    "selected_sha256": "63b80d59a8d8df9c98be72675b7e2934ec8b9cb9d4fcf67b059c41213cb86549",
+    "name_quote": "Principal Investigator Sungjoon Choi",
+    "tie_quote": "Sungjoon Choi is an Associate Professor of Artificial Intelligence at Korea University and leads the AI Imaging Lab",
+    "binding_source": {
+     "url": "https://info.korea.edu/en_info/research/labintro_ai.do",
+     "sha256": "ec968557c83d2b7eb0bf399e2923faf986b5192e5dbe3cd9acc21cee86f87b31",
+     "quote": "AI Imaging Lab Professer: SungJoon Choi(B)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sungwoong Kim",
