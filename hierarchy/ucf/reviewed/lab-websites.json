@@ -17294,7 +17294,7 @@
    "pi": "Azadeh Vosoughi",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.ece.ucf.edu/faculty-directory/: ok_wayback; school_profile http://www.ece.ucf.edu/person/azadeh-vosoughi/: ok; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Fall-faculty%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile http://www.ece.ucf.edu/person/azadeh-vosoughi/ (no outbound personal or lab site listed). Web search run: \"Azadeh Vosoughi\" University of Central Florida homepage OR lab (results were about a namesake, Soroush Vosoughi). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T10:01:08+00:00",
    "checks": [
     {
@@ -17343,6 +17343,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T10:01:08+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://www.ece.ucf.edu/person/azadeh-vosoughi/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4ddecacef98413fa2c1e44854069e2d44394335dd391c49def896bdcf36f6479",
+     "quote": "Azadeh Vosoughi Professor"
     }
    ],
    "places_checked": [
@@ -17355,9 +17363,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile http://www.ece.ucf.edu/person/azadeh-vosoughi/ (no outbound personal or lab site listed). Web search run: \"Azadeh Vosoughi\" University of Central Florida homepage OR lab (results were about a namesake, Soroush Vosoughi). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "http://www.ece.ucf.edu/person/azadeh-vosoughi/",
+     "sha256": "4ddecacef98413fa2c1e44854069e2d44394335dd391c49def896bdcf36f6479",
+     "quote": "Azadeh Vosoughi Professor"
+    }
+   ]
   },
   {
    "pi": "W. Linwood Jones",
@@ -17582,8 +17597,8 @@
   {
    "pi": "Alexander V. Mantzaris",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://sciences.ucf.edu/sdmss/people/: ok_wayback; school_profile https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/: ok; school_profile_link https://www.economist.com/blogs/graphicdetail/2018/05/daily-chart-7https://www.economist.com/news/europe/21742117-continents-annual-singing-tournament-becoming-increasingly-partisan-neighbourly-votinghttps://novaator.err.ee/939341/statistikud-eurovisioon-on-voistlusena-katki-ja-kiivas-aga-paremat-polehttps://www.eurekalert.org/pub_releases/2020-04/aiop-sse040620.phphttps://t.co/eA7iiGoaSH?amp=1https://public.tableau.com/profile/anne.sophie5083#!/vizhome/TheEurovisionSongContestdoesjurybiasleadtovictory/EUROVISION: listed; school_profile_link https://www.economist.com/blogs/graphicdetail/2018/05/daily-chart-7https://www.economist.com/news/europe/21742117-continents-annual-singing-tournament-becoming-increasingly-partisan-neighbourly-votinghttps://novaator.err.ee/939341/statistikud-eurovisioon-on-voistlusena-katki-ja-kiivas-aga-paremat-polehttps://www.eurekalert.org/pub_releases/2020-04/aiop-sse040620.phphttps://t.co/eA7iiGoaSH?amp=1https://public.tableau.com/profile/anne.sophie5083#!/vizhome/TheEurovisionSongContestdoesjurybiasleadtovictory/EUROVISION: listed; 6 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/ (no outbound personal or lab site listed). Web search run: \"Alexander Mantzaris\" University of Central Florida homepage. No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T10:09:57+00:00",
    "checks": [
     {
@@ -17679,6 +17694,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T10:09:57+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6e9d5f20f970656a4ab7690b9b0f47245358721a0b9f033915d5fcb64a47b1f7",
+     "quote": "Alexander Mantzaris is an Associate Professor for Statistics & Data Science"
     }
    ],
    "places_checked": [
@@ -17693,9 +17716,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/ (no outbound personal or lab site listed). Web search run: \"Alexander Mantzaris\" University of Central Florida homepage. No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/",
+     "sha256": "6e9d5f20f970656a4ab7690b9b0f47245358721a0b9f033915d5fcb64a47b1f7",
+     "quote": "Alexander Mantzaris is an Associate Professor for Statistics & Data Science"
+    }
+   ]
   },
   {
    "pi": "Dazhong Wu",
@@ -19252,7 +19282,7 @@
    "pi": "Hsin-Hsiung Huang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://sciences.ucf.edu/sdmss/people/: ok; school_profile https://sciences.ucf.edu/sdmss/person/hsin-hsiung-huang/: ok; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Fall-faculty%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile https://sciences.ucf.edu/sdmss/person/hsin-hsiung-huang/ (no outbound personal or lab site listed). Web search run: \"Hsin-Hsiung Huang\" University of Central Florida homepage (only the school profile and CV found). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T10:01:42+00:00",
    "checks": [
     {
@@ -19300,6 +19330,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T10:01:42+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sciences.ucf.edu/sdmss/person/hsin-hsiung-huang/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3ce5ed65c2cfedd8877b071cfe8294cf9a1581ddb68b1aaad6c761f9646dafc6",
+     "quote": "Hsin-Hsiung Huang Professor, SDMSS Research Faculty Fellow"
     }
    ],
    "places_checked": [
@@ -19312,9 +19350,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile https://sciences.ucf.edu/sdmss/person/hsin-hsiung-huang/ (no outbound personal or lab site listed). Web search run: \"Hsin-Hsiung Huang\" University of Central Florida homepage (only the school profile and CV found). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "https://sciences.ucf.edu/sdmss/person/hsin-hsiung-huang/",
+     "sha256": "3ce5ed65c2cfedd8877b071cfe8294cf9a1581ddb68b1aaad6c761f9646dafc6",
+     "quote": "Hsin-Hsiung Huang Professor, SDMSS Research Faculty Fellow"
+    }
+   ]
   },
   {
    "pi": "Hwan Choi",
@@ -21206,7 +21251,7 @@
    "pi": "Zhipeng  Deng",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cecs.ucf.edu/faculty-directory/: ok; school_profile https://www.cecs.ucf.edu/faculty/zhipeng-deng/: ok; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Fall-faculty%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile https://www.cecs.ucf.edu/faculty/zhipeng-deng/ (no outbound personal or lab site listed). Web search run: \"Zhipeng Deng\" University of Central Florida mechanical aerospace homepage OR lab; also read mae.ucf.edu/person/zhipengdeng/ (Google Scholar link only). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T10:10:02+00:00",
    "checks": [
     {
@@ -21253,6 +21298,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T10:10:02+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cecs.ucf.edu/faculty/zhipeng-deng/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "048b25d29d00504856f4d51bf9fc11ddb4610d9bf56192184c0742db56652965",
+     "quote": "Zhipeng Deng is a dedicated researcher and an assistant professor in the UCF Department of Mechanical and Aerospace Engineering"
     }
    ],
    "places_checked": [
@@ -21265,9 +21318,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile https://www.cecs.ucf.edu/faculty/zhipeng-deng/ (no outbound personal or lab site listed). Web search run: \"Zhipeng Deng\" University of Central Florida mechanical aerospace homepage OR lab; also read mae.ucf.edu/person/zhipengdeng/ (Google Scholar link only). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/zhipeng-deng/",
+     "sha256": "048b25d29d00504856f4d51bf9fc11ddb4610d9bf56192184c0742db56652965",
+     "quote": "Zhipeng Deng is a dedicated researcher and an assistant professor in the UCF Department of Mechanical and Aerospace Engineering"
+    }
+   ]
   },
   {
    "pi": "Rohit Deshmukh",
@@ -22129,7 +22189,7 @@
    "pi": "Ozlem Garibay",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cecs.ucf.edu/faculty-directory/: ok; school_profile https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/: ok; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Fall-faculty%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/ (no outbound personal or lab site listed). Web search run: \"Ozlem Garibay\" Human-CAIR lab University of Central Florida (no site of that lab turned up). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T10:10:05+00:00",
    "checks": [
     {
@@ -22176,6 +22236,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T10:10:05+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "45e311feb2e9226bfdaae4a009a4d0197190ba420cd359267fe52057f414fcef",
+     "quote": "where she directs the Human-Centered Artificial Intelligence Research Lab (Human-CAIR Lab)"
     }
    ],
    "places_checked": [
@@ -22188,9 +22256,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/ (no outbound personal or lab site listed). Web search run: \"Ozlem Garibay\" Human-CAIR lab University of Central Florida (no site of that lab turned up). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/",
+     "sha256": "45e311feb2e9226bfdaae4a009a4d0197190ba420cd359267fe52057f414fcef",
+     "quote": "where she directs the Human-Centered Artificial Intelligence Research Lab (Human-CAIR Lab)"
+    }
+   ]
   },
   {
    "pi": "Sunny Gupta",
@@ -24379,7 +24454,7 @@
    "pi": "Vishnu Prabhu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cecs.ucf.edu/faculty-directory/: ok; school_profile https://www.cecs.ucf.edu/faculty/vishnu-prabhu/: ok; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Fall-faculty%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile https://www.cecs.ucf.edu/faculty/vishnu-prabhu/ (no outbound personal or lab site listed). Web search run: \"Vishnu Prabhu\" University of Central Florida Modeling Simulation Training homepage OR lab; the school lab directory (simulation.ucf.edu/lab-directory/) lists his XRBioSim lab with no site link. No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T10:06:11+00:00",
    "checks": [
     {
@@ -24426,6 +24501,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T10:06:11+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cecs.ucf.edu/faculty/vishnu-prabhu/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "32c3410d4326df8acee7c96c9bd29f9a3b2a829e2474681ea47d0e646347c076",
+     "quote": "Vishnu Prabhu is an assistant professor at the School of Modeling and Simulation Training at the University of Central Florida"
     }
    ],
    "places_checked": [
@@ -24438,9 +24521,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile https://www.cecs.ucf.edu/faculty/vishnu-prabhu/ (no outbound personal or lab site listed). Web search run: \"Vishnu Prabhu\" University of Central Florida Modeling Simulation Training homepage OR lab; the school lab directory (simulation.ucf.edu/lab-directory/) lists his XRBioSim lab with no site link. No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/vishnu-prabhu/",
+     "sha256": "32c3410d4326df8acee7c96c9bd29f9a3b2a829e2474681ea47d0e646347c076",
+     "quote": "Vishnu Prabhu is an assistant professor at the School of Modeling and Simulation Training at the University of Central Florida"
+    }
+   ]
   },
   {
    "pi": "Nazanin Rahnavard",
@@ -24534,8 +24624,8 @@
   {
    "pi": "Mohsen Rakhshan",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cecs.ucf.edu/faculty-directory/: ok; school_profile https://www.cecs.ucf.edu/faculty/mohsen-rakhshan/: ok; school_profile_link https://www.ece.ucf.edu/rakhshanlab/: listed; candidate_site https://www.ece.ucf.edu/rakhshanlab/: http_403; 3 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T10:06:16+00:00",
    "checks": [
     {
@@ -24603,6 +24693,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.ece.ucf.edu%2Frakhshanlab%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T10:06:16+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ece.ucf.edu/rakhshanlab/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "sha256": "cd3998e600b83505ea8c3c4c206b37ff69ea440d040e987ba6331f52d9588ff9",
+     "name_quote": "Laboratory for Interaction of Machine and Brain (LIMB)",
+     "tie_quote": "at the University of Central Florida",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): LIMB lab site at ece.ucf.edu/rakhshanlab, linked as \"LIMB\" from his official profile; the site page itself does not print his name, the binding is the profile link and the /rakhshanlab/ path."
     }
    ],
    "places_checked": [
@@ -24615,11 +24717,58 @@
    "checked_at": "2026-12-13T10:06:16+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.ece.ucf.edu/rakhshanlab/",
+   "kind": "lab_site",
+   "sha256": "cd3998e600b83505ea8c3c4c206b37ff69ea440d040e987ba6331f52d9588ff9",
+   "evidence": {
+    "url": "https://www.ece.ucf.edu/rakhshanlab/",
+    "sha256": "cd3998e600b83505ea8c3c4c206b37ff69ea440d040e987ba6331f52d9588ff9",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ece.ucf.edu/rakhshanlab/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "sha256": "cd3998e600b83505ea8c3c4c206b37ff69ea440d040e987ba6331f52d9588ff9",
+     "name_quote": "Laboratory for Interaction of Machine and Brain (LIMB)",
+     "tie_quote": "at the University of Central Florida",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): LIMB lab site at ece.ucf.edu/rakhshanlab, linked as \"LIMB\" from his official profile; the site page itself does not print his name, the binding is the profile link and the /rakhshanlab/ path."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): LIMB lab site at ece.ucf.edu/rakhshanlab, linked as \"LIMB\" from his official profile; the site page itself does not print his name, the binding is the profile link and the /rakhshanlab/ path.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Laboratory for Interaction of Machine and Brain (LIMB)') the full-name verifier cannot match; official source https://www.cecs.ucf.edu/faculty/mohsen-rakhshan/ binds it to the registered person ('Mohsen Rakhshan Assistant Professor Email Department Electrical and Computer Engineering'). LIMB lab site at ece.ucf.edu/rakhshanlab, linked as \"LIMB\" from his official profile; the site page itself does not print his name, the binding is the profile link and the /rakhshanlab/ path.",
+    "selected_url": "https://www.ece.ucf.edu/rakhshanlab/",
+    "selected_sha256": "cd3998e600b83505ea8c3c4c206b37ff69ea440d040e987ba6331f52d9588ff9",
+    "name_quote": "Laboratory for Interaction of Machine and Brain (LIMB)",
+    "tie_quote": "at the University of Central Florida",
+    "binding_source": {
+     "url": "https://www.cecs.ucf.edu/faculty/mohsen-rakhshan/",
+     "sha256": "cf1aeee5d6f12f941b88500cca3f87034b0d7033eae908ee384714c9a7b2d06c",
+     "quote": "Mohsen Rakhshan Assistant Professor Email Department Electrical and Computer Engineering"
+    }
+   },
+   "verification_quote": "Laboratory for Interaction of Machine and Brain (LIMB)",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Soheil Sabri",
@@ -25414,8 +25563,8 @@
   {
    "pi": "Yue Wang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cecs.ucf.edu/faculty-directory/: ok; school_profile https://www.cecs.ucf.edu/faculty/yue-wang/: ok; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Fall-faculty%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:55:10+00:00",
    "checks": [
     {
@@ -25462,6 +25611,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T09:55:10+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ywang294.github.io/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "sha256": "f50c6cd2b02cf01e45abb0c062c257cd10e2c11fa3040ae3b7d0ca9edd764710",
+     "name_quote": "Yue Wang 王越 Assistant Professor University of Central Florida",
+     "tie_quote": "I am an Assistant Professor in the Department of Electrical and Computer Engineering (jointly appointed with the Computer Science Department) at the University of Central Florida (UCF).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search; names UCF ECE post; matches the school profile (SUNY Buffalo PhD 2023, RL)."
     }
    ],
    "places_checked": [
@@ -25472,11 +25633,58 @@
    "checked_at": "2026-12-13T09:55:10+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ywang294.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "f50c6cd2b02cf01e45abb0c062c257cd10e2c11fa3040ae3b7d0ca9edd764710",
+   "evidence": {
+    "url": "https://ywang294.github.io/",
+    "sha256": "f50c6cd2b02cf01e45abb0c062c257cd10e2c11fa3040ae3b7d0ca9edd764710",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ywang294.github.io/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "sha256": "f50c6cd2b02cf01e45abb0c062c257cd10e2c11fa3040ae3b7d0ca9edd764710",
+     "name_quote": "Yue Wang 王越 Assistant Professor University of Central Florida",
+     "tie_quote": "I am an Assistant Professor in the Department of Electrical and Computer Engineering (jointly appointed with the Computer Science Department) at the University of Central Florida (UCF).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search; names UCF ECE post; matches the school profile (SUNY Buffalo PhD 2023, RL)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found by web search; names UCF ECE post; matches the school profile (SUNY Buffalo PhD 2023, RL).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yue Wang 王越 Assistant Professor University of Central Florida",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Yue Wang 王越 Assistant Professor University of Central Florida') the full-name verifier cannot match; official source https://ywang294.github.io/ binds it to the registered person ('I am an Assistant Professor in the Department of Electrical and Computer Engineering (jointly appointed with the Computer Science Department) at the University of Central Florida (UCF).'). Own github.io page found by web search; names UCF ECE post; matches the school profile (SUNY Buffalo PhD 2023, RL).",
+    "selected_url": "https://ywang294.github.io/",
+    "selected_sha256": "f50c6cd2b02cf01e45abb0c062c257cd10e2c11fa3040ae3b7d0ca9edd764710",
+    "name_quote": "Yue Wang 王越 Assistant Professor University of Central Florida",
+    "tie_quote": "I am an Assistant Professor in the Department of Electrical and Computer Engineering (jointly appointed with the Computer Science Department) at the University of Central Florida (UCF).",
+    "binding_source": {
+     "url": "https://ywang294.github.io/",
+     "sha256": "f50c6cd2b02cf01e45abb0c062c257cd10e2c11fa3040ae3b7d0ca9edd764710",
+     "quote": "I am an Assistant Professor in the Department of Electrical and Computer Engineering (jointly appointed with the Computer Science Department) at the University of Central Florida (UCF)."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yue Wen",
@@ -26740,7 +26948,7 @@
    "pi": "Yue Zhao",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://sciences.ucf.edu/sdmss/person/yue-zhao/: ok; school_profile https://sciences.ucf.edu/sdmss/person/yue-zhao/: ok; school_profile https://sciences.ucf.edu/sdmss/person/yue-zhao/#courses: ok; pi_evidence_url https://sciences.ucf.edu/sdmss/person/yue-zhao/: listed; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile https://sciences.ucf.edu/sdmss/person/yue-zhao/ (no outbound personal or lab site listed). Web search run: \"Yue Zhao\" professor mathematics University of Central Florida homepage (very common name; nothing tied to UCF found). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T09:58:20+00:00",
    "checks": [
     {
@@ -26802,6 +27010,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T09:58:20+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sciences.ucf.edu/sdmss/person/yue-zhao/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "38fe5b2e0547def3476824bf7f74d5320e01a7f3cc736c514cc934b1db33f948",
+     "quote": "Yue Zhao Professor Email Phone Office MSB 125"
     }
    ],
    "places_checked": [
@@ -26815,9 +27031,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile https://sciences.ucf.edu/sdmss/person/yue-zhao/ (no outbound personal or lab site listed). Web search run: \"Yue Zhao\" professor mathematics University of Central Florida homepage (very common name; nothing tied to UCF found). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "https://sciences.ucf.edu/sdmss/person/yue-zhao/",
+     "sha256": "38fe5b2e0547def3476824bf7f74d5320e01a7f3cc736c514cc934b1db33f948",
+     "quote": "Yue Zhao Professor Email Phone Office MSB 125"
+    }
+   ]
   },
   {
    "pi": "Zhongzhou Chen",
@@ -29574,7 +29797,7 @@
    "pi": "Alexander Katsevich",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://sciences.ucf.edu/sdmss/person/alexander-katsevich/: ok; school_profile https://sciences.ucf.edu/sdmss/person/alexander-katsevich/: ok; school_profile https://sciences.ucf.edu/sdmss/person/alexander-katsevich/#news: ok; school_profile https://sciences.ucf.edu/sdmss/person/alexander-katsevich/#office_hours: ok; 3 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile https://sciences.ucf.edu/sdmss/person/alexander-katsevich/ (no outbound personal or lab site listed). Web search run: \"Alexander Katsevich\" University of Central Florida homepage. No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T09:56:48+00:00",
    "checks": [
     {
@@ -29643,6 +29866,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T09:56:48+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sciences.ucf.edu/sdmss/person/alexander-katsevich/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3a039f018c6cffe94a3f1034f7b55caa8b70a3a3f3011fd3ee683b974723ef5c",
+     "quote": "Alexander Katsevich Professor Email Phone Office Remote (MSB)"
     }
    ],
    "places_checked": [
@@ -29656,9 +29887,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile https://sciences.ucf.edu/sdmss/person/alexander-katsevich/ (no outbound personal or lab site listed). Web search run: \"Alexander Katsevich\" University of Central Florida homepage. No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "https://sciences.ucf.edu/sdmss/person/alexander-katsevich/",
+     "sha256": "3a039f018c6cffe94a3f1034f7b55caa8b70a3a3f3011fd3ee683b974723ef5c",
+     "quote": "Alexander Katsevich Professor Email Phone Office Remote (MSB)"
+    }
+   ]
   },
   {
    "pi": "Ram N. Mohapatra",
@@ -29714,7 +29952,7 @@
    "pi": "Clint Bowers",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://sciences.ucf.edu/psychology/person/clint-bowers/: ok; school_profile https://sciences.ucf.edu/psychology/person/clint-bowers/#news: ok; school_profile https://sciences.ucf.edu/psychology/person/clint-bowers/#office_hours: ok; school_profile https://sciences.ucf.edu/psychology/person/clint-bowers/: ok; 3 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCF profile https://sciences.ucf.edu/psychology/person/clint-bowers/ (no outbound personal or lab site listed). Web search run: \"Clint Bowers\" University of Central Florida psychology homepage OR lab (a bio mentions co-directing the RETRO lab at IST, but no site was found). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
    "audited_at": "2026-12-13T09:55:25+00:00",
    "checks": [
     {
@@ -29783,6 +30021,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T09:55:25+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sciences.ucf.edu/psychology/person/clint-bowers/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "40a9e0e95cf044a2a71fcb68d5acedfdbe1c6f7afaf1ba1cde0e7a86abb36ea1",
+     "quote": "Clint Bowers Professor Email E-mail"
     }
    ],
    "places_checked": [
@@ -29796,9 +30042,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official UCF profile https://sciences.ucf.edu/psychology/person/clint-bowers/ (no outbound personal or lab site listed). Web search run: \"Clint Bowers\" University of Central Florida psychology homepage OR lab (a bio mentions co-directing the RETRO lab at IST, but no site was found). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
+   "review_sources": [
+    {
+     "url": "https://sciences.ucf.edu/psychology/person/clint-bowers/",
+     "sha256": "40a9e0e95cf044a2a71fcb68d5acedfdbe1c6f7afaf1ba1cde0e7a86abb36ea1",
+     "quote": "Clint Bowers Professor Email E-mail"
+    }
+   ]
   },
   {
    "pi": "Mary Jean Amon",
@@ -30325,7 +30578,7 @@
    "pi": "Brian F. Goldiez",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Fall-faculty%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Searched \"Brian Goldiez\" University of Central Florida homepage. No UCF page or personal site found; the only current profile is at Old Dominion University VMASC (which records his UCF degrees). Not a UCF ladder PI at present.",
    "audited_at": "2026-12-13T10:10:28+00:00",
    "checks": [
     {
@@ -30357,6 +30610,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cs.ucf.edu%2Fpeople%2Findex.php&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T10:10:28+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://vmasc.org/staff-profiles/dr-brian-goldiez/",
+     "at": "2026-12-22T17:56:16+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "0ed66bf2c8ecde368b46ad2cd021873310a0529d0bd0cf9c3cbae1ab91873264",
+     "quote": "He was the University of Central Florida’s first recipient of a Ph.D. in Modeling and Simulation."
     }
    ],
    "places_checked": [
@@ -30367,9 +30628,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Searched \"Brian Goldiez\" University of Central Florida homepage. No UCF page or personal site found; the only current profile is at Old Dominion University VMASC (which records his UCF degrees). Not a UCF ladder PI at present.",
+   "review_sources": [
+    {
+     "url": "https://vmasc.org/staff-profiles/dr-brian-goldiez/",
+     "sha256": "0ed66bf2c8ecde368b46ad2cd021873310a0529d0bd0cf9c3cbae1ab91873264",
+     "quote": "He was the University of Central Florida’s first recipient of a Ph.D. in Modeling and Simulation."
+    }
+   ]
   },
   {
    "pi": "Daniel J. Barber",
