@@ -6105,6 +6105,42 @@
      }
     }
    ]
+  },
+  "dblp": [
+   "https://dblp.org/pid/s/SSagiv"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/s/SSagiv",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/s/SSagiv)",
+    "sha256": "70804331579226117ff363ee0a9918e1dc7208e5f7047d659d4d6f96c8df3593",
+    "quote": "Shmuel Sagiv / Mooly Sagiv | affiliation Tel Aviv University, Israel | url http://www.math.tau.ac.il/~msagiv/ | orcid 0000-0002-0723-1309"
+   }
+  ],
+  "why_dblp": "2026-12-22 (claude-s5-1222): DBLP person s/SSagiv carries both of this PI's names ('Shmuel Sagiv', 'Mooly Sagiv'), the affiliation note 'Tel Aviv University, Israel' and the homepage http://www.math.tau.ac.il/~msagiv/, the same page the stage-2 alias evidence quotes ('Professor Mooly (Shmuel) Sagiv', sha256 aef776eb...). Its ORCID 0000-0002-0723-1309 is the one on his TAU-affiliated OpenAlex authorships (A5002512849).",
+  "dblp_identity_review": {
+   "pi": "Shmuel Sagiv",
+   "school": "tau",
+   "dblp_pids": [
+    "s/SSagiv"
+   ],
+   "dblp_names": [
+    "Shmuel Sagiv / Mooly Sagiv"
+   ],
+   "route": "homepage_url_and_affiliation",
+   "evidence": [
+    {
+     "pid": "s/SSagiv",
+     "verdict": "this PI",
+     "homepage": "http://www.math.tau.ac.il/~msagiv/",
+     "orcid": "0000-0002-0723-1309"
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-22",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Shmuel Sagiv')"
   }
  },
  "Joseph Appelbaum": {
@@ -6242,6 +6278,43 @@
   ],
   "gap_ladder": {
    "2025": "step 5 (own official profile): cris.tau.ac.il persons/ilana-dubovi memento 2025-01-18 (second memento 2025-02-06) names Senior Lecturer, Department of Nursing sciences; closed."
+  }
+ },
+ "Moshe Unger": {
+  "dblp": [
+   "https://dblp.org/pid/151/0222"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/151/0222",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/151/0222)",
+    "sha256": "f0eaac970a6b3660400ad05364a39efe11c1a9ae1e71a77697fa83dd78977d2f",
+    "quote": "Moshe Unger | no affiliation note | orcid 0000-0001-5512-0331"
+   }
+  ],
+  "why_dblp": "2026-12-22 (claude-s5-1222): 151/0222 is the only DBLP person named Moshe Unger (28 records, context-aware recommender systems). Its ORCID 0000-0001-5512-0331 is the ORCID on every Tel Aviv University-affiliated authorship of his in the school's OpenAlex sweep (author A5011134797, 2022-2026, e.g. 'HyperCARS: Using Hyperbolic Embeddings for Generating Hierarchical Contextual Situations' 2024), matching the census row (assistant professor, Coller School of Management).",
+  "dblp_identity_review": {
+   "pi": "Moshe Unger",
+   "school": "tau",
+   "dblp_pids": [
+    "151/0222"
+   ],
+   "dblp_names": [
+    "Moshe Unger"
+   ],
+   "route": "unique_name_orcid_on_school_works",
+   "evidence": [
+    {
+     "pid": "151/0222",
+     "verdict": "this PI",
+     "orcid": "0000-0001-5512-0331"
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-22",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Moshe Unger')"
   }
  }
 }
