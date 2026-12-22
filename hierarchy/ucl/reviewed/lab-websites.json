@@ -16206,8 +16206,8 @@
   {
    "pi": "Marianna Obrist",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official UCL Computer Science academic staff page (Wayback copy of the department listing): it lists the person with a role but no personal or group website link. Web search run: \"Marianna Obrist\" UCL homepage OR lab -> Elsevier, RCA, liveforever.club listing and an old UCLIC profile card; no own or MSD-group site found.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the UCL Computer Science staff list: it links no website. Their lab site multi-sensory.info bars our reader in its robots file, so neither it nor an archived copy was read. The site multisensoryexperiences.co.uk names them and their UCL post, but it is the site of a co-written book, not their own site or a group they lead, so it is not adopted. Found by the independent website audit.",
    "audited_at": "2026-12-19T21:57:25+00:00",
    "checks": [
     {
@@ -16275,11 +16275,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250521055452id_/https://www.ucl.ac.uk/computer-science/people/computer-science-academic-staff",
-     "at": "2026-12-22T10:35:04+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "c57b6f455d4c49a9c5047ad8d235245716ca20fa4b075c47a529ceccd43595d1",
-     "quote": "Prof Marianna Obrist Professor of Multisensory Interfaces"
+     "url": "https://web.archive.org/web/20230602222630id_/https://www.ucl.ac.uk/computer-science/people/computer-science-academic-staff",
+     "at": "2026-12-22T11:30:36+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "3e20b577ea82c5503d985b47d445a82c8819ffd04442fd67e297fb974465f06b",
+     "quote": "Marianna Obrist"
     }
    ],
    "places_checked": [
@@ -16295,14 +16295,14 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official UCL Computer Science academic staff page (Wayback copy of the department listing): it lists the person with a role but no personal or group website link. Web search run: \"Marianna Obrist\" UCL homepage OR lab -> Elsevier, RCA, liveforever.club listing and an old UCLIC profile card; no own or MSD-group site found.",
+   "rejected_reason": "Read the UCL Computer Science staff list: it links no website. Their lab site multi-sensory.info bars our reader in its robots file, so neither it nor an archived copy was read. The site multisensoryexperiences.co.uk names them and their UCL post, but it is the site of a co-written book, not their own site or a group they lead, so it is not adopted. Found by the independent website audit.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20250521055452id_/https://www.ucl.ac.uk/computer-science/people/computer-science-academic-staff",
-     "sha256": "c57b6f455d4c49a9c5047ad8d235245716ca20fa4b075c47a529ceccd43595d1",
-     "quote": "Prof Marianna Obrist Professor of Multisensory Interfaces"
+     "url": "https://web.archive.org/web/20230602222630id_/https://www.ucl.ac.uk/computer-science/people/computer-science-academic-staff",
+     "sha256": "3e20b577ea82c5503d985b47d445a82c8819ffd04442fd67e297fb974465f06b",
+     "quote": "Marianna Obrist"
     }
    ]
   },
@@ -26983,15 +26983,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion",
-     "at": "2026-12-22T10:35:04+00:00",
-     "sha256": "1bf17a32d25420905673a655cc9620f550c862fecf73ce1448abe9e83a7cd4b9",
-     "name_quote": "Jenny Crinion Neurotherapeutics Group Leader",
-     "tie_quote": "Crinion Lab People",
+     "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab",
+     "at": "2026-12-22T11:30:36+00:00",
+     "sha256": "c4d9ce615bd53f324c718a3e85262886bebb32ca7445dfa61c011ed04212a13c",
+     "name_quote": "Crinion Lab",
+     "tie_quote": "Crinion Lab We are a group of researchers with backgrounds in Speech and Language Therapy, Psychology, and Neuroscience",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-22",
-     "note": "Coordinator ownership review, not independent (retain): Crinion Lab page on the UCL ICN site, a person page under her lab (judgment call: the lab front page was not opened)."
+     "note": "Coordinator ownership review, not independent (retain): Home page of the Crinion Lab, the UCL lab named after them, which they lead; the lab's own people page names them as group leader. Replaces that people page, which the independent audit judged a profile card."
     }
    ],
    "places_checked": [
@@ -27007,12 +27007,12 @@
    "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion",
+   "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab",
    "kind": "pi_homepage",
-   "sha256": "1bf17a32d25420905673a655cc9620f550c862fecf73ce1448abe9e83a7cd4b9",
+   "sha256": "c4d9ce615bd53f324c718a3e85262886bebb32ca7445dfa61c011ed04212a13c",
    "evidence": {
-    "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion",
-    "sha256": "1bf17a32d25420905673a655cc9620f550c862fecf73ce1448abe9e83a7cd4b9",
+    "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab",
+    "sha256": "c4d9ce615bd53f324c718a3e85262886bebb32ca7445dfa61c011ed04212a13c",
     "source": "web_search_reviewed"
    },
    "found_via": "web_search_reviewed",
@@ -27020,44 +27020,39 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion",
-     "at": "2026-12-22T10:35:04+00:00",
-     "sha256": "1bf17a32d25420905673a655cc9620f550c862fecf73ce1448abe9e83a7cd4b9",
-     "name_quote": "Jenny Crinion Neurotherapeutics Group Leader",
-     "tie_quote": "Crinion Lab People",
+     "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab",
+     "at": "2026-12-22T11:30:36+00:00",
+     "sha256": "c4d9ce615bd53f324c718a3e85262886bebb32ca7445dfa61c011ed04212a13c",
+     "name_quote": "Crinion Lab",
+     "tie_quote": "Crinion Lab We are a group of researchers with backgrounds in Speech and Language Therapy, Psychology, and Neuroscience",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-22",
-     "note": "Coordinator ownership review, not independent (retain): Crinion Lab page on the UCL ICN site, a person page under her lab (judgment call: the lab front page was not opened)."
+     "note": "Coordinator ownership review, not independent (retain): Home page of the Crinion Lab, the UCL lab named after them, which they lead; the lab's own people page names them as group leader. Replaces that people page, which the independent audit judged a profile card."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Coordinator ownership review, not independent (retain): Crinion Lab page on the UCL ICN site, a person page under her lab (judgment call: the lab front page was not opened).",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Home page of the Crinion Lab, the UCL lab named after them, which they lead; the lab's own people page names them as group leader. Replaces that people page, which the independent audit judged a profile card.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion",
-    "rejected_url": null,
-    "evidence": {
-     "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion",
-     "sha256": "1bf17a32d25420905673a655cc9620f550c862fecf73ce1448abe9e83a7cd4b9",
-     "source": "web_search_reviewed"
-    }
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
    },
-   "verification_quote": "Jenny Crinion Neurotherapeutics Group Leader",
+   "verification_quote": "Crinion Lab",
    "retained_review": {
     "reviewer": "claude-s3-all-1219-apply",
     "reviewed_on": "2026-12-22",
-    "why": "Owned page names the PI by a short form ('Jenny Crinion Neurotherapeutics Group Leader') the full-name verifier cannot match; official source https://profiles.ucl.ac.uk/6373-jenny-crinion binds it to the registered person ('All experts Prof Jenny CrinionProfile page Profe'). Crinion Lab page on the UCL ICN site, a person page under her lab (judgment call: the lab front page was not opened).",
-    "selected_url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion",
-    "selected_sha256": "1bf17a32d25420905673a655cc9620f550c862fecf73ce1448abe9e83a7cd4b9",
-    "name_quote": "Jenny Crinion Neurotherapeutics Group Leader",
-    "tie_quote": "Crinion Lab People",
+    "why": "Owned page names the PI by a short form ('Crinion Lab') the full-name verifier cannot match; official source https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion binds it to the registered person ('Prof Jenny Crinion Neurotherapeutics Group Leader'). Home page of the Crinion Lab, the UCL lab named after them, which they lead; the lab's own people page names them as group leader. Replaces that people page, which the independent audit judged a profile card.",
+    "selected_url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab",
+    "selected_sha256": "c4d9ce615bd53f324c718a3e85262886bebb32ca7445dfa61c011ed04212a13c",
+    "name_quote": "Crinion Lab",
+    "tie_quote": "Crinion Lab We are a group of researchers with backgrounds in Speech and Language Therapy, Psychology, and Neuroscience",
     "binding_source": {
-     "url": "https://profiles.ucl.ac.uk/6373-jenny-crinion",
-     "sha256": "f0067d6ed58d4cb9fdd3974b1700ed3c588cb7191a91d6da98dfb603ce087a43",
-     "quote": "All experts Prof Jenny CrinionProfile page Profe"
+     "url": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/neurotherapeutics/crinion-lab/crinion-lab-people/jenny-crinion",
+     "sha256": "1bf17a32d25420905673a655cc9620f550c862fecf73ce1448abe9e83a7cd4b9",
+     "quote": "Prof Jenny Crinion Neurotherapeutics Group Leader"
     }
    },
    "preserved_review_on_refresh": true
