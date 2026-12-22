@@ -270,6 +270,458 @@
   "Zhihua Qu"
  ],
  "sample_hash": "8968b423d6fcc3bc",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-all-1219-audit-ucf-websites-r1",
+ "verdicts": [
+  {
+   "name": "Alexander V. Mantzaris",
+   "verdict": "pass",
+   "evidence": "https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/ | quote: \"Associate Professor for Statistics & Data Science\" | Search for his name found only the UCF profile and a bare github.com/mantzaris account with no UCF-naming site, so the no-website reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Ali Siahkoohi",
+   "verdict": "pass",
+   "evidence": "https://alisiahkoohi.github.io/ | quote: \"Laboratory for Uncertainty Quantification and Inference Department of Computer Science University of Central Florida\" | Own homepage that names the lab he leads and his UCF post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Boqing Gong",
+   "verdict": "fail",
+   "evidence": "https://boqinggong.github.io/CV_BGong.pdf | quote: \"Assistant Professor (tenure-track) 08/2015 - 12/2017 ... Department of Computer Science University of Central Florida\" | His own site (boqinggong.github.io, CV on it) names the UCF post, contrary to the row's 'no site naming UCF'; the row should record this homepage (he left UCF 2017, now BU). The UCF-era boqinggong.info copy was not checked (robots).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Charles Hughes",
+   "verdict": "pass",
+   "evidence": "https://sreal.ucf.edu/sreal/people/ | quote: \"Charles E. Hughes, PhD SREAL Co-Director, Pegasus Professor\" | Site of the SREAL lab he co-directs, listing him as lead and his UCF post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Cüneyt Gürcan Akçora",
+   "verdict": "pass",
+   "evidence": "https://cakcora.github.io/ | quote: \"Associate Professor FData Lab, University of Central Florida\" | Own homepage naming his FData Lab and UCF appointments.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Damian Dechev",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20160905101530id_/http://www.cs.ucf.edu/~dechev/ | quote: \"Founder of the Computer Software Engineering - Scalable and Secure Systems (CSE - S3) Lab at UCF\" | Archived own ~dechev homepage, an old personal page that names UCF.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Dirk Reiners",
+   "verdict": "pass",
+   "evidence": "https://www.cs.ucf.edu/~reiners | quote: \"Hello, World!\" | Dead own page now a stub; web search found no other site of his naming UCF (only UCF profiles); page.py refuses live cs.ucf.edu/~ hosts, so the reason holds as far as checkable.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Dr. Narsingh Deo",
+   "verdict": "pass",
+   "evidence": "http://www.cs.ucf.edu/~deo | quote: \"Narsingh Deo Millican Chair Professor Director, Center for Parallel Computation University of Central Florida\" | Old personal ~deo homepage under cs.ucf.edu in his own voice, so it is an own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Dr. Pamela Wisniewski",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20241202074139id_/https://stirlab.org | quote: \"Dr. Pamela Wisniewski and her students at Vanderbilt University (and previously the University of Central Florida)\" | Archived site of the STIR Lab she leads; it prints her UCF past, and she has left UCF, which the rule allows.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Efekan Kokcu",
+   "verdict": "pass",
+   "evidence": "https://www.ece.ucf.edu/person/efekan-kokcu/ | quote: \"UCF ECE profile (new arrival)\" | My search found only UCF profile, quantum-initiative, NC State and LBNL-group pages, no own site; the reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Gavriel Salvendy",
+   "verdict": "pass",
+   "evidence": "http://www.iems.ucf.edu/salvendy/ | quote: \"GAVRIEL SALVEDY University Distinguished Professor College of Engineering and Computer Science, University of Central Florida\" | Own synopsis page under the IEMS host in his own name.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Ghaith Rabadi",
+   "verdict": "pass",
+   "evidence": "https://simulation.ucf.edu/ghaithrabadi/ | quote: \"Ghaith Rabadi. Professor and Director School of Modeling, Simulation and Training\" | Personal site, hosted by the school, in his own name; not a profile card.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Hadi Mardani Kamali",
+   "verdict": "pass",
+   "evidence": "https://www.ece.ucf.edu/~kamali/ | quote: \"Hadi Kamali Assistant Professor, Elec. & Comp. Eng. (ECE) at UCF\" | Old-style ~kamali own homepage under ece.ucf.edu, first person bio.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Hae-Bum Yun",
+   "verdict": "pass",
+   "evidence": "https://www.cecs.ucf.edu/faculty/hae-bum-yun/ | quote: \"none\" | Two searches gave only UCF CECE pages; the old listed address cece.ucf.edu/hae-bum-yun/ is now a 404 on my live fetch, so no site found; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Jakub Tomczak",
+   "verdict": "pass",
+   "evidence": "https://jmtomczak.github.io | quote: \"An associate professor (tenured) in the Institute of Artificial Intelligence at the University of Central Florida\" | Own github.io site naming his UCF post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Janan A. Smither",
+   "verdict": "pass",
+   "evidence": "https://sciences.ucf.edu/psychology/person/janan-smither/ | quote: \"Janan Smither Professor\" | Profile links no outside site and my search found none; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Jialin Liu",
+   "verdict": "pass",
+   "evidence": "https://liujl11git.github.io/ | quote: \"Assistant Professor (Institute of Artificial Intelligence @ UCF) School of Data, Mathematical, and Statistical Sciences\" | Own github.io page with UCF post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Jun Wang",
+   "verdict": "pass",
+   "evidence": "https://www.cass.eecs.ucf.edu/ | quote: \"Computer Systems Architecture and Data Science Laboratory ... Founder About Dr. Jun Wang\" | His own CASS lab site with a founder page for him.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Karthik Gajulapalli",
+   "verdict": "pass",
+   "evidence": "https://www.cs.ucf.edu/person/karthik-gajulapalli/ | quote: \"UCF CS profile only\" | My search found no site of his naming UCF (only the profile and older Simons page); reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Kimia Zamiri Azar",
+   "verdict": "pass",
+   "evidence": "https://www.ece.ucf.edu/~azar/ | quote: \"Kimia Zamiri Azar Assistant Professor, ECE Department, U of Central Florida\" | Own ~azar homepage in first-person site layout, names UCF.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Marianna Pensky",
+   "verdict": "pass",
+   "evidence": "https://sciences.ucf.edu/math/mpensky/ | quote: \"Dr. Marianna Pensky UCF Department of Mathematics ... Welcome\" | Her own page on the math site (Research Interests, publications), not a profile card.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Matthew Mosher",
+   "verdict": "pass",
+   "evidence": "https://mosher.art/about.html | quote: \"Mosher is currently an Associate Professor of Games and Interactive Media at the University of central Florida\" | Own artist portfolio site naming the UCF post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Mel Stanfill",
+   "verdict": "pass",
+   "evidence": "https://melstanfill.com/ | quote: \"MEL STANFILL Professor Texts & Technology Program and Department of English University of Central Florida\" | Own domain site naming UCF post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Mengjie Li",
+   "verdict": "pass",
+   "evidence": "https://simulation.ucf.edu/person/mengjie-li/ | quote: \"UCF SMST profile only\" | My search found only the profile and third-party rating sites; OptiSim lab is Rabadi's; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Mengxin Zheng",
+   "verdict": "pass",
+   "evidence": "https://mxzheng.github.io/ | quote: \"Assistant Professor in UCF's Department of Computer Science (search snippet)\" | Stored copy is a JS 'Unpacking...' shell so I could not read it directly; web search confirms it as her own homepage naming UCF CS.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Mohsen Rakhshan",
+   "verdict": "pass",
+   "evidence": "https://www.ece.ucf.edu/rakhshanlab/ | quote: \"Laboratory for Interaction of Machine and Brain (LIMB) ... at the University of Central Florida\" | LIMB lab site; search and IST page confirm he directs it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Mubarak Shah",
+   "verdict": "pass",
+   "evidence": "https://www.crcv.ucf.edu/person/mubarak-shah/ | quote: \"Mubarak Shah UCF Trustee Chair Professor, Director IAI\" | Page sits on the CRCV center he directs; passes as a group he leads though it is a person card (see pattern).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Ni-Bin Chang",
+   "verdict": "fail",
+   "evidence": "https://stormwater.ucf.edu/ | quote: \"A source for stormwater information supported by the University of Central Florida\" | Search shows he is Director of the Stormwater Management Academy, whose site stormwater.ucf.edu is a group he leads and names UCF, yet the row says no site; right value: https://stormwater.ucf.edu/.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Niels da Vitoria Lobo",
+   "verdict": "fail",
+   "evidence": "https://www.crcv.ucf.edu/person/niels-lobo/ | quote: \"My graduate students reside in the Computer Vision Laboratory\" | His first-person page (CV, own text) on the CRCV site, listed as his home page by the CS directory per search; the row says no homepage. Not a department card, so right value is this page; owner may treat as a center card (same class as Shah).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Patrick Meagher",
+   "verdict": "pass",
+   "evidence": "https://mae.ucf.edu/person/patrickmeagher/ | quote: \"assistant professor ... since August of 2025\" | Search found only UCF profiles and lab brochures not naming him; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Paul Gazzillo",
+   "verdict": "pass",
+   "evidence": "https://www.paulgazzillo.com/ | quote: \"Paul Gazzillo Associate Professor of Computer Science at University of Central Florida\" | Own domain site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Peter A. Hancock",
+   "verdict": "pass",
+   "evidence": "https://peterhancock.ucf.edu/biography/ | quote: \"Peter Hancock Pegasus Professor, Provost's Distinguished Researcher\" | His own personal site (CV, publications) on a ucf.edu subdomain.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Qian Lou",
+   "verdict": "pass",
+   "evidence": "https://www.qlou.org/ | quote: \"Before joining the University of Central Florida as an Assistant Professor\" | Own domain site naming UCF.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Rohith Venkatakrishnan",
+   "verdict": "pass",
+   "evidence": "https://www.cecs.ucf.edu/faculty/rohith-venkatakrishnan/ | quote: \"UCF profile only\" | Search returned only UCF profile pages and Frontiers Loop; no own site found; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Ronald DeMara",
+   "verdict": "pass",
+   "evidence": "https://cal.ucf.edu/contact/ | quote: \"Computer Architecture Laboratory ... Dr. Ronald F. DeMara, Director\" | Contact page of the lab he directs.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Roshan Venkatakrishnan",
+   "verdict": "pass",
+   "evidence": "https://www.cecs.ucf.edu/faculty/roshan-venkatakrishnan/ | quote: \"UCF profile only\" | Search returned UCF profile pages and Loop profiles only; no own site; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Samiul Hasan",
+   "verdict": "pass",
+   "evidence": "https://www.cecs.ucf.edu/shasan/ | quote: \"Predicting Traffic Demand during Hurricane Evacuation ... Publications\" | Group page with his publications and projects at a ~shasan path, first-person research content, so own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Sean Mondesire",
+   "verdict": "fail",
+   "evidence": "https://www.ist.ucf.edu/labs/HAIL | quote: \"Oops, This Page Could Not Be Found! 404\" | The stored copy is a 404 page and live gives 404, so it names neither him nor the lab; search suggests a HAIL page listing him exists elsewhere on ist.ucf.edu, so the capture is wrong; need a good capture.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Shashank Sonkar",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/shashanksonkar | quote: \"describes him as a PhD student at Rice\" | Only own site found is an old Rice-era Google Site not naming UCF; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Shruti Vyas",
+   "verdict": "pass",
+   "evidence": "https://vyas-lab.github.io/ | quote: \"Vyas-lab, AI Initiative, MSE, University of Central Florida\" | Lab site she leads, naming UCF.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Sonia H. Stephens",
+   "verdict": "pass",
+   "evidence": "https://terpsinoe.com/ | quote: \"I am an associate professor of Technical Communication at the University of Central Florida\" | Own domain site naming UCF.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Tong Wu",
+   "verdict": "pass",
+   "evidence": "https://tong-andrew-wu.github.io/ | quote: \"Tong Wu Assistant Professor Department of ECE University of Central Florida\" | Own github.io homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Weiwei Zhan",
+   "verdict": "pass",
+   "evidence": "https://weiwei-zhan.github.io/ | quote: \"GeoSMART@UCF ... GeoSystems Intelligence Lab\" | Github.io site of the group at UCF; I did not separately read who leads it beyond the lab name matching her.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Wenzhong Zhou",
+   "verdict": "pass",
+   "evidence": "https://mae.ucf.edu/person/wenzhong-zhou/ | quote: \"UCF MAE profile\" | Search found only the profile (Scholar, ResearchGate) and no lab led by him; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Wu Lin",
+   "verdict": "pass",
+   "evidence": "https://www.cecs.ucf.edu/faculty/wu-lin/ | quote: \"UCF profile only\" | Search found profiles only, no own site; reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Xin Xin",
+   "verdict": "pass",
+   "evidence": "https://xinx2013.github.io/ | quote: \"Xin CV Assistant Professor ... Fan Li PhD Student\" | Own group homepage with students, names U. of Central Florida.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Xinyu Chen",
+   "verdict": "pass",
+   "evidence": "https://xinychen.github.io/ | quote: \"I am Xinyu Chen, an Assistant Professor at the University of Central Florida (UCF) since January 2026\" | Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Yogesh Rawat",
+   "verdict": "pass",
+   "evidence": "https://v4xlab.github.io | quote: \"Yogesh S. Rawat Associate Professor, IAI, CRCV, University of Central Florida\" | His group site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Yu Fu",
+   "verdict": "pass",
+   "evidence": "https://fuyugt.github.io/ | quote: \"Yu Fu Assistant Professor Computer Science University of Central Florida\" | Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  },
+  {
+   "name": "Zhihua Qu",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20261104231148id_/https://www.ece.ucf.edu/~qu | quote: \"Dr. Zhihua Qu Home Teaching Books Funding Publications\" | Archived old-style ~qu own homepage with his UCF office.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ucf-websites-r1",
+   "seed": "e70b2f9ca2db",
+   "sample_hash": "8968b423d6fcc3bc"
+  }
+ ],
+ "reviewed_at": "2026-12-22T20:10:10Z"
 }
