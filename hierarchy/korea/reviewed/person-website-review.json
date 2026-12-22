@@ -1046,96 +1046,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Smart Microgrid Lab professor page."
   },
   {
-   "person": "Hanseok Ko",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T15:00:35+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Archived 2024 School of Electrical Engineering faculty list gives http://ispl.korea.ac.kr as his homepage; page.py refused the host (robots/opt-out), so no fetch and no archive attempt was made. Listed 1995-2025, retired.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20241009213106id_/http://ee.korea.ac.kr/research/fulltime_faculty.html",
-     "sha256": "2e622759b31a04ab8af81807f429c3637586f81921aa6c9817f2e3ecbc2d3d07",
-     "quote": "고한석(Ko, Hanseok)교수 연구분야 신호처리"
-    }
-   ]
-  },
-  {
-   "person": "Jongsun Park",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T15:00:35+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "site_dead_no_wayback",
-   "reason": "EE faculty list links http://vlsisp.korea.ac.kr; live http times out and https answers a script redirecting to /missing.html; the Wayback capture of 2024-08 is the same empty stub. No other address tried.",
-   "sources": [
-    {
-     "url": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=7",
-     "sha256": "555d9f939a03f8388f88400c917d9f9b65ffc395e208e33474a674e43f57a8fa",
-     "quote": "Homepage http://vlsisp.korea.ac.kr"
-    }
-   ]
-  },
-  {
-   "person": "Inkyu Lee",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T15:00:35+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "EE faculty list links http://wireless.korea.ac.kr; live fetch and the Wayback capture both return only a human-verification challenge page.",
-   "sources": [
-    {
-     "url": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=6",
-     "sha256": "795b97b47ff6099c92639e18ade8d03e2cec5c6d7e67e3ad9cbb77326bdecda1",
-     "quote": "Homepage http://wireless.korea.ac.kr"
-    },
-    {
-     "url": "https://web.archive.org/web/20260819211630id_/http://wireless.korea.ac.kr",
-     "sha256": "372c7a6e72ee0c5852a94499dcd5a0464f30761d41a4a2d125f81753cf05fd5b",
-     "quote": "Please prove that you are human."
-    }
-   ]
-  },
-  {
-   "person": "Hyunhwan Jeong",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T15:00:35+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Read the Korea University smart-car project page listing him under Control and Instrumentation Engineering; no homepage printed. One web search (Korean name + 세종 제어계측공학과 + homepage) found no page of his.",
-   "sources": [
-    {
-     "url": "https://smart-car.korea.ac.kr/smart-car/9251/subview.do",
-     "sha256": "3a89c2839be60a4819dc65e9a3f1cd7425c75d77e3bc1efb99fc89032a612d17",
-     "quote": "정현환 Hyunhwan Jeong 고려대학교 과학기술대학 제어계측공학과"
-    }
-   ]
-  },
-  {
-   "person": "Byoung-Kyong Min",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T15:00:35+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "site_dead_no_wayback",
-   "reason": "Brain and Cognitive Engineering faculty list links http://min.korea.ac.kr/; live fetch timed out (no answer) and two Wayback look-ups returned no capture. One web search (English name + Min Lab) shows he has since moved to Seoul National University (min.snu.ac.kr), not read.",
-   "sources": [
-    {
-     "url": "https://info.korea.edu/en_info/about/fulltime_brain.do",
-     "sha256": "6f0c60216ee68eb9be6fa5dc16472785246f675156f07273612e493c6561f6b6",
-     "quote": "http://min.korea.ac.kr/ Min Lab"
-    }
-   ]
-  },
-  {
    "person": "Lynn Choi",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -1148,28 +1058,6 @@
    "reason": "Coordinator ownership review, not independent (retain): The School of EE faculty list entry for Lynn Choi (최린) prints Homepage http://it.korea.ac.kr. The live site is now a script-only shell that the kit reads as empty, so the 2023-12 archived copy is used: it is the Indoor Positioning Laboratory, which names 최린 교수 연구팀 (Prof. Lynn Choi's team) and gives a Korea University address."
   },
   {
-   "person": "Sun Kyong Lee",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T15:50:27+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the School of Media & Communication full-time faculty page for 이선경 (Sun Kyong Lee), mediacom.korea.ac.kr/professor/fulltime_view.html?no=35: its homepage button links to her Google Scholar profile, and no other own or lab site is linked. Searches run 2026-12-22: \"Sun Kyong Lee\" Korea University media communication homepage, and a second English query by the sweep worker; they found only a Kansas lab-affiliate page (hmc.ku.edu, not her site), a Rutgers news item and the robots-blocked pure.korea.ac.kr profile.",
-   "sources": [
-    {
-     "url": "https://mediacom.korea.ac.kr/professor/fulltime_view.html?no=35&page=",
-     "sha256": "fe2dc811d5b9eefb0999d2844ff7f3a8c0809ccba407ea5d2d9f3d51f1754a82",
-     "quote": "이선경 직위교수 관심 분야인간-기계 커뮤니케이션(Human-Machine Communication)"
-    },
-    {
-     "url": "https://hmc.ku.edu/people/sun-kyong-sunny-lee",
-     "sha256": "019dbe3d61a1e6f5d5492adf6e1b213049040d51e3ce929757d1fe5b1291f183",
-     "quote": "Sun Kyong (Sunny) Lee Professor, Korea University Lab Affiliate"
-    }
-   ]
-  },
-  {
    "person": "Dooho Choi",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -1180,23 +1068,6 @@
    "name_quote": "Dr. Dooho Choi (최두호)",
    "tie_quote": "Currently a Professor at Korea University Sejong in Korea since 2021",
    "reason": "Coordinator ownership review, not independent (retain): The Korea University Sejong faculty directory entry for 최두호 (Dept of AI Cyber Security, Professor) gives his homepage as sites.google.com/view/celabatory/home, the Cryptographic Engineering Laboratory. The lab's Members page lists him first and states he has been a Professor at Korea University Sejong since 2021. The Members page is retained because the lab's home page names him only through a contact address."
-  },
-  {
-   "person": "Changyong Lee",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T15:50:27+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the Department of Public Administration full-time faculty list (kupa.korea.ac.kr/ko/professor/fulltime.do, list of all) and his own profile there (articleNo=302956): the profile gives title, research fields, degrees, career and publications but links no homepage or lab site. Searches run 2026-12-22: 이창용 고려대학교 행정학과 교수 홈페이지; \"Changyong Lee\" \"Technology Opportunity Discovery\" lab Korea University; \"Innovation and Policy Analytics\" LAB Korea University Changyong Lee; 이창용 교수 고려대 행정학과 기술경영 연구실 lab (korea.ac.kr only). None found a site of his; a co-author's CV names lab names but no address. pure.korea.ac.kr is robots-blocked.",
-   "sources": [
-    {
-     "url": "https://kupa.korea.ac.kr/ko/professor/fulltime.do?mode=view&articleNo=302956&article.offset=0&articleLimit=200",
-     "sha256": "0d3b1ba920bcddde814e3268b030696539481fd1cd4bbd5caf4308b955bdbdda",
-     "quote": "이창용 (Changyong Lee)"
-    }
-   ]
   },
   {
    "person": "Seong-Whan Lee",
@@ -1257,91 +1128,6 @@
    "name_quote": "Sung Woo Chung",
    "tie_quote": "SoC(System on Chip) & Microprocessor Research Laboratory, Korea University",
    "reason": "Coordinator ownership review, not independent (retain): Official CSE row prints SMRL site beside him; live host unreachable, archived 2024-06 copy names him and Korea University."
-  },
-  {
-   "person": "Hyogon Kim",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:33:29+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "site_dead_no_wayback",
-   "reason": "Official info.korea.edu row prints http://widen.korea.ac.kr; live fetch failed (status -1); Wayback copy 2024-07-06 returned an empty page (0 chars), so no readable content naming him.",
-   "sources": [
-    {
-     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=10",
-     "sha256": "c5aa52873de9ca67d7cd905b70037270d5696a14dcb758e91fb26971d2f74596",
-     "quote": "http://widen.korea.ac.kr"
-    }
-   ]
-  },
-  {
-   "person": "ChangHun Kim",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:33:29+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Chang-Hun Kim\" Korea University graphics lab homepage; no personal or lab site found (only DBLP/csauthors-type pages; media.korea.ac.kr is JungHyun Han's lab).",
-   "sources": [
-    {
-     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
-     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
-     "quote": "그래픽스 김창헌"
-    }
-   ]
-  },
-  {
-   "person": "WonGyu Lee",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:33:29+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Won Gyu Lee\" Korea University computer science homepage; only DBLP/csauthors/Pure listings, no own site.",
-   "sources": [
-    {
-     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
-     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
-     "quote": "정보.컴퓨팅 이원규"
-    }
-   ]
-  },
-  {
-   "person": "Hyuck YOO",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:33:29+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Hyuck Yoo\" Korea University operating systems lab homepage; found only ss.korea.ac.kr, which is another professor's lab (Gyeongsik Yang), not his.",
-   "sources": [
-    {
-     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
-     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
-     "quote": "운영체제 유혁"
-    }
-   ]
-  },
-  {
-   "person": "SungDeok Cha",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:33:29+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "Not on the current info.korea.edu CSE/AI faculty listings (all pages read, offsets 0-40); only appears in an older graduate lab list. One web search: \"Sung Deok Cha\" Korea University software homepage; a VinUni profile says professor at Korea University 2008-2025, now emeritus; researchr lists dependable.korea.ac.kr, whose live and Wayback fetches returned nothing.",
-   "sources": [
-    {
-     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
-     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
-     "quote": "고신뢰소프트웨어 차성덕"
-    }
-   ]
   },
   {
    "person": "Younggeun KIM",
@@ -1414,74 +1200,6 @@
    "name_quote": "Seoung Bum Kim (김성범)",
    "tie_quote": "School of Industrial Management Engineering Korea University",
    "reason": "Coordinator ownership review, not independent (retain): DMQA lab site (professor page) found by search; names him as Professor, School of Industrial Management Engineering, Korea University."
-  },
-  {
-   "person": "Jungbeom Lee",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:45:28+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Read the official CSE listing row (no lab link, only a personal mail address); one web search '\"Jungbeom Lee\" Korea University computer science homepage OR lab' found no page for this name.",
-   "sources": [
-    {
-     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=20",
-     "sha256": "36b629ce1b8bdc4c1c6984976e6d8a4b8cc6c01a90ef838d26a4478158be861f",
-     "quote": "Jungbeom Lee"
-    }
-   ]
-  },
-  {
-   "person": "Hyunseok Seo",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:45:28+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Read the official AI department listing (no link on his row); one web search '\"Hyunseok Seo\" Korea University artificial intelligence homepage OR lab' found only a different Hyunseok Seo (KAIST/Stanford).",
-   "sources": [
-    {
-     "url": "https://info.korea.edu/en_info/about/fulltime_ai.do",
-     "sha256": "07d6308917525464c08d3d5c8e32af30e47c9ccc1a09469b6e25dec263b8c1f6",
-     "quote": "Hyunseok Seo"
-    }
-   ]
-  },
-  {
-   "person": "Seong-Jun Oh",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:45:28+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Read the official gss faculty page (no link on his row); one web search '\"Seong-Jun Oh\" Korea University School of Cybersecurity homepage OR lab' found no page for him.",
-   "sources": [
-    {
-     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
-     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
-     "quote": "Seong-Jun Oh"
-    }
-   ]
-  },
-  {
-   "person": "Hun-Yeong Kwon",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:45:28+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the official gss faculty page (no link on his row); one web search '\"Hun-Yeong Kwon\" Korea University School of Cybersecurity homepage OR lab' found nothing.",
-   "sources": [
-    {
-     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
-     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
-     "quote": "Hun-Yeong Kwon"
-    }
-   ]
   },
   {
    "person": "Tae-Eui Kam",
@@ -1616,40 +1334,6 @@
    "reason": "Coordinator ownership review, not independent (retain): AIDA Lab site, professor page."
   },
   {
-   "person": "Hongchul Lee",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:58:38+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read ie.korea.edu faculty listing (prints no homepage). Web search \"Hongchul Lee\" Korea University industrial management engineering homepage OR lab returned no page of his own.",
-   "sources": [
-    {
-     "url": "https://ie.korea.edu/ie_en/faculty/faculty.do",
-     "sha256": "8d6c0da154a58025b842109ddc54e6abe637675eae370109aff26fb1f20068f3",
-     "quote": "Hongchul Lee Professor Research Areas : Information Network"
-    }
-   ]
-  },
-  {
-   "person": "Minho Jo",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T16:58:38+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Read the bio PDF naming his post; two web searches (\"Minho Jo\" Korea University Sejong homepage OR lab; 조민호 고려대학교 세종 컴퓨터융합소프트웨어학과 Minho Jo 연구실) found no page of his.",
-   "sources": [
-    {
-     "url": "https://stem.elearning.unipd.it/pluginfile.php/819117/mod_resource/content/2/20240312_MinhoJo.pdf",
-     "sha256": "38bf75cd5ca93219b6af38626cb9e27318fdaa22060816c29b333b18164c4c20",
-     "quote": "He is the Full Professor with the Department of Computer Convergence Software, Korea"
-    }
-   ]
-  },
-  {
    "person": "Wonzoo Chung",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -1672,23 +1356,6 @@
    "name_quote": "Sung-Gi Min",
    "tie_quote": "hcl People Professor Sung-Gi Min Office: 고려대학교 우정정보관 305호 E-mail:",
    "reason": "Coordinator ownership review, not independent (retain): Own homepage linked from the official page. Archived copy of the published address, because the live host does not answer our reader."
-  },
-  {
-   "person": "Jooyoung Park",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T17:18:58+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "His recorded period at Korea University (Sejong, Control & Instrumentation Engineering) ends in 2023. Read the department's current faculty page on smart-car.korea.ac.kr: he is no longer listed and no homepage is printed for him. The Graduate School of Convergence Science faculty page that a search showed listing him (sejong.korea.ac.kr/mbshome/mbs/convergence/subview.do?id=convergence_020102000000) now answers 404 and has no archived copy (CDX checked 2026-12-22); the old department site sejongold.korea.ac.kr is barred to us by robots. Searches run 2026-12-22: 박주영 고려대학교 세종 제어계측공학과 교수 연구실; 박주영 교수 제어계측 고려대학교 세종 홈페이지 (korea.ac.kr only); plus one English query by the sweep worker. None found a site of his.",
-   "sources": [
-    {
-     "url": "https://smart-car.korea.ac.kr/smart-car/9251/subview.do",
-     "sha256": "3a89c2839be60a4819dc65e9a3f1cd7425c75d77e3bc1efb99fc89032a612d17",
-     "quote": "고려대학교 과학기술대학 제어계측공학과"
-    }
-   ]
   },
   {
    "person": "Won-Ki Jeong",
@@ -1799,108 +1466,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Archived 2026 copy of the IA&AI SecLab Google Site, led by Prof. HeeSeok Kim, Korea University Sejong Campus; the department labs page (archived) names him for this lab and links it. Sejong campus post."
   },
   {
-   "person": "Jong In Lim",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:14:24+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "Official list prints http://faculty.korea.ac.kr/jilim. Archived captures of that address (2024-08-17 and 2016-07-03) are empty pages; live address times out. This is the school faculty-directory host, no own site read.",
-   "sources": [
-    {
-     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
-     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
-     "quote": "Jong In Lim"
-    }
-   ]
-  },
-  {
-   "person": "Wonjun Lee",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:14:24+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "Official list prints http://netlab.korea.ac.kr. The archived capture (2020-02-10) is an empty page; an older-capture request (to 2016) returned no 200 capture; live address does not answer.",
-   "sources": [
-    {
-     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
-     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
-     "quote": "Wonjun Lee"
-    }
-   ]
-  },
-  {
-   "person": "Seungjoo Kim",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:14:24+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "Official list prints http://www.kimlab.net. Archived captures (2026-09-04 and 2019-12-06) are empty pages with no text or links; live address does not answer.",
-   "sources": [
-    {
-     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
-     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
-     "quote": "Seungjoo Kim"
-    }
-   ]
-  },
-  {
-   "person": "Junseok Kim",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:14:24+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "Official math profile prints homepage http://math.korea.ac.kr/~cfdkim/. Archived captures (2021-05-19 and 2016-06-03) read as empty pages; live address does not answer.",
-   "sources": [
-    {
-     "url": "https://math.korea.edu/math_en/people/faculty.do?article.offset=0&articleLimit=200&articleNo=73472&mode=view",
-     "sha256": "ce2d27be7d4cb3d76d6752ce7a9b2a3bbb9a8bfff2ce341593faa87e38dac417",
-     "quote": "Homepage http://math.korea.ac.kr/~cfdkim/"
-    }
-   ]
-  },
-  {
-   "person": "Seungsang Oh",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:14:24+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "site_dead_no_wayback",
-   "reason": "Official math profile prints homepage http://math.korea.ac.kr/~soh. Archived lookup for that address (and with trailing slash) found no 200 capture; live address does not answer.",
-   "sources": [
-    {
-     "url": "https://math.korea.edu/math_en/people/faculty.do?mode=view&articleNo=73467&article.offset=0&articleLimit=200",
-     "sha256": "37963033b0d5364288a767ccabc54f728bf7845d6e44e7e615bb24673d855a6d",
-     "quote": "Homepage http://math.korea.ac.kr/~soh"
-    }
-   ]
-  },
-  {
-   "person": "Taesu Cheong",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:14:24+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "site_dead_no_wayback",
-   "reason": "Address http://savanna.korea.ac.kr/wp/?p=65 was given for this person in the batch (not printed on the stored profile page). Archived lookups for that page and for http://savanna.korea.ac.kr (root) found no 200 capture; live address does not answer.",
-   "sources": [
-    {
-     "url": "https://ie.korea.edu/ie_en/faculty/faculty.do",
-     "sha256": "8d6c0da154a58025b842109ddc54e6abe637675eae370109aff26fb1f20068f3",
-     "quote": "Taesu Cheong Associate Professor"
-    }
-   ]
-  },
-  {
    "person": "HyeongYeop Kang",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -1923,23 +1488,6 @@
    "name_quote": "Seungryong Kim, Associate Professor, Ph.D.",
    "tie_quote": "Assistant Professor in Korea University, Seoul, Korea (2020.03 - 2024.02)",
    "reason": "Coordinator ownership review, not independent (retain): Read live: his own KAIST CVLAB lab site prints his Korea University posts 2020.03-2024.07 (left Aug 2024); retained as the lab he leads per owner rule for departed PIs."
-  },
-  {
-   "person": "Seongbin Park",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:39:16+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the info.korea.edu CSE card for Seongbin Park (mode=view, articleNo=255771): prints Hypermedia Lab. and a korea.ac.kr address but no website link. One web search: \"Seongbin Park\" Korea University Hypermedia Lab homepage OR lab; it returned only DBLP and a scholar.korea.ac.kr repository record, no own or lab site. Nothing else tried.",
-   "sources": [
-    {
-     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=view&articleNo=255771&article.offset=30&articleLimit=10",
-     "sha256": "13acf5c304d491b88693fc725abbc8e8819d8d6be7fe46a098f534b271d3962e",
-     "quote": "Seongbin Park E-mail"
-    }
-   ]
   },
   {
    "person": "Sungjoon Choi",
@@ -1978,14 +1526,110 @@
    "reason": "Coordinator ownership review, not independent (retain): Different person from Choi(A): official lab list names Robot Intelligence Lab = SungJoon Choi(A) and AI Imaging Lab = SungJoon Choi(B); aii site says ex-Google Research, Stanford PhD 2015; its contact card matches the separate AI faculty card 769901. Not a duplicate."
   },
   {
+   "person": "Hyunseok Seo",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://impel.korea.ac.kr/members/principal-investigator",
+   "sha256": "e608f87c7e2f608e499ea70a2027476a8dfb6b612711a9b5f9251133ceab4408",
+   "name_quote": "PRINCIPAL INVESTIGATOR (PI) Seo, Hyunseok",
+   "tie_quote": "Department of Artificial Intelligence, College of Informatics, Korea University",
+   "reason": "Coordinator ownership review, not independent (retain): IMPEL lab Google Site names him PI with the Korea University AI post since 2025-09 (audit hint verified by reading the page). Official AI list prints no link."
+  },
+  {
+   "person": "Jong In Lim",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://faculty.korea.ac.kr/kufaculty/jilim/index.do",
+   "sha256": "ea699219a7f85b9283aad3be2536c21ccbb89d9c16928112b1942dccb6abb416",
+   "name_quote": "Name : Jong In Lim",
+   "tie_quote": "Graduate School of Information Security",
+   "reason": "Coordinator ownership review, not independent (retain): Official gss faculty list prints http://faculty.korea.ac.kr/jilim; that address (https, kufaculty/jilim) answers 200 with his own page naming the Graduate School of Information Security. Earlier reason (empty Wayback) was wrong: the live https kufaculty path works."
+  },
+  {
+   "person": "Wonjun Lee",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20180902230308id_/http://netlab.korea.ac.kr/wlee/wlee-kor.htm",
+   "sha256": "3a4a20919b22cdcb5b289098ce429708811c2cb4b1befede1e571cded6f86d42",
+   "name_quote": "Professor Wonjun Lee, Ph.D.",
+   "tie_quote": "School of Information Security Korea University",
+   "reason": "Coordinator ownership review, not independent (retain): Archived own page under the NetLab host (2018 capture) prints his post at the School of Information Security, Korea University; official gss list prints the netlab host. Live host times out; kufaculty/wlee is 404."
+  },
+  {
+   "person": "Seungjoo Kim",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://sites.google.com/view/seceng/",
+   "sha256": "5915bf56357fb7cac292e3c6083675dd620ebbb884c66d0f94274202ce27fd9a",
+   "name_quote": "S.A.N.E. LAB. (Security Automation aNd Engineering LABoratory",
+   "tie_quote": "www.KimLab.net or KimLab.korea.ac.kr",
+   "reason": "Coordinator ownership review, not independent (retain): Official gss list prints www.kimlab.net (robots-refused here). The SANE Lab Google Site states its lab is KIM Lab at www.KimLab.net / KimLab.korea.ac.kr and is the lab site he leads (found by web search \"Seungjoo Kim\" Korea University cybersecurity lab homepage). Page prints no explicit post sentence; tie is the korea.ac.kr lab address."
+  },
+  {
+   "person": "Jongsun Park",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://faculty.korea.ac.kr/kufaculty/jongsun/index.do",
+   "sha256": "2be9d28897d637eef75065f2486f38e9cb1179b1418f2117bd0d0857df84952b",
+   "name_quote": "Professor Jongsun Park",
+   "tie_quote": "Professor, School of Electrical Engineering, Korea University",
+   "reason": "Coordinator ownership review, not independent (retain): Own kufaculty personal page (audit hint verified): prints his School of Electrical Engineering post and publications. vlsisp.korea.ac.kr is dead (timeout) but this page exists."
+  },
+  {
+   "person": "Junseok Kim",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://mathematicians.korea.ac.kr/cfdkim/",
+   "sha256": "5ab9463f416170b6a0f2a1fcd36737f7d25f22dab44df128747e97869305b86a",
+   "name_quote": "Welcome Junseok Kim",
+   "tie_quote": "고려대학교 수학과 과학계산 연구실입니다",
+   "reason": "Coordinator ownership review, not independent (retain): The math profile prints math.korea.ac.kr/~cfdkim/ (dead). Web search \"Junseok Kim Korea University mathematics cfdkim homepage\" found the same-named WordPress site now at mathematicians.korea.ac.kr/cfdkim, which says it is the Korea University math Scientific Computing lab and welcomes Junseok Kim (Ph.D. advisor Lowengrub). Same path name cfdkim."
+  },
+  {
+   "person": "Seungsang Oh",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://sites.google.com/view/seungsangoh/",
+   "sha256": "c041428b2d634f79370c95b5beca262e036775f071eb33832c86687b259ade46",
+   "name_quote": "Seungsang Oh Professor",
+   "tie_quote": "Department of Mathematics, Korea University",
+   "reason": "Coordinator ownership review, not independent (retain): Math profile prints math.korea.ac.kr/~soh (dead, no Wayback). Web search \"Seungsang Oh Korea University mathematics knot theory homepage\" found his Google Site, which names him Professor, Department of Mathematics, Korea University and links the DLmath Lab."
+  },
+  {
+   "person": "Taesu Cheong",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://savanna.korea.ac.kr/professor",
+   "sha256": "e7f35d27fccbbdfdab5d43307d07f75043721b47d1ba45f8b0e38eddd63943df",
+   "name_quote": "CHEONG, Taesu (정태수)",
+   "tie_quote": "Professor, School of Industrial and Management Engineering",
+   "reason": "Coordinator ownership review, not independent (retain): IE lab page 12 (Supply Chain & Value Network Analytics Lab) prints Homepage http://savanna.korea.ac.kr; host root is live (200) and /professor is his profile in the SaVAnNA lab site. Only the old /wp/?p=65 path was dead (audit hint verified)."
+  },
+  {
    "person": "Hyeoncheol Kim",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:59:26+00:00",
+   "at": "2026-12-22T19:53:12+00:00",
    "decision": "absence",
    "url": null,
    "reason_code": "host_blocked_by_robots",
-   "reason": "Official info.korea.edu faculty row prints https://ini.korea.ac.kr as the lab homepage; the fetch tool refused the host (robots/opt-out), so the site could not be read and no archived copy is used for a robots-excluded host. Previous discovery reason re-checked against the official page; no web search needed since the official page settles the address.",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Official info.korea.edu CSE listing row prints https://ini.korea.ac.kr as his lab homepage (Intelligence aNd Informatics Lab, info.korea.edu labintro_cs lists it with a Go to Website link). page.py live on ini.korea.ac.kr: refused (robots/opt-out); not worked around. kufaculty ids hkim, hchkim not found (404). Web search \"Hyeoncheol Kim\" Korea University lab homepage: no other site.",
    "sources": [
     {
      "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=10",
@@ -1993,6 +1637,307 @@
      "quote": "https://ini.korea.ac.kr"
     }
    ]
+  },
+  {
+   "person": "Hongchul Lee",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. ie.korea.edu laboratory7.do (Information Network Lab) prints Homepage http://infornet.korea.ac.kr under Professor Hongchul Lee; page.py live on that host is refused (robots/opt-out). kufaculty hclee 404. Audit hint verified. Prior reason (profile_only) ignored the lab listing.",
+   "sources": [
+    {
+     "url": "https://ie.korea.edu/ie_en/faculty/laboratory7.do",
+     "sha256": "c5309896bbdef774d58a666065b5950cab99f578ecf0475d8720b9b012d2504e",
+     "quote": "Homepage http://infornet.korea.ac.kr"
+    }
+   ]
+  },
+  {
+   "person": "Hanseok Ko",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Archived (2024) EE faculty list prints http://ispl.korea.ac.kr as his homepage; page.py live refused it (robots/opt-out). Web search \"Hanseok Ko Korea University ISPL\" shows he directed ISPL and has recently moved to The Catholic University of America (Multimodal AI Lab); kufaculty hsko 404.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20241009213106id_/http://ee.korea.ac.kr/research/fulltime_faculty.html",
+     "sha256": "2e622759b31a04ab8af81807f429c3637586f81921aa6c9817f2e3ecbc2d3d07",
+     "quote": "http://ispl.korea.ac.kr"
+    }
+   ]
+  },
+  {
+   "person": "Hyogon Kim",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Official info.korea.edu CSE row prints http://widen.korea.ac.kr. page.py live: no answer (status -1) today; earlier Wayback capture (2024-07-06) was an empty page. Site root is the printed address itself. kufaculty hyogon, hkim 404. Web search \"Hyogon Kim\" Korea University WIDEN lab: nothing.",
+   "sources": [
+    {
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=10",
+     "sha256": "c5aa52873de9ca67d7cd905b70037270d5696a14dcb758e91fb26971d2f74596",
+     "quote": "http://widen.korea.ac.kr"
+    }
+   ]
+  },
+  {
+   "person": "Inkyu Lee",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. EE faculty list prints Homepage http://wireless.korea.ac.kr; live host (checked again today) and the Wayback capture both return only a human-verification page. kufaculty ids inkyu, ilee, inkyulee, iklee, leeinkyu 404. Search \"Inkyu Lee Korea University wireless communications lab\" and a faculty.korea.ac.kr-restricted search found only profiles.",
+   "sources": [
+    {
+     "url": "https://ee.korea.ac.kr/eng/research/fulltime_faculty.html?gubun=6",
+     "sha256": "795b97b47ff6099c92639e18ade8d03e2cec5c6d7e67e3ad9cbb77326bdecda1",
+     "quote": "Homepage http://wireless.korea.ac.kr"
+    },
+    {
+     "url": "https://web.archive.org/web/20260819211630id_/http://wireless.korea.ac.kr",
+     "sha256": "372c7a6e72ee0c5852a94499dcd5a0464f30761d41a4a2d125f81753cf05fd5b",
+     "quote": "Please prove that you are human."
+    }
+   ]
+  },
+  {
+   "person": "ChangHun Kim",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Appears only in the older graduate lab list (Graphics lab); absent from current info.korea.edu CSE/AI lists and from info.korea.edu labintro_cs lab list. kufaculty chkim 404. Web search in Korean \"김창헌 고려대학교 컴퓨터학과 그래픽스 연구실\": no page. Likely retired.",
+   "sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "그래픽스 김창헌"
+    }
+   ]
+  },
+  {
+   "person": "WonGyu Lee",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Only in the older graduate lab list; not in current CSE listings or the labintro_cs lab list. kufaculty wglee 404. Web search \"이원규 고려대학교 컴퓨터학과 교수 연구실 홈페이지\": no lab page.",
+   "sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "정보.컴퓨팅 이원규"
+    }
+   ]
+  },
+  {
+   "person": "SungDeok Cha",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Only in the older graduate lab list; kufaculty sdcha 404. Web search \"차성덕 고려대학교 컴퓨터학과 교수 정년\": a VinUni bio snippet says he was a Korea University professor 2008-2025 and is now emeritus (snippet not fetched). No own site found.",
+   "sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "고신뢰소프트웨어 차성덕"
+    }
+   ]
+  },
+  {
+   "person": "Hyuck YOO",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Only in older graduate lab list (OS lab). info.korea.edu labintro_cs lists os.korea.ac.kr and ai.korea.ac.kr/~yook/ (unlabelled owners); os.korea.ac.kr answers 200 but with no text (script-rendered), ai.korea.ac.kr/~yook/ does not answer. kufaculty hyuckyoo 404. Search \"Hyuck Yoo Korea University operating systems lab homepage\": no page naming him.",
+   "sources": [
+    {
+     "url": "https://cs.korea.ac.kr/cs/board/notice_grad.do?articleNo=301272&attachNo=203423&mode=download&totalBoardNo=&totalNoticeYn=",
+     "sha256": "7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4",
+     "quote": "운영체제 유혁"
+    }
+   ]
+  },
+  {
+   "person": "Seongbin Park",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. info.korea.edu CSE card prints Hypermedia Lab. with no link; labintro_cs lab list read (no Hypermedia lab); kufaculty sbpark 404. Search \"Seongbin Park Korea University Hypermedia Lab\": no lab site.",
+   "sources": [
+    {
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=view&articleNo=255771&article.offset=30&articleLimit=10",
+     "sha256": "13acf5c304d491b88693fc725abbc8e8819d8d6be7fe46a098f534b271d3962e",
+     "quote": "Seongbin Park E-mail"
+    }
+   ]
+  },
+  {
+   "person": "Jungbeom Lee",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Official CSE row has no lab link; not in labintro_cs list; kufaculty jblee 404. Search \"Jungbeom Lee Korea University computer science homepage\" returned a same-named SNU PhD student page (jbeomlee93.github.io) from before his KU post; not shown to name Korea University, so not accepted.",
+   "sources": [
+    {
+     "url": "https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=20",
+     "sha256": "36b629ce1b8bdc4c1c6984976e6d8a4b8cc6c01a90ef838d26a4478158be861f",
+     "quote": "Jungbeom Lee"
+    }
+   ]
+  },
+  {
+   "person": "Seong-Jun Oh",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. gss list row has no link; sec.korea.ac.kr lab_intro list (11 labs) names no Oh; kufaculty sjoh 404. Search \"Seong-Jun Oh Korea University cybersecurity wireless communications lab\": no page.",
+   "sources": [
+    {
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "Seong-Jun Oh"
+    }
+   ]
+  },
+  {
+   "person": "Hun-Yeong Kwon",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. gss list row has no link; sec lab list names no Kwon; kufaculty hykwon 404. Search \"Hun-Yeong Kwon OR 권헌영 고려대학교 정보보호대학원 교수 홈페이지\": only a newspaper byline.",
+   "sources": [
+    {
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "Hun-Yeong Kwon"
+    }
+   ]
+  },
+  {
+   "person": "Changyong Lee",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Read the Public Administration faculty profile (no link); kufaculty cylee 404. Search \"Changyong Lee Korea University public administration homepage lab\": none.",
+   "sources": [
+    {
+     "url": "https://kupa.korea.ac.kr/ko/professor/fulltime.do?mode=view&articleNo=302956&article.offset=0&articleLimit=200",
+     "sha256": "0d3b1ba920bcddde814e3268b030696539481fd1cd4bbd5caf4308b955bdbdda",
+     "quote": "이창용 (Changyong Lee)"
+    }
+   ]
+  },
+  {
+   "person": "Sun Kyong Lee",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. mediacom faculty profile prints no site; kufaculty sunnylee 404. Search \"Sun Kyong Lee Korea University School of Media Communication lab website\": only a University of Kansas HMC Lab page (not her lab) naming her a Korea University affiliate.",
+   "sources": [
+    {
+     "url": "https://mediacom.korea.ac.kr/professor/fulltime_view.html?no=35&page=",
+     "sha256": "fe2dc811d5b9eefb0999d2844ff7f3a8c0809ccba407ea5d2d9f3d51f1754a82",
+     "quote": "이선경 직위교수 관심 분야인간-기계 커뮤니케이션(Human-Machine Communication)"
+    }
+   ]
+  },
+  {
+   "person": "Jooyoung Park",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Sejong Control & Instrumentation Engineering; kufaculty jypark 404; search \"Jooyoung Park Korea University Sejong control instrumentation homepage\": none naming him. control.korea.ac.kr is an EE Seoul lab not shown to be his.",
+   "sources": [
+    {
+     "url": "https://smart-car.korea.ac.kr/smart-car/9251/subview.do",
+     "sha256": "3a89c2839be60a4819dc65e9a3f1cd7425c75d77e3bc1efb99fc89032a612d17",
+     "quote": "고려대학교 과학기술대학 제어계측공학과"
+    }
+   ]
+  },
+  {
+   "person": "Hyunhwan Jeong",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Smart-car page lists him in Control & Instrumentation Engineering; Advanced Robotics Lab Google Site lists him only as a member (PI is another professor); kufaculty hjeong 404. Search \"Hyunhwan Jeong Korea University control and instrumentation engineering Sejong homepage\": none.",
+   "sources": [
+    {
+     "url": "https://smart-car.korea.ac.kr/smart-car/9251/subview.do",
+     "sha256": "3a89c2839be60a4819dc65e9a3f1cd7425c75d77e3bc1efb99fc89032a612d17",
+     "quote": "정현환 Hyunhwan Jeong 고려대학교 과학기술대학 제어계측공학과"
+    }
+   ]
+  },
+  {
+   "person": "Byoung-Kyong Min",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20240525013731id_/http://min.korea.ac.kr/",
+   "sha256": "8c33c6c26a8839e65ae4c2b8d98aa659bba5cd53b4280ba572b5654cce58b801",
+   "name_quote": "민병경 (Byoung-Kyong Min)",
+   "tie_quote": "고려대학교 뇌공학과 정교수",
+   "reason": "Coordinator ownership review, not independent (retain): Official brain-engineering list prints http://min.korea.ac.kr/ Min Lab; the live host times out, but one Wayback capture (2024-05-25) of that root shows the Min Lab site naming him as full professor of Brain & Cognitive Engineering, Korea University. Earlier site_dead_no_wayback was wrong. Web search shows he has since moved to SNU (min.snu.ac.kr); the archived KU-era page is what counts."
+  },
+  {
+   "person": "Minho Jo",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T19:53:12+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20260520191602id_/http://iot.korea.ac.kr/Members.html",
+   "sha256": "64bd9e9df48c7c6de32a2e44c0c5385dfabef2834501e7ecb2d7a26c0785d2f0",
+   "name_quote": "Professor Minho Jo (조민호 교수)",
+   "tie_quote": "Lab. Chief Professor Professor Minho Jo",
+   "reason": "Coordinator ownership review, not independent (retain): Archived Members page (2026-05-20) of the Sejong lab host iot.korea.ac.kr lists him as Lab Chief Professor; the same host root (Wayback 2025-09) names the Department of Computer Convergence Software, Sejong, 2021 Korea University. The members page itself prints no school sentence; his post here is from the bio PDF. Audit hint verified. Live host times out; no kufaculty id found (mhjo 404). Earlier no_web_presence_found was wrong."
   }
  ]
 }
