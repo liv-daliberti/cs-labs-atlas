@@ -501,6 +501,458 @@
   "Ziwei Wang"
  ],
  "sample_hash": "4687e8f53cc7ec4a",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-all-1219-audit-ntu-r5",
+ "verdicts": [
+  {
+   "name": "Alton Chua",
+   "verdict": "fail",
+   "evidence": "Search found own homepage https://www3.ntu.edu.sg/home/altonchua/This%20is%20home.htm titled 'Dr Alton Chua', Associate Professor, Wee Kim Wee School, Nanyang Technological University (kit refuses www3, so I could not open it). The row only cites blocked dr.ntu profile; the own site was missed. Correct: record that URL (site blocked for kit) not no_web_presence.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Alwen TIU",
+   "verdict": "pass",
+   "evidence": "Search 'Alwen Tiu homepage Nanyang Technological University' returned only https://comp.anu.edu.au/people/alwen-tiu, which says NTU assistant professor 2013-2017 then ANU; no own site naming NTU. Left school, so reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "BELOPOLSKI Ilya",
+   "verdict": "pass",
+   "evidence": "Stored page https://www.quantumx.science/about-ilya: 'Nanyang Assistant Professor School of Electrical & Electronic Engineering Nanyang Technological University'. His own group site naming his NTU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Bernhard Schmidt",
+   "verdict": "pass",
+   "evidence": "Stored page https://personal.ntu.edu.sg/bernhard/: 'Dr. Bernhard Schmidt Division of Mathematical Sciences ... Nanyang Technological University'. Personal page on NTU host, his own.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Bing Li",
+   "verdict": "pass",
+   "evidence": "Search 'Bing Li NTU civil environmental engineering research group website' gave only NTU CEE listing pages and a different Bing Li (Tsinghua SIGS); no own site found. Only dr.ntu profile cited as blocked, which is plausible; not checked beyond searches.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Bo An",
+   "verdict": "pass",
+   "evidence": "Stored page https://personal.ntu.edu.sg/boan/: 'Agent Mediated Intelligence Research Group ... Bo An President's Chair Professor College of Computing and Data Science Nanyang Technological University'. His own group site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Bo Dai",
+   "verdict": "pass",
+   "evidence": "Read https://daibo.info/: 'Bo Dai Email ... Exploring Generative AI' with HKU and feeling-ai contacts; no mention of NTU, so it does not qualify as a site naming this school. Reason row stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "CHANG Guoqing",
+   "verdict": "fail",
+   "evidence": "https://sites.google.com/view/guoqingchang/home fetched fine (status 200) and reads \"G. CHANG's Group@NTU,SG\"; it is his own group site and is linked from the department listing. The recorded 'off_limits' reason is false. Correct: URL that site, kind lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Chuanxia Zheng",
+   "verdict": "fail",
+   "evidence": "Wayback copy of https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: 'Dr. Chuanxia Zheng is currently a Nanyang Assistant Professor ... where he leads the physical vision group (https://physicalvision.github.io/)'. I fetched that site (200, 'Physical Vision Group (PVG)'). Row's new_arrival_no_site_yet is wrong; correct URL physicalvision.github.io.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Davide Benvenuti",
+   "verdict": "pass",
+   "evidence": "Search for his NTU ADM personal website found only https://blogs.ntu.edu.sg/adm-portfolio/davide-benvenuti (ADM portfolio entry, a school page) and profile pages; no own site. Plausible no site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Deng Ruilong",
+   "verdict": "pass",
+   "evidence": "Search 'Ruilong Deng Nanyang Technological University personal website' returned only https://person.zju.edu.cn/en/drl (Zhejiang, no NTU) and namesakes. No own site naming NTU found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Diing Shenp ANG",
+   "verdict": "pass",
+   "evidence": "Stored page https://ndl-ntu.github.io/: 'Neuromorphic Device Lab ... Nanyang Technological University | School of Electrical and Electronic Engineering'. Lab site of his group; not checked who runs it beyond that, the stored page is on-topic for his lab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Edward Park",
+   "verdict": "pass",
+   "evidence": "Search found only NTU directory, NIE bio (hsseonline.nie.edu.sg 'Asst Prof Edward Park', Physical Geography) and aggregators; no own site. Reason holds as far as searched.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Eleanor SLADE",
+   "verdict": "pass",
+   "evidence": "https://teelabntu.wixsite.com/home/team lists 'PRINCIPAL INVESTIGATOR ... Eleanor M. Slade'; home says 'Tropical Ecology and Entomology (TEE) Lab is based in the Asian School of the Environment at Nanyang Technological University'. Her group site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Francis Bond",
+   "verdict": "fail",
+   "evidence": "https://fcbond.github.io/ is his own site: 'Before coming to UPOL, I worked in Linguistics at the Nanyang Technological University (NTU), where I co-founded the Digital Humanities Research Cluster.' It names NTU and his post there; the row declined it only for lack of an official link. Correct: record fcbond.github.io.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Gary R. W. Greaves",
+   "verdict": "pass",
+   "evidence": "Stored https://grwgrvs.github.io: 'I am an Assistant Professor of the Division of Mathematical Sciences ... at Nanyang Technological University'. Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Geoffrey CHUA",
+   "verdict": "fail",
+   "evidence": "Search shows his own site https://sites.google.com/site/geoffchua/bio ('Associate Professor of Operations Management ... Nanyang Technological University'); live fetch of the home page returned a Google Sites shell titled 'Geoffrey A. Chua' (200, JS-only). Row's no_web_presence missed it. Correct: that URL.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Georgios Christopoulos",
+   "verdict": "pass",
+   "evidence": "Search for his personal website returned only NTU profile (https://www.ntu.edu.sg/clci/our-people/georgios-christopoulos), conversation and coursalytics pages; no own site. Reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Gong Tiantian",
+   "verdict": "pass",
+   "evidence": "Search 'Tiantian Gong NTU assistant professor homepage' found nothing for her (gong-tl.github.io is another person, Tieliang Gong at Xi'an Jiaotong). Not found; stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "I-Ming Chen",
+   "verdict": "pass",
+   "evidence": "Search for personal homepage returned only RRC centre pages (ntu.edu.sg/rrc/our-people) and others; no own site found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Jaehong Yoon",
+   "verdict": "fail",
+   "evidence": "https://jaehong31.github.io/profile.html (fetched, 200): 'Jaehong Yoon Assistant Professor, NTU Singapore Block N3.2-01-19 Nanyang Avenue'. Own site naming NTU. Row's new_arrival_no_site_yet is wrong.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Jagath Chandana Rajapakse",
+   "verdict": "pass",
+   "evidence": "Stored https://personal.ntu.edu.sg/asjagath/: 'Professor of Data Science at the College of Computing and Data Science at Nanyang Technological University'. His own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Joanna Sin Sei Ching",
+   "verdict": "pass",
+   "evidence": "Search for her personal website returned only NTU directory and Pure profile pages (Wee Kim Wee School); no own site. Stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Justin Dauwels",
+   "verdict": "pass",
+   "evidence": "Search found TU Delft staff page (tudelft.nl/en/staff/j.h.g.dauwels) and says he left NTU end of 2020; no NTU own site found. Site at other institution, reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Kezhi Mao",
+   "verdict": "pass",
+   "evidence": "Stored Wayback copy of http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm: 'MAO Kezhi Associate Professor of School of Electrical & Electronic Engineering'. His own CV page on NTU host (2007 archive); acceptable as archived own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Kim-Hui Yap",
+   "verdict": "fail",
+   "evidence": "Search found his own homepage https://www3.ntu.edu.sg/home/ekhyap/home.html (school of EEE, NTU, office S2.2) plus biography.html; kit refuses www3 so I could not open it. Row's no_web_presence missed it. Correct: record that URL.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Lee Chei Sian",
+   "verdict": "pass",
+   "evidence": "Search for her homepage returned only NTU directory and Pure pages; no own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Li Junting, Benjamin",
+   "verdict": "fail",
+   "evidence": "https://benjy.li fetched (200): 'BENJAMIN LI (BENJY) ASSOCIATE PROFESSOR WEE KIM WEE SCHOOL OF COMMUNICATION AND INFORMATION NANYANG TECHNOLOGICAL UNIVERSITY'. Own site; row's no_web_presence is wrong. Correct URL https://benjy.li.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Liter Siek",
+   "verdict": "pass",
+   "evidence": "Search found only TUM Asia profile (EEE associate professor) and unrelated pages; no own site. Stands; row's own evidence is a weak PDF but no proof against.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Miao Chun Yan",
+   "verdict": "fail",
+   "evidence": "Search shows own pages https://www3.ntu.edu.sg/home/ascymiao/team.html and research_projects.html (Emerging Research Lab, NTU); kit refuses www3 so not read, personal.ntu.edu.sg/ascymiao returns 404. Row's 'site_dead_no_wayback' is wrong: the site exists. Correct: record www3 URL.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Mir Feroskhan",
+   "verdict": "fail",
+   "evidence": "Search shows own site https://sites.google.com/view/mir-feroskhan: 'assistant professor in NTU School of Mechanical and Aerospace Engineering ... leads the Intelligent Cybernetics Group'. Live fetch gave a 302 with no body. Row's no_web_presence missed it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Nadia Magnenat-Thalmann",
+   "verdict": "pass",
+   "evidence": "Search found NTU IMI profile (www3.ntu.edu.sg/imi/3d-idm/nadia_thalmann.html, an institute page) and Wikipedia/CYENS; no own site. Stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Natalie Pang",
+   "verdict": "pass",
+   "evidence": "Search shows she moved to NUS in 2017 (ipur.nus.edu.sg/team/natalie-pang); no NTU own site. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Ng Wei Tat, Leonard",
+   "verdict": "fail",
+   "evidence": "https://www.ngenuitylab.net/ fetched (200): 'NGenuity Lab · NTU MSE · ERI@N ... Affiliated with School of Materials Science & Engineering ... leonard.ngwt@ntu.edu.sg'. His own lab site, naming NTU. Correct: record ngenuitylab.net.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Qian Kemao",
+   "verdict": "pass",
+   "evidence": "Stored https://personal.ntu.edu.sg/mkmqian/: 'Dr Qian Kemao is an Associate Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University'. Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Ran Yan",
+   "verdict": "pass",
+   "evidence": "Stored https://ranyan.w3spaces.com: 'assistant professor at the School of Civil and Environmental Engineering at Nanyang Technological University ... leading the MARINA Lab'. Own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "S Viswanathan",
+   "verdict": "fail",
+   "evidence": "https://personal.ntu.edu.sg/asviswa/ fetched (200): 'S. VISWANATHAN Professor of Operations Management ... Nanyang Business School Nanyang Technological University'. Own homepage naming NTU, so reason is false. Correct: record that URL.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "SIA Siew Kien",
+   "verdict": "pass",
+   "evidence": "Search returned only NTU directory/NBS pages (https://www.ntu.edu.sg/research/faculty-directory/detail/Sia-Siew-Kien) and scholarlink.ai; no own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Sean Du",
+   "verdict": "fail",
+   "evidence": "https://d12306.github.io fetched live: 'SC5005, NTU: NLP, LLM and Applications, Spring 2026 ... Ph.D. ... UW-Madison'. Own site (titled Sean (Xuefeng) Du) names his NTU teaching. Row's new_arrival_no_site_yet is wrong.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Shuping DANG",
+   "verdict": "pass",
+   "evidence": "Search found Bristol profile only (bristol.ac.uk Shuping Dang) and a different Dang (ttdang group); no NTU own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Sunny Wong",
+   "verdict": "pass",
+   "evidence": "Search found NTU directory and Pure (Lee Kong Chian School of Medicine); no own lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Wen-De Zhong",
+   "verdict": "pass",
+   "evidence": "Search for his EEE homepage found nothing of his (results are other people); stands. Only one search made.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Will Cong",
+   "verdict": "pass",
+   "evidence": "https://www.linwilliamcong.com/about (live): 'NANYANG TECHNOLOGICAL UNIVERSITY ... WEE CHO YAW PLAZA ... will.cong at ntu dot edu dot sg'. Stored home page doesn't name NTU but the about page does; own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Wilson Wen Bin Goh",
+   "verdict": "fail",
+   "evidence": "https://gohwils.github.io/biodatascience/wilsongoh fetched (200): 'web resource for NTU's Bio-Data Science and Education Laboratory ... Wilson Wen Bin Goh'. Own lab site naming NTU. Row's no_web_presence is wrong.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Xie Ming",
+   "verdict": "fail",
+   "evidence": "https://personal.ntu.edu.sg/mmxie/ fetched (200): his own site, links his NTU staff profile (ST_EMAILID=MMXIE) and research pages. Page text itself prints no NTU name (borderline), but host and link bind it to his NTU post. Correct: record URL.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Xing Zhenchang",
+   "verdict": "pass",
+   "evidence": "Search shows ANU and TUM pages stating NTU assistant professor 2012-2016; no own site naming NTU found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Xu Hong",
+   "verdict": "pass",
+   "evidence": "Search found only NTU profile https://www.ntu.edu.sg/hass/about-us/faculty-staff/faculty-profile/Xu-Hong and directory pages; no own site. The multi-person Multi-Net lab bio is not hers.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Yap-Peng Tan",
+   "verdict": "fail",
+   "evidence": "Wayback copy https://personal.ntu.edu.sg/eyptan/ (2024): 'Yap-Peng Tan Nanyang Technological University, Singapore ... School of Electrical and Electronic Engineering'. Own homepage (live now 404); archived copies count. Row's no_web_presence is wrong.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Yi Tang",
+   "verdict": "pass",
+   "evidence": "Stored https://ntu-leap.github.io/: 'Assoc Prof Yi Tang ... Director of Laboratory for Electrification & Advanced Power Conversion EEE, NTU'. Own lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  },
+  {
+   "name": "Ziwei Wang",
+   "verdict": "pass",
+   "evidence": "Stored https://ziweiwangthu.github.io: 'assistant professor in School of Electrical and Electronic Engineering, Nanyang Technological University and the director of ... PINE Lab'. Own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-ntu-r5",
+   "seed": "19784fca614e",
+   "sample_hash": "4687e8f53cc7ec4a"
+  }
+ ],
+ "reviewed_at": "2026-12-22T16:02:03Z"
 }
