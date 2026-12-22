@@ -20376,6 +20376,18 @@
      "via": "department_listing_link",
      "sha256": "4fef7168a4e966abdd008c431c47e20a3aed15c0ea6846479821d10874831539",
      "final_url": "https://personal.ntu.edu.sg/kmng/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://personal.ntu.edu.sg/kmng/Main_page.html",
+     "at": "2026-12-22T15:50:53+00:00",
+     "sha256": "406566e7b91039a9e0dfe795e2004ff25c4c62a2f138735ed657092ae8323dc2",
+     "name_quote": "Ng Keng Meng (Selwyn) Professor",
+     "tie_quote": "Division of Mathematical Sciences School of Physical and Mathematical Sciences Nanyang Technological University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): personal.ntu.edu.sg/kmng/ (linked as his Website from the SPMS faculty page) is a two-frame page; its content frame Main_page.html is his homepage and states his post as Professor, Division of Mathematical Sciences, SPMS, NTU."
     }
    ],
    "places_checked": [
@@ -20386,35 +20398,66 @@
    "checked_at": "2026-12-02T03:58:32+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://personal.ntu.edu.sg/kmng",
+   "url": "https://personal.ntu.edu.sg/kmng/Main_page.html",
    "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
-   "sha256": "4fef7168a4e966abdd008c431c47e20a3aed15c0ea6846479821d10874831539",
+   "sha256": "406566e7b91039a9e0dfe795e2004ff25c4c62a2f138735ed657092ae8323dc2",
    "evidence": {
-    "url": "https://personal.ntu.edu.sg/kmng",
-    "sha256": "4fef7168a4e966abdd008c431c47e20a3aed15c0ea6846479821d10874831539",
-    "quote": "Ng Keng Meng (Selwyn)"
+    "url": "https://personal.ntu.edu.sg/kmng/Main_page.html",
+    "sha256": "406566e7b91039a9e0dfe795e2004ff25c4c62a2f138735ed657092ae8323dc2",
+    "source": "web_search_reviewed"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://personal.ntu.edu.sg/kmng",
-     "at": "2026-12-02T03:58:24+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://personal.ntu.edu.sg/kmng/Main_page.html",
+     "at": "2026-12-22T15:50:53+00:00",
+     "sha256": "406566e7b91039a9e0dfe795e2004ff25c4c62a2f138735ed657092ae8323dc2",
+     "name_quote": "Ng Keng Meng (Selwyn) Professor",
+     "tie_quote": "Division of Mathematical Sciences School of Physical and Mathematical Sciences Nanyang Technological University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): personal.ntu.edu.sg/kmng/ (linked as his Website from the SPMS faculty page) is a two-frame page; its content frame Main_page.html is his homepage and states his post as Professor, Division of Mathematical Sciences, SPMS, NTU."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): personal.ntu.edu.sg/kmng/ (linked as his Website from the SPMS faculty page) is a two-frame page; its content frame Main_page.html is his homepage and states his post as Professor, Division of Mathematical Sciences, SPMS, NTU.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://personal.ntu.edu.sg/kmng",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://personal.ntu.edu.sg/kmng",
+     "sha256": "4fef7168a4e966abdd008c431c47e20a3aed15c0ea6846479821d10874831539",
+     "quote": "Ng Keng Meng (Selwyn)"
+    }
+   },
+   "verification_quote": "Ng Keng Meng (Selwyn) Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Ng Keng Meng (Selwyn) Professor') the full-name verifier cannot match; official source https://personal.ntu.edu.sg/kmng/Main_page.html binds it to the registered person ('Ng Keng Meng (Selwyn) Professor Division of Mathematical Sciences School of Physical and Mathematical Sciences Nanyang Technological University'). personal.ntu.edu.sg/kmng/ (linked as his Website from the SPMS faculty page) is a two-frame page; its content frame Main_page.html is his homepage and states his post as Professor, Division of Mathematical Sciences, SPMS, NTU.",
+    "selected_url": "https://personal.ntu.edu.sg/kmng/Main_page.html",
+    "selected_sha256": "406566e7b91039a9e0dfe795e2004ff25c4c62a2f138735ed657092ae8323dc2",
+    "name_quote": "Ng Keng Meng (Selwyn) Professor",
+    "tie_quote": "Division of Mathematical Sciences School of Physical and Mathematical Sciences Nanyang Technological University",
+    "binding_source": {
+     "url": "https://personal.ntu.edu.sg/kmng/Main_page.html",
+     "sha256": "406566e7b91039a9e0dfe795e2004ff25c4c62a2f138735ed657092ae8323dc2",
+     "quote": "Ng Keng Meng (Selwyn) Professor Division of Mathematical Sciences School of Physical and Mathematical Sciences Nanyang Technological University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "San Ling",
