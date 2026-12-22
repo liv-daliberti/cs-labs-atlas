@@ -1656,23 +1656,6 @@
    ]
   },
   {
-   "person": "Hanseok Ko",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T19:53:12+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Four places read: (1) unit lab listings; (2) kufaculty platform ids tried live (listed per person); (3) site roots of dead addresses; (4) archived copy where an address was dead. Archived (2024) EE faculty list prints http://ispl.korea.ac.kr as his homepage; page.py live refused it (robots/opt-out). Web search \"Hanseok Ko Korea University ISPL\" shows he directed ISPL and has recently moved to The Catholic University of America (Multimodal AI Lab); kufaculty hsko 404.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20241009213106id_/http://ee.korea.ac.kr/research/fulltime_faculty.html",
-     "sha256": "2e622759b31a04ab8af81807f429c3637586f81921aa6c9817f2e3ecbc2d3d07",
-     "quote": "http://ispl.korea.ac.kr"
-    }
-   ]
-  },
-  {
    "person": "Hyogon Kim",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -1938,6 +1921,18 @@
    "name_quote": "Professor Minho Jo (조민호 교수)",
    "tie_quote": "Lab. Chief Professor Professor Minho Jo",
    "reason": "Coordinator ownership review, not independent (retain): Archived Members page (2026-05-20) of the Sejong lab host iot.korea.ac.kr lists him as Lab Chief Professor; the same host root (Wayback 2025-09) names the Department of Computer Convergence Software, Sejong, 2021 Korea University. The members page itself prints no school sentence; his post here is from the bio PDF. Audit hint verified. Live host times out; no kufaculty id found (mhjo 404). Earlier no_web_presence_found was wrong."
+  },
+  {
+   "person": "Hanseok Ko",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:02:07+00:00",
+   "decision": "website_found",
+   "url": "https://sites.google.com/cua.edu/mailab/members/professor",
+   "sha256": "a338f4287690c38ea8c9db1525658ff7eadc4e2581a10d7c1b1e71f9deec1879",
+   "name_quote": "Hanseok Ko is Newton-Bennet Endowed Chair Professor",
+   "tie_quote": "Director of Intelligent Signal Processing Lab (ISPL) Korea University, Seoul, Korea",
+   "reason": "Coordinator ownership review, not independent (retain): Websites audit r4 fail fixed: the professor page of the Multimodal AI Lab he directs at the Catholic University of America (read live 2026-12-22) gives his 1995-2025 Korea University professorship and ISPL directorship; ispl.korea.ac.kr itself bars our crawler, so this is the readable own lab site. Departed-PI rule."
   }
  ]
 }

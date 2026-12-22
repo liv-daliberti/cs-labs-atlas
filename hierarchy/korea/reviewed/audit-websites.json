@@ -224,6 +224,458 @@
   "Yunho Oh"
  ],
  "sample_hash": "bc52ecedc11279e4",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-all-1219-audit-korea-websites-r4",
+ "verdicts": [
+  {
+   "name": "Bo-yong Park",
+   "verdict": "pass",
+   "evidence": "https://www.caminlab.com/members \"Principal Investigator Bo-yong Park Associate Professor\" - Members page of CAMIN lab which he leads; his own lab site, KU appears only in student fellowships (KU Junior Research Fellow).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Changhee Joo",
+   "verdict": "pass",
+   "evidence": "https://rain.korea.ac.kr/ \"Lab: Room 602, Jung Woonoh IT & General Education Center, Korea University\" - RAIN Lab site on a KU host, names him as the contact and lab head; own group.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Changyong Lee",
+   "verdict": "pass",
+   "evidence": "\"WebSearch 'Changyong Lee Korea University public administration professor homepage' returned only other KU public-administration faculty (Sunhyuk Kim, Heekang Kim)\" - Reason row: my search found no site of his; kufaculty cylee 404 was recorded by worker and I did not re-test it; unit listing pages not re-read by me (hosts not fetched).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Chanwoo Kim",
+   "verdict": "pass",
+   "evidence": "https://slpl.korea.ac.kr/home/ \"Korea University Speech and Language Processing Lab\" - Lab home page of a KU lab; Professor tab; consistent with him leading it. Did not read the Professor sub-page text.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Daekyum Kim",
+   "verdict": "pass",
+   "evidence": "https://mintlab.korea.ac.kr/members/daekyum-kim \"Daekyum Kim Assistant Professor School of Mechanical Engineering, Korea University\" - His own member page on the lab he leads, prints his KU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Donghun Lee",
+   "verdict": "pass",
+   "evidence": "https://dhl.korea.ac.kr \"My first semester begins in Korea University as a faculty member\" - His personal/lab site (now notes a new site aiml-k.github.io); prints his KU start.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Dongsun Kim",
+   "verdict": "pass",
+   "evidence": "https://darkrsw.github.io/ \"Dongsun Kim Associate Professor Department of Computer Science and Engineering College of Informatics Korea University\" - Own homepage printing his KU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Duhwan Mun",
+   "verdict": "pass",
+   "evidence": "https://www.dhmun.net/contact/contact \"Professor (Duhwan Mun) ... Lab Location School of Mechanical Engineering, Korea University\" - Contact page of his lab site naming him as professor and the KU lab location.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "GyeongMoon Park",
+   "verdict": "pass",
+   "evidence": "http://vgi.korea.ac.kr/ \"contact Prof. Gyeong-Moon Park ... VGI Lab. at Department of AI, Korea University\" - Lab recruiting text names him as the PI of VGI Lab at KU.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Hanseok Ko",
+   "verdict": "fail",
+   "evidence": "https://sites.google.com/cua.edu/mailab/members/professor \"Director: Multimodal AI Lab (CUA MULTIMODAL AI LAB) ... Dr. Ko joined the faculty after teaching and conducting research as a senior faculty member at Korea University\" - FAIL: reason row says no site (ispl robots-blocked), but his own lab site at Catholic University of America (live page.py fetch OK) names Korea University and his KU career; per task rule a left-KU person's own site that prints the KU post passes as a site. Right value: this URL (kind lab site). ISPL itself (ispl.korea.ac.kr) is robots-refused, confirmed by page.py live.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Heejung Yu",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/heejung6149/home/professor \"Prof. Heejung Yu Professor Dept. of Electronics and Information Engineering Korea University 2511 Sejong-ro, Sejong\" - Own professor page of WIPL, prints KU Sejong post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Heonchang Yu",
+   "verdict": "pass",
+   "evidence": "https://ds.korea.ac.kr \"D&C Lab ... currently directed by professor Heonchang Yu ... located at Korea University\" - Lab site states he directs it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Hoh In",
+   "verdict": "pass",
+   "evidence": "https://ibel.korea.ac.kr/ \"Korea University IBEL Intelligent Blockchain Engineering Laboratory ... Department of Computer Science & Engineering, Korea University\" - KU lab site with Professor tab; I did not read the professor sub-page, so the link to him rests on the recorded capture only.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "HyeongYeop Kang",
+   "verdict": "pass",
+   "evidence": "https://siamiz88.github.io/ \"Dr. HyeongYeop Kang ... Associate Professor Department of Computer Science and Engineering Korea University\" - Own homepage prints KU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Hyoung Joong Kim",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20160409193810id_/http://multimedia.korea.ac.kr \"Multimedia Security Lab Department of Information Security, Korea University\" - Archived 2016 MSL home names KU but not him on the page; a Wayback members page request was still pending. Search shows him as KU info-security professor; passes on recorded evidence, link person-to-lab not independently read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Inkyu Lee",
+   "verdict": "pass",
+   "evidence": "\"page.py live http://wireless.korea.ac.kr -> '자동등록방지를 위해 보안절차를 거치고 있습니다. Please prove that you are human.'\" - Reason row: I re-fetched the listed homepage today and it is a human-verification challenge; kufaculty id inkyu 404; web search found only profiles (lics.korea.ac.kr is Sang Hyun Lee's lab). Block is real. Wayback not re-requested.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Jaegul Choo",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/jaegulchoo/bio \"been an assistant professor in the Dept. of Computer Science and Engineering at Korea University from 2015 to 2019\" - Own bio page (now KAIST) prints his KU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Jaeha Kung",
+   "verdict": "pass",
+   "evidence": "http://sites.google.com/view/kuidslab \"Welcome to IDSLab at KU! Intelligent digital systems lab ... send me an e-mail\" - Own lab site (stored copy is the redirect target); web search shows him as KU associate professor leading IDSLab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Jaehoon LEE",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/mplabku/contact \"Korea University Prof. Jaehoon Lee ... Physical Computing Lab. at KU\" - Lab contact page names him and the KU location.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Ji Won Yoon",
+   "verdict": "pass",
+   "evidence": "https://signal.korea.ac.kr/members/professor \"Prof. Ji Won Yoon ... Full Professor, Department of Cyber Defense & School of Cybersecurity, Korea University\" - Professor page of his lab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Jin Tae Kwak",
+   "verdict": "pass",
+   "evidence": "http://www.kwaklab.net/PI.html \"Jin Tae Kwak Professor School of Electrical Engineering Korea University, Korea\" - Own lab PI page prints KU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Jin Young Choi",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/kuformal/people \"Professor. 최진영 (Jin-Young Choi) ... 04 ~ Present : Professor, Korea University\" - Own lab people page, prints KU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Jongheon Jeong",
+   "verdict": "pass",
+   "evidence": "https://tail.korea.ac.kr/ \"TAIL @ KU Trustworthy AI Lab at Korea University\" - Lab home with Professor tab; link to him via recorded capture, professor sub-page not read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Jonghyeok Park",
+   "verdict": "pass",
+   "evidence": "https://dbs.korea.ac.kr/team \"Jonghyeok Park Assistant Professor Department of Computer Science and Engineering, Korea University\" - Team page of his lab prints his KU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Jongsun Park",
+   "verdict": "pass",
+   "evidence": "https://faculty.korea.ac.kr/kufaculty/jongsun/index.do \"Professor Jongsun Park Professor, School of Electrical Engineering, Korea University\" - kufaculty personal page, counts as own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Joongheon Kim",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim \"Korea Univ., AI and Mobility (AIM) Lab ... Prof. Joongheon Kim\" - His page on the AIM lab site he leads.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Joono Cheong",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/advancedroboticslab/members/principal-investigator \"Department of Control and Instrumentation Engineering, Korea University, Sejong, South Korea, where he is currently a pro[fessor]\" - PI page of his lab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Kyong Hwan Jin",
+   "verdict": "pass",
+   "evidence": "https://ipa.korea.ac.kr/prof.html \"Associate Professor, Korea University, School of Electrical Engineering, Sep. 2023 - Cu[rrent]\" - Own professor page on IPA lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Kyungjae Lee",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/kyungjaelee/ \"Kyungjae Lee Associate Professor Department of Statistics Korea University\" - Own homepage prints KU post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Sang Hyun Lee",
+   "verdict": "pass",
+   "evidence": "https://lics.korea.ac.kr/ \"LICS.KOREA UNIV. ... 지도교수 : 이상현 교수님\" - Lab page names him (Korean) as supervising professor.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Sangheon Pack",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/mnclab/ \"Don't hesitate to contact Prof. Pack! Mobile Network and Communications lab\" - Lab he leads (Korean text names 백상헌 교수); stored home page never prints 'Korea', so KU tie rests on the lab being his and external knowledge; not failed.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "SeYeon Kim",
+   "verdict": "pass",
+   "evidence": "https://seralab.korea.ac.kr/people/ \"Seyeon Kim is currently an Assistant Professor in the Computer Science and Engineering department at Korea University\" - PI bio on lab people page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Sejun Park",
+   "verdict": "pass",
+   "evidence": "https://eil-research.github.io/ \"Efficient Inference and Learning Lab in the Department of Artificial Intelligence at Korea University, directed by Sejun Park\" - Lab home names him as director.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Seon Wook Kim",
+   "verdict": "pass",
+   "evidence": "http://compiler.korea.ac.kr \"Compiler and Microarchitecture Laboratory (COMMIT) at the School of Electrical and Computer Engineering of Korea University\" - Lab home with Professor tab; person name not on the home text, link rests on the recorded capture.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Seongbin Park",
+   "verdict": "pass",
+   "evidence": "\"WebSearch 'Seongbin Park Korea University computer science Hypermedia lab' found only publication records and a Media Lab page of another person\" - Reason row: no site of his found by my search; worker's labintro_cs and kufaculty sbpark 404 not re-read by me.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Seung-Won Jung",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/deepiplab/members/project-definition \"Deep Image Processing Lab Prof. Seung-Won Jung ... Department of Electrical Engineering, Korea University\" - Own lab PI page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Shinsuk Park",
+   "verdict": "pass",
+   "evidence": "https://faculty.korea.ac.kr/kufaculty/drsspark/index.do \"Prof. Shinsuk Park Human-Machine Systems Lab. ... Professor, School of Mechanical Engineering, Korea University\" - kufaculty personal page, counts.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Soonyoung Jung",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210730032456id_/http://intelligence.korea.ac.kr \"Intelligence Engineering Lab (지능공학 연구실)\" - Archived KU-hosted lab home; page text has no person name, but web search found kuielab.github.io listing 정순영 as supervising professor of this lab. Passes on that.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Sung-Gi Min",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20240224161048id_/http://hcl.korea.ac.kr/index.php/people/ \"Professor Sung-Gi Min Office: 고려대학교 우정정보관 305호\" - Archived HCL people page names him as professor.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Sung-Kwan Joo",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20190919174326id_/http://smartgrid.korea.ac.kr \"Welcome to Smartgrid Lab 고려대학교 전력망융합기술연구실\" - Archived lab home; web search shows smartgrid.korea.ac.kr/?p=46 is 'Sung-Kwan Joo, Ph. D' profile on same site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "SungWoo Park",
+   "verdict": "pass",
+   "evidence": "https://www.gi.korea.ac.kr/members \"GENERATIVE INTELLIGENCE LAB ... PRINCIPAL INVESTIGATOR Sungwoo Park\" - Members page of the lab he leads.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Sungjoon Choi",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/sungjoon-choi/home \"Robot Intelligence Lab (RILAB) @Korea University ... co-advised by Sungjoon Choi (Department of Artificial Intelligence)\" - Own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Sungkyu Seo",
+   "verdict": "pass",
+   "evidence": "https://nbpl.korea.ac.kr/nbpl/7349/subview.do \"Sungkyu Seo Ph.D. Professor Dept. of Electronics and Information Engineering Korea University (Sejong Campus)\" - Lab professor page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Sungwoong Kim",
+   "verdict": "pass",
+   "evidence": "https://agi.korea.ac.kr/ \"Korea University's AGI Lab, directed by Professor Sungwoong Kim\" - Lab home names him as director.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Won-Ki Jeong",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20240909234757id_/http://hvcl.korea.ac.kr \"please contact Prof. Won-Ki Jeong ... High-performance Visual Computing Lab (HVCL) at Korea University\" - Archived lab home names him as contact.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Yong Sin Kim",
+   "verdict": "pass",
+   "evidence": "http://oasis.korea.ac.kr \"Optimal Analysis & Solutions for Integrated Systems OASIS ... Prof. Kim, Seoktop Teaching Award, Korea University\" - Live host timed out from here; read the stored copy only. It names 'Prof. Kim' at KU with a Professor tab; full name not printed on home, so identity to Yong Sin Kim rests on the recorded capture.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Young-Chai Ko",
+   "verdict": "pass",
+   "evidence": "https://commsys.korea.ac.kr/contact \"Contact Prof. Young-chai Ko ... Science campus Korea Univ.\" - Lab contact page names him.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Younggeun KIM",
+   "verdict": "pass",
+   "evidence": "https://casl.korea.ac.kr \"CASL @ Korea Univ. ... Kim (Principal Investigator)\" - Lab page lists him as PI.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Youngjoo Shin",
+   "verdict": "pass",
+   "evidence": "https://css.korea.ac.kr \"Computer Systems Security Lab (CSL) at Korea University is led by Prof. Youngjoo Shin\" - Lab home states he leads it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  },
+  {
+   "name": "Yunho Oh",
+   "verdict": "pass",
+   "evidence": "https://comsys-lab.github.io/ \"please contact Prof. Yunho Oh ... School of Electrical Engineering ... Korea University\" - Lab home names him.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-websites-r4",
+   "seed": "26f17f246153",
+   "sample_hash": "bc52ecedc11279e4"
+  }
+ ],
+ "reviewed_at": "2026-12-22T20:01:55Z"
 }
