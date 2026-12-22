@@ -250,6 +250,17 @@ An extended round that fails ends the work; no further rounds without the owner.
 other way round; `labpage-acceptance.json` records `students` and `papers` each with its round and result. A school gets at
 most four rounds per kind; when the last fails, that kind is not wired and the reason is recorded.
 
+**First-ten students closeout exception** (owner, 2026-12-22, D-0218 in
+`leases/coord/DECISIONS.md`): EPFL, CMU, Princeton, Stanford, Berkeley, Oxford, MIT,
+U Washington, JHU and Cambridge may use up to **20 student acceptance rounds per
+school**, including rounds already consumed. This supersedes the earlier student
+round limits for these schools, including CMU. Preserve every earlier draw,
+judgment and failed round. After repairs change the proposed pool, use a fresh
+30-row random sample and an independent reviewer at the unchanged scaled bars:
+membership score <= 1.5, role/year errors <= 3, doubtful = 0.5. A numerical pass
+does not clear unresolved source-correctness holds. This exception changes no
+paper acceptance limit or final precision, recall or Stage 0–6 requirement.
+
 Roles and years in additions are only what the entry states: `role` / `years` are null with `role_basis` / `years_basis`
 `none` when the entry does not state them (`entry_role`, `entry_years`); the build keeps undated students.
 
