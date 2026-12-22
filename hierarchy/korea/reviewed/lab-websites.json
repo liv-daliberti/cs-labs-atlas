@@ -4855,8 +4855,8 @@
   {
    "pi": "HyeongYeop Kang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.korea.edu/en_info/about/fulltime_computer.do?mode=list&&articleLimit=10&article.offset=10: ok.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official people page http://media.korea.ac.kr/people/ (stored) links Kang's lab address iiixr.korea.ac.kr/home. Read the stored archived capture of http://iiixr.korea.ac.kr/ (2025-11-23): the page text is only \"Loading ...\". Requested archived iiixr.korea.ac.kr/home and an older capture of the root (to 2022): no 200 capture. Live address times out.",
    "audited_at": "2026-12-19T19:25:49+00:00",
    "checks": [
     {
@@ -4885,6 +4885,22 @@
      "url": null,
      "at": "2026-12-19T19:25:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251123034859id_/http://iiixr.korea.ac.kr/",
+     "at": "2026-12-22T18:14:24+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "1187223bd424e2adfe57c09a745822cd2fbb3493206aeff49034269a4326843e",
+     "quote": "Loading ..."
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://media.korea.ac.kr/people/",
+     "at": "2026-12-22T18:14:24+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "c9889bfcb92be70ca8326c60eb7bc3bda912d35ec41e9d900ea11fc87350b5f6",
+     "quote": "강형엽"
     }
    ],
    "places_checked": [
@@ -4895,9 +4911,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official people page http://media.korea.ac.kr/people/ (stored) links Kang's lab address iiixr.korea.ac.kr/home. Read the stored archived capture of http://iiixr.korea.ac.kr/ (2025-11-23): the page text is only \"Loading ...\". Requested archived iiixr.korea.ac.kr/home and an older capture of the root (to 2022): no 200 capture. Live address times out.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251123034859id_/http://iiixr.korea.ac.kr/",
+     "sha256": "1187223bd424e2adfe57c09a745822cd2fbb3493206aeff49034269a4326843e",
+     "quote": "Loading ..."
+    },
+    {
+     "url": "http://media.korea.ac.kr/people/",
+     "sha256": "c9889bfcb92be70ca8326c60eb7bc3bda912d35ec41e9d900ea11fc87350b5f6",
+     "quote": "강형엽"
+    }
+   ]
   },
   {
    "pi": "Hyungjin Chung",
@@ -7087,7 +7115,7 @@
    "pi": "Jong In Lim",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): pi_evidence_url http://faculty.korea.ac.kr/kufaculty/jilim/index.do: listed; candidate_site http://faculty.korea.ac.kr/kufaculty/jilim/index.do: robots_unknown.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official list prints http://faculty.korea.ac.kr/jilim. Archived captures of that address (2024-08-17 and 2016-07-03) are empty pages; live address times out. This is the school faculty-directory host, no own site read.",
    "audited_at": "2026-12-19T19:30:30+00:00",
    "checks": [
     {
@@ -7120,6 +7148,14 @@
      "at": "2026-12-19T19:30:30+00:00",
      "result": "robots_unknown",
      "via": "pi_evidence_url"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "at": "2026-12-22T18:14:24+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "Jong In Lim"
     }
    ],
    "places_checked": [
@@ -7133,13 +7169,20 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official list prints http://faculty.korea.ac.kr/jilim. Archived captures of that address (2024-08-17 and 2016-07-03) are empty pages; live address times out. This is the school faculty-directory host, no own site read.",
+   "review_sources": [
+    {
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "Jong In Lim"
+    }
+   ]
   },
   {
    "pi": "Wonjun Lee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gss.korea.edu/sis_en/faculty/fulltime.do: ok.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official list prints http://netlab.korea.ac.kr. The archived capture (2020-02-10) is an empty page; an older-capture request (to 2016) returned no 200 capture; live address does not answer.",
    "audited_at": "2026-12-19T19:30:47+00:00",
    "checks": [
     {
@@ -7168,6 +7211,14 @@
      "url": null,
      "at": "2026-12-19T19:30:47+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "at": "2026-12-22T18:14:24+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "Wonjun Lee"
     }
    ],
    "places_checked": [
@@ -7178,9 +7229,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official list prints http://netlab.korea.ac.kr. The archived capture (2020-02-10) is an empty page; an older-capture request (to 2016) returned no 200 capture; live address does not answer.",
+   "review_sources": [
+    {
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "Wonjun Lee"
+    }
+   ]
   },
   {
    "pi": "Sangjin Lee",
@@ -7355,8 +7413,8 @@
   {
    "pi": "Kyungho Lee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gss.korea.edu/sis_en/faculty/fulltime.do: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:28:51+00:00",
    "checks": [
     {
@@ -7385,6 +7443,18 @@
      "url": null,
      "at": "2026-12-19T19:28:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20201009074017id_/https://sites.google.com/site/kurmlab/members/professor",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "e721112c87361ce9aa178b60231b1ad20e0cae8a88d4d5b2d937506a1e9ad23e",
+     "name_quote": "Kyung Ho Lee Associate Professor",
+     "tie_quote": "Associate Professor, Graduate School of Information Security, Center for Information Security Technologies(CIST), Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived (2020) Professor page of the KURM Lab site printing Kyung Ho Lee as Associate Professor at Korea University; the official Full-time Professors list prints this address on his row (his name is in that row, not in the quote). Live host does not answer."
     }
    ],
    "places_checked": [
@@ -7393,11 +7463,63 @@
    "checked_at": "2026-12-19T19:28:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20201009074017id_/https://sites.google.com/site/kurmlab/members/professor",
+   "kind": "pi_homepage",
+   "sha256": "e721112c87361ce9aa178b60231b1ad20e0cae8a88d4d5b2d937506a1e9ad23e",
+   "evidence": {
+    "url": "https://web.archive.org/web/20201009074017id_/https://sites.google.com/site/kurmlab/members/professor",
+    "sha256": "e721112c87361ce9aa178b60231b1ad20e0cae8a88d4d5b2d937506a1e9ad23e",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20201009074017id_/https://sites.google.com/site/kurmlab/members/professor",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "e721112c87361ce9aa178b60231b1ad20e0cae8a88d4d5b2d937506a1e9ad23e",
+     "name_quote": "Kyung Ho Lee Associate Professor",
+     "tie_quote": "Associate Professor, Graduate School of Information Security, Center for Information Security Technologies(CIST), Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived (2020) Professor page of the KURM Lab site printing Kyung Ho Lee as Associate Professor at Korea University; the official Full-time Professors list prints this address on his row (his name is in that row, not in the quote). Live host does not answer."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived (2020) Professor page of the KURM Lab site printing Kyung Ho Lee as Associate Professor at Korea University; the official Full-time Professors list prints this address on his row (his name is in that row, not in the quote). Live host does not answer.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20201009074017id_/https://sites.google.com/site/kurmlab/members/professor",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20201009074017id_/https://sites.google.com/site/kurmlab/members/professor",
+     "sha256": "e721112c87361ce9aa178b60231b1ad20e0cae8a88d4d5b2d937506a1e9ad23e",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Kyung Ho Lee Associate Professor') the full-name verifier cannot match; official source https://gss.korea.edu/sis_en/faculty/fulltime.do binds it to the registered person ('https://sites.google.com/site/kurmlab'). Archived (2020) Professor page of the KURM Lab site printing Kyung Ho Lee as Associate Professor at Korea University; the official Full-time Professors list prints this address on his row (his name is in that row, not in the quote). Live host does not answer.",
+    "selected_url": "https://web.archive.org/web/20201009074017id_/https://sites.google.com/site/kurmlab/members/professor",
+    "selected_sha256": "e721112c87361ce9aa178b60231b1ad20e0cae8a88d4d5b2d937506a1e9ad23e",
+    "name_quote": "Kyung Ho Lee Associate Professor",
+    "tie_quote": "Associate Professor, Graduate School of Information Security, Center for Information Security Technologies(CIST), Korea University",
+    "binding_source": {
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "https://sites.google.com/site/kurmlab"
+    }
+   },
+   "verification_quote": "Kyung Ho Lee Associate Professor",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ji Won Yoon",
@@ -7646,8 +7768,8 @@
   {
    "pi": "Hyoung Joong Kim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gss.korea.edu/sis_en/faculty/fulltime.do: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T19:25:49+00:00",
    "checks": [
     {
@@ -7676,6 +7798,18 @@
      "url": null,
      "at": "2026-12-19T19:25:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20160409193810id_/http://multimedia.korea.ac.kr",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "d213dcaceadfe06c8e49d0e6829b54e1ef4aaa02e8691fcbd1043406cbdb6213",
+     "name_quote": "Multimedia Security Lab (MSL)",
+     "tie_quote": "Department of Information Security, Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): 2016 archived copy of the Multimedia Security Lab home page, Department of Information Security, Korea University; the official list prints this address on Hyoung Joong Kim's row. The 2019 capture is an Apache default page; this older capture shows the real site. The page does not print his name; the binding is the official row."
     }
    ],
    "places_checked": [
@@ -7684,17 +7818,48 @@
    "checked_at": "2026-12-19T19:25:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): 2016 archived copy of the Multimedia Security Lab home page, Department of Information Security, Korea University; the official list prints this address on Hyoung Joong Kim's row. The 2019 capture is an Apache default page; this older capture shows the real site. The page does not print his name; the binding is the official row.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://web.archive.org/web/20160409193810id_/http://multimedia.korea.ac.kr"
+   },
+   "url": "https://web.archive.org/web/20160409193810id_/http://multimedia.korea.ac.kr",
+   "sha256": "d213dcaceadfe06c8e49d0e6829b54e1ef4aaa02e8691fcbd1043406cbdb6213",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Multimedia Security Lab (MSL)') the full-name verifier cannot match; official source https://gss.korea.edu/sis_en/faculty/fulltime.do binds it to the registered person ('http://multimedia.korea.ac.kr'). 2016 archived copy of the Multimedia Security Lab home page, Department of Information Security, Korea University; the official list prints this address on Hyoung Joong Kim's row. The 2019 capture is an Apache default page; this older capture shows the real site. The page does not print his name; the binding is the official row.",
+    "selected_url": "https://web.archive.org/web/20160409193810id_/http://multimedia.korea.ac.kr",
+    "selected_sha256": "d213dcaceadfe06c8e49d0e6829b54e1ef4aaa02e8691fcbd1043406cbdb6213",
+    "name_quote": "Multimedia Security Lab (MSL)",
+    "tie_quote": "Department of Information Security, Korea University",
+    "binding_source": {
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "http://multimedia.korea.ac.kr"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Multimedia Security Lab (MSL)",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "In Seok Kim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gss.korea.edu/sis_en/faculty/fulltime.do: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:25:49+00:00",
    "checks": [
     {
@@ -7723,6 +7888,18 @@
      "url": null,
      "at": "2026-12-19T19:25:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20201030185323id_/https://sites.google.com/site/financialboan/people/professor",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "dae2d26c2422cc932c485a5ef9072373169ca0f7ab0f91308d8e242e6f7ca2ed",
+     "name_quote": "Kim In Seok Professor",
+     "tie_quote": "Currently, he is a professor of the Graduate School of Information Security at Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived (2020) Professor page of the Financial Information Security lab site, naming In Seok Kim as professor at Korea University; the official list prints this address on his row."
     }
    ],
    "places_checked": [
@@ -7731,17 +7908,69 @@
    "checked_at": "2026-12-19T19:25:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20201030185323id_/https://sites.google.com/site/financialboan/people/professor",
+   "kind": "pi_homepage",
+   "sha256": "dae2d26c2422cc932c485a5ef9072373169ca0f7ab0f91308d8e242e6f7ca2ed",
+   "evidence": {
+    "url": "https://web.archive.org/web/20201030185323id_/https://sites.google.com/site/financialboan/people/professor",
+    "sha256": "dae2d26c2422cc932c485a5ef9072373169ca0f7ab0f91308d8e242e6f7ca2ed",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20201030185323id_/https://sites.google.com/site/financialboan/people/professor",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "dae2d26c2422cc932c485a5ef9072373169ca0f7ab0f91308d8e242e6f7ca2ed",
+     "name_quote": "Kim In Seok Professor",
+     "tie_quote": "Currently, he is a professor of the Graduate School of Information Security at Korea University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived (2020) Professor page of the Financial Information Security lab site, naming In Seok Kim as professor at Korea University; the official list prints this address on his row."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived (2020) Professor page of the Financial Information Security lab site, naming In Seok Kim as professor at Korea University; the official list prints this address on his row.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20201030185323id_/https://sites.google.com/site/financialboan/people/professor",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20201030185323id_/https://sites.google.com/site/financialboan/people/professor",
+     "sha256": "dae2d26c2422cc932c485a5ef9072373169ca0f7ab0f91308d8e242e6f7ca2ed",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Kim In Seok Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Kim In Seok Professor') the full-name verifier cannot match; official source https://gss.korea.edu/sis_en/faculty/fulltime.do binds it to the registered person ('https://sites.google.com/site/financialboan/'). Archived (2020) Professor page of the Financial Information Security lab site, naming In Seok Kim as professor at Korea University; the official list prints this address on his row.",
+    "selected_url": "https://web.archive.org/web/20201030185323id_/https://sites.google.com/site/financialboan/people/professor",
+    "selected_sha256": "dae2d26c2422cc932c485a5ef9072373169ca0f7ab0f91308d8e242e6f7ca2ed",
+    "name_quote": "Kim In Seok Professor",
+    "tie_quote": "Currently, he is a professor of the Graduate School of Information Security at Korea University",
+    "binding_source": {
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "https://sites.google.com/site/financialboan/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Seungjoo Kim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://gss.korea.edu/sis_en/faculty/fulltime.do: ok.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official list prints http://www.kimlab.net. Archived captures (2026-09-04 and 2019-12-06) are empty pages with no text or links; live address does not answer.",
    "audited_at": "2026-12-19T19:26:57+00:00",
    "checks": [
     {
@@ -7770,6 +7999,14 @@
      "url": null,
      "at": "2026-12-19T19:26:57+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "at": "2026-12-22T18:14:24+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "Seungjoo Kim"
     }
    ],
    "places_checked": [
@@ -7780,9 +8017,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official list prints http://www.kimlab.net. Archived captures (2026-09-04 and 2019-12-06) are empty pages with no text or links; live address does not answer.",
+   "review_sources": [
+    {
+     "url": "https://gss.korea.edu/sis_en/faculty/fulltime.do",
+     "sha256": "770ba5ca5e546e2dbb1c3e0f8ed1f4ec9e5405449ea3a5e97eb58de329408949",
+     "quote": "Seungjoo Kim"
+    }
+   ]
   },
   {
    "pi": "Hun-Yeong Kwon",
@@ -11323,8 +11567,8 @@
   {
    "pi": "Myo Taeg Lim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ee.korea.ac.kr/research/fulltime_faculty.html?page=4&: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T19:30:36+00:00",
    "checks": [
     {
@@ -11353,6 +11597,18 @@
      "url": null,
      "at": "2026-12-19T19:30:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250410002208id_/http://cml.korea.ac.kr",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "b8ee945a5f48f84a9572c74df622faaf8bbe92f4e4cbd6c006ea9f50eae832b4",
+     "name_quote": "고려대학교 제어및메카트로닉스 연구실에 오신 걸 환영합니",
+     "tie_quote": "고려대학교 제어및메카트로닉스 연구실에 오신 걸 환영합니",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): 2025 archived copy of the Control and Mechatronics Lab (Korea University); the EE faculty entry for 임묘택 (Lim, Myotaeg), field control and mechatronics, prints this address as his homepage."
     }
    ],
    "places_checked": [
@@ -11361,11 +11617,42 @@
    "checked_at": "2026-12-19T19:30:36+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): 2025 archived copy of the Control and Mechatronics Lab (Korea University); the EE faculty entry for 임묘택 (Lim, Myotaeg), field control and mechatronics, prints this address as his homepage.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://web.archive.org/web/20250410002208id_/http://cml.korea.ac.kr"
+   },
+   "url": "https://web.archive.org/web/20250410002208id_/http://cml.korea.ac.kr",
+   "sha256": "b8ee945a5f48f84a9572c74df622faaf8bbe92f4e4cbd6c006ea9f50eae832b4",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ee.korea.ac.kr/research/fulltime_faculty.html?page=4&",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('고려대학교 제어및메카트로닉스 연구실에 오신 걸 환영합니') the full-name verifier cannot match; official source https://ee.korea.ac.kr/research/fulltime_faculty.html?page=4& binds it to the registered person ('홈페이지 http://cml.korea.ac.kr'). 2025 archived copy of the Control and Mechatronics Lab (Korea University); the EE faculty entry for 임묘택 (Lim, Myotaeg), field control and mechatronics, prints this address as his homepage.",
+    "selected_url": "https://web.archive.org/web/20250410002208id_/http://cml.korea.ac.kr",
+    "selected_sha256": "b8ee945a5f48f84a9572c74df622faaf8bbe92f4e4cbd6c006ea9f50eae832b4",
+    "name_quote": "고려대학교 제어및메카트로닉스 연구실에 오신 걸 환영합니",
+    "tie_quote": "고려대학교 제어및메카트로닉스 연구실에 오신 걸 환영합니",
+    "binding_source": {
+     "url": "https://ee.korea.ac.kr/research/fulltime_faculty.html?page=4&",
+     "sha256": "56d2542e6f6c9e4282f09d1e4b5f5518e151f4a709c2a9be87aa97955ba0cd64",
+     "quote": "홈페이지 http://cml.korea.ac.kr"
+    }
+   },
+   "verified": true,
+   "verification_quote": "고려대학교 제어및메카트로닉스 연구실에 오신 걸 환영합니",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jongsun Park",
@@ -11629,8 +11916,8 @@
   {
    "pi": "Hong Seo Ryoo",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ie.korea.edu/ie_en/faculty/laboratory11.do: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T19:26:01+00:00",
    "checks": [
     {
@@ -11659,6 +11946,18 @@
      "url": null,
      "at": "2026-12-19T19:26:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260722225114id_/http://more.korea.ac.kr",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "abbb3efbcb7f9b3f20306f51e83312fd0abb9d9be667344b3ab454f3e42fa3bb",
+     "name_quote": "Mathematical Optimization & Operations Research Lab",
+     "tie_quote": "고려대학교 산업경영공학부 정보학연구실",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived 2026 copy of the MORE lab site (Industrial Management Engineering, Korea University); the official lab page names Professor Hong Seo Ryoo and prints this address."
     }
    ],
    "places_checked": [
@@ -11667,11 +11966,42 @@
    "checked_at": "2026-12-19T19:26:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived 2026 copy of the MORE lab site (Industrial Management Engineering, Korea University); the official lab page names Professor Hong Seo Ryoo and prints this address.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://web.archive.org/web/20260722225114id_/http://more.korea.ac.kr"
+   },
+   "url": "https://web.archive.org/web/20260722225114id_/http://more.korea.ac.kr",
+   "sha256": "abbb3efbcb7f9b3f20306f51e83312fd0abb9d9be667344b3ab454f3e42fa3bb",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ie.korea.edu/ie_en/faculty/laboratory11.do",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Mathematical Optimization & Operations Research Lab') the full-name verifier cannot match; official source https://ie.korea.edu/ie_en/faculty/laboratory11.do binds it to the registered person ('Professor Hong Seo Ryoo Homepage http://more.korea.ac.kr'). Archived 2026 copy of the MORE lab site (Industrial Management Engineering, Korea University); the official lab page names Professor Hong Seo Ryoo and prints this address.",
+    "selected_url": "https://web.archive.org/web/20260722225114id_/http://more.korea.ac.kr",
+    "selected_sha256": "abbb3efbcb7f9b3f20306f51e83312fd0abb9d9be667344b3ab454f3e42fa3bb",
+    "name_quote": "Mathematical Optimization & Operations Research Lab",
+    "tie_quote": "고려대학교 산업경영공학부 정보학연구실",
+    "binding_source": {
+     "url": "https://ie.korea.edu/ie_en/faculty/laboratory11.do",
+     "sha256": "3e9e79def99505a327a4a887c8a23b8cb7a1fd322c0b445f3861db386f0b91db",
+     "quote": "Professor Hong Seo Ryoo Homepage http://more.korea.ac.kr"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Mathematical Optimization & Operations Research Lab",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sungkyu Seo",
@@ -11873,8 +12203,8 @@
   {
    "pi": "Junseok Kim",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://math.korea.edu/math_en/people/faculty.do?article.offset=0&articleLimit=200&articleNo=73472&mode=view: ok; department_listing_link https://math.korea.edu/math_en/people/manager.do: listed; school_profile https://math.korea.edu/math_en/people/manager.do: ok.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official math profile prints homepage http://math.korea.ac.kr/~cfdkim/. Archived captures (2021-05-19 and 2016-06-03) read as empty pages; live address does not answer.",
    "audited_at": "2026-12-19T19:30:55+00:00",
    "checks": [
     {
@@ -11918,6 +12248,14 @@
      "url": null,
      "at": "2026-12-19T19:30:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://math.korea.edu/math_en/people/faculty.do?article.offset=0&articleLimit=200&articleNo=73472&mode=view",
+     "at": "2026-12-22T18:14:24+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "ce2d27be7d4cb3d76d6752ce7a9b2a3bbb9a8bfff2ce341593faa87e38dac417",
+     "quote": "Homepage http://math.korea.ac.kr/~cfdkim/"
     }
    ],
    "places_checked": [
@@ -11930,15 +12268,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official math profile prints homepage http://math.korea.ac.kr/~cfdkim/. Archived captures (2021-05-19 and 2016-06-03) read as empty pages; live address does not answer.",
+   "review_sources": [
+    {
+     "url": "https://math.korea.edu/math_en/people/faculty.do?article.offset=0&articleLimit=200&articleNo=73472&mode=view",
+     "sha256": "ce2d27be7d4cb3d76d6752ce7a9b2a3bbb9a8bfff2ce341593faa87e38dac417",
+     "quote": "Homepage http://math.korea.ac.kr/~cfdkim/"
+    }
+   ]
   },
   {
    "pi": "Seungsang Oh",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://math.korea.edu/math_en/people/faculty.do?mode=view&articleNo=73467&article.offset=0&articleLimit=200: ok; department_listing_link https://math.korea.edu/math_en/people/manager.do: listed; school_profile https://math.korea.edu/math_en/people/manager.do: ok.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Official math profile prints homepage http://math.korea.ac.kr/~soh. Archived lookup for that address (and with trailing slash) found no 200 capture; live address does not answer.",
    "audited_at": "2026-12-19T19:28:03+00:00",
    "checks": [
     {
@@ -11982,6 +12327,14 @@
      "url": null,
      "at": "2026-12-19T19:28:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://math.korea.edu/math_en/people/faculty.do?mode=view&articleNo=73467&article.offset=0&articleLimit=200",
+     "at": "2026-12-22T18:14:24+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "37963033b0d5364288a767ccabc54f728bf7845d6e44e7e615bb24673d855a6d",
+     "quote": "Homepage http://math.korea.ac.kr/~soh"
     }
    ],
    "places_checked": [
@@ -11994,9 +12347,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official math profile prints homepage http://math.korea.ac.kr/~soh. Archived lookup for that address (and with trailing slash) found no 200 capture; live address does not answer.",
+   "review_sources": [
+    {
+     "url": "https://math.korea.edu/math_en/people/faculty.do?mode=view&articleNo=73467&article.offset=0&articleLimit=200",
+     "sha256": "37963033b0d5364288a767ccabc54f728bf7845d6e44e7e615bb24673d855a6d",
+     "quote": "Homepage http://math.korea.ac.kr/~soh"
+    }
+   ]
   },
   {
    "pi": "Hyeonjoong Cho",
@@ -13525,8 +13885,8 @@
   {
    "pi": "HeeSeok Kim",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://rotc1021.korea.ac.kr/bbs/eng/885/271705/artclView.do: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:28:03+00:00",
    "checks": [
     {
@@ -13555,6 +13915,18 @@
      "url": null,
      "at": "2026-12-19T19:28:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260305210806id_/https://sites.google.com/view/iaai-seclab",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "18983f6a54778ffad6489ed03e3be3290100d144641349d5fedd5071a9e3138f",
+     "name_quote": "contact Prof. HeeSeok Kim by email",
+     "tie_quote": "Korea University Sejong Campus 2511 Sejong-ro, Sejong City",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived 2026 copy of the IA&AI SecLab Google Site, led by Prof. HeeSeok Kim, Korea University Sejong Campus; the department labs page (archived) names him for this lab and links it. Sejong campus post."
     }
    ],
    "places_checked": [
@@ -13563,11 +13935,63 @@
    "checked_at": "2026-12-19T19:28:03+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260305210806id_/https://sites.google.com/view/iaai-seclab",
+   "kind": "pi_homepage",
+   "sha256": "18983f6a54778ffad6489ed03e3be3290100d144641349d5fedd5071a9e3138f",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260305210806id_/https://sites.google.com/view/iaai-seclab",
+    "sha256": "18983f6a54778ffad6489ed03e3be3290100d144641349d5fedd5071a9e3138f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260305210806id_/https://sites.google.com/view/iaai-seclab",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "18983f6a54778ffad6489ed03e3be3290100d144641349d5fedd5071a9e3138f",
+     "name_quote": "contact Prof. HeeSeok Kim by email",
+     "tie_quote": "Korea University Sejong Campus 2511 Sejong-ro, Sejong City",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived 2026 copy of the IA&AI SecLab Google Site, led by Prof. HeeSeok Kim, Korea University Sejong Campus; the department labs page (archived) names him for this lab and links it. Sejong campus post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived 2026 copy of the IA&AI SecLab Google Site, led by Prof. HeeSeok Kim, Korea University Sejong Campus; the department labs page (archived) names him for this lab and links it. Sejong campus post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260305210806id_/https://sites.google.com/view/iaai-seclab",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260305210806id_/https://sites.google.com/view/iaai-seclab",
+     "sha256": "18983f6a54778ffad6489ed03e3be3290100d144641349d5fedd5071a9e3138f",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "contact Prof. HeeSeok Kim by email",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('contact Prof. HeeSeok Kim by email') the full-name verifier cannot match; official source https://web.archive.org/web/20260314230911id_/https://aisecu.korea.ac.kr/labs/ binds it to the registered person ('IA&AI SecLab ( Implementation Attack & Artificial Intelligence Security Lab. ) Prof. HeeSeok Kim'). Archived 2026 copy of the IA&AI SecLab Google Site, led by Prof. HeeSeok Kim, Korea University Sejong Campus; the department labs page (archived) names him for this lab and links it. Sejong campus post.",
+    "selected_url": "https://web.archive.org/web/20260305210806id_/https://sites.google.com/view/iaai-seclab",
+    "selected_sha256": "18983f6a54778ffad6489ed03e3be3290100d144641349d5fedd5071a9e3138f",
+    "name_quote": "contact Prof. HeeSeok Kim by email",
+    "tie_quote": "Korea University Sejong Campus 2511 Sejong-ro, Sejong City",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260314230911id_/https://aisecu.korea.ac.kr/labs/",
+     "sha256": "39334a63726f9843d5716902940c79080d44e226afac882b55a75f43b96bd2db",
+     "quote": "IA&AI SecLab ( Implementation Attack & Artificial Intelligence Security Lab. ) Prof. HeeSeok Kim"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Chung Gu Kang",
@@ -13854,8 +14278,8 @@
   {
    "pi": "Jun Heo",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ee.korea.ac.kr/research/fulltime_faculty.html?page=5&: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T19:30:56+00:00",
    "checks": [
     {
@@ -13884,6 +14308,18 @@
      "url": null,
      "at": "2026-12-19T19:30:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191015032735id_/http://cislab.korea.ac.kr",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "cb04c8505f04642d65cfc2d0d3866221fd1198912aa59a62710e3e487d406d76",
+     "name_quote": "허준 교수",
+     "tie_quote": "고려대학교 자연계캠퍼스 공학관 422호",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): 2019 archived copy of the Communications and Information Systems Lab, listing 허준 교수 under members at Korea University; the EE faculty entry for 허준 (Heo, Jun) prints this address. The 2026 capture is a human-check page."
     }
    ],
    "places_checked": [
@@ -13892,11 +14328,42 @@
    "checked_at": "2026-12-19T19:30:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): 2019 archived copy of the Communications and Information Systems Lab, listing 허준 교수 under members at Korea University; the EE faculty entry for 허준 (Heo, Jun) prints this address. The 2026 capture is a human-check page.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://web.archive.org/web/20191015032735id_/http://cislab.korea.ac.kr"
+   },
+   "url": "https://web.archive.org/web/20191015032735id_/http://cislab.korea.ac.kr",
+   "sha256": "cb04c8505f04642d65cfc2d0d3866221fd1198912aa59a62710e3e487d406d76",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ee.korea.ac.kr/research/fulltime_faculty.html?page=5&",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('허준 교수') the full-name verifier cannot match; official source https://ee.korea.ac.kr/research/fulltime_faculty.html?page=5& binds it to the registered person ('홈페이지 http://cislab.korea.ac.kr'). 2019 archived copy of the Communications and Information Systems Lab, listing 허준 교수 under members at Korea University; the EE faculty entry for 허준 (Heo, Jun) prints this address. The 2026 capture is a human-check page.",
+    "selected_url": "https://web.archive.org/web/20191015032735id_/http://cislab.korea.ac.kr",
+    "selected_sha256": "cb04c8505f04642d65cfc2d0d3866221fd1198912aa59a62710e3e487d406d76",
+    "name_quote": "허준 교수",
+    "tie_quote": "고려대학교 자연계캠퍼스 공학관 422호",
+    "binding_source": {
+     "url": "https://ee.korea.ac.kr/research/fulltime_faculty.html?page=5&",
+     "sha256": "79ff6d418719b39e0fda2ef16427296ba8733406b2aec717c72185d562b6d9c9",
+     "quote": "홈페이지 http://cislab.korea.ac.kr"
+    }
+   },
+   "verified": true,
+   "verification_quote": "허준 교수",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sung Won Han",
@@ -14007,8 +14474,8 @@
   {
    "pi": "Sung-Kwan Joo",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ee.korea.ac.kr/research/fulltime_faculty.html?page=4&: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-19T19:26:03+00:00",
    "checks": [
     {
@@ -14037,6 +14504,18 @@
      "url": null,
      "at": "2026-12-19T19:26:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20190919174326id_/http://smartgrid.korea.ac.kr",
+     "at": "2026-12-22T18:14:24+00:00",
+     "sha256": "4acf14540a74e595d637d96ff177871406e23c99e88227417f24bd06a3b0d2ef",
+     "name_quote": "Welcome to Smartgrid Lab",
+     "tie_quote": "고려대학교 전력망융합기술연구실",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): 2019 archived copy of the Smartgrid Lab site (Korea University); the EE faculty entry for 주성관 (Joo, Sung-Kwan), field power IT, prints this address as his homepage. Page does not print his name."
     }
    ],
    "places_checked": [
@@ -14045,11 +14524,42 @@
    "checked_at": "2026-12-19T19:26:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): 2019 archived copy of the Smartgrid Lab site (Korea University); the EE faculty entry for 주성관 (Joo, Sung-Kwan), field power IT, prints this address as his homepage. Page does not print his name.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://web.archive.org/web/20190919174326id_/http://smartgrid.korea.ac.kr"
+   },
+   "url": "https://web.archive.org/web/20190919174326id_/http://smartgrid.korea.ac.kr",
+   "sha256": "4acf14540a74e595d637d96ff177871406e23c99e88227417f24bd06a3b0d2ef",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ee.korea.ac.kr/research/fulltime_faculty.html?page=4&",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Welcome to Smartgrid Lab') the full-name verifier cannot match; official source https://ee.korea.ac.kr/research/fulltime_faculty.html?page=4& binds it to the registered person ('홈페이지 http://smartgrid.korea.ac.kr'). 2019 archived copy of the Smartgrid Lab site (Korea University); the EE faculty entry for 주성관 (Joo, Sung-Kwan), field power IT, prints this address as his homepage. Page does not print his name.",
+    "selected_url": "https://web.archive.org/web/20190919174326id_/http://smartgrid.korea.ac.kr",
+    "selected_sha256": "4acf14540a74e595d637d96ff177871406e23c99e88227417f24bd06a3b0d2ef",
+    "name_quote": "Welcome to Smartgrid Lab",
+    "tie_quote": "고려대학교 전력망융합기술연구실",
+    "binding_source": {
+     "url": "https://ee.korea.ac.kr/research/fulltime_faculty.html?page=4&",
+     "sha256": "56d2542e6f6c9e4282f09d1e4b5f5518e151f4a709c2a9be87aa97955ba0cd64",
+     "quote": "홈페이지 http://smartgrid.korea.ac.kr"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Welcome to Smartgrid Lab",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Chulwoo Kim",
@@ -14619,8 +15129,8 @@
   {
    "pi": "Taesu Cheong",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ie.korea.edu/ie_en/faculty/faculty.do: ok.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Address http://savanna.korea.ac.kr/wp/?p=65 was given for this person in the batch (not printed on the stored profile page). Archived lookups for that page and for http://savanna.korea.ac.kr (root) found no 200 capture; live address does not answer.",
    "audited_at": "2026-12-19T19:31:00+00:00",
    "checks": [
     {
@@ -14649,6 +15159,14 @@
      "url": null,
      "at": "2026-12-19T19:31:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ie.korea.edu/ie_en/faculty/faculty.do",
+     "at": "2026-12-22T18:14:24+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "8d6c0da154a58025b842109ddc54e6abe637675eae370109aff26fb1f20068f3",
+     "quote": "Taesu Cheong Associate Professor"
     }
    ],
    "places_checked": [
@@ -14659,9 +15177,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Address http://savanna.korea.ac.kr/wp/?p=65 was given for this person in the batch (not printed on the stored profile page). Archived lookups for that page and for http://savanna.korea.ac.kr (root) found no 200 capture; live address does not answer.",
+   "review_sources": [
+    {
+     "url": "https://ie.korea.edu/ie_en/faculty/faculty.do",
+     "sha256": "8d6c0da154a58025b842109ddc54e6abe637675eae370109aff26fb1f20068f3",
+     "quote": "Taesu Cheong Associate Professor"
+    }
+   ]
   },
   {
    "pi": "Youngsu Cha",
