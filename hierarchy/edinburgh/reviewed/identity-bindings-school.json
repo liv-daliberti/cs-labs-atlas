@@ -4837,7 +4837,8 @@
   },
   "why_dblp": "Reviewed original official DBLP XML: existing_identifier; exact source profile and coauthor rules retained.",
   "openalex": [
-   "https://openalex.org/A5047315937"
+   "https://openalex.org/A5047315937",
+   "https://openalex.org/A5124883184"
   ],
   "openalex_evidence": [
    {
@@ -4846,9 +4847,16 @@
     "quote": "David I. Laurenson | Institute for Digital Communications, School of Engineering, University of Edinburgh, Edinburgh, U.K",
     "observed": "2017-06-21",
     "source": "retained Edinburgh OpenAlex snapshot record; identity and field reviewed"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7127368786",
+    "sha256": "adedd917296ba933be2b291c065ce65d7cb3f46eca288746990cd75780e88f1b",
+    "quote": "Dave I Laurenson | Institute for Imaging, Data and Communications, The University of Edinburgh School of Engineering, Edinburgh, UK",
+    "observed": "2026-02-01",
+    "source": "OpenAlex API record fetched 2026-12-22, stored in schools/edinburgh/raw/school-captures.sqlite live"
    }
   ],
-  "why_openalex": "Reviewed PI field, full byline names, school authorship and ORCID/bibliographic context. Manually resolved candidate; previous publication year is not an appointment inference."
+  "why_openalex": "Reviewed PI field, full byline names, school authorship and ORCID/bibliographic context. Manually resolved candidate; previous publication year is not an appointment inference. 2026-12-22 (claude-s5-1222): added the split OpenAlex author A5124883184 ('Dave I Laurenson', the name variant already on this PI's alias list). Its one work, 'Protocol for the PROSECCA study' (BMJ Open 2026), bylines him at the Institute for Imaging, Data and Communications, Edinburgh School of Engineering, beside Mike E Davies and James R Hopgood of the same institute (both Edinburgh PIs). This is his IDCOM group, the same institute as the 2017 evidence above (then the Institute for Digital Communications)."
  },
  "David M. Ingram": {
   "reviewed_by": "codex-edinburgh-papers-20261206",
@@ -6202,5 +6210,44 @@
    }
   ],
   "why_openalex": "Reviewed PI field, full byline names, school authorship and ORCID/bibliographic context. Manually resolved candidate; previous publication year is not an appointment inference."
+ },
+ "Heather Yorston": {
+  "reviewed_by": "claude-s5-1222",
+  "reviewed_on": "2026-12-22",
+  "why": "Publication identity review only; no faculty eligibility or appointment dates inferred. Per-record school and date checks remain in the native builder.",
+  "openalex": [
+   "https://openalex.org/A5057572115"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2756057948",
+    "sha256": "2201a7b93e7528bdccb6e85a69d69ba40bd393e2ebb23c6039c8886829f8178b",
+    "quote": "Heather Yorston | Edinburgh Parallel Computing Centre, Edinburgh University, Edinburgh, UK",
+    "observed": "2017-09-15",
+    "source": "OpenAlex API record fetched 2026-12-22, stored in schools/edinburgh/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W2802292204",
+    "sha256": "b279b07cae18001c175d38174d596155df7630f8fc0e4a0d36202003d319c385",
+    "quote": "Heather Yorston | Department of Mathematics and Statistics, University of Strathclyde, 26 Richmond Street, Glasgow G1 1XH, Scotland",
+    "observed": "2018-05-30",
+    "source": "OpenAlex API record fetched 2026-12-22, stored in schools/edinburgh/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/authors/A5057572115",
+    "sha256": "319fb40d8518a690a65676637e7ccbdb0df1eb2b8256782fbc39219df3403ca7",
+    "quote": "Heather Yorston",
+    "observed": "2026-12-22",
+    "source": "OpenAlex API record fetched 2026-12-22, stored in schools/edinburgh/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://people.inf.ed.ac.uk/Heather_Yorston.html",
+    "sha256": "9c2f81cea90bd536c7f9df53c4468cd04a7012c5cfcdda694d3e51ec9a1b7488",
+    "quote": "Dr Heather Yorston Lecturer School of Informatics The University of Edinburgh [...] Research Areas Computational Biology and Health Informatics Computing Education, Ethics and Social Responsibility Machine Learning",
+    "observed": "2026-08-12",
+    "source": "Wayback capture 20260812090928, schools/edinburgh/raw/labpage-audit-captures.sqlite"
+   }
+  ],
+  "why_openalex": "2026-12-22 (claude-s5-1222): A5057572115 is the only OpenAlex author named Heather Yorston (author search, 2026-12-22). It has 4 works, one applied-mathematics modelling record: a 2017 paper bylined at the Edinburgh Parallel Computing Centre (EPCC, University of Edinburgh), 'Modelling the Atmospheric Concentration and Deposition of Pb and Cd in the UK'; her Strathclyde mathematics work, 'A stabilised finite element method for the convection-diffusion-reaction equation in mixed form' (CMAME 2018) and the thesis 'Mixed formulations for the convection-diffusion equation' (2020); and 'The Virtual Eye: an integrative multiscale framework for mechanistic modelling of ocular physiology and disease' (2026), which matches the 'Computational Biology and Health Informatics' research area on her Informatics profile. No DBLP person or ORCID was found for her. A unique name with one consistent record; no namesake set aside."
  }
 }

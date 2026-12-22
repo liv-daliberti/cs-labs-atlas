@@ -365,7 +365,30 @@
     "quote": "Stochastic Programming, Robust Optimization, (Approximate) Dynamic Programming, Integer Programming, Combinatorial Optimization, Multiobjective Optimization, Inverse Optimization, Machine Learning"
    },
    "native_rank_mapping": "Edinburgh charter rank_words.ladder explicitly includes reader. Original Reader title retained."
-  }
+  },
+  "periods": [
+   {
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-22",
+    "datePrecision": "year",
+    "rank": "ladder",
+    "title": "Reader (Associate Professor) in Operational Research",
+    "evidence": [
+     {
+      "url": "https://mervebodur.github.io/files/cv.pdf",
+      "sha256": "af097db927434e6b711c6aea17513fe1f297700335c629dd45670d630b695e52",
+      "quote": "The University of Edinburgh (UoE), Edinburgh, United Kingdom – Reader (Associate Professor) in Operational Research, School of Mathematics 2023 - Present",
+      "observed": "2026-12-22T14:10:55",
+      "kind": "explicit_employment_cv",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-22"
+     }
+    ],
+    "reviewed": "claude-s5-1222 explicit appointment line in the PI's own CV (pdftotext -raw)",
+    "why": "The census has no dated listing for her (School of Mathematics rows are undated). Her own CV, linked from her homepage, dates the Edinburgh appointment from 2023 to the present; nothing is inferred from publications. Year precision, as printed."
+   }
+  ]
  },
  "Roberto Rossi": {
   "dblp": [
@@ -2940,7 +2963,11 @@
     "resolved_owned_url": "https://orcid.org/0000-0003-4281-6916",
     "anchor_text": ""
    }
-  ]
+  ],
+  "aliases": [
+   "Sergio García"
+  ],
+  "why_aliases": "2026-12-22 (claude-s5-1222): his Edinburgh works are bylined 'Sergio García' (no second surname), e.g. under OpenAlex author A5074131887, whose authorships carry his own ORCID 0000-0003-4281-6916 (the ORCID already bound to this PI). DBLP 69/6171-1, bound to him, is titled 'Sergio García 0001' with the alias 'Sergio García Quiles' and the note 'University of Edinburgh, School of Mathematics'. The alias lets the builder match the short byline; the ORCID keeps namesakes out."
  },
  "Jennifer Culbertson": {
   "dblp": [

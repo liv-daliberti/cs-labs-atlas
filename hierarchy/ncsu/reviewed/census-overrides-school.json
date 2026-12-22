@@ -2123,5 +2123,69 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ncsu/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Robert D. Rodman": {
+  "dblp": [
+   "https://dblp.org/pid/34/1672"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/34/1672",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/34/1672)",
+    "sha256": "dbb491be06d8215491d1d618163da8b4a365a1838dbe66cbea968df9ac9d8d69",
+    "quote": "Robert D. Rodman | no affiliation note"
+   }
+  ],
+  "why_dblp": "2026-12-22 (claude-s5-1222): 34/1672 is the only DBLP person named Robert D. Rodman (no numbered homonyms). Its 23 records (1963-2014) are natural-language, speech (lip-sync, speaker verification) and accessibility work, co-authored with NC State Computer Science colleagues Donald L. Bitzer, David F. McAllister and Matthias F. Stallmann (e.g. 'A high-resolution glottal pulse tracker' 2000, 'Including blind people in computing through access to graphs' 2014). This matches the census row (Professor, NC State Computer Science, listed 2016). Bound as an identity anchor only: none of its records is dated 2016 or later.",
+  "dblp_identity_review": {
+   "pi": "Robert D. Rodman",
+   "school": "ncsu",
+   "dblp_pids": [
+    "34/1672"
+   ],
+   "dblp_names": [
+    "Robert D. Rodman"
+   ],
+   "route": "unique_name_school_coauthors",
+   "evidence": [
+    {
+     "pid": "34/1672",
+     "verdict": "this PI",
+     "records": 23,
+     "latest_record_year": 2014
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-22",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Robert D. Rodman')"
+  }
+ },
+ "Helen Chen": {
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "no_advising_or_lab_evidence",
+  "review_note": "D-0009 2026-12-22 (claude-s5-1222): NC State's Senior Vice Provost for Academic Strategy and Innovation (provost office announcement, January 2026), listed by Computer Science as 'Professor' only on the 2026 faculty page. Faculty status alone is not a PI, and an administrative post is not an own lab. The stage-3 lab-page audit found no lab site ('none_found', department listing and school profile checked). Her CS profile gives only 'Professor' (no group, students or research page). No NC State-affiliated authorship of hers is in the school's OpenAlex sweep, and the only DBLP 'Helen Chen' (71/6283) pools several unrelated people (Waterloo public-health informatics, Sandia HPC, Stanford engineering education), so it cannot anchor her. Same treatment as Cornell's Martha E. Pollack. Revisit if a dated advising or lab source appears.",
+  "why": "D-0009: Senior Vice Provost for Academic Strategy and Innovation with a CS 'Professor' title (2026 listing only); no PhD-advising or own-lab evidence for 2016-2026 (lab-page audit none_found). Reversible.",
+  "evidence": [
+   {
+    "url": "https://web.archive.org/web/20261104155725id_/https://csc.ncsu.edu/group/faculty/",
+    "sha256": "33046ee239a665a7fc9d2e09dfc672046badb7d2347e5cd3f7dd86123aa95e0e",
+    "quote": "Helen Chen [...] Professor"
+   },
+   {
+    "url": "https://csc.ncsu.edu/people/helen-chen/",
+    "sha256": "c8393d5db5d84304fbd179e4811f42d36e70de0ea3a4a472d6320b1474741826",
+    "quote": "Helen Chen HC Professor [email protected] Groups Faculty Faculty: Professors"
+   },
+   {
+    "url": "https://provost.ncsu.edu/news/2026/01/nc-states-helen-chen-completes-fulbright-specialist-assignment-in-egypt-advancing-national-higher-education-transformation/",
+    "sha256": "697f1208cd1bf0f8473e03b9dba14a0fbecf8548cd68e70a8207db8f8b143582",
+    "quote": "Helen Chen, senior vice provost for academic strategy and innovation at NC State, served as a Fulbright Specialist"
+   }
+  ],
+  "reviewed_by": "claude-s5-1222",
+  "reviewed_on": "2026-12-22"
  }
 }
