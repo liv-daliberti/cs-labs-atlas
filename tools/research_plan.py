@@ -107,7 +107,7 @@ def source_leads(pis, students, audit, docs):
             pi = obj.get('pi', pi)
             members = members or isinstance(obj.get('students'), list) or 'student' in obj or 'student_name' in obj
             if isinstance(pi, str) and pi in leads and (members or declared_pages):
-                for key in ('url', 'source_url', 'people_page', 'lab_site'):
+                for key in ('url', 'capture_url', 'source_url', 'people_page', 'lab_site'):
                     url = obj.get(key)
                     if isinstance(url, str) and url.startswith(('http://', 'https://')) and not R.THESIS_URL.search(url):
                         leads[pi].add(url)
@@ -119,7 +119,11 @@ def source_leads(pis, students, audit, docs):
 
     for name, doc in docs.items():
         declared = name in ('extra-lab-pages.json', 'lab-websites.json')
-        if declared or name.endswith('evidence.json') or name == 'student-decisions.json':
+        if name == 'labpage-additions.json':
+            # Accepted or proposed student sources are discovery leads, not
+            # membership decisions. Paper bibliography URLs are unrelated.
+            visit(doc.get('students', []), members=True)
+        elif declared or name.endswith('evidence.json') or name == 'student-decisions.json':
             visit(doc, declared_pages=declared)
     return leads
 
@@ -258,6 +262,62 @@ def merge_cached_version(versions, url, source):
         snapshots = {digest(item): item for item in current.get('snapshots', [])}
         snapshots[digest(row)] = copy.deepcopy(row)
         current['snapshots'] = [snapshots[key] for key in sorted(snapshots)]
+
+
+def cached_school_archives(path, urls):
+    """Read the school collector's existing archival schema without copying it.
+
+    These captures use raw_zlib/http_status, unlike lpcap content/status. Their
+    observation belongs to the archived response, never the later fetch date.
+    """
+    versions, blocked = {}, collections.defaultdict(set)
+    if not Path(path).exists():
+        return versions, {}
+    with contextlib.closing(sqlite3.connect(Path(path).resolve().as_uri() + '?mode=ro', uri=True)) as conn:
+        conn.execute('begin')
+        tables = {row[0] for row in conn.execute("select name from sqlite_master where type='table'")}
+        if 'captures' not in tables:
+            return versions, {}
+        columns = {row[1] for row in conn.execute('pragma table_info(captures)')}
+        if columns == {'sha256', 'raw_zlib'}:
+            # A registered legacy store may hold only originals used to verify
+            # decoded copies. It has no URI or observation-date assertions.
+            return versions, {}
+        required = {'capture_url', 'page_url', 'final_url', 'wayback_timestamp', 'http_status', 'sha256', 'raw_zlib'}
+        if not required <= columns:
+            raise ValueError('School archive source cache has an incompatible captures schema: ' + str(path))
+        for capture, final, status in conn.execute(
+                'select capture_url,final_url,http_status from captures where http_status in (401,403,429)'):
+            for target in (capture, final):
+                host = (urlsplit(target or '').hostname or '').lower().removeprefix('www.')
+                if host:
+                    blocked[host].add('HTTP ' + str(status) + ' at ' + str(capture))
+        requested, seen = set(urls), set()
+        ordered = sorted(requested)
+        for start in range(0, len(ordered), 200):
+            batch = ordered[start:start + 200]
+            marks = ','.join('?' for _ in batch)
+            rows = conn.execute('select capture_url,page_url,final_url,wayback_timestamp,http_status,sha256,raw_zlib '
+                                f'from captures where capture_url in ({marks}) or page_url in ({marks}) '
+                                f'or final_url in ({marks}) order by capture_url desc', batch + batch + batch)
+            for capture, page, final, stamp, status, sha, raw in rows:
+                if capture in seen:
+                    continue
+                seen.add(capture)
+                stored = re.match(r'^https?://(?:web\.)?archive\.org/web/(\d{14})(?:[a-z_]+)?/', capture or '')
+                actual = re.match(r'^https?://(?:web\.)?archive\.org/web/(\d{14})(?:[a-z_]+)?/', final or capture or '')
+                if stored is None or actual is None:
+                    raise ValueError('School archive URL has no dated timestamp: ' + str(capture))
+                if str(stamp or '') != stored.group(1):
+                    raise ValueError('School archive timestamp disagrees with its capture URL: ' + capture)
+                source = dict(status=status, capture_year=actual.group(1)[:4])
+                if status == 200 or (raw is not None and sha):
+                    if raw is None or not sha or hashlib.sha256(zlib.decompress(raw)).hexdigest() != sha:
+                        raise ValueError('Cached school archive source bytes do not match their hash: ' + capture)
+                    source['sha256'] = sha
+                for target in {capture, page, final} & requested:
+                    merge_cached_version(versions, target, source)
+    return versions, {host: '; '.join(sorted(reasons)) for host, reasons in blocked.items()}
 
 
 def verified_decoded_copy(body, sha, copied_from, original_paths):
@@ -402,6 +462,11 @@ def source_caches(paths, urls, optional_live=(), audit_paths=()):
             incoming, refusals = cached_audit_sources(path, urls, original_paths=paths)
         elif identity in optional_live:
             incoming, refusals = cached_sources(path, urls, allow_missing_live=True)
+            archived, archive_refusals = cached_school_archives(path, urls)
+            for url, source in archived.items():
+                merge_cached_version(incoming, url, source)
+            for host, reason in archive_refusals.items():
+                blocked[host].add(reason)
         else:
             incoming, refusals = cached_sources(path, urls)
         for host, reason in refusals.items():
@@ -557,7 +622,8 @@ def collect(school, previous=None):
     inputs, docs = reviewed_inputs(school)
     leads = source_leads(pis, students, audit, docs)
     capture_stores = [P.data(name, school) for name in ('student-recall-captures.sqlite', 'school-captures.sqlite')]
-    audit_stores = [P.data(name, school) for name in ('labpage-audit-captures.sqlite', 'labpage-captures.sqlite')]
+    audit_stores = [P.data(name, school) for name in ('labpage-audit-captures.sqlite', 'labpage-captures.sqlite',
+                                                    'few-students-captures.sqlite')]
     capture_stores += audit_stores
     try:
         leads, _, _, discoveries = cached_inventory(P.data('student-recall-captures.sqlite', school), leads)

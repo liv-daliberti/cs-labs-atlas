@@ -281,6 +281,88 @@ def test_all_known_sources_are_planned_before_next_build_without_eight_url_cap()
     assert 'https://lab.example/own-student-bio' in leads['Ada Alpha']
 
 
+def test_student_addition_leads_include_capture_versions_but_never_paper_sources():
+    url = 'https://lab.example/people'
+    capture = 'https://web.archive.org/web/20200101000000id_/' + url
+    docs = {'labpage-additions.json': {
+        'students': [dict(pi='Ada Alpha', name='Student Name', url=url, capture_url=capture)],
+        'papers': [dict(pi='Ada Alpha', url='https://publisher.example/paper')],
+    }}
+    leads = Q.source_leads([dict(pi='Ada Alpha')], {}, {}, docs)
+    assert leads == {'Ada Alpha': {url, capture}}
+
+
+def make_school_archive_cache(path, *, bad_hash=False, timestamp='20200101000000'):
+    url = 'https://lab.example/people'
+    capture = 'https://web.archive.org/web/20200101000000id_/' + url
+    actual = 'https://web.archive.org/web/20210101000000id_/' + url
+    raw = b'<html>Original dated school roster</html>'
+    with sqlite3.connect(path) as conn:
+        conn.execute('create table live (url text, fetched_at text, status int, sha256 text, raw_zlib blob)')
+        conn.execute('insert into live values (?,?,?,?,?)',
+                     (url, '2019-01-01', 200, hashlib.sha256(b'older').hexdigest(), zlib.compress(b'older')))
+        conn.execute('create table captures (capture_url text primary key, page_url text, final_url text, '
+                     'wayback_timestamp text, http_status int, fetched_at text, sha256 text, raw_zlib blob)')
+        conn.execute('insert into captures values (?,?,?,?,?,?,?,?)',
+                     (capture, url, actual, timestamp, 200, '2026-12-22',
+                      '0' * 64 if bad_hash else hashlib.sha256(raw).hexdigest(), zlib.compress(raw)))
+        conn.execute('insert into captures values (?,?,?,?,?,?,?,?)',
+                     ('https://web.archive.org/web/20200101000000id_/https://other.example/people',
+                      'https://other.example/people', None, timestamp, 403, '2026-12-22', None, None))
+    return url, capture, actual, hashlib.sha256(raw).hexdigest()
+
+
+def test_school_archival_schema_is_read_without_losing_live_versions_or_refusals(tmp_path):
+    school = tmp_path / 'school.sqlite'
+    url, capture, actual, sha = make_school_archive_cache(school)
+    before = school.read_bytes()
+    versions, blocked = Q.source_caches([school], {url, capture, actual}, optional_live=[school])
+    assert versions[url]['capture_year'] == '2019'
+    assert versions[url]['snapshots'] == [dict(status=200, capture_year='2021', sha256=sha)]
+    assert versions[capture] == versions[actual] == dict(status=200, capture_year='2021', sha256=sha)
+    assert 'HTTP 403' in blocked['web.archive.org']
+    assert school.read_bytes() == before
+
+
+@pytest.mark.parametrize('bad', ['hash', 'timestamp', 'archive_url', 'missing_body'])
+def test_school_archival_sources_fail_closed_on_inconsistent_originals(tmp_path, bad):
+    school = tmp_path / 'school.sqlite'
+    url, capture, _, _ = make_school_archive_cache(
+        school, bad_hash=bad == 'hash', timestamp='20190101000000' if bad == 'timestamp' else '20200101000000')
+    with sqlite3.connect(school) as conn:
+        if bad == 'archive_url':
+            conn.execute('update captures set final_url=? where capture_url=?',
+                         ('https://web.archive.org/#calendar', capture))
+        elif bad == 'missing_body':
+            conn.execute('update captures set raw_zlib=NULL where capture_url=?', (capture,))
+    before = school.read_bytes()
+    with pytest.raises(ValueError, match='timestamp|bytes do not match'):
+        Q.cached_school_archives(school, {url})
+    assert school.read_bytes() == before
+
+
+def test_collect_reads_existing_few_student_cache_without_scientific_or_cache_writes(tmp_path, monkeypatch):
+    url = 'https://lab.example/people'
+    cache = tmp_path / 'few-students-captures.sqlite'
+    make_audit_cache(cache, [dict(url=url)])
+    before = cache.read_bytes()
+    monkeypatch.setattr(Q.S, 'get', lambda school: {})
+    monkeypatch.setattr(Q.R, '_pis', lambda school: [dict(pi='Ada Alpha')])
+    monkeypatch.setattr(Q.R, '_students', lambda school: {})
+    monkeypatch.setattr(Q.R, '_audit', lambda school: {})
+    monkeypatch.setattr(Q, 'reviewed_inputs', lambda school: ({}, {'labpage-additions.json': {
+        'students': [dict(pi='Ada Alpha', name='New Student', url=url)], 'papers': []}}))
+    monkeypatch.setattr(Q, 'POLICY_FILES', ())
+    monkeypatch.setattr(Q.P, 'data', lambda name, school: tmp_path / name)
+    board = Q.collect('u')
+    assert board['summary']['sources_with_bytes'] == 1
+    assert board['summary']['reusable_reviews'] == 0
+    assert board['cases'][0]['status'] == 'pending'
+    assert str(cache) in board['capture_stores']
+    assert cache.read_bytes() == before
+    assert list(tmp_path.iterdir()) == [cache]
+
+
 def test_context_updates_are_local_to_the_affected_pi(research):
     args, resolve, _ = research
     previous = resolve(resolve(Q.plan(**args)), index=1)
@@ -347,7 +429,7 @@ def test_existing_school_cache_prevents_false_missing_source_and_keeps_reviews_p
     assert board['summary']['pending'] == 1
     assert board['cases'][0]['next_action'] == 'inspect_saved_source'
     assert board['cases'][0]['status'] == 'pending'
-    assert len(board['capture_stores']) == 4
+    assert len(board['capture_stores']) == 5
     assert school_cache.read_bytes() == before
     assert not (tmp_path / 'student-recall-captures.sqlite').exists()
 
