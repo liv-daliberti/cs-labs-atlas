@@ -631,7 +631,7 @@ def review_batch(board, limit=20):
         group = groups.setdefault(key, dict(shared, next_action=case['next_action'],
                                            readable_saved_source=has_readable_source(binding['source']), cases=[]))
         group['cases'].append(copy.deepcopy(case))
-    priority = {'inspect_saved_source': 0, 'find_owned_roster': 2,
+    priority = {'inspect_saved_source': 0, 'find_owned_roster': 2, 'correct_non_document_source_pointer': 2,
                 'recover_exact_source_or_research_lead': 3, 'respect_recorded_refusal': 4}
     sources = sorted(groups.values(), key=lambda group: (
         priority[group['next_action']] + int(group['next_action'] == 'inspect_saved_source' and not group['readable_saved_source']),

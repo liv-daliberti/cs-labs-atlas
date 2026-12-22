@@ -637,6 +637,11 @@ def test_archive_navigation_stays_an_undated_pointer_without_hiding_real_sources
     assert by_url[navigation]['next_action'] == 'correct_non_document_source_pointer'
     assert by_url[other]['next_action'] == 'inspect_saved_source'
     assert all(case['status'] == 'pending' for case in board['cases'])
+    batch = Q.review_batch(board)
+    by_url = {source['url']: source for source in batch['sources']}
+    assert by_url[url]['next_action'] == 'correct_non_document_source_pointer'
+    assert not by_url[url]['readable_saved_source']
+    assert by_url[navigation]['next_action'] == 'correct_non_document_source_pointer'
     assert audit.read_bytes() == before
 
 
@@ -652,6 +657,7 @@ def test_archive_navigation_keeps_recorded_transport_refusal(tmp_path):
     board = Q.plan('u', [dict(pi='Ada')], {}, {'Ada': {navigation}},
                    versions, refusals, 'policy', {}, {})
     assert board['cases'][0]['next_action'] == 'respect_recorded_refusal'
+    assert Q.review_batch(board)['sources'][0]['next_action'] == 'respect_recorded_refusal'
     assert audit.read_bytes() == before
 
 
