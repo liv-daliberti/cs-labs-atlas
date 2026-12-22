@@ -1,0 +1,41 @@
+{
+ "Aleksander Holynski": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Assistant Professor at Columbia from 2024 (own CV: 'Columbia University, Assistant Professor 2024-'), concurrently Research Scientist at Google (Research -> DeepMind) since 2022. His DBLP person 230/7958 (bound above) has 45 records dated 2024-2026, but the Columbia OpenAlex sweep has no authorship under his name at all: his papers in these years carry Google/DeepMind (or Berkeley) bylines, not Columbia. The builder admits only works whose authorship names the school, so none can be a Columbia lab paper yet. A bounded result for an appointment begun in 2024: revisit at the next sweep or post-snapshot pass.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "DBLP dump dblp-2026-09-01 person 230/7958: 77 records, 2024: 27, 2025: 17, 2026: 1",
+    "schools/columbia/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): authorships by name 'aleksander holynski': 0 hits",
+    "https://holynski.org/holynski_cv.pdf (sha256 b1b25d1d..., fetched 2026-12-22): Experience lists Columbia 2024- and Google 2022-"
+   ]
+  }
+ },
+ "Yechiam Yemini": {
+  "papers": {
+   "code": "no_in_window_output",
+   "why": "Listed in the Columbia CS faculty pages in the window with no dated appointment period. His DBLP person y/YechiamYemini (note 'Columbia University, New York City, USA') has 74 records, none dated 2016 or later, and the Columbia OpenAlex sweep has no authorship of his in 2016-2026 under 'Yechiam Yemini' or 'Y. Yemini'. No paper in the window exists to attribute.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "DBLP dump dblp-2026-09-01 person y/YechiamYemini: 74 records, 0 dated 2016+",
+    "schools/columbia/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): authorships by name 'yechiam yemini' / 'y. yemini': 0 hits",
+    "census listings 2016-2026 (ranks_by_year)"
+   ]
+  }
+ },
+ "Guillermo Gallego": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "IEOR faculty listed in the Columbia census only in 2016, with no dated period after it (he moved to HKUST IEDA). The Columbia sweep has 10 works naming him; only one authorship carries a Columbia affiliation: 'Approximation Algorithms for Product Framing and Pricing' (2018 article, OpenAlex author A5046360095), dated after the 2016 listing, so R-PAP-01 (no papers outside the appointment window) attributes none. The other nine name another institution. No Columbia-affiliated paper falls in 2016.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "schools/columbia/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): authorships by name 'guillermo gallego': 10 hits, 1 Columbia-affiliated (2018)",
+    "DBLP binding and ORCID already on record (census anchors DBLP+ORCID)",
+    "census listings 2016-2026 (ranks_by_year): listed 2016 only"
+   ]
+  }
+ }
+}

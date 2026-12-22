@@ -9560,11 +9560,34 @@
    ],
    "matching_orcids": []
   },
-  "orcid": [],
+  "orcid": [
+   "0000-0001-8544-5233"
+  ],
   "dblp_orcid_review": {
-   "allowed": [],
-   "why": "Identifier ownership is correlated through the exact named official bibliography and matching publications. Mixed provider clusters cannot use an unscoped ORCID shortcut.",
-   "evidence": []
+   "allowed": [
+    "0000-0001-8544-5233"
+   ],
+   "why": "Reviewed 2026-12-22 by claude-s5-1222 from the DBLP dump dblp-2026-09-01 (external/dblp-dump/dblp-2026-09-01.xml.gz; evidence urls are the dump records' dblp.org/rec keys, sha256 of each record body): the DBLP dump itself ties ORCID 0000-0001-8544-5233 to this PI's bound person 118/5304: every one of the 24 dump authorships carrying that ORCID is written 'Xiaowei Jia' (2021-2026), among them papers with his Minnesota group (Jared Willard, Vipin Kumar, Michael Steinbach) and his Pittsburgh colleague Hassan A. Karimi. No other name carries it. The earlier empty list (codex-rutgers-papers-20261207: 'mixed provider clusters cannot use an unscoped ORCID shortcut') found no matching ORCID; this one comes from DBLP's own author records, not an OpenAlex cluster, and it scopes to authorships that carry the identifier, not to any OpenAlex author id.",
+   "evidence": [
+    {
+     "orcid": "0000-0001-8544-5233",
+     "url": "https://dblp.org/rec/journals/csur/WillardJXSK23",
+     "sha256": "336876bc3238ca97484f397b4b6166247bf9cf6b72551fe6be5e363220ff645c",
+     "quote": "<author orcid=\"0000-0003-4434-051X\">Jared Willard</author> <author orcid=\"0000-0001-8544-5233\">Xiaowei Jia</author>"
+    },
+    {
+     "orcid": "0000-0001-8544-5233",
+     "url": "https://dblp.org/rec/journals/tgrs/WangKJ25",
+     "sha256": "ae5b47dad71f5376d2b11a76d5220416b47f7e9ad27263815472a3c9d0072c5c",
+     "quote": "<author>Hassan A. Karimi</author> <author orcid=\"0000-0001-8544-5233\">Xiaowei Jia</author>"
+    },
+    {
+     "orcid": "0000-0001-8544-5233",
+     "url": "https://dblp.org/rec/journals/comsur/ZhangSJ26",
+     "sha256": "17dd6051aeff0c3ad0be317967c46bb40eadb7a77808ad32447fcef7e8f30735",
+     "quote": "<author>Wei Shi</author> <author orcid=\"0000-0001-8544-5233\">Xiaowei Jia</author>"
+    }
+   ]
   },
   "owned_bibliography_evidence": {
    "https://dblp.org/pid/118/5304": {
@@ -9574,6 +9597,11 @@
     "basis": "Named author-owned primary bibliography, independently matched by multiple exact titles to official bulk records. Prior employer proves identity only; school dates require separate review.",
     "profile_sha256": "4a365a12296e6631cd6f1617676ec09687ddf4e28bad4dc372a75dbc3e28346a"
    }
+  },
+  "superseded_dblp_orcid_review": {
+   "allowed": [],
+   "why": "Identifier ownership is correlated through the exact named official bibliography and matching publications. Mixed provider clusters cannot use an unscoped ORCID shortcut.",
+   "evidence": []
   }
  },
  "Sharon Levy": {
