@@ -3433,7 +3433,8 @@
      "sha256": "deb5cc66c67376aaa013fc1f1cae1c481e3d1aebffca56eaec18668a7488fd87",
      "quote": "I am an Associate Professor in Financial Text Mining in the School of Information Technologies at the University of Sydney."
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Joachim Gudmundsson",
@@ -3750,7 +3751,8 @@
      "sha256": "8fc454be34c48bff813e8fe3643cc9b598c3a3f00b697b0d8afbbde4c8db8000",
      "quote": "sorJinman Kim ARC Industry Fellow Faculty of Engineering Contact Exter"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Irena Koprinska",
@@ -4687,7 +4689,8 @@
      "sha256": "20d1f59d874b6667b5031f56ec54f3b60caf55df694ffa8fb9ba5cebabccf321",
      "quote": "Full Professor in the School of Computer Science at The University of Sydney"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Masahiro Takatsuka",
@@ -7290,7 +7293,8 @@
      "sha256": "1a48acb04836d2e07c7a4ce066e152af020e157c42033f700f8d1ce93968ee77",
      "quote": "sorNguyen Tran Associate Professor in Distributed Computing Faculty of"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Clement Canonne",
@@ -9347,7 +9351,8 @@
      "sha256": "b17ca55e6b17040b874ef09aeb96e5f146961f87226e1118151c572da67cfd42",
      "quote": "rMary Lou Maher Professor, Sydney Horizons Faculty of Engineering Cont"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Mahendra Piraveenan",
@@ -9821,7 +9826,8 @@
      "sha256": "11d3a57588e804c45752ef29f894c1caa13a5b31a1eec590a8663600feac4800",
      "quote": "DrZhanna Sarsenbayeva Lecturer Faculty of Engineering Contact Externa"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sri AravindaKrishnan Thyagarajan",
@@ -10438,7 +10444,8 @@
      "sha256": "0bd6a16019e2dbb60b8d03e548820b5846295dcc47b47d4f1eb5d91081c2b692",
      "quote": "Withanage Don Associate Professor Faculty of Engineering Contact Exter"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xi Wu",
@@ -11524,7 +11531,7 @@
    "pi": "Chenyu Wang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/chenyu.wang?nsh: ok; school_profile https://profiles.sydney.edu.au/chenyu.wang?nsh: ok; school_profile https://profiles.sydney.edu.au/chenyu.wang?nsh#profile-tab-menu: ok; dblp_person_url https://dblp.org/pid/98/10212-1: no_homepage_url; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/chenyu.wang?nsh, which links no personal site. Ran one web search, \"Chenyu Wang University of Sydney personal website statistics\"; results showed AMiner and Frontiers profiles and namesakes, no personal site.",
    "audited_at": "2026-12-19T22:15:17+00:00",
    "checks": [
     {
@@ -11574,6 +11581,14 @@
      "url": "https://orcid.org/0000-0001-7135-7662/person.json",
      "at": "2026-12-19T22:15:17+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/chenyu.wang?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "718f14ed3b5c0931534b770f5c542e4cc62c8b7113a83d212b215ccc634f57ff",
+     "quote": "Associate ProfessorChenyu Tim Wang Level 3 Supervisor, Central Clinical School Faculty of Medicine"
     }
    ],
    "places_checked": [
@@ -11590,7 +11605,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/chenyu.wang?nsh, which links no personal site. Ran one web search, \"Chenyu Wang University of Sydney personal website statistics\"; results showed AMiner and Frontiers profiles and namesakes, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/chenyu.wang?nsh",
+     "sha256": "718f14ed3b5c0931534b770f5c542e4cc62c8b7113a83d212b215ccc634f57ff",
+     "quote": "Associate ProfessorChenyu Tim Wang Level 3 Supervisor, Central Clinical School Faculty of Medicine"
+    }
+   ]
   },
   {
    "pi": "Craig T. Jin",
@@ -12201,8 +12223,8 @@
   {
    "pi": "Edward J. Anderson",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.sydney.edu.au/business/news-and-events/news/2018/08/08/business-school-appoints-host-of-new-associate-deans.html: ok; dblp_person_url https://dblp.org/pid/96/1393: listed; orcid_researcher_urls https://orcid.org/0000-0002-6375-4067/person.json: never_contact_host.",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/edward.anderson?nsh, which links no personal site. Ran one web search, \"Edward J. Anderson University of Sydney personal website operations research\"; results showed the Sydney Business School Emeritus profile, Imperial College profiles (current post there) and index pages, no personal site.",
    "audited_at": "2026-12-19T20:15:31+00:00",
    "checks": [
     {
@@ -12234,6 +12256,14 @@
      "url": "https://orcid.org/0000-0002-6375-4067/person.json",
      "at": "2026-12-19T20:15:31+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/edward.anderson?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "2a60b1b5c7835512d783aa951c73f90c7fc7c51f7cf1122e2db0eaae8811b76f",
+     "quote": "Professor EmeritusEddie Anderson Professor Emeritus Business School Contact External links Orcid"
     }
    ],
    "places_checked": [
@@ -12248,7 +12278,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/edward.anderson?nsh, which links no personal site. Ran one web search, \"Edward J. Anderson University of Sydney personal website operations research\"; results showed the Sydney Business School Emeritus profile, Imperial College profiles (current post there) and index pages, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/edward.anderson?nsh",
+     "sha256": "2a60b1b5c7835512d783aa951c73f90c7fc7c51f7cf1122e2db0eaae8811b76f",
+     "quote": "Professor EmeritusEddie Anderson Professor Emeritus Business School Contact External links Orcid"
+    }
+   ]
   },
   {
    "pi": "Georg A. Gottwald",
@@ -12407,8 +12444,8 @@
   {
    "pi": "Ian R. Manchester",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Ian+Manchester: registered; department_listing https://profiles.sydney.edu.au/ian.manchester?nsh: ok; school_profile https://profiles.sydney.edu.au/ian.manchester?nsh: ok; dblp_person_url https://dblp.org/pid/22/4954: listed; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:50:52+00:00",
    "checks": [
     {
@@ -12468,6 +12505,18 @@
      "url": "https://orcid.org/0000-0002-7035-3173/person.json",
      "at": "2026-12-20T01:50:52+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ariamhub.com/our-team/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "714aa54385c083737706f36c9c73ac1849dae89f8e4027201ea44153769b3a53",
+     "name_quote": "Leadership Team Ian Manchester Director",
+     "tie_quote": "Ian Manchester is a Professor of Mechatronic Engineering at the University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Site of the ARIAM Hub (ARC Research Hub for Intelligent Robotic Systems for Asset Management), whose leadership page names this person as Director; the official profile links the hub site and its bio says the person led the founding of the hub."
     }
    ],
    "places_checked": [
@@ -12482,17 +12531,64 @@
    "checked_at": "2026-12-20T01:50:52+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ariamhub.com/our-team/",
+   "kind": "pi_homepage",
+   "sha256": "714aa54385c083737706f36c9c73ac1849dae89f8e4027201ea44153769b3a53",
+   "evidence": {
+    "url": "https://ariamhub.com/our-team/",
+    "sha256": "714aa54385c083737706f36c9c73ac1849dae89f8e4027201ea44153769b3a53",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ariamhub.com/our-team/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "714aa54385c083737706f36c9c73ac1849dae89f8e4027201ea44153769b3a53",
+     "name_quote": "Leadership Team Ian Manchester Director",
+     "tie_quote": "Ian Manchester is a Professor of Mechatronic Engineering at the University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Site of the ARIAM Hub (ARC Research Hub for Intelligent Robotic Systems for Asset Management), whose leadership page names this person as Director; the official profile links the hub site and its bio says the person led the founding of the hub."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the ARIAM Hub (ARC Research Hub for Intelligent Robotic Systems for Asset Management), whose leadership page names this person as Director; the official profile links the hub site and its bio says the person led the founding of the hub.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Leadership Team Ian Manchester Director",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Leadership Team Ian Manchester Director') the full-name verifier cannot match; official source https://profiles.sydney.edu.au/ian.manchester?nsh binds it to the registered person ('ARIAM Hub (opens in a new tab)'). Site of the ARIAM Hub (ARC Research Hub for Intelligent Robotic Systems for Asset Management), whose leadership page names this person as Director; the official profile links the hub site and its bio says the person led the founding of the hub.",
+    "selected_url": "https://ariamhub.com/our-team/",
+    "selected_sha256": "714aa54385c083737706f36c9c73ac1849dae89f8e4027201ea44153769b3a53",
+    "name_quote": "Leadership Team Ian Manchester Director",
+    "tie_quote": "Ian Manchester is a Professor of Mechatronic Engineering at the University of Sydney",
+    "binding_source": {
+     "url": "https://profiles.sydney.edu.au/ian.manchester?nsh",
+     "sha256": "c4843fef7caaba8ccbbab8bd33a37a0a57bfe9629b387fb77196f590527fe9a2",
+     "quote": "ARIAM Hub (opens in a new tab)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Isaac H. Kim",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.afran.org.au/single-post/university-of-sydney-and-sorbonne-university-joint-workshop-on-quantum-artificial-intelligence: ok; school_profile https://www.sydney.edu.au/science/about/our-people/academic-staff/isaac-kim.html: ok_wayback; dblp_person_url https://dblp.org/pid/18/10120: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7689-3157/person.json: never_contact_host.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Quantum journal editor page naming Sydney as affiliation (https://quantum-journal.org/editor/8d897e09-6ef2-48ad-a6d1-8857980aaf72/). Ran one web search, \"Isaac H. Kim University of Sydney personal website quantum\"; results showed the Sydney Quantum Science Group pages, a Quantum journal editor page naming a Google Scholar link, a UC Davis namesake, no personal site. Lead addresses tried: https://isaacheekim.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://sites.google.com/site/isaacheekim/ answered a redirect with no page text.",
    "audited_at": "2026-12-19T21:17:31+00:00",
    "checks": [
     {
@@ -12529,6 +12625,14 @@
      "url": "https://orcid.org/0000-0001-7689-3157/person.json",
      "at": "2026-12-19T21:17:31+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://quantum-journal.org/editor/8d897e09-6ef2-48ad-a6d1-8857980aaf72/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7dbb07c12018467af611a4ce8a8f9f559db6f8135238dbf192fcf91ead750efa",
+     "quote": "Isaac Kim Current role: Editor Affiliation: University of Sydney"
     }
    ],
    "places_checked": [
@@ -12544,7 +12648,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Quantum journal editor page naming Sydney as affiliation (https://quantum-journal.org/editor/8d897e09-6ef2-48ad-a6d1-8857980aaf72/). Ran one web search, \"Isaac H. Kim University of Sydney personal website quantum\"; results showed the Sydney Quantum Science Group pages, a Quantum journal editor page naming a Google Scholar link, a UC Davis namesake, no personal site. Lead addresses tried: https://isaacheekim.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://sites.google.com/site/isaacheekim/ answered a redirect with no page text.",
+   "review_sources": [
+    {
+     "url": "https://quantum-journal.org/editor/8d897e09-6ef2-48ad-a6d1-8857980aaf72/",
+     "sha256": "7dbb07c12018467af611a4ce8a8f9f559db6f8135238dbf192fcf91ead750efa",
+     "quote": "Isaac Kim Current role: Editor Affiliation: University of Sydney"
+    }
+   ]
   },
   {
    "pi": "Jean Y. H. Yang",
@@ -13383,7 +13494,7 @@
    "pi": "Kathryn Bartimote",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Kathryn+Bartimote: registered; department_listing https://profiles.sydney.edu.au/groups/177811/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/kathryn.bartimote?nsh: ok; dblp_person_url https://dblp.org/pid/182/1508: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/kathryn.bartimote?nsh, which links no personal site. Ran one web search, \"Kathryn Bartimote University of Sydney personal website education\"; results showed the Sydney staff directory profile and namesakes, no personal site. Lead addresses tried: https://kathrynbartimote.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-20T01:45:26+00:00",
    "checks": [
     {
@@ -13425,6 +13536,14 @@
      "url": "https://orcid.org/0000-0002-6989-3754/person.json",
      "at": "2026-12-20T01:45:26+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/kathryn.bartimote?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7bbf53d3b764fb859f1a305fb45fc9dd3f1e987c2e03f3d2a15f52149523f5f0",
+     "quote": "DrKathryn Bartimote Senior Lecturer (Teaching and Research) Faculty of Arts and Social Sciences"
     }
    ],
    "places_checked": [
@@ -13441,7 +13560,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/kathryn.bartimote?nsh, which links no personal site. Ran one web search, \"Kathryn Bartimote University of Sydney personal website education\"; results showed the Sydney staff directory profile and namesakes, no personal site. Lead addresses tried: https://kathrynbartimote.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/kathryn.bartimote?nsh",
+     "sha256": "7bbf53d3b764fb859f1a305fb45fc9dd3f1e987c2e03f3d2a15f52149523f5f0",
+     "quote": "DrKathryn Bartimote Senior Lecturer (Teaching and Research) Faculty of Arts and Social Sciences"
+    }
+   ]
   },
   {
    "pi": "Ke Meng",
@@ -13517,7 +13643,7 @@
    "pi": "Luciano A. González",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Luciano+Gonzalez: registered; department_listing https://profiles.sydney.edu.au/luciano.gonzalez?nsh: ok; school_profile https://profiles.sydney.edu.au/luciano.gonzalez?nsh: ok; dblp_person_url https://dblp.org/pid/219/6883: no_homepage_url; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/luciano.gonzalez?nsh, which links no personal site. Ran one web search, \"Luciano A. González University of Sydney personal website\"; results showed csauthors, AMiner and ScholarLink profiles and a QCR page, no personal site.",
    "audited_at": "2026-12-20T01:47:19+00:00",
    "checks": [
     {
@@ -13566,6 +13692,14 @@
      "url": "https://orcid.org/0000-0002-6400-2588/person.json",
      "at": "2026-12-20T01:47:19+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/luciano.gonzalez?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5ac316273524856eab92b00af9b4291bcc4296c7fd1f631eec214d50fe2d5aee",
+     "quote": "ProfessorLuciano Gonzalez Nancy Roma Paech Chair of Sustainable Livestock Production Faculty of"
     }
    ],
    "places_checked": [
@@ -13583,13 +13717,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/luciano.gonzalez?nsh, which links no personal site. Ran one web search, \"Luciano A. González University of Sydney personal website\"; results showed csauthors, AMiner and ScholarLink profiles and a QCR page, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/luciano.gonzalez?nsh",
+     "sha256": "5ac316273524856eab92b00af9b4291bcc4296c7fd1f631eec214d50fe2d5aee",
+     "quote": "ProfessorLuciano Gonzalez Nancy Roma Paech Chair of Sustainable Livestock Production Faculty of"
+    }
+   ]
   },
   {
    "pi": "Marius Hoggenmüller",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/147/0794: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8893-5729/person.json: never_contact_host.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile (https://profiles.sydney.edu.au/marius.hoggenmueller). Ran one web search, \"Marius Hoggenmüller University of Sydney personal website human-robot interaction\"; results showed the Sydney staff profile and Design Lab pages, no personal site. Lead addresses tried: https://www.mariushoggenmueller.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://hoggenmueller.com/ refused by the fetch tool; the archived look-up said the site bars us in its robots.txt, so the page was not used.",
    "audited_at": "2026-12-19T22:20:19+00:00",
    "checks": [
     {
@@ -13609,6 +13750,14 @@
      "url": "https://orcid.org/0000-0002-8893-5729/person.json",
      "at": "2026-12-19T22:20:19+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/marius.hoggenmueller",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "07b0f92433880b4c23e43e30082f178388bf4a86083029f92a9142c6acdfe4c4",
+     "quote": "DrMarius Hoggenmueller Lecturer Sydney School of Architecture, Design and Planning Contact External"
     }
    ],
    "places_checked": [
@@ -13620,15 +13769,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile (https://profiles.sydney.edu.au/marius.hoggenmueller). Ran one web search, \"Marius Hoggenmüller University of Sydney personal website human-robot interaction\"; results showed the Sydney staff profile and Design Lab pages, no personal site. Lead addresses tried: https://www.mariushoggenmueller.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://hoggenmueller.com/ refused by the fetch tool; the archived look-up said the site bars us in its robots.txt, so the page was not used.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/marius.hoggenmueller",
+     "sha256": "07b0f92433880b4c23e43e30082f178388bf4a86083029f92a9142c6acdfe4c4",
+     "quote": "DrMarius Hoggenmueller Lecturer Sydney School of Architecture, Design and Planning Contact External"
+    }
+   ]
   },
   {
    "pi": "Micah B. Goldwater",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Micah+Goldwater: registered; department_listing https://profiles.sydney.edu.au/groups/177676/experts?perPage=100&startFrom=200: ok; school_profile https://profiles.sydney.edu.au/micah.goldwater?nsh: ok; dblp_person_url https://dblp.org/pid/88/9201: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/micah.goldwater?nsh, which links no personal site. Ran one web search, \"Micah B. Goldwater University of Sydney personal website psychology\"; results returned only generic Sydney and UNSW psychology school pages and nothing naming this person, no personal site. Lead addresses tried: https://www.micahgoldwater.com/ answered 200 with 74 characters of text.",
    "audited_at": "2026-12-20T01:45:41+00:00",
    "checks": [
     {
@@ -13670,6 +13826,14 @@
      "url": "https://orcid.org/0000-0001-8052-9497/person.json",
      "at": "2026-12-20T01:45:41+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/micah.goldwater?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2c915713a738054cb375d56215dce43877e88594a0063cbd6beb88e2a6761ae9",
+     "quote": "Associate ProfessorMicah Goldwater Associate Professor Faculty of Science Contact External links"
     }
    ],
    "places_checked": [
@@ -13686,13 +13850,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/micah.goldwater?nsh, which links no personal site. Ran one web search, \"Micah B. Goldwater University of Sydney personal website psychology\"; results returned only generic Sydney and UNSW psychology school pages and nothing naming this person, no personal site. Lead addresses tried: https://www.micahgoldwater.com/ answered 200 with 74 characters of text.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/micah.goldwater?nsh",
+     "sha256": "2c915713a738054cb375d56215dce43877e88594a0063cbd6beb88e2a6761ae9",
+     "quote": "Associate ProfessorMicah Goldwater Associate Professor Faculty of Science Contact External links"
+    }
+   ]
   },
   {
    "pi": "Michael Barnett",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/michael.barnett?nsh: ok; school_profile https://profiles.sydney.edu.au/michael.barnett?nsh: ok; school_profile https://profiles.sydney.edu.au/michael.barnett?nsh#profile-tab-menu: ok; dblp_person_url https://dblp.org/pid/226/4753: no_homepage_url; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/michael.barnett?nsh, which links no personal site. Ran one web search, \"Michael Barnett University of Sydney personal website\"; results showed the Sydney neurology staff profile, rating and third-party pages and namesakes at other universities, no personal site.",
    "audited_at": "2026-12-19T22:20:27+00:00",
    "checks": [
     {
@@ -13742,6 +13913,14 @@
      "url": "https://orcid.org/0000-0002-2156-8864/person.json",
      "at": "2026-12-19T22:20:27+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/michael.barnett?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "288f50ff5131feceef4b3080e7bf18650b7656d7356ae092b5f2988545be340c",
+     "quote": "ProfessorMichael Barnett McLeod Chair of Neurology Faculty of Medicine and Health External links"
     }
    ],
    "places_checked": [
@@ -13758,13 +13937,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/michael.barnett?nsh, which links no personal site. Ran one web search, \"Michael Barnett University of Sydney personal website\"; results showed the Sydney neurology staff profile, rating and third-party pages and namesakes at other universities, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/michael.barnett?nsh",
+     "sha256": "288f50ff5131feceef4b3080e7bf18650b7656d7356ae092b5f2988545be340c",
+     "quote": "ProfessorMichael Barnett McLeod Chair of Neurology Faculty of Medicine and Health External links"
+    }
+   ]
   },
   {
    "pi": "Peter Reimann",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Peter+Reimann: registered; department_listing https://profiles.sydney.edu.au/groups/177811/experts?perPage=100: ok; department_listing https://www.sydney.edu.au/news-opinion/news/2022/11/16/sydney-researchers-ranked-among-global-elite.html: ok; school_profile https://profiles.sydney.edu.au/peter.reimann?nsh: ok; 4 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/peter.reimann?nsh, which links no personal site. Ran one web search, \"Peter Reimann University of Sydney personal website learning sciences\"; results showed a rating-site page, publisher and DBLP pages and an ARDC record, no personal site.",
    "audited_at": "2026-12-20T01:45:47+00:00",
    "checks": [
     {
@@ -13833,6 +14019,14 @@
      "url": "https://orcid.org/0000-0002-3869-2239/person.json",
      "at": "2026-12-20T01:45:47+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/peter.reimann?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6d670c38f928ee336fbccc4c42d01bcc8a6056b61557f680ce680da342fd97d7",
+     "quote": "ProfessorPeter Reimann Professor Faculty of Arts and Social Sciences Contact External links View"
     }
    ],
    "places_checked": [
@@ -13850,7 +14044,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/peter.reimann?nsh, which links no personal site. Ran one web search, \"Peter Reimann University of Sydney personal website learning sciences\"; results showed a rating-site page, publisher and DBLP pages and an ARDC record, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/peter.reimann?nsh",
+     "sha256": "6d670c38f928ee336fbccc4c42d01bcc8a6056b61557f680ce680da342fd97d7",
+     "quote": "ProfessorPeter Reimann Professor Faculty of Arts and Social Sciences Contact External links View"
+    }
+   ]
   },
   {
    "pi": "Philip H. W. Leong",
@@ -14344,8 +14545,8 @@
   {
    "pi": "Sarah Lewis",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.sydney.edu.au/about-us/our-story/vice-chancellor-awards.html: ok; dblp_person_url https://dblp.org/pid/63/10601-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-4791-9845/person.json: never_contact_host.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Ingham Institute biography, which places the person at Western Sydney University after a post at Sydney (https://inghaminstitute.org.au/people/professor-sarah-lewis/). Ran one web search, \"Sarah Lewis University of Sydney Faculty of Health Sciences personal website\"; results showed Western Sydney University profiles stating a move there from Sydney, no personal site.",
    "audited_at": "2026-12-19T20:50:31+00:00",
    "checks": [
     {
@@ -14374,6 +14575,14 @@
      "url": "https://orcid.org/0000-0002-4791-9845/person.json",
      "at": "2026-12-19T20:50:31+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://inghaminstitute.org.au/people/professor-sarah-lewis/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "681c8f9f81b81b85e21bbdd0b09f0012145884575755481f4de670e11279642e",
+     "quote": "Previously, Sarah was the Dean, School of Heath Sciences, WSU and the Associate Dean Research Performance and Head of Medical Imaging Sciences, Faculty of Medicine and Health, University of Sydney (USYD)"
     }
    ],
    "places_checked": [
@@ -14386,9 +14595,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Ingham Institute biography, which places the person at Western Sydney University after a post at Sydney (https://inghaminstitute.org.au/people/professor-sarah-lewis/). Ran one web search, \"Sarah Lewis University of Sydney Faculty of Health Sciences personal website\"; results showed Western Sydney University profiles stating a move there from Sydney, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://inghaminstitute.org.au/people/professor-sarah-lewis/",
+     "sha256": "681c8f9f81b81b85e21bbdd0b09f0012145884575755481f4de670e11279642e",
+     "quote": "Previously, Sarah was the Dean, School of Heath Sciences, WSU and the Associate Dean Research Performance and Head of Medical Imaging Sciences, Faculty of Medicine and Health, University of Sydney (USYD)"
+    }
+   ]
   },
   {
    "pi": "Shahadat Uddin",
@@ -14469,8 +14685,8 @@
   {
    "pi": "Stephen D. Bartlett",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Stephen+Bartlett: registered; department_listing https://profiles.sydney.edu.au/stephen.bartlett?nsh: ok; school_profile https://profiles.sydney.edu.au/stephen.bartlett?nsh: ok; dblp_person_url https://dblp.org/pid/117/4581: no_homepage_url; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:46:13+00:00",
    "checks": [
     {
@@ -14519,6 +14735,18 @@
      "url": "https://orcid.org/0000-0003-4387-670X/person.json",
      "at": "2026-12-20T01:46:13+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fliqc.org/our-people-behind-the-research/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "df77444497503231e3c354a3c0ccdbf7ffc6d45b2f457238f665d9bf0fbe988d",
+     "name_quote": "Professor Stephen Bartlett Centre Director The University of Sydney",
+     "tie_quote": "Professor Stephen Bartlett Centre Director The University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Site of the ARC Training Centre for Future Leaders in Quantum Computing, whose people page lists this person as Centre Director at the University of Sydney; the official profile gives the same directorship and links fliqc.org."
     }
    ],
    "places_checked": [
@@ -14532,17 +14760,64 @@
    "checked_at": "2026-12-20T01:46:13+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://fliqc.org/our-people-behind-the-research/",
+   "kind": "pi_homepage",
+   "sha256": "df77444497503231e3c354a3c0ccdbf7ffc6d45b2f457238f665d9bf0fbe988d",
+   "evidence": {
+    "url": "https://fliqc.org/our-people-behind-the-research/",
+    "sha256": "df77444497503231e3c354a3c0ccdbf7ffc6d45b2f457238f665d9bf0fbe988d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fliqc.org/our-people-behind-the-research/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "df77444497503231e3c354a3c0ccdbf7ffc6d45b2f457238f665d9bf0fbe988d",
+     "name_quote": "Professor Stephen Bartlett Centre Director The University of Sydney",
+     "tie_quote": "Professor Stephen Bartlett Centre Director The University of Sydney",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Site of the ARC Training Centre for Future Leaders in Quantum Computing, whose people page lists this person as Centre Director at the University of Sydney; the official profile gives the same directorship and links fliqc.org."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the ARC Training Centre for Future Leaders in Quantum Computing, whose people page lists this person as Centre Director at the University of Sydney; the official profile gives the same directorship and links fliqc.org.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Professor Stephen Bartlett Centre Director The University of Sydney",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Professor Stephen Bartlett Centre Director The University of Sydney') the full-name verifier cannot match; official source https://profiles.sydney.edu.au/stephen.bartlett?nsh binds it to the registered person ('the Director of the Australian Research Council Training Centre for Future Leaders in Quantum Computing (FLiQC)'). Site of the ARC Training Centre for Future Leaders in Quantum Computing, whose people page lists this person as Centre Director at the University of Sydney; the official profile gives the same directorship and links fliqc.org.",
+    "selected_url": "https://fliqc.org/our-people-behind-the-research/",
+    "selected_sha256": "df77444497503231e3c354a3c0ccdbf7ffc6d45b2f457238f665d9bf0fbe988d",
+    "name_quote": "Professor Stephen Bartlett Centre Director The University of Sydney",
+    "tie_quote": "Professor Stephen Bartlett Centre Director The University of Sydney",
+    "binding_source": {
+     "url": "https://profiles.sydney.edu.au/stephen.bartlett?nsh",
+     "sha256": "e8bbeb2360e4e2ec7308a792e1f7356d14a03779c9d32f32315ff368d48fc45d",
+     "quote": "the Director of the Australian Research Council Training Centre for Future Leaders in Quantum Computing (FLiQC)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Steven T. Flammia",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.sydney.edu.au/news-opinion/news/2019/02/28/australian-academy-of-science-honours-our-researchers.html: ok; dblp_person_url https://dblp.org/pid/73/8658: listed; candidate_site http://www.physics.usyd.edu.au/~sflammia/: robots_unknown; orcid_researcher_urls https://orcid.org/0000-0002-3975-0226/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T20:55:44+00:00",
    "checks": [
     {
@@ -14581,6 +14856,18 @@
      "url": "https://orcid.org/0000-0002-3975-0226/person.json",
      "at": "2026-12-19T20:55:44+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220524024103id_/http://www.physics.usyd.edu.au/~sflammia/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "95cf7c03f8cc51b05c01a0aac7bd7c4ad902027bfa699d3d8108f32e6ec63e11",
+     "name_quote": "Steve Flammia School of Physics University of Sydney Bio",
+     "tie_quote": "I am a Professor at The University of Sydney, and faculty member in the Quantum Physics Group",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived (May 2022) copy of the personal page at the physics school server; it states the Professor post at the University of Sydney. The address is the one the Quantum journal editor page lists as this person website; the live site was not read (archive only)."
     }
    ],
    "places_checked": [
@@ -14592,17 +14879,64 @@
    "checked_at": "2026-12-19T20:55:44+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20220524024103id_/http://www.physics.usyd.edu.au/~sflammia/",
+   "kind": "pi_homepage",
+   "sha256": "95cf7c03f8cc51b05c01a0aac7bd7c4ad902027bfa699d3d8108f32e6ec63e11",
+   "evidence": {
+    "url": "https://web.archive.org/web/20220524024103id_/http://www.physics.usyd.edu.au/~sflammia/",
+    "sha256": "95cf7c03f8cc51b05c01a0aac7bd7c4ad902027bfa699d3d8108f32e6ec63e11",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220524024103id_/http://www.physics.usyd.edu.au/~sflammia/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "95cf7c03f8cc51b05c01a0aac7bd7c4ad902027bfa699d3d8108f32e6ec63e11",
+     "name_quote": "Steve Flammia School of Physics University of Sydney Bio",
+     "tie_quote": "I am a Professor at The University of Sydney, and faculty member in the Quantum Physics Group",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived (May 2022) copy of the personal page at the physics school server; it states the Professor post at the University of Sydney. The address is the one the Quantum journal editor page lists as this person website; the live site was not read (archive only)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived (May 2022) copy of the personal page at the physics school server; it states the Professor post at the University of Sydney. The address is the one the Quantum journal editor page lists as this person website; the live site was not read (archive only).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Steve Flammia School of Physics University of Sydney Bio",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Steve Flammia School of Physics University of Sydney Bio') the full-name verifier cannot match; official source https://quantum-journal.org/editor/3575ee9a-d575-4c11-bd5f-09c076fec8e6/ binds it to the registered person ('Website: http://www.physics.usyd.edu.au/~sflammia/'). Archived (May 2022) copy of the personal page at the physics school server; it states the Professor post at the University of Sydney. The address is the one the Quantum journal editor page lists as this person website; the live site was not read (archive only).",
+    "selected_url": "https://web.archive.org/web/20220524024103id_/http://www.physics.usyd.edu.au/~sflammia/",
+    "selected_sha256": "95cf7c03f8cc51b05c01a0aac7bd7c4ad902027bfa699d3d8108f32e6ec63e11",
+    "name_quote": "Steve Flammia School of Physics University of Sydney Bio",
+    "tie_quote": "I am a Professor at The University of Sydney, and faculty member in the Quantum Physics Group",
+    "binding_source": {
+     "url": "https://quantum-journal.org/editor/3575ee9a-d575-4c11-bd5f-09c076fec8e6/",
+     "sha256": "c0dc274d9305d9460cb62405e4f8f2593963f3ed3230caff5a83e9a66089624d",
+     "quote": "Website: http://www.physics.usyd.edu.au/~sflammia/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Stewart Worrall",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=300: ok; school_profile https://profiles.sydney.edu.au/stewart.worrall?nsh: ok; dblp_person_url https://dblp.org/pid/33/555-2: listed; orcid_researcher_urls https://orcid.org/0000-0001-7940-4742/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/stewart.worrall?nsh, which links no personal site. Ran one web search, \"Stewart Worrall University of Sydney personal website autonomous vehicles\"; results showed the Sydney staff profile, robotics-centre seminar pages and project pages, no personal site.",
    "audited_at": "2026-12-19T19:45:14+00:00",
    "checks": [
     {
@@ -14641,6 +14975,14 @@
      "url": "https://orcid.org/0000-0001-7940-4742/person.json",
      "at": "2026-12-19T19:45:14+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/stewart.worrall?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ca5999a7576fdac18ee6c147cd6a5f4cb61f26ea92bea02c20d2cee84acdcff4",
+     "quote": "DrStewart Worrall Senior Research Fellow Faculty of Engineering Contact External links View"
     }
    ],
    "places_checked": [
@@ -14656,13 +14998,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/stewart.worrall?nsh, which links no personal site. Ran one web search, \"Stewart Worrall University of Sydney personal website autonomous vehicles\"; results showed the Sydney staff profile, robotics-centre seminar pages and project pages, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/stewart.worrall?nsh",
+     "sha256": "ca5999a7576fdac18ee6c147cd6a5f4cb61f26ea92bea02c20d2cee84acdcff4",
+     "quote": "DrStewart Worrall Senior Research Fellow Faculty of Engineering Contact External links View"
+    }
+   ]
   },
   {
    "pi": "Warren M. Reed",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Warren+Reed: registered; department_listing https://profiles.sydney.edu.au/groups/177702/experts?perPage=100&startFrom=1300: ok; school_profile https://profiles.sydney.edu.au/warren.reed?nsh: ok; dblp_person_url https://dblp.org/pid/132/4638: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/warren.reed?nsh, which links no personal site. Ran one web search, \"Warren M. Reed University of Sydney personal website medical radiation science\"; results showed an AD Scientific Index page and Sydney unit and institute pages, no personal site.",
    "audited_at": "2026-12-20T01:46:26+00:00",
    "checks": [
     {
@@ -14704,6 +15053,14 @@
      "url": "https://orcid.org/0000-0002-8937-2198/person.json",
      "at": "2026-12-20T01:46:26+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/warren.reed?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "97af6eed41f89d663196aa9a3827221f0cd802d0800c0c1978558848e0ec6dc3",
+     "quote": "Associate ProfessorWarren Reed Associate Professor Faculty of Medicine and Health Contact External"
     }
    ],
    "places_checked": [
@@ -14720,7 +15077,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/warren.reed?nsh, which links no personal site. Ran one web search, \"Warren M. Reed University of Sydney personal website medical radiation science\"; results showed an AD Scientific Index page and Sydney unit and institute pages, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/warren.reed?nsh",
+     "sha256": "97af6eed41f89d663196aa9a3827221f0cd802d0800c0c1978558848e0ec6dc3",
+     "quote": "Associate ProfessorWarren Reed Associate Professor Faculty of Medicine and Health Contact External"
+    }
+   ]
   },
   {
    "pi": "Wei Li",
@@ -14989,7 +15353,7 @@
    "pi": "Xiaofeng Wu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=300: ok; school_profile https://profiles.sydney.edu.au/xiaofeng.wu?nsh: ok; dblp_person_url https://dblp.org/pid/62/3426-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8016-0914/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/xiaofeng.wu?nsh, which links no personal site. Ran one web search, \"Xiaofeng Wu University of Sydney personal website space engineering\"; results showed the Sydney staff profile, news items and SmartSat pages, no personal site.",
    "audited_at": "2026-12-19T22:20:47+00:00",
    "checks": [
     {
@@ -15025,6 +15389,14 @@
      "url": "https://orcid.org/0000-0002-8016-0914/person.json",
      "at": "2026-12-19T22:20:47+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/xiaofeng.wu?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e00546ad8733840828f93a8ad8f49d1739f1de4cc7a5fa9013cfa467e85c0f0e",
+     "quote": "Associate ProfessorXiaofeng Wu Associate Professor in Space Engineering Faculty of Engineering"
     }
    ],
    "places_checked": [
@@ -15040,7 +15412,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/xiaofeng.wu?nsh, which links no personal site. Ran one web search, \"Xiaofeng Wu University of Sydney personal website space engineering\"; results showed the Sydney staff profile, news items and SmartSat pages, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/xiaofeng.wu?nsh",
+     "sha256": "e00546ad8733840828f93a8ad8f49d1739f1de4cc7a5fa9013cfa467e85c0f0e",
+     "quote": "Associate ProfessorXiaofeng Wu Associate Professor in Space Engineering Faculty of Engineering"
+    }
+   ]
   },
   {
    "pi": "Yonghui Li",
@@ -15432,7 +15811,8 @@
      "sha256": "ae5f9ee24495a1a5dd7eef64af8470ea2d9d3bb68470dd8db04e3757e62bbfa7",
      "quote": "Granted \"Vice-Chancellor's Award for Outstanding Research\" by The University of Sydney"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Luping Zhou",
@@ -15553,7 +15933,8 @@
      "sha256": "3a7f32c4fb7bca5b68b3cd3d02f485bd4146b93fe616a3016dc1307faa15af7d",
      "quote": "Associate Head of School (Research) in School of Electrical and Computer Engineering (ECE), the University of Sydney"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zihuai Lin",
@@ -15631,7 +16012,7 @@
    "pi": "Fengji Luo",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Fengji+Luo: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=100: ok; school_profile https://profiles.sydney.edu.au/fengji.luo?nsh: ok; dblp_person_url https://dblp.org/pid/145/2868: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/fengji.luo?nsh, which links no personal site. Ran one web search, \"Fengji Luo University of Sydney personal website smart grid\"; results showed the Sydney power-engineering group pages and other universities, none a personal site of this person.",
    "audited_at": "2026-12-20T01:51:04+00:00",
    "checks": [
     {
@@ -15673,6 +16054,14 @@
      "url": "https://orcid.org/0000-0003-4041-6062/person.json",
      "at": "2026-12-20T01:51:04+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/fengji.luo?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f84bb7914e7f081528d2fefe32d59c2a228f1a874dc144d5fdbad7b43cab8310",
+     "quote": "DrFengji Luo Senior Lecturer in Structural Engineering Faculty of Engineering Contact External"
     }
    ],
    "places_checked": [
@@ -15689,7 +16078,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/fengji.luo?nsh, which links no personal site. Ran one web search, \"Fengji Luo University of Sydney personal website smart grid\"; results showed the Sydney power-engineering group pages and other universities, none a personal site of this person.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/fengji.luo?nsh",
+     "sha256": "f84bb7914e7f081528d2fefe32d59c2a228f1a874dc144d5fdbad7b43cab8310",
+     "quote": "DrFengji Luo Senior Lecturer in Structural Engineering Faculty of Engineering Contact External"
+    }
+   ]
   },
   {
    "pi": "Phee Lep Yeoh",
@@ -15876,7 +16272,7 @@
    "pi": "Guodong Shi",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=200: ok; school_profile https://profiles.sydney.edu.au/guodong.shi?nsh: ok; dblp_person_url https://dblp.org/pid/42/5618: no_homepage_url.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/guodong.shi?nsh, which links no personal site. Ran one web search, \"Guodong Shi University of Sydney personal website control\"; results showed alphaxiv and other third-party profiles and namesakes at other universities, no personal site. Lead addresses tried: https://guodongshi.github.io/ answered 404 (no site there).",
    "audited_at": "2026-12-19T20:55:54+00:00",
    "checks": [
     {
@@ -15912,6 +16308,14 @@
      "url": "https://openalex.org/A5101779749",
      "at": "2026-12-19T20:55:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/guodong.shi?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "58df6823535ce8b60a913bb3746a98772617dc4c31bfa9498f57055e4ea28124",
+     "quote": "Associate ProfessorGuodong Shi Associate Professor in Mechatronic Engineering Faculty of"
     }
    ],
    "places_checked": [
@@ -15926,7 +16330,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/guodong.shi?nsh, which links no personal site. Ran one web search, \"Guodong Shi University of Sydney personal website control\"; results showed alphaxiv and other third-party profiles and namesakes at other universities, no personal site. Lead addresses tried: https://guodongshi.github.io/ answered 404 (no site there).",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/guodong.shi?nsh",
+     "sha256": "58df6823535ce8b60a913bb3746a98772617dc4c31bfa9498f57055e4ea28124",
+     "quote": "Associate ProfessorGuodong Shi Associate Professor in Mechatronic Engineering Faculty of"
+    }
+   ]
   },
   {
    "pi": "Martin Tomitsch",
@@ -16114,7 +16525,7 @@
    "pi": "Patrick C. Brennan",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Patrick+Brennan: registered; department_listing https://profiles.sydney.edu.au/groups/177702/experts?perPage=100&startFrom=100: ok; school_profile https://profiles.sydney.edu.au/patrick.brennan?nsh: ok; dblp_person_url https://dblp.org/pid/132/4675: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/patrick.brennan?nsh, which links no personal site. Ran one web search, \"Patrick C. Brennan University of Sydney personal website medical imaging\"; results showed an edX bio, a rating site and Sydney faculty pages, no personal site. The profile links detectedx.com, a company page, which does not count.",
    "audited_at": "2026-12-20T01:47:59+00:00",
    "checks": [
     {
@@ -16156,6 +16567,14 @@
      "url": "https://orcid.org/0000-0001-8611-7258/person.json",
      "at": "2026-12-20T01:47:59+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/patrick.brennan?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "af394f3f9cb6063b3041ee98f2b5410dcab35f40e51e2c868e3d5a0238fbc2e4",
+     "quote": "ProfessorPatrick Brennan Professor of Diagnostic Imaging Faculty of Medicine and Health Contact"
     }
    ],
    "places_checked": [
@@ -16172,13 +16591,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/patrick.brennan?nsh, which links no personal site. Ran one web search, \"Patrick C. Brennan University of Sydney personal website medical imaging\"; results showed an edX bio, a rating site and Sydney faculty pages, no personal site. The profile links detectedx.com, a company page, which does not count.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/patrick.brennan?nsh",
+     "sha256": "af394f3f9cb6063b3041ee98f2b5410dcab35f40e51e2c868e3d5a0238fbc2e4",
+     "quote": "ProfessorPatrick Brennan Professor of Diagnostic Imaging Faculty of Medicine and Health Contact"
+    }
+   ]
   },
   {
    "pi": "Lian Loke",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/24/5319: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7174-8209/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read an archived 2018 copy of the old school profile (https://web.archive.org/web/20180627035333id_/https://sydney.edu.au/architecture/about/people/profiles/lian.loke.php). Ran one web search, \"Lian Loke University of Sydney personal website interaction design\"; results showed the old Sydney staff profile, Design Lab lab pages, LinkedIn and conference pages, no personal site. Lead addresses tried: https://lianloke.com/ answered a redirect with no page text; the archived copy https://web.archive.org/web/20261209043744id_/https://lianloke.com/ was read (187 characters of text). The site lianloke.com was read from archived copies of its home page (Dec 2026) and bio page (Aug 2026): they describe an interdisciplinary artist based in Sydney but name no University of Sydney post, so they were not accepted; the archived look-up for its publications page said the site bars us in its robots.txt.",
    "audited_at": "2026-12-19T21:09:45+00:00",
    "checks": [
     {
@@ -16198,6 +16624,14 @@
      "url": "https://orcid.org/0000-0001-7174-8209/person.json",
      "at": "2026-12-19T21:09:45+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180627035333id_/https://sydney.edu.au/architecture/about/people/profiles/lian.loke.php",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "718d8a5dc9fd6523a3bde1a21d67274c41327e8dc338990f88371cd6dba5b5dd",
+     "quote": "You are here: University of Sydney / Sydney School of Architecture, Design and Planning / People ／ Academic Staff / Dr Lian Loke"
     }
    ],
    "places_checked": [
@@ -16211,13 +16645,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read an archived 2018 copy of the old school profile (https://web.archive.org/web/20180627035333id_/https://sydney.edu.au/architecture/about/people/profiles/lian.loke.php). Ran one web search, \"Lian Loke University of Sydney personal website interaction design\"; results showed the old Sydney staff profile, Design Lab lab pages, LinkedIn and conference pages, no personal site. Lead addresses tried: https://lianloke.com/ answered a redirect with no page text; the archived copy https://web.archive.org/web/20261209043744id_/https://lianloke.com/ was read (187 characters of text). The site lianloke.com was read from archived copies of its home page (Dec 2026) and bio page (Aug 2026): they describe an interdisciplinary artist based in Sydney but name no University of Sydney post, so they were not accepted; the archived look-up for its publications page said the site bars us in its robots.txt.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180627035333id_/https://sydney.edu.au/architecture/about/people/profiles/lian.loke.php",
+     "sha256": "718d8a5dc9fd6523a3bde1a21d67274c41327e8dc338990f88371cd6dba5b5dd",
+     "quote": "You are here: University of Sydney / Sydney School of Architecture, Design and Planning / People ／ Academic Staff / Dr Lian Loke"
+    }
+   ]
   },
   {
    "pi": "Salah Sukkarieh",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Salah+Sukkarieh: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=200: ok; department_listing https://sydney.edu.au/engineering/about/our-people.html: ok_wayback; school_profile https://profiles.sydney.edu.au/salah.sukkarieh?nsh: ok; 6 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/salah.sukkarieh?nsh, which links no personal site. Ran one web search, \"Salah Sukkarieh University of Sydney personal website robotics\"; results showed Sydney research pages, news items and an ATSE fellow page, no personal site.",
    "audited_at": "2026-12-20T01:48:36+00:00",
    "checks": [
     {
@@ -16309,6 +16750,14 @@
      "via": "school_profile_link",
      "sha256": "00a399050baf3433049a37c1b2318b0efc01331113f2320e8233139bc239046d",
      "final_url": "https://www.sydney.edu.au/content/dam/corporate/images/faculty-of-engineering-and-information-technologies/research/apo-images/SalahSukkarieh.jpg"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/salah.sukkarieh?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f13df6a1a9d3f10cd9a8997c1d7d2bfaf6202980004c8fa3084bc46ab29338d3",
+     "quote": "ProfessorSalah Sukkarieh Professor of Robotics and Intelligent Systems Faculty of Engineering"
     }
    ],
    "places_checked": [
@@ -16327,7 +16776,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/salah.sukkarieh?nsh, which links no personal site. Ran one web search, \"Salah Sukkarieh University of Sydney personal website robotics\"; results showed Sydney research pages, news items and an ATSE fellow page, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/salah.sukkarieh?nsh",
+     "sha256": "f13df6a1a9d3f10cd9a8997c1d7d2bfaf6202980004c8fa3084bc46ab29338d3",
+     "quote": "ProfessorSalah Sukkarieh Professor of Robotics and Intelligent Systems Faculty of Engineering"
+    }
+   ]
   },
   {
    "pi": "Huaming Chen",
@@ -16766,7 +17222,7 @@
    "pi": "Luke Hespanhol",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Luke+Hespanhol: registered; department_listing https://profiles.sydney.edu.au/luke.hespanhol?nsh: ok; school_profile https://profiles.sydney.edu.au/luke.hespanhol?nsh: ok; school_profile https://profiles.sydney.edu.au/luke.hespanhol?nsh#profile-tab-menu: ok; 3 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/luke.hespanhol?nsh, which links no personal site. Ran one web search, \"Luke Hespanhol University of Sydney personal website human-computer interaction\"; results showed Sydney news and Design Lab pages and an older bio naming nanoluke.com. Lead addresses tried: https://lukehespanhol.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://www.lukehespanhol.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-20T01:47:56+00:00",
    "checks": [
     {
@@ -16822,6 +17278,14 @@
      "url": "https://orcid.org/0000-0003-0839-481X/person.json",
      "at": "2026-12-20T01:47:56+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/luke.hespanhol?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "41470d489a756c70f67bc3a91b7781ae9f57db9c3db187329a4ab2c43a899bbc",
+     "quote": "Associate ProfessorLuke Hespanhol Head of Discipline Sydney School of Architecture, Design and"
     }
    ],
    "places_checked": [
@@ -16839,7 +17303,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/luke.hespanhol?nsh, which links no personal site. Ran one web search, \"Luke Hespanhol University of Sydney personal website human-computer interaction\"; results showed Sydney news and Design Lab pages and an older bio naming nanoluke.com. Lead addresses tried: https://lukehespanhol.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://www.lukehespanhol.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/luke.hespanhol?nsh",
+     "sha256": "41470d489a756c70f67bc3a91b7781ae9f57db9c3db187329a4ab2c43a899bbc",
+     "quote": "Associate ProfessorLuke Hespanhol Head of Discipline Sydney School of Architecture, Design and"
+    }
+   ]
   },
   {
    "pi": "Wanchun Liu",
@@ -17124,8 +17595,8 @@
   {
    "pi": "Philip de Chazal",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=500: ok; school_profile https://profiles.sydney.edu.au/philip.dechazal?nsh: unreachable.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/philip.dechazal?nsh, which links no personal site. Ran one web search, \"Philip de Chazal University of Sydney personal website biomedical engineering\"; results showed Sydney school pages, AMiner and a school brochure, no personal site. Lead addresses tried: https://philipdechazal.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-19T20:59:40+00:00",
    "checks": [
     {
@@ -17160,6 +17631,14 @@
      "url": "https://openalex.org/A5078054483",
      "at": "2026-12-19T20:59:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/philip.dechazal?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5ee33a9d1b80de85cc1299fbec4b6075216b7f66c8061a2bead8985326804eda",
+     "quote": "ProfessorPhilip de Chazal ResMed Chair in Biomedical Engineering Faculty of Engineering Contact"
     }
    ],
    "places_checked": [
@@ -17171,9 +17650,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/philip.dechazal?nsh, which links no personal site. Ran one web search, \"Philip de Chazal University of Sydney personal website biomedical engineering\"; results showed Sydney school pages, AMiner and a school brochure, no personal site. Lead addresses tried: https://philipdechazal.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/philip.dechazal?nsh",
+     "sha256": "5ee33a9d1b80de85cc1299fbec4b6075216b7f66c8061a2bead8985326804eda",
+     "quote": "ProfessorPhilip de Chazal ResMed Chair in Biomedical Engineering Faculty of Engineering Contact"
+    }
+   ]
   },
   {
    "pi": "Melissa Baysari",
@@ -17555,7 +18041,7 @@
    "pi": "Soojeong Yoo",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Soojeong+Yoo: registered; department_listing https://profiles.sydney.edu.au/groups/177695/experts?perPage=100&startFrom=100: ok; school_profile https://profiles.sydney.edu.au/soojeong.yoo?nsh: ok; dblp_person_url https://dblp.org/pid/144/0232: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/soojeong.yoo?nsh, which links no personal site. Ran one web search, \"Soojeong Yoo University of Sydney personal website human-computer interaction\"; results showed the Sydney staff profile, DBLP, csauthors and namesakes, no personal site. Lead addresses tried: https://www.soojeongyoo.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://soojeongyoo.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-20T01:48:26+00:00",
    "checks": [
     {
@@ -17597,6 +18083,14 @@
      "url": "https://orcid.org/0000-0003-3681-6784/person.json",
      "at": "2026-12-20T01:48:26+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/soojeong.yoo?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "bb33222407d43b359df0a104dfaaf273981eb18e76a9020b0d06963eac670126",
+     "quote": "DrSoojeong Yoo Lecturer in Design (Teaching and Research) Sydney School of Architecture, Design and"
     }
    ],
    "places_checked": [
@@ -17613,7 +18107,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/soojeong.yoo?nsh, which links no personal site. Ran one web search, \"Soojeong Yoo University of Sydney personal website human-computer interaction\"; results showed the Sydney staff profile, DBLP, csauthors and namesakes, no personal site. Lead addresses tried: https://www.soojeongyoo.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://soojeongyoo.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/soojeong.yoo?nsh",
+     "sha256": "bb33222407d43b359df0a104dfaaf273981eb18e76a9020b0d06963eac670126",
+     "quote": "DrSoojeong Yoo Lecturer in Design (Teaching and Research) Sydney School of Architecture, Design and"
+    }
+   ]
   },
   {
    "pi": "Omid Kavehei",
@@ -17745,7 +18246,7 @@
    "pi": "Ashnil Kumar",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.thebuzz.net.au/fortstreet/newsletter/mercurius-issue-11-august-2021/print/: ok; dblp_person_url https://dblp.org/pid/135/8418: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-6236-7324/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Their current University of Sydney profile could not be read (404, an empty redirect, or no archived copy); the page cited records their Sydney post and links no site. Web search run: \"Ashnil Kumar University of Sydney personal website biomedical engineering\"; it showed no personal or group site of theirs.",
    "audited_at": "2026-12-19T21:10:25+00:00",
    "checks": [
     {
@@ -17774,6 +18275,14 @@
      "url": "https://orcid.org/0000-0001-6236-7324/person.json",
      "at": "2026-12-19T21:10:25+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.thebuzz.net.au/fortstreet/newsletter/mercurius-issue-11-august-2021/print/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "47cea5c085d4d69ccd10c659cf135a0c02cb5fdf6f6fafa0658f052ec224a08f",
+     "quote": "2 Sept Biomedical Ashnil Kumar Lecturer, Director of Postgraduate Coursework"
     }
    ],
    "places_checked": [
@@ -17788,7 +18297,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Their current University of Sydney profile could not be read (404, an empty redirect, or no archived copy); the page cited records their Sydney post and links no site. Web search run: \"Ashnil Kumar University of Sydney personal website biomedical engineering\"; it showed no personal or group site of theirs.",
+   "review_sources": [
+    {
+     "url": "https://www.thebuzz.net.au/fortstreet/newsletter/mercurius-issue-11-august-2021/print/",
+     "sha256": "47cea5c085d4d69ccd10c659cf135a0c02cb5fdf6f6fafa0658f052ec224a08f",
+     "quote": "2 Sept Biomedical Ashnil Kumar Lecturer, Director of Postgraduate Coursework"
+    }
+   ]
   },
   {
    "pi": "Rafael A. Calvo",
@@ -18382,7 +18898,8 @@
      "sha256": "a10b9ccfaed63834f8b7a3b73b5f9966976d7e6a832b6782478e9d19ed2d381a",
      "quote": "2015 Faculty of Engineering and IT Outstanding Teaching Award. The University of Sydney"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Gregor Verbic",
@@ -18646,8 +19163,8 @@
   {
    "pi": "Jinglei Lv",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/96/8526: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-4906-2646/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/jinglei.lv?nsh, which links no personal site. Ran one web search, \"Jinglei Lv University of Sydney personal website brain imaging\"; results showed Sydney Brain and Mind Centre team pages, a CV and Google Scholar mirror, no personal site.",
    "audited_at": "2026-12-19T21:41:32+00:00",
    "checks": [
     {
@@ -18667,6 +19184,14 @@
      "url": "https://orcid.org/0000-0002-4906-2646/person.json",
      "at": "2026-12-19T21:41:32+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/jinglei.lv?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6610083173927585b74bfe2d7b608f7a4f87bac7c5a9a0ea65de3f45d0179736",
+     "quote": "DrJinglei Lv Senior Research Fellow Faculty of Medicine and Health Contact External links View"
     }
    ],
    "places_checked": [
@@ -18680,13 +19205,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/jinglei.lv?nsh, which links no personal site. Ran one web search, \"Jinglei Lv University of Sydney personal website brain imaging\"; results showed Sydney Brain and Mind Centre team pages, a CV and Google Scholar mirror, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/jinglei.lv?nsh",
+     "sha256": "6610083173927585b74bfe2d7b608f7a4f87bac7c5a9a0ea65de3f45d0179736",
+     "quote": "DrJinglei Lv Senior Research Fellow Faculty of Medicine and Health Contact External links View"
+    }
+   ]
   },
   {
    "pi": "Ziba Gandomkar",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/groups/177702/experts?perPage=100&startFrom=500: ok; school_profile https://profiles.sydney.edu.au/ziba.gandomkar?nsh: ok; dblp_person_url https://dblp.org/pid/117/0301: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-6480-3572/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/ziba.gandomkar?nsh, which links no personal site. Ran one web search, \"Ziba Gandomkar University of Sydney personal website medical imaging\"; results returned only other Sydney imaging staff and institute pages, nothing naming this person, no personal site.",
    "audited_at": "2026-12-19T22:11:52+00:00",
    "checks": [
     {
@@ -18722,6 +19254,14 @@
      "url": "https://orcid.org/0000-0001-6480-3572/person.json",
      "at": "2026-12-19T22:11:52+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/ziba.gandomkar?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "95e8ed40d49f2b74b4d990c637fbd1331fcf520b882293a6e595fbfa2f29a1f3",
+     "quote": "DrZiba Gandomkar Senior Lecturer (Teaching and Research) Faculty of Medicine and Health Contact"
     }
    ],
    "places_checked": [
@@ -18737,13 +19277,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/ziba.gandomkar?nsh, which links no personal site. Ran one web search, \"Ziba Gandomkar University of Sydney personal website medical imaging\"; results returned only other Sydney imaging staff and institute pages, nothing naming this person, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/ziba.gandomkar?nsh",
+     "sha256": "95e8ed40d49f2b74b4d990c637fbd1331fcf520b882293a6e595fbfa2f29a1f3",
+     "quote": "DrZiba Gandomkar Senior Lecturer (Teaching and Research) Faculty of Medicine and Health Contact"
+    }
+   ]
   },
   {
    "pi": "Kazjon Grace",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Kazjon+Grace: registered; department_listing https://profiles.sydney.edu.au/groups/177695/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/kazjon.grace?nsh: ok; dblp_person_url https://dblp.org/pid/45/3329: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/kazjon.grace?nsh, which links no personal site. Ran one web search, \"Kazjon Grace University of Sydney personal website computational creativity\"; results showed Sydney architecture project pages, conference proceedings and LinkedIn, no personal site. Lead addresses tried: https://kazjongrace.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-20T01:48:38+00:00",
    "checks": [
     {
@@ -18785,6 +19332,14 @@
      "url": "https://orcid.org/0000-0002-0096-899X/person.json",
      "at": "2026-12-20T01:48:38+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/kazjon.grace?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "d07372724033d1d0753f6d0da9e5bef0fad625b7290658782f8a924a01b3bdeb",
+     "quote": "Associate ProfessorKazjon Grace (he/him) Associate Professor in Computational Design Sydney School"
     }
    ],
    "places_checked": [
@@ -18801,7 +19356,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/kazjon.grace?nsh, which links no personal site. Ran one web search, \"Kazjon Grace University of Sydney personal website computational creativity\"; results showed Sydney architecture project pages, conference proceedings and LinkedIn, no personal site. Lead addresses tried: https://kazjongrace.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/kazjon.grace?nsh",
+     "sha256": "d07372724033d1d0753f6d0da9e5bef0fad625b7290658782f8a924a01b3bdeb",
+     "quote": "Associate ProfessorKazjon Grace (he/him) Associate Professor in Computational Design Sydney School"
+    }
+   ]
   },
   {
    "pi": "Ding-Xuan Zhou",
@@ -18883,8 +19445,8 @@
   {
    "pi": "Phillip Gough",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Phillip+Gough: registered; department_listing https://profiles.sydney.edu.au/groups/177695/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/phillip.gough?nsh: ok; dblp_person_url https://dblp.org/pid/151/3202: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:08+00:00",
    "checks": [
     {
@@ -18926,6 +19488,18 @@
      "url": "https://orcid.org/0000-0003-3687-6365/person.json",
      "at": "2026-12-20T01:49:08+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://philgough.github.io/about/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "20e7236cefe5d3157119234d13b97c05c1ee2b6fc985553f2402a0f16c982637",
+     "name_quote": "Dr Phil Gough, FHEA",
+     "tie_quote": "Senior Lecturer in Design at The University of Sydney School of Architecture, Design and Planning",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Personal github.io blog and about page of the Senior Lecturer in Design (found by search); it says its owner holds that post at the University of Sydney and links the official academic profile page. Same post as the official profile."
     }
    ],
    "places_checked": [
@@ -18938,11 +19512,58 @@
    "checked_at": "2026-12-20T01:49:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://philgough.github.io/about/",
+   "kind": "pi_homepage",
+   "sha256": "20e7236cefe5d3157119234d13b97c05c1ee2b6fc985553f2402a0f16c982637",
+   "evidence": {
+    "url": "https://philgough.github.io/about/",
+    "sha256": "20e7236cefe5d3157119234d13b97c05c1ee2b6fc985553f2402a0f16c982637",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://philgough.github.io/about/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "20e7236cefe5d3157119234d13b97c05c1ee2b6fc985553f2402a0f16c982637",
+     "name_quote": "Dr Phil Gough, FHEA",
+     "tie_quote": "Senior Lecturer in Design at The University of Sydney School of Architecture, Design and Planning",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Personal github.io blog and about page of the Senior Lecturer in Design (found by search); it says its owner holds that post at the University of Sydney and links the official academic profile page. Same post as the official profile."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Personal github.io blog and about page of the Senior Lecturer in Design (found by search); it says its owner holds that post at the University of Sydney and links the official academic profile page. Same post as the official profile.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Dr Phil Gough, FHEA') the full-name verifier cannot match; official source https://profiles.sydney.edu.au/phillip.gough?nsh binds it to the registered person ('DrPhillip Gough Senior Lecturer in Design Sydney School of Architecture, Design and Planning'). Personal github.io blog and about page of the Senior Lecturer in Design (found by search); it says its owner holds that post at the University of Sydney and links the official academic profile page. Same post as the official profile.",
+    "selected_url": "https://philgough.github.io/about/",
+    "selected_sha256": "20e7236cefe5d3157119234d13b97c05c1ee2b6fc985553f2402a0f16c982637",
+    "name_quote": "Dr Phil Gough, FHEA",
+    "tie_quote": "Senior Lecturer in Design at The University of Sydney School of Architecture, Design and Planning",
+    "binding_source": {
+     "url": "https://profiles.sydney.edu.au/phillip.gough?nsh",
+     "sha256": "b4cc7f44030a637cb775f3ee7479e79b9cfa15f11127bf965aef2e4e445d2dcb",
+     "quote": "DrPhillip Gough Senior Lecturer in Design Sydney School of Architecture, Design and Planning"
+    }
+   },
+   "verification_quote": "Dr Phil Gough, FHEA",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Archie C. Chapman",
@@ -19385,7 +20006,7 @@
    "pi": "Claudia Mello-Thoms",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://rp-handbooks.sydney.edu.au/handbooks/archive/2016/health_sci/postgraduate/coursework/medical_radiation_sciences/m_medical_imaging_science_unit_of_study_descriptions.shtml.html: ok; dblp_person_url https://dblp.org/pid/34/4869: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-0677-5731/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Their current University of Sydney profile could not be read (404, an empty redirect, or no archived copy); the page cited records their Sydney post and links no site. Web search run: \"Claudia Mello-Thoms University of Sydney personal website medical imaging\"; it showed no personal or group site of theirs.",
    "audited_at": "2026-12-19T21:41:37+00:00",
    "checks": [
     {
@@ -19414,6 +20035,14 @@
      "url": "https://orcid.org/0000-0003-0677-5731/person.json",
      "at": "2026-12-19T21:41:37+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://rp-handbooks.sydney.edu.au/handbooks/archive/2016/health_sci/postgraduate/coursework/medical_radiation_sciences/m_medical_imaging_science_unit_of_study_descriptions.shtml.html",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "4b96b31ea31d99def7dd82c4dc607a2b63be975ef7a7ea10eb57b7abd73cae44",
+     "quote": "Teacher/Coordinator: Associate Professor Claudia Mello-Thoms"
     }
    ],
    "places_checked": [
@@ -19428,13 +20057,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Their current University of Sydney profile could not be read (404, an empty redirect, or no archived copy); the page cited records their Sydney post and links no site. Web search run: \"Claudia Mello-Thoms University of Sydney personal website medical imaging\"; it showed no personal or group site of theirs.",
+   "review_sources": [
+    {
+     "url": "https://rp-handbooks.sydney.edu.au/handbooks/archive/2016/health_sci/postgraduate/coursework/medical_radiation_sciences/m_medical_imaging_science_unit_of_study_descriptions.shtml.html",
+     "sha256": "4b96b31ea31d99def7dd82c4dc607a2b63be975ef7a7ea10eb57b7abd73cae44",
+     "quote": "Teacher/Coordinator: Associate Professor Claudia Mello-Thoms"
+    }
+   ]
   },
   {
    "pi": "Mitch Bryson",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Mitch+Bryson: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=500: ok; school_profile https://profiles.sydney.edu.au/mitch.bryson?nsh: ok; dblp_person_url https://dblp.org/pid/38/3256: no_homepage_url.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): The official expert list cited names them and links no site. Web search run: \"Mitch Bryson University of Sydney personal website robotics\"; it led to an old page on the Sydney field-robotics centre server (www-personal.acfr.usyd.edu.au/m.bryson, archived copy of 2025-04-19) that describes a lecturer there, but the page never prints their name, so it cannot be tied to them and is not adopted. The github.io address mitchbryson.github.io holds demos only, with no name or Sydney post.",
    "audited_at": "2026-12-20T01:53:41+00:00",
    "checks": [
     {
@@ -19476,6 +20112,14 @@
      "url": "https://openalex.org/A5050331911",
      "at": "2026-12-20T01:53:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/groups/177675/experts?perPage=500",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "dea9f39892ee19d24da08205d80b9627c95815e74f2200cebe23059dc3d4c361",
+     "quote": "Dr. Mitch Bryson is currently the director for student life and a lecturer in the school of Aerospace, Mechanical and Mechatronic Engineering."
     }
    ],
    "places_checked": [
@@ -19491,13 +20135,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official expert list cited names them and links no site. Web search run: \"Mitch Bryson University of Sydney personal website robotics\"; it led to an old page on the Sydney field-robotics centre server (www-personal.acfr.usyd.edu.au/m.bryson, archived copy of 2025-04-19) that describes a lecturer there, but the page never prints their name, so it cannot be tied to them and is not adopted. The github.io address mitchbryson.github.io holds demos only, with no name or Sydney post.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/groups/177675/experts?perPage=500",
+     "sha256": "dea9f39892ee19d24da08205d80b9627c95815e74f2200cebe23059dc3d4c361",
+     "quote": "Dr. Mitch Bryson is currently the director for student life and a lecturer in the school of Aerospace, Mechanical and Mechatronic Engineering."
+    }
+   ]
   },
   {
    "pi": "Thomas A. Carlson",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Tom+Carlson: registered; department_listing https://profiles.sydney.edu.au/groups/177676/experts?perPage=100&startFrom=0: ok; school_profile https://profiles.sydney.edu.au/thomas.carlson?nsh: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/thomas.carlson?nsh, which links no personal site. Ran one web search, \"Thomas A. Carlson University of Sydney personal website cognitive neuroscience\"; results showed the Sydney staff profile, supervisor-connect and third-party pages, no personal site. Lead addresses tried: https://www.tacarlson.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-20T01:51:24+00:00",
    "checks": [
     {
@@ -19539,6 +20190,14 @@
      "url": "https://openalex.org/A5129237375",
      "at": "2026-12-20T01:51:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/thomas.carlson?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "58ca7fd9f5b4a7d372e470c6413b82cc72dee500b80fefdccccc54116bc1c368",
+     "quote": "ProfessorTom Carlson Professor Faculty of Science Contact External links View collaborators Orcid"
     }
    ],
    "places_checked": [
@@ -19553,7 +20212,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/thomas.carlson?nsh, which links no personal site. Ran one web search, \"Thomas A. Carlson University of Sydney personal website cognitive neuroscience\"; results showed the Sydney staff profile, supervisor-connect and third-party pages, no personal site. Lead addresses tried: https://www.tacarlson.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/thomas.carlson?nsh",
+     "sha256": "58ca7fd9f5b4a7d372e470c6413b82cc72dee500b80fefdccccc54116bc1c368",
+     "quote": "ProfessorTom Carlson Professor Faculty of Science Contact External links View collaborators Orcid"
+    }
+   ]
   },
   {
    "pi": "Sri Parameswaran",
@@ -19636,7 +20302,7 @@
    "pi": "Javid Atai",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Javid+Atai: registered; department_listing https://www.sydney.edu.au/engineering/schools/school-of-electrical-and-computer-engineering.html: ok; department_listing https://www.sydney.edu.au/content/dam/corporate/documents/faculty-of-engineering-and-information-technologies/about/school-of-electrical-and-information-engineering/2016-EIE-biannual-research-report.pdf: ok; school_profile https://profiles.sydney.edu.au/javid.atai: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/javid.atai, which links no personal site. Ran one web search, \"Javid Atai University of Sydney personal website electrical engineering\"; results showed the Sydney electrical and computer engineering staff list and a third-party metrics page, no personal site.",
    "audited_at": "2026-12-20T01:49:23+00:00",
    "checks": [
     {
@@ -19687,6 +20353,14 @@
      "url": "https://openalex.org/A5054959820",
      "at": "2026-12-20T01:49:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/javid.atai",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0121edee368e0a27696ad0b456d92b411d77a71de24d50e0894bd8c6c6e5dafe",
+     "quote": "Associate ProfessorJavid Atai Associate Professor (Education Focused) Faculty of Engineering"
     }
    ],
    "places_checked": [
@@ -19701,13 +20375,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/javid.atai, which links no personal site. Ran one web search, \"Javid Atai University of Sydney personal website electrical engineering\"; results showed the Sydney electrical and computer engineering staff list and a third-party metrics page, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/javid.atai",
+     "sha256": "0121edee368e0a27696ad0b456d92b411d77a71de24d50e0894bd8c6c6e5dafe",
+     "quote": "Associate ProfessorJavid Atai Associate Professor (Education Focused) Faculty of Engineering"
+    }
+   ]
   },
   {
    "pi": "Daniel Oron",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Daniel+Oron: registered; department_listing https://profiles.sydney.edu.au/groups/652445/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/daniel.oron?nsh: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/daniel.oron?nsh, which links no personal site. Ran one web search, \"Daniel Oron University of Sydney personal website mathematics\"; results returned only Sydney and UNSW mathematics pages and nothing naming this person, no personal site.",
    "audited_at": "2026-12-20T01:51:30+00:00",
    "checks": [
     {
@@ -19749,6 +20430,14 @@
      "url": "https://openalex.org/A5037396365",
      "at": "2026-12-20T01:51:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/daniel.oron?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7a3648297a0b2055d64df66057ceaf9891f9e7855b56366c75ee5e6d1de2db34",
+     "quote": "ProfessorDaniel Oron Professor Business School Contact External links Orcid"
     }
    ],
    "places_checked": [
@@ -19763,13 +20452,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/daniel.oron?nsh, which links no personal site. Ran one web search, \"Daniel Oron University of Sydney personal website mathematics\"; results returned only Sydney and UNSW mathematics pages and nothing naming this person, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/daniel.oron?nsh",
+     "sha256": "7a3648297a0b2055d64df66057ceaf9891f9e7855b56366c75ee5e6d1de2db34",
+     "quote": "ProfessorDaniel Oron Professor Business School Contact External links Orcid"
+    }
+   ]
   },
   {
    "pi": "Cuo Zhang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/groups/177743/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/cuo.zhang?nsh: ok; dblp_person_url https://dblp.org/pid/184/9692: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-9048-339X/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/cuo.zhang?nsh, which links no personal site. Ran one web search, \"Cuo Zhang University of Sydney personal website power engineering\"; results showed the Sydney power-engineering staff page, AMiner and Dissem.in pages, no personal site.",
    "audited_at": "2026-12-19T21:13:15+00:00",
    "checks": [
     {
@@ -19805,6 +20501,14 @@
      "url": "https://orcid.org/0000-0001-9048-339X/person.json",
      "at": "2026-12-19T21:13:15+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/cuo.zhang?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ffb999a05c6ec7c4196b5a780b7fedddac4447d77047d99fd6d69725c1e2b215",
+     "quote": "DrCuo Zhang Senior Lecturer in Power Engineering Faculty of Engineering Contact External links View"
     }
    ],
    "places_checked": [
@@ -19820,13 +20524,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/cuo.zhang?nsh, which links no personal site. Ran one web search, \"Cuo Zhang University of Sydney personal website power engineering\"; results showed the Sydney power-engineering staff page, AMiner and Dissem.in pages, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/cuo.zhang?nsh",
+     "sha256": "ffb999a05c6ec7c4196b5a780b7fedddac4447d77047d99fd6d69725c1e2b215",
+     "quote": "DrCuo Zhang Senior Lecturer in Power Engineering Faculty of Engineering Contact External links View"
+    }
+   ]
   },
   {
    "pi": "Fernando Calamante",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Fernando+Calamante: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=500: ok; school_profile https://profiles.sydney.edu.au/fernando.calamante?nsh: ok; dblp_person_url https://dblp.org/pid/00/6136: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/fernando.calamante?nsh, which links no personal site. Ran one web search, \"Fernando Calamante University of Sydney personal website MRI\"; results showed the Sydney Digital Science Institute profile and publication pages, no personal site. Lead addresses tried: https://anif.org.au/ answered 200 with 6708 characters of text. The profile links anif.org.au, the National Imaging Facility, whose home page was read: an organisation site, not this person own.",
    "audited_at": "2026-12-20T01:51:42+00:00",
    "checks": [
     {
@@ -19868,6 +20579,14 @@
      "url": "https://orcid.org/0000-0002-7550-3142/person.json",
      "at": "2026-12-20T01:51:42+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/fernando.calamante?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7819036d58475a4d601d78d18ee2eb4c00c7a5535d1c7aa5362ca00132f5048c",
+     "quote": "ProfessorFernando Calamante Academic Director (Sydney Imaging) Faculty of Engineering Contact"
     }
    ],
    "places_checked": [
@@ -19884,7 +20603,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/fernando.calamante?nsh, which links no personal site. Ran one web search, \"Fernando Calamante University of Sydney personal website MRI\"; results showed the Sydney Digital Science Institute profile and publication pages, no personal site. Lead addresses tried: https://anif.org.au/ answered 200 with 6708 characters of text. The profile links anif.org.au, the National Imaging Facility, whose home page was read: an organisation site, not this person own.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/fernando.calamante?nsh",
+     "sha256": "7819036d58475a4d601d78d18ee2eb4c00c7a5535d1c7aa5362ca00132f5048c",
+     "quote": "ProfessorFernando Calamante Academic Director (Sydney Imaging) Faculty of Engineering Contact"
+    }
+   ]
   },
   {
    "pi": "Andi Han",
@@ -19995,7 +20721,7 @@
    "pi": "Michael G.H. Bell",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Michael+Bell: registered; department_listing https://profiles.sydney.edu.au/michael.bell?nsh: ok; school_profile https://profiles.sydney.edu.au/michael.bell?nsh: ok; school_profile https://profiles.sydney.edu.au/michael.bell?nsh#profile-tab-menu: ok; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/michael.bell?nsh, which links no personal site. Ran one web search, \"Michael G.H. Bell University of Sydney personal website transport\"; results showed Sydney transport-institute pages, Imperial College and academia.edu pages, no personal site.",
    "audited_at": "2026-12-20T01:53:53+00:00",
    "checks": [
     {
@@ -20051,6 +20777,14 @@
      "url": "https://profiles.sydney.edu.au/michael.bell?nsh",
      "at": "2026-12-20T01:53:53+00:00",
      "result": "listed"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/michael.bell?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "8b60e18af86b9e18b9a378e13419a7e7647d98c3edf858dc0587d038587cdb45",
+     "quote": "ProfessorMichael Bell Chair in Ports & Maritime Logistics Business School Contact External links"
     }
    ],
    "places_checked": [
@@ -20067,13 +20801,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/michael.bell?nsh, which links no personal site. Ran one web search, \"Michael G.H. Bell University of Sydney personal website transport\"; results showed Sydney transport-institute pages, Imperial College and academia.edu pages, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/michael.bell?nsh",
+     "sha256": "8b60e18af86b9e18b9a378e13419a7e7647d98c3edf858dc0587d038587cdb45",
+     "quote": "ProfessorMichael Bell Chair in Ports & Maritime Logistics Business School Contact External links"
+    }
+   ]
   },
   {
    "pi": "Behnam Fahimnia",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/groups/177674/experts?perPage=500: ok.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile (https://profiles.sydney.edu.au/ben.fahimnia). Ran one web search, \"Behnam Fahimnia University of Sydney personal website supply chain\"; results showed Sydney Business School news items, a UCLA bio and a conference deck, no personal site.",
    "audited_at": "2026-12-19T21:09:09+00:00",
    "checks": [
     {
@@ -20102,6 +20843,14 @@
      "url": "https://openalex.org/A5066151491",
      "at": "2026-12-19T21:09:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/ben.fahimnia",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c4d7b6d4bdc40ea2d35569a8658ceacad564b1defe5703fd2fba2af36ebfa5b7",
+     "quote": "ProfessorBen Fahimnia Professor of Decision Sciences Business School Contact External links View"
     }
    ],
    "places_checked": [
@@ -20114,13 +20863,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile (https://profiles.sydney.edu.au/ben.fahimnia). Ran one web search, \"Behnam Fahimnia University of Sydney personal website supply chain\"; results showed Sydney Business School news items, a UCLA bio and a conference deck, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/ben.fahimnia",
+     "sha256": "c4d7b6d4bdc40ea2d35569a8658ceacad564b1defe5703fd2fba2af36ebfa5b7",
+     "quote": "ProfessorBen Fahimnia Professor of Decision Sciences Business School Contact External links View"
+    }
+   ]
   },
   {
    "pi": "Ravi Seethamraju",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Ravi+Seethamraju: registered; department_listing https://profiles.sydney.edu.au/groups/177674/experts?perPage=100&startFrom=200: ok; school_profile https://profiles.sydney.edu.au/ravi.seethamraju?nsh: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/ravi.seethamraju?nsh, which links no personal site. Ran one web search, \"Ravi Seethamraju University of Sydney personal website business information systems\"; results showed a rating-site page and unrelated Sydney news items, no personal site.",
    "audited_at": "2026-12-20T01:51:54+00:00",
    "checks": [
     {
@@ -20162,6 +20918,14 @@
      "url": "https://openalex.org/A5056425289",
      "at": "2026-12-20T01:51:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/ravi.seethamraju?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "83a3f1c57a054fa4b229aa249943448182566023324b4b326462eea261806384",
+     "quote": "Associate ProfessorRavi Seethamraju Associate Professor Business School Contact External links View"
     }
    ],
    "places_checked": [
@@ -20176,13 +20940,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/ravi.seethamraju?nsh, which links no personal site. Ran one web search, \"Ravi Seethamraju University of Sydney personal website business information systems\"; results showed a rating-site page and unrelated Sydney news items, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/ravi.seethamraju?nsh",
+     "sha256": "83a3f1c57a054fa4b229aa249943448182566023324b4b326462eea261806384",
+     "quote": "Associate ProfessorRavi Seethamraju Associate Professor Business School Contact External links View"
+    }
+   ]
   },
   {
    "pi": "Anastasia Globa",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Anastasia+Globa: registered; department_listing https://profiles.sydney.edu.au/groups/177695/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/anastasia.globa?nsh: ok; school_profile_link http://cocoa.sydney/streams/mixed-reality-and-tangible-interface/: listed; 2 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/anastasia.globa?nsh, which links no personal site. Ran one web search, \"Anastasia Globa University of Sydney personal website architecture computational design\"; results showed conference speaker pages and Sydney supervisor-connect pages, no personal site. Lead addresses tried: http://cocoa.sydney/streams/mixed-reality-and-tangible-interface/ refused by the fetch tool; http://parametric-design.blogspot.com/ answered 200 with 0 characters of text. The profile links the blog parametric-design.blogspot.com, whose stored page had no text, and a cocoa.sydney lab stream page, which the fetch tool refused; neither was shown to be a site this person leads.",
    "audited_at": "2026-12-20T01:55:07+00:00",
    "checks": [
     {
@@ -20239,6 +21010,14 @@
      "at": "2026-12-20T01:55:07+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/anastasia.globa?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4963e10f810e947f94d216a045b47203ceab64084814b91b13bc42e4f88c50c9",
+     "quote": "DrAnastasia Globa Senior Lecturer Sydney School of Architecture, Design and Planning Contact"
     }
    ],
    "places_checked": [
@@ -20254,15 +21033,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/anastasia.globa?nsh, which links no personal site. Ran one web search, \"Anastasia Globa University of Sydney personal website architecture computational design\"; results showed conference speaker pages and Sydney supervisor-connect pages, no personal site. Lead addresses tried: http://cocoa.sydney/streams/mixed-reality-and-tangible-interface/ refused by the fetch tool; http://parametric-design.blogspot.com/ answered 200 with 0 characters of text. The profile links the blog parametric-design.blogspot.com, whose stored page had no text, and a cocoa.sydney lab stream page, which the fetch tool refused; neither was shown to be a site this person leads.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/anastasia.globa?nsh",
+     "sha256": "4963e10f810e947f94d216a045b47203ceab64084814b91b13bc42e4f88c50c9",
+     "quote": "DrAnastasia Globa Senior Lecturer Sydney School of Architecture, Design and Planning Contact"
+    }
+   ]
   },
   {
    "pi": "Petr Matous",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Petr+Matous: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=100: ok; school_profile https://profiles.sydney.edu.au/petr.matous?nsh: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/petr.matous?nsh, which links no personal site. Ran one web search, \"Petr Matous University of Sydney personal website complex networks\"; results showed Sydney engineering research pages, news items and LinkedIn, no personal site. Lead addresses tried: https://www.petrmatous.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://petrmatous.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-20T01:55:14+00:00",
    "checks": [
     {
@@ -20304,6 +21090,14 @@
      "url": "https://openalex.org/A5046798586",
      "at": "2026-12-20T01:55:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/petr.matous?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "72e93bddae9cb5e7c105a2ed72caceef2980ff225c1cf0b6459bd7f7ce0e6e2c",
+     "quote": "Associate ProfessorPetr Matous Associate Professor in Complex Systems Faculty of Engineering"
     }
    ],
    "places_checked": [
@@ -20318,7 +21112,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/petr.matous?nsh, which links no personal site. Ran one web search, \"Petr Matous University of Sydney personal website complex networks\"; results showed Sydney engineering research pages, news items and LinkedIn, no personal site. Lead addresses tried: https://www.petrmatous.com/ refused by the fetch tool; the archived look-up: no archived copy found; https://petrmatous.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/petr.matous?nsh",
+     "sha256": "72e93bddae9cb5e7c105a2ed72caceef2980ff225c1cf0b6459bd7f7ce0e6e2c",
+     "quote": "Associate ProfessorPetr Matous Associate Professor in Complex Systems Faculty of Engineering"
+    }
+   ]
   },
   {
    "pi": "S. T. Boris Choy",
@@ -20443,7 +21244,7 @@
    "pi": "Gregg J. Suaning",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Gregg+Suaning: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=200: ok; department_listing https://sydney.edu.au/engineering/about/our-people.html: ok_wayback; school_profile https://profiles.sydney.edu.au/gregg.suaning?nsh: ok; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/gregg.suaning?nsh, which links no personal site. Ran one web search, \"Gregg J. Suaning University of Sydney personal website biomedical engineering\"; results showed Sydney research and news pages and fellowship pages, no personal site. The profile links arctcibe.org, the ARC Training Centre for Innovative BioEngineering, whose home page was read and does not name this person in a leading role.",
    "audited_at": "2026-12-20T01:49:41+00:00",
    "checks": [
     {
@@ -20510,6 +21311,14 @@
      "url": "https://openalex.org/A5027574689",
      "at": "2026-12-20T01:49:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/gregg.suaning?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "46edbf75f9ae8cd988426b6a6ba33347775b680f03b3e3e00a115b1474cd2d5a",
+     "quote": "ProfessorGregg Suaning Professor (Teaching and Research) Faculty of Engineering Contact External"
     }
    ],
    "places_checked": [
@@ -20526,7 +21335,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/gregg.suaning?nsh, which links no personal site. Ran one web search, \"Gregg J. Suaning University of Sydney personal website biomedical engineering\"; results showed Sydney research and news pages and fellowship pages, no personal site. The profile links arctcibe.org, the ARC Training Centre for Innovative BioEngineering, whose home page was read and does not name this person in a leading role.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/gregg.suaning?nsh",
+     "sha256": "46edbf75f9ae8cd988426b6a6ba33347775b680f03b3e3e00a115b1474cd2d5a",
+     "quote": "ProfessorGregg Suaning Professor (Teaching and Research) Faculty of Engineering Contact External"
+    }
+   ]
   },
   {
    "pi": "Clara Grazian",
@@ -20653,8 +21469,8 @@
   {
    "pi": "Sally Cripps",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.sydney.edu.au/news-opinion/news/2019/05/13/celebrating-our-women-in-maths.html: ok; school_profile https://sydney.edu.au/science/people/sally.cripps.php: ok_wayback; dblp_person_url https://dblp.org/pid/208/8067: no_homepage_url.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read an archived 2019 copy of the old faculty profile (https://web.archive.org/web/20190819040145id_/https://sydney.edu.au/science/people/sally.cripps.php). Ran one web search, \"Sally Cripps University of Sydney personal website statistics\"; results showed a UTS page describing a later move there, a Royal Society page, LinkedIn and AMiner, no personal site.",
    "audited_at": "2026-12-19T20:30:01+00:00",
    "checks": [
     {
@@ -20691,6 +21507,14 @@
      "url": "https://openalex.org/A5010051305",
      "at": "2026-12-19T20:30:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190819040145id_/https://sydney.edu.au/science/people/sally.cripps.php",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "3cecf4bf7326e6844403348ab2a9e1fa834e77eefe840a991887b89de8b6afba",
+     "quote": "Professor Sally Cripps BEng(Chem) Sydney; MBA UWA; PhD UNSW Professor of Statistics"
     }
    ],
    "places_checked": [
@@ -20705,13 +21529,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read an archived 2019 copy of the old faculty profile (https://web.archive.org/web/20190819040145id_/https://sydney.edu.au/science/people/sally.cripps.php). Ran one web search, \"Sally Cripps University of Sydney personal website statistics\"; results showed a UTS page describing a later move there, a Royal Society page, LinkedIn and AMiner, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190819040145id_/https://sydney.edu.au/science/people/sally.cripps.php",
+     "sha256": "3cecf4bf7326e6844403348ab2a9e1fa834e77eefe840a991887b89de8b6afba",
+     "quote": "Professor Sally Cripps BEng(Chem) Sydney; MBA UWA; PhD UNSW Professor of Statistics"
+    }
+   ]
   },
   {
    "pi": "Melanie Keep",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Melanie+Keep: registered; department_listing https://profiles.sydney.edu.au/groups/177702/experts?perPage=100&startFrom=800: ok; school_profile https://profiles.sydney.edu.au/melanie.keep?nsh: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/melanie.keep?nsh, which links no personal site. Ran one web search, \"Melanie Keep University of Sydney personal website tourism\"; results returned only other universities tourism pages and nothing naming this person, no personal site.",
    "audited_at": "2026-12-20T01:52:00+00:00",
    "checks": [
     {
@@ -20753,6 +21584,14 @@
      "url": "https://openalex.org/A5064678251",
      "at": "2026-12-20T01:52:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/melanie.keep?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b6a992e329d3d9a744adf7ed5647c93a0fd4396fa436990ea87cb8c54072047a",
+     "quote": "Associate ProfessorMelanie Keep (she/her) Associate Professor Faculty of Medicine and Health"
     }
    ],
    "places_checked": [
@@ -20767,13 +21606,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/melanie.keep?nsh, which links no personal site. Ran one web search, \"Melanie Keep University of Sydney personal website tourism\"; results returned only other universities tourism pages and nothing naming this person, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/melanie.keep?nsh",
+     "sha256": "b6a992e329d3d9a744adf7ed5647c93a0fd4396fa436990ea87cb8c54072047a",
+     "quote": "Associate ProfessorMelanie Keep (she/her) Associate Professor Faculty of Medicine and Health"
+    }
+   ]
   },
   {
    "pi": "Audrey P. Wang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Audrey+P.+Wang: registered; department_listing https://profiles.sydney.edu.au/groups/177702/experts?perPage=100&startFrom=1700: ok; school_profile https://profiles.sydney.edu.au/audrey.wang1?nsh: ok; dblp_person_url https://dblp.org/pid/388/9010: no_homepage_url.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/audrey.wang1?nsh, which links no personal site. Ran one web search, \"Audrey P. Wang University of Sydney personal website\"; results showed the Sydney staff profile, Frontiers and AMiner pages and namesakes, no personal site.",
    "audited_at": "2026-12-20T01:52:07+00:00",
    "checks": [
     {
@@ -20815,6 +21661,14 @@
      "url": "https://openalex.org/A5001282566",
      "at": "2026-12-20T01:52:07+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/audrey.wang1?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e2d3b30f57dc27ef8ee432322adcdaf424600ff62a22495aa81eab3a3b1cf694",
+     "quote": "DrAudrey P. Wang Senior Lecturer Faculty of Medicine and Health Contact External links View"
     }
    ],
    "places_checked": [
@@ -20830,13 +21684,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/audrey.wang1?nsh, which links no personal site. Ran one web search, \"Audrey P. Wang University of Sydney personal website\"; results showed the Sydney staff profile, Frontiers and AMiner pages and namesakes, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/audrey.wang1?nsh",
+     "sha256": "e2d3b30f57dc27ef8ee432322adcdaf424600ff62a22495aa81eab3a3b1cf694",
+     "quote": "DrAudrey P. Wang Senior Lecturer Faculty of Medicine and Health Contact External links View"
+    }
+   ]
   },
   {
    "pi": "Hesham El Gamal",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://profiles.sydney.edu.au/groups/177743/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/hesham.elgamal?nsh: ok; dblp_person_url https://dblp.org/pid/89/614: listed; candidate_site http://www2.ece.ohio-state.edu/~helgamal/index.html: robots_unknown.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/hesham.elgamal?nsh, which links no personal site. Ran one web search, \"Hesham El Gamal University of Sydney personal website communications\"; results showed Sydney news items on the Dean appointment, University of Maryland alumni news and LinkedIn, no personal site.",
    "audited_at": "2026-12-19T20:31:08+00:00",
    "checks": [
     {
@@ -20882,6 +21743,14 @@
      "at": "2026-12-19T20:31:08+00:00",
      "result": "robots_unknown",
      "via": "dblp_person_url"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/hesham.elgamal?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6aaa8b2616da2e8b4298350a76aecc4e7bd2171f5ba793293138bd0a70935ac2",
+     "quote": "ProfessorHesham El Gamal Dean of Engineering and Vice Provost (AI Implementation) Faculty of"
     }
    ],
    "places_checked": [
@@ -20895,15 +21764,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/hesham.elgamal?nsh, which links no personal site. Ran one web search, \"Hesham El Gamal University of Sydney personal website communications\"; results showed Sydney news items on the Dean appointment, University of Maryland alumni news and LinkedIn, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/hesham.elgamal?nsh",
+     "sha256": "6aaa8b2616da2e8b4298350a76aecc4e7bd2171f5ba793293138bd0a70935ac2",
+     "quote": "ProfessorHesham El Gamal Dean of Engineering and Vice Provost (AI Implementation) Faculty of"
+    }
+   ]
   },
   {
    "pi": "Geoffrey M. Vasil",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://austms.org.au/wp-content/uploads/Gazette/2017/Mar17/44%281%29_Web.pdf: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the EurekAlert media page naming the person at the University of Sydney (https://www.eurekalert.org/multimedia/874888). Ran one web search, \"Geoffrey M. Vasil University of Sydney personal website mathematics\"; results showed the Sydney former-members list (Senior Lecturer, 2022) and student pages saying the move to Edinburgh, no personal site. Lead addresses tried: https://geoffvasil.github.io/ answered 404 (no site there).",
    "audited_at": "2026-12-19T22:12:20+00:00",
    "checks": [
     {
@@ -20932,6 +21808,14 @@
      "url": "https://openalex.org/A5024015730",
      "at": "2026-12-19T22:12:20+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.eurekalert.org/multimedia/874888",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "8bc2c71994ed8d1f7e2d79b188c054ac61a0437e671ab2acd330bffd8c62a274",
+     "quote": "Dr Geoffrey Vasil (IMAGE) University of Sydney"
     }
    ],
    "places_checked": [
@@ -20944,13 +21828,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the EurekAlert media page naming the person at the University of Sydney (https://www.eurekalert.org/multimedia/874888). Ran one web search, \"Geoffrey M. Vasil University of Sydney personal website mathematics\"; results showed the Sydney former-members list (Senior Lecturer, 2022) and student pages saying the move to Edinburgh, no personal site. Lead addresses tried: https://geoffvasil.github.io/ answered 404 (no site there).",
+   "review_sources": [
+    {
+     "url": "https://www.eurekalert.org/multimedia/874888",
+     "sha256": "8bc2c71994ed8d1f7e2d79b188c054ac61a0437e671ab2acd330bffd8c62a274",
+     "quote": "Dr Geoffrey Vasil (IMAGE) University of Sydney"
+    }
+   ]
   },
   {
    "pi": "Pulin Gong",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Pulin+Gong: registered; department_listing https://profiles.sydney.edu.au/groups/177748/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/pulin.gong?nsh: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/pulin.gong?nsh, which links no personal site. Ran one web search, \"Pulin Gong University of Sydney personal website physics\"; results showed the Sydney staff profile and namesakes at other universities, no personal site. Lead addresses tried: https://www.physics.usyd.edu.au/~gong/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-20T01:52:13+00:00",
    "checks": [
     {
@@ -20992,6 +21883,14 @@
      "url": "https://openalex.org/A5000919999",
      "at": "2026-12-20T01:52:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/pulin.gong?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "fe521b0a4b09934393b6664d8ea6ca23a7c52f431f44cb6d44e2a20eaff92def",
+     "quote": "ProfessorPulin Gong Professor Faculty of Science Contact External links View collaborators Orcid"
     }
    ],
    "places_checked": [
@@ -21006,13 +21905,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/pulin.gong?nsh, which links no personal site. Ran one web search, \"Pulin Gong University of Sydney personal website physics\"; results showed the Sydney staff profile and namesakes at other universities, no personal site. Lead addresses tried: https://www.physics.usyd.edu.au/~gong/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/pulin.gong?nsh",
+     "sha256": "fe521b0a4b09934393b6664d8ea6ca23a7c52f431f44cb6d44e2a20eaff92def",
+     "quote": "ProfessorPulin Gong Professor Faculty of Science Contact External links View collaborators Orcid"
+    }
+   ]
   },
   {
    "pi": "Ben Hachey",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://sydney.edu.au/engineering/it/about/people/research.shtml: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the University news item on the appointment (https://www.sydney.edu.au/medicine-health/news-and-events/news/2023/05/02/sydney-appoint-leader-in-clinical-informatics-research.html). Ran one web search, \"Ben Hachey University of Sydney personal website natural language processing\"; results showed a Sydney news item on the Beamtree clinical informatics appointment and an auto-generated profile page, no personal site. Lead addresses tried: https://benhachey.info/ refused by the fetch tool; the archived copy https://web.archive.org/web/20260722044518id_/https://benhachey.info/ was read (14 characters of text); https://benhachey.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
    "audited_at": "2026-12-19T22:21:45+00:00",
    "checks": [
     {
@@ -21042,6 +21948,14 @@
      "url": "https://openalex.org/A5088816085",
      "at": "2026-12-19T22:21:45+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.sydney.edu.au/medicine-health/news-and-events/news/2023/05/02/sydney-appoint-leader-in-clinical-informatics-research.html",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "0e5d691e8e42633ee4ce5468054c8409355d454235ff4f9386c722daf18a8c1b",
+     "quote": "Dr Ben Hachey named Beamtree Associate Professor in Clinical Informatics"
     }
    ],
    "places_checked": [
@@ -21054,7 +21968,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the University news item on the appointment (https://www.sydney.edu.au/medicine-health/news-and-events/news/2023/05/02/sydney-appoint-leader-in-clinical-informatics-research.html). Ran one web search, \"Ben Hachey University of Sydney personal website natural language processing\"; results showed a Sydney news item on the Beamtree clinical informatics appointment and an auto-generated profile page, no personal site. Lead addresses tried: https://benhachey.info/ refused by the fetch tool; the archived copy https://web.archive.org/web/20260722044518id_/https://benhachey.info/ was read (14 characters of text); https://benhachey.com/ refused by the fetch tool; the archived look-up: no archived copy found.",
+   "review_sources": [
+    {
+     "url": "https://www.sydney.edu.au/medicine-health/news-and-events/news/2023/05/02/sydney-appoint-leader-in-clinical-informatics-research.html",
+     "sha256": "0e5d691e8e42633ee4ce5468054c8409355d454235ff4f9386c722daf18a8c1b",
+     "quote": "Dr Ben Hachey named Beamtree Associate Professor in Clinical Informatics"
+    }
+   ]
   },
   {
    "pi": "Uri Keich",
@@ -21139,7 +22060,7 @@
    "pi": "Michael J. Jacobson",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.sydney.edu.au/arts/our-research/research-areas/education-and-social-work/knowledge-practices-and-cultures.html: ok; dblp_person_url https://dblp.org/pid/21/3477: no_homepage_url.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Their current University of Sydney profile could not be read (404, an empty redirect, or no archived copy); the page cited records their Sydney post and links no site. Web search run: \"Michael J. Jacobson University of Sydney personal website learning sciences\"; it showed no personal or group site of theirs.",
    "audited_at": "2026-12-19T21:09:15+00:00",
    "checks": [
     {
@@ -21168,6 +22089,14 @@
      "url": "https://openalex.org/A5019170629",
      "at": "2026-12-19T21:09:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.sydney.edu.au/arts/our-research/research-areas/education-and-social-work/knowledge-practices-and-cultures.html",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7cf5768b0c1d5bdc172def24fa5b31c3d5e7de5b9975eb896ce806dd9fd34fa2",
+     "quote": "Professor Michael Jacobson"
     }
    ],
    "places_checked": [
@@ -21181,13 +22110,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Their current University of Sydney profile could not be read (404, an empty redirect, or no archived copy); the page cited records their Sydney post and links no site. Web search run: \"Michael J. Jacobson University of Sydney personal website learning sciences\"; it showed no personal or group site of theirs.",
+   "review_sources": [
+    {
+     "url": "https://www.sydney.edu.au/arts/our-research/research-areas/education-and-social-work/knowledge-practices-and-cultures.html",
+     "sha256": "7cf5768b0c1d5bdc172def24fa5b31c3d5e7de5b9975eb896ce806dd9fd34fa2",
+     "quote": "Professor Michael Jacobson"
+    }
+   ]
   },
   {
    "pi": "Graham Brooker",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Graham+Brooker: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=500: ok; school_profile https://profiles.sydney.edu.au/graham.brooker?nsh: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/graham.brooker?nsh, which links no personal site. Ran one web search, \"Graham Brooker University of Sydney personal website radar\"; results showed the Sydney thesis repository entry, Research Supervisor Connect pages and DBLP, no personal site.",
    "audited_at": "2026-12-20T01:49:53+00:00",
    "checks": [
     {
@@ -21229,6 +22165,14 @@
      "url": "https://openalex.org/A5030781096",
      "at": "2026-12-20T01:49:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/graham.brooker?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7d9fb71437a4420cdeac71b34b04873e1bba76ac194104564ce1b5a52a10bf02",
+     "quote": "DrGraham Brooker Senior Lecturer Faculty of Engineering Contact External links View collaborators"
     }
    ],
    "places_checked": [
@@ -21243,13 +22187,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/graham.brooker?nsh, which links no personal site. Ran one web search, \"Graham Brooker University of Sydney personal website radar\"; results showed the Sydney thesis repository entry, Research Supervisor Connect pages and DBLP, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/graham.brooker?nsh",
+     "sha256": "7d9fb71437a4420cdeac71b34b04873e1bba76ac194104564ce1b5a52a10bf02",
+     "quote": "DrGraham Brooker Senior Lecturer Faculty of Engineering Contact External links View collaborators"
+    }
+   ]
   },
   {
    "pi": "Viorela Ila",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Viorela+Ila: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=100: ok; school_profile https://profiles.sydney.edu.au/viorela.ila?nsh: ok; dblp_person_url https://dblp.org/pid/09/789: no_homepage_url; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/viorela.ila?nsh, which links no personal site. Ran one web search, \"Viorela Ila University of Sydney personal website robotics\"; results showed Sydney staff and robotics-group pages, a Robotic Vision Centre page, AlphaXiv and AD Scientific Index, no personal site. Lead addresses tried: https://viorelaila.github.io/ answered 404 (no site there).",
    "audited_at": "2026-12-20T01:50:00+00:00",
    "checks": [
     {
@@ -21291,6 +22242,14 @@
      "url": "https://orcid.org/0000-0002-8137-0833/person.json",
      "at": "2026-12-20T01:50:00+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/viorela.ila?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "015304ab8f9c499d8220ff700e10dbc0db33399f63c27e92a73a3ee9a9c13943",
+     "quote": "DrViorela Ila Senior Lecturer Faculty of Engineering Contact External links View collaborators"
     }
    ],
    "places_checked": [
@@ -21307,7 +22266,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/viorela.ila?nsh, which links no personal site. Ran one web search, \"Viorela Ila University of Sydney personal website robotics\"; results showed Sydney staff and robotics-group pages, a Robotic Vision Centre page, AlphaXiv and AD Scientific Index, no personal site. Lead addresses tried: https://viorelaila.github.io/ answered 404 (no site there).",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/viorela.ila?nsh",
+     "sha256": "015304ab8f9c499d8220ff700e10dbc0db33399f63c27e92a73a3ee9a9c13943",
+     "quote": "DrViorela Ila Senior Lecturer Faculty of Engineering Contact External links View collaborators"
+    }
+   ]
   },
   {
    "pi": "Garth Tarr",
@@ -21421,7 +22387,8 @@
      "sha256": "0503e0126da7bfe328a848a9eb3271bb2fdf6d6a8a19607826812dbe61f985c9",
      "quote": "in the School of Mathematics and Statistics at the University of Sydney"
     }
-   }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Thomas Chaffey",
@@ -21542,7 +22509,7 @@
    "pi": "Bruce D. Burns",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Bruce+Burns: registered; department_listing https://profiles.sydney.edu.au/groups/177676/experts?perPage=100&startFrom=0: ok; school_profile https://profiles.sydney.edu.au/bruce.burns?nsh: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/bruce.burns?nsh, which links no personal site. Ran one web search, \"Bruce D. Burns University of Sydney personal website psychology\"; results returned only generic Sydney and UNSW psychology school pages and nothing naming this person, no personal site. Lead addresses tried: https://bruceburns.com/ answered 200 with 0 characters of text.",
    "audited_at": "2026-12-20T01:50:16+00:00",
    "checks": [
     {
@@ -21584,6 +22551,14 @@
      "url": "https://openalex.org/A5041280303",
      "at": "2026-12-20T01:50:16+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/bruce.burns?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "cc4b947f00a0bde9c0a90b9d9ed3416a49cc94a8dee903d3e9507cc9b1a8ba1b",
+     "quote": "DrBruce Burns Senior Lecturer Faculty of Science Contact External links View collaborators Orcid"
     }
    ],
    "places_checked": [
@@ -21598,13 +22573,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/bruce.burns?nsh, which links no personal site. Ran one web search, \"Bruce D. Burns University of Sydney personal website psychology\"; results returned only generic Sydney and UNSW psychology school pages and nothing naming this person, no personal site. Lead addresses tried: https://bruceburns.com/ answered 200 with 0 characters of text.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/bruce.burns?nsh",
+     "sha256": "cc4b947f00a0bde9c0a90b9d9ed3416a49cc94a8dee903d3e9507cc9b1a8ba1b",
+     "quote": "DrBruce Burns Senior Lecturer Faculty of Science Contact External links View collaborators Orcid"
+    }
+   ]
   },
   {
    "pi": "Dylan Dah-Chuan Lu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.sydney.edu.au/content/dam/corporate/documents/faculty-of-engineering-and-information-technologies/about/school-of-electrical-and-information-engineering/2016-EIE-biannual-research-report.pdf: ok; dblp_person_url https://dblp.org/pid/67/3852: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-2145-0580/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T22:12:33+00:00",
    "checks": [
     {
@@ -21633,6 +22615,18 @@
      "url": "https://orcid.org/0000-0003-2145-0580/person.json",
      "at": "2026-12-19T22:12:33+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/dylandclu",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "b4fbd95ad749b95a0c1536a238a8f5d98f6ff7584ea812712a844844496082ec",
+     "name_quote": "Professor Dylan Lu Professor in Power Electronics",
+     "tie_quote": "Associate Professor, The University of Sydney, Australia (1/2016-6/2016) Senior Lecturer, The University of Sydney, Australia (1/2010-12/2015)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Personal Google Sites page of the power-electronics academic named in the batch (found by search); it lists Lecturer, Senior Lecturer and Associate Professor posts at the University of Sydney (2006-2016) before the move to UTS. No official profile page exists for this person, so the site gives its own sentence on the Sydney post."
     }
    ],
    "places_checked": [
@@ -21643,17 +22637,64 @@
    "checked_at": "2026-12-19T22:12:33+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/site/dylandclu",
+   "kind": "pi_homepage",
+   "sha256": "b4fbd95ad749b95a0c1536a238a8f5d98f6ff7584ea812712a844844496082ec",
+   "evidence": {
+    "url": "https://sites.google.com/site/dylandclu",
+    "sha256": "b4fbd95ad749b95a0c1536a238a8f5d98f6ff7584ea812712a844844496082ec",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/dylandclu",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "b4fbd95ad749b95a0c1536a238a8f5d98f6ff7584ea812712a844844496082ec",
+     "name_quote": "Professor Dylan Lu Professor in Power Electronics",
+     "tie_quote": "Associate Professor, The University of Sydney, Australia (1/2016-6/2016) Senior Lecturer, The University of Sydney, Australia (1/2010-12/2015)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Personal Google Sites page of the power-electronics academic named in the batch (found by search); it lists Lecturer, Senior Lecturer and Associate Professor posts at the University of Sydney (2006-2016) before the move to UTS. No official profile page exists for this person, so the site gives its own sentence on the Sydney post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Personal Google Sites page of the power-electronics academic named in the batch (found by search); it lists Lecturer, Senior Lecturer and Associate Professor posts at the University of Sydney (2006-2016) before the move to UTS. No official profile page exists for this person, so the site gives its own sentence on the Sydney post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Professor Dylan Lu Professor in Power Electronics') the full-name verifier cannot match; official source https://sites.google.com/site/dylandclu binds it to the registered person ('In 2006, I joined the School of Electrical and Information Engineering at the University of Sydney, Australia, as a Lecturer'). Personal Google Sites page of the power-electronics academic named in the batch (found by search); it lists Lecturer, Senior Lecturer and Associate Professor posts at the University of Sydney (2006-2016) before the move to UTS. No official profile page exists for this person, so the site gives its own sentence on the Sydney post.",
+    "selected_url": "https://sites.google.com/site/dylandclu",
+    "selected_sha256": "b4fbd95ad749b95a0c1536a238a8f5d98f6ff7584ea812712a844844496082ec",
+    "name_quote": "Professor Dylan Lu Professor in Power Electronics",
+    "tie_quote": "Associate Professor, The University of Sydney, Australia (1/2016-6/2016) Senior Lecturer, The University of Sydney, Australia (1/2010-12/2015)",
+    "binding_source": {
+     "url": "https://sites.google.com/site/dylandclu",
+     "sha256": "b4fbd95ad749b95a0c1536a238a8f5d98f6ff7584ea812712a844844496082ec",
+     "quote": "In 2006, I joined the School of Electrical and Information Engineering at the University of Sydney, Australia, as a Lecturer"
+    }
+   },
+   "verification_quote": "Professor Dylan Lu Professor in Power Electronics",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Dmytro Matsypura",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Dmytro+Matsypura: registered; department_listing https://profiles.sydney.edu.au/groups/652445/experts?perPage=100: ok; school_profile https://profiles.sydney.edu.au/dmytro.matsypura?nsh: ok; dblp_person_url https://dblp.org/pid/31/8916: no_homepage_url.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/dmytro.matsypura?nsh, which links no personal site. Ran one web search, \"Dmytro Matsypura University of Sydney personal website business analytics\"; results returned only Sydney Business School analytics pages and nothing naming this person, no personal site.",
    "audited_at": "2026-12-20T01:55:26+00:00",
    "checks": [
     {
@@ -21695,6 +22736,14 @@
      "url": "https://openalex.org/A5084438906",
      "at": "2026-12-20T01:55:26+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/dmytro.matsypura?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2d9592cf835e969586817ebb00cffab6dbdfd7115954e96c96bc2618e9bede39",
+     "quote": "Associate ProfessorDmytro Matsypura Associate Professor Business School Contact External links View"
     }
    ],
    "places_checked": [
@@ -21710,7 +22759,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/dmytro.matsypura?nsh, which links no personal site. Ran one web search, \"Dmytro Matsypura University of Sydney personal website business analytics\"; results returned only Sydney Business School analytics pages and nothing naming this person, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/dmytro.matsypura?nsh",
+     "sha256": "2d9592cf835e969586817ebb00cffab6dbdfd7115954e96c96bc2618e9bede39",
+     "quote": "Associate ProfessorDmytro Matsypura Associate Professor Business School Contact External links View"
+    }
+   ]
   },
   {
    "pi": "Anastasios Panagiotelis",
@@ -21859,7 +22915,7 @@
    "pi": "Onur Kesten",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Onur+Kesten: registered; department_listing https://www.sydney.edu.au/news-opinion/news/2024/11/27/sydney-academics-to-lead-57-arc-discovery-projects.html: ok; school_profile https://www.sydney.edu.au/arts/about/our-people/academic-staff/onur.kesten.html: ok; school_profile_link https://profiles.sydney.edu.au/onur.kesten#profile-tab-menu: listed.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile (https://profiles.sydney.edu.au/onur.kesten). Ran one web search, \"Onur Kesten University of Sydney personal website economics\"; results showed RePEc listings naming the Sydney staff page as homepage, a rating site and a supervisor-connect page, no personal site.",
    "audited_at": "2026-12-20T01:55:32+00:00",
    "checks": [
     {
@@ -21909,6 +22965,14 @@
      "url": "https://openalex.org/A5071785739",
      "at": "2026-12-20T01:55:32+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/onur.kesten",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0716c6c26a0498417a26b4c985f3dfe0b6f65bca4fd3d2fdcadd9f3f37996243",
+     "quote": "ProfessorOnur Kesten Professor of Microeconomics Faculty of Arts and Social Sciences Contact"
     }
    ],
    "places_checked": [
@@ -21924,7 +22988,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile (https://profiles.sydney.edu.au/onur.kesten). Ran one web search, \"Onur Kesten University of Sydney personal website economics\"; results showed RePEc listings naming the Sydney staff page as homepage, a rating site and a supervisor-connect page, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/onur.kesten",
+     "sha256": "0716c6c26a0498417a26b4c985f3dfe0b6f65bca4fd3d2fdcadd9f3f37996243",
+     "quote": "ProfessorOnur Kesten Professor of Microeconomics Faculty of Arts and Social Sciences Contact"
+    }
+   ]
   },
   {
    "pi": "Peter W. Gibbens",
@@ -22004,7 +23075,7 @@
    "pi": "KC Wong",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=KC+Wong: registered; department_listing https://profiles.sydney.edu.au/groups/177675/experts?perPage=100&startFrom=300: ok; school_profile https://profiles.sydney.edu.au/kc.wong?nsh: ok; dblp_person_url https://dblp.org/pid/01/1409-1: listed; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/kc.wong?nsh, which links no personal site. Ran one web search, \"KC Wong University of Sydney personal website aerospace engineering\"; results showed the Sydney staff profile and older school pages, AMiner and DBLP, no personal site.",
    "audited_at": "2026-12-20T01:55:38+00:00",
    "checks": [
     {
@@ -22058,6 +23129,14 @@
      "url": "https://orcid.org/0000-0002-4977-5611/person.json",
      "at": "2026-12-20T01:55:38+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/kc.wong?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "310f8699550aab7dcae13e6585863258fd349e93c1573725e14ccabbb93365a8",
+     "quote": "ProfessorKC Wong Professor of Aerospace Engineering Faculty of Engineering Contact External links"
     }
    ],
    "places_checked": [
@@ -22075,13 +23154,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/kc.wong?nsh, which links no personal site. Ran one web search, \"KC Wong University of Sydney personal website aerospace engineering\"; results showed the Sydney staff profile and older school pages, AMiner and DBLP, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/kc.wong?nsh",
+     "sha256": "310f8699550aab7dcae13e6585863258fd349e93c1573725e14ccabbb93365a8",
+     "quote": "ProfessorKC Wong Professor of Aerospace Engineering Faculty of Engineering Contact External links"
+    }
+   ]
   },
   {
    "pi": "Jessica K. Frawley",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://educational-innovation.sydney.edu.au/teaching@sydney/about-educational-innovation/: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:17:09+00:00",
    "checks": [
     {
@@ -22110,6 +23196,18 @@
      "url": "https://openalex.org/A5058111005",
      "at": "2026-12-19T21:17:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191113045331id_/https://jessicafrawley.com/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "eaceaaf0a1a74b9c85a6a2975d8ff7e570743bfd121551b977d862f51d60ec6e",
+     "name_quote": "J. K. Frawley FHEA PhD BScIT (Hons.) BA(Hons)",
+     "tie_quote": "Educational Innovation Fisher Library University of Sydney, Sydney Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived (Nov 2019) copy of the personal WordPress site at jessicafrawley.com (a lead address; the live host was refused by the fetch tool); it carries the owner byline and a University of Sydney Educational Innovation address, matching the official profile post in the Division of Teaching and Learning."
     }
    ],
    "places_checked": [
@@ -22118,11 +23216,58 @@
    "checked_at": "2026-12-19T21:16:06+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20191113045331id_/https://jessicafrawley.com/",
+   "kind": "pi_homepage",
+   "sha256": "eaceaaf0a1a74b9c85a6a2975d8ff7e570743bfd121551b977d862f51d60ec6e",
+   "evidence": {
+    "url": "https://web.archive.org/web/20191113045331id_/https://jessicafrawley.com/",
+    "sha256": "eaceaaf0a1a74b9c85a6a2975d8ff7e570743bfd121551b977d862f51d60ec6e",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191113045331id_/https://jessicafrawley.com/",
+     "at": "2026-12-22T13:06:06+00:00",
+     "sha256": "eaceaaf0a1a74b9c85a6a2975d8ff7e570743bfd121551b977d862f51d60ec6e",
+     "name_quote": "J. K. Frawley FHEA PhD BScIT (Hons.) BA(Hons)",
+     "tie_quote": "Educational Innovation Fisher Library University of Sydney, Sydney Australia",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Archived (Nov 2019) copy of the personal WordPress site at jessicafrawley.com (a lead address; the live host was refused by the fetch tool); it carries the owner byline and a University of Sydney Educational Innovation address, matching the official profile post in the Division of Teaching and Learning."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived (Nov 2019) copy of the personal WordPress site at jessicafrawley.com (a lead address; the live host was refused by the fetch tool); it carries the owner byline and a University of Sydney Educational Innovation address, matching the official profile post in the Division of Teaching and Learning.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('J. K. Frawley FHEA PhD BScIT (Hons.) BA(Hons)') the full-name verifier cannot match; official source https://profiles.sydney.edu.au/jessica.frawley?nsh binds it to the registered person ('Associate ProfessorJessica Frawley (she/her) Associate Professor in Academic Development and'). Archived (Nov 2019) copy of the personal WordPress site at jessicafrawley.com (a lead address; the live host was refused by the fetch tool); it carries the owner byline and a University of Sydney Educational Innovation address, matching the official profile post in the Division of Teaching and Learning.",
+    "selected_url": "https://web.archive.org/web/20191113045331id_/https://jessicafrawley.com/",
+    "selected_sha256": "eaceaaf0a1a74b9c85a6a2975d8ff7e570743bfd121551b977d862f51d60ec6e",
+    "name_quote": "J. K. Frawley FHEA PhD BScIT (Hons.) BA(Hons)",
+    "tie_quote": "Educational Innovation Fisher Library University of Sydney, Sydney Australia",
+    "binding_source": {
+     "url": "https://profiles.sydney.edu.au/jessica.frawley?nsh",
+     "sha256": "001e836a70ff2957d87e39be392e22e5fb2ae43ff402faf3a0550a8f38ed054f",
+     "quote": "Associate ProfessorJessica Frawley (she/her) Associate Professor in Academic Development and"
+    }
+   },
+   "verification_quote": "J. K. Frawley FHEA PhD BScIT (Hons.) BA(Hons)",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Minh-Ngoc Tran",
@@ -22336,7 +23481,7 @@
    "pi": "Wei Chen",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://profiles.sydney.edu.au/wei.chenbme?nsh: ok; school_profile https://profiles.sydney.edu.au/wei.chenbme?nsh: ok; pi_evidence_url https://profiles.sydney.edu.au/wei.chenbme?nsh: listed.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/wei.chenbme?nsh, which links no personal site. Ran one web search, \"Wei Chen University of Sydney biomedical engineering personal website\"; results showed Sydney school pages, an editorial-board listing and a namesake at another university, no personal site.",
    "audited_at": "2026-12-19T21:09:37+00:00",
    "checks": [
     {
@@ -22379,6 +23524,14 @@
      "url": "https://profiles.sydney.edu.au/wei.chenbme?nsh",
      "at": "2026-12-19T21:09:37+00:00",
      "result": "listed"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/wei.chenbme?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "40730d89581609176168863ef709cd6f7dfbe408c04e7270cf0e123fbaf4afd6",
+     "quote": "ProfessorWei Chen Head of School Faculty of Engineering Contact External links View collaborators"
     }
    ],
    "places_checked": [
@@ -22393,13 +23546,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/wei.chenbme?nsh, which links no personal site. Ran one web search, \"Wei Chen University of Sydney biomedical engineering personal website\"; results showed Sydney school pages, an editorial-board listing and a namesake at another university, no personal site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/wei.chenbme?nsh",
+     "sha256": "40730d89581609176168863ef709cd6f7dfbe408c04e7270cf0e123fbaf4afd6",
+     "quote": "ProfessorWei Chen Head of School Faculty of Engineering Contact External links View collaborators"
+    }
+   ]
   },
   {
    "pi": "Peter Robinson",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.sydney.edu.au/science/our-research/research-centres/centre-for-complex-systems.html: ok.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Their current University of Sydney profile could not be read (404, an empty redirect, or no archived copy); the page cited records their Sydney post and links no site. Web search run: \"Peter Robinson School of Physics University of Sydney personal website\"; it showed no personal or group site of theirs.",
    "audited_at": "2026-12-19T21:42:10+00:00",
    "checks": [
     {
@@ -22428,6 +23588,14 @@
      "url": null,
      "at": "2026-12-19T21:42:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.sydney.edu.au/science/our-research/research-centres/centre-for-complex-systems.html",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "9fe00174db351029c4315d86b4dae4a9961953de52059d91317d5c0d6cadbb36",
+     "quote": "Professor Peter Robinson, School of Physics, Faculty of Science"
     }
    ],
    "places_checked": [
@@ -22440,13 +23608,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Their current University of Sydney profile could not be read (404, an empty redirect, or no archived copy); the page cited records their Sydney post and links no site. Web search run: \"Peter Robinson School of Physics University of Sydney personal website\"; it showed no personal or group site of theirs.",
+   "review_sources": [
+    {
+     "url": "https://www.sydney.edu.au/science/our-research/research-centres/centre-for-complex-systems.html",
+     "sha256": "9fe00174db351029c4315d86b4dae4a9961953de52059d91317d5c0d6cadbb36",
+     "quote": "Professor Peter Robinson, School of Physics, Faculty of Science"
+    }
+   ]
   },
   {
    "pi": "Andrew John Hill",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): lab_websites_register https://phonebook.sydney.edu.au/?search_by=name&query=Andrew+Hill: registered; department_listing https://profiles.sydney.edu.au/andrew.hill?nsh: ok; school_profile https://profiles.sydney.edu.au/andrew.hill?nsh: ok; school_profile https://profiles.sydney.edu.au/andrew.hill?nsh#profile-tab-menu: ok; 4 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile https://profiles.sydney.edu.au/andrew.hill?nsh, which links no personal site. Ran one web search, \"Andrew John Hill University of Sydney personal website Rio Tinto innovation\"; results returned only general Sydney and Rio Tinto partnership pages and nothing naming this person, no personal site. Lead addresses tried: https://andrewjohnhill.com/ refused by the fetch tool; the archived copy https://web.archive.org/web/20260906122130id_/https://andrewjohnhill.com/ was read (4536 characters of text). The archived copy of andrewjohnhill.com (Sep 2026) is the CV of a computational biologist trained at the University of Washington and working in biotech, a namesake, so it was not accepted.",
    "audited_at": "2026-12-20T01:55:50+00:00",
    "checks": [
     {
@@ -22508,6 +23683,14 @@
      "url": "https://orcid.org/0000-0001-9297-4256/person.json",
      "at": "2026-12-20T01:55:50+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.sydney.edu.au/andrew.hill?nsh",
+     "at": "2026-12-22T13:06:06+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5e3fa68a2ba60c6e5c9d208c1869f676781abb97e74c56af78d238a263e644dd",
+     "quote": "DrAndrew Hill (he/him) Program Lead, Rio Tinto Partnership Faculty of Engineering Contact External"
     }
    ],
    "places_checked": [
@@ -22525,7 +23708,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the official profile https://profiles.sydney.edu.au/andrew.hill?nsh, which links no personal site. Ran one web search, \"Andrew John Hill University of Sydney personal website Rio Tinto innovation\"; results returned only general Sydney and Rio Tinto partnership pages and nothing naming this person, no personal site. Lead addresses tried: https://andrewjohnhill.com/ refused by the fetch tool; the archived copy https://web.archive.org/web/20260906122130id_/https://andrewjohnhill.com/ was read (4536 characters of text). The archived copy of andrewjohnhill.com (Sep 2026) is the CV of a computational biologist trained at the University of Washington and working in biotech, a namesake, so it was not accepted.",
+   "review_sources": [
+    {
+     "url": "https://profiles.sydney.edu.au/andrew.hill?nsh",
+     "sha256": "5e3fa68a2ba60c6e5c9d208c1869f676781abb97e74c56af78d238a263e644dd",
+     "quote": "DrAndrew Hill (he/him) Program Lead, Rio Tinto Partnership Faculty of Engineering Contact External"
+    }
+   ]
   },
   {
    "pi": "Chentao Yue",
