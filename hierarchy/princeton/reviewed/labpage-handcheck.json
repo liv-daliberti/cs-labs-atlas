@@ -564,6 +564,110 @@
    "source_application_decision": "accept_repaired_student_pool",
    "acceptance_withheld_reason": null,
    "note": "Actual fixed round history: numerical result and scientific source-acceptance decision preserved separately; no final Native certification."
+  },
+  {
+   "round": 10,
+   "date": "2026-12-22",
+   "label": "Fresh independent actual original-source review; unresolved mixed-heading sourcehold",
+   "additions_generated_at": "2026-11-01T02:07:37+00:00",
+   "additions_sha256": "647ad30687b45ac98ae262f8fef17b42b671b36b39c3eb7fe97df5db6755f796",
+   "students": {
+    "sampled": 30,
+    "seed": 12817260950425988630,
+    "membership_errors": 0,
+    "doubtful_count": 1,
+    "role_or_year_errors": 0
+   },
+   "papers": null,
+   "items": {
+    "membership": [],
+    "doubtful": [
+     "30: DOUBTFUL/SOURCEHOLD: Eysenbach mixed VisitingStudentsandCollaborators heading lists ArielleRosinski with no own subtype or role. ActualNative genericmember2026 is affirmative, not nonadmitting. Preserve positive association; cannot decide visitinglabmember versus collaborator from mixedheading alone. Complete four-card class needs qualification, no absence/personexclusion."
+    ],
+    "role_or_year": []
+   },
+   "membership_score": 0.5,
+   "role_year_errors": 0,
+   "paper_score": null,
+   "result": "pass",
+   "independent_reviewer": "codex-cmu-princeton-stanford-resume-20261222:/root",
+   "source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cps-stage06-resume-20261222/princeton-r10-independent-fixed30-source-review.v1.json",
+    "sha256": "55a06c9d45ee3800471ac32f4febac642bdda41f52c1ca0675de2ce6d4f77534"
+   },
+   "fixed_draw": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-resume-20261222/round10-fixed30-from707.v1.json",
+    "sha256": "d8b6ce83073ba380b16ddd356cc67f094996e798959e3152bafd327833261c66"
+   },
+   "source_proposal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-resume-20261222/finite-source-proposal.v1.json",
+    "sha256": "6a381c0d63caaea7696e0eb955bb5112dbd8f08a5b5d260412ed6c7bc3c204cc"
+   },
+   "owner_round_limit": 20,
+   "owner_ruling": "Recorded D-0218, unchanged bars and fresh independent samples",
+   "source_application_accepted": false,
+   "source_application_decision": "numeric_sample_pass_source_application_hold",
+   "acceptance_withheld_reason": [
+    {
+     "class_id": "Eysenbach-mixed-visiting-student-collaborator",
+     "sample_ids": [
+      "30"
+     ],
+     "pool_indices": [
+      100
+     ],
+     "whole_source_class": [
+      "Arielle Rosinski",
+      "Jonghae Park",
+      "Michał Bortkiewicz",
+      "Alicja Ziarko"
+     ],
+     "reason": "Mixed heading has no own-person role; LP and legacyfeeders currently produce affirmative individual lab membership, preserve sourcepositive facts without assuming student/member subtype"
+    }
+   ],
+   "note": "Actual consumed fixed R10: numeric pass0errors/1doubtful/0roleyear and separate Eysenbach four-person sourceAPPLICATIONHOLD preserved. No acceptance or verdict transfer."
+  },
+  {
+   "round": 11,
+   "date": "2026-12-22",
+   "label": "Fresh independent complete original-source review of repaired703pool",
+   "additions_generated_at": "2026-11-01T02:07:37+00:00",
+   "additions_sha256": "2e558011a7e2d5ff7712d4d777dc6739f80a11c028cccb6b5b34b78efcb7178d",
+   "students": {
+    "sampled": 30,
+    "seed": 1966843137495030066,
+    "membership_errors": 0,
+    "doubtful_count": 0,
+    "role_or_year_errors": 0
+   },
+   "papers": null,
+   "items": {
+    "membership": [],
+    "doubtful": [],
+    "role_or_year": []
+   },
+   "membership_score": 0.0,
+   "role_year_errors": 0,
+   "paper_score": null,
+   "result": "pass",
+   "independent_reviewer": "codex-cmu-princeton-stanford-resume-20261222:/root",
+   "source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/cps-stage06-resume-20261222/princeton-r11-independent-fixed30-source-review.v1.json",
+    "sha256": "1dba8f7e8c0a420e56af9985cf3f19f459f26971689ae90b686afbf7a5608a27"
+   },
+   "fixed_draw": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-resume-20261222/round11-fixed30-from703.v1.json",
+    "sha256": "8724abd61dc3bb01a402b665af129f895e6ac7e276a23b8999517de456d81a7c"
+   },
+   "source_proposal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-resume-20261222/finite-source-successor.v2.json",
+    "sha256": "2f715c2e226df5a9a76ac80985038f59b12a340c93311603ff2a5eda89c67eff"
+   },
+   "owner_round_limit": 20,
+   "owner_ruling": "RecordedD0218 unchangedbars/freshsamples",
+   "source_application_accepted": true,
+   "source_application_decision": "actual_independent_fresh_round11_acceptance",
+   "note": "Actual new fixed30 after six finite source corrections; retain all nine prior rounds and source holds. No final Native verdict is transferred."
   }
  ]
 }
