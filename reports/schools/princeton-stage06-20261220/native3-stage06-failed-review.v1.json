@@ -1,0 +1,95 @@
+{
+  "school": "princeton",
+  "producer_job": 33074989,
+  "producer_commit": "77d89b3ba8827dfb1e1df4305cc3ebc8a49e9203",
+  "status": "review_failed",
+  "final_gates": {
+    "0": {
+      "gate": "pass",
+      "open": 0,
+      "items": []
+    },
+    "1": {
+      "gate": "pass",
+      "open": 0,
+      "items": []
+    },
+    "2": {
+      "gate": "pass",
+      "open": 0,
+      "items": []
+    },
+    "3": {
+      "gate": "pass",
+      "open": 0,
+      "items": []
+    },
+    "4": {
+      "gate": "pass",
+      "open": 0,
+      "items": []
+    },
+    "5": {
+      "gate": "pass",
+      "open": 0,
+      "items": []
+    },
+    "6": {
+      "gate": "fail",
+      "open": 1,
+      "items": [
+        "recall R1: strict recall on readable PIs 0.75 < 0.90 (231 of 308 listed names recorded; largest gaps Jeff Thompson (31 missing); Jaime Fernández Fisac (26 missing); Jia Deng (8 missing)); add the missing members (member-list rounds), rebuild, draw a new sample"
+      ]
+    }
+  },
+  "actual_numbers": {
+    "sample": 30,
+    "readable": 19,
+    "unverifiable": 11,
+    "unverifiable_share": 0.367,
+    "unverifiable_reasons": {
+      "bot_challenge": 1,
+      "no_member_list_page": 9,
+      "page_unreachable": 1
+    },
+    "names_listed": 546,
+    "names_excluded": 29,
+    "excluded_share": 0.053,
+    "proven_external_school": 0,
+    "x_counted_exclusions": 29,
+    "x_counted_share": 0.053,
+    "undated_excluded": 209,
+    "eligible_names": 308,
+    "scope_unproven_names": 14,
+    "scope_potential_current_phd": 12,
+    "recorded_names": 231,
+    "r1_strict_recall": 0.75,
+    "r2_est_current_phd_recall": 0.498,
+    "r2_bootstrap_p5": 0.342,
+    "sizes": {
+      "0": 0,
+      "1-2": 6,
+      "3+": 139
+    },
+    "largest_gaps": [
+      "Jeff Thompson (31 missing)",
+      "Jaime Fernández Fisac (26 missing)",
+      "Jia Deng (8 missing)"
+    ]
+  },
+  "independent_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-20261220/independent-native3-recall30-review.json",
+    "sha256": "756aa08145587ca8389e45355c0fc9f537acc7b880aa7a257bd89bc8dfb4d7d7"
+  },
+  "signed_primary_worksheet": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-20261220/candidate/school-data/princeton/reviewed/student-recall-check.json",
+    "sha256": "9398f9c55a8c09cdb7a192e16489c2577fb248b2dafe6c2192c33db0522a1d53"
+  },
+  "history_manifest": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/princeton-stage06-20261220/root-execution-review-1221/native3-products-before-native4/manifest.v1.json",
+    "sha256": "33dacd366dc035ac83da114a4856a98e0fc54834de9d10cf40ccfd63a94cb22d"
+  },
+  "history_files": 17,
+  "canonical_promoted": false,
+  "next": "Applied R9 source requires a new Native and fresh independent final reviews; no verdict transfer."
+}

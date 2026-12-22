@@ -978,6 +978,11 @@ the complete affected source formats:
 - Compare historical current labels with already evidenced programme endpoints.
   Retain the original snapshots and separate positive phases; do not extend an
   older programme from a later generic membership observation.
+- Reconcile the complete current and placeable alumni sections of each affected
+  source family with the proposed gather, including names never extracted into
+  raw roster rows. Closing a raw-row date or role inventory does not cover
+  unextracted people cards, team data or dated CV lists. Resolve those omissions
+  in the same finite source-family batch before rebuilding.
 - Inspect every identity join exposed by the real proposed gather. Nicknames,
   prefixes, the same adviser, and the same cohort alone do not establish a new
   identity bridge (R-STU-13). Reuse immutable originals when reviewing a narrow
