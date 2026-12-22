@@ -224,6 +224,458 @@
   "Youngsu Cha"
  ],
  "sample_hash": "32319339d22eabca",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-all-1219-audit-korea-homes-r1",
+ "verdicts": [
+  {
+   "name": "BuRu Chang",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do via page.py show --grep: 'BuRu Chang ... sites.google.com/view/buru-chang' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Byung-Jun Lee",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_ai.do via page.py show --grep: 'Byung-Jun Lee ... dmlab.korea.ac.kr entry' is printed in the official College of Informatics professor list headed Department of Artificial Intelligence; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Changhee Joo",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do via page.py show --grep: 'Changhee Joo ... RAIN Lab' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Chanwoo Kim",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_ai.do via page.py show --grep: 'Chanwoo Kim ... SLP Lab' is printed in the official College of Informatics professor list headed Department of Artificial Intelligence; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Choon Ki Ahn",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=3&): '안춘기(Ahn, Choon Ki)교수 연구분야 지능제어, 물리적 AI' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Dongsun Kim",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do via page.py show --grep: 'Dongsun Kim ... PALM Group' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Dooho Choi",
+   "verdict": "fail",
+   "evidence": "Recorded quote itself prints 'Department of AI Cyber Security, Korea University Sejong', yet home_department says Department of Artificial Intelligence. Web search finds aisecu.korea.ac.kr (AI Cyber Security) listing Prof. Dooho Choi's Crypto Engineering Lab. Correct home: Department of AI Cyber Security (Sejong campus).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Hakjoo Oh",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'Hakjoo Oh ... Software Analysis Laboratory' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Hanseok Ko",
+   "verdict": "pass",
+   "evidence": "Wayback 2024 EE full-time list shows 고한석(Ko, Hanseok)교수 under School of Electrical Engineering. He is NOT on the current stored EE list pages 1-5, so he may have retired, but that affects dates, not the home unit; unit EE passes.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Heejo Lee",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'Heejo Lee ... CCS Lab' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "HeuiSeok Lim",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'HeuiSeok Lim ... NLP&AI Lab' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Hongchul Lee",
+   "verdict": "pass",
+   "evidence": "Read stored ie.korea.edu/ie_en/faculty/faculty.do: 'Hongchul Lee Professor Research Areas' in the Division of Industrial Management Engineering list; unit name differs slightly (page footer: 'Division of Industrial Management Engineering, College of Engineering') but it is the same unit as recorded.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Huy Kang Kim",
+   "verdict": "pass",
+   "evidence": "Read stored gss.korea.edu/sis_en/faculty/fulltime.do: 'Huy Kang Kim' with lab link under Full-time Professors of the Graduate School of Information Security (now School of Cybersecurity). Second source security.korea.ac.kr/m01_03 (Korean faculty page) lists the same person under 정보보호대학원 with the same lab. Name not found on the CS or AI lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Hyeonjoong Cho",
+   "verdict": "pass",
+   "evidence": "OpenAlex affiliation prints 'Department of Computer Convergence Software, Korea University, Sejong'; web search for Hyeonjoong Cho found nothing about him, so only the paper affiliation was checked. No contradicting unit seen; school's own staff list not read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Hyung-Min Lee",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=4&): '이형민(Lee, Hyung-Min)교수 연구분야 집적회로시스템 설계' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Hyungjin Chung",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'Hyungjin Chung ... PRISM Lab' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Ik Rae Jeong",
+   "verdict": "pass",
+   "evidence": "Read stored gss.korea.edu/sis_en/faculty/fulltime.do: 'Ik Rae Jeong' with lab link under Full-time Professors of the Graduate School of Information Security (now School of Cybersecurity). Second source security.korea.ac.kr/m01_03 (Korean faculty page) lists the same person under 정보보호대학원 with the same lab. Name not found on the CS or AI lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "In Seok Kim",
+   "verdict": "pass",
+   "evidence": "Read stored gss.korea.edu/sis_en/faculty/fulltime.do: 'In Seok Kim' with lab link under Full-time Professors of the Graduate School of Information Security (now School of Cybersecurity). Second source security.korea.ac.kr/m01_03 (Korean faculty page) does NOT list him (gss page copyright 2016 and stale); I found no other source either, so the recorded unit is unconfirmed but nothing contradicts it. Name not found on the CS or AI lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Inkyu Lee",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=4&): '이인규(Lee, Inkyu)교수 연구분야 무선통신' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Jaewoo Kang",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do via page.py show --grep: 'Jaewoo Kang ... Data Mining and Information Systems Lab' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Jin Tae Kwak",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (search/fulltime_faculty.html): '곽진태(Kwak, Jin Tae)교수 연구분야 메디컬 컴퓨팅, 인공지능' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Jounghyun Kim",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'Jounghyun Kim ... Digital eXPerience Lab' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Jun Heo",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=5&): '허준(Heo, Jun)교수 연구분야 양자정보' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Jun-Geol Baek",
+   "verdict": "pass",
+   "evidence": "Read stored ie.korea.edu/ie_en/faculty/faculty.do: 'Jun-Geol Baek Professor Research Areas' in the Division of Industrial Management Engineering list; unit name differs slightly (page footer: 'Division of Industrial Management Engineering, College of Engineering') but it is the same unit as recorded.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Junghee Lee",
+   "verdict": "pass",
+   "evidence": "Read stored security.korea.ac.kr/m01_03: '이중희Junghee Lee [대학원 부원장]' with lab link, listed among 정보보호대학원 faculty (School of Cybersecurity, formerly the Graduate School of Information Security). Unit matches; name not on CS/AI lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Junhee Seok",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=2&): '석준희(Seok, Junhee)교수 연구분야 데이터과학' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Junseok Kim",
+   "verdict": "pass",
+   "evidence": "Read math.korea.edu faculty list: '(Kim, Junseok) Position Professor' Professor listed in the Department of Mathematics; no second unit found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Juseop Lee",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'Juseop Lee ... Microwave/Millimeter-Wave Laboratory' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Minho Jo",
+   "verdict": "pass",
+   "evidence": "OpenAlex affiliation prints 'Department of Computer Convergence Software, Korea University, Sejong'; web search for Minho Jo found a profile calling Minho Jo professor in that department at Sejong. No contradicting unit seen; school's own staff list not read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Myo Taeg Lim",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=4&): '임묘택(Lim, Myotaeg)교수 연구분야 제어 및 메카트로닉스' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Sangjin Lee",
+   "verdict": "pass",
+   "evidence": "Read stored gss.korea.edu/sis_en/faculty/fulltime.do: 'Sangjin Lee' with lab link under Full-time Professors of the Graduate School of Information Security (now School of Cybersecurity). Second source security.korea.ac.kr/m01_03 (Korean faculty page) lists the same person under 정보보호대학원 with the same lab. Name not found on the CS or AI lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Sangpil Kim",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10 via page.py show --grep: 'Sangpil Kim ... Computer Vision Lab (CVLAB)' is printed in the official College of Informatics professor list headed Department of Artificial Intelligence; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Seong-Jun Oh",
+   "verdict": "pass",
+   "evidence": "Read stored gss.korea.edu/sis_en/faculty/fulltime.do: 'Seong-Jun Oh' with lab link under Full-time Professors of the Graduate School of Information Security (now School of Cybersecurity). Second source security.korea.ac.kr/m01_03 (Korean faculty page) lists the same person under 정보보호대학원 with the same lab. Name not found on the CS or AI lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Seongbin Park",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'Seongbin Park ... Hypermedia Lab' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Seung Jun Baek",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'Seung Jun Baek ... SING group' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Seungjoo Kim",
+   "verdict": "pass",
+   "evidence": "Read stored gss.korea.edu/sis_en/faculty/fulltime.do: 'Seungjoo Kim' with lab link under Full-time Professors of the Graduate School of Information Security (now School of Cybersecurity). Second source security.korea.ac.kr/m01_03 (Korean faculty page) lists the same person under 정보보호대학원 with the same lab. Name not found on the CS or AI lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Seungryong Kim",
+   "verdict": "pass",
+   "evidence": "Read cs.korea.ac.kr grad-admission notice attachment (a list of supervising professors by lab): the Korean name for Seungryong Kim appears with a CSE lab and a korea.ac.kr address row, in the department 컴퓨터학과 list; home CSE fits. Web search (KAIST CV) says he moved to KAIST in Aug 2024, so he is no longer at the school, but his KU post was CSE; dept right, period must close in 2024.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Seungsang Oh",
+   "verdict": "pass",
+   "evidence": "Read math.korea.edu faculty list: 'Oh, Seungsang Professor Research Areas : Low dimen' Professor listed in the Department of Mathematics; no second unit found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Sun Kyong Lee",
+   "verdict": "pass",
+   "evidence": "OpenAlex affiliation prints School of Media & Communication, Korea University; web search (Rutgers SC&I news, 2024) calls her associate professor at that school. Agrees; no school staff list read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Sung Woo Chung",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_computer.do?mode=list&&articleLimit=10&article.offs via page.py show --grep: 'Sung Woo Chung ... SMRL lab' is printed in the official College of Informatics professor list headed Department of Computer Science and Engineering; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Sung-Kwan Joo",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=4&): '주성관(Joo, Sung-Kwan)교수 연구분야 전력IT/전력경제' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "SungDeok Cha",
+   "verdict": "pass",
+   "evidence": "Read cs.korea.ac.kr grad-admission notice attachment (a list of supervising professors by lab): the Korean name for SungDeok Cha appears with a CSE lab and a korea.ac.kr address row, in the department 컴퓨터학과 list; home CSE fits. Web search (VinUni profile) says KU CSE professor 2008-2025, now emeritus; dept right.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "SungHo Suh",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10 via page.py show --grep: 'SungHo Suh ... sites.google.com/view/sunghosuh entry' is printed in the official College of Informatics professor list headed Department of Artificial Intelligence; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "SungJoon Choi(B)",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_ai.do?mode=list&&articleLimit=10&article.offset=10 via page.py show --grep: 'SungJoon Choi ... Sungjoon Choi robot-learning entry' is printed in the official College of Informatics professor list headed Department of Artificial Intelligence; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Sungbin Lim",
+   "verdict": "pass",
+   "evidence": "OpenAlex page prints 'Department of Statistics, Korea University, Seoul'; web search of his own homepage (sites.google.com/view/sungbin-lim) says Associate Professor, Department of Statistics, College of Political Science and Economics, Korea University, from Sept 2024. Agrees.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Sungyun Choi",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=5&): '최승연(Choi, Sungyun)교수 연구분야 미래배전시스템' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Tae-Eui Kam",
+   "verdict": "pass",
+   "evidence": "Read stored fulltime_ai.do?mode=list&&articleLimit=10&article.offset=20 via page.py show --grep: 'Tae-Eui Kam ... Medical AI (MAI) Lab' is printed in the official College of Informatics professor list headed Department of Artificial Intelligence; the name occurs on only that department's list (checked all 5 CS pages and 3 AI pages), so no second unit. Caveat: the page prints the unit once as the list heading, not per person.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "WonGyu Lee",
+   "verdict": "pass",
+   "evidence": "Read cs.korea.ac.kr grad-admission notice attachment (a list of supervising professors by lab): the Korean name for WonGyu Lee appears with a CSE lab and a korea.ac.kr address row, in the department 컴퓨터학과 list; home CSE fits. I found no second source (web search found none); passes on the recorded evidence only.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Yon Dohn Chung",
+   "verdict": "fail",
+   "evidence": "Official CS professor list (info.korea.edu fulltime_computer.do?...article.offset=40, stored) prints 'Yon Dohn Chung ... Database Laboratory ... Department of Computer Science and Engineering' address. The recorded evidence page (data_intro.do) only says he is head of the new undergraduate Department of Data Science; the College of Informatics has no Data Science professor list. Correct home: Department of Computer Science and Engineering (head of Data Science as a role, at most 'also').",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  },
+  {
+   "name": "Youngsu Cha",
+   "verdict": "pass",
+   "evidence": "Read stored EE full-time faculty page (ulltime_faculty.html?page=5&): '차영수(Cha, Youngsu)부교수 연구분야 로봇시스템' is on the School of Electrical Engineering professors list; the same names are absent from the CS/AI College of Informatics lists I grepped (only checked by name search).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-korea-homes-r1",
+   "seed": "704ca1115690",
+   "sample_hash": "32319339d22eabca"
+  }
+ ],
+ "reviewed_at": "2026-12-22T18:27:31Z"
 }
