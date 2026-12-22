@@ -23097,8 +23097,8 @@
   {
    "pi": "姚燕青",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the official profile page https://cst.buaa.edu.cn/info/1127/2357.htm (stored copy, links and text), which prints no personal-site link or address. Then ran web search \"姚燕青 北航 个人主页 网络空间安全学院\"; the results were pages of other people or school profile pages, none a site of this 姚燕青 (school in the batch row: 网络空间安全学院).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:15:37+00:00",
    "checks": [
     {
@@ -23136,12 +23136,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://cst.buaa.edu.cn/info/1127/2357.htm",
-     "at": "2026-12-22T10:29:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "8c8993fe0db9b18a31edc358321085f88b2ce553fdc2229c1c0ad0d63c466bad",
-     "quote": "姚燕青 副教授，博士生导师"
+     "source": "web_search_reviewed",
+     "url": "https://shi.buaa.edu.cn/yaoyanqing/zh_CN/index.htm",
+     "at": "2026-12-22T11:23:52+00:00",
+     "sha256": "5839c2f5195bc4139313aeb1bee5c03e96630a7d69ae626635315a3283ae0912",
+     "name_quote": "姚燕青",
+     "tie_quote": "所在单位：网络空间安全学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on Beihang's faculty homepage service (shi.buaa.edu.cn), naming their unit there (网络空间安全学院); the page sections are empty. Found by the independent website audit."
     }
    ],
    "places_checked": [
@@ -23151,18 +23155,58 @@
    "checked_at": "2026-12-13T10:15:37+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official profile page https://cst.buaa.edu.cn/info/1127/2357.htm (stored copy, links and text), which prints no personal-site link or address. Then ran web search \"姚燕青 北航 个人主页 网络空间安全学院\"; the results were pages of other people or school profile pages, none a site of this 姚燕青 (school in the batch row: 网络空间安全学院).",
-   "review_sources": [
+   "url": "https://shi.buaa.edu.cn/yaoyanqing/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "5839c2f5195bc4139313aeb1bee5c03e96630a7d69ae626635315a3283ae0912",
+   "evidence": {
+    "url": "https://shi.buaa.edu.cn/yaoyanqing/zh_CN/index.htm",
+    "sha256": "5839c2f5195bc4139313aeb1bee5c03e96630a7d69ae626635315a3283ae0912",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://cst.buaa.edu.cn/info/1127/2357.htm",
-     "sha256": "8c8993fe0db9b18a31edc358321085f88b2ce553fdc2229c1c0ad0d63c466bad",
-     "quote": "姚燕青 副教授，博士生导师"
+     "source": "web_search_reviewed",
+     "url": "https://shi.buaa.edu.cn/yaoyanqing/zh_CN/index.htm",
+     "at": "2026-12-22T11:23:52+00:00",
+     "sha256": "5839c2f5195bc4139313aeb1bee5c03e96630a7d69ae626635315a3283ae0912",
+     "name_quote": "姚燕青",
+     "tie_quote": "所在单位：网络空间安全学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): Their own page on Beihang's faculty homepage service (shi.buaa.edu.cn), naming their unit there (网络空间安全学院); the page sections are empty. Found by the independent website audit."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own page on Beihang's faculty homepage service (shi.buaa.edu.cn), naming their unit there (网络空间安全学院); the page sections are empty. Found by the independent website audit.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "姚燕青",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('姚燕青') the full-name verifier cannot match; official source https://shi.buaa.edu.cn/yaoyanqing/zh_CN/index.htm binds it to the registered person ('所在单位：网络空间安全学院'). Their own page on Beihang's faculty homepage service (shi.buaa.edu.cn), naming their unit there (网络空间安全学院); the page sections are empty. Found by the independent website audit.",
+    "selected_url": "https://shi.buaa.edu.cn/yaoyanqing/zh_CN/index.htm",
+    "selected_sha256": "5839c2f5195bc4139313aeb1bee5c03e96630a7d69ae626635315a3283ae0912",
+    "name_quote": "姚燕青",
+    "tie_quote": "所在单位：网络空间安全学院",
+    "binding_source": {
+     "url": "https://shi.buaa.edu.cn/yaoyanqing/zh_CN/index.htm",
+     "sha256": "5839c2f5195bc4139313aeb1bee5c03e96630a7d69ae626635315a3283ae0912",
+     "quote": "所在单位：网络空间安全学院"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "张梦源",
