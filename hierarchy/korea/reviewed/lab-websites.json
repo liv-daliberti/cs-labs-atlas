@@ -7322,8 +7322,8 @@
   {
    "pi": "Dooho Choi",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:28:52+00:00",
    "checks": [
     {
@@ -7343,18 +7343,75 @@
      "url": null,
      "at": "2026-12-19T19:28:52+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/celabatory/members",
+     "at": "2026-12-22T15:50:27+00:00",
+     "sha256": "8f33afb8e041053fd835de01bab21681a2869f526af16c606d48f7e69c60817a",
+     "name_quote": "Dr. Dooho Choi (최두호)",
+     "tie_quote": "Currently a Professor at Korea University Sejong in Korea since 2021",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The Korea University Sejong faculty directory entry for 최두호 (Dept of AI Cyber Security, Professor) gives his homepage as sites.google.com/view/celabatory/home, the Cryptographic Engineering Laboratory. The lab's Members page lists him first and states he has been a Professor at Korea University Sejong since 2021. The Members page is retained because the lab's home page names him only through a contact address."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://sites.google.com/view/celabatory/members",
+   "kind": "pi_homepage",
+   "sha256": "8f33afb8e041053fd835de01bab21681a2869f526af16c606d48f7e69c60817a",
+   "evidence": {
+    "url": "https://sites.google.com/view/celabatory/members",
+    "sha256": "8f33afb8e041053fd835de01bab21681a2869f526af16c606d48f7e69c60817a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/celabatory/members",
+     "at": "2026-12-22T15:50:27+00:00",
+     "sha256": "8f33afb8e041053fd835de01bab21681a2869f526af16c606d48f7e69c60817a",
+     "name_quote": "Dr. Dooho Choi (최두호)",
+     "tie_quote": "Currently a Professor at Korea University Sejong in Korea since 2021",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The Korea University Sejong faculty directory entry for 최두호 (Dept of AI Cyber Security, Professor) gives his homepage as sites.google.com/view/celabatory/home, the Cryptographic Engineering Laboratory. The lab's Members page lists him first and states he has been a Professor at Korea University Sejong since 2021. The Members page is retained because the lab's home page names him only through a contact address."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The Korea University Sejong faculty directory entry for 최두호 (Dept of AI Cyber Security, Professor) gives his homepage as sites.google.com/view/celabatory/home, the Cryptographic Engineering Laboratory. The lab's Members page lists him first and states he has been a Professor at Korea University Sejong since 2021. The Members page is retained because the lab's home page names him only through a contact address.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. Dooho Choi (최두호)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('Dr. Dooho Choi (최두호)') the full-name verifier cannot match; official source https://sejongurimal.korea.ac.kr/faculty/10074/subview.do binds it to the registered person ('최두호 상세보기 소속 인공지능사이버보안학과 직위 교수'). The Korea University Sejong faculty directory entry for 최두호 (Dept of AI Cyber Security, Professor) gives his homepage as sites.google.com/view/celabatory/home, the Cryptographic Engineering Laboratory. The lab's Members page lists him first and states he has been a Professor at Korea University Sejong since 2021. The Members page is retained because the lab's home page names him only through a contact address.",
+    "selected_url": "https://sites.google.com/view/celabatory/members",
+    "selected_sha256": "8f33afb8e041053fd835de01bab21681a2869f526af16c606d48f7e69c60817a",
+    "name_quote": "Dr. Dooho Choi (최두호)",
+    "tie_quote": "Currently a Professor at Korea University Sejong in Korea since 2021",
+    "binding_source": {
+     "url": "https://sejongurimal.korea.ac.kr/faculty/10074/subview.do",
+     "sha256": "8d34fdbd7e46529343ca7744d061829e946b22ef2f8e5b594c721db7f85fba9b",
+     "quote": "최두호 상세보기 소속 인공지능사이버보안학과 직위 교수"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Bo-yong Park",
@@ -7814,8 +7871,8 @@
   {
    "pi": "Changyong Lee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the Department of Public Administration full-time faculty list (kupa.korea.ac.kr/ko/professor/fulltime.do, list of all) and his own profile there (articleNo=302956): the profile gives title, research fields, degrees, career and publications but links no homepage or lab site. Searches run 2026-12-22: 이창용 고려대학교 행정학과 교수 홈페이지; \"Changyong Lee\" \"Technology Opportunity Discovery\" lab Korea University; \"Innovation and Policy Analytics\" LAB Korea University Changyong Lee; 이창용 교수 고려대 행정학과 기술경영 연구실 lab (korea.ac.kr only). None found a site of his; a co-author's CV names lab names but no address. pure.korea.ac.kr is robots-blocked.",
    "audited_at": "2026-12-19T19:26:58+00:00",
    "checks": [
     {
@@ -7835,17 +7892,30 @@
      "url": null,
      "at": "2026-12-19T19:26:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://kupa.korea.ac.kr/ko/professor/fulltime.do?mode=view&articleNo=302956&article.offset=0&articleLimit=200",
+     "at": "2026-12-22T15:50:27+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0d3b1ba920bcddde814e3268b030696539481fd1cd4bbd5caf4308b955bdbdda",
+     "quote": "이창용 (Changyong Lee)"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the Department of Public Administration full-time faculty list (kupa.korea.ac.kr/ko/professor/fulltime.do, list of all) and his own profile there (articleNo=302956): the profile gives title, research fields, degrees, career and publications but links no homepage or lab site. Searches run 2026-12-22: 이창용 고려대학교 행정학과 교수 홈페이지; \"Changyong Lee\" \"Technology Opportunity Discovery\" lab Korea University; \"Innovation and Policy Analytics\" LAB Korea University Changyong Lee; 이창용 교수 고려대 행정학과 기술경영 연구실 lab (korea.ac.kr only). None found a site of his; a co-author's CV names lab names but no address. pure.korea.ac.kr is robots-blocked.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://kupa.korea.ac.kr/ko/professor/fulltime.do?mode=view&articleNo=302956&article.offset=0&articleLimit=200",
+     "sha256": "0d3b1ba920bcddde814e3268b030696539481fd1cd4bbd5caf4308b955bdbdda",
+     "quote": "이창용 (Changyong Lee)"
+    }
    ]
   },
   {
@@ -8178,8 +8248,8 @@
   {
    "pi": "Sun Kyong Lee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the School of Media & Communication full-time faculty page for 이선경 (Sun Kyong Lee), mediacom.korea.ac.kr/professor/fulltime_view.html?no=35: its homepage button links to her Google Scholar profile, and no other own or lab site is linked. Searches run 2026-12-22: \"Sun Kyong Lee\" Korea University media communication homepage, and a second English query by the sweep worker; they found only a Kansas lab-affiliate page (hmc.ku.edu, not her site), a Rutgers news item and the robots-blocked pure.korea.ac.kr profile.",
    "audited_at": "2026-12-19T19:30:36+00:00",
    "checks": [
     {
@@ -8199,17 +8269,43 @@
      "url": null,
      "at": "2026-12-19T19:30:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mediacom.korea.ac.kr/professor/fulltime_view.html?no=35&page=",
+     "at": "2026-12-22T15:50:27+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "fe2dc811d5b9eefb0999d2844ff7f3a8c0809ccba407ea5d2d9f3d51f1754a82",
+     "quote": "이선경 직위교수 관심 분야인간-기계 커뮤니케이션(Human-Machine Communication)"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://hmc.ku.edu/people/sun-kyong-sunny-lee",
+     "at": "2026-12-22T15:50:27+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "019dbe3d61a1e6f5d5492adf6e1b213049040d51e3ce929757d1fe5b1291f183",
+     "quote": "Sun Kyong (Sunny) Lee Professor, Korea University Lab Affiliate"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the School of Media & Communication full-time faculty page for 이선경 (Sun Kyong Lee), mediacom.korea.ac.kr/professor/fulltime_view.html?no=35: its homepage button links to her Google Scholar profile, and no other own or lab site is linked. Searches run 2026-12-22: \"Sun Kyong Lee\" Korea University media communication homepage, and a second English query by the sweep worker; they found only a Kansas lab-affiliate page (hmc.ku.edu, not her site), a Rutgers news item and the robots-blocked pure.korea.ac.kr profile.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://mediacom.korea.ac.kr/professor/fulltime_view.html?no=35&page=",
+     "sha256": "fe2dc811d5b9eefb0999d2844ff7f3a8c0809ccba407ea5d2d9f3d51f1754a82",
+     "quote": "이선경 직위교수 관심 분야인간-기계 커뮤니케이션(Human-Machine Communication)"
+    },
+    {
+     "url": "https://hmc.ku.edu/people/sun-kyong-sunny-lee",
+     "sha256": "019dbe3d61a1e6f5d5492adf6e1b213049040d51e3ce929757d1fe5b1291f183",
+     "quote": "Sun Kyong (Sunny) Lee Professor, Korea University Lab Affiliate"
+    }
    ]
   },
   {
