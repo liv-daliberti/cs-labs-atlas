@@ -770,28 +770,6 @@
    "reason": "Web search \"Sean Mondesire UCF lab OR homepage\" (2026-12-18) returned this UCF-era address as the person's own site; the live address is not readable by the kit, so the archived copy from the UCF years was read The live address no longer answers (status 404); read from the archived copy https://web.archive.org/web/20251005154319id_/https://www.ist.ucf.edu/labs/HAIL."
   },
   {
-   "person": "Adan Ernesto Vela",
-   "url": "https://iems.ucf.edu/faculty/adan-e-vela/",
-   "decision": "absence",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "The official IEMS profile (read with its links) links the lab site https://adc-ucf.com/ (ADC Lab) as his website. adc-ucf.com/robots.txt has rules naming ClaudeBot, anthropic-ai and Claude-Web (User-agent: ClaudeBot / Disallow: /), so the kit does not read it and no archived copy is used. A web search \"Adan Vela UCF lab OR homepage\" (2026-12-18) also returned only adc-ucf.com and the profiles.",
-   "reviewer": "claude-s3b-1218-websites-B",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T20:00:52+00:00",
-   "sources": [
-    {
-     "url": "https://iems.ucf.edu/faculty/adan-e-vela/",
-     "sha256": "52d408fede3f040e526adc5dce1a152efa06641d77921140ca9b1baaf6e7e7c9",
-     "quote": "Adan E. Vela"
-    },
-    {
-     "url": "https://adc-ucf.com/robots.txt",
-     "sha256": "c504c98b60634435988b962aa4865fc4cfd7be6425490182e85e4b2cb3ea0669",
-     "quote": "User-agent: ClaudeBot Disallow: /"
-    }
-   ]
-  },
-  {
    "person": "Larry Tang",
    "url": "https://sites.google.com/view/larrytang",
    "decision": "website_found",
@@ -934,333 +912,6 @@
    "name_quote": "Yadi Cao",
    "tie_quote": "Yadi Cao Assistant Professor of Computer Science, University of Central Florida. Surrogate models for costly simulation, and scientific agents.",
    "reason": "web search 2026-12-18 returned this personal github.io page. The selected page prints the person's name and a UCF tie, and the site is their own or the lab they lead (page read with the kit)."
-  },
-  {
-   "person": "Luis Rabelo",
-   "url": "https://www.cecs.ucf.edu/faculty/luis-rabelo/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/luis-rabelo/; https://www.ist.ucf.edu/faculty/rabelo-luis/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Luis Rabelo UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Luis Rabelo\" \"personal website\" OR \"research group\" University of Central Florida: only UCF profile pages (IEMS, CECS, graduate faculty), a CV pdf hosted on iems.ucf.edu and third-party indexes; no personal site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/luis-rabelo/",
-     "sha256": "e4e7ef9bcd33092495501ec13bd9e32a2b82a190ac845b3d0d5d7b644001be47",
-     "quote": "Luis Rabelo"
-    },
-    {
-     "url": "https://www.ist.ucf.edu/faculty/rabelo-luis/",
-     "sha256": "83b0a01402c2ce183a4bc300db540e5e590efc438e2fdb5e391505c7f54c5a79",
-     "quote": "Luis Rabelo"
-    }
-   ]
-  },
-  {
-   "person": "Siyuan Niu",
-   "url": "https://www.cecs.ucf.edu/faculty/siyuan-niu/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/siyuan-niu/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Siyuan Niu UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Siyuan Niu\" lab OR group OR \"personal website\": only a Lawrence Berkeley National Laboratory profile page (not a UCF-era own site) and unrelated people named Niu; no personal or lab site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/siyuan-niu/",
-     "sha256": "6939bf35f5de18d999229a1858a5ec0884b63d941fe3ed3df490805bf2107960",
-     "quote": "Siyuan Niu"
-    }
-   ]
-  },
-  {
-   "person": "Qiushi Fu",
-   "url": "https://www.cecs.ucf.edu/faculty/qiushi-fu/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/qiushi-fu/; https://mae.ucf.edu/person/qiushi-fu/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Qiushi Fu UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Qiushi Fu\" lab OR group OR \"personal website\" UCF: only the UCF CECS and MAE profile pages and third-party indexes; no standalone lab or personal site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/qiushi-fu/",
-     "sha256": "9c273d0c6811a173ae3d8d179dbec2e89135fc39af1821eb98def05304d34de1",
-     "quote": "Qiushi Fu"
-    },
-    {
-     "url": "https://mae.ucf.edu/person/qiushi-fu/",
-     "sha256": "8f03a0ac38f82c572e8bf8949e7073b00d378985750e567a0bcebb35a9c0ff83",
-     "quote": "Qiushi Fu"
-    }
-   ]
-  },
-  {
-   "person": "Luis Arboleda",
-   "url": "https://www.cecs.ucf.edu/faculty/10983/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/10983/; https://www.cece.ucf.edu/person/luisarboleda/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Luis Arboleda UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Luis Arboleda\" lab OR group OR \"personal website\" UCF: nothing for this person; results were other UCF and UF researchers.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/10983/",
-     "sha256": "f0dd489da4ae4eac7290ce13c3de29a2c9729b161eb19fdebcebd5f40fae992b",
-     "quote": "Luis Arboleda"
-    },
-    {
-     "url": "https://www.cece.ucf.edu/person/luisarboleda/",
-     "sha256": "5b8f6f2420752435900b20c929737dfd75db4e6e136003bc181f9e8921f27eb5",
-     "quote": "Luis Arboleda"
-    }
-   ]
-  },
-  {
-   "person": "Ral Bielawski",
-   "url": "https://www.cecs.ucf.edu/faculty/ral-bielawski/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/ral-bielawski/; https://mae.ucf.edu/person/ralbielawski/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Ral Bielawski UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Ral Bielawski\" lab OR group OR \"personal website\" UCF: no page naming this person; results were UCF lab directories of other people.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/ral-bielawski/",
-     "sha256": "62986a5bde34f93fc06e1b69a6f2a0da41da66eafe34f0ec6ea2b49f22266371",
-     "quote": "Ral Bielawski"
-    },
-    {
-     "url": "https://mae.ucf.edu/person/ralbielawski/",
-     "sha256": "9ae125b0a90eb92b69e8c8f442c625fbc80c5e8d4d430eea7ead372d780080d2",
-     "quote": "Ral Bielawski"
-    }
-   ]
-  },
-  {
-   "person": "Ni-Bin Chang",
-   "url": "https://www.cecs.ucf.edu/faculty/ni-bin-chang/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/ni-bin-chang/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Ni-Bin Chang UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Ni-Bin Chang\" lab OR group OR \"personal website\" UCF: only UCF expert/CECS/CECE profile pages and an IEEE Systems Council bio; no personal or lab site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/ni-bin-chang/",
-     "sha256": "55bab067a1c719be2095adb1ebf84d76508ff76b4c2258a979d1de5f23785aac",
-     "quote": "Ni-Bin Chang"
-    }
-   ]
-  },
-  {
-   "person": "Rohit Deshmukh",
-   "url": "https://www.cecs.ucf.edu/faculty/rohit-deshmukh/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/rohit-deshmukh/; https://mae.ucf.edu/person/rohitdeshmukh/; https://www.ist.ucf.edu/faculty/deshmukh-rohit/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Rohit Deshmukh UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Rohit Deshmukh\" lab OR group OR \"personal website\" UCF: only UCF MAE/CECS/IST profile pages; a Florida Atlantic University page for a person of that name appeared (not read as this PI's site); no personal or lab site at UCF.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/rohit-deshmukh/",
-     "sha256": "857ea0dfe9c5398a8f3927b96586f029e82b967b583dc4043692e694a2bd4f39",
-     "quote": "Rohit Deshmukh"
-    },
-    {
-     "url": "https://mae.ucf.edu/person/rohitdeshmukh/",
-     "sha256": "c1cacb91d99a9ea5273e6bd986c5799a4b58e7c92574fa38d95976dacc146484",
-     "quote": "Rohit Deshmukh"
-    },
-    {
-     "url": "https://www.ist.ucf.edu/faculty/deshmukh-rohit/",
-     "sha256": "6be5b7c9fc84d265376dec140b41ea6fce174ab4e15621a9e839e3caf359743b",
-     "quote": "Rohit Deshmukh"
-    }
-   ]
-  },
-  {
-   "person": "Aleksandar Dimitrovski",
-   "url": "https://www.cecs.ucf.edu/faculty/aleksandar-dimitrovski/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/aleksandar-dimitrovski/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Aleksandar Dimitrovski UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Aleksandar Dimitrovski\" lab OR group OR \"personal website\" UCF: only UCF ECE/CECS pages (including the ECE Smart Protection and Control Laboratory listing page) and unrelated people with similar names; no personal site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/aleksandar-dimitrovski/",
-     "sha256": "0e07cd50cd696d560a2970d8047fd4ebae8abbd155353a4c59f5c58f2b31b441",
-     "quote": "Aleksandar Dimitrovski"
-    }
-   ]
-  },
-  {
-   "person": "Sung Min Jo",
-   "url": "https://www.cecs.ucf.edu/faculty/sung-min-jo/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/sung-min-jo/; https://mae.ucf.edu/person/sungminjo/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Sung Min Jo UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Sung Min Jo\" lab OR group OR \"personal website\" UCF: nothing for this person; only similarly named people elsewhere.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/sung-min-jo/",
-     "sha256": "25fb9852a82760a5a102393d5247213899f3f0128bdcf8d046ca55292f83a7de",
-     "quote": "Sung Min Jo"
-    },
-    {
-     "url": "https://mae.ucf.edu/person/sungminjo/",
-     "sha256": "9491365e8e70e6b8fb2d492def44fe55c794def4f5d30ad0f50fb543f55c591e",
-     "quote": "Sung Min Jo"
-    }
-   ]
-  },
-  {
-   "person": "Efekan Kokcu",
-   "url": "https://www.cecs.ucf.edu/faculty/efekan-kokcu/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/efekan-kokcu/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Efekan Kokcu UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Efekan Kokcu\" lab OR group OR \"personal website\": only the UCF ECE profile page (new arrival from Lawrence Berkeley National Laboratory); no personal or lab site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/efekan-kokcu/",
-     "sha256": "908b425c9da09bcd43c14b5123a9ea7b87fb08c9fd14f9a281d990a2450da7f4",
-     "quote": "Efekan Kokcu"
-    }
-   ]
-  },
-  {
-   "person": "Mengjie Li",
-   "url": "https://www.cecs.ucf.edu/faculty/mengjie-li/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/mengjie-li/; https://simulation.ucf.edu/person/mengjie-li/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Mengjie Li UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Mengjie Li\" UCF lab OR group OR \"personal website\": only the UCF SMST profile and third-party rating pages; no personal or lab site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/mengjie-li/",
-     "sha256": "01d0fd94bf92a913e7dc98093a4b7c4c14465559d8ee3e16361c250c30b61a3f",
-     "quote": "Mengjie Li"
-    },
-    {
-     "url": "https://simulation.ucf.edu/person/mengjie-li/",
-     "sha256": "3cbbe7519efa46f77632150d2423a3903131af4514c43c98d0524c7c1640792e",
-     "quote": "Mengjie Li"
-    }
-   ]
-  },
-  {
-   "person": "Qifeng Li",
-   "url": "https://www.cecs.ucf.edu/faculty/qifeng-li/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/qifeng-li/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Qifeng Li UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Qifeng Li\" UCF lab OR group OR \"personal website\": only the UCF CECS profile and an AMiner profile; no personal or lab site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/qifeng-li/",
-     "sha256": "34934f55f41adfb44bc2e57d14470017d73f541f64317778919114f06a72c50e",
-     "quote": "Qifeng Li"
-    }
-   ]
-  },
-  {
-   "person": "Yao Li",
-   "url": "https://www.cecs.ucf.edu/faculty/yao-li/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/yao-li/; https://simulation.ucf.edu/person/yao-li/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Yao Li UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Yao Li\" UCF civil engineering lab OR group OR \"personal website\": no UCF page for this person beyond the official profile; the CECE labs directory lists no lab of his.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/yao-li/",
-     "sha256": "b22607fcefa412f97f388cdaf9632e2747d51ee867e82bec2e9a66d82c898114",
-     "quote": "Yao Li"
-    },
-    {
-     "url": "https://simulation.ucf.edu/person/yao-li/",
-     "sha256": "8032cb4e8f9ef80f6890dc007553e740899a85ae6158ccdeef61ae1699107e02",
-     "quote": "Yao Li"
-    }
-   ]
-  },
-  {
-   "person": "Junfeng Ma",
-   "url": "https://www.cecs.ucf.edu/faculty/junfeng-ma/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/junfeng-ma/; https://iems.ucf.edu/faculty/junfeng-ma/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Junfeng Ma UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Junfeng Ma\" UCF lab OR group OR \"personal website\": nothing for this person; only similarly named people elsewhere.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/junfeng-ma/",
-     "sha256": "06839b3ba5ff37ee887129bb541dd6360132bdd27bb58721ff27766f504a8837",
-     "quote": "Junfeng Ma"
-    },
-    {
-     "url": "https://iems.ucf.edu/faculty/junfeng-ma/",
-     "sha256": "c6b64e90f0e6ea8c5c435910f74c32501dc79106c5444f68ad967d59e372dcd6",
-     "quote": "Junfeng Ma"
-    }
-   ]
-  },
-  {
-   "person": "Patrick Meagher",
-   "url": "https://www.cecs.ucf.edu/faculty/patrick-meagher/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/patrick-meagher/; https://mae.ucf.edu/person/patrickmeagher/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Patrick Meagher UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Patrick Meagher\" UCF lab OR group OR \"personal website\": nothing for this person at UCF; only a UConn graduate student of the same name and other people's UCF labs.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/patrick-meagher/",
-     "sha256": "dce8e8387a7d3eae7540adda79175c194ab63d9379aaed1bc44abe6482182edd",
-     "quote": "Patrick Meagher"
-    },
-    {
-     "url": "https://mae.ucf.edu/person/patrickmeagher/",
-     "sha256": "24a2d66aeb3e77b96cef1f12f6a37da3a0f54ceda4bb52e0aefcbe356417338a",
-     "quote": "Patrick Meagher"
-    }
-   ]
-  },
-  {
-   "person": "Mansooreh Mollaghasemi",
-   "url": "https://www.cecs.ucf.edu/faculty/mansooreh-mollaghasemi/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/mansooreh-mollaghasemi/. No personal or lab address is linked from the profile(s). Two web searches on 2026-12-18: (1) \"Mansooreh Mollaghasemi UCF lab OR homepage\" returned only official UCF pages and third-party profiles; (2) \"Mansooreh Mollaghasemi\" lab OR group OR \"personal website\": only a third-party publication-index profile; no personal or lab site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T21:52:55+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/mansooreh-mollaghasemi/",
-     "sha256": "6e1c723cb773499b23794b92b73ee22bb5f81f8817e4808e2714d78c413cd203",
-     "quote": "Mansooreh Mollaghasemi"
-    }
-   ]
   },
   {
    "person": "Amr Oloufa",
@@ -1521,57 +1172,6 @@
    "name_quote": "Carolina Cruz-Neira",
    "tie_quote": "Dr. Carolina Cruz-Neira DIRECTOR Dr. Dirk Reiners Co-Director",
    "reason": "web search 2026-12-18 returned this address for the person. The selected page prints the person's name and a UCF tie, and the site is their own or the lab they lead (page read with the kit)."
-  },
-  {
-   "person": "Niloofar Yousefi",
-   "url": "https://www.cecs.ucf.edu/faculty/niloofar-yousefi/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/niloofar-yousefi/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Niloofar Yousefi\" University of Central Florida personal website; (2) \"Niloofar Yousefi\" lab OR group homepage: Results show UCF profile pages (cecs, iems), a UCF complexity-lab people page, an old UCF ML-lab page and a CV PDF; no personal site, query 2 returned only unrelated Yousefi labs. Nothing was found that is the person's own site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T22:23:45+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/niloofar-yousefi/",
-     "sha256": "976cfa6b04437a4e515a977f55d77dbc7db86e1c8af8dc269624b3c5c6e5f948",
-     "quote": "Niloofar Yousefi"
-    }
-   ]
-  },
-  {
-   "person": "Wasfy B. Mikhael",
-   "url": "https://www.cecs.ucf.edu/faculty/wasfy-mikhael/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/wasfy-mikhael/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Wasfy Mikhael\" University of Central Florida personal website; (2) \"Wasfy B. Mikhael\" lab OR group homepage signal processing: Only UCF profile pages, a 2018-19 ECE research-profile PDF and a Rankless index appeared; no personal or lab site. Nothing was found that is the person's own site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T22:23:45+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/wasfy-mikhael/",
-     "sha256": "ae415cd02ffb4d12ed74f635c3558fb6a61e2bc947a8f30d697cbdec3e5fc397",
-     "quote": "Wasfy B. Mikhael"
-    }
-   ]
-  },
-  {
-   "person": "Vladimir Boginski",
-   "url": "https://www.cecs.ucf.edu/faculty/vladimir-boginski/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read with the kit: https://www.cecs.ucf.edu/faculty/vladimir-boginski/ (official CECS faculty profile); no personal or lab address is linked from it. Two web searches on 2026-12-18: (1) \"Vladimir Boginski\" University of Central Florida personal website; (2) \"Vladimir Boginski\" lab OR group homepage: Only UCF profile pages (cecs, iems) and third-party indexes (academictree, csauthors) appeared; no personal or lab site. Nothing was found that is the person's own site.",
-   "reviewer": "claude-s3b-1218-websites-C",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T22:23:45+00:00",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/vladimir-boginski/",
-     "sha256": "407ff269a88c6847395db8d9496482e8862e696be37ec5d3097716c76bb0bda9",
-     "quote": "Vladimir Boginski"
-    }
-   ]
   },
   {
    "person": "Cliff Zou",
@@ -2042,91 +1642,6 @@
    "reason": "Coordinator ownership review, not independent (retain): UNARY Lab site linked from his UCF CECS profile; the site start page prints only his name, the school tie is on the official page."
   },
   {
-   "person": "Azadeh Vosoughi",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T17:56:16+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the official UCF profile http://www.ece.ucf.edu/person/azadeh-vosoughi/ (no outbound personal or lab site listed). Web search run: \"Azadeh Vosoughi\" University of Central Florida homepage OR lab (results were about a namesake, Soroush Vosoughi). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
-   "sources": [
-    {
-     "url": "http://www.ece.ucf.edu/person/azadeh-vosoughi/",
-     "sha256": "4ddecacef98413fa2c1e44854069e2d44394335dd391c49def896bdcf36f6479",
-     "quote": "Azadeh Vosoughi Professor"
-    }
-   ]
-  },
-  {
-   "person": "Alexander V. Mantzaris",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T17:56:16+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the official UCF profile https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/ (no outbound personal or lab site listed). Web search run: \"Alexander Mantzaris\" University of Central Florida homepage. No personal homepage, github.io, Google Site or lab site naming UCF was found.",
-   "sources": [
-    {
-     "url": "https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/",
-     "sha256": "6e9d5f20f970656a4ab7690b9b0f47245358721a0b9f033915d5fcb64a47b1f7",
-     "quote": "Alexander Mantzaris is an Associate Professor for Statistics & Data Science"
-    }
-   ]
-  },
-  {
-   "person": "Hsin-Hsiung Huang",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T17:56:16+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the official UCF profile https://sciences.ucf.edu/sdmss/person/hsin-hsiung-huang/ (no outbound personal or lab site listed). Web search run: \"Hsin-Hsiung Huang\" University of Central Florida homepage (only the school profile and CV found). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
-   "sources": [
-    {
-     "url": "https://sciences.ucf.edu/sdmss/person/hsin-hsiung-huang/",
-     "sha256": "3ce5ed65c2cfedd8877b071cfe8294cf9a1581ddb68b1aaad6c761f9646dafc6",
-     "quote": "Hsin-Hsiung Huang Professor, SDMSS Research Faculty Fellow"
-    }
-   ]
-  },
-  {
-   "person": "Zhipeng  Deng",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T17:56:16+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the official UCF profile https://www.cecs.ucf.edu/faculty/zhipeng-deng/ (no outbound personal or lab site listed). Web search run: \"Zhipeng Deng\" University of Central Florida mechanical aerospace homepage OR lab; also read mae.ucf.edu/person/zhipengdeng/ (Google Scholar link only). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/zhipeng-deng/",
-     "sha256": "048b25d29d00504856f4d51bf9fc11ddb4610d9bf56192184c0742db56652965",
-     "quote": "Zhipeng Deng is a dedicated researcher and an assistant professor in the UCF Department of Mechanical and Aerospace Engineering"
-    }
-   ]
-  },
-  {
-   "person": "Ozlem Garibay",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T17:56:16+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the official UCF profile https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/ (no outbound personal or lab site listed). Web search run: \"Ozlem Garibay\" Human-CAIR lab University of Central Florida (no site of that lab turned up). No personal homepage, github.io, Google Site or lab site naming UCF was found.",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/",
-     "sha256": "45e311feb2e9226bfdaae4a009a4d0197190ba420cd359267fe52057f414fcef",
-     "quote": "where she directs the Human-Centered Artificial Intelligence Research Lab (Human-CAIR Lab)"
-    }
-   ]
-  },
-  {
    "person": "Vishnu Prabhu",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -2330,23 +1845,6 @@
    "name_quote": "Damla Turgut's homepage",
    "tie_quote": "Damla Turgut's homepage",
    "reason": "Coordinator ownership review, not independent (retain): Archived menu frame of www.cs.ucf.edu/~turgut (frameset page itself has no text); UCF tie is the cs.ucf.edu host plus the CS directory entry for her as chair."
-  },
-  {
-   "person": "Marwan A. Simaan",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T18:55:44+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "Archived https://www.ece.ucf.edu/simaan/ (20250513) is only the notice \"This page uses frames, but your browser does not support them\", no name or links. CECS directory lists him.",
-   "sources": [
-    {
-     "url": "https://www.cecs.ucf.edu/faculty-directory/",
-     "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
-     "quote": "Marwan Simaan Florida 21st Century Chair and Distinguished Professor"
-    }
-   ]
   },
   {
    "person": "Hao Zheng",
@@ -2888,6 +2386,488 @@
      "url": "https://www.cs.ucf.edu/faculty-directory/",
      "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d",
      "quote": "Karthik Gajulapalli Assistant Professor"
+    }
+   ]
+  },
+  {
+   "person": "Marwan A. Simaan",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20240729042916id_/https://www.eecs.ucf.edu/simaan/Homepage2014.html",
+   "sha256": "cf9b0aaf6d8bd234a317f84ac35881d45f16ec9aa0cbf2508bee247eac52fe37",
+   "name_quote": "Dr. Simaan assuming his role as Interim Dean",
+   "tie_quote": "Florida 21st Century Chair and Distinguished Professor of Electrical Engineering and Computer Science, University of Central Florida (09/08-date)",
+   "reason": "Coordinator ownership review, not independent (retain): Old personal homepage at www.eecs.ucf.edu/simaan/ (the address the ECE lab listing gives as his home page, now redirecting to the robots-refused www.ece.ucf.edu/simaan/); Wayback copy of Homepage2014.html is his CV page printing his UCF chair and dean posts."
+  },
+  {
+   "person": "Niloofar Yousefi",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/niloofar-yousefi/ and IEMS profile https://iems.ucf.edu/faculty/niloofar-yousefi/ with links (only a CV file), IEMS lab listing https://iems.ucf.edu/research/labs/ (CNL, IASE, Quality Institute only) and the Complex Adaptive Systems lab people page https://complexity.cecs.ucf.edu/people/niloofar-yousefi/ (lab run by others, no personal link). Web search run 2026-12-22: \"Niloofar Yousefi\" UCF homepage OR lab. Results were only UCF profile pages and the CAS lab page. No dead address to check or archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/niloofar-yousefi/",
+     "sha256": "976cfa6b04437a4e515a977f55d77dbc7db86e1c8af8dc269624b3c5c6e5f948",
+     "quote": "Return to Directory Niloofar Yousefi"
+    },
+    {
+     "url": "https://iems.ucf.edu/faculty/niloofar-yousefi/",
+     "sha256": "caff31883793967ea9e0e0f2f12b4211716fa51bb5ba0bc3553fa848d0375cf2",
+     "quote": "Skip to main content IEMS Navigation About"
+    }
+   ]
+  },
+  {
+   "person": "Wasfy B. Mikhael",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/wasfy-mikhael/ with links: only an ARGIS Research (UCF research database) card, not an own site. ece.ucf.edu pages (people profiles, lab directory, lab pages) are refused by robots in page.py (https://www.ece.ucf.edu/lab-directory/, https://www.ece.ucf.edu/person/<name>/), so the ECE unit lab listing could be seen only as search-result snippets, never read. Web search run 2026-12-22: \"Wasfy Mikhael\" UCF homepage OR lab. Results: CECS profile, https://ece.ucf.edu/person/wasfy-b-mikhael (refused by robots) and ECE lab pages; no github.io, Google Site or own domain. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/wasfy-mikhael/",
+     "sha256": "ae415cd02ffb4d12ed74f635c3558fb6a61e2bc947a8f30d697cbdec3e5fc397",
+     "quote": "Return to Directory Wasfy Mikhael"
+    }
+   ]
+  },
+  {
+   "person": "Azadeh Vosoughi",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Official profile http://www.ece.ucf.edu/person/azadeh-vosoughi/ is refused by robots in page.py (address recorded; not worked around); earlier review read it via an archive copy with no outbound site. ece.ucf.edu pages (people profiles, lab directory, lab pages) are refused by robots in page.py (https://www.ece.ucf.edu/lab-directory/, https://www.ece.ucf.edu/person/<name>/), so the ECE unit lab listing could be seen only as search-result snippets, never read. Web search run 2026-12-22: \"Azadeh Vosoughi\" UCF homepage OR lab. Returned only pages for an unrelated Soroush Vosoughi. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260712092524id_/https://www.ece.ucf.edu/faculty-directory/",
+     "sha256": "c476c7c06d0fbb9a4c794229ff432523f6dabcbd6b0d238b236917032b086884",
+     "quote": "Azadeh Vosoughi Professor"
+    }
+   ]
+  },
+  {
+   "person": "Vladimir Boginski",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/vladimir-boginski/ with links (news item only), and IEMS lab listing https://iems.ucf.edu/research/labs/ (no lab of his). Web search run 2026-12-22: \"Vladimir Boginski\" UCF homepage OR lab. Results: IEMS profile https://iems.ucf.edu/people/vladimir-boginski and unrelated UCF CS lab pages; no lab or own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/vladimir-boginski/",
+     "sha256": "407ff269a88c6847395db8d9496482e8862e696be37ec5d3097716c76bb0bda9",
+     "quote": "Return to Directory Vladimir Boginski"
+    }
+   ]
+  },
+  {
+   "person": "Alexander V. Mantzaris",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read SDMSS profile https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/ with links (only Eurovision news links, no own site) and SDMSS people page https://sciences.ucf.edu/sdmss/people/. Web search run 2026-12-22: \"Alexander Mantzaris\" UCF homepage OR lab. Results: UCF College of Sciences news items and an aggregator; no own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://sciences.ucf.edu/sdmss/person/alexander-mantzaris/",
+     "sha256": "79375e1112ff7c8ae386867fb59c8a05c57cbc98caa5a9cd1b708d94545f7a70",
+     "quote": "Alexander Mantzaris"
+    }
+   ]
+  },
+  {
+   "person": "Luis Rabelo",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/luis-rabelo/ and IST profile https://www.ist.ucf.edu/faculty/rabelo-luis/ (co-director of the Simulation Interoperability Laboratory, no lab address), IST lab list https://www.ist.ucf.edu/research/labs/ (the lab is not listed) and IEMS lab list. Web search run 2026-12-22: \"Luis Rabelo\" UCF homepage OR lab. Results: UCF profiles, CV file and papers; also searched \"Simulation Interoperability Laboratory\" UCF Rabelo, which found only papers, no lab site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/luis-rabelo/",
+     "sha256": "e4e7ef9bcd33092495501ec13bd9e32a2b82a190ac845b3d0d5d7b644001be47",
+     "quote": "Return to Directory Luis Rabelo"
+    },
+    {
+     "url": "https://www.ist.ucf.edu/faculty/rabelo-luis/",
+     "sha256": "83b0a01402c2ce183a4bc300db540e5e590efc438e2fdb5e391505c7f54c5a79",
+     "quote": "He is co-director of the Simulation Interoperability Laboratory"
+    }
+   ]
+  },
+  {
+   "person": "Siyuan Niu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/siyuan-niu/ with links (none). ece.ucf.edu pages (people profiles, lab directory, lab pages) are refused by robots in page.py (https://www.ece.ucf.edu/lab-directory/, https://www.ece.ucf.edu/person/<name>/), so the ECE unit lab listing could be seen only as search-result snippets, never read. Web search run 2026-12-22: \"Siyuan Niu\" UCF homepage OR lab. Results: https://www.ece.ucf.edu/person/siyuan-niu/ (refused) and an LBNL page from before UCF; no own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/siyuan-niu/",
+     "sha256": "6939bf35f5de18d999229a1858a5ec0884b63d941fe3ed3df490805bf2107960",
+     "quote": "Return to Directory Siyuan Niu"
+    }
+   ]
+  },
+  {
+   "person": "Hsin-Hsiung Huang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read SDMSS profile https://sciences.ucf.edu/sdmss/person/hsin-hsiung-huang/ with links (a CV file only) and SDMSS people page https://sciences.ucf.edu/sdmss/people/. Web search run 2026-12-22: \"Hsin-Hsiung Huang\" UCF homepage OR lab. Results: CV file, old department page, nothing else. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://sciences.ucf.edu/sdmss/people/",
+     "sha256": "e63bbb9c0a12cbb8737495256919663c41888a7cc4e2c111aabbeb68ca51aa80",
+     "quote": "Hsin-Hsiung Huang"
+    }
+   ]
+  },
+  {
+   "person": "Qiushi Fu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/qiushi-fu/ and MAE profile https://mae.ucf.edu/person/qiushi-fu/ with links (no own site; he \"leads a multidisciplinary lab\"); MAE lab directory https://mae.ucf.edu/lab-directory/ rendered no entries. Web search run 2026-12-22: \"Qiushi Fu\" UCF homepage OR lab. Plus a second search naming the lab: it is the NeuroMechanical Systems Lab in an MAE brochure with no address. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/qiushi-fu/",
+     "sha256": "9c273d0c6811a173ae3d8d179dbec2e89135fc39af1821eb98def05304d34de1",
+     "quote": "Return to Directory Qiushi Fu"
+    },
+    {
+     "url": "https://mae.ucf.edu/person/qiushi-fu/",
+     "sha256": "8f03a0ac38f82c572e8bf8949e7073b00d378985750e567a0bcebb35a9c0ff83",
+     "quote": "He leads a multidisciplinary lab that integrates neuroscience, robotics and machine learning"
+    }
+   ]
+  },
+  {
+   "person": "Adan Ernesto Vela",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "website_found",
+   "url": "https://iems.ucf.edu/adc/",
+   "sha256": "8ad866ac55634cef62a2ffa7dbd8da23177f202b439d0cf9fe04c966812f52ba",
+   "name_quote": "Prof. Adan Vela Dept. of IEMS",
+   "tie_quote": "The University of Central Florida and the Georgia Institute of Technology are seeking",
+   "reason": "Coordinator ownership review, not independent (retain): Analytics Decision & Control Lab site on iems.ucf.edu/adc, authored by Adan Vela with his UCF office, lab room and IEMS mailing address; separate from adc-ucf.com, which robots refuse."
+  },
+  {
+   "person": "Luis Arboleda",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/10983/ and CECE profile https://www.cece.ucf.edu/person/luisarboleda/ with links (none), and CECE labs list https://www.cece.ucf.edu/centers-and-labs/ (about 20 labs with their sites; none is his). Web search run 2026-12-22: \"Luis Arboleda\" UCF homepage OR lab. Results: CECE pages, a news item and a different Arboleda; no own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cece.ucf.edu/person/luisarboleda/",
+     "sha256": "5b8f6f2420752435900b20c929737dfd75db4e6e136003bc181f9e8921f27eb5",
+     "quote": "Luis Arboleda Associate Professor"
+    },
+    {
+     "url": "https://www.cece.ucf.edu/centers-and-labs/",
+     "sha256": "f9a1900799b67ae818dcb59212b5d19a0c72e0220b71a197cae947df141d5fb3",
+     "quote": "Resilient Infrastructure Sensing and Evaluation Laboratory"
+    }
+   ]
+  },
+  {
+   "person": "Ral Bielawski",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/ral-bielawski/ and MAE profile https://mae.ucf.edu/person/ralbielawski/ with links (none); MAE lab directory rendered no entries. Web search run 2026-12-22: \"Ral Bielawski\" OR \"Raul Bielawski\" UCF homepage OR lab. Only the two profiles and lab brochures listing others. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/ral-bielawski/",
+     "sha256": "62986a5bde34f93fc06e1b69a6f2a0da41da66eafe34f0ec6ea2b49f22266371",
+     "quote": "Return to Directory Ral Bielawski"
+    },
+    {
+     "url": "https://mae.ucf.edu/person/ralbielawski/",
+     "sha256": "9ae125b0a90eb92b69e8c8f442c625fbc80c5e8d4d430eea7ead372d780080d2",
+     "quote": "Ral Bielawski Assistant Professor"
+    }
+   ]
+  },
+  {
+   "person": "Ni-Bin Chang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "website_found",
+   "url": "https://stormwater.ucf.edu/contact-us/",
+   "sha256": "6945be4e67e0361ba9b2f57a4ad8f5f4a7a9023cd48c158d0dadb2257ec52574",
+   "name_quote": "Ni-Bin Chang, Director",
+   "tie_quote": "UCF Stormwater Management Academy",
+   "reason": "Coordinator ownership review, not independent (retain): Site of the UCF Stormwater Management Academy; its contact page prints \"Ni-Bin Chang, Director\" and his UCF address, and his CECS profile links the site."
+  },
+  {
+   "person": "Zhipeng  Deng",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/zhipeng-deng/ and MAE profile https://mae.ucf.edu/person/zhipengdeng/ with links (Google Scholar, LinkedIn only). Web search run 2026-12-22: \"Zhipeng Deng\" UCF homepage OR lab. Only the two profiles and unrelated people. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/zhipeng-deng/",
+     "sha256": "048b25d29d00504856f4d51bf9fc11ddb4610d9bf56192184c0742db56652965",
+     "quote": "Return to Directory Zhipeng Deng"
+    },
+    {
+     "url": "https://mae.ucf.edu/person/zhipengdeng/",
+     "sha256": "fec12f4f5935d5cf88c296b57039c8f19d8e5f9119a3f6c47b56df4eac51c3d8",
+     "quote": "Zhipeng Deng Assistant Professor"
+    }
+   ]
+  },
+  {
+   "person": "Rohit Deshmukh",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/rohit-deshmukh/, MAE profile https://mae.ucf.edu/person/rohitdeshmukh/ (Google Scholar only), IST faculty list https://www.ist.ucf.edu/faculty/ (no lab named for him). Web search run 2026-12-22: \"Rohit Deshmukh\" UCF homepage OR lab. Results: UCF profiles and his earlier FAU pages; no own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/rohit-deshmukh/",
+     "sha256": "857ea0dfe9c5398a8f3927b96586f029e82b967b583dc4043692e694a2bd4f39",
+     "quote": "Return to Directory Rohit Deshmukh"
+    },
+    {
+     "url": "https://www.ist.ucf.edu/faculty/",
+     "sha256": "9df8a963b1a696986ffe3ade74e3b75289eb665ad2933a6429fde89505f65a5c",
+     "quote": "Rohit Deshmukh, Ph.D. Assistant Professor"
+    }
+   ]
+  },
+  {
+   "person": "Aleksandar Dimitrovski",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/aleksandar-dimitrovski/ with links (none). The search found his lab page https://www.ece.ucf.edu/people-groups/labs/smart-protection-and-control-laboratory/ which page.py refuses on robots grounds (not worked around). ece.ucf.edu pages (people profiles, lab directory, lab pages) are refused by robots in page.py (https://www.ece.ucf.edu/lab-directory/, https://www.ece.ucf.edu/person/<name>/), so the ECE unit lab listing could be seen only as search-result snippets, never read. Web search run 2026-12-22: \"Aleksandar Dimitrovski\" UCF homepage OR lab. Only the CECS profile, that ECE lab page and a Frontiers entry for a different person. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/aleksandar-dimitrovski/",
+     "sha256": "0e07cd50cd696d560a2970d8047fd4ebae8abbd155353a4c59f5c58f2b31b441",
+     "quote": "Return to Directory Aleksandar Dimitrovski"
+    }
+   ]
+  },
+  {
+   "person": "Ozlem Garibay",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/ with links (a news item only); it says she directs the Human-CAIR Lab, with no address. IST faculty list https://www.ist.ucf.edu/faculty/ names the lab; IST lab list https://www.ist.ucf.edu/research/labs/ has no entry for it (its HAIL lab is Sean Mondesire's; archived https://www.ist.ucf.edu/labs/HAIL names him as director). Web search run 2026-12-22: \"Ozlem Garibay\" UCF homepage OR lab. Plus a search for the Human-CAIR lab name: only profiles and news, no lab site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/",
+     "sha256": "45e311feb2e9226bfdaae4a009a4d0197190ba420cd359267fe52057f414fcef",
+     "quote": "Return to Directory Ozlem Ozmen Garibay"
+    },
+    {
+     "url": "https://www.ist.ucf.edu/faculty/",
+     "sha256": "9df8a963b1a696986ffe3ade74e3b75289eb665ad2933a6429fde89505f65a5c",
+     "quote": "Human-Centered Artificial Intelligence Research ((Human-CAIR) Lab"
+    }
+   ]
+  },
+  {
+   "person": "Sung Min Jo",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/sung-min-jo/ and MAE profile https://mae.ucf.edu/person/sungminjo/ with links (none); it says he leads the Hypersonics and Plasma Research Group (HPRG) but gives no address. Web search run 2026-12-22: \"Sung Min Jo\" UCF homepage OR lab. Plus a search for \"Hypersonics and Plasma Research Group\" UCF Sung Min Jo: no site, only the profiles. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/sung-min-jo/",
+     "sha256": "25fb9852a82760a5a102393d5247213899f3f0128bdcf8d046ca55292f83a7de",
+     "quote": "Return to Directory Sung Min Jo"
+    },
+    {
+     "url": "https://mae.ucf.edu/person/sungminjo/",
+     "sha256": "9491365e8e70e6b8fb2d492def44fe55c794def4f5d30ad0f50fb543f55c591e",
+     "quote": "he has led the Hypersonics and Plasma Research Group (HPRG)"
+    }
+   ]
+  },
+  {
+   "person": "Efekan Kokcu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/efekan-kokcu/ with links (none). ece.ucf.edu pages (people profiles, lab directory, lab pages) are refused by robots in page.py (https://www.ece.ucf.edu/lab-directory/, https://www.ece.ucf.edu/person/<name>/), so the ECE unit lab listing could be seen only as search-result snippets, never read. Search run 2026-12-22: \"Efekan Kokcu\" UCF homepage OR github.io. Results: https://www.ece.ucf.edu/person/efekan-kokcu/ (refused), his earlier NCSU group page kemperlab.github.io (someone else's lab) and a directory; no own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/efekan-kokcu/",
+     "sha256": "908b425c9da09bcd43c14b5123a9ea7b87fb08c9fd14f9a281d990a2450da7f4",
+     "quote": "Return to Directory Efekan Kokcu"
+    }
+   ]
+  },
+  {
+   "person": "Mengjie Li",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/mengjie-li/ and SMST profile https://simulation.ucf.edu/person/mengjie-li/ with links (Google Scholar only); SMST lab directory https://simulation.ucf.edu/lab-directory/ lists a lab she manages (Health Energy Nexus Advancement Technology) with no address. Web search run 2026-12-22: \"Mengjie Li\" UCF simulation homepage OR lab, then a search naming that lab: no site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://simulation.ucf.edu/person/mengjie-li/",
+     "sha256": "3cbbe7519efa46f77632150d2423a3903131af4514c43c98d0524c7c1640792e",
+     "quote": "Mengjie Li Assistant Professor"
+    },
+    {
+     "url": "https://simulation.ucf.edu/lab-directory/",
+     "sha256": "0428ccbea920dd1e33126f09a7afa406859b08aab66dfba6cd0076e91f82b1c6",
+     "quote": "Health Energy Nexus Advancement Technology Managed By: Mengjie Li"
+    }
+   ]
+  },
+  {
+   "person": "Qifeng Li",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/qifeng-li/ with links (news item only). ece.ucf.edu pages (people profiles, lab directory, lab pages) are refused by robots in page.py (https://www.ece.ucf.edu/lab-directory/, https://www.ece.ucf.edu/person/<name>/), so the ECE unit lab listing could be seen only as search-result snippets, never read. Web search run 2026-12-22: \"Qifeng Li\" UCF homepage OR lab. Results: CECS profile, ECE lab directory (refused) and an ECE lab faculty list; he is not a lab manager there; no own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/qifeng-li/",
+     "sha256": "34934f55f41adfb44bc2e57d14470017d73f541f64317778919114f06a72c50e",
+     "quote": "Return to Directory Qifeng Li"
+    }
+   ]
+  },
+  {
+   "person": "Yao Li",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20251005163249id_/https://www.ist.ucf.edu/labs/privacy-lab/",
+   "sha256": "407b4c8425f3710da923d694d893760cfe1fdef4f04d2b2244abffa61c2093b8",
+   "name_quote": "Lab Director: Yao Li, Ph.D.",
+   "tie_quote": "Copyright © 2025 IST ist.ucf.edu",
+   "reason": "Coordinator ownership review, not independent (retain): Privacy Lab page on the UCF IST site (archived copy; the live address now returns 404) with her as Lab Director, lab people, projects and publications. Borderline: an institute-hosted lab page whose \"Website\" button address was not captured."
+  },
+  {
+   "person": "Junfeng Ma",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "new_arrival_no_site_yet",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/junfeng-ma/ and IEMS profile https://iems.ucf.edu/faculty/junfeng-ma/ with links (DOIs only); IEMS lab list has no lab of his. Web search run 2026-12-22: \"Junfeng Ma\" UCF homepage OR lab. Results: the IEMS profile (joined UCF August 2026, from Mississippi State) and an older MSU page; no github.io or own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/junfeng-ma/",
+     "sha256": "06839b3ba5ff37ee887129bb541dd6360132bdd27bb58721ff27766f504a8837",
+     "quote": "Return to Directory Junfeng Ma"
+    },
+    {
+     "url": "https://iems.ucf.edu/faculty/junfeng-ma/",
+     "sha256": "c6b64e90f0e6ea8c5c435910f74c32501dc79106c5444f68ad967d59e372dcd6",
+     "quote": "He joined UCF in August 2026"
+    }
+   ]
+  },
+  {
+   "person": "Patrick Meagher",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "new_arrival_no_site_yet",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/patrick-meagher/ and MAE profile https://mae.ucf.edu/person/patrickmeagher/ with links (Google Scholar, ResearchGate, DOIs); no own site. Web search run 2026-12-22: \"Patrick Meagher\" UCF homepage OR lab. Results: the two profiles and an MAE lab brochure listing others. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/patrick-meagher/",
+     "sha256": "dce8e8387a7d3eae7540adda79175c194ab63d9379aaed1bc44abe6482182edd",
+     "quote": "Return to Directory Patrick Meagher"
+    },
+    {
+     "url": "https://mae.ucf.edu/person/patrickmeagher/",
+     "sha256": "24a2d66aeb3e77b96cef1f12f6a37da3a0f54ceda4bb52e0aefcbe356417338a",
+     "quote": "Patrick Meagher has been an assistant professor"
+    }
+   ]
+  },
+  {
+   "person": "Mansooreh Mollaghasemi",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-22",
+   "at": "2026-12-22T20:46:28+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read CECS profile https://www.cecs.ucf.edu/faculty/mansooreh-mollaghasemi/ with links (news item only) and IEMS lab list https://iems.ucf.edu/research/labs/ (no lab of hers). Web search run 2026-12-22: \"Mansooreh Mollaghasemi\" UCF homepage OR lab. Results: a publication aggregator and unrelated UCF lab pages; no own site. No dead address to archive.",
+   "sources": [
+    {
+     "url": "https://www.cecs.ucf.edu/faculty/mansooreh-mollaghasemi/",
+     "sha256": "6e1c723cb773499b23794b92b73ee22bb5f81f8817e4808e2714d78c413cd203",
+     "quote": "Return to Directory Mansooreh Mollaghasemi"
     }
    ]
   }
