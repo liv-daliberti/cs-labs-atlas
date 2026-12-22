@@ -2,10 +2,10 @@
  "school": "ethz",
  "cls": "websites",
  "stage": "3",
- "drawn_at": "2026-12-17T22:20:55Z",
+ "drawn_at": "2026-12-22T14:37:15Z",
  "seed": "6ab50290b58a",
  "n": 50,
- "worker": "claude-s3-1216",
+ "worker": "claude-s5-1222",
  "population": {
   "Göran Andersson": "7ef2eb335d14149e",
   "Luca Benini": "0f5130b831526624",
@@ -73,7 +73,6 @@
   "Taekwang Jang": "8fca699bf913b840",
   "Daniel Razansky": "20561e27e478699b",
   "Giacomo Indiveri": "fdc07119b15f4db0",
-  "Jürg Leuthold": "9c759429126d5724",
   "Kaveh Razavi": "93d079559b0e6c8c",
   "Metin Sitti": "2cff78f906ac0096",
   "Christoph Studer": "c32afd3dd079e6b2",
@@ -157,7 +156,7 @@
   "Sereina Riniker": "da7b4345584f2b12",
   "Carlo Menon": "d9f51286c827b947",
   "Robert Weismantel": "be4f03d082f7c342",
-  "Patrick Jenny": "abc15fff6432ca16",
+  "Patrick Jenny": "2547c67d013a70ae",
   "Quentin Boehler": "f42ea269e078aa61",
   "Christopher Onder": "0d507741e497d49c",
   "Olga Fink": "b06dd7862b82d4f4",
@@ -203,7 +202,7 @@
   "David Kammer": "399b9d2db31ed6c1",
   "Jeremy Richardson": "07c91a5bc3f34703",
   "Andrew Jackson": "24fae7cdc3e3c8e1",
-  "Aude Gehrmann-De Ridder": "88dca1f6d27cdcd9",
+  "Aude Gehrmann-De Ridder": "7917cce2eb24938b",
   "Marina Krstic Marinkovic": "fdcab9069ce65a1e",
   "Bruno Sudret": "c89f07c66ad2eb78",
   "Gunnar Jeschke": "01caa7022c069921",
@@ -236,493 +235,39 @@
   "Jonas Huber",
   "Jonathan Home",
   "Jules Jacobs",
-  "Kenny Paterson",
-  "Kristina Shea",
-  "Laurent Vanbever",
+  "Kevin Schawinski",
+  "Lana Josipović",
   "Lorenz Hurni",
   "Lothar Thiele",
   "Luc Van Gool",
-  "Marc Pollefeys",
+  "Luca Benini",
   "Marco Hutter",
-  "Mark Fuge",
-  "Marloes H. Maathuis",
+  "Marco Stampanoni",
+  "Markus Gross",
   "Martin Raubal",
-  "Matthias Kohler",
-  "Metin Sitti",
-  "Mohsen Ghaffari",
-  "Olivier Lambercy",
-  "Patrick Cheridito",
+  "Martin Vechev",
+  "Matthias Troyer",
+  "Michael Moor",
+  "Moira Norrie",
+  "Onur Mutlu",
   "Patrick Jenny",
-  "Peter Widmayer",
-  "Ralf Hiptmair",
+  "Paul Tackley",
+  "Petros Koumoutsakos",
+  "Ralf Jung",
   "Robert Weismantel",
-  "Salvador Pané",
+  "Sara A. van de Geer",
   "Shivaram Venkataraman",
-  "Shweta Shinde",
+  "Siddhartha Mishra",
   "Srđan Čapkun",
   "Stefan Feuerriegel",
-  "Stefan Leutenegger",
+  "Stefano Mintchev",
   "Stelian Coros",
   "Taekwang Jang",
-  "Timothée Proix",
+  "Torsten Hoefler",
   "Walter Karlen",
   "Yuansi Chen"
  ],
- "sample_hash": "99b1c94289b17334",
- "reviewer": "claude-s3-1216-rev-ethz-websites-r3",
- "verdicts": [
-  {
-   "name": "Adrian Perrig",
-   "verdict": "pass",
-   "evidence": "https://netsec.ethz.ch/ (kit show): \"The Network Security Group at ETH Zurich focuses on advancing the theory and practice of securing computer networks\". Group site at ETH; page does not itself name the head, but he founded/leads it (SCION); nothing proves it wrong.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Andreas Wallraff",
-   "verdict": "pass",
-   "evidence": "https://qudev.phys.ethz.ch/team: \"The photographs show the Quantum Device Lab team led by Prof. Andreas Wallraff.\" Header names D-PHYS ETH Zurich.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Andrew Jackson",
-   "verdict": "pass",
-   "evidence": "https://epm.ethz.ch/: \"Andrew Jackson is Professor of Earth and Planetary Magnetism at D-EAPS.\" Site is the EPM group at ETH Zurich (Institute of Geophysics); named after his chair.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "April Yi Wang",
-   "verdict": "pass",
-   "evidence": "https://aprilwang.me/ (JS-rendered DOM sha c805e3c5): \"I am a tenure-track assistant professor in the Department of Computer Science at ETH Zürich, directing the Programming, Education, and Computer-Human Interaction Lab (PEACH Lab).\" Own site.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Aude Gehrmann-De Ridder",
-   "verdict": "fail",
-   "evidence": "https://itp.phys.ethz.ch/research/particle.html (kit live): \"Group leaders Particle Physics Group Prof. Charalampos Anastasiou Prof. Aude Gehrmann-De Ridder Prof. Zoltan Kunszt\"; the page says \"The focus of our group is the phenomena which take place at accelerator experiments.\" Her ITP card (/people/professors/gehrmannderidder.html) is empty. Under the rule a group site she CO-leads counts; the row's reason excludes it only because leadership is shared. Two web searches found only UZH pages, no own site. FAIL: correct value is the group page https://itp.phys.ethz.ch/research/particle.html (co-led). Borderline: it is a research-topic page on the institute site, so coordinator may judge.",
-   "fixed": true,
-   "fix_note": "fixed 2026-12-17 (claude-s3-1216): url set to https://itp.phys.ethz.ch/research/particle.html (co-led Particle Physics Group page, sha 2f4ac251...).",
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Benny Sudakov",
-   "verdict": "pass",
-   "evidence": "https://people.math.ethz.ch/~sudakovb/: \"I am a Professor of Mathematics at ETH, Zurich.\" Own homepage.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Bruno Sudret",
-   "verdict": "pass",
-   "evidence": "https://sudret.ibk.ethz.ch/: \"Prof. Dr. Bruno Sudret Full Professor at the Department of Civil, Environmental and Geomatic Engineering\" on the site titled Risk, Safety and Uncertainty Quantification (his chair).",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Carlo Menon",
-   "verdict": "pass",
-   "evidence": "https://bmht.ethz.ch/: \"Prof. Dr. Carlo Menon Full Professor at the Department of Health Sciences and Technology\" on Biomedical and Mobile Health Technology Lab site (his lab).",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Ce Zhang",
-   "verdict": "pass",
-   "evidence": "Wayback 2021 https://ds3lab.inf.ethz.ch/: \"As part of the Systems Group, the collective dream of DS3Lab is to bridge the gap between non-expert users and cutting edge technology.\" ETH D-INFK lab site; capture does not name him, but a web search profile says he led ETH DS3 Lab (2016-2023). Nothing proves it wrong.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Christoph Stadtfeld",
-   "verdict": "pass",
-   "evidence": "https://sn.ethz.ch/team/stadtfeld.html: \"Social Networks Lab ... Homepage Team Prof. Christoph Stadtfeld ... Professur für Soziale Netzwerke\". Team card on the Social Networks Lab site, which is his professorship.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "David Steurer",
-   "verdict": "pass",
-   "evidence": "https://www.dsteurer.org/: \"Associate Professor Computer Science ETH Zurich\". Own site.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Dirk Helbing",
-   "verdict": "pass",
-   "evidence": "COSS site capture (sha e261f3e3): \"Prof. Dr. Dirk Helbing Full Professor at the Department of Humanities, Social and Political Sciences\" on the Computational Social Science chair site (D-GESS COSS, ETH).",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Emo Welzl",
-   "verdict": "pass",
-   "evidence": "http://www.inf.ethz.ch/personal/emo/ (stored capture e261..a7bea603): \"Emo Welzl ETH Zürich Department of Computer Science Institute of Theoretical Computer Science Theory of Combinatorial Algorithms Group\". Own page; live URL is a 301, stored capture read.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Gerhard Tröster",
-   "verdict": "pass",
-   "evidence": "Wayback 2014 wearable.ethz.ch: \"The interdisciplinary Wearable Computing Group which is headed by Prof. Gerhard Tröster consists of 3 PostDocs, 20 PhD students and 2 technicians.\"",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Habib Ammari",
-   "verdict": "pass",
-   "evidence": "Wayback 2026 people.math.ethz.ch/~hammari/: \"Habib Ammari is a Professor of Applied Mathematics at ETH Zürich.\" Own homepage.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Jonas Buchli",
-   "verdict": "pass",
-   "evidence": "Wayback 2017 adrl.ethz.ch people: \"Lab Director Prof. Dr. Jonas Buchli HPZ G 21 John-von-Neumann-Weg 9 8093 Zürich\". Agile & Dexterous Robotics Lab site at ETH.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Jonas Huber",
-   "verdict": "pass",
-   "evidence": "ETH PEDS page (stored sha 3a06a9e3): \"The Power Electronics and Drive Systems (PEDS) Laboratory at ETH Zürich has officially started its activities in June 2026.\" with contact card \"Prof. Dr. Jonas Huber Power Electronics and Drive Systems\". His lab site.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Jonathan Home",
-   "verdict": "pass",
-   "evidence": "https://tiqi.ethz.ch/people/Permanent%20Members.html: \"Group Leader Prof. Dr. Jonathan Home, Group Leader\" on the Trapped Ion Quantum Information Group site (D-PHYS ETH). Group site people page naming him head.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Jules Jacobs",
-   "verdict": "pass",
-   "evidence": "https://julesjacobs.com/: \"Assistant Professor of Computer Science, ETH Zürich\". Own site.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Kenny Paterson",
-   "verdict": "pass",
-   "evidence": "https://appliedcrypto.ethz.ch/: \"Applied Cryptography Group ... D-INFK Institute of Information Security\" (stored capture does not name head; people page is dynamic). Web search: Wikipedia says he leads ETH's Applied Cryptography Group. Nothing proves it wrong.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Kristina Shea",
-   "verdict": "pass",
-   "evidence": "Wayback 2026 edac.ethz.ch people: \"Professor Shea, Kristina, Prof. Dr. Full professor Chair of the Engineering Design and Computing Laboratory\". Group site people page naming her as chair.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Laurent Vanbever",
-   "verdict": "pass",
-   "evidence": "https://nsg.ee.ethz.ch: \"The Networked Systems Group (NSG) is a research group in the Department of Information Technology and Electrical Engineering (D-ITET) at ETH Zürich led by Prof. Laurent Vanbever.\"",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Lorenz Hurni",
-   "verdict": "pass",
-   "evidence": "https://karto.ethz.ch/en/professorship/people.html: \"Prof. Dr. Lorenz Hurni Full Professor at the Department of Civil, Environmental and Geomatic Engineering Deputy head of Institute of Cartography&Geoinformation\" on the Chair of Cartography site (his chair).",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Lothar Thiele",
-   "verdict": "pass",
-   "evidence": "https://people.ee.ethz.ch/~thiele/: \"Prof. Dr. Lothar Thiele (emeritus) Swiss Federal Institute of Technology Zurich ... Computer Engineering and Networks Laboratory\". Own page.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Luc Van Gool",
-   "verdict": "pass",
-   "evidence": "https://emeritus.icu.ee.ethz.ch/: \"Prof. em. Dr. Luc Van Gool Professor Emeritus at the Department of Information Technology and Electrical Engineering\" on Computer Vision Group emeritus site; his own page at ETH.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Marc Pollefeys",
-   "verdict": "pass",
-   "evidence": "http://www.inf.ethz.ch/personal/pomarc/ (stored sha eb277a18): \"Marc Pollefeys is a Professor of Computer Science at ETH Zurich and the Director of the Microsoft Mixed Reality and AI Lab in Zurich\". Own homepage.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Marco Hutter",
-   "verdict": "pass",
-   "evidence": "https://rsl.ethz.ch/the-lab/people.html: \"People Professor Hutter, Marco, Prof. Dr.\" on the Robotic Systems Lab (D-MAVT, ETH) site, which he heads.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Mark Fuge",
-   "verdict": "pass",
-   "evidence": "https://ideal.ethz.ch/: \"Prof. Dr. Mark Fuge Full Professor at the Department of Mechanical and Process Engineering\" on the Artificial Intelligence in Engineering Design site (his group).",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Marloes H. Maathuis",
-   "verdict": "pass",
-   "evidence": "Wayback 2022 stat.ethz.ch/~maathuis/: \"Marloes Maathuis Professor of Statistics ETH Zurich, Seminar für Statistik\". Own page.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Martin Raubal",
-   "verdict": "pass",
-   "evidence": "http://www.raubal.ethz.ch/ (stored sha 9dad2865; live is 302): \"Martin Raubal is Professor for Geoinformation Engineering at the Institute of Cartography and Geoinformation, ETH Zurich.\" Own page.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Matthias Kohler",
-   "verdict": "pass",
-   "evidence": "https://gramaziokohler.arch.ethz.ch/: news lists \"Keynote Lecture Future of Construction 2026. ETH Zurich. Vortragende: Matthias Kohler.\" Site is Gramazio Kohler Research (named for him and Gramazio, ETH chair; web search confirms professor since 2005). Page itself does not state the lead; nothing proves it wrong.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Metin Sitti",
-   "verdict": "pass",
-   "evidence": "Kit refused https://pi.is.mpg.de/ and https://is.mpg.de/person/sitti now: \"not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked (challenge/403/429)\". Two further web searches (ETH personal site; sites.google.com/github.io) found no ETH or personal site; sources list him ETH 2020-2024, now Koc University president, only MPI pages. Access reason holds.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Mohsen Ghaffari",
-   "verdict": "pass",
-   "evidence": "https://people.csail.mit.edu/ghaffari/: \"Before joining MIT's faculty, I was fortunate to be on the CS faculty of ETH Zurich 2016-2022\" (own site at his next institution naming ETH; also lists his group).",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Olivier Lambercy",
-   "verdict": "pass",
-   "evidence": "https://relab.ethz.ch/laboratory/team/olivier-lambercy.html: \"Olivier Lambercy is Adjunct Professor at the Department of Health Sciences and Technology at ETH Zurich, and the Co-Director of the Rehabilitation Engineering Laboratory.\" Group site team page naming him co-director.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Patrick Cheridito",
-   "verdict": "pass",
-   "evidence": "Wayback 2021 people.math.ethz.ch/~patrickc/: \"Professor in the Mathematics Department of ETH Zurich Director of RiskLab Switzerland\". Own page.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Patrick Jenny",
-   "verdict": "fail",
-   "evidence": "https://ifd.ethz.ch/people.html (kit live): \"IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen.\" The Institute of Fluid Dynamics site is the institute formed by his professorship, co-run with two others; under the co-lead rule this is a site the row missed. Two web searches found no personal site. FAIL (borderline): correct value is https://ifd.ethz.ch/ as a co-led unit site; reason's 'shared by three professorships' does not exclude it. Coordinator may judge as a unit site rather than a group he leads.",
-   "fixed": true,
-   "fix_note": "fixed 2026-12-17 (claude-s3-1216): url set to https://ifd.ethz.ch/people.html (Institute of Fluid Dynamics, co-led; sha dfacb24e...).",
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Peter Widmayer",
-   "verdict": "pass",
-   "evidence": "Wayback 2006 inf.ethz.ch/personal/widmayer/: \"Prof. Dr. Peter Widmayer Institute for Theoretical Computer Science ETH Zentrum CH-8092 Zürich\". Own page.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Ralf Hiptmair",
-   "verdict": "pass",
-   "evidence": "Wayback 2018 sam.math.ethz.ch/~hiptmair/: \"Prof. Dr. Ralf Hiptmair ... Seminar of Applied Mathematics ETH Zürich\". Own page.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Robert Weismantel",
-   "verdict": "pass",
-   "evidence": "https://math.ethz.ch/ifor/groups/weismantel_group/robert-weismantel.html: \"Homepage Groups Weismantel Group Prof. Dr. Robert Weismantel\" under Institute for Operations Research, D-MATH ETH. His group's page.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Salvador Pané",
-   "verdict": "pass",
-   "evidence": "https://msrl.ethz.ch/: \"Prof. Salvador Pané wins ERC Advanced Grant\" on the Multi-Scale Robotics Lab site (Nelson's lab, D-MAVT ETH). Page does not state he leads or co-leads it; live people page and two web searches could not settle his role. Not proven wrong; weak (lab is chiefly Brad Nelson's), coordinator may want a stronger source.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Shivaram Venkataraman",
-   "verdict": "pass",
-   "evidence": "https://shivaram.inf.ethz.ch/: \"I am an associate professor in the Department of Computer Science at ETH Zurich ... My group works at the intersection of computer systems and machine learning\". Own site.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Shweta Shinde",
-   "verdict": "pass",
-   "evidence": "https://www.shwetashinde.org/: \"I am an assistant professor at the Computer Science department in ETH Zurich. I lead the Secure & Trustworthy Systems (SECTRS) group.\"",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Srđan Čapkun",
-   "verdict": "pass",
-   "evidence": "https://syssec.ethz.ch/people/: \"Our Group Prof. Srdjan Čapkun Group Leader\" on System Security Group site at ETH.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Stefan Feuerriegel",
-   "verdict": "pass",
-   "evidence": "Wayback 2023 mis.ethz.ch: \"Prof. Dr. Stefan Feuerriegel has left ETH Zurich and now heads the Institute of AI in Management LMU Munich\"; site is Chair of Management Information Systems, D-MTEC ETH, the chair he held; archived copy of group he led.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Stefan Leutenegger",
-   "verdict": "pass",
-   "evidence": "https://mrl.ethz.ch: ETH Mobile Robotics Lab news: \"FindAnything ... (Sebastian Barbas Laina, ... Helen Oleynikova and Stefan Leutenegger) has been accepted to ICRA2026.\" Page does not name the head; a web search mirror lists him Associate Professor at ETH Mobile Robotics Lab (other sources say TUM). Not proven wrong; weak.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Stelian Coros",
-   "verdict": "pass",
-   "evidence": "https://crl.ethz.ch/: \"CRL is led by Prof. Dr. Stelian Coros.\" Department of Computer Science at ETH Zurich.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Taekwang Jang",
-   "verdict": "pass",
-   "evidence": "https://iis.ee.ethz.ch/research/research-groups/energy-efficient-circuits-and-iot-systems.html: \"The Energy-Efficient Circuits and Intelligent Systems Group, led by Prof. Taekwang Jang\" (ETH D-ITET Integrated Systems Laboratory).",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Timothée Proix",
-   "verdict": "pass",
-   "evidence": "https://ndlab.ch/people/: \"Timothée Proix Group leader\" on Neural Dynamics Lab, footer \"© 2025 ETH Zurich\".",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Walter Karlen",
-   "verdict": "pass",
-   "evidence": "Wayback 2021 mhsl.hest.ethz.ch: \"Under the lead of Prof. Walter Karlen we engage in various research initiatives to improve mHealth technologies\" (Mobile Health Systems Lab, D-HEST ETH).",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  },
-  {
-   "name": "Yuansi Chen",
-   "verdict": "pass",
-   "evidence": "Wayback 2024 people.math.ethz.ch/~chenyua/: \"I am an associate professor in the Seminar for Statistics of ETH D-MATH.\" Own page.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1216-rev-ethz-websites-r3",
-   "seed": "6ab50290b58a",
-   "sample_hash": "99b1c94289b17334"
-  }
- ],
- "reviewed_at": "2026-12-17T22:27:11Z"
+ "sample_hash": "fdf4bd470d061119",
+ "reviewer": null,
+ "verdicts": []
 }
