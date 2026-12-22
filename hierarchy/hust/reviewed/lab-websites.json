@@ -1659,8 +1659,8 @@
   {
    "pi": "丁晓锋",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; department_listing https://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm: off_limits; dblp_person_url https://dblp.org/pid/10/8330-1: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:40:53+00:00",
    "checks": [
     {
@@ -1706,6 +1706,18 @@
      "url": "https://orcid.org/0000-0001-5054-8515/person.json",
      "at": "2026-12-19T19:40:53+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260809133325id_/http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "a75d1d349569ef5be36958859045ee0e702c7ad418e8f55e9d3428e68fe8ad65",
+     "name_quote": "丁晓锋",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 丁晓锋 and links the address http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 丁晓锋 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -1717,17 +1729,69 @@
    "checked_at": "2026-12-19T19:40:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260809133325id_/http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "a75d1d349569ef5be36958859045ee0e702c7ad418e8f55e9d3428e68fe8ad65",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260809133325id_/http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm",
+    "sha256": "a75d1d349569ef5be36958859045ee0e702c7ad418e8f55e9d3428e68fe8ad65",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260809133325id_/http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "a75d1d349569ef5be36958859045ee0e702c7ad418e8f55e9d3428e68fe8ad65",
+     "name_quote": "丁晓锋",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 丁晓锋 and links the address http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 丁晓锋 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 丁晓锋 and links the address http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 丁晓锋 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260809133325id_/http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260809133325id_/http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm",
+     "sha256": "a75d1d349569ef5be36958859045ee0e702c7ad418e8f55e9d3428e68fe8ad65",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "丁晓锋",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('丁晓锋') the full-name verifier cannot match; official source https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm binds it to the registered person ('丁晓锋'). The department faculty list prints 丁晓锋 and links the address http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 丁晓锋 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260809133325id_/http://faculty.hust.edu.cn/dingxiaofeng/zh_CN/index.htm",
+    "selected_sha256": "a75d1d349569ef5be36958859045ee0e702c7ad418e8f55e9d3428e68fe8ad65",
+    "name_quote": "丁晓锋",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "quote": "丁晓锋"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "代炜琦",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.hust.edu.cn/szdw/mmkxyjsx.htm: ok_wayback; department_listing https://cse.hust.edu.cn/szdw/fjs.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:38:51+00:00",
    "checks": [
     {
@@ -1773,6 +1837,18 @@
      "url": null,
      "at": "2026-12-19T19:38:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260713162013id_/http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "941085cdcf3441892786d893f436ca0409603caa25d2794003450672ba2929a9",
+     "name_quote": "代炜琦",
+     "tie_quote": "Personal Profile 代炜琦，博士，华中科技大学教授，博导，“武汉黄鹤英才”优秀青年人才，华中科技",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 代炜琦 and links the address http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 代炜琦 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -1782,17 +1858,69 @@
    "checked_at": "2026-12-19T19:38:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260713162013id_/http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "941085cdcf3441892786d893f436ca0409603caa25d2794003450672ba2929a9",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260713162013id_/http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm",
+    "sha256": "941085cdcf3441892786d893f436ca0409603caa25d2794003450672ba2929a9",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260713162013id_/http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "941085cdcf3441892786d893f436ca0409603caa25d2794003450672ba2929a9",
+     "name_quote": "代炜琦",
+     "tie_quote": "Personal Profile 代炜琦，博士，华中科技大学教授，博导，“武汉黄鹤英才”优秀青年人才，华中科技",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 代炜琦 and links the address http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 代炜琦 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 代炜琦 and links the address http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 代炜琦 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260713162013id_/http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260713162013id_/http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm",
+     "sha256": "941085cdcf3441892786d893f436ca0409603caa25d2794003450672ba2929a9",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "代炜琦",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('代炜琦') the full-name verifier cannot match; official source https://web.archive.org/web/20240527104845id_/https://cse.hust.edu.cn/szdw/mmkxyjsx.htm binds it to the registered person ('代炜琦'). The department faculty list prints 代炜琦 and links the address http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 代炜琦 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260713162013id_/http://faculty.hust.edu.cn/dwqwog/zh_CN/index.htm",
+    "selected_sha256": "941085cdcf3441892786d893f436ca0409603caa25d2794003450672ba2929a9",
+    "name_quote": "代炜琦",
+    "tie_quote": "Personal Profile 代炜琦，博士，华中科技大学教授，博导，“武汉黄鹤英才”优秀青年人才，华中科技",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240527104845id_/https://cse.hust.edu.cn/szdw/mmkxyjsx.htm",
+     "sha256": "bca7ffe717520e6e7707418b4bf55c0d32754d255e5a86ce632a9f44e703d380",
+     "quote": "代炜琦"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "付才",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.hust.edu.cn/szdw/wlkjaqx.htm: ok; department_listing https://cse.hust.edu.cn/szdw/js.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/fucai/zh_CN/index.htm: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:42:04+00:00",
    "checks": [
     {
@@ -1837,6 +1965,18 @@
      "url": "https://openalex.org/A5038034507",
      "at": "2026-12-19T19:42:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260515102324id_/http://faculty.hust.edu.cn/fucai/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "3128040c8979747c2ea55dfe77a9220fc5f26e7addfc1b683137b217bbae115c",
+     "name_quote": "付才",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 付才 and links the address http://faculty.hust.edu.cn/fucai/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 付才 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -1847,11 +1987,63 @@
    "checked_at": "2026-12-19T19:42:04+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260515102324id_/http://faculty.hust.edu.cn/fucai/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "3128040c8979747c2ea55dfe77a9220fc5f26e7addfc1b683137b217bbae115c",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260515102324id_/http://faculty.hust.edu.cn/fucai/zh_CN/index.htm",
+    "sha256": "3128040c8979747c2ea55dfe77a9220fc5f26e7addfc1b683137b217bbae115c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260515102324id_/http://faculty.hust.edu.cn/fucai/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "3128040c8979747c2ea55dfe77a9220fc5f26e7addfc1b683137b217bbae115c",
+     "name_quote": "付才",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 付才 and links the address http://faculty.hust.edu.cn/fucai/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 付才 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 付才 and links the address http://faculty.hust.edu.cn/fucai/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 付才 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260515102324id_/http://faculty.hust.edu.cn/fucai/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260515102324id_/http://faculty.hust.edu.cn/fucai/zh_CN/index.htm",
+     "sha256": "3128040c8979747c2ea55dfe77a9220fc5f26e7addfc1b683137b217bbae115c",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "付才",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('付才') the full-name verifier cannot match; official source https://web.archive.org/web/20240527094134id_/https://cse.hust.edu.cn/szdw/wlkjaqx.htm binds it to the registered person ('付才'). The department faculty list prints 付才 and links the address http://faculty.hust.edu.cn/fucai/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 付才 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260515102324id_/http://faculty.hust.edu.cn/fucai/zh_CN/index.htm",
+    "selected_sha256": "3128040c8979747c2ea55dfe77a9220fc5f26e7addfc1b683137b217bbae115c",
+    "name_quote": "付才",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240527094134id_/https://cse.hust.edu.cn/szdw/wlkjaqx.htm",
+     "sha256": "e97d8123f9db93d8e9b856d43a3f0c596fc7e0a132bd716af2f4fd14c746ea04",
+     "quote": "付才"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "付小青",
@@ -1965,8 +2157,8 @@
   {
    "pi": "冯丹",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; department_listing https://cse.hust.edu.cn/szdw/jcxkpt.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm: off_limits; dblp_person_url https://dblp.org/pid/48/5939-1: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:55:37+00:00",
    "checks": [
     {
@@ -2012,6 +2204,18 @@
      "url": "https://orcid.org/0000-0002-4674-6006/person.json",
      "at": "2026-12-19T19:55:37+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260616190714id_/http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "31f13d136e283c96dde27d9d56b23a0060f0e200fbf41aa0ffdb85b03b3b8f6d",
+     "name_quote": "冯丹",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 冯丹 and links the address http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 冯丹 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -2023,17 +2227,69 @@
    "checked_at": "2026-12-19T19:55:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260616190714id_/http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "31f13d136e283c96dde27d9d56b23a0060f0e200fbf41aa0ffdb85b03b3b8f6d",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260616190714id_/http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm",
+    "sha256": "31f13d136e283c96dde27d9d56b23a0060f0e200fbf41aa0ffdb85b03b3b8f6d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260616190714id_/http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "31f13d136e283c96dde27d9d56b23a0060f0e200fbf41aa0ffdb85b03b3b8f6d",
+     "name_quote": "冯丹",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 冯丹 and links the address http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 冯丹 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 冯丹 and links the address http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 冯丹 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260616190714id_/http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260616190714id_/http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm",
+     "sha256": "31f13d136e283c96dde27d9d56b23a0060f0e200fbf41aa0ffdb85b03b3b8f6d",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "冯丹",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('冯丹') the full-name verifier cannot match; official source https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm binds it to the registered person ('冯丹'). The department faculty list prints 冯丹 and links the address http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 冯丹 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260616190714id_/http://faculty.hust.edu.cn/dfeng/zh_CN/index.htm",
+    "selected_sha256": "31f13d136e283c96dde27d9d56b23a0060f0e200fbf41aa0ffdb85b03b3b8f6d",
+    "name_quote": "冯丹",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "quote": "冯丹"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "甘早斌",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; department_listing https://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:44:58+00:00",
    "checks": [
     {
@@ -2079,6 +2335,18 @@
      "url": null,
      "at": "2026-12-19T19:44:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260808035009id_/http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "e3f4357a49745a1fae7142130e2c326ce1301bda889c99378d697848b3d49041",
+     "name_quote": "甘早斌",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 甘早斌 and links the address http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 甘早斌 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -2088,17 +2356,69 @@
    "checked_at": "2026-12-19T19:44:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260808035009id_/http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "e3f4357a49745a1fae7142130e2c326ce1301bda889c99378d697848b3d49041",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260808035009id_/http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm",
+    "sha256": "e3f4357a49745a1fae7142130e2c326ce1301bda889c99378d697848b3d49041",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260808035009id_/http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "e3f4357a49745a1fae7142130e2c326ce1301bda889c99378d697848b3d49041",
+     "name_quote": "甘早斌",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 甘早斌 and links the address http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 甘早斌 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 甘早斌 and links the address http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 甘早斌 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260808035009id_/http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260808035009id_/http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm",
+     "sha256": "e3f4357a49745a1fae7142130e2c326ce1301bda889c99378d697848b3d49041",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "甘早斌",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('甘早斌') the full-name verifier cannot match; official source https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm binds it to the registered person ('甘早斌'). The department faculty list prints 甘早斌 and links the address http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 甘早斌 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260808035009id_/http://faculty.hust.edu.cn/ganzaobin/zh_CN/index.htm",
+    "selected_sha256": "e3f4357a49745a1fae7142130e2c326ce1301bda889c99378d697848b3d49041",
+    "name_quote": "甘早斌",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "quote": "甘早斌"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "管涛",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; department_listing https://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T20:07:26+00:00",
    "checks": [
     {
@@ -2144,6 +2464,18 @@
      "url": "https://openalex.org/A5100713381",
      "at": "2026-12-19T20:07:26+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260810223734id_/http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "3cfe3da6ddd508f3acaaf5c3c80df099bc6c9fa2ac91c3806ee239c14b6376d9",
+     "name_quote": "管涛",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 管涛 and links the address http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 管涛 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -2153,17 +2485,69 @@
    "checked_at": "2026-12-19T20:07:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260810223734id_/http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "3cfe3da6ddd508f3acaaf5c3c80df099bc6c9fa2ac91c3806ee239c14b6376d9",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260810223734id_/http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm",
+    "sha256": "3cfe3da6ddd508f3acaaf5c3c80df099bc6c9fa2ac91c3806ee239c14b6376d9",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260810223734id_/http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "3cfe3da6ddd508f3acaaf5c3c80df099bc6c9fa2ac91c3806ee239c14b6376d9",
+     "name_quote": "管涛",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 管涛 and links the address http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 管涛 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 管涛 and links the address http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 管涛 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260810223734id_/http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260810223734id_/http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm",
+     "sha256": "3cfe3da6ddd508f3acaaf5c3c80df099bc6c9fa2ac91c3806ee239c14b6376d9",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "管涛",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('管涛') the full-name verifier cannot match; official source https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm binds it to the registered person ('管涛'). The department faculty list prints 管涛 and links the address http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 管涛 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260810223734id_/http://faculty.hust.edu.cn/guantao1/zh_CN/index.htm",
+    "selected_sha256": "3cfe3da6ddd508f3acaaf5c3c80df099bc6c9fa2ac91c3806ee239c14b6376d9",
+    "name_quote": "管涛",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "quote": "管涛"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "郭红星",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; department_listing https://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:50:03+00:00",
    "checks": [
     {
@@ -2209,6 +2593,18 @@
      "url": null,
      "at": "2026-12-19T19:50:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260721105426id_/http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "867103f2e5b4f1aa2a5ab5eb31c49f06d63cba4dac22c6413ba44b920d6c62eb",
+     "name_quote": "郭红星",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 郭红星 and links the address http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 郭红星 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -2218,17 +2614,69 @@
    "checked_at": "2026-12-19T19:50:03+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260721105426id_/http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "867103f2e5b4f1aa2a5ab5eb31c49f06d63cba4dac22c6413ba44b920d6c62eb",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260721105426id_/http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm",
+    "sha256": "867103f2e5b4f1aa2a5ab5eb31c49f06d63cba4dac22c6413ba44b920d6c62eb",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260721105426id_/http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "867103f2e5b4f1aa2a5ab5eb31c49f06d63cba4dac22c6413ba44b920d6c62eb",
+     "name_quote": "郭红星",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 郭红星 and links the address http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 郭红星 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 郭红星 and links the address http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 郭红星 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260721105426id_/http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260721105426id_/http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm",
+     "sha256": "867103f2e5b4f1aa2a5ab5eb31c49f06d63cba4dac22c6413ba44b920d6c62eb",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "郭红星",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('郭红星') the full-name verifier cannot match; official source https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm binds it to the registered person ('郭红星'). The department faculty list prints 郭红星 and links the address http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 郭红星 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260721105426id_/http://faculty.hust.edu.cn/guohongxing/zh_CN/index.htm",
+    "selected_sha256": "867103f2e5b4f1aa2a5ab5eb31c49f06d63cba4dac22c6413ba44b920d6c62eb",
+    "name_quote": "郭红星",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "quote": "郭红星"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "韩建军",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; department_listing https://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:45:39+00:00",
    "checks": [
     {
@@ -2274,6 +2722,18 @@
      "url": null,
      "at": "2026-12-19T19:45:39+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260616180756id_/http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "8984225d1daa51bbd53f5faa1a57dc3a988827ad8ea1db366a917017befab67d",
+     "name_quote": "韩建军",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 韩建军 and links the address http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 韩建军 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -2283,17 +2743,69 @@
    "checked_at": "2026-12-19T19:45:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260616180756id_/http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "8984225d1daa51bbd53f5faa1a57dc3a988827ad8ea1db366a917017befab67d",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260616180756id_/http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm",
+    "sha256": "8984225d1daa51bbd53f5faa1a57dc3a988827ad8ea1db366a917017befab67d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260616180756id_/http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "8984225d1daa51bbd53f5faa1a57dc3a988827ad8ea1db366a917017befab67d",
+     "name_quote": "韩建军",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 韩建军 and links the address http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 韩建军 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 韩建军 and links the address http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 韩建军 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260616180756id_/http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260616180756id_/http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm",
+     "sha256": "8984225d1daa51bbd53f5faa1a57dc3a988827ad8ea1db366a917017befab67d",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "韩建军",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('韩建军') the full-name verifier cannot match; official source https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm binds it to the registered person ('韩建军'). The department faculty list prints 韩建军 and links the address http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 韩建军 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260616180756id_/http://faculty.hust.edu.cn/jianjunhan/zh_CN/index.htm",
+    "selected_sha256": "8984225d1daa51bbd53f5faa1a57dc3a988827ad8ea1db366a917017befab67d",
+    "name_quote": "韩建军",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "quote": "韩建军"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "韩兰胜",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.hust.edu.cn/szdw/wlkjaqx.htm: ok; department_listing https://cse.hust.edu.cn/szdw/js.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:38:11+00:00",
    "checks": [
     {
@@ -2338,6 +2850,18 @@
      "url": "https://openalex.org/A5100657624",
      "at": "2026-12-19T19:38:11+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260716173930id_/http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "2b329a2ef9289a9a91ae334b3fbba8be46188b8ff8d10e4ea44e017f9b2a23bd",
+     "name_quote": "韩兰胜",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 韩兰胜 and links the address http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 韩兰胜 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -2348,17 +2872,69 @@
    "checked_at": "2026-12-19T19:38:11+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260716173930id_/http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "2b329a2ef9289a9a91ae334b3fbba8be46188b8ff8d10e4ea44e017f9b2a23bd",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260716173930id_/http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm",
+    "sha256": "2b329a2ef9289a9a91ae334b3fbba8be46188b8ff8d10e4ea44e017f9b2a23bd",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260716173930id_/http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "2b329a2ef9289a9a91ae334b3fbba8be46188b8ff8d10e4ea44e017f9b2a23bd",
+     "name_quote": "韩兰胜",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 韩兰胜 and links the address http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 韩兰胜 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 韩兰胜 and links the address http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 韩兰胜 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260716173930id_/http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260716173930id_/http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm",
+     "sha256": "2b329a2ef9289a9a91ae334b3fbba8be46188b8ff8d10e4ea44e017f9b2a23bd",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "韩兰胜",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('韩兰胜') the full-name verifier cannot match; official source https://web.archive.org/web/20240527094134id_/https://cse.hust.edu.cn/szdw/wlkjaqx.htm binds it to the registered person ('韩兰胜'). The department faculty list prints 韩兰胜 and links the address http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 韩兰胜 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260716173930id_/http://faculty.hust.edu.cn/hanlansheng/zh_CN/index.htm",
+    "selected_sha256": "2b329a2ef9289a9a91ae334b3fbba8be46188b8ff8d10e4ea44e017f9b2a23bd",
+    "name_quote": "韩兰胜",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240527094134id_/https://cse.hust.edu.cn/szdw/wlkjaqx.htm",
+     "sha256": "e97d8123f9db93d8e9b856d43a3f0c596fc7e0a132bd716af2f4fd14c746ea04",
+     "quote": "韩兰胜"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "何琨",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; department_listing https://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/hekun/zh_CN/index.htm: off_limits; dblp_person_url https://dblp.org/pid/59/1028-1: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T19:50:45+00:00",
    "checks": [
     {
@@ -2407,6 +2983,18 @@
      "url": "https://orcid.org/0000-0001-7627-4604/person.json",
      "at": "2026-12-19T19:50:45+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260616063019id_/http://faculty.hust.edu.cn/hekun/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "0b8a0e3d107fc8856f311ee907895f8eee2250884eb5f46ea3f3be5de32ddd49",
+     "name_quote": "何琨",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 何琨 and links the address http://faculty.hust.edu.cn/hekun/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 何琨 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -2418,11 +3006,63 @@
    "checked_at": "2026-12-19T19:50:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260616063019id_/http://faculty.hust.edu.cn/hekun/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "0b8a0e3d107fc8856f311ee907895f8eee2250884eb5f46ea3f3be5de32ddd49",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260616063019id_/http://faculty.hust.edu.cn/hekun/zh_CN/index.htm",
+    "sha256": "0b8a0e3d107fc8856f311ee907895f8eee2250884eb5f46ea3f3be5de32ddd49",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260616063019id_/http://faculty.hust.edu.cn/hekun/zh_CN/index.htm",
+     "at": "2026-12-22T19:01:00+00:00",
+     "sha256": "0b8a0e3d107fc8856f311ee907895f8eee2250884eb5f46ea3f3be5de32ddd49",
+     "name_quote": "何琨",
+     "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-22",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 何琨 and links the address http://faculty.hust.edu.cn/hekun/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 何琨 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 何琨 and links the address http://faculty.hust.edu.cn/hekun/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 何琨 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260616063019id_/http://faculty.hust.edu.cn/hekun/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260616063019id_/http://faculty.hust.edu.cn/hekun/zh_CN/index.htm",
+     "sha256": "0b8a0e3d107fc8856f311ee907895f8eee2250884eb5f46ea3f3be5de32ddd49",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "何琨",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-22",
+    "why": "Owned page names the PI by a short form ('何琨') the full-name verifier cannot match; official source https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm binds it to the registered person ('何琨'). The department faculty list prints 何琨 and links the address http://faculty.hust.edu.cn/hekun/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 何琨 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260616063019id_/http://faculty.hust.edu.cn/hekun/zh_CN/index.htm",
+    "selected_sha256": "0b8a0e3d107fc8856f311ee907895f8eee2250884eb5f46ea3f3be5de32ddd49",
+    "name_quote": "何琨",
+    "tie_quote": "华中科技大学 首页 科学研究 · 研究领域 · 论文成果 ·",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "quote": "何琨"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "何云峰",
