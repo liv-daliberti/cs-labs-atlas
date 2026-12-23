@@ -1595,7 +1595,7 @@
    "pi": "曾令仿",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list entries and the school personal-homepage platform address printed there (http://faculty.hust.edu.cn/zenglingfang/zh_CN/index.htm); the archived copy says the teacher is not permitted a homepage (你访问的教师禁止开通主页). One web search, \"曾令仿 华中科技大学 计算机科学与技术学院 主页\", found no page for this person. faculty.hust.edu.cn live fetch times out; archived copy used.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: 200215113756id_/http://www.cs.hust.edu.cn:80/szdw/szll/3.htm) which names 曾令仿 with no homepage address printed. Its faculty.hust.edu.cn/zenglingfang address (Wayback 2024-07-28 capture) reads 你访问的教师禁止开通主页. One web search, query \"曾令仿\" 华中科技大学 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T19:36:27+00:00",
    "checks": [
     {
@@ -1644,19 +1644,19 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240728015005id_/http://faculty.hust.edu.cn/zenglingfang/zh_CN/index.htm",
-     "at": "2026-12-23T16:24:10+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "a8bb536fbe10efade13c5b3c5b3bf2e15a853947f1cc05bf64b57068a7f9d960",
-     "quote": "你访问的教师禁止开通主页"
-    },
-    {
-     "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20200215113756id_/http://www.cs.hust.edu.cn:80/szdw/szll/3.htm",
-     "at": "2026-12-23T16:24:10+00:00",
+     "at": "2026-12-23T18:15:53+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "3e71f2d60dd4a72279f06a1b79e4a6cf5258d32b4220e9120d6b5dfb8d52e531",
      "quote": "曾令仿"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240728015005id_/http://faculty.hust.edu.cn/zenglingfang/zh_CN/index.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a8bb536fbe10efade13c5b3c5b3bf2e15a853947f1cc05bf64b57068a7f9d960",
+     "quote": "你访问的教师禁止开通主页"
     }
    ],
    "places_checked": [
@@ -1670,17 +1670,17 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the CS faculty list entries and the school personal-homepage platform address printed there (http://faculty.hust.edu.cn/zenglingfang/zh_CN/index.htm); the archived copy says the teacher is not permitted a homepage (你访问的教师禁止开通主页). One web search, \"曾令仿 华中科技大学 计算机科学与技术学院 主页\", found no page for this person. faculty.hust.edu.cn live fetch times out; archived copy used.",
+   "rejected_reason": "Read the CS faculty list page (stored: 200215113756id_/http://www.cs.hust.edu.cn:80/szdw/szll/3.htm) which names 曾令仿 with no homepage address printed. Its faculty.hust.edu.cn/zenglingfang address (Wayback 2024-07-28 capture) reads 你访问的教师禁止开通主页. One web search, query \"曾令仿\" 华中科技大学 主页, returned no own or lab site for this person. Nothing eligible found.",
    "review_sources": [
-    {
-     "url": "https://web.archive.org/web/20240728015005id_/http://faculty.hust.edu.cn/zenglingfang/zh_CN/index.htm",
-     "sha256": "a8bb536fbe10efade13c5b3c5b3bf2e15a853947f1cc05bf64b57068a7f9d960",
-     "quote": "你访问的教师禁止开通主页"
-    },
     {
      "url": "https://web.archive.org/web/20200215113756id_/http://www.cs.hust.edu.cn:80/szdw/szll/3.htm",
      "sha256": "3e71f2d60dd4a72279f06a1b79e4a6cf5258d32b4220e9120d6b5dfb8d52e531",
      "quote": "曾令仿"
+    },
+    {
+     "url": "https://web.archive.org/web/20240728015005id_/http://faculty.hust.edu.cn/zenglingfang/zh_CN/index.htm",
+     "sha256": "a8bb536fbe10efade13c5b3c5b3bf2e15a853947f1cc05bf64b57068a7f9d960",
+     "quote": "你访问的教师禁止开通主页"
     }
    ]
   },
@@ -3483,7 +3483,7 @@
    "pi": "胡侃",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list entries and the school personal-homepage platform address printed there (http://faculty.hust.edu.cn/hukan1/zh_CN/index.htm); the archived copy says the teacher is not permitted a homepage (你访问的教师禁止开通主页). One web search, \"胡侃 华中科技大学 计算机科学与技术学院 主页\", found no page for this person. faculty.hust.edu.cn live fetch times out; archived copy used.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: rg/web/20210515145639id_/http://cs.hust.edu.cn/szdw/szll.htm) which names 胡侃 with no homepage address printed. Its faculty.hust.edu.cn/hukan1 address (Wayback 2024-07-27 capture) reads 你访问的教师禁止开通主页. One web search, query \"胡侃\" 华中科技大学 计算机学院 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T19:26:14+00:00",
    "checks": [
     {
@@ -3532,19 +3532,19 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240727181507id_/http://faculty.hust.edu.cn/hukan1/zh_CN/index.htm",
-     "at": "2026-12-23T16:24:10+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "a8bb536fbe10efade13c5b3c5b3bf2e15a853947f1cc05bf64b57068a7f9d960",
-     "quote": "你访问的教师禁止开通主页"
-    },
-    {
-     "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20210515145639id_/http://cs.hust.edu.cn/szdw/szll.htm",
-     "at": "2026-12-23T16:24:10+00:00",
+     "at": "2026-12-23T18:15:53+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "c47a7bc96ac3616caa4ecc4495de8037425948befe34d9c8c147e7ca00d39897",
      "quote": "胡侃"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240727181507id_/http://faculty.hust.edu.cn/hukan1/zh_CN/index.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a8bb536fbe10efade13c5b3c5b3bf2e15a853947f1cc05bf64b57068a7f9d960",
+     "quote": "你访问的教师禁止开通主页"
     }
    ],
    "places_checked": [
@@ -3558,17 +3558,17 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the CS faculty list entries and the school personal-homepage platform address printed there (http://faculty.hust.edu.cn/hukan1/zh_CN/index.htm); the archived copy says the teacher is not permitted a homepage (你访问的教师禁止开通主页). One web search, \"胡侃 华中科技大学 计算机科学与技术学院 主页\", found no page for this person. faculty.hust.edu.cn live fetch times out; archived copy used.",
+   "rejected_reason": "Read the CS faculty list page (stored: rg/web/20210515145639id_/http://cs.hust.edu.cn/szdw/szll.htm) which names 胡侃 with no homepage address printed. Its faculty.hust.edu.cn/hukan1 address (Wayback 2024-07-27 capture) reads 你访问的教师禁止开通主页. One web search, query \"胡侃\" 华中科技大学 计算机学院 主页, returned no own or lab site for this person. Nothing eligible found.",
    "review_sources": [
-    {
-     "url": "https://web.archive.org/web/20240727181507id_/http://faculty.hust.edu.cn/hukan1/zh_CN/index.htm",
-     "sha256": "a8bb536fbe10efade13c5b3c5b3bf2e15a853947f1cc05bf64b57068a7f9d960",
-     "quote": "你访问的教师禁止开通主页"
-    },
     {
      "url": "https://web.archive.org/web/20210515145639id_/http://cs.hust.edu.cn/szdw/szll.htm",
      "sha256": "c47a7bc96ac3616caa4ecc4495de8037425948befe34d9c8c147e7ca00d39897",
      "quote": "胡侃"
+    },
+    {
+     "url": "https://web.archive.org/web/20240727181507id_/http://faculty.hust.edu.cn/hukan1/zh_CN/index.htm",
+     "sha256": "a8bb536fbe10efade13c5b3c5b3bf2e15a853947f1cc05bf64b57068a7f9d960",
+     "quote": "你访问的教师禁止开通主页"
     }
    ]
   },
@@ -3833,8 +3833,8 @@
   {
    "pi": "黄浩",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=988); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"黄浩\" 华中科技大学 计算机学院 存储 副教授 个人主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:19:56+00:00",
    "checks": [
     {
@@ -3909,6 +3909,14 @@
      "at": "2026-12-19T20:19:55+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219033607id_/http://cs.hust.edu.cn:80/teacher/detail?id=988&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e81628c0460419d6c70303bc98387cfb19e7289ed2ed9b7f9892c34c4d09f797",
+     "quote": "姓名:黄浩 职称:副教授"
     }
    ],
    "places_checked": [
@@ -3921,33 +3929,18 @@
    "checked_at": "2026-12-19T20:19:55+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=988&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "e81628c0460419d6c70303bc98387cfb19e7289ed2ed9b7f9892c34c4d09f797",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=988&dp=",
-     "at": "2026-12-19T19:50:45+00:00",
-     "result": "listed",
-     "anchor": "黄浩",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:黄浩职称:副教授办公电话:135071912"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=988&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=988); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"黄浩\" 华中科技大学 计算机学院 存储 副教授 个人主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219033607id_/http://cs.hust.edu.cn:80/teacher/detail?id=988&dp=",
+     "sha256": "e81628c0460419d6c70303bc98387cfb19e7289ed2ed9b7f9892c34c4d09f797",
+     "quote": "姓名:黄浩 职称:副教授"
+    }
+   ]
   },
   {
    "pi": "黄建忠",
@@ -5399,8 +5392,8 @@
   {
    "pi": "林安",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=876); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"林安\" 华中科技大学 计算机学院 副教授 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:53:56+00:00",
    "checks": [
     {
@@ -5475,6 +5468,14 @@
      "at": "2026-12-19T20:53:56+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219032017id_/http://cs.hust.edu.cn:80/teacher/detail?id=876&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "9df9b6b89df64d2342e43a083ab1a75daac935eaafaf9c96016206e6593e33c2",
+     "quote": "姓名:林安 职称:副教授"
     }
    ],
    "places_checked": [
@@ -5487,33 +5488,18 @@
    "checked_at": "2026-12-19T20:53:56+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=876&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "9df9b6b89df64d2342e43a083ab1a75daac935eaafaf9c96016206e6593e33c2",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=876&dp=",
-     "at": "2026-12-19T20:19:56+00:00",
-     "result": "listed",
-     "anchor": "林安",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:林安职称:副教授办公电话:E-mail:li"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=876&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=876); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"林安\" 华中科技大学 计算机学院 副教授 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219032017id_/http://cs.hust.edu.cn:80/teacher/detail?id=876&dp=",
+     "sha256": "9df9b6b89df64d2342e43a083ab1a75daac935eaafaf9c96016206e6593e33c2",
+     "quote": "姓名:林安 职称:副教授"
+    }
+   ]
   },
   {
    "pi": "凌贺飞",
@@ -5776,8 +5762,8 @@
   {
    "pi": "刘芳",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=879); its field reads 教师主页:http://www.linkedin.com/pub/fang-liu/60/735/8b8 (a LinkedIn page, not eligible). The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"刘芳\" 华中科技大学 计算机学院 副教授 数据挖掘 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:13:11+00:00",
    "checks": [
     {
@@ -5852,6 +5838,14 @@
      "url": "https://orcid.org/0000-0001-8140-6800/person.json",
      "at": "2026-12-19T20:13:11+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219034349id_/http://cs.hust.edu.cn:80/teacher/detail?id=879&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0f61f895ce9b1d695ac0ee66237afee68e32b295a092716059adcf5dd326ef12",
+     "quote": "姓名:刘芳 职称:副教授"
     }
    ],
    "places_checked": [
@@ -5866,33 +5860,18 @@
    "checked_at": "2026-12-19T20:13:11+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=879&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "0f61f895ce9b1d695ac0ee66237afee68e32b295a092716059adcf5dd326ef12",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=879&dp=",
-     "at": "2026-12-19T19:43:09+00:00",
-     "result": "listed",
-     "anchor": "刘芳",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:刘芳职称:副教授办公电话:153371357"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=879&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=879); its field reads 教师主页:http://www.linkedin.com/pub/fang-liu/60/735/8b8 (a LinkedIn page, not eligible). The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"刘芳\" 华中科技大学 计算机学院 副教授 数据挖掘 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219034349id_/http://cs.hust.edu.cn:80/teacher/detail?id=879&dp=",
+     "sha256": "0f61f895ce9b1d695ac0ee66237afee68e32b295a092716059adcf5dd326ef12",
+     "quote": "姓名:刘芳 职称:副教授"
+    }
+   ]
   },
   {
    "pi": "刘宏",
@@ -6034,8 +6013,8 @@
   {
    "pi": "刘辉",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: 190328051016id_/http://www.cs.hust.edu.cn:80/szdw/szll/8.htm) which names 刘辉 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"Hui Liu\" OR \"刘辉\" 华中科技大学 计算机科学与技术学院 副教授 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:42:40+00:00",
    "checks": [
     {
@@ -6115,6 +6094,14 @@
      "url": "https://orcid.org/0000-0001-7545-7986/person.json",
      "at": "2026-12-19T20:42:40+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190328051016id_/http://www.cs.hust.edu.cn:80/szdw/szll/8.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "efda6a70d8be189ef7be9f6eb0a4b8662758d0307201bda26b6c14f0403b0ef6",
+     "quote": "刘辉"
     }
    ],
    "places_checked": [
@@ -6127,33 +6114,18 @@
    "checked_at": "2026-12-19T20:42:40+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.cs.hust.edu.cn/szdw/szll/7.htm",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.cs.hust.edu.cn/szdw/szll/7.htm",
-   "sha256": "0912fe35036c3d659a1f98a00bf6e89c88601bc7ca94ff0d746fb64b1430cb84",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://www.cs.hust.edu.cn/szdw/szll/7.htm",
-     "at": "2026-12-19T20:07:02+00:00",
-     "result": "listed",
-     "anchor": "刘辉",
-     "on": "https://www.cs.hust.edu.cn/szdw/szll/7.htm",
-     "sha256": "0912fe35036c3d659a1f98a00bf6e89c88601bc7ca94ff0d746fb64b1430cb84",
-     "capture_url": "https://web.archive.org/web/20200106224426id_/http://www.cs.hust.edu.cn:80/szdw/szll/7.htm"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "玮琳工程师lwl@whty.com.cn刘辉副教授lh@whty.com.cnO欧阳"
+   "rejected_url": "http://www.cs.hust.edu.cn/szdw/szll/7.htm",
+   "rejected_reason": "Read the CS faculty list page (stored: 190328051016id_/http://www.cs.hust.edu.cn:80/szdw/szll/8.htm) which names 刘辉 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"Hui Liu\" OR \"刘辉\" 华中科技大学 计算机科学与技术学院 副教授 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190328051016id_/http://www.cs.hust.edu.cn:80/szdw/szll/8.htm",
+     "sha256": "efda6a70d8be189ef7be9f6eb0a4b8662758d0307201bda26b6c14f0403b0ef6",
+     "quote": "刘辉"
+    }
+   ]
   },
   {
    "pi": "卢萍",
@@ -6289,8 +6261,8 @@
   {
    "pi": "卢炎生",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=889); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"卢炎生\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:48:25+00:00",
    "checks": [
     {
@@ -6365,6 +6337,14 @@
      "at": "2026-12-19T20:48:25+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219032339id_/http://cs.hust.edu.cn:80/teacher/detail?id=889&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5a60f8698eee18c57df7e9684a2caee481714b6fafad9659acd99502ab256588",
+     "quote": "姓名:卢炎生 职称:教授"
     }
    ],
    "places_checked": [
@@ -6377,33 +6357,18 @@
    "checked_at": "2026-12-19T20:48:25+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=889&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "5a60f8698eee18c57df7e9684a2caee481714b6fafad9659acd99502ab256588",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=889&dp=",
-     "at": "2026-12-19T20:14:00+00:00",
-     "result": "listed",
-     "anchor": "卢炎生",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:卢炎生职称:教授办公电话:E-mail:lys"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=889&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=889); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"卢炎生\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219032339id_/http://cs.hust.edu.cn:80/teacher/detail?id=889&dp=",
+     "sha256": "5a60f8698eee18c57df7e9684a2caee481714b6fafad9659acd99502ab256588",
+     "quote": "姓名:卢炎生 职称:教授"
+    }
+   ]
   },
   {
    "pi": "鲁宏伟",
@@ -7165,7 +7130,7 @@
    "pi": "李国宽",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the CS department faculty list (archived copy) where 李国宽 is listed with no outbound link to a personal page (2025 capture; other names on that page do link to faculty.hust.edu.cn). One web search, '李国宽 华中科技大学 计算机科学与技术学院 主页', found no homepage for this person.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: 517093045id_/https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm) which names 李国宽 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"李国宽\" 华中科技大学 计算机学院 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:57:09+00:00",
    "checks": [
     {
@@ -7245,7 +7210,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20250517093045id_/https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
-     "at": "2026-12-22T17:57:16+00:00",
+     "at": "2026-12-23T18:15:53+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "ab85402df217be1160c711214591348b2c9de3a8dd93b8f1110f8e98aa5056b6",
      "quote": "李国宽"
@@ -7262,7 +7227,7 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
-   "rejected_reason": "Read the CS department faculty list (archived copy) where 李国宽 is listed with no outbound link to a personal page (2025 capture; other names on that page do link to faculty.hust.edu.cn). One web search, '李国宽 华中科技大学 计算机科学与技术学院 主页', found no homepage for this person.",
+   "rejected_reason": "Read the CS faculty list page (stored: 517093045id_/https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm) which names 李国宽 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"李国宽\" 华中科技大学 计算机学院 主页, returned no own or lab site for this person. Nothing eligible found.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
@@ -7275,8 +7240,8 @@
   {
    "pi": "李之棠",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=993); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"李之棠\" 华中科技大学 计算机 教授 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T21:10:55+00:00",
    "checks": [
     {
@@ -7351,6 +7316,14 @@
      "at": "2026-12-19T21:10:55+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219032812id_/http://cs.hust.edu.cn:80/teacher/detail?id=993&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "d120fb45e2047f5bc60ac9593ab2fa73ec131f30ec3c0dee0d7d9192573c2648",
+     "quote": "姓名:李之棠 职称:教授"
     }
    ],
    "places_checked": [
@@ -7363,39 +7336,24 @@
    "checked_at": "2026-12-19T21:10:55+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=993&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "d120fb45e2047f5bc60ac9593ab2fa73ec131f30ec3c0dee0d7d9192573c2648",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=993&dp=",
-     "at": "2026-12-19T20:49:29+00:00",
-     "result": "listed",
-     "anchor": "李之棠",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:李之棠职称:教授办公电话:E-mail:lee"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=993&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=993); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"李之棠\" 华中科技大学 计算机 教授 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219032812id_/http://cs.hust.edu.cn:80/teacher/detail?id=993&dp=",
+     "sha256": "d120fb45e2047f5bc60ac9593ab2fa73ec131f30ec3c0dee0d7d9192573c2648",
+     "quote": "姓名:李之棠 职称:教授"
+    }
+   ]
   },
   {
    "pi": "刘景宁",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=994); its field reads 教师主页:无. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. Nothing eligible found.",
    "audited_at": "2026-12-19T21:15:41+00:00",
    "checks": [
     {
@@ -7470,6 +7428,14 @@
      "at": "2026-12-19T21:15:41+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219032112id_/http://cs.hust.edu.cn:80/teacher/detail?id=994&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "fee99e7b13875b596c43402d03e01e5aff70d5bdf3be6b7c016deacdaf9866a8",
+     "quote": "教师主页:无"
     }
    ],
    "places_checked": [
@@ -7482,33 +7448,18 @@
    "checked_at": "2026-12-19T21:15:41+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=994&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "fee99e7b13875b596c43402d03e01e5aff70d5bdf3be6b7c016deacdaf9866a8",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=994&dp=",
-     "at": "2026-12-19T20:43:44+00:00",
-     "result": "listed",
-     "anchor": "刘景宁",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:刘景宁职称:教授办公电话:027-877924"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=994&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=994); its field reads 教师主页:无. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219032112id_/http://cs.hust.edu.cn:80/teacher/detail?id=994&dp=",
+     "sha256": "fee99e7b13875b596c43402d03e01e5aff70d5bdf3be6b7c016deacdaf9866a8",
+     "quote": "教师主页:无"
+    }
+   ]
   },
   {
    "pi": "刘海坤",
@@ -9095,7 +9046,7 @@
    "pi": "孙百勇",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the CS department faculty list (archived copy) where 孙百勇 is listed with no outbound link to a personal page (2025 capture). One web search, '孙百勇 华中科技大学 计算机科学与技术学院 主页', found no homepage for this person.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: 0416075112id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm) which names 孙百勇 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"孙百勇\" 华中科技大学 计算机学院 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:17:44+00:00",
    "checks": [
     {
@@ -9174,10 +9125,10 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250517093045id_/https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
-     "at": "2026-12-22T17:57:16+00:00",
+     "url": "https://web.archive.org/web/20240416075112id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "at": "2026-12-23T18:15:53+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "ab85402df217be1160c711214591348b2c9de3a8dd93b8f1110f8e98aa5056b6",
+     "sha256": "f33401581b5464f6b59c6893a06542317e36065aaaaee1c4259d21b415506016",
      "quote": "孙百勇"
     }
    ],
@@ -9192,12 +9143,12 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
-   "rejected_reason": "Read the CS department faculty list (archived copy) where 孙百勇 is listed with no outbound link to a personal page (2025 capture). One web search, '孙百勇 华中科技大学 计算机科学与技术学院 主页', found no homepage for this person.",
+   "rejected_reason": "Read the CS faculty list page (stored: 0416075112id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm) which names 孙百勇 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"孙百勇\" 华中科技大学 计算机学院 主页, returned no own or lab site for this person. Nothing eligible found.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20250517093045id_/https://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
-     "sha256": "ab85402df217be1160c711214591348b2c9de3a8dd93b8f1110f8e98aa5056b6",
+     "url": "https://web.archive.org/web/20240416075112id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "f33401581b5464f6b59c6893a06542317e36065aaaaee1c4259d21b415506016",
      "quote": "孙百勇"
     }
    ]
@@ -9593,7 +9544,7 @@
    "pi": "童敏",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-22): Read the CS department faculty list (archived 2023 copy) where 童敏 is listed with no outbound link to a personal page; the name is absent from the 2025/2026 lists. One web search, '童敏 华中科技大学 计算机科学与技术学院 主页', found no homepage for this person.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: 233119id_/http://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm) which names 童敏 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"童敏\" 华中科技大学 计算机学院 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T19:56:14+00:00",
    "checks": [
     {
@@ -9672,10 +9623,10 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
-     "at": "2026-12-22T17:57:16+00:00",
+     "url": "https://web.archive.org/web/20221031233119id_/http://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "at": "2026-12-23T18:15:53+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "sha256": "c350e278e8d05b25331ffce1980bf21c67b217c19dbf6386f6832b468114ee88",
      "quote": "童敏"
     }
    ],
@@ -9690,12 +9641,12 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
-   "rejected_reason": "Read the CS department faculty list (archived 2023 copy) where 童敏 is listed with no outbound link to a personal page; the name is absent from the 2025/2026 lists. One web search, '童敏 华中科技大学 计算机科学与技术学院 主页', found no homepage for this person.",
+   "rejected_reason": "Read the CS faculty list page (stored: 233119id_/http://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm) which names 童敏 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"童敏\" 华中科技大学 计算机学院 主页, returned no own or lab site for this person. Nothing eligible found.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20231202085438id_/http://cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
-     "sha256": "1e74dbbc1a5eedd110f928b1026d769009a5fa4ff4c05657442a8bef86f5c22f",
+     "url": "https://web.archive.org/web/20221031233119id_/http://www.cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm",
+     "sha256": "c350e278e8d05b25331ffce1980bf21c67b217c19dbf6386f6832b468114ee88",
      "quote": "童敏"
     }
    ]
@@ -10424,6 +10375,18 @@
      "at": "2026-12-19T20:10:11+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://idc.hust.edu.cn/~kmwen/",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "c64e7824310750af6f9db079b56746e49ee9a15e2f202241e4c7e663ae214db5",
+     "name_quote": "Kunmei Wen Associate Professor",
+     "tie_quote": "Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Own page on the idc.hust.edu.cn lab host; the school profile card prints it as 教师主页. Live capture read today."
     }
    ],
    "places_checked": [
@@ -10436,39 +10399,68 @@
    "checked_at": "2026-12-19T20:10:11+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=921&dp=",
+   "url": "http://idc.hust.edu.cn/~kmwen/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "821e8f89a5f536a6ea6d3d409ad69255de525be8369ded11f108311a8279cdb1",
-   "evidence": {},
+   "sha256": "c64e7824310750af6f9db079b56746e49ee9a15e2f202241e4c7e663ae214db5",
+   "evidence": {
+    "url": "http://idc.hust.edu.cn/~kmwen/",
+    "sha256": "c64e7824310750af6f9db079b56746e49ee9a15e2f202241e4c7e663ae214db5",
+    "source": "web_search_reviewed"
+   },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=921&dp=",
-     "at": "2026-12-19T19:42:55+00:00",
-     "result": "listed",
-     "anchor": "文坤梅",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
+     "source": "web_search_reviewed",
+     "url": "http://idc.hust.edu.cn/~kmwen/",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "c64e7824310750af6f9db079b56746e49ee9a15e2f202241e4c7e663ae214db5",
+     "name_quote": "Kunmei Wen Associate Professor",
+     "tie_quote": "Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Own page on the idc.hust.edu.cn lab host; the school profile card prints it as 教师主页. Live capture read today."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:文坤梅职称:副教授办公电话:027-87544"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page on the idc.hust.edu.cn lab host; the school profile card prints it as 教师主页. Live capture read today.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://cs.hust.edu.cn/teacher/detail?id=921&dp=",
+    "rejected_url": null,
+    "evidence": {}
+   },
+   "verification_quote": "Kunmei Wen Associate Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Kunmei Wen Associate Professor') the full-name verifier cannot match; official source https://web.archive.org/web/20180219033132id_/http://cs.hust.edu.cn:80/teacher/detail?id=921&dp= binds it to the registered person ('教师主页:http://idc.hust.edu.cn/~kmwen'). Own page on the idc.hust.edu.cn lab host; the school profile card prints it as 教师主页. Live capture read today.",
+    "selected_url": "http://idc.hust.edu.cn/~kmwen/",
+    "selected_sha256": "c64e7824310750af6f9db079b56746e49ee9a15e2f202241e4c7e663ae214db5",
+    "name_quote": "Kunmei Wen Associate Professor",
+    "tie_quote": "Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20180219033132id_/http://cs.hust.edu.cn:80/teacher/detail?id=921&dp=",
+     "sha256": "821e8f89a5f536a6ea6d3d409ad69255de525be8369ded11f108311a8279cdb1",
+     "quote": "教师主页:http://idc.hust.edu.cn/~kmwen"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "吴俊军",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=924); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. Nothing eligible found.",
    "audited_at": "2026-12-19T21:15:01+00:00",
    "checks": [
     {
@@ -10548,6 +10540,14 @@
      "capture_url": "https://web.archive.org/web/20180219031831id_/http://cs.hust.edu.cn:80/teacher/detail?id=924&dp=",
      "sha256": "a6800328c45ccb636c76bb0cad792e65752d5c30b19f103103b41af0430461c7",
      "final_url": "https://web.archive.org/web/20180219031831id_/http://cs.hust.edu.cn:80/teacher/detail?id=924&dp="
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219031831id_/http://cs.hust.edu.cn:80/teacher/detail?id=924&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a6800328c45ccb636c76bb0cad792e65752d5c30b19f103103b41af0430461c7",
+     "quote": "姓名:吴俊军 职称:副教授"
     }
    ],
    "places_checked": [
@@ -10559,33 +10559,18 @@
    "checked_at": "2026-12-19T21:15:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=924&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "a6800328c45ccb636c76bb0cad792e65752d5c30b19f103103b41af0430461c7",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=924&dp=",
-     "at": "2026-12-19T20:16:17+00:00",
-     "result": "listed",
-     "anchor": "吴俊军",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:吴俊军职称:副教授办公电话:E-mail:wj"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=924&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=924); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219031831id_/http://cs.hust.edu.cn:80/teacher/detail?id=924&dp=",
+     "sha256": "a6800328c45ccb636c76bb0cad792e65752d5c30b19f103103b41af0430461c7",
+     "quote": "姓名:吴俊军 职称:副教授"
+    }
+   ]
   },
   {
    "pi": "吴松",
@@ -12451,8 +12436,8 @@
   {
    "pi": "许如初",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=942); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"许如初\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T21:42:25+00:00",
    "checks": [
     {
@@ -12527,6 +12512,14 @@
      "at": "2026-12-19T21:42:25+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219032727id_/http://cs.hust.edu.cn:80/teacher/detail?id=942&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c5d09c833da3a70cd8d82d06a20e574475a84ed032c267c7a060e71095fb90e0",
+     "quote": "姓名:许如初 职称:副教授"
     }
    ],
    "places_checked": [
@@ -12539,33 +12532,18 @@
    "checked_at": "2026-12-19T21:42:25+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=942&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "c5d09c833da3a70cd8d82d06a20e574475a84ed032c267c7a060e71095fb90e0",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=942&dp=",
-     "at": "2026-12-19T21:18:56+00:00",
-     "result": "listed",
-     "anchor": "许如初",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:许如初职称:副教授办公电话:137203759"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=942&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=942); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"许如初\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219032727id_/http://cs.hust.edu.cn:80/teacher/detail?id=942&dp=",
+     "sha256": "c5d09c833da3a70cd8d82d06a20e574475a84ed032c267c7a060e71095fb90e0",
+     "quote": "姓名:许如初 职称:副教授"
+    }
+   ]
   },
   {
    "pi": "许向阳",
@@ -13850,8 +13828,8 @@
   {
    "pi": "章勤",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=958); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"章勤\" 华中科技大学 计算机 教授 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:45:10+00:00",
    "checks": [
     {
@@ -13926,6 +13904,14 @@
      "url": "https://orcid.org/0000-0002-7083-8947/person.json",
      "at": "2026-12-19T20:45:10+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219033153id_/http://cs.hust.edu.cn:80/teacher/detail?id=958&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "93f576d0c8c3b158d8ff08a51fe4e474526b9b401bc988a44ed002a62ce56ea9",
+     "quote": "姓名:章勤 职称:教授"
     }
    ],
    "places_checked": [
@@ -13940,33 +13926,18 @@
    "checked_at": "2026-12-19T20:45:10+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=958&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "93f576d0c8c3b158d8ff08a51fe4e474526b9b401bc988a44ed002a62ce56ea9",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=958&dp=",
-     "at": "2026-12-19T20:12:20+00:00",
-     "result": "listed",
-     "anchor": "章勤",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:章勤职称:教授办公电话:E-mail:qzh"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=958&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=958); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"章勤\" 华中科技大学 计算机 教授 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219033153id_/http://cs.hust.edu.cn:80/teacher/detail?id=958&dp=",
+     "sha256": "93f576d0c8c3b158d8ff08a51fe4e474526b9b401bc988a44ed002a62ce56ea9",
+     "quote": "姓名:章勤 职称:教授"
+    }
+   ]
   },
   {
    "pi": "赵峰",
@@ -14231,8 +14202,8 @@
   {
    "pi": "郑强",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=964); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"郑强\" 华中科技大学 计算机 副教授 个人主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:27:26+00:00",
    "checks": [
     {
@@ -14307,6 +14278,14 @@
      "at": "2026-12-19T20:27:26+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219034429id_/http://cs.hust.edu.cn:80/teacher/detail?id=964&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "47738e538ae50aaa9b7372c348f23f6b59ce5ee02451332dbb694c61407c5da1",
+     "quote": "姓名:郑强 职称:副教授"
     }
    ],
    "places_checked": [
@@ -14319,33 +14298,18 @@
    "checked_at": "2026-12-19T20:27:26+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=964&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "47738e538ae50aaa9b7372c348f23f6b59ce5ee02451332dbb694c61407c5da1",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=964&dp=",
-     "at": "2026-12-19T19:55:08+00:00",
-     "result": "listed",
-     "anchor": "郑强",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:郑强职称:副教授办公电话:027875409"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=964&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=964); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"郑强\" 华中科技大学 计算机 副教授 个人主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219034429id_/http://cs.hust.edu.cn:80/teacher/detail?id=964&dp=",
+     "sha256": "47738e538ae50aaa9b7372c348f23f6b59ce5ee02451332dbb694c61407c5da1",
+     "quote": "姓名:郑强 职称:副教授"
+    }
+   ]
   },
   {
    "pi": "郑然",
@@ -14480,8 +14444,8 @@
   {
    "pi": "周功业",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=967); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"周功业\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:58:40+00:00",
    "checks": [
     {
@@ -14556,6 +14520,14 @@
      "at": "2026-12-19T20:58:40+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219033552id_/http://cs.hust.edu.cn:80/teacher/detail?id=967&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "958c0598b9337188b10e97ecc018699a9294b3a7cedeb5e10cc8c58cc2f57684",
+     "quote": "姓名:周功业 职称:教授"
     }
    ],
    "places_checked": [
@@ -14568,39 +14540,24 @@
    "checked_at": "2026-12-19T20:58:40+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=967&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "958c0598b9337188b10e97ecc018699a9294b3a7cedeb5e10cc8c58cc2f57684",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=967&dp=",
-     "at": "2026-12-19T20:27:26+00:00",
-     "result": "listed",
-     "anchor": "周功业",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:周功业职称:教授办公电话:E-mail:gyz"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=967&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=967); its field reads 教师主页 with nothing after it. The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"周功业\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219033552id_/http://cs.hust.edu.cn:80/teacher/detail?id=967&dp=",
+     "sha256": "958c0598b9337188b10e97ecc018699a9294b3a7cedeb5e10cc8c58cc2f57684",
+     "quote": "姓名:周功业 职称:教授"
+    }
+   ]
   },
   {
    "pi": "周时阳",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: 190328133606id_/http://www.cs.hust.edu.cn:80/szdw/szll/6.htm) which names 周时阳 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"周时阳\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T21:50:01+00:00",
    "checks": [
     {
@@ -14680,6 +14637,14 @@
      "capture_url": "https://web.archive.org/web/20210619163101id_/http://cs.hust.edu.cn/szdw/szll/6.htm",
      "sha256": "f4c9e4db54bfaa79881325dcc8da35dabc6f52ec4c28427512132179141f43b3",
      "final_url": "https://web.archive.org/web/20210619163101id_/http://cs.hust.edu.cn/szdw/szll/6.htm"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190328133606id_/http://www.cs.hust.edu.cn:80/szdw/szll/6.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4e651ea31823ccb70b06ddfb8fbefb0d0c26115c7dff3d05faf30ad3de5d1743",
+     "quote": "周时阳"
     }
    ],
    "places_checked": [
@@ -14691,33 +14656,18 @@
    "checked_at": "2026-12-19T21:50:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.cs.hust.edu.cn/szdw/szll/5.htm",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.cs.hust.edu.cn/szdw/szll/5.htm",
-   "sha256": "5e08745dcd99e4686de1273f6ae190fd0cbcea287311d21379e08f8f26b66c26",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://www.cs.hust.edu.cn/szdw/szll/5.htm",
-     "at": "2026-12-19T21:17:39+00:00",
-     "result": "listed",
-     "anchor": "周时阳",
-     "on": "https://www.cs.hust.edu.cn/szdw/szll/5.htm",
-     "sha256": "5e08745dcd99e4686de1273f6ae190fd0cbcea287311d21379e08f8f26b66c26",
-     "capture_url": "https://web.archive.org/web/20200206003520id_/http://www.cs.hust.edu.cn:80/szdw/szll/5.htm"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "_jianguo@hust.edu.cn周时阳副教授zshiyang@hust.edu"
+   "rejected_url": "http://www.cs.hust.edu.cn/szdw/szll/5.htm",
+   "rejected_reason": "Read the CS faculty list page (stored: 190328133606id_/http://www.cs.hust.edu.cn:80/szdw/szll/6.htm) which names 周时阳 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"周时阳\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190328133606id_/http://www.cs.hust.edu.cn:80/szdw/szll/6.htm",
+     "sha256": "4e651ea31823ccb70b06ddfb8fbefb0d0c26115c7dff3d05faf30ad3de5d1743",
+     "quote": "周时阳"
+    }
+   ]
   },
   {
    "pi": "周英飚",
@@ -15111,8 +15061,8 @@
   {
    "pi": "祝建华",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: 200206003520id_/http://www.cs.hust.edu.cn:80/szdw/szll/5.htm) which names 祝建华 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"祝建华\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T21:24:47+00:00",
    "checks": [
     {
@@ -15192,6 +15142,14 @@
      "capture_url": "https://web.archive.org/web/20200206003520id_/http://www.cs.hust.edu.cn:80/szdw/szll/5.htm",
      "sha256": "5e08745dcd99e4686de1273f6ae190fd0cbcea287311d21379e08f8f26b66c26",
      "final_url": "https://web.archive.org/web/20200206003520id_/http://www.cs.hust.edu.cn:80/szdw/szll/5.htm"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20200206003520id_/http://www.cs.hust.edu.cn:80/szdw/szll/5.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5e08745dcd99e4686de1273f6ae190fd0cbcea287311d21379e08f8f26b66c26",
+     "quote": "祝建华"
     }
    ],
    "places_checked": [
@@ -15202,38 +15160,18 @@
    "checked_at": "2026-12-19T21:24:46+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/szdw/szll/jxzx.htm",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/szdw/szll/jxzx.htm",
-   "sha256": "6b9a050b6dcea74236d55eab4ca44aa6fba1336ff71e7fb69dbb0dd03717080d",
-   "evidence": {
-    "url": "http://cs.hust.edu.cn/szdw/szll/jxzx.htm",
-    "sha256": "6b9a050b6dcea74236d55eab4ca44aa6fba1336ff71e7fb69dbb0dd03717080d",
-    "quote": "程师 oyy@whty.com.cn 孙百勇 副教授 027-87543785 sunbaiy@hust.edu.cn 祝建华 副教授 zhujianhua@hust.edu.cn 共8条 1/1 首页 上页 下页 尾页 教学中心 Directo",
-    "capture_url": "https://web.archive.org/web/20210619150125id_/http://cs.hust.edu.cn/szdw/szll/jxzx.htm"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/szdw/szll/jxzx.htm",
-     "at": "2026-12-19T20:22:15+00:00",
-     "result": "listed",
-     "anchor": "祝建华",
-     "on": "https://cs.hust.edu.cn/szdw/szll/jxzx.htm",
-     "sha256": "6b9a050b6dcea74236d55eab4ca44aa6fba1336ff71e7fb69dbb0dd03717080d",
-     "capture_url": "https://web.archive.org/web/20210619150125id_/http://cs.hust.edu.cn/szdw/szll/jxzx.htm"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "5sunbaiy@hust.edu.cn祝建华副教授zhujianhua@hust.e"
+   "rejected_url": "http://cs.hust.edu.cn/szdw/szll/jxzx.htm",
+   "rejected_reason": "Read the CS faculty list page (stored: 200206003520id_/http://www.cs.hust.edu.cn:80/szdw/szll/5.htm) which names 祝建华 with no homepage address printed. No faculty.hust.edu.cn address is printed for this name. One web search, query \"祝建华\" 华中科技大学 计算机 主页, returned no own or lab site for this person. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20200206003520id_/http://www.cs.hust.edu.cn:80/szdw/szll/5.htm",
+     "sha256": "5e08745dcd99e4686de1273f6ae190fd0cbcea287311d21379e08f8f26b66c26",
+     "quote": "祝建华"
+    }
+   ]
   },
   {
    "pi": "邹德清",
@@ -15387,7 +15325,7 @@
    "pi": "邹复好",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list and the platform address http://faculty.hust.edu.cn/zoufuhao/zh_CN/index.htm: the archived copy says the page does not exist or is not published. One web search, \"邹复好 华中科技大学 计算机学院 主页\", returned a lab address (iec.cs.hust.edu.cn) that this tool refuses (robots), and its snippet did not name him, so nothing proven.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CS faculty list page (stored: eb/20210619154459id_/http://cs.hust.edu.cn/szdw/szll/mts.htm) which names 邹复好 with no homepage address printed. Its faculty.hust.edu.cn/zoufuhao address (Wayback 2024-12-14 capture) reads 你访问的主页不存在或没有上线发布. One web search, query \"邹复好\" 华中科技大学 主页, returned no own or lab site for this person. Nothing eligible found.",
    "audited_at": "2026-12-19T20:15:22+00:00",
    "checks": [
     {
@@ -15436,19 +15374,19 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20241214173904id_/http://faculty.hust.edu.cn/zoufuhao/zh_CN/index.htm",
-     "at": "2026-12-23T16:24:10+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "6bbcc0ac97b4e62916febb5da00b317931ffd84ba336af12420fd6c1d1a2c1d6",
-     "quote": "你访问的主页不存在或没有上线发布"
-    },
-    {
-     "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20210619154459id_/http://cs.hust.edu.cn/szdw/szll/mts.htm",
-     "at": "2026-12-23T16:24:10+00:00",
+     "at": "2026-12-23T18:15:53+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "dd8c84af81cb1864b4ad48a4bad2314decf568c2f1264b81c178d93e2210ad21",
      "quote": "邹复好"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241214173904id_/http://faculty.hust.edu.cn/zoufuhao/zh_CN/index.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6bbcc0ac97b4e62916febb5da00b317931ffd84ba336af12420fd6c1d1a2c1d6",
+     "quote": "你访问的主页不存在或没有上线发布"
     }
    ],
    "places_checked": [
@@ -15462,17 +15400,17 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the CS faculty list and the platform address http://faculty.hust.edu.cn/zoufuhao/zh_CN/index.htm: the archived copy says the page does not exist or is not published. One web search, \"邹复好 华中科技大学 计算机学院 主页\", returned a lab address (iec.cs.hust.edu.cn) that this tool refuses (robots), and its snippet did not name him, so nothing proven.",
+   "rejected_reason": "Read the CS faculty list page (stored: eb/20210619154459id_/http://cs.hust.edu.cn/szdw/szll/mts.htm) which names 邹复好 with no homepage address printed. Its faculty.hust.edu.cn/zoufuhao address (Wayback 2024-12-14 capture) reads 你访问的主页不存在或没有上线发布. One web search, query \"邹复好\" 华中科技大学 主页, returned no own or lab site for this person. Nothing eligible found.",
    "review_sources": [
-    {
-     "url": "https://web.archive.org/web/20241214173904id_/http://faculty.hust.edu.cn/zoufuhao/zh_CN/index.htm",
-     "sha256": "6bbcc0ac97b4e62916febb5da00b317931ffd84ba336af12420fd6c1d1a2c1d6",
-     "quote": "你访问的主页不存在或没有上线发布"
-    },
     {
      "url": "https://web.archive.org/web/20210619154459id_/http://cs.hust.edu.cn/szdw/szll/mts.htm",
      "sha256": "dd8c84af81cb1864b4ad48a4bad2314decf568c2f1264b81c178d93e2210ad21",
      "quote": "邹复好"
+    },
+    {
+     "url": "https://web.archive.org/web/20241214173904id_/http://faculty.hust.edu.cn/zoufuhao/zh_CN/index.htm",
+     "sha256": "6bbcc0ac97b4e62916febb5da00b317931ffd84ba336af12420fd6c1d1a2c1d6",
+     "quote": "你访问的主页不存在或没有上线发布"
     }
    ]
   },
@@ -15616,8 +15554,8 @@
   {
    "pi": "章衡",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=1023); its field reads 教师主页:https://www.researchgate.net/profile/Heng_Zhang8 (a ResearchGate page, not eligible). The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"章衡\" OR \"Heng Zhang\" 华中科技大学 计算机 知识表示 个人主页, returned no own or lab site for this person. A search hit suggests he is now at another university (Tianjin), not verified. Nothing eligible found.",
    "audited_at": "2026-12-19T22:11:26+00:00",
    "checks": [
     {
@@ -15692,6 +15630,14 @@
      "at": "2026-12-19T22:11:26+00:00",
      "result": "wayback_only_host",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180219033431id_/http://cs.hust.edu.cn:80/teacher/detail?id=1023&dp=",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ad6d5649d2b0c9f56208a399080caac52b36e872e26d8743a48a4920e6d8a841",
+     "quote": "姓名:章衡 职称:副教授"
     }
    ],
    "places_checked": [
@@ -15704,33 +15650,18 @@
    "checked_at": "2026-12-19T22:11:26+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://cs.hust.edu.cn/teacher/detail?id=1023&dp=",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cs.hust.edu.cn/teacher/index?",
-   "sha256": "ad6d5649d2b0c9f56208a399080caac52b36e872e26d8743a48a4920e6d8a841",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://cs.hust.edu.cn/teacher/detail?id=1023&dp=",
-     "at": "2026-12-19T22:01:15+00:00",
-     "result": "listed",
-     "anchor": "章衡",
-     "on": "https://cs.hust.edu.cn/teacher/index?",
-     "sha256": "d2608b886f78ddea8bd1ca9a178a128956cb19e6765cef41f87e5af7c032316a",
-     "capture_url": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index?"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": ">师资队伍>师资力量>师资一览登陆姓名:章衡职称:副教授办公电话:027-87544"
+   "rejected_url": "http://cs.hust.edu.cn/teacher/detail?id=1023&dp=",
+   "rejected_reason": "Read the school profile card (Wayback 2018-02-19 capture of cs.hust.edu.cn/teacher/detail?id=1023); its field reads 教师主页:https://www.researchgate.net/profile/Heng_Zhang8 (a ResearchGate page, not eligible). The CS faculty list pages read print no faculty.hust.edu.cn address for this name; the PI basis cites no ORCID record. One web search, query \"章衡\" OR \"Heng Zhang\" 华中科技大学 计算机 知识表示 个人主页, returned no own or lab site for this person. A search hit suggests he is now at another university (Tianjin), not verified. Nothing eligible found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180219033431id_/http://cs.hust.edu.cn:80/teacher/detail?id=1023&dp=",
+     "sha256": "ad6d5649d2b0c9f56208a399080caac52b36e872e26d8743a48a4920e6d8a841",
+     "quote": "姓名:章衡 职称:副教授"
+    }
+   ]
   },
   {
    "pi": "于东晓",
@@ -17315,7 +17246,7 @@
    "pi": "彭薇",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card and faculty list pages (https://web.archive.org/web/20260215030748id_/http://cse.hust.edu.cn/info/1187/3679.htm); no outbound homepage link on them. One web search, \"彭薇 华中科技大学 网络空间安全学院 个人主页\" (or close wording), found no personal or lab site for this person. faculty.hust.edu.cn address not printed on the official pages, so not guessed.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the cyber-school 教授 list page (Wayback 2023-03-08), which names 彭薇 among the school's own teachers and prints no address. One web search, query \"Wei Peng\" 彭薇 华中科技大学 网络空间安全学院 主页, returned no own or lab site for this person. ",
    "audited_at": "2026-12-19T21:44:21+00:00",
    "checks": [
     {
@@ -17373,10 +17304,10 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260215030748id_/http://cse.hust.edu.cn/info/1187/3679.htm",
-     "at": "2026-12-23T16:24:10+00:00",
+     "url": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm",
+     "at": "2026-12-23T18:15:53+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "a1abe946fa5f4a5151f0e3cc9ab1f87836a6df17bab4f415eef23626f7b1bc15",
+     "sha256": "ef6f7da01e7e12ac46549dbf400d8fa8108cf8d4cfe3c6d0bcf5b677151c63c2",
      "quote": "彭薇"
     }
    ],
@@ -17394,11 +17325,11 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the school profile card and faculty list pages (https://web.archive.org/web/20260215030748id_/http://cse.hust.edu.cn/info/1187/3679.htm); no outbound homepage link on them. One web search, \"彭薇 华中科技大学 网络空间安全学院 个人主页\" (or close wording), found no personal or lab site for this person. faculty.hust.edu.cn address not printed on the official pages, so not guessed.",
+   "rejected_reason": "Read the cyber-school 教授 list page (Wayback 2023-03-08), which names 彭薇 among the school's own teachers and prints no address. One web search, query \"Wei Peng\" 彭薇 华中科技大学 网络空间安全学院 主页, returned no own or lab site for this person. ",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20260215030748id_/http://cse.hust.edu.cn/info/1187/3679.htm",
-     "sha256": "a1abe946fa5f4a5151f0e3cc9ab1f87836a6df17bab4f415eef23626f7b1bc15",
+     "url": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm",
+     "sha256": "ef6f7da01e7e12ac46549dbf400d8fa8108cf8d4cfe3c6d0bcf5b677151c63c2",
      "quote": "彭薇"
     }
    ]
@@ -17406,8 +17337,8 @@
   {
    "pi": "尤新革",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the EIC list page naming 尤新革 and the bmal.hust.edu.cn lab site (live today: home page and the 指导教师 page). The lab page lists him first among six advisers but nowhere says he heads or leads the lab, and its 个人主页 links go to profile entries on the lab host, so the lab does not count under the leader rule. The row's old bmal.hust.edu.cn/info/1005/1091.htm now returns 404. One web search, query \"Xinge You\" Huazhong University of Science and Technology bmal homepage, returned no own or lab site for this person. ",
    "audited_at": "2026-12-19T21:20:31+00:00",
    "checks": [
     {
@@ -17477,6 +17408,22 @@
      "capture_url": "https://web.archive.org/web/20250712183026id_/http://bmal.hust.edu.cn/info/1005/1091.htm",
      "sha256": "b4e9939e68804d8ae8a337e90453889c84c1178921f8bdbf63260979c708a42c",
      "final_url": "https://web.archive.org/web/20250712183026id_/http://bmal.hust.edu.cn/info/1005/1091.htm"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://eic.hust.edu.cn/xygk/szdw/xxgcx.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f20c3ce3c2a05bd16261a08eef57ba03c38ffecf34a4cbe8c70a96d62cf798f7",
+     "quote": "尤新革"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://bmal.hust.edu.cn/t_kytd_zdjs.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0709a0267297d650e6f850693e5316703dfd3ac8fe8de1e7f3053b7d3678ee58",
+     "quote": "尤新革 博士、二级教授、博士生导师"
     }
    ],
    "places_checked": [
@@ -17487,48 +17434,23 @@
    "checked_at": "2026-12-19T21:20:31+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://bmal.hust.edu.cn/info/1005/1091.htm",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.hust.edu.cn/szdw/jcxkpt.htm",
-   "sha256": "b4e9939e68804d8ae8a337e90453889c84c1178921f8bdbf63260979c708a42c",
-   "evidence": {
-    "url": "http://bmal.hust.edu.cn/info/1005/1091.htm",
-    "sha256": "b4e9939e68804d8ae8a337e90453889c84c1178921f8bdbf63260979c708a42c",
-    "quote": "尤新革-数据科学与计算机视觉实验室 数据科学与计算机视觉实验室 首页 科研团队 指导教师 研究生 研究与开发 理论研究 工程应",
-    "capture_url": "https://web.archive.org/web/20250712183026id_/http://bmal.hust.edu.cn/info/1005/1091.htm"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "http://bmal.hust.edu.cn/info/1005/1091.htm",
+   "rejected_reason": "Read the EIC list page naming 尤新革 and the bmal.hust.edu.cn lab site (live today: home page and the 指导教师 page). The lab page lists him first among six advisers but nowhere says he heads or leads the lab, and its 个人主页 links go to profile entries on the lab host, so the lab does not count under the leader rule. The row's old bmal.hust.edu.cn/info/1005/1091.htm now returns 404. One web search, query \"Xinge You\" Huazhong University of Science and Technology bmal homepage, returned no own or lab site for this person. ",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
     {
-     "source": "department_listing_link",
-     "url": "http://bmal.hust.edu.cn/info/1005/1091.htm",
-     "at": "2026-12-19T21:05:51+00:00",
-     "result": "listed",
-     "anchor": "尤新革",
-     "on": "https://cse.hust.edu.cn/szdw/jcxkpt.htm",
-     "sha256": "b9a7c77008dee01962fd01962089890cff6411050b81b51e8c18ea5dfc7e8473",
-     "capture_url": "https://web.archive.org/web/20260825135029id_/https://cse.hust.edu.cn/szdw/jcxkpt.htm"
+     "url": "https://eic.hust.edu.cn/xygk/szdw/xxgcx.htm",
+     "sha256": "f20c3ce3c2a05bd16261a08eef57ba03c38ffecf34a4cbe8c70a96d62cf798f7",
+     "quote": "尤新革"
     },
     {
-     "source": "department_listing_link",
-     "url": "http://bmal.hust.edu.cn/info/1005/1091.htm",
-     "at": "2026-12-19T21:05:51+00:00",
-     "result": "listed",
-     "anchor": "尤新革",
-     "on": "https://cse.hust.edu.cn/szdw/js.htm",
-     "sha256": "ef6f7da01e7e12ac46549dbf400d8fa8108cf8d4cfe3c6d0bcf5b677151c63c2",
-     "capture_url": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm"
+     "url": "http://bmal.hust.edu.cn/t_kytd_zdjs.htm",
+     "sha256": "0709a0267297d650e6f850693e5316703dfd3ac8fe8de1e7f3053b7d3678ee58",
+     "quote": "尤新革 博士、二级教授、博士生导师"
     }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "﻿尤新革-数据科学与计算机视觉实验室数据科学与计"
+   ]
   },
   {
    "pi": "邓磊",
@@ -17799,8 +17721,8 @@
   {
    "pi": "邹雪城",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the integrated-circuits school list page naming 邹雪城 (and the school's info/1266/2252.htm profile page, which the audit judged a profile card, not a site); no personal or lab address printed. One web search, query \"邹雪城\" 华中科技大学 集成电路 主页 实验室, returned no own or lab site for this person. ",
    "audited_at": "2026-12-19T22:16:46+00:00",
    "checks": [
     {
@@ -17878,6 +17800,14 @@
      "capture_url": "https://web.archive.org/web/20200204234809id_/http://oei.hust.edu.cn:80/info/1127/1353.htm",
      "sha256": "57c7914cbcbdc9c573dfbb2696a7131675cbd4f12c89a28a24dfcf24d72bcc8f",
      "final_url": "https://web.archive.org/web/20200204234809id_/http://oei.hust.edu.cn:80/info/1127/1353.htm"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ic.hust.edu.cn/szdw/jcdlkxygcx.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "8a204d19db9f7e40f8b8e794325593b7630a06828c52a629ff6169c2037d6a2c",
+     "quote": "邹雪城"
     }
    ],
    "places_checked": [
@@ -17889,43 +17819,24 @@
    "checked_at": "2026-12-19T22:16:46+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://ic.hust.edu.cn/info/1266/2252.htm",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.hust.edu.cn/szdw/jcxkpt.htm",
-   "sha256": "db470df99f09962837cb994eda0c1deb9088387eb4cfcae228419b8ce72d7e19",
-   "evidence": {
-    "url": "https://ic.hust.edu.cn/info/1266/2252.htm",
-    "sha256": "db470df99f09962837cb994eda0c1deb9088387eb4cfcae228419b8ce72d7e19",
-    "quote": "邹雪城 首页 新闻速递 学术交流 视频展示 “芯”·人物·故事 学院概况 学院简介 历史沿革 领导关怀 现任领导 行政办公 学"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://ic.hust.edu.cn/info/1266/2252.htm",
-     "at": "2026-12-19T22:09:35+00:00",
-     "result": "listed",
-     "anchor": "邹雪城",
-     "on": "https://cse.hust.edu.cn/szdw/jcxkpt.htm",
-     "sha256": "b9a7c77008dee01962fd01962089890cff6411050b81b51e8c18ea5dfc7e8473",
-     "capture_url": "https://web.archive.org/web/20260825135029id_/https://cse.hust.edu.cn/szdw/jcxkpt.htm"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "﻿邹雪城首页新闻速递学术交流视频展示“芯”·人物"
+   "rejected_url": "https://ic.hust.edu.cn/info/1266/2252.htm",
+   "rejected_reason": "Read the integrated-circuits school list page naming 邹雪城 (and the school's info/1266/2252.htm profile page, which the audit judged a profile card, not a site); no personal or lab address printed. One web search, query \"邹雪城\" 华中科技大学 集成电路 主页 实验室, returned no own or lab site for this person. ",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ic.hust.edu.cn/szdw/jcdlkxygcx.htm",
+     "sha256": "8a204d19db9f7e40f8b8e794325593b7630a06828c52a629ff6169c2037d6a2c",
+     "quote": "邹雪城"
+    }
+   ]
   },
   {
    "pi": "李凤华",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CYBER faculty lists; the official list links http://people.ucas.ac.cn/~lifenghua66, which this tool refuses (robots), and no archived copy is sought for a robots-excluded host. The page is on a UCAS host and is not shown to name HUST.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): The cyber-school list page (Wayback 2023-03-08) names 李凤华 only under 外聘教师 (adjunct), and the official link printed is people.ucas.ac.cn/~lifenghua66 (a page at the Chinese Academy of Sciences). page.py refused that host today (robots/opt-out), so it was not fetched, and it would not be a HUST site in any case. No search run: the refusal and the other-institution site settle it. ",
    "audited_at": "2026-12-19T21:06:38+00:00",
    "checks": [
     {
@@ -17995,10 +17906,10 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240303120154id_/http://cse.hust.edu.cn/szdw/jcxkpt.htm",
-     "at": "2026-12-23T16:24:10+00:00",
+     "url": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm",
+     "at": "2026-12-23T18:15:53+00:00",
      "result": "reviewed_host_blocked_by_robots",
-     "sha256": "9fcf5f063d98d75376e8299dbdfbc03f2b2755e82cc180f42bf40f7c845cffb4",
+     "sha256": "ef6f7da01e7e12ac46549dbf400d8fa8108cf8d4cfe3c6d0bcf5b677151c63c2",
      "quote": "李凤华"
     }
    ],
@@ -18014,11 +17925,11 @@
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the CYBER faculty lists; the official list links http://people.ucas.ac.cn/~lifenghua66, which this tool refuses (robots), and no archived copy is sought for a robots-excluded host. The page is on a UCAS host and is not shown to name HUST.",
+   "rejected_reason": "The cyber-school list page (Wayback 2023-03-08) names 李凤华 only under 外聘教师 (adjunct), and the official link printed is people.ucas.ac.cn/~lifenghua66 (a page at the Chinese Academy of Sciences). page.py refused that host today (robots/opt-out), so it was not fetched, and it would not be a HUST site in any case. No search run: the refusal and the other-institution site settle it. ",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20240303120154id_/http://cse.hust.edu.cn/szdw/jcxkpt.htm",
-     "sha256": "9fcf5f063d98d75376e8299dbdfbc03f2b2755e82cc180f42bf40f7c845cffb4",
+     "url": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm",
+     "sha256": "ef6f7da01e7e12ac46549dbf400d8fa8108cf8d4cfe3c6d0bcf5b677151c63c2",
      "quote": "李凤华"
     }
    ]
@@ -18700,8 +18611,8 @@
   {
    "pi": "胡汉平",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the AIA profile page for 胡汉平 (Wayback 2019-12-08 capture of aia.hust.edu.cn/info/1150/3452.htm), a school profile card, no personal address. One web search, query \"胡汉平\" 华中科技大学 人工智能与自动化学院 主页, returned no own or lab site for this person. ",
    "audited_at": "2026-12-19T21:21:01+00:00",
    "checks": [
     {
@@ -18771,6 +18682,14 @@
      "capture_url": "https://web.archive.org/web/20191208215604id_/http://aia.hust.edu.cn/info/1150/3452.htm",
      "sha256": "598ac69b869c1c4b29f203ccb463b29b4519ea8e98301c0f7bf15b5ad97b8751",
      "final_url": "https://web.archive.org/web/20191208215604id_/http://aia.hust.edu.cn/info/1150/3452.htm"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20191208215604id_/http://aia.hust.edu.cn/info/1150/3452.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "598ac69b869c1c4b29f203ccb463b29b4519ea8e98301c0f7bf15b5ad97b8751",
+     "quote": "胡汉平"
     }
    ],
    "places_checked": [
@@ -18781,48 +18700,18 @@
    "checked_at": "2026-12-19T21:21:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://aia.hust.edu.cn/info/1150/3452.htm",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.hust.edu.cn/szdw/jcxkpt.htm",
-   "sha256": "598ac69b869c1c4b29f203ccb463b29b4519ea8e98301c0f7bf15b5ad97b8751",
-   "evidence": {
-    "url": "http://aia.hust.edu.cn/info/1150/3452.htm",
-    "sha256": "598ac69b869c1c4b29f203ccb463b29b4519ea8e98301c0f7bf15b5ad97b8751",
-    "quote": "胡汉平-人工智能与自动化学院 您好，欢迎来到华中科技大学人工智能与自动化学院官网！ 联系我们 | English 标题 关键字",
-    "capture_url": "https://web.archive.org/web/20191208215604id_/http://aia.hust.edu.cn/info/1150/3452.htm"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://aia.hust.edu.cn/info/1150/3452.htm",
-     "at": "2026-12-19T21:06:38+00:00",
-     "result": "listed",
-     "anchor": "胡汉平",
-     "on": "https://cse.hust.edu.cn/szdw/jcxkpt.htm",
-     "sha256": "9fcf5f063d98d75376e8299dbdfbc03f2b2755e82cc180f42bf40f7c845cffb4",
-     "capture_url": "https://web.archive.org/web/20240303120154id_/http://cse.hust.edu.cn/szdw/jcxkpt.htm"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "http://aia.hust.edu.cn/info/1150/3452.htm",
-     "at": "2026-12-19T21:06:38+00:00",
-     "result": "listed",
-     "anchor": "胡汉平",
-     "on": "https://cse.hust.edu.cn/szdw/js.htm",
-     "sha256": "ef6f7da01e7e12ac46549dbf400d8fa8108cf8d4cfe3c6d0bcf5b677151c63c2",
-     "capture_url": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "﻿胡汉平-人工智能与自动化学院您好，欢迎来到华中"
+   "rejected_url": "http://aia.hust.edu.cn/info/1150/3452.htm",
+   "rejected_reason": "Read the AIA profile page for 胡汉平 (Wayback 2019-12-08 capture of aia.hust.edu.cn/info/1150/3452.htm), a school profile card, no personal address. One web search, query \"胡汉平\" 华中科技大学 人工智能与自动化学院 主页, returned no own or lab site for this person. ",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20191208215604id_/http://aia.hust.edu.cn/info/1150/3452.htm",
+     "sha256": "598ac69b869c1c4b29f203ccb463b29b4519ea8e98301c0f7bf15b5ad97b8751",
+     "quote": "胡汉平"
+    }
+   ]
   },
   {
    "pi": "柯昌剑",
@@ -18936,8 +18825,8 @@
   {
    "pi": "段金桥",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the maths-school profile page for 段金桥 (live today; its 个人主页 field gives only mathcenter.hust.edu.cn) and his own jqduan.github.io, whose current post reads Executive Dean, School of Sciences, Great Bay University: the site names no HUST post, so it does not count here. One web search, query \"Jinqiao Duan\" Huazhong University of Science and Technology homepage, returned no own or lab site for this person. ",
    "audited_at": "2026-12-19T21:06:21+00:00",
    "checks": [
     {
@@ -19005,6 +18894,22 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "264b2f753f719fc90920e1a900411e34be2e449b58a88dd6a7fdeb278f4b7cf4"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://maths.hust.edu.cn/info/1094/2645.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "264b2f753f719fc90920e1a900411e34be2e449b58a88dd6a7fdeb278f4b7cf4",
+     "quote": "段金桥"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://jqduan.github.io/",
+     "at": "2026-12-23T18:15:53+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "3485561b4e720aecdd3a6d70acd8bf3803591b615352dcad08532b553e82a74b",
+     "quote": "Executive Dean, School of Sciences, Great Bay University"
     }
    ],
    "places_checked": [
@@ -19015,53 +18920,29 @@
    "checked_at": "2026-12-19T21:06:21+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://maths.hust.edu.cn/info/1094/2645.htm",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.hust.edu.cn/szdw/jcxkpt.htm",
-   "sha256": "264b2f753f719fc90920e1a900411e34be2e449b58a88dd6a7fdeb278f4b7cf4",
-   "evidence": {
-    "url": "http://maths.hust.edu.cn/info/1094/2645.htm",
-    "sha256": "264b2f753f719fc90920e1a900411e34be2e449b58a88dd6a7fdeb278f4b7cf4",
-    "quote": "段金桥-华中科技大学数学与统计学院 教师信息预览 学院主页 姓名： 段金桥 性别： 男 出生日期： 职位： 教授 电话： 02"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "http://maths.hust.edu.cn/info/1094/2645.htm",
+   "rejected_reason": "Read the maths-school profile page for 段金桥 (live today; its 个人主页 field gives only mathcenter.hust.edu.cn) and his own jqduan.github.io, whose current post reads Executive Dean, School of Sciences, Great Bay University: the site names no HUST post, so it does not count here. One web search, query \"Jinqiao Duan\" Huazhong University of Science and Technology homepage, returned no own or lab site for this person. ",
+   "reason_type": "other_institution",
+   "review_sources": [
     {
-     "source": "department_listing_link",
      "url": "http://maths.hust.edu.cn/info/1094/2645.htm",
-     "at": "2026-12-19T21:05:12+00:00",
-     "result": "listed",
-     "anchor": "段金桥",
-     "on": "https://cse.hust.edu.cn/szdw/jcxkpt.htm",
-     "sha256": "b9a7c77008dee01962fd01962089890cff6411050b81b51e8c18ea5dfc7e8473",
-     "capture_url": "https://web.archive.org/web/20260825135029id_/https://cse.hust.edu.cn/szdw/jcxkpt.htm"
+     "sha256": "264b2f753f719fc90920e1a900411e34be2e449b58a88dd6a7fdeb278f4b7cf4",
+     "quote": "段金桥"
     },
     {
-     "source": "department_listing_link",
-     "url": "http://maths.hust.edu.cn/info/1094/2645.htm",
-     "at": "2026-12-19T21:05:12+00:00",
-     "result": "listed",
-     "anchor": "段金桥",
-     "on": "https://cse.hust.edu.cn/szdw/js.htm",
-     "sha256": "ef6f7da01e7e12ac46549dbf400d8fa8108cf8d4cfe3c6d0bcf5b677151c63c2",
-     "capture_url": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm"
+     "url": "https://jqduan.github.io/",
+     "sha256": "3485561b4e720aecdd3a6d70acd8bf3803591b615352dcad08532b553e82a74b",
+     "quote": "Executive Dean, School of Sciences, Great Bay University"
     }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "﻿段金桥-华中科技大学数学与统计学院教师信息预览"
+   ]
   },
   {
    "pi": "裴小兵",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.hust.edu.cn/szdw/jcxkpt.htm: ok_wayback; department_listing https://cse.hust.edu.cn/szdw/js.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/peixiaobing/zh_CN/index/1489355/list/index.htm: off_limits; school_profile http://cse.hust.edu.cn/info/1101/2050.htm: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:22:06+00:00",
    "checks": [
     {
@@ -19114,6 +18995,18 @@
      "url": null,
      "at": "2026-12-19T21:22:06+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260713151711id_/http://faculty.hust.edu.cn/peixiaobing/zh_CN/index/1489355/list/index.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "cfc5371ef03192fb628f3bffef658d88e464aca33910d0e668ce99401bfe0bcd",
+     "name_quote": "裴小兵 教授",
+     "tie_quote": "所在单位： 软件学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Audit fix: his own faculty.hust.edu.cn homepage (Wayback copy 2026-07-13) names him and his unit; the software-school list page names him."
     }
    ],
    "places_checked": [
@@ -19124,11 +19017,58 @@
    "checked_at": "2026-12-19T21:22:06+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260713151711id_/http://faculty.hust.edu.cn/peixiaobing/zh_CN/index/1489355/list/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "cfc5371ef03192fb628f3bffef658d88e464aca33910d0e668ce99401bfe0bcd",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260713151711id_/http://faculty.hust.edu.cn/peixiaobing/zh_CN/index/1489355/list/index.htm",
+    "sha256": "cfc5371ef03192fb628f3bffef658d88e464aca33910d0e668ce99401bfe0bcd",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260713151711id_/http://faculty.hust.edu.cn/peixiaobing/zh_CN/index/1489355/list/index.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "cfc5371ef03192fb628f3bffef658d88e464aca33910d0e668ce99401bfe0bcd",
+     "name_quote": "裴小兵 教授",
+     "tie_quote": "所在单位： 软件学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Audit fix: his own faculty.hust.edu.cn homepage (Wayback copy 2026-07-13) names him and his unit; the software-school list page names him."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Audit fix: his own faculty.hust.edu.cn homepage (Wayback copy 2026-07-13) names him and his unit; the software-school list page names him.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "裴小兵 教授",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('裴小兵 教授') the full-name verifier cannot match; official source https://sse.hust.edu.cn/szdw1/js_yjy.htm binds it to the registered person ('裴小兵'). Audit fix: his own faculty.hust.edu.cn homepage (Wayback copy 2026-07-13) names him and his unit; the software-school list page names him.",
+    "selected_url": "https://web.archive.org/web/20260713151711id_/http://faculty.hust.edu.cn/peixiaobing/zh_CN/index/1489355/list/index.htm",
+    "selected_sha256": "cfc5371ef03192fb628f3bffef658d88e464aca33910d0e668ce99401bfe0bcd",
+    "name_quote": "裴小兵 教授",
+    "tie_quote": "所在单位： 软件学院",
+    "binding_source": {
+     "url": "https://sse.hust.edu.cn/szdw1/js_yjy.htm",
+     "sha256": "9fb713b05bc01796828281751ca7082bee76ae37e4a2de75c2305de870fb685f",
+     "quote": "裴小兵"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "薛志东",
@@ -20993,8 +20933,8 @@
   {
    "pi": "靳榕",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile card (cse.hust.edu.cn/info/1128/2399.htm) and the faculty list: no outbound homepage. One web search, \"靳榕 华中科技大学 网络空间安全学院 个人主页\", found only a card for him inside the 6G research centre site (cse-sinclab.hust.edu.cn/info/1014/1036.htm), a centre he is not shown to lead, so it does not count.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-19T21:26:38+00:00",
    "checks": [
     {
@@ -21040,6 +20980,18 @@
      "url": "https://orcid.org/0000-0001-7817-2812/person.json",
      "at": "2026-12-19T21:26:38+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cse-sinclab.hust.edu.cn/tdythyw/info/1014/1025.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "64355356066ca85fc0e22d9ed3be327f2e52d6904ac8a07efcd18cdb2ec49357",
+     "name_quote": "Rong Jin Associate Professor",
+     "tie_quote": "School of Cyber Science and Engineering Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): His own personal page (first-person: \"join our research group\") on the 6G research-center host, naming his post here; the cyber-school list names 靳榕."
     }
    ],
    "places_checked": [
@@ -21052,18 +21004,58 @@
    "checked_at": "2026-12-19T21:26:38+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the school profile card (cse.hust.edu.cn/info/1128/2399.htm) and the faculty list: no outbound homepage. One web search, \"靳榕 华中科技大学 网络空间安全学院 个人主页\", found only a card for him inside the 6G research centre site (cse-sinclab.hust.edu.cn/info/1014/1036.htm), a centre he is not shown to lead, so it does not count.",
-   "review_sources": [
+   "url": "https://cse-sinclab.hust.edu.cn/tdythyw/info/1014/1025.htm",
+   "kind": "lab_site",
+   "sha256": "64355356066ca85fc0e22d9ed3be327f2e52d6904ac8a07efcd18cdb2ec49357",
+   "evidence": {
+    "url": "https://cse-sinclab.hust.edu.cn/tdythyw/info/1014/1025.htm",
+    "sha256": "64355356066ca85fc0e22d9ed3be327f2e52d6904ac8a07efcd18cdb2ec49357",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": null,
-     "sha256": "ad5e469a53df8556e1d3e193ea216e0521e8b2c5e5d7f85f846118caf7c85be4",
+     "source": "web_search_reviewed",
+     "url": "https://cse-sinclab.hust.edu.cn/tdythyw/info/1014/1025.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "64355356066ca85fc0e22d9ed3be327f2e52d6904ac8a07efcd18cdb2ec49357",
+     "name_quote": "Rong Jin Associate Professor",
+     "tie_quote": "School of Cyber Science and Engineering Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): His own personal page (first-person: \"join our research group\") on the 6G research-center host, naming his post here; the cyber-school list names 靳榕."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): His own personal page (first-person: \"join our research group\") on the 6G research-center host, naming his post here; the cyber-school list names 靳榕.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Rong Jin Associate Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Rong Jin Associate Professor') the full-name verifier cannot match; official source https://web.archive.org/web/20230308072841id_/http://cse.hust.edu.cn/szdw/fjs.htm binds it to the registered person ('靳榕'). His own personal page (first-person: \"join our research group\") on the 6G research-center host, naming his post here; the cyber-school list names 靳榕.",
+    "selected_url": "https://cse-sinclab.hust.edu.cn/tdythyw/info/1014/1025.htm",
+    "selected_sha256": "64355356066ca85fc0e22d9ed3be327f2e52d6904ac8a07efcd18cdb2ec49357",
+    "name_quote": "Rong Jin Associate Professor",
+    "tie_quote": "School of Cyber Science and Engineering Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20230308072841id_/http://cse.hust.edu.cn/szdw/fjs.htm",
+     "sha256": "a15e7d5fb145de2818c19e18bc3e6c75fcaa673bcff00e4cb2b917451f19f6c6",
      "quote": "靳榕"
     }
-   ]
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "慕冬亮",
@@ -22370,8 +22362,8 @@
   {
    "pi": "Jun Zhang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the school profile page https://aia.hust.edu.cn/info/1596/10146.htm for 张钧 (born 1966, associate professor, machine learning/vision); it prints no personal-homepage address. The list page https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm links the same profile only. One web search 2026-12-23, query: 张钧 华中科技大学 人工智能与自动化学院 副教授 机器学习 Jun Zhang homepage, found no homepage of this person. The faculty.hust.edu.cn address was not guessed.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:28:50+00:00",
    "checks": [
     {
@@ -22393,29 +22385,73 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://aia.hust.edu.cn/info/1596/10146.htm",
-     "at": "2026-12-23T17:15:18+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "46b9b7a76f2d008e213f23fb46f75b11f950d0be0ae88981b36b69e59bf1ce27",
-     "quote": "2013—今，华中科技大学，自动化学院，副教授"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260713161752id_/http://faculty.hust.edu.cn/zhangjun25/en/index.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "56edf487bf8bfafa37f6288057c2161fb5621aaac37a75ee2336f1f2d6cac970",
+     "name_quote": "ZHANG JUN",
+     "tie_quote": "HUAZHONG UNIVERSITY OF SCIENCE & TECHNOLOGY",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Audit fix: faculty.hust.edu.cn/zhangjun25 is his own HUST homepage (Wayback copy); the AIA list page names 张钧 as 副教授 in the school."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the school profile page https://aia.hust.edu.cn/info/1596/10146.htm for 张钧 (born 1966, associate professor, machine learning/vision); it prints no personal-homepage address. The list page https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm links the same profile only. One web search 2026-12-23, query: 张钧 华中科技大学 人工智能与自动化学院 副教授 机器学习 Jun Zhang homepage, found no homepage of this person. The faculty.hust.edu.cn address was not guessed.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260713161752id_/http://faculty.hust.edu.cn/zhangjun25/en/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "56edf487bf8bfafa37f6288057c2161fb5621aaac37a75ee2336f1f2d6cac970",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260713161752id_/http://faculty.hust.edu.cn/zhangjun25/en/index.htm",
+    "sha256": "56edf487bf8bfafa37f6288057c2161fb5621aaac37a75ee2336f1f2d6cac970",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://aia.hust.edu.cn/info/1596/10146.htm",
-     "sha256": "46b9b7a76f2d008e213f23fb46f75b11f950d0be0ae88981b36b69e59bf1ce27",
-     "quote": "2013—今，华中科技大学，自动化学院，副教授"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260713161752id_/http://faculty.hust.edu.cn/zhangjun25/en/index.htm",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "56edf487bf8bfafa37f6288057c2161fb5621aaac37a75ee2336f1f2d6cac970",
+     "name_quote": "ZHANG JUN",
+     "tie_quote": "HUAZHONG UNIVERSITY OF SCIENCE & TECHNOLOGY",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Audit fix: faculty.hust.edu.cn/zhangjun25 is his own HUST homepage (Wayback copy); the AIA list page names 张钧 as 副教授 in the school."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Audit fix: faculty.hust.edu.cn/zhangjun25 is his own HUST homepage (Wayback copy); the AIA list page names 张钧 as 副教授 in the school.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "ZHANG JUN",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('ZHANG JUN') the full-name verifier cannot match; official source https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm binds it to the registered person ('张钧'). Audit fix: faculty.hust.edu.cn/zhangjun25 is his own HUST homepage (Wayback copy); the AIA list page names 张钧 as 副教授 in the school.",
+    "selected_url": "https://web.archive.org/web/20260713161752id_/http://faculty.hust.edu.cn/zhangjun25/en/index.htm",
+    "selected_sha256": "56edf487bf8bfafa37f6288057c2161fb5621aaac37a75ee2336f1f2d6cac970",
+    "name_quote": "ZHANG JUN",
+    "tie_quote": "HUAZHONG UNIVERSITY OF SCIENCE & TECHNOLOGY",
+    "binding_source": {
+     "url": "https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm",
+     "sha256": "3e2b789a700796d095386c770b024cbebe002a3ebd9822b32a97b5590c5d31d3",
+     "quote": "张钧"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wei Li",
@@ -25487,8 +25523,8 @@
   {
    "pi": "Zhigang  Zeng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/85/1640: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-4277-1597/person.json: never_contact_host; orcid_researcher_urls https://orcid.org/0000-0003-3942-6327/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:41:40+00:00",
    "checks": [
     {
@@ -25514,6 +25550,18 @@
      "url": "https://orcid.org/0000-0003-3942-6327/person.json",
      "at": "2026-12-19T21:41:40+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://aia.hust.edu.cn/zhigangzeng/",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "aec87db10caff66742d89a92d4d806d944fa249b64c6caedbc5460c94460e882",
+     "name_quote": "Welcome to Zhigang Zeng's Home Page",
+     "tie_quote": "School of Artificial Intelligence and Automation Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Audit fix: own homepage on the school host naming the school; stored ORCID record lists the same address."
     }
    ],
    "places_checked": [
@@ -25523,11 +25571,58 @@
    "checked_at": "2026-12-19T21:41:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://aia.hust.edu.cn/zhigangzeng/",
+   "kind": "pi_homepage",
+   "sha256": "aec87db10caff66742d89a92d4d806d944fa249b64c6caedbc5460c94460e882",
+   "evidence": {
+    "url": "http://aia.hust.edu.cn/zhigangzeng/",
+    "sha256": "aec87db10caff66742d89a92d4d806d944fa249b64c6caedbc5460c94460e882",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://aia.hust.edu.cn/zhigangzeng/",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "aec87db10caff66742d89a92d4d806d944fa249b64c6caedbc5460c94460e882",
+     "name_quote": "Welcome to Zhigang Zeng's Home Page",
+     "tie_quote": "School of Artificial Intelligence and Automation Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Audit fix: own homepage on the school host naming the school; stored ORCID record lists the same address."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Audit fix: own homepage on the school host naming the school; stored ORCID record lists the same address.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Welcome to Zhigang Zeng's Home Page",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form (\"Welcome to Zhigang Zeng's Home Page\") the full-name verifier cannot match; official source https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm binds it to the registered person ('曾志刚'). Audit fix: own homepage on the school host naming the school; stored ORCID record lists the same address.",
+    "selected_url": "http://aia.hust.edu.cn/zhigangzeng/",
+    "selected_sha256": "aec87db10caff66742d89a92d4d806d944fa249b64c6caedbc5460c94460e882",
+    "name_quote": "Welcome to Zhigang Zeng's Home Page",
+    "tie_quote": "School of Artificial Intelligence and Automation Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm",
+     "sha256": "3e2b789a700796d095386c770b024cbebe002a3ebd9822b32a97b5590c5d31d3",
+     "quote": "曾志刚"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Rui Zhang",
@@ -25699,8 +25794,8 @@
   {
    "pi": "Yuliang Liu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://orcid.org/0000-0002-3037-173X/public-record.json: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:59:24+00:00",
    "checks": [
     {
@@ -25729,6 +25824,18 @@
      "url": "https://openalex.org/A5100389396",
      "at": "2026-12-19T21:59:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.yuliang-liu.com/",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "b5443abf68dee513be402d11c3bcc581db819b2c0ac01313b37b58849fa58f00",
+     "name_quote": "Yuliang Liu | Professor at HUST",
+     "tie_quote": "Professor at Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Audit fix: own domain listed in his ORCID record context; the stored page head (title and description) names him and HUST. The page body is JavaScript-rendered, so the quotes are the HTML title/description. The AIA list page names 刘禹良."
     }
    ],
    "places_checked": [
@@ -25737,11 +25844,58 @@
    "checked_at": "2026-12-19T21:58:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.yuliang-liu.com/",
+   "kind": "pi_homepage",
+   "sha256": "b5443abf68dee513be402d11c3bcc581db819b2c0ac01313b37b58849fa58f00",
+   "evidence": {
+    "url": "https://www.yuliang-liu.com/",
+    "sha256": "b5443abf68dee513be402d11c3bcc581db819b2c0ac01313b37b58849fa58f00",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.yuliang-liu.com/",
+     "at": "2026-12-23T18:15:53+00:00",
+     "sha256": "b5443abf68dee513be402d11c3bcc581db819b2c0ac01313b37b58849fa58f00",
+     "name_quote": "Yuliang Liu | Professor at HUST",
+     "tie_quote": "Professor at Huazhong University of Science and Technology",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Audit fix: own domain listed in his ORCID record context; the stored page head (title and description) names him and HUST. The page body is JavaScript-rendered, so the quotes are the HTML title/description. The AIA list page names 刘禹良."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Audit fix: own domain listed in his ORCID record context; the stored page head (title and description) names him and HUST. The page body is JavaScript-rendered, so the quotes are the HTML title/description. The AIA list page names 刘禹良.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yuliang Liu | Professor at HUST",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Yuliang Liu | Professor at HUST') the full-name verifier cannot match; official source https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm binds it to the registered person ('刘禹良'). Audit fix: own domain listed in his ORCID record context; the stored page head (title and description) names him and HUST. The page body is JavaScript-rendered, so the quotes are the HTML title/description. The AIA list page names 刘禹良.",
+    "selected_url": "https://www.yuliang-liu.com/",
+    "selected_sha256": "b5443abf68dee513be402d11c3bcc581db819b2c0ac01313b37b58849fa58f00",
+    "name_quote": "Yuliang Liu | Professor at HUST",
+    "tie_quote": "Professor at Huazhong University of Science and Technology",
+    "binding_source": {
+     "url": "https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm",
+     "sha256": "3e2b789a700796d095386c770b024cbebe002a3ebd9822b32a97b5590c5d31d3",
+     "quote": "刘禹良"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yuehuan Wang",
