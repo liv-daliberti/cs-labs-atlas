@@ -82,5 +82,18 @@
     "schools/mbzuai/raw/openalex-sweep.sqlite (2019-2026, snapshot 2026-10-14): 'dalalyan': 0 MBZUAI-affiliated authorships"
    ]
   }
+ },
+ "Igor Jurisica": {
+  "papers": {
+   "code": "no_attributed_paper_in_supported_scope",
+   "why": "Listed only in 2026 (Affiliated Professor of Computational Biology). His OpenAlex author A5055656807 (his ORCID 0000-0002-2507-946X) has 5 works in 2026 whose single combined affiliation string names MBZUAI's School of Digital Public Health last, after University Health Network, the University of Toronto and the Slovak Academy of Sciences (e.g. 'Seven deadly sins in artificial intelligence for digital medicine', api.openalex.org/works/W7154455711). The build's school-affiliation rule does not tie such a multi-institution byline to an MBZUAI lab, so no lab paper is attributed. This is a bounded attribution result, not a claim of no output.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "census listings (ranks_by_year): 2026 only",
+    "schools/mbzuai/raw/openalex-sweep.sqlite: A5055656807 MBZUAI-tagged works 2026: 5, all multi-institution bylines",
+    "overlay build 2026-12-23 funnel: name_hits 224, school_affiliated 0"
+   ]
+  }
  }
 }
