@@ -876,23 +876,6 @@
    ]
   },
   {
-   "person": "Simon Angus",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T21:38:57+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "His Monash research profile says he directs the Monash IP Observatory and links ip-observatory.org; that site renders only through JavaScript: the live copy and the Wayback capture of 2026-08-02 both store 0 characters, so no page of it naming him can be read.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20260502060553id_/https://research.monash.edu/en/persons/simon-angus",
-     "sha256": "32b7589a9b83902c2d5101b6534457400c2988135fb2a6d5903e0062f9383fb0",
-     "quote": "Today I serve as the Director of the Observatory"
-    }
-   ]
-  },
-  {
    "person": "Qiuhong Ke",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -1800,23 +1783,6 @@
    ]
   },
   {
-   "person": "Mahsa Salehi",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T23:13:35+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the stored listing (no outside links). Two web searches, \"Mahsa Salehi\" Monash homepage and \"Mahsa Salehi\" Monash github.io OR \"sites.google.com\", found only the research.monash.edu profile, Scholar mirror and a github.com account not tied to her.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20190415045338id_/https://www.monash.edu/it/our-research/find-a-researcher",
-     "sha256": "c0e86957772d258dcd48dd768e3d72deeaceee350a9dbb73a3b39fb14be416da",
-     "quote": "Mahsa Salehi Fields of research: View profile Dr David Albrecht Fields of research: View p"
-    }
-   ]
-  },
-  {
    "person": "Daniel Schmidt",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -2609,6 +2575,47 @@
      "url": "https://web.archive.org/web/20260406205633id_/https://research.monash.edu/en/persons/patrick-olivier/",
      "sha256": "55fe4c857ab164356c2e87403694984883e5a59c71b58c236157e28bc048f983",
      "quote": "Professor, Department of Human Centred Computing"
+    }
+   ]
+  },
+  {
+   "person": "Dragan Gasevic",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-23",
+   "at": "2026-12-23T00:01:32+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20251012021231id_/http://www.sfu.ca/~dgasevic/",
+   "sha256": "eac4641fbd6b1038054514b6558b2c50522f8470708f6f66fe76dc96c3d2b07e",
+   "name_quote": "Dragan Gašević, PhD",
+   "tie_quote": "Dragan Gasevic is Professor of Learning Analytics in the Faculty of Information Technology at Monash University since Feb 2018",
+   "reason": "Coordinator ownership review, not independent (retain): Websites audit r2 fail fixed: his own homepage at sfu.ca/~dgasevic now answers 404 live, so the row records the October 2025 Wayback capture, which prints his Monash professorship; Wikipedia and search results still cite this address as his home page."
+  },
+  {
+   "person": "Simon Angus",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-23",
+   "at": "2026-12-23T00:01:32+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20240612201251id_/https://users.monash.edu.au/~sangus/cgi-bin/moinres.cgi/sangus",
+   "sha256": "bc9b999f8e84b0b2591a799d7bcc518821f8e1039392e90791e50d3c4aad8642",
+   "name_quote": "Dr Simon Angus",
+   "tie_quote": "Associate Professor, Monash University, Melbourne, Australia",
+   "reason": "Coordinator ownership review, not independent (retain): Websites audit r2 fail fixed: his own users.monash.edu.au/~sangus page (now 403 live) read from the June 2024 Wayback capture prints his Monash post; the IP Observatory he directs is script-only."
+  },
+  {
+   "person": "Mahsa Salehi",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-23",
+   "at": "2026-12-23T00:01:32+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "She directs the Temporal Analytics Lab, whose site is https://www.monash.edu/it/dsai/temporal-analytics-lab (Monash lists her as its Director, per search 2026-12-22); page.py refuses that host (robots/opt-out), so it cannot be read. Earlier searches (\"Mahsa Salehi\" Monash homepage; github.io OR sites.google.com) found no other own site.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20190415045338id_/https://www.monash.edu/it/our-research/find-a-researcher",
+     "sha256": "c0e86957772d258dcd48dd768e3d72deeaceee350a9dbb73a3b39fb14be416da",
+     "quote": "Mahsa Salehi Fields of research: View profile Dr David Albrecht Fields of research: View p"
     }
    ]
   }
