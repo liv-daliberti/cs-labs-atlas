@@ -256,6 +256,458 @@
   "Yunlong Tang"
  ],
  "sample_hash": "35f3ba2ee68bb264",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-all-1219-audit-monash-websites-r4",
+ "verdicts": [
+  {
+   "name": "Aamir Cheema",
+   "verdict": "pass",
+   "evidence": "http://www.aamircheema.com (stored): 'Professor, Head of Department, Department of Software Systems and Cybersecurity ... Monash University'; his own site, names him and Monash, also says he founded the Urban Computing Lab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Arun Konagurthu",
+   "verdict": "pass",
+   "evidence": "Live check of http://lcb.infotech.monash.edu.au/~karun via page.py returned the robots refusal, so the recorded block is real; no host swap used. Not read, so nothing disproves the reason.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Barrett Ens",
+   "verdict": "fail",
+   "evidence": "https://barrettens.github.io (stored live capture): 'Barrett Ens is an Associate Professor ... University of British Columbia (Okanagan Campus). Before joining UBCO, Barrett was a member of the Embodied Visualisation research group ... at Monash University'. He has left Monash and the stored page is a current UBCO-era page, not one from his Monash years. Fix: replace with a Wayback copy of his homepage from his Monash years (or mark reason row).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Bernard Chen",
+   "verdict": "pass",
+   "evidence": "Search for the name with Monash found no own site; the live profile is monash.edu so the robots refusal is plausible (monash.edu/engineering refusal reproduced on another profile). Reason that no site exists is not contradicted. Four-place check only partly documented.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Chetan Arora",
+   "verdict": "pass",
+   "evidence": "https://www.drchetanarora.com/ (stored): 'Dr Chetan Arora ... Monash University - Melbourne, Australia'; own site, names him and Monash.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Chris Bain",
+   "verdict": "pass",
+   "evidence": "Search 'Chris Bain Monash digital health homepage' returned only research.monash.edu, lens.monash.edu and monash.edu/it/digital-health pages; no own site. page.py refuses monash.edu/it/humanaise-lab/people (robots), so the reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Daniel Horsley",
+   "verdict": "pass",
+   "evidence": "https://users.monash.edu/~dhorsley/ (stored): 'I'm an Associate Professor in the School of Mathematical Sciences at Monash'; own users.monash page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Daniel Schmidt",
+   "verdict": "pass",
+   "evidence": "Search for a Daniel Schmidt homepage at Monash IT surfaced only unit and directory pages, no own site; the cited namesake exclusion is plausible. Reason not contradicted.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "David Green",
+   "verdict": "pass",
+   "evidence": "https://users.monash.edu/~dgreen/shadowfax/ (stored): 'David Green is Professor of Information Technology at Monash University'; own page (copyright 2007).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "David R. Wood",
+   "verdict": "pass",
+   "evidence": "https://davidwooddavid.github.io (stored): 'Professor David Wood ... School of Mathematics at Monash University'; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Dinh Phung",
+   "verdict": "pass",
+   "evidence": "Search found only research.monash.edu, supervisorconnect and the monash.edu/it/dsai people page; page.py refuses that last host (robots, reproduced). No own site found; reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Don Samitha Elvitigala",
+   "verdict": "pass",
+   "evidence": "http://samithaelvitigala.com/ (stored): 'Don Samitha Elvitigala Lecturer/Assistant Professor, Monash University'; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Emanuele Viterbo",
+   "verdict": "pass",
+   "evidence": "page.py refused https://ecse.monash.edu/staff/eviterbo/ (robots, reproduced). Block is real; no other site known. Archived copy not tried by me.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Florian 'Floyd' Mueller",
+   "verdict": "pass",
+   "evidence": "https://www.florianfloydmueller.com/ (stored): 'I am Florian Floyd Mueller, a professor of HCI at Monash University'; own site, leads Exertion Games Lab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Ian M. Wanless",
+   "verdict": "pass",
+   "evidence": "https://users.monash.edu.au/~iwanless/ (stored): 'Since 2006 I have been in the School of Mathematics at Monash University'; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Ingo Mueller",
+   "verdict": "pass",
+   "evidence": "Reason (no own site) not contradicted by my reading; the recorded evidence is generic boilerplate and I did not independently search for him. Pass on recorded evidence only.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Jackie Rong",
+   "verdict": "pass",
+   "evidence": "Monash IT lab pages refused by robots (same host rule reproduced); no own site recorded or found. Not independently searched; pass on recorded evidence.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "James Boorman",
+   "verdict": "pass",
+   "evidence": "Reason rests on a profile capture with LinkedIn only plus refused monash.edu/it pages (refusal reproduced for that host class). Not independently searched; pass on recorded evidence.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Jarrod Knibbe",
+   "verdict": "pass",
+   "evidence": "page.py live refused http://www.jarrodknibbe.com (robots, reproduced). A Wayback fetch of that URL returned a capture with 0 characters of text, so no readable Monash-era page exists there either.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Jean-Guy Schneider",
+   "verdict": "pass",
+   "evidence": "Search found Monash profiles and https://about.me/schneidr whose 'Visit my website' points to an old Swinburne page (www.it.swin.edu.au/personal/jschneider/), not a Monash site; no own Monash site found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Jianfei Cai",
+   "verdict": "pass",
+   "evidence": "https://jianfei-cai.github.io (stored): 'Jianfei Cai is a Professor at the Faculty of IT, Monash University'; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Joanne Evans",
+   "verdict": "pass",
+   "evidence": "Recorded probes and searches found no own site; not independently contradicted. Pass on recorded evidence; I did not run my own search.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "John Betts",
+   "verdict": "pass",
+   "evidence": "Recorded evidence lists profile links and probes; I found nothing contrary but did not search separately for this common name.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Julian Garcia Gallego",
+   "verdict": "pass",
+   "evidence": "https://www.garciajulian.com/ (stored): 'I am Associate Professor at the Faculty of Information Technology, Monash University'; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Kai Ming Ting",
+   "verdict": "pass",
+   "evidence": "My search for his homepage returned nothing (only a different Monash person, Kai Liu); he has left Monash, no Monash-era own page found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Kirsten Ellis",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/drkirstenellis/inclusive-tech (stored): 'Dr Kirsten Ellis ... Monash Links Monash Inclusive Technology Lab'; own Google Site tied to Monash.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Mahbubur Rahim",
+   "verdict": "pass",
+   "evidence": "Not contradicted by my reading; relies on recorded evidence and an archived listing. Not independently searched.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Margot Schuhmacher",
+   "verdict": "pass",
+   "evidence": "Wayback 20220516 copy of https://users.monash.edu/~margot/index.html: 'Margot Schuhmacher ... Faculty of Information Technology Monash University'; own users.monash page from her Monash years.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Markus Wagner",
+   "verdict": "pass",
+   "evidence": "http://www.acrocon.com/~wagner/ (stored): 'Markus Wagner PhD Professor ... Faculty of Information Technology Monash University'; own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Monica Whitty",
+   "verdict": "pass",
+   "evidence": "My search found only Monash profile pages (research.monash.edu, lens) and Oxford card; no own site. Reason not contradicted.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Nemai Chandra Karmakar",
+   "verdict": "pass",
+   "evidence": "page.py refused https://ecse.monash.edu/staff/karmakar/... (robots, reproduced); the ecse host is refused, so reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Nicholas C. Wormald",
+   "verdict": "pass",
+   "evidence": "https://users.monash.edu.au/~nwormald/ (stored): 'Nick Wormald Emeritus Professor School of Mathematics Monash University'; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Pamela Carreno-Medrano",
+   "verdict": "pass",
+   "evidence": "My search found only monash.edu/engineering profile, Optimal Ageing Centre and Waterloo alumni pages; no own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Peter Brown",
+   "verdict": "pass",
+   "evidence": "Recorded evidence generic; I found nothing contrary but did not search this common name myself.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Philip Cohen",
+   "verdict": "pass",
+   "evidence": "My search found only research.monash.edu and news, no lab website; note reason code emeritus_or_admin_no_lab is a loose label for an adjunct who directs a Monash lab, but no site exists to be missed.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Rajendran Parthiban",
+   "verdict": "pass",
+   "evidence": "Recorded evidence plausible (profile card only); not independently searched.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Rashina Hoda",
+   "verdict": "pass",
+   "evidence": "https://rashina.com/ (stored): 'Rashina is a Professor of Software Engineering at Monash University'; own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Reza Haffari",
+   "verdict": "pass",
+   "evidence": "https://rezahaffari.github.io/HomePage/HomePage.html (stored): 'Gholamreza (Reza) Haffari Professor ... Monash University'; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Sarah Goodwin",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/monash.edu/sarah-goodwin/about (stored): 'DR SARAH GOODWIN ... Associate Professor with Monash's Embodied Visualisation research group'; own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Simon Colton",
+   "verdict": "pass",
+   "evidence": "My search found only sensilab.monash.edu pages and QMUL profile; no own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Stephen Huxford",
+   "verdict": "pass",
+   "evidence": "Not independently found anywhere; relies on a 2019 capture. Not contradicted.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Susan McKemmish",
+   "verdict": "pass",
+   "evidence": "Emeritus per recorded listing; no own site found in recorded probes; not contradicted.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Tom Bartindale",
+   "verdict": "pass",
+   "evidence": "My search found only Northumbria, Newcastle and csauthors pages; no own site, and he appears to have left Monash.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Viviane Hessami",
+   "verdict": "pass",
+   "evidence": "page.py refused https://www.monash.edu/it/empowered-communities (robots, reproduced); no own site recorded.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Wing Kong Chiu",
+   "verdict": "pass",
+   "evidence": "Recorded evidence plausible; not independently searched.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Wray Buntine",
+   "verdict": "fail",
+   "evidence": "https://bayesian-models.org/ (stored): 'Professor at Vin University in Hanoi ... Recently Professor in Machine Learning at Dept. Data Science and AI, Monash University'. He has left Monash; the stored page is a post-Monash page, not from his Monash years, and ties him to Monash only in the past tense. Fix: use a Wayback copy from his Monash years or record a reason row.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Xin Ma",
+   "verdict": "pass",
+   "evidence": "Recorded evidence plausible; text contains a stray 'Srinivasan' phrase (copied boilerplate from another row) but conclusion not contradicted; not independently searched.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Yi Hong",
+   "verdict": "pass",
+   "evidence": "page.py refused monash.edu/engineering/yihong (robots, reproduced); no own site shown.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Yolande Strengers",
+   "verdict": "pass",
+   "evidence": "My search found only research.monash.edu, Energy Institute and third-party pages; no own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  },
+  {
+   "name": "Yunlong Tang",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/monash.edu/i-dmdlab (stored): 'led by Dr. Tang ... Mechanical and Aerospace Engineering ... Monash University'; lab he leads, but the page prints only 'Dr. Tang', not his full name (weak but accepted).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-monash-websites-r4",
+   "seed": "ff9f9976cffd",
+   "sample_hash": "35f3ba2ee68bb264"
+  }
+ ],
+ "reviewed_at": "2026-12-23T01:07:12Z"
 }

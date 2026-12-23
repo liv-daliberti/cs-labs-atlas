@@ -290,18 +290,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Own homepage found by one web search (\"Abdul Malik Khan\" Monash IT homepage); names him and says he has taught at Monash since 2004 in the Faculty of IT."
   },
   {
-   "person": "Barrett Ens",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-21",
-   "at": "2026-12-21T00:19:19+00:00",
-   "decision": "website_found",
-   "url": "https://barrettens.github.io",
-   "sha256": "ca998ea37aa8235d2063f25298f1e12328a2aaf3b12c386f2a77511aca51994d",
-   "name_quote": "Barrett Ens",
-   "tie_quote": "member of the Embodied Visualisation research group in the Department of Human-Centred Computing at Monash University",
-   "reason": "Coordinator ownership review, not independent (retain): Own homepage found by one web search; he has moved to UBC Okanagan, the page states his earlier Monash post in Human-Centred Computing."
-  },
-  {
    "person": "John Grundy",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-21",
@@ -1640,18 +1628,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Own homepage naming his Monash post."
   },
   {
-   "person": "Wray Buntine",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T22:07:24+00:00",
-   "decision": "website_found",
-   "url": "https://bayesian-models.org/",
-   "sha256": "fe1707a09309023d9573993ef2810c0baa072cfe0e9fd2e3f64b2b11283a5c88",
-   "name_quote": "Wray Buntine Feeling relaxed at the end of a recent holiday!",
-   "tie_quote": "Monash page and Vin Uni page",
-   "reason": "Coordinator ownership review, not independent (retain): Own blog and academic page (bayesian-models.org); links his Monash page; first-person text (I am a professor)."
-  },
-  {
    "person": "Daniel Harabor",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -2690,6 +2666,35 @@
    "name_quote": "Professor Heiko Dietrich",
    "tie_quote": "I'm a Professor (pure mathematics) at Monash University in Melbourne.",
    "reason": "Coordinator ownership review, not independent (retain): https form is readable and prints his Monash post."
+  },
+  {
+   "person": "Wray Buntine",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-23",
+   "at": "2026-12-23T01:06:34+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20211208104754id_/https://bayesian-models.org/",
+   "sha256": "cdc1ca497d7cfe60580da225a514975d0de6758b76e141a189db76de7d44b356",
+   "name_quote": "Wray Buntine",
+   "tie_quote": "Professor in Machine Learning at FIT, Monash University in Melbourne",
+   "reason": "Coordinator ownership review, not independent (retain): Websites audit r4 fail fixed: the live bayesian-models.org now names Vin University and Monash only in the past tense, so the row records the December 2021 Wayback capture from his Monash years, which prints his Monash professorship (the November 2022 capture already names VinUni)."
+  },
+  {
+   "person": "Barrett Ens",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-23",
+   "at": "2026-12-23T01:06:34+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "His own site barrettens.github.io now describes his UBC Okanagan post and mentions Monash only as past work; Wayback holds no 200 capture of https://barrettens.github.io/ or http://barrettens.github.io/ up to 2023 (CDX checks 2026-12-23), so no Monash-era copy of his own site exists. The Embodied Visualisation group he belonged to is not led by him.",
+   "sources": [
+    {
+     "url": "https://barrettens.github.io",
+     "sha256": "ca998ea37aa8235d2063f25298f1e12328a2aaf3b12c386f2a77511aca51994d",
+     "quote": "Before joining UBCO, Barrett was a member of the Embodied Visualisation research group in the Department of Human-Centred Computing at Monash University"
+    }
+   ]
   }
  ]
 }
