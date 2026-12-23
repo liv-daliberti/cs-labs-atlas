@@ -10,6 +10,20 @@
     "DBLP dump dblp-2026-09-01 person r/DBJohnson: 80 records, 0 dated 2016+",
     "schools/rice/raw/openalex-sweep.sqlite (2016-2026): 'david b. johnson': 1 Rice-affiliated item (2022 dataset)"
    ]
+  },
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Rice CS/ECE professor (listed 2016-2026). His personal pages (home, research, bio, publications, activities) list no students; the Monarch group site www.monarch.cs.rice.edu that held members hangs on every live fetch and the Internet Archive was offline on 2026-12-23 (retry queued). No Rice thesis 2016-2026 names him as advisor.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://www.cs.rice.edu/~dbj/ (homepage)",
+    "https://www.cs.rice.edu/~dbj/research.html (research page (Monarch group; no members list))",
+    "https://www.cs.rice.edu/~dbj/bio.html (bio)",
+    "https://www.cs.rice.edu/~dbj/pubs.html (publications)",
+    "https://www.cs.rice.edu/~dbj/activities.html (activities)"
+   ]
   }
  },
  "G. Anthony Gorry": {
@@ -23,6 +37,16 @@
     "DBLP dump dblp-2026-09-01 person 65/6655: 9 records, 0 dated 2016+",
     "schools/rice/raw/openalex-sweep.sqlite (2016-2026): 'gorry': 0 Rice-affiliated authorships"
    ]
+  },
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Joint-appointment professor listed on the Rice CS faculty page 2016-2018 only. His business.rice.edu person page is refused by our fetcher (robots/AI opt-out/blocked; not worked around); profiles.rice.edu returns 404; no homepage; Internet Archive offline on 2026-12-23 (retry queued). No Rice thesis 2016-2026 names him as advisor.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://profiles.rice.edu/faculty/g-anthony-gorry (profile fetch, HTTP 404)"
+   ]
   }
  },
  "Kyungmi Lee": {
@@ -35,6 +59,23 @@
     "census listings (ranks_by_year): 2026 only",
     "schools/rice/raw/openalex-sweep.sqlite (2016-2026): 'kyungmi lee': 0 Rice-affiliated authorships",
     "DBLP dump dblp-2026-09-01 'Kyungmi Lee' 73/3701 (unnumbered, mixes people): not used"
+   ]
+  },
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "New Rice CS assistant professor (listed 2026 only; previously an MIT postdoc). Her homepage says she will recruit PhD students for Fall 2027 and lists no students.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://kyungmi-lee.github.io/ (homepage, site updated 2026-07-18)"
+   ],
+   "evidence": [
+    {
+     "url": "https://kyungmi-lee.github.io/",
+     "sha256": "e6491e25309abb6687e88d637208a29ca1ddfc54836e235c5386272eaff32d92",
+     "quote": "recruiting multiple Ph.D. students for Fall 2027"
+    }
    ]
   }
  },
@@ -65,6 +106,120 @@
      "url": "https://repository.rice.edu/server/api/discover/search/objects (33 pages, 2016-2026)",
      "what": "Rice ETD advisor fields: none names him"
     }
+   ]
+  }
+ },
+ "Alireza Fallah": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "New Rice CS assistant professor (listed 2026 only; previously a Berkeley postdoc). His homepage recruits his first PhD students for Fall 2027 and lists no students or group.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://afallah.com (homepage live 2026-12-23: no members section)"
+   ],
+   "evidence": [
+    {
+     "url": "https://afallah.com",
+     "sha256": "775bc74007aa79a7f45265d38268c43b570fa1a237b7af03c59d6896a7a0afee",
+     "quote": "actively recruiting Ph.D. students"
+    }
+   ]
+  }
+ },
+ "Anders Aamand": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "New Rice CS assistant professor (listed 2026 only). His homepage says he is a new faculty member looking for PhD students and lists no students.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://www.andersaamand.com/ (homepage live 2026-12-23: no members section)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.andersaamand.com/",
+     "sha256": "29471f6de31139f790c7485a7783a6396acd96473c14040e4a2e7377a68b033a",
+     "quote": "new faculty at Rice University"
+    }
+   ]
+  }
+ },
+ "Chen Wei": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "New Rice CS assistant professor (listed 2026 only), currently on leave at an industry lab; his homepage says he is not recruiting PhD students for Fall 2027 and lists no students or group.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://weichen582.github.io/ (homepage live 2026-12-23)"
+   ],
+   "evidence": [
+    {
+     "url": "https://weichen582.github.io/",
+     "sha256": "941e17a3507b5764107a5fa0af2ba403178100f72354a0f908ef5bc8077740b0",
+     "quote": "not recruiting Ph.D. students for Fall 2027"
+    }
+   ]
+  }
+ },
+ "Maryam Aliakbarpour": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Rice CS assistant professor from 2023. Her homepage advertises positions for Rice undergraduates but lists no students or group; no lab page; no Rice thesis names her as advisor. Archived homepages (2024-2025) could not be read: the Internet Archive was offline on 2026-12-23 (retry queued).",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://maryamaliakbarpour.com (homepage live 2026-12-23)"
+   ],
+   "evidence": [
+    {
+     "url": "https://maryamaliakbarpour.com",
+     "sha256": "5be5574eacd5b9db3efee19d1660edca5562e761f6ee7a94a40a41fd12f7925d",
+     "quote": "Available positions"
+    }
+   ]
+  }
+ },
+ "Lu Zhang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Rice CMOR assistant professor (previously Columbia). His homepage lists no students and advertises a postdoc position; the linked CV returns 404; no Rice thesis names him as advisor.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://luzhanghpp.github.io (homepage live 2026-12-23)"
+   ]
+  }
+ },
+ "Scott Cutler": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Professor in the Practice (emeritus, adjunct lecturer) in Rice CS; his archived 2024 homepage describes teaching and administrative tools (Schedule Planner), no research group; cutler.rice.edu now returns 410; no Rice thesis names him as advisor.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://web.archive.org/web/20241209012408id_/https://cutler.rice.edu/ (Wayback 2024-12-09 homepage: Professor in the Practice, came to Rice 2001; no advisees listed)",
+    "https://cutler.rice.edu/ (live site returns HTTP 410)"
+   ]
+  }
+ },
+ "Guodong Pang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Rice CMOR professor. His Rice profile lists no students; his research site www.cmor-faculty.rice.edu/~gp36/ first failed to respond and is now refused by our fetcher (not worked around); Internet Archive offline on 2026-12-23 (retry queued). No Rice thesis 2016-2026 names him as advisor.",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
+    "https://profiles.rice.edu/faculty/guodong-pang (Rice profile, no students)",
+    "https://www.cmor-faculty.rice.edu/~gp36/ (research site: fetch failed status -1 (host unreachable))"
    ]
   }
  }
