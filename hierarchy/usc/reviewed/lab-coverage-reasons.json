@@ -63,5 +63,18 @@
     "schools/usc/raw/openalex-sweep.sqlite (2016-2026, snapshot 2026-10-14): A5073947712 W2243735803, W2597610356"
    ]
   }
+ },
+ "Sean (Xiang) Ren": {
+  "papers": {
+   "code": "duplicate_census_row",
+   "why": "This census row and the 'Xiang Ren' row are one person in one CS faculty slot: the USC CS faculty list prints 'Xiang Ren' in 2018 and 2026 and 'Sean (Xiang) Ren' for 2019-2025, with the same title sequence (the 2025 and 2026 entries both read 'Andrew and Erna Viterbi Early Career Chair and Associate Professor of Computer Science'), one Ren entry per year, and both rows bind DBLP 36/360-1. The person's papers are attributed on the 'Xiang Ren' row. A reviewed census merge (census-name-aliases native_pi_merges) is the fix; it waits on a USC website-register rework because removing the row restales the stage-3 website audit (task USC-WEBSITES-REWORK-1223).",
+   "reviewed_at": "2026-12-23",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://web.archive.org/web/20250406163359id_/https://www.cs.usc.edu/directory/faculty/ sha 6c8459d67d78acf0986f8ed2404e5307c59db43c651553ea9fe30d6706d9caf9",
+    "https://www.cs.usc.edu/directory/faculty/ sha 019a00ff11b2662d3ead3580f37fa2c09e2a4bd277d51f3ca1ef7e9c4198f751",
+    "built pis.json: 'Xiang Ren' labPapers 33 (overlay) / 190 (main)"
+   ]
+  }
  }
 }
