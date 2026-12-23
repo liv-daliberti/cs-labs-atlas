@@ -463,6 +463,8 @@ def main(key, write_shared=False):
     for x in adds:  # accepted CS-related faculty of other units: the unit whose faculty listing proves the appointment
         if not x.get('is_pi') or x['name'] in merged_aliases:   # a reviewed merged spelling: the canonical PI carries the home (UCL 2026-12-21)
             continue
+        if skip_excluded and (reviewed.get(x['name']) or {}).get('exclude'):   # opt-in [census].homes_skip_excluded (Fudan 2026-12-22: D-0215 additions)
+            continue
         if len(alias_targets.get(x['name'], set())) == 1:
             continue
         if x['name'] in merged_aliases or (x['name'] not in pi_names and alias_of_pi.get(x['name']) in (census_pis | addition_pi_names)):
