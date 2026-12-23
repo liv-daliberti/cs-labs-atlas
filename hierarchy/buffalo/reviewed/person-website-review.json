@@ -490,28 +490,6 @@
    ]
   },
   {
-   "person": "Marc Böhlen",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-23",
-   "at": "2026-12-23T04:29:52+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read his UB Art card (2026 copy) and the ETH Collegium profile, which link realtechsupport.org as his personal website. Fetched realtechsupport.org (start page and project index): it never prints his name or any tie to Buffalo, so it cannot be bound as his site under the rules. Other places: Art faculty listing carries only the profile; no other lab page. No web search run since the linked site was the candidate.",
-   "sources": [
-    {
-     "url": "https://collegium.ethz.ch/fellows/fellow-year-2026-2027/marc-bohlen",
-     "sha256": "4418fd72a0a742904456a6d1ae7774d3138e5ed64b46f9820880e5ed8ba3e663",
-     "quote": "Personal website"
-    },
-    {
-     "url": "https://realtechsupport.org/",
-     "sha256": "3588da6e65bc5f29eda7a703bcb070cb4fddc4b8a7d33b4c2b2ddca95e693289",
-     "quote": "REALTECHSUPPORT offers the kind of support technology really needs."
-    }
-   ]
-  },
-  {
    "person": "Karthik Dantu",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-23",
@@ -786,23 +764,6 @@
      "url": "https://idea.ap.buffalo.edu/staff/",
      "sha256": "62a679db35dec033ee5cc11951eaf13220228f668f82171d5ed91d15a17ab45d",
      "quote": "istory Adel Sadek, PhD Professor, Department of Civil, Structural and Environmental Engineer"
-    }
-   ]
-  },
-  {
-   "person": "Werner Ceusters",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-23",
-   "at": "2026-12-23T04:29:52+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the Biomedical Informatics faculty page (2026 copy): lists him with no site. Web search '\"Werner Ceusters\" University at Buffalo homepage OR lab' returned nothing about him. The Ontology Research Group listing and a personal-page pattern were not found in stored or fetched pages.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20260813125829id_/https://medicine.buffalo.edu/departments/biomedical-informatics/faculty.html",
-     "sha256": "dbd6b40cdec40b4e779adaee4cc5ce3bdc3bbaea15c3d632f445198ba90726c9",
-     "quote": "Ceusters, Werner MD Division Chief, Biomedical Ontology Specialty/Research Focus: Bioi"
     }
    ]
   },
@@ -1434,18 +1395,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Own page archived Dec 2022, stating his UB post (Assistant Professor 2018 to 2022); linked as \"Dr. Wang's Website\" from his UB CSE profile."
   },
   {
-   "person": "Ziming Zhao",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-23",
-   "at": "2026-12-23T14:55:57+00:00",
-   "decision": "website_found",
-   "url": "https://web.archive.org/web/20241106205431id_/https://zzm7000.github.io/",
-   "sha256": "fe56f61f581b13557754076813486330d556303ab8c30a3c674a222c11ec269b",
-   "name_quote": "Ziming Zhao",
-   "tie_quote": "University at Buffalo Teaching Innovation Award, 2024",
-   "reason": "Coordinator ownership review, not independent (retain): Own page archived Nov 2024; it already prints Northeastern and no earlier copy was found in the archive, so it is cited for naming UB awards, UB PhD graduates he advised and his UB teaching. Linked as \"Dr. Zhao's Website\" from his UB CSE profile. Weak tie: owner may prefer a reason row."
-  },
-  {
    "person": "Nils Napp",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-23",
@@ -1541,6 +1490,57 @@
      "quote": "Dr. Satish K. Tripathi was appointed the 15th president of the University at Buffalo on April 18, 2011"
     }
    ]
+  },
+  {
+   "person": "Marc Böhlen",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-23",
+   "at": "2026-12-23T15:18:07+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "His official UB Art profile links realtechsupport.org as his personal website, and that site is his practice; but no page of it read (start page, two project pages) prints his name or any tie to Buffalo, so under the site rule (a site counts only if it names the school or the post there) it cannot be recorded as his UB site. Other places: the Art faculty listing carries only the profile; no lab page; no personal-homepage platform page.",
+   "sources": [
+    {
+     "url": "https://collegium.ethz.ch/fellows/fellow-year-2026-2027/marc-bohlen",
+     "sha256": "4418fd72a0a742904456a6d1ae7774d3138e5ed64b46f9820880e5ed8ba3e663",
+     "quote": "Personal website"
+    },
+    {
+     "url": "https://realtechsupport.org/",
+     "sha256": "3588da6e65bc5f29eda7a703bcb070cb4fddc4b8a7d33b4c2b2ddca95e693289",
+     "quote": "REALTECHSUPPORT offers the kind of support technology really needs."
+    }
+   ]
+  },
+  {
+   "person": "Werner Ceusters",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-23",
+   "at": "2026-12-23T15:18:07+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "His Referent Tracking Unit vita page on UB's www.org.buffalo.edu host (RTU/ceusters_vita.html) is refused to us by robots (page.py live, 2026-12-23), so it cannot be read or cited; referent-tracking.com answers only a 301 with no content and hosts a CV PDF, which does not count as a site. The BMI faculty page lists him with no other site.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260813125829id_/https://medicine.buffalo.edu/departments/biomedical-informatics/faculty.html",
+     "sha256": "dbd6b40cdec40b4e779adaee4cc5ce3bdc3bbaea15c3d632f445198ba90726c9",
+     "quote": "Ceusters, Werner MD Division Chief, Biomedical Ontology Specialty/Research Focus: Bioi"
+    }
+   ]
+  },
+  {
+   "person": "Ziming Zhao",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-23",
+   "at": "2026-12-23T15:18:07+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20230922114001id_/https://zzm7000.github.io/",
+   "sha256": "ac85436020f04dcefd87b4d32298d16dfaac2f492f4d98389717a66c63d76343",
+   "name_quote": "Ziming Zhao",
+   "tie_quote": "Ziming Zhao Assistant Professor Department of Computer Science and Engineering School of Engineering and Applied Sciences University at Buffalo",
+   "reason": "Coordinator ownership review, not independent (retain): Websites audit r3 fail fixed: his own page in a September 2023 capture, from his Buffalo years, printing his UB CSE post."
   }
  ]
 }
