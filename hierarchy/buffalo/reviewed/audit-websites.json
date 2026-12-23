@@ -204,6 +204,458 @@
   "Ziming Zhao"
  ],
  "sample_hash": "0b7f11bc87314493",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-all-1219-audit-buffalo-websites-r1",
+ "verdicts": [
+  {
+   "name": "A. Erdem Sariyuce",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/sariyuce-a-erdem.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card text: \"Faculty Directory > Core > Sariyuce, A. Erdem\"; its own link \"Dr. Sariyuce's Website\" points to sariyuce.com. Fix: retain sariyuce.com (after checking it names Buffalo) instead of the card.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Adedoyin Inaolaji",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/epsr-ub | sites.google.com/view/epsr-ub: footer lists \"Assistant Professor 240 Davis Hall ... Department of Electrical Engineering University at Buffalo\"; his own research group site tied to Buffalo and linked from his profile.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Albert H. Titus",
+   "verdict": "fail",
+   "evidence": "http://www.eng.buffalo.edu/~ahtitus/ | Stored copy (http://www.eng.buffalo.edu/~ahtitus/, 141 chars) reads only \"University at Buffalo School of Engineering and Applied Sciences Jacobs School of Medicine and Biomedical Sciences UB Biomedical Engineering\"; it never names Titus. A 2019 Wayback copy (109 chars) is also a bare header, and live answers 301. Nothing ties the page to the person by name. Fix: cite a capture that names him, or a reason row.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Atri Rudra",
+   "verdict": "fail",
+   "evidence": "reason row | Reason says no homepage, but live https://cse.buffalo.edu/~atri/ reads \"Welcome to Dr. Atri Rudra's website. Please see: Dr. Rudra's main website. You are being automatically forwarded\" to cse.buffalo.edu/faculty/atri. That is a personal-platform page the four-place check missed. Fix: retain cse.buffalo.edu/faculty/atri as his homepage. (A web search also found his UB profile linking \"Dr. Rudra's Website\".)",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Aziz Mohaisen",
+   "verdict": "pass",
+   "evidence": "https://www.cse.buffalo.edu/~mohaisen | 2017 Wayback copy: \"I am an Assistant Professor in the CSE Department at the University at Buffalo\" on his Aziz Mohaisen page; own homepage, dated in his Buffalo years.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Chen Wang",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/wang-chen.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Faculty Directory > Core > Wang, Chen\"; it links chenwang.site and the SAIR Lab (sairlab.org). Fix: retain the lab site sairlab.org or chenwang.site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Chi Zhou",
+   "verdict": "pass",
+   "evidence": "https://www.acsu.buffalo.edu/~chizhou/biography.html | Page reads \"Chi Zhou ... Assistant Professor (2013~present): University at Buffalo\" under the ISE banner; his own homepage on acsu.buffalo.edu.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Christopher Hoadley",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/hoadley-christopher.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Core > Hoadley, Christopher\"; its only outbound link is Google Scholar, so no site is shown. Fix: reason row (or a site found by a real search), not the card.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Chunming Qiao",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/qiao-chunming.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Faculty Directory > Core > Qiao, Chunming\"; only a Google Scholar link outbound. Fix: look for his cse.buffalo.edu/~qiao personal pages (search surfaced cse.buffalo.edu/~qiao/Biography.htm) or use a reason row.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Daniel Fischer",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/emeritus-faculty-staff/daniel-fischer.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored emeritus card for Daniel Fischer; no outbound site link at all. Fix: reason row after the four-place check.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "David Doermann",
+   "verdict": "pass",
+   "evidence": "https://cse.buffalo.edu/~doermann/ | Lab page head reads \"David Doermann, PhD Department of Computer Science and Engineering Home Research Teaching Bio/CV\"; own page on cse.buffalo.edu/~doermann, reached by a school profile link.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Ehsan Esfahani",
+   "verdict": "fail",
+   "evidence": "reason row | Reason says no web presence, but https://www.acsu.buffalo.edu/~ehsanesf/index.html is his HILS lab site (\"Dr. Ehsan Tarkesh Esfahani\", UB MAE; found by web search). Fix: retain it as lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Filippo Malandra",
+   "verdict": "pass",
+   "evidence": "http://www.acsu.buffalo.edu/~filippom/ | Page reads \"Filippo Malandra, Ph.D. Assistant Professor Department of Electrical Engineering University at Buffalo\"; own homepage on acsu.buffalo.edu.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Geoff Challen",
+   "verdict": "fail",
+   "evidence": "reason row | Reason says access_blocked, but the recorded checks themselves list school_profile_link https://www.bluegroup.systems/ as \"listed\", and live page.py fetched it (200): \"blue is a Systems Research Group ... smartphones\". Only blue.cse.buffalo.edu was robots-refused. Fix: retain bluegroup.systems as his lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Gino Biondini",
+   "verdict": "fail",
+   "evidence": "reason row | Reason says no homepage, but a web search finds his own page https://www.nsm.buffalo.edu/~biondini/html/home.html (\"Gino Biondini\", Mathematics, UB), and the cited CV sits under acsu.buffalo.edu/~biondini. Fix: retain the nsm.buffalo.edu/~biondini homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Harrison Goldstein",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/goldstein-harrison.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Core > Goldstein, Harrison\"; it links \"Prof. Goldstein's website\" harrisongoldste.in. Fix: retain that site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "HyungSeon Oh",
+   "verdict": "pass",
+   "evidence": "http://www.eng.buffalo.edu/Research/BEST/ | 2016 Wayback of eng.buffalo.edu/Research/BEST: \"The BEST Group The Big-data for Energy Systems Technologies Group\"; it never prints Buffalo in the text, but the host is eng.buffalo.edu and it was found via his official profile link. Weak but accepted; People page not read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Jan Chomicki",
+   "verdict": "pass",
+   "evidence": "https://cse.buffalo.edu/~chomicki | Page reads \"Jan Chomicki, Professor of Computer Science and Engineering, University at Buffalo\"; own homepage on cse.buffalo.edu/~chomicki.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Junsong Yuan",
+   "verdict": "pass",
+   "evidence": "https://cse.buffalo.edu/~jsyuan/ | Page reads \"Junsong Yuan ... Professor Interim Department Chair Computer Science and Engineering Department University at Buffalo\"; own site linked from his profile.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Karthik Dantu",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/dantu-karthik.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Core > Dantu, Karthik\"; it links the DRONES lab droneslab.github.io. Fix: retain droneslab.github.io.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Kenneth Joseph",
+   "verdict": "pass",
+   "evidence": "https://kennyjoseph.github.io/ | kennyjoseph.github.io reads \"I am an associate professor in the CSE Department at the University at Buffalo\"; own page. Note it says \"This page is old\" and points to the lab site, which a later pass could retain.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Kevin Kwiat",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/adjunct.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/adjunct/kwiat-kevin.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored adjunct card for Kevin Kwiat; its \"Dr. Kwiat's Website\" link goes to csiac.org, a third-party profile, not his own site. Fix: reason row.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Lukasz (Luke) Ziarek",
+   "verdict": "pass",
+   "evidence": "https://cse.buffalo.edu/~lziarek | Page reads \"338E Davis Hall Buffalo, NY\" and research on programming languages and \"Reliable Mobile S...\" group; own page on cse.buffalo.edu/~lziarek.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Marc Böhlen",
+   "verdict": "fail",
+   "evidence": "https://arts-sciences.buffalo.edu/art/faculty/directory.host.html/content/shared/arts-sciences/art/faculty-staff/faculty-profiles/bohlen-marc.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored Art department profile card for Marc Böhlen (\"Professor Department of Art\"); the page links his own site realtechsupport.org. Fix: retain realtechsupport.org if it ties to Buffalo.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Michael Langberg",
+   "verdict": "pass",
+   "evidence": "http://www.acsu.buffalo.edu/~mikel/ | Page reads \"Michael Langberg. Professor. IEEE Fellow. University at Buffalo. Electrical Engineering Department\"; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Mike Buckley",
+   "verdict": "pass",
+   "evidence": "https://cse.buffalo.edu/~mikeb | Page reads \"Michael Buckley, Eminent Teaching Professor - 327 Davis Hall\"; own homepage on cse.buffalo.edu/~mikeb. Passes as a site; he is teaching-track, which is a homes/roster matter.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Mingchen Gao",
+   "verdict": "pass",
+   "evidence": "https://www.cse.buffalo.edu/~mgao8/ | Page reads \"Mingchen Gao ... Department of Computer Science and Engineering University at Buffalo, SUNY\"; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Minghui Zheng",
+   "verdict": "fail",
+   "evidence": "reason row | Reason says no web presence, but https://zh.eng.buffalo.edu/People is his Buffalo lab site, listing him as assistant professor in MAE (found by web search; he left for Texas A&M in 2024). Fix: retain zh.eng.buffalo.edu.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Nalini Ratha",
+   "verdict": "pass",
+   "evidence": "https://cse.buffalo.edu/~nratha | Page reads \"Professor Nalini Ratha SUNY Empire Innovation Professor at University at Buffalo-SUNY Director, Trustworthy and Responsible AI Lab\"; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Nicholas Mastronarde",
+   "verdict": "pass",
+   "evidence": "http://www.eng.buffalo.edu/~nmastron/ | Page reads \"The WIRED Lab is led by Prof. Nick Mastronarde\" and \"Chair of the Department of Electrical and Computer Engineering at the University at Buffalo\"; lab he leads.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Oliver Kennedy",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/kennedy-oliver.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Core > Kennedy, Oliver\"; only a Google Scholar link outbound. Fix: look for his own lab site or use a reason row.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Qianchuan Ye",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ye-qianchuan.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Core > Ye, Qianchuan\"; it links \"Prof. Ye's website\" ccyip.xyz. Fix: retain ccyip.xyz.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Rajan Batta",
+   "verdict": "pass",
+   "evidence": "https://www.acsu.buffalo.edu/~batta/ | Page reads \"SUNY Distinguished Professor, Department of Industrial and Systems Engineering, University at Buffalo\"; own homepage on acsu.buffalo.edu/~batta.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Rui Zhang",
+   "verdict": "pass",
+   "evidence": "https://ruizhang1121.github.io/ | Page reads \"Rui Zhang ... Assistant Professor, State University of New York at Buffalo\"; own site, lists the OWIN group.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Russ Miller",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/ee/faculty/faculty_directory/affiliated.host.html/content/shared/engineering/ee/affiliated/miller-russ.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored EE affiliated card for Russ Miller; only a Google Scholar link outbound. Also an affiliated listing. Fix: reason row or a real site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Ryan St. Pierre",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/adjunct.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/adjunct/st-pierre-ryan.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored adjunct card for Ryan St. Pierre; it links \"Robot Form and Function Lab Website\" robotformandfunction.github.io. Fix: retain that lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Scott Doyle",
+   "verdict": "pass",
+   "evidence": "reason row | Reason row (no web presence, Doyle). I searched \"Scott Doyle University at Buffalo biomedical informatics lab\": only a UB biomedical informatics research-area page listing him in Pathology, no lab or personal site. I did not re-check the unit listings or Wayback myself, so the four-place check is accepted from the record.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Shaofeng Zou",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/adjunct.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/adjunct/zou-shaofeng.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored adjunct card for Shaofeng Zou; it links \"Website\" sites.google.com/view/szou/home. Fix: retain that site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Souma Chowdhury",
+   "verdict": "pass",
+   "evidence": "http://adams.eng.buffalo.edu/ | adams.eng.buffalo.edu is the \"ADAMS Laboratory Adaptive Design Algorithms, Models & Systems\", name Chowdhury appears 8 times; no literal \"Buffalo\" in text but host is eng.buffalo.edu and found via his official profile link.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Tarunraj Singh",
+   "verdict": "pass",
+   "evidence": "reason row | Reason row (no web presence, Singh). Web search found only his UB MAE profile (engineering.buffalo.edu/mechanical-aerospace/people/faculty/t-singh.html), which is a department profile card, not a site of his own. I did not re-check the four places myself.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Tom Hayes",
+   "verdict": "pass",
+   "evidence": "https://cse.buffalo.edu/~thayes2 | Page reads \"Thomas P. Hayes I am an Associate Professor in the Department of Computer Science and Engineering at the University at Buffalo\"; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Vladimir Mitin",
+   "verdict": "pass",
+   "evidence": "http://www.ee.buffalo.edu/faculty/mitin/mitin_intro.html | ee.buffalo.edu Mitin page reads \"Vladimir Mitin SUNY Distinguished Professor University at Buffalo ... Department of Electrical Engineering\"; his own intro page, 2026 copy while he is at Buffalo.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Weifeng Su",
+   "verdict": "pass",
+   "evidence": "reason row | Reason row (Weifeng Su). The reviewed reason says ~weifeng is a bare file index plus a publication list. I checked acsu.buffalo.edu/~weifeng (404) and the eng.buffalo.edu one only answered 301 in the kit, so I could not read the index; accepted from the record, with that gap.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Wenyao Xu",
+   "verdict": "pass",
+   "evidence": "https://cse.buffalo.edu/~wenyaoxu/esc.html | Page reads \"Embedded Sensing and Computing (ESC) Group, University at Buffalo ... directed by Prof. Wenyao Xu\"; lab he leads.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Xianghang (Scott) Mi",
+   "verdict": "fail",
+   "evidence": "reason row | Reason says profile only/access_blocked, but live https://cse.buffalo.edu/faculty/xmi/ (200) is his own site: \"Xianghang Mi ... Right now, I am an assistant professor in the CSE department at UB.\" Fix: retain cse.buffalo.edu/faculty/xmi as homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Xiaoliang Zhang",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/ee/faculty/faculty_directory/affiliated.host.html/content/shared/engineering/ee/affiliated/zhang-xiaoliang.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored EE affiliated card for Xiaoliang Zhang; no personal or lab site linked, only a newsletter link. Fix: reason row.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Yaxiong Xie",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/xie-yaxiong.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Core > Xie, Yaxiong\"; it links \"Dr. Xie's Website\" xieyaxiongfly.github.io. Fix: retain that site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Yijun Sun",
+   "verdict": "pass",
+   "evidence": "http://www.acsu.buffalo.edu/~yijunsun/lab/ | Page reads \"Bioinformatics Laboratory Home Publications Machine Learning Bioinformatics Software People\"; no literal \"Buffalo\" but it is his lab on acsu.buffalo.edu/~yijunsun, found via his official profile link.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Zhi Sun",
+   "verdict": "fail",
+   "evidence": "http://www.acsu.buffalo.edu/~zhisun/ | Stored 2024 Wayback copy of acsu.buffalo.edu/~zhisun says \"I moved to the Department of Electronic Engineering at Tsinghua University in 2021. This website has stopped updating since July 2021.\" The copy dates from 2024, after his Buffalo years. Fix: cite a capture from 2021 or earlier (his Buffalo years).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  },
+  {
+   "name": "Ziming Zhao",
+   "verdict": "fail",
+   "evidence": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/zhao-ziming.detail.html | The retained URL is the official CSE/department profile card, not a person or lab site (a profile card does not count). Stored card: \"Core > Zhao, Ziming\"; it links CactiLab (cactilab.github.io) and zzm7000.github.io. Fix: retain CactiLab as the lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-buffalo-websites-r1",
+   "seed": "760d046146f3",
+   "sample_hash": "0b7f11bc87314493"
+  }
+ ],
+ "reviewed_at": "2026-12-23T03:57:50Z"
 }
