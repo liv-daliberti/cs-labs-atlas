@@ -15,6 +15,54 @@
         ],
         "basis": "source_stated_closed_assistant_professor_appointment"
       }
+    ],
+    "dblp": [
+      "https://dblp.org/pid/62/6011-4"
+    ],
+    "dblp_evidence": [
+      {
+        "url": "https://dblp.org/pid/62/6011-4",
+        "dump": "dblp-2026-09-01.xml.gz",
+        "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/62/6011-4)",
+        "sha256": "83e5c86eea56aa01199ba8b0b40ad2bca8af17643ebfbe0ddfe6679a606f5680",
+        "quote": "Jiangtao Li 0004 | url https://orcid.org/0000-0002-5360-9528"
+      }
+    ],
+    "why_dblp": "62/6011-4 'Jiangtao Li 0004' (8 records 2015-2023, economic theory) notes the UNSW School of Economics (their post before SMU) and links ORCID 0000-0002-5360-9528, the ORCID OpenAlex A5100426832 carries on their SMU School of Economics works. The other DBLP 'Jiangtao Li' persons (Purdue, Nanjing, Beijing) are not bound.",
+    "dblp_identity_review": {
+      "pi": "Jiangtao Li",
+      "school": "smu",
+      "dblp_pids": [
+        "62/6011-4"
+      ],
+      "dblp_names": [
+        "Jiangtao Li 0004"
+      ],
+      "route": "orcid_match_with_school_affiliated_openalex",
+      "evidence": [
+        {
+          "pid": "62/6011-4",
+          "verdict": "this PI",
+          "records": 8
+        }
+      ],
+      "confidence": "high",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-23",
+      "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Jiangtao Li')"
+    },
+    "openalex": [
+      "https://openalex.org/A5100426832"
+    ],
+    "why_openalex": "2026-12-23 (claude-s5-1222): A5100426832 (ORCID 0000-0002-5360-9528) holds 20 SMU-affiliated economics works 2016-2026, e.g. 'Coarse revealed preference' bylined 'Jiangtao Li | School of Economics, Singapore Management University'.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W2986302275",
+        "sha256": "946400717ea0eb5e22cc9375e257595826e92a15c55cb2fb21c153e20d256188",
+        "quote": "Jiangtao Li | School of Economics, Singapore Management University",
+        "observed": "2026-01-01",
+        "source": "OpenAlex API record fetched 2026-12-23, stored in schools/smu/raw/school-captures.sqlite live"
+      }
     ]
   },
   "Djordje Zikelic": {
@@ -354,7 +402,32 @@
         ],
         "judgment": "The sameORCID also occurs on anotherOAauthorID A5134700950 namedDjordje Zikelic. This is an observed provider split, so no global oneORCID/oneOAID uniqueness claim is made. The requestedA5041082080 is independently anchored by two exact ownedCVpublications. No binding for the otherID is recommended or implied by this artifact."
       }
-    }
+    },
+    "aliases": [
+      "Đorđe Žikelić",
+      "Dorde Zikelic"
+    ],
+    "why_aliases": "2026-12-23 (claude-s5-1222): OpenAlex gives their name as 'Đorđe Žikelić' on A5041082080, the id already bound.",
+    "periods": [
+      {
+        "id": "override_period_smu_djordje_zikelic_2024",
+        "start": "2024-01",
+        "end": null,
+        "asof": "2026-12-23",
+        "datePrecision": "month",
+        "evidence": [
+          {
+            "url": "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2025-02/dzikelic-CV.pdf",
+            "sha256": "03ab6b206ad50ff678e116229160cd6701ebcd7b43c395882d0e4bf204da73f4",
+            "quote": "Assistant Professor of Computer Science, School of Computing and Information Systems, SMU, Jan 2024 Present",
+            "observed": "2025-02",
+            "kind": "official_cv_dated_appointment"
+          }
+        ],
+        "reviewed": "claude-s5-1222",
+        "why": "2026-12-23 (claude-s5-1222): The SCIS-hosted CV (the census source) dates the appointment: Assistant Professor of Computer Science, SMU, Jan 2024 - Present. The census used only 2025. Open."
+      }
+    ]
   },
   "Archan MISRA": {
     "gap_year_evidence": [
@@ -886,7 +959,60 @@
       "rounds": 2,
       "decision": "D-0191",
       "note": "no dated source naming the PI with a professor rank in this year: department faculty lists are script-rendered after 2016 and per-PI profile mementos exist only from 2024"
-    }
+    },
+    "aliases": [
+      "Min Hun Lee"
+    ],
+    "why_aliases": "2026-12-23 (claude-s5-1222): the SCIS listing 'LEE, Min' is Min Hun Lee (profile lee-min-6256, mhlee@smu.edu.sg); they publish as 'Min Hun Lee'.",
+    "dblp": [
+      "https://dblp.org/pid/207/9903"
+    ],
+    "dblp_evidence": [
+      {
+        "url": "https://dblp.org/pid/207/9903",
+        "dump": "dblp-2026-09-01.xml.gz",
+        "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/207/9903)",
+        "sha256": "d564243961a7a8c82349441a9b03f4801abd2a0ad55778430ee43a272629a9e6",
+        "quote": "Min Hun Lee | 40 records"
+      }
+    ],
+    "why_dblp": "207/9903 is the DBLP person 'Min Hun Lee' (40 records, human-AI decision making and health AI); its 2026 record 'MedSAD-CLIP' is the work OpenAlex A5020346136 bylines 'Min Hun Lee | Singapore Management University'. The SCIS listing gives 'LEE, Min' with the address mhlee@smu.edu.sg (profile computing.smu.edu.sg/faculty/profile/6256/lee-min-6256). DBLP 'Min Lee' 15/5536 is a different person and is not bound.",
+    "dblp_identity_review": {
+      "pi": "Min LEE",
+      "school": "smu",
+      "dblp_pids": [
+        "207/9903"
+      ],
+      "dblp_names": [
+        "Min Hun Lee"
+      ],
+      "route": "title_match_with_school_affiliated_openalex",
+      "evidence": [
+        {
+          "pid": "207/9903",
+          "verdict": "this PI",
+          "records": 40
+        }
+      ],
+      "confidence": "high",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-23",
+      "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Min LEE')"
+    },
+    "openalex": [
+      "https://openalex.org/A5020346136",
+      "https://openalex.org/A5130272792"
+    ],
+    "why_openalex": "2026-12-23 (claude-s5-1222): Both ids carry ORCID 0000-0003-3506-8972: A5020346136 holds 15 SMU-affiliated works 2022-2026, e.g. 'MedSAD-CLIP' (2026) bylined 'Min Hun Lee | Singapore Management University'; A5130272792 holds 'From Accuracy to Readiness' (2026, SMU).",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W7138835047",
+        "sha256": "70eeeae8259152fa4ad576d53571df99c008de59232f8320b33b12390fc97448",
+        "quote": "Min Hun Lee | Singapore Management University",
+        "observed": "2026-06-01",
+        "source": "OpenAlex API record fetched 2026-12-23, stored in schools/smu/raw/school-captures.sqlite live"
+      }
+    ]
   },
   "Lizi LIAO": {
     "gap_year_evidence": [
@@ -1155,5 +1281,387 @@
       "decision": "D-0191",
       "note": "no dated source naming the PI with a professor rank in this year: department faculty lists are script-rendered after 2016 and per-PI profile mementos exist only from 2024"
     }
+  },
+  "Daniel Wen Yan Lin": {
+    "aliases": [
+      "Wen-Yan Lin",
+      "Wen-Yan Daniel Lin"
+    ],
+    "why_aliases": "2026-12-23 (claude-s5-1222): they publish as 'Wen-Yan Lin' (DBLP 98/8226, OpenAlex A5068556469).",
+    "dblp": [
+      "https://dblp.org/pid/98/8226"
+    ],
+    "dblp_evidence": [
+      {
+        "url": "https://dblp.org/pid/98/8226",
+        "dump": "dblp-2026-09-01.xml.gz",
+        "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/98/8226)",
+        "sha256": "1a5b48924aec968e8f001deae58656df0bd01c0af5a9cd53e3bef2fd56f76967",
+        "quote": "Wen-Yan Lin | Wen-Yan Daniel Lin"
+      }
+    ],
+    "why_dblp": "98/8226 'Wen-Yan Lin' / 'Wen-Yan Daniel Lin' (37 records, computer vision: feature matching, outlier detection) holds 'GMS: Grid-Based Motion Statistics' and 'FlexUOD' (2025), works OpenAlex A5068556469 bylines 'Wen-Yan Lin | Singapore Management University'. The DBLP person 'Daniel Lin' (89/1302) is someone else and is not bound.",
+    "dblp_identity_review": {
+      "pi": "Daniel Wen Yan Lin",
+      "school": "smu",
+      "dblp_pids": [
+        "98/8226"
+      ],
+      "dblp_names": [
+        "Wen-Yan Lin"
+      ],
+      "route": "title_match_with_school_affiliated_openalex",
+      "evidence": [
+        {
+          "pid": "98/8226",
+          "verdict": "this PI",
+          "records": 37
+        }
+      ],
+      "confidence": "high",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-23",
+      "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Daniel Wen Yan Lin')"
+    },
+    "openalex": [
+      "https://openalex.org/A5068556469"
+    ],
+    "why_openalex": "2026-12-23 (claude-s5-1222): A5068556469 (ORCID 0000-0002-1681-6595) holds 10 SMU-affiliated vision works 2019-2025, e.g. 'GMS: Grid-Based Motion Statistics for Fast, Ultra-robust Feature Correspondence' (2019) bylined 'Wen-Yan Lin | Singapore Management University', matching the July 2019 SCIS announcement of 'Daniel LIN Wen Yan', Assistant Professor of Information Systems.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W2996144174",
+        "sha256": "54e2d16be35126ea85a32715eab95635492c9404b868613ac50e75b0b3c28c91",
+        "quote": "Wen-Yan Lin | Singapore Management University, Singapore, Singapore",
+        "observed": "2019-12-17",
+        "source": "OpenAlex API record fetched 2026-12-23, stored in schools/smu/raw/school-captures.sqlite live"
+      }
+    ]
+  },
+  "Dongyao CHEN": {
+    "dblp": [
+      "https://dblp.org/pid/153/5746"
+    ],
+    "dblp_evidence": [
+      {
+        "url": "https://dblp.org/pid/153/5746",
+        "dump": "dblp-2026-09-01.xml.gz",
+        "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/153/5746)",
+        "sha256": "b01f63ae2f947ce3f2053c1f3317b12b02e74d98ab62ab775fd9c24d7944899c",
+        "quote": "Dongyao Chen | 32 records 2014-2026"
+      }
+    ],
+    "why_dblp": "153/5746 is the only DBLP person 'Dongyao Chen' (32 records 2014-2026, mobile and vehicle sensing with Kang G. Shin), matching the work OpenAlex A5085088480 bylines 'Dongyao Chen | Singapore Management University'.",
+    "dblp_identity_review": {
+      "pi": "Dongyao CHEN",
+      "school": "smu",
+      "dblp_pids": [
+        "153/5746"
+      ],
+      "dblp_names": [
+        "Dongyao Chen"
+      ],
+      "route": "unique_name_field_match",
+      "evidence": [
+        {
+          "pid": "153/5746",
+          "verdict": "this PI",
+          "records": 32
+        }
+      ],
+      "confidence": "high",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-23",
+      "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Dongyao CHEN')"
+    },
+    "openalex": [
+      "https://openalex.org/A5085088480"
+    ],
+    "why_openalex": "2026-12-23 (claude-s5-1222): A5085088480 (ORCID 0000-0002-5223-7304) holds 'Collaborative, Low-Cost Vehicle Sensing for Accurate Illegal ...' (2026) bylined 'Dongyao Chen | Singapore Management University', matching the 2026 SCIS listing.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W7202144684",
+        "sha256": "7fc8d4940141864c824c61e926d1b148e3f429b95ca2b3584666e66ddc631399",
+        "quote": "Dongyao Chen | Singapore Management University",
+        "observed": "2026-08-10",
+        "source": "OpenAlex API record fetched 2026-12-23, stored in schools/smu/raw/school-captures.sqlite live"
+      }
+    ]
+  },
+  "Dongsheng Luo": {
+    "dblp": [
+      "https://dblp.org/pid/179/2444"
+    ],
+    "dblp_evidence": [
+      {
+        "url": "https://dblp.org/pid/179/2444",
+        "dump": "dblp-2026-09-01.xml.gz",
+        "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/179/2444)",
+        "sha256": "e7a6a53ce384d1ae1e30ba75280edd7eedb63b1fa2525afaf53db5441d2935e7",
+        "quote": "Dongsheng Luo | 125 records 2004-2026"
+      }
+    ],
+    "why_dblp": "179/2444 'Dongsheng Luo' (125 records) holds their graph-learning and time-series work (2026 'Explanation-Preserving Augmentation for Semi-Supervised Graph Representation Learning', 'MMFNet'); DBLP may pool older namesake records, but the in-window records are their (pooled-profile rule, 2026-12-17).",
+    "dblp_identity_review": {
+      "pi": "Dongsheng Luo",
+      "school": "smu",
+      "dblp_pids": [
+        "179/2444"
+      ],
+      "dblp_names": [
+        "Dongsheng Luo"
+      ],
+      "route": "unique_name_field_match",
+      "evidence": [
+        {
+          "pid": "179/2444",
+          "verdict": "this PI",
+          "records": 125
+        }
+      ],
+      "confidence": "high",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-23",
+      "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Dongsheng Luo')"
+    },
+    "openalex": [
+      "https://openalex.org/A5102761357"
+    ],
+    "why_openalex": "2026-12-23 (claude-s5-1222): A5102761357 (ORCID 0000-0003-4192-0826) holds 5 SMU-affiliated works 2025-2026, e.g. 'Uncovering Insights of Compound Flooding with Data-Driven AI' (2026) bylined 'Dongsheng Luo | Singapore Management University'.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W4416131338",
+        "sha256": "b456983fa8414727bc357e59b50e5fb64d8fe1a2e5421c5154e31130a1d1a905",
+        "quote": "Dongsheng Luo | Singapore Management University, Singapore, Singapore",
+        "observed": "2026-08-08",
+        "source": "OpenAlex API record fetched 2026-12-23, stored in schools/smu/raw/school-captures.sqlite live"
+      }
+    ]
+  },
+  "Hanjia Lyu": {
+    "dblp": [
+      "https://dblp.org/pid/256/5541"
+    ],
+    "dblp_evidence": [
+      {
+        "url": "https://dblp.org/pid/256/5541",
+        "dump": "dblp-2026-09-01.xml.gz",
+        "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/256/5541)",
+        "sha256": "d836bd349f48c50b5944818994c1410cab54b76df23313ccb2692943c2ce031b",
+        "quote": "Hanjia Lyu | url https://orcid.org/0000-0002-3876-0094"
+      }
+    ],
+    "why_dblp": "256/5541 is the only DBLP person 'Hanjia Lyu' (106 records 2020-2026, computational social science) and links ORCID 0000-0002-3876-0094, the ORCID OpenAlex A5040900346 carries on their SMU works.",
+    "dblp_identity_review": {
+      "pi": "Hanjia Lyu",
+      "school": "smu",
+      "dblp_pids": [
+        "256/5541"
+      ],
+      "dblp_names": [
+        "Hanjia Lyu"
+      ],
+      "route": "orcid_match_with_school_affiliated_openalex",
+      "evidence": [
+        {
+          "pid": "256/5541",
+          "verdict": "this PI",
+          "records": 106
+        }
+      ],
+      "confidence": "high",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-23",
+      "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Hanjia Lyu')"
+    },
+    "openalex": [
+      "https://openalex.org/A5040900346"
+    ],
+    "why_openalex": "2026-12-23 (claude-s5-1222): A5040900346 (ORCID 0000-0002-3876-0094) holds 'SocioVerse2' (2026) bylined 'Lyu, Hanjia | Singapore Management University', matching the 2026 SCIS listing.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W7214012836",
+        "sha256": "7f533305f9ed774cfdf47994f61d15e9c4fa935391e6533349bb01044553ac63",
+        "quote": "Lyu, Hanjia | Singapore Management University",
+        "observed": "2026-09-21",
+        "source": "OpenAlex API record fetched 2026-12-23, stored in schools/smu/raw/school-captures.sqlite live"
+      }
+    ]
+  },
+  "Hwee Hwa PANG": {
+    "dblp": [
+      "https://dblp.org/pid/p/HweeHwaPang"
+    ],
+    "dblp_evidence": [
+      {
+        "url": "https://dblp.org/pid/p/HweeHwaPang",
+        "dump": "dblp-2026-09-01.xml.gz",
+        "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/p/HweeHwaPang)",
+        "sha256": "65098fa2e48fa3da4041aba5e406c76ec8a93ea8b8f12267b8a1299cdb6ca8fa",
+        "quote": "HweeHwa Pang | url https://orcid.org/0000-0001-7266-5712"
+      }
+    ],
+    "why_dblp": "p/HweeHwaPang is the only DBLP person 'HweeHwa Pang' (98 records 1991-2026, databases and security) and links ORCID 0000-0001-7266-5712, the ORCID OpenAlex A5072606049 carries on their SMU works.",
+    "dblp_identity_review": {
+      "pi": "Hwee Hwa PANG",
+      "school": "smu",
+      "dblp_pids": [
+        "p/HweeHwaPang"
+      ],
+      "dblp_names": [
+        "HweeHwa Pang"
+      ],
+      "route": "orcid_match_with_school_affiliated_openalex",
+      "evidence": [
+        {
+          "pid": "p/HweeHwaPang",
+          "verdict": "this PI",
+          "records": 98
+        }
+      ],
+      "confidence": "high",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-23",
+      "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Hwee Hwa PANG')"
+    },
+    "openalex": [
+      "https://openalex.org/A5072606049"
+    ],
+    "why_openalex": "2026-12-23 (claude-s5-1222): A5072606049 (ORCID 0000-0001-7266-5712) holds 24 SMU-affiliated works 2016-2026, e.g. 'DkvSSO' (2025) bylined 'Hwee Hwa Pang | School of Computing and Information Systems, Singapore Management University'.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W4408860190",
+        "sha256": "5ac5359b6bcc80ecae1609275ef19fe0bcf32301d99efe822cc08068a9637bc9",
+        "quote": "Hwee Hwa Pang | School of Computing and Information Systems, Singapore Management University, Bras Basah, Singapore",
+        "observed": "2025-01-01",
+        "source": "OpenAlex API record fetched 2026-12-23, stored in schools/smu/raw/school-captures.sqlite live"
+      }
+    ],
+    "periods": [
+      {
+        "id": "override_period_smu_hwee_hwa_pang_2011",
+        "start": "2011-01",
+        "end": null,
+        "asof": "2026-12-23",
+        "datePrecision": "month",
+        "evidence": [
+          {
+            "url": "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-02/hhpang-CV.pdf",
+            "sha256": "c40a5b4dca79eb521a08d44d31c66dc127ef5021a025379bca92ddf848b209a6",
+            "quote": "Professor of Information Systems, School of Computing and Information Systems, SMU, Jan 2011 - Jun 2020",
+            "observed": "2026-12-23",
+            "kind": "official_cv_dated_appointment"
+          },
+          {
+            "url": "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-02/hhpang-CV.pdf",
+            "sha256": "c40a5b4dca79eb521a08d44d31c66dc127ef5021a025379bca92ddf848b209a6",
+            "quote": "Lee Kong Chian Chair Professor of Information Systems, School of Computing and Information Systems, SMU, Jul 2020 - Mar 2021",
+            "observed": "2026-12-23",
+            "kind": "official_cv_dated_appointment"
+          },
+          {
+            "url": "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-02/hhpang-CV.pdf",
+            "sha256": "c40a5b4dca79eb521a08d44d31c66dc127ef5021a025379bca92ddf848b209a6",
+            "quote": "Lee Kong Chian Chair Professor of Computer Science, School of Computing and Information Systems, SMU, Apr 2021 - Jun 2023",
+            "observed": "2026-12-23",
+            "kind": "official_cv_dated_appointment"
+          },
+          {
+            "url": "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-02/hhpang-CV.pdf",
+            "sha256": "c40a5b4dca79eb521a08d44d31c66dc127ef5021a025379bca92ddf848b209a6",
+            "quote": "Professor of Computer Science, School of Computing and Information Systems, SMU, Jul 2023 - Present",
+            "observed": "2026-12-23",
+            "kind": "official_cv_dated_appointment"
+          }
+        ],
+        "reviewed": "claude-s5-1222",
+        "why": "2026-12-23 (claude-s5-1222): The CV linked from their official SCIS profile dates an unbroken run of professorships at SMU: Professor of Information Systems Jan 2011 - Jun 2020, Lee Kong Chian Chair Professor Jul 2020 - Jun 2023, Professor of Computer Science Jul 2023 - Present. The census had only the 2026 listing. Open."
+      }
+    ]
+  },
+  "Dan MA": {
+    "periods": [
+      {
+        "id": "override_period_smu_dan_ma_2015",
+        "start": "2015-07",
+        "end": null,
+        "asof": "2026-12-23",
+        "datePrecision": "month",
+        "evidence": [
+          {
+            "url": "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-02/madan-CV.pdf",
+            "sha256": "9a87d3874a558ab8645ffbdbae83444d4b99aa6632ba443f6197c816966f9808",
+            "quote": "Associate Professor of Information Systems, School of Computing and Information Systems, SMU, Jul 2015 - Present",
+            "observed": "2026-12-23",
+            "kind": "official_cv_dated_appointment"
+          }
+        ],
+        "reviewed": "claude-s5-1222",
+        "why": "2026-12-23 (claude-s5-1222): The CV linked from their official SCIS profile dates the appointment: Associate Professor of Information Systems, SMU, Jul 2015 - Present (Assistant Professor there Jul 2006 - Jun 2015). The census had only the 2026 listing. Open."
+      }
+    ]
+  },
+  "Zhichao Zheng": {
+    "periods": [
+      {
+        "id": "override_period_smu_zhichao_zheng_2013",
+        "start": "2013-07",
+        "end": null,
+        "asof": "2026-12-23",
+        "datePrecision": "month",
+        "evidence": [
+          {
+            "url": "https://faculty.smu.edu.sg/profile/zheng-zhichao-daniel-1511",
+            "sha256": "8a56e90adbdaa694bea614a17ff25c7b8f35625d49de0664f9cb219bfd120bc6",
+            "quote": "Jul 2013 - Jun 2019 Assistant Professor of Operations Management Lee Kong Chian School of Business, Singapore Management University",
+            "observed": "2026-12-23",
+            "kind": "official_profile_dated_appointment"
+          },
+          {
+            "url": "https://faculty.smu.edu.sg/profile/zheng-zhichao-daniel-1511",
+            "sha256": "8a56e90adbdaa694bea614a17ff25c7b8f35625d49de0664f9cb219bfd120bc6",
+            "quote": "Jul 2019 - present Associate Professor of Operations Management Lee Kong Chian School of Business, Singapore Management University",
+            "observed": "2026-12-23",
+            "kind": "official_profile_dated_appointment"
+          }
+        ],
+        "reviewed": "claude-s5-1222",
+        "why": "2026-12-23 (claude-s5-1222): Their official SMU faculty profile dates the appointments: Assistant Professor of Operations Management, LKCSB, Jul 2013 - Jun 2019, then Associate Professor Jul 2019 - present. The census had only 2026. Open."
+      }
+    ]
+  },
+  "Jingyi Xue": {
+    "openalex": [
+      "https://openalex.org/A5103251735"
+    ],
+    "why_openalex": "2026-12-23 (claude-s5-1222): A5103251735 (ORCID 0000-0003-4889-6347) holds 8 SMU-affiliated economics works 2016-2021, e.g. 'Equal-quantile rules in resource allocation with uncertain needs' bylined 'Jingyi Xue | Singapore Management University'. DBLP 220/8645 'Jingyi Xue' is a computer-vision namesake and is not bound.",
+    "openalex_evidence": [
+      {
+        "url": "https://api.openalex.org/works/W2948527929",
+        "sha256": "8646c1ac7dc740c337fe2346073a0a7ab22a27b8849d3fe0980d5e6f34656728",
+        "quote": "Jingyi Xue | Singapore Management University, Singapore",
+        "observed": "2021-09-10",
+        "source": "OpenAlex API record fetched 2026-12-23, stored in schools/smu/raw/school-captures.sqlite live"
+      }
+    ],
+    "periods": [
+      {
+        "id": "override_period_smu_jingyi_xue_2013",
+        "start": "2013-07",
+        "end": null,
+        "asof": "2019-12-01",
+        "datePrecision": "month",
+        "evidence": [
+          {
+            "url": "https://jyxue.wordpress.com/wp-content/uploads/2019/12/cv-jingyi-dec2019-wordpress-1.pdf",
+            "sha256": "70dc440260112fa125c6c5401e94a5c88161c6fdcefa2e63840687f4317c11c6",
+            "quote": "Assistant Professor of Economics, Lee Kong Chian Fellow, School of Economics, SMU, Jul 2013 - Present",
+            "observed": "2019-12",
+            "kind": "own_cv_dated_appointment"
+          }
+        ],
+        "reviewed": "claude-s5-1222",
+        "why": "2026-12-23 (claude-s5-1222): Their December 2019 CV (the census source) dates the post: Assistant Professor of Economics, SMU, Jul 2013 - Present. The census used only 2019; the period runs from Jul 2013 and stands as of the CV's December 2019 date."
+      }
+    ]
   }
 }
