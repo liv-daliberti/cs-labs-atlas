@@ -247,17 +247,16 @@ def test_post_certification_audits_preserve_seal_but_source_changes_do_not(candi
     import stale_stages
     monkeypatch.setattr(stale_stages, 'native_upstream_paths', lambda school: [])
     monkeypatch.setattr(C.P, 'CODE', tmp_path)
-    monkeypatch.setattr(C.P, 'HIERARCHY', tmp_path / 'hierarchy')
+    monkeypatch.setattr(C.P, 'HIERARCHY', tmp_path)
     monkeypatch.setattr(C.P, 'SCHOOL_CONFIGS', tmp_path / 'configs')
     C.P.SCHOOL_CONFIGS.mkdir()
     (C.P.SCHOOL_CONFIGS / 'cambridge.toml').write_text('key="cambridge"\n')
     monkeypatch.setattr(C, 'code_commit', lambda: '1' * 40)
     inputs = ('few-students-evidence.json', 'thesis-evidence.json', 'student-corrections.json',
               'labpage-additions.json', 'labpage-acceptance.json', 'labpage-handcheck.json')
-    monkeypatch.setattr(C.P, 'DATA_FILES', [
-        (name, 'reviewed', 'hierarchy/{school}/' + name, '')
-        for name in inputs + ('audit-students.json', 'student-recall-check.json')
-    ] + [(N.NAME, 'work', 'hierarchy/{school}/' + N.NAME, '')])
+    registered = {entry[0]: entry for entry in C.P.DATA_FILES}
+    monkeypatch.setattr(C.P, 'DATA_FILES', [registered[name] for name in
+                        inputs + ('audit-students.json', 'student-recall-check.json', N.NAME)])
     # Absent LP files stay absent: native acceptance cannot replace a real pool.
     candidate['data']('few-students-evidence.json').write_text('[]')
     specs = C.input_specs('cambridge')
@@ -292,7 +291,7 @@ def test_native_work_audit_cannot_escape_private_output_root(candidate, monkeypa
 def test_finished_audit_output_manifest_detects_changed_ledger(candidate, monkeypatch, tmp_path):
     monkeypatch.setattr(C, 'code_commit', lambda: '1' * 40)
     monkeypatch.setattr(C.P, 'CODE', tmp_path)
-    monkeypatch.setattr(C.P, 'HIERARCHY', tmp_path / 'hierarchy')
+    monkeypatch.setattr(C.P, 'HIERARCHY', tmp_path)
     monkeypatch.setattr(C.P, 'SCHOOL_CONFIGS', tmp_path / 'configs')
     C.P.SCHOOL_CONFIGS.mkdir()
     (C.P.SCHOOL_CONFIGS / 'cambridge.toml').write_text('key="cambridge"\n')
