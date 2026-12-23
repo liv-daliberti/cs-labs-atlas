@@ -45,3 +45,9 @@ def test_inverted_family_given_advisor_role():
     assert relation_names_other_adviser(relation(q), ['Ellie Pavlick'])
     q = '"contributor_display": ["Walker, Alexander Walker (creator)", "Van Dam, Andries (Advisor)"]'
     assert not relation_names_other_adviser(relation(q), ['Andries van Dam'])
+
+
+def test_json_escaped_accents_in_raw_quotes():
+    q = '"contributor_display": ["Li, Ang (creator)", "Sandstede, Bj\\u00f6rn (Advisor)", "Guzm\\u00e1n, Johnny (Reader)"]'
+    assert not relation_names_other_adviser(relation(q), ['Björn Sandstede'])
+    assert relation_names_other_adviser(relation(q), ['Johnny Guzmán'])

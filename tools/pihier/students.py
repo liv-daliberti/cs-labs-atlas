@@ -106,6 +106,7 @@ def relation_names_other_adviser(r, pi_names):
     if not quotes:
         return False
     for q in quotes:
+        q = re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), q)   # raw-JSON quotes keep 'Bj\u00f6rn' escaped
         if re.search(r'co-?advis|primary advis', q, re.I):
             return False
         named = named_advisers(q)
