@@ -950,8 +950,8 @@
   {
    "pi": "Chan Syin",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Chan-Syin: off_limits; dblp_person_url https://dblp.org/pid/80/2106: no_homepage_url.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Chan Syin\" NTU homepage OR lab, returned her own NTU homepage www3.ntu.edu.sg/home/asschan (bio and publication list). page.py refused the fetch (robots disallows it or an AI-agent opt-out applies), so the page was not read and no archive was tried.",
    "audited_at": "2026-12-22T14:22:57+00:00",
    "checks": [
     {
@@ -997,6 +997,14 @@
      "url": null,
      "at": "2026-12-22T14:22:57+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Chan Syin"
     }
    ],
    "places_checked": [
@@ -1011,7 +1019,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Chan Syin\" NTU homepage OR lab, returned her own NTU homepage www3.ntu.edu.sg/home/asschan (bio and publication list). page.py refused the fetch (robots disallows it or an AI-agent opt-out applies), so the page was not read and no archive was tried.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Chan Syin"
+    }
+   ]
   },
   {
    "pi": "Anupam Chattopadhyay",
@@ -1110,7 +1125,7 @@
    "pi": "Chia Liang Tien",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Chia-Liang-Tien: off_limits; dblp_person_url https://dblp.org/pid/05/2952: no_homepage_url.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Chia Liang Tien\" NTU homepage OR lab, returned only the NTU directory entry and namesakes at National Taiwan University. Tried the guessed address personal.ntu.edu.sg/asltchia: live 404 and no 200 Wayback capture.",
    "audited_at": "2026-12-22T14:23:01+00:00",
    "checks": [
     {
@@ -1156,6 +1171,14 @@
      "url": null,
      "at": "2026-12-22T14:23:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Chia Liang Tien"
     }
    ],
    "places_checked": [
@@ -1168,9 +1191,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Chia Liang Tien\" NTU homepage OR lab, returned only the NTU directory entry and namesakes at National Taiwan University. Tried the guessed address personal.ntu.edu.sg/asltchia: live 404 and no 200 Wayback capture.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Chia Liang Tien"
+    }
+   ]
   },
   {
    "pi": "Chng Eng Siong",
@@ -2192,8 +2222,8 @@
   {
    "pi": "Hui Siu Cheung",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Hui-Siu-Cheung: off_limits; dblp_person_url https://dblp.org/pid/65/3225: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile, and the archived personal.ntu.edu.sg/asschui page (Wayback 2025-05-21), which is only a profile card with research interests and no site of his own. One search, query: \"Hui Siu Cheung\" NTU homepage OR lab, found only the NTU directory entry and a Scholar-style mirror. The card prints www.ntu.edu.sg/home/asschui/, which answered 301 live and was not followed.",
    "audited_at": "2026-12-22T14:22:29+00:00",
    "checks": [
     {
@@ -2239,6 +2269,22 @@
      "url": null,
      "at": "2026-12-22T14:22:29+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Hui Siu Cheung"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250521092509id_/https://personal.ntu.edu.sg/asschui",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "448657e8db4586242bf3cb90b1b2e07cadace487935c63a136f24f8fa9660c51",
+     "quote": "Associate Professor Siu Cheung HUI"
     }
    ],
    "places_checked": [
@@ -2251,9 +2297,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile, and the archived personal.ntu.edu.sg/asschui page (Wayback 2025-05-21), which is only a profile card with research interests and no site of his own. One search, query: \"Hui Siu Cheung\" NTU homepage OR lab, found only the NTU directory entry and a Scholar-style mirror. The card prints www.ntu.edu.sg/home/asschui/, which answered 301 live and was not followed.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Hui Siu Cheung"
+    },
+    {
+     "url": "https://web.archive.org/web/20250521092509id_/https://personal.ntu.edu.sg/asschui",
+     "sha256": "448657e8db4586242bf3cb90b1b2e07cadace487935c63a136f24f8fa9660c51",
+     "quote": "Associate Professor Siu Cheung HUI"
+    }
+   ]
   },
   {
    "pi": "Nachiket Ganesh Kapre",
@@ -2872,8 +2930,8 @@
   {
    "pi": "Lee Bu Sung",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Lee-Bu-Sung: off_limits; dblp_person_url https://dblp.org/pid/l/BuSungLee: listed; 3 further dated checks retained.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Lee Bu Sung\" NTU homepage OR lab, returned his own NTU homepage www3.ntu.edu.sg/home/ebslee (short biodata, publications). page.py refused the fetch (robots disallows it or an AI-agent opt-out applies), so the page was not read and no archive was tried.",
    "audited_at": "2026-12-22T14:23:26+00:00",
    "checks": [
     {
@@ -2937,6 +2995,14 @@
      "url": "https://orcid.org/0000-0001-7828-7900/person.json",
      "at": "2026-12-22T14:23:26+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Lee Bu Sung"
     }
    ],
    "places_checked": [
@@ -2953,7 +3019,14 @@
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Lee Bu Sung\" NTU homepage OR lab, returned his own NTU homepage www3.ntu.edu.sg/home/ebslee (short biodata, publications). page.py refused the fetch (robots disallows it or an AI-agent opt-out applies), so the page was not read and no archive was tried.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Lee Bu Sung"
+    }
+   ]
   },
   {
    "pi": "Li Mo",
@@ -3029,7 +3102,7 @@
    "pi": "Lin Feng",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/scse/about-us/our-people/faculty: ok_wayback; department_listing_link https://dr.ntu.edu.sg//cris/rp/rp00958: listed; department_listing https://www3.ntu.edu.sg/SCSE/moss_staffac.asp: ok_wayback; department_listing_link http://research.ntu.edu.sg/expertise/academicprofile/pages/StaffProfile.aspx?ST_EMAILID=ASFLIN: listed; 4 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2021 SCSE faculty listing (Wayback), which links a dr.ntu.edu.sg profile and an old research.ntu.edu.sg profile (both off limits). One search, query: \"Lin Feng\" NTU Singapore computer science homepage OR lab, returned only a namesake at NUS and other NTU people. Tried the guessed address personal.ntu.edu.sg/asflin (id from the old profile link): live 404 and no 200 Wayback capture. He is absent from the 2024-2026 CCDS listings, so he may have left.",
    "audited_at": "2026-12-22T14:22:59+00:00",
    "checks": [
     {
@@ -3103,6 +3176,14 @@
      "url": "https://orcid.org/0000-0002-1199-5870/person.json",
      "at": "2026-12-22T14:22:59+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20210515230315id_/https://www.ntu.edu.sg/scse/about-us/our-people/faculty",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "49f3c3f6c7a10d8579299e8e8027c14fb1bc7e2e610ef27acbe0c9b3ca126c24",
+     "quote": "Assoc Prof Lin Feng"
     }
    ],
    "places_checked": [
@@ -3117,9 +3198,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2021 SCSE faculty listing (Wayback), which links a dr.ntu.edu.sg profile and an old research.ntu.edu.sg profile (both off limits). One search, query: \"Lin Feng\" NTU Singapore computer science homepage OR lab, returned only a namesake at NUS and other NTU people. Tried the guessed address personal.ntu.edu.sg/asflin (id from the old profile link): live 404 and no 200 Wayback capture. He is absent from the 2024-2026 CCDS listings, so he may have left.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20210515230315id_/https://www.ntu.edu.sg/scse/about-us/our-people/faculty",
+     "sha256": "49f3c3f6c7a10d8579299e8e8027c14fb1bc7e2e610ef27acbe0c9b3ca126c24",
+     "quote": "Assoc Prof Lin Feng"
+    }
+   ]
   },
   {
    "pi": "Lin Shang-Wei",
@@ -3539,8 +3627,8 @@
   {
    "pi": "A S Madhukumar",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/A-S-Madhukumar: off_limits; dblp_person_url https://dblp.org/pid/66/549: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for him. One search, query: \"A S Madhukumar\" NTU homepage OR lab, returned his own NTU homepage www3.ntu.edu.sg/home/ASMadhukumar (research, achievements, contact pages). page.py refused the fetch (robots disallows it or an AI-agent opt-out applies), so the page was not read and no archive was tried.",
    "audited_at": "2026-12-22T14:25:54+00:00",
    "checks": [
     {
@@ -3586,6 +3674,14 @@
      "url": "https://orcid.org/0000-0002-8740-634X/person.json",
      "at": "2026-12-22T14:25:54+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof A S Madhukumar"
     }
    ],
    "places_checked": [
@@ -3601,7 +3697,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for him. One search, query: \"A S Madhukumar\" NTU homepage OR lab, returned his own NTU homepage www3.ntu.edu.sg/home/ASMadhukumar (research, achievements, contact pages). page.py refused the fetch (robots disallows it or an AI-agent opt-out applies), so the page was not read and no archive was tried.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof A S Madhukumar"
+    }
+   ]
   },
   {
    "pi": "Nadia Magnenat-Thalmann",
@@ -3741,8 +3844,8 @@
   {
    "pi": "Miao Chun Yan",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Miao-Chun-Yan: off_limits; dblp_person_url https://dblp.org/pid/m/ChunyanMiao: listed; 2 further dated checks retained.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for her. One search, query: \"Miao Chun Yan\" OR \"Chunyan Miao\" NTU homepage OR lab, returned her own NTU homepage www3.ntu.edu.sg/home/ASCYMiao (team, projects, links pages, Emerging Research Lab). page.py refused the fetch (robots disallows it or an AI-agent opt-out applies), so the page was not read and no archive was tried.",
    "audited_at": "2026-12-22T14:30:11+00:00",
    "checks": [
     {
@@ -3800,6 +3903,14 @@
      "url": "https://orcid.org/0000-0002-0300-3448/person.json",
      "at": "2026-12-22T14:30:11+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Prof Miao Chun Yan"
     }
    ],
    "places_checked": [
@@ -3816,7 +3927,14 @@
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for her. One search, query: \"Miao Chun Yan\" OR \"Chunyan Miao\" NTU homepage OR lab, returned her own NTU homepage www3.ntu.edu.sg/home/ASCYMiao (team, projects, links pages, Emerging Research Lab). page.py refused the fetch (robots disallows it or an AI-agent opt-out applies), so the page was not read and no archive was tried.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Prof Miao Chun Yan"
+    }
+   ]
   },
   {
    "pi": "Wee Keong NG",
@@ -4196,7 +4314,7 @@
    "pi": "Quek Hiok Chai",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Quek-Hiok-Chai: off_limits; dblp_person_url https://dblp.org/pid/q/HiokChaiQuek: listed; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Quek Hiok Chai\" NTU homepage OR lab, returned only the NTU directory entry (rp00707). Tried the guessed address personal.ntu.edu.sg/ashcquek: live 404 and no 200 Wayback capture.",
    "audited_at": "2026-12-22T14:30:26+00:00",
    "checks": [
     {
@@ -4252,6 +4370,14 @@
      "url": "https://orcid.org/0000-0002-7313-4339/person.json",
      "at": "2026-12-22T14:30:26+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Quek Hiok Chai"
     }
    ],
    "places_checked": [
@@ -4266,9 +4392,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Quek Hiok Chai\" NTU homepage OR lab, returned only the NTU directory entry (rp00707). Tried the guessed address personal.ntu.edu.sg/ashcquek: live 404 and no 200 Wayback capture.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Quek Hiok Chai"
+    }
+   ]
   },
   {
    "pi": "Deepu Rajan",
@@ -4483,8 +4616,8 @@
   {
    "pi": "Seah Hock Soon",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; department_listing https://www.ntu.edu.sg/scse/about-us/our-people/faculty: ok_wayback; department_listing_link https://dr.ntu.edu.sg//cris/rp/rp00345: listed; school_profile https://dr.ntu.edu.sg/entities/person/Seah-Hock-Soon: off_limits; 4 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:29:54+00:00",
    "checks": [
     {
@@ -4559,6 +4692,18 @@
      "url": "https://orcid.org/0000-0003-2699-7147/person.json",
      "at": "2026-12-22T14:29:54+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240802205840id_/https://personal.ntu.edu.sg/ashsseah/main.htm",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "6676fe6806767059ce90d983d628c4a2b2e0cbd06addfa81a445024edc2baed8",
+     "name_quote": "Dr Seah Hock Soon",
+     "tie_quote": "Professor College of Computing and Data Science Nanyang Technological University Singapore",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2024-08-02) of personal.ntu.edu.sg/ashsseah/main.htm, found by search; the live main.htm answers 404 and the bare address returns an empty page."
     }
    ],
    "places_checked": [
@@ -4573,11 +4718,58 @@
    "checked_at": "2026-12-22T14:29:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20240802205840id_/https://personal.ntu.edu.sg/ashsseah/main.htm",
+   "kind": "pi_homepage",
+   "sha256": "6676fe6806767059ce90d983d628c4a2b2e0cbd06addfa81a445024edc2baed8",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240802205840id_/https://personal.ntu.edu.sg/ashsseah/main.htm",
+    "sha256": "6676fe6806767059ce90d983d628c4a2b2e0cbd06addfa81a445024edc2baed8",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240802205840id_/https://personal.ntu.edu.sg/ashsseah/main.htm",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "6676fe6806767059ce90d983d628c4a2b2e0cbd06addfa81a445024edc2baed8",
+     "name_quote": "Dr Seah Hock Soon",
+     "tie_quote": "Professor College of Computing and Data Science Nanyang Technological University Singapore",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2024-08-02) of personal.ntu.edu.sg/ashsseah/main.htm, found by search; the live main.htm answers 404 and the bare address returns an empty page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2024-08-02) of personal.ntu.edu.sg/ashsseah/main.htm, found by search; the live main.htm answers 404 and the bare address returns an empty page.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Dr Seah Hock Soon",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Dr Seah Hock Soon') the full-name verifier cannot match; official source https://web.archive.org/web/20240802205840id_/https://personal.ntu.edu.sg/ashsseah/main.htm binds it to the registered person ('Professor College of Computing and Data Science Nanyang Technological University Singapore'). Archived copy (Wayback 2024-08-02) of personal.ntu.edu.sg/ashsseah/main.htm, found by search; the live main.htm answers 404 and the bare address returns an empty page.",
+    "selected_url": "https://web.archive.org/web/20240802205840id_/https://personal.ntu.edu.sg/ashsseah/main.htm",
+    "selected_sha256": "6676fe6806767059ce90d983d628c4a2b2e0cbd06addfa81a445024edc2baed8",
+    "name_quote": "Dr Seah Hock Soon",
+    "tie_quote": "Professor College of Computing and Data Science Nanyang Technological University Singapore",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240802205840id_/https://personal.ntu.edu.sg/ashsseah/main.htm",
+     "sha256": "6676fe6806767059ce90d983d628c4a2b2e0cbd06addfa81a445024edc2baed8",
+     "quote": "Professor College of Computing and Data Science Nanyang Technological University Singapore"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Shen Zhiqi",
@@ -4832,7 +5024,7 @@
    "pi": "Thambipillai Srikanthan",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; department_listing_link https://dr.ntu.edu.sg/cris/rp/rp00841: listed; department_listing https://www.ntu.edu.sg/scse/about-us/our-people/faculty: ok_wayback; department_listing_link https://dr.ntu.edu.sg//cris/rp/rp00841: listed; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2024 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Thambipillai Srikanthan\" NTU homepage OR lab, returned a biodata PDF, a TUM CREATE programme page with a blank website field, and an SCSE research-groups photo caption, but no page of his own. Tried the guessed address personal.ntu.edu.sg/astsrikan: live 404 and no 200 Wayback capture.",
    "audited_at": "2026-12-22T14:30:00+00:00",
    "checks": [
     {
@@ -4906,6 +5098,14 @@
      "at": "2026-12-22T14:30:00+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240625225031id_/https://www.ntu.edu.sg/computing/our-people/faculty",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "fd63c088a84dd3a1591ccffd69eddfcca70ca2ed0ebae6ae1852b48a7299eb87",
+     "quote": "Prof Thambipillai Srikanthan"
     }
    ],
    "places_checked": [
@@ -4918,9 +5118,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2024 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Thambipillai Srikanthan\" NTU homepage OR lab, returned a biodata PDF, a TUM CREATE programme page with a blank website field, and an SCSE research-groups photo caption, but no page of his own. Tried the guessed address personal.ntu.edu.sg/astsrikan: live 404 and no 200 Wayback capture.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240625225031id_/https://www.ntu.edu.sg/computing/our-people/faculty",
+     "sha256": "fd63c088a84dd3a1591ccffd69eddfcca70ca2ed0ebae6ae1852b48a7299eb87",
+     "quote": "Prof Thambipillai Srikanthan"
+    }
+   ]
   },
   {
    "pi": "Sun Aixin",
@@ -5479,7 +5686,7 @@
    "pi": "Nicholas Vun Chan Hua",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Vun-Chan-Hua-Nicholas: off_limits; pi_evidence_url https://dr.ntu.edu.sg/entities/person/Vun-Chan-Hua-Nicholas: listed.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Nicholas Vun\" NTU homepage OR lab, returned the NTU directory entry and a Fintech Festival speaker bio, no site of his own. Tried personal.ntu.edu.sg/aschvun (id taken from his contact address printed on the school listing): live 404 and no 200 Wayback capture.",
    "audited_at": "2026-12-22T14:30:03+00:00",
    "checks": [
     {
@@ -5531,6 +5738,14 @@
      "url": "https://dr.ntu.edu.sg/entities/person/Vun-Chan-Hua-Nicholas",
      "at": "2026-12-22T14:30:03+00:00",
      "result": "listed"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Vun Chan Hua, Nicholas"
     }
    ],
    "places_checked": [
@@ -5543,9 +5758,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback), which links only a dr.ntu.edu.sg profile. One search, query: \"Nicholas Vun\" NTU homepage OR lab, returned the NTU directory entry and a Fintech Festival speaker bio, no site of his own. Tried personal.ntu.edu.sg/aschvun (id taken from his contact address printed on the school listing): live 404 and no 200 Wayback capture.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Vun Chan Hua, Nicholas"
+    }
+   ]
   },
   {
    "pi": "Wang Ping",
@@ -5876,8 +6098,8 @@
   {
    "pi": "Yeo Chai Kiat",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Yeo-Chai-Kiat: off_limits; dblp_person_url https://dblp.org/pid/52/910: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:23:41+00:00",
    "checks": [
     {
@@ -5923,6 +6145,18 @@
      "url": null,
      "at": "2026-12-22T14:23:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240726225453id_/https://personal.ntu.edu.sg/asckyeo",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "3bf685e8886d16e0f60c32684fbf5f820b40f9f9e9829d995c739bce4f49605a",
+     "name_quote": "Assoc. Prof. Yeo Chai Kiat",
+     "tie_quote": "School of Computer Science and Engineering, NTU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2024-07-26) of personal.ntu.edu.sg/asckyeo, found by search; the live address now answers 404. The page heads him as deputy director of SCALE@NTU."
     }
    ],
    "places_checked": [
@@ -5933,11 +6167,58 @@
    "checked_at": "2026-12-22T14:23:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20240726225453id_/https://personal.ntu.edu.sg/asckyeo",
+   "kind": "pi_homepage",
+   "sha256": "3bf685e8886d16e0f60c32684fbf5f820b40f9f9e9829d995c739bce4f49605a",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240726225453id_/https://personal.ntu.edu.sg/asckyeo",
+    "sha256": "3bf685e8886d16e0f60c32684fbf5f820b40f9f9e9829d995c739bce4f49605a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240726225453id_/https://personal.ntu.edu.sg/asckyeo",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "3bf685e8886d16e0f60c32684fbf5f820b40f9f9e9829d995c739bce4f49605a",
+     "name_quote": "Assoc. Prof. Yeo Chai Kiat",
+     "tie_quote": "School of Computer Science and Engineering, NTU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2024-07-26) of personal.ntu.edu.sg/asckyeo, found by search; the live address now answers 404. The page heads him as deputy director of SCALE@NTU."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2024-07-26) of personal.ntu.edu.sg/asckyeo, found by search; the live address now answers 404. The page heads him as deputy director of SCALE@NTU.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Assoc. Prof. Yeo Chai Kiat",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Assoc. Prof. Yeo Chai Kiat') the full-name verifier cannot match; official source https://web.archive.org/web/20240726225453id_/https://personal.ntu.edu.sg/asckyeo binds it to the registered person ('School of Computer Science and Engineering, NTU'). Archived copy (Wayback 2024-07-26) of personal.ntu.edu.sg/asckyeo, found by search; the live address now answers 404. The page heads him as deputy director of SCALE@NTU.",
+    "selected_url": "https://web.archive.org/web/20240726225453id_/https://personal.ntu.edu.sg/asckyeo",
+    "selected_sha256": "3bf685e8886d16e0f60c32684fbf5f820b40f9f9e9829d995c739bce4f49605a",
+    "name_quote": "Assoc. Prof. Yeo Chai Kiat",
+    "tie_quote": "School of Computer Science and Engineering, NTU",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240726225453id_/https://personal.ntu.edu.sg/asckyeo",
+     "sha256": "3bf685e8886d16e0f60c32684fbf5f820b40f9f9e9829d995c739bce4f49605a",
+     "quote": "School of Computer Science and Engineering, NTU"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zhang Jie",
@@ -6951,8 +7232,8 @@
   {
    "pi": "Zhang Hanwang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; department_listing https://www.ntu.edu.sg/scse/about-us/our-people/faculty: ok_wayback; department_listing_link https://dr.ntu.edu.sg//cris/rp/rp01149: listed; school_profile https://dr.ntu.edu.sg/entities/person/Zhang-Hanwang: off_limits; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:30:55+00:00",
    "checks": [
     {
@@ -7015,6 +7296,18 @@
      "at": "2026-12-22T14:30:55+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20230405133839id_/https://personal.ntu.edu.sg/hanwangzhang",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "dc598ae791dcc2f7777dc630a79f3be083e5272536ff6bb32c6812a19cfb8670",
+     "name_quote": "Hanwang Zhang",
+     "tie_quote": "I am leading MReal Lab at Nanyang Technological University (NTU).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2023-04-05) of personal.ntu.edu.sg/hanwangzhang, found by search; the live address now answers 404. The page names his MReaL Lab at NTU."
     }
    ],
    "places_checked": [
@@ -7027,11 +7320,58 @@
    "checked_at": "2026-12-22T14:30:55+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20230405133839id_/https://personal.ntu.edu.sg/hanwangzhang",
+   "kind": "pi_homepage",
+   "sha256": "dc598ae791dcc2f7777dc630a79f3be083e5272536ff6bb32c6812a19cfb8670",
+   "evidence": {
+    "url": "https://web.archive.org/web/20230405133839id_/https://personal.ntu.edu.sg/hanwangzhang",
+    "sha256": "dc598ae791dcc2f7777dc630a79f3be083e5272536ff6bb32c6812a19cfb8670",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20230405133839id_/https://personal.ntu.edu.sg/hanwangzhang",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "dc598ae791dcc2f7777dc630a79f3be083e5272536ff6bb32c6812a19cfb8670",
+     "name_quote": "Hanwang Zhang",
+     "tie_quote": "I am leading MReal Lab at Nanyang Technological University (NTU).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2023-04-05) of personal.ntu.edu.sg/hanwangzhang, found by search; the live address now answers 404. The page names his MReaL Lab at NTU."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy (Wayback 2023-04-05) of personal.ntu.edu.sg/hanwangzhang, found by search; the live address now answers 404. The page names his MReaL Lab at NTU.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Hanwang Zhang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Hanwang Zhang') the full-name verifier cannot match; official source https://web.archive.org/web/20230405133839id_/https://personal.ntu.edu.sg/hanwangzhang binds it to the registered person ('I am leading MReal Lab at Nanyang Technological University (NTU).'). Archived copy (Wayback 2023-04-05) of personal.ntu.edu.sg/hanwangzhang, found by search; the live address now answers 404. The page names his MReaL Lab at NTU.",
+    "selected_url": "https://web.archive.org/web/20230405133839id_/https://personal.ntu.edu.sg/hanwangzhang",
+    "selected_sha256": "dc598ae791dcc2f7777dc630a79f3be083e5272536ff6bb32c6812a19cfb8670",
+    "name_quote": "Hanwang Zhang",
+    "tie_quote": "I am leading MReal Lab at Nanyang Technological University (NTU).",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20230405133839id_/https://personal.ntu.edu.sg/hanwangzhang",
+     "sha256": "dc598ae791dcc2f7777dc630a79f3be083e5272536ff6bb32c6812a19cfb8670",
+     "quote": "I am leading MReal Lab at Nanyang Technological University (NTU)."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Deng Ruilong",
@@ -8817,7 +9157,7 @@
    "pi": "Zhang Mengmi",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; department_listing_link https://dr.ntu.edu.sg/cris/rp/rp02397: listed; school_profile https://dr.ntu.edu.sg/entities/person/Zhang-Mengmi: off_limits; 2 further dated checks retained.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for her. Two searches, queries: \"Mengmi Zhang\" NTU homepage OR lab and Mengmi Zhang Deep NeuroCognition Lab NTU website; only a Scholar mirror naming her Deep NeuroCognition Lab and old A*STAR pages came back, no lab site address. Tried mengmizhang.github.io and mengmi-zhang.github.io: both 404.",
    "audited_at": "2026-12-22T14:31:28+00:00",
    "checks": [
     {
@@ -8880,6 +9220,14 @@
      "at": "2026-12-22T14:31:28+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Asst Prof Zhang Mengmi"
     }
    ],
    "places_checked": [
@@ -8894,9 +9242,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for her. Two searches, queries: \"Mengmi Zhang\" NTU homepage OR lab and Mengmi Zhang Deep NeuroCognition Lab NTU website; only a Scholar mirror naming her Deep NeuroCognition Lab and old A*STAR pages came back, no lab site address. Tried mengmizhang.github.io and mengmi-zhang.github.io: both 404.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Asst Prof Zhang Mengmi"
+    }
+   ]
   },
   {
    "pi": "Shuhao Zhang",
@@ -9033,8 +9388,8 @@
   {
    "pi": "Samantha Chan",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Samantha-Chan: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:31:30+00:00",
    "checks": [
     {
@@ -9080,6 +9435,18 @@
      "url": "https://openalex.org/A5002930487",
      "at": "2026-12-22T14:31:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.samanthachan.net/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "7a6205ce3f80f01d709166988055a052355bdd56a8dec8cf7549bf5cdf17f5e7",
+     "name_quote": "Samantha Chan",
+     "tie_quote": "I am an Assistant Professor at Nanyang Technological University, College of Computing and Data Science (CCDS).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): samanthachan.net (reached through the www host the redirect points to) found by search; states her NTU CCDS post."
     }
    ],
    "places_checked": [
@@ -9089,11 +9456,58 @@
    "checked_at": "2026-12-22T14:31:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.samanthachan.net/",
+   "kind": "pi_homepage",
+   "sha256": "7a6205ce3f80f01d709166988055a052355bdd56a8dec8cf7549bf5cdf17f5e7",
+   "evidence": {
+    "url": "https://www.samanthachan.net/",
+    "sha256": "7a6205ce3f80f01d709166988055a052355bdd56a8dec8cf7549bf5cdf17f5e7",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.samanthachan.net/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "7a6205ce3f80f01d709166988055a052355bdd56a8dec8cf7549bf5cdf17f5e7",
+     "name_quote": "Samantha Chan",
+     "tie_quote": "I am an Assistant Professor at Nanyang Technological University, College of Computing and Data Science (CCDS).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): samanthachan.net (reached through the www host the redirect points to) found by search; states her NTU CCDS post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): samanthachan.net (reached through the www host the redirect points to) found by search; states her NTU CCDS post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Samantha Chan",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Samantha Chan') the full-name verifier cannot match; official source https://www.samanthachan.net/ binds it to the registered person ('I am an Assistant Professor at Nanyang Technological University, College of Computing and Data Science (CCDS).'). samanthachan.net (reached through the www host the redirect points to) found by search; states her NTU CCDS post.",
+    "selected_url": "https://www.samanthachan.net/",
+    "selected_sha256": "7a6205ce3f80f01d709166988055a052355bdd56a8dec8cf7549bf5cdf17f5e7",
+    "name_quote": "Samantha Chan",
+    "tie_quote": "I am an Assistant Professor at Nanyang Technological University, College of Computing and Data Science (CCDS).",
+    "binding_source": {
+     "url": "https://www.samanthachan.net/",
+     "sha256": "7a6205ce3f80f01d709166988055a052355bdd56a8dec8cf7549bf5cdf17f5e7",
+     "quote": "I am an Assistant Professor at Nanyang Technological University, College of Computing and Data Science (CCDS)."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Siu Lun Chau",
@@ -9253,8 +9667,8 @@
   {
    "pi": "Kang Hao Cheong",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong: off_limits; dblp_person_url https://dblp.org/pid/67/10841: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:38:28+00:00",
    "checks": [
     {
@@ -9300,6 +9714,18 @@
      "url": "https://orcid.org/0000-0002-4475-5451/person.json",
      "at": "2026-12-22T14:38:28+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/prof-cheongs-group/home",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "91f7031f8c1c8ba018c85c3fb76495263f1391b6e16ff9527c805c4a512f601c",
+     "name_quote": "Prof. Cheong Kang Hao",
+     "tie_quote": "Nanyang Technological University, Singapore",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Group site sites.google.com/view/prof-cheongs-group found by search; headed by Prof. Cheong Kang Hao with SPMS/SCSE posts at NTU."
     }
    ],
    "places_checked": [
@@ -9311,17 +9737,64 @@
    "checked_at": "2026-12-22T14:38:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/prof-cheongs-group/home",
+   "kind": "pi_homepage",
+   "sha256": "91f7031f8c1c8ba018c85c3fb76495263f1391b6e16ff9527c805c4a512f601c",
+   "evidence": {
+    "url": "https://sites.google.com/view/prof-cheongs-group/home",
+    "sha256": "91f7031f8c1c8ba018c85c3fb76495263f1391b6e16ff9527c805c4a512f601c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/prof-cheongs-group/home",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "91f7031f8c1c8ba018c85c3fb76495263f1391b6e16ff9527c805c4a512f601c",
+     "name_quote": "Prof. Cheong Kang Hao",
+     "tie_quote": "Nanyang Technological University, Singapore",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Group site sites.google.com/view/prof-cheongs-group found by search; headed by Prof. Cheong Kang Hao with SPMS/SCSE posts at NTU."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Group site sites.google.com/view/prof-cheongs-group found by search; headed by Prof. Cheong Kang Hao with SPMS/SCSE posts at NTU.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Prof. Cheong Kang Hao') the full-name verifier cannot match; official source https://sites.google.com/view/prof-cheongs-group/home binds it to the registered person ('Nanyang Technological University, Singapore'). Group site sites.google.com/view/prof-cheongs-group found by search; headed by Prof. Cheong Kang Hao with SPMS/SCSE posts at NTU.",
+    "selected_url": "https://sites.google.com/view/prof-cheongs-group/home",
+    "selected_sha256": "91f7031f8c1c8ba018c85c3fb76495263f1391b6e16ff9527c805c4a512f601c",
+    "name_quote": "Prof. Cheong Kang Hao",
+    "tie_quote": "Nanyang Technological University, Singapore",
+    "binding_source": {
+     "url": "https://sites.google.com/view/prof-cheongs-group/home",
+     "sha256": "91f7031f8c1c8ba018c85c3fb76495263f1391b6e16ff9527c805c4a512f601c",
+     "quote": "Nanyang Technological University, Singapore"
+    }
+   },
+   "verification_quote": "Prof. Cheong Kang Hao",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Du Yuxuan",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Du-Yuxuan: off_limits; dblp_person_url https://dblp.org/pid/222/7868: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:23:40+00:00",
    "checks": [
     {
@@ -9367,6 +9840,18 @@
      "url": null,
      "at": "2026-12-22T14:23:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yuxuan-du.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "a0f461aa7eaac17300bbca9181ae2e04d9c4205913279204453ad7f601e2c21c",
+     "name_quote": "Yuxuan Du",
+     "tie_quote": "I am currently an Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; page itself states his NTU CCDS post."
     }
    ],
    "places_checked": [
@@ -9377,17 +9862,64 @@
    "checked_at": "2026-12-22T14:23:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://yuxuan-du.github.io",
+   "kind": "pi_homepage",
+   "sha256": "a0f461aa7eaac17300bbca9181ae2e04d9c4205913279204453ad7f601e2c21c",
+   "evidence": {
+    "url": "https://yuxuan-du.github.io",
+    "sha256": "a0f461aa7eaac17300bbca9181ae2e04d9c4205913279204453ad7f601e2c21c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yuxuan-du.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "a0f461aa7eaac17300bbca9181ae2e04d9c4205913279204453ad7f601e2c21c",
+     "name_quote": "Yuxuan Du",
+     "tie_quote": "I am currently an Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; page itself states his NTU CCDS post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): github.io page found by search; page itself states his NTU CCDS post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yuxuan Du",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Yuxuan Du') the full-name verifier cannot match; official source https://yuxuan-du.github.io binds it to the registered person ('I am currently an Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU).'). github.io page found by search; page itself states his NTU CCDS post.",
+    "selected_url": "https://yuxuan-du.github.io",
+    "selected_sha256": "a0f461aa7eaac17300bbca9181ae2e04d9c4205913279204453ad7f601e2c21c",
+    "name_quote": "Yuxuan Du",
+    "tie_quote": "I am currently an Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU).",
+    "binding_source": {
+     "url": "https://yuxuan-du.github.io",
+     "sha256": "a0f461aa7eaac17300bbca9181ae2e04d9c4205913279204453ad7f601e2c21c",
+     "quote": "I am currently an Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU)."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xijie Gao",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Xijie-Gao: off_limits.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for him. Two searches, queries: \"Xijie Gao\" NTU Singapore homepage OR lab and Xijie Gao Luohan Academy LSE economist personal website; only the NTU directory, an NTU Pure page, NBER, Stanford Digital Economy Lab and Luohan Academy profiles came back. Tried xijiegao.github.io: 404.",
    "audited_at": "2026-12-22T14:23:42+00:00",
    "checks": [
     {
@@ -9433,6 +9965,14 @@
      "url": "https://openalex.org/A5043304739",
      "at": "2026-12-22T14:23:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Asst Prof Xijie Gao"
     }
    ],
    "places_checked": [
@@ -9444,15 +9984,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for him. Two searches, queries: \"Xijie Gao\" NTU Singapore homepage OR lab and Xijie Gao Luohan Academy LSE economist personal website; only the NTU directory, an NTU Pure page, NBER, Stanford Digital Economy Lab and Luohan Academy profiles came back. Tried xijiegao.github.io: 404.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Asst Prof Xijie Gao"
+    }
+   ]
   },
   {
    "pi": "Themistoklis Gouleakis",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Themistoklis-Gouleakis: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:24:27+00:00",
    "checks": [
     {
@@ -9498,6 +10045,18 @@
      "url": null,
      "at": "2026-12-22T14:24:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.mit.edu/~tgoule/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "beab9b58c13e22ec32d56dd89cc1fec13d89f09d03d23512adf2e5061dd77114",
+     "name_quote": "Themis Gouleakis",
+     "tie_quote": "I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Own page at www.mit.edu/~tgoule/ found by search; it states his NTU CCDS post."
     }
    ],
    "places_checked": [
@@ -9507,11 +10066,58 @@
    "checked_at": "2026-12-22T14:24:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.mit.edu/~tgoule/",
+   "kind": "pi_homepage",
+   "sha256": "beab9b58c13e22ec32d56dd89cc1fec13d89f09d03d23512adf2e5061dd77114",
+   "evidence": {
+    "url": "https://www.mit.edu/~tgoule/",
+    "sha256": "beab9b58c13e22ec32d56dd89cc1fec13d89f09d03d23512adf2e5061dd77114",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.mit.edu/~tgoule/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "beab9b58c13e22ec32d56dd89cc1fec13d89f09d03d23512adf2e5061dd77114",
+     "name_quote": "Themis Gouleakis",
+     "tie_quote": "I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Own page at www.mit.edu/~tgoule/ found by search; it states his NTU CCDS post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page at www.mit.edu/~tgoule/ found by search; it states his NTU CCDS post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Themis Gouleakis",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Themis Gouleakis') the full-name verifier cannot match; official source https://www.mit.edu/~tgoule/ binds it to the registered person ('I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University.'). Own page at www.mit.edu/~tgoule/ found by search; it states his NTU CCDS post.",
+    "selected_url": "https://www.mit.edu/~tgoule/",
+    "selected_sha256": "beab9b58c13e22ec32d56dd89cc1fec13d89f09d03d23512adf2e5061dd77114",
+    "name_quote": "Themis Gouleakis",
+    "tie_quote": "I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University.",
+    "binding_source": {
+     "url": "https://www.mit.edu/~tgoule/",
+     "sha256": "beab9b58c13e22ec32d56dd89cc1fec13d89f09d03d23512adf2e5061dd77114",
+     "quote": "I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Melanie Herschel",
@@ -9698,8 +10304,8 @@
   {
    "pi": "Daniel Paulin",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Daniel-Paulin: off_limits; dblp_person_url https://dblp.org/pid/154/6533: no_homepage_url.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for him. Two searches, queries: \"Daniel Paulin\" NTU Singapore homepage OR lab and Daniel Paulin Monte Carlo diffusion personal homepage Nanyang Technological University; only the NTU directory entry and a symposium speaker bio came back.",
    "audited_at": "2026-12-22T14:38:30+00:00",
    "checks": [
     {
@@ -9745,6 +10351,14 @@
      "url": null,
      "at": "2026-12-22T14:38:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Daniel Paulin"
     }
    ],
    "places_checked": [
@@ -9757,15 +10371,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for him. Two searches, queries: \"Daniel Paulin\" NTU Singapore homepage OR lab and Daniel Paulin Monte Carlo diffusion personal homepage Nanyang Technological University; only the NTU directory entry and a symposium speaker bio came back.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Daniel Paulin"
+    }
+   ]
   },
   {
    "pi": "Tan Yong Kiam",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Tan-Yong-Kiam: off_limits; dblp_person_url https://dblp.org/pid/156/7492: no_homepage_url.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for him. Two searches, queries: \"Yong Kiam Tan\" NTU Singapore homepage OR lab and Yong Kiam Tan theorem proving KeYmaera X personal homepage; the search found his CMU-hosted page cs.cmu.edu/~yongkiat (search snippet says A*STAR research scientist), but live fetches of it answered 302 and were not followed; its Wayback copy (2022-12-06) is a CMU graduate-student page that does not mention NTU. Tried yktan.github.io: 404.",
    "audited_at": "2026-12-22T14:23:45+00:00",
    "checks": [
     {
@@ -9811,6 +10432,14 @@
      "url": null,
      "at": "2026-12-22T14:23:45+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Asst Prof Tan Yong Kiam"
     }
    ],
    "places_checked": [
@@ -9823,9 +10452,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for him. Two searches, queries: \"Yong Kiam Tan\" NTU Singapore homepage OR lab and Yong Kiam Tan theorem proving KeYmaera X personal homepage; the search found his CMU-hosted page cs.cmu.edu/~yongkiat (search snippet says A*STAR research scientist), but live fetches of it answered 302 and were not followed; its Wayback copy (2022-12-06) is a CMU graduate-student page that does not mention NTU. Tried yktan.github.io: 404.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Asst Prof Tan Yong Kiam"
+    }
+   ]
   },
   {
    "pi": "Timothy van Bremen",
@@ -10137,8 +10773,8 @@
   {
    "pi": "Wei Dong",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Wei-Dong: off_limits; dblp_person_url https://dblp.org/pid/92/748-7: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for him, and the 2024 new-faculty page, which prints only an email link for him. Three searches, queries: \"Wei Dong\" NTU Singapore Nanyang assistant professor computer science homepage OR lab and two narrower ones; only NTU news and a Scholar mirror came back, no site address.",
    "audited_at": "2026-12-22T14:24:38+00:00",
    "checks": [
     {
@@ -10184,6 +10820,14 @@
      "url": "https://orcid.org/0000-0002-0394-4125/person.json",
      "at": "2026-12-22T14:24:38+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Asst Prof Wei Dong"
     }
    ],
    "places_checked": [
@@ -10197,9 +10841,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for him, and the 2024 new-faculty page, which prints only an email link for him. Three searches, queries: \"Wei Dong\" NTU Singapore Nanyang assistant professor computer science homepage OR lab and two narrower ones; only NTU news and a Scholar mirror came back, no site address.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Asst Prof Wei Dong"
+    }
+   ]
   },
   {
    "pi": "Jiawang Bian",
@@ -10498,8 +11149,8 @@
   {
    "pi": "Yeshwanth Cherapanamjeri",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Yeshwanth-Cherapanamjeri: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:24:41+00:00",
    "checks": [
     {
@@ -10535,6 +11186,18 @@
      "url": null,
      "at": "2026-12-22T14:24:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yeshwanth94.github.io/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "4d648595e06245c0626e3056044229fd600e6406e59f3438db0ac58e94c3b61d",
+     "name_quote": "Yeshwanth Cherapanamjeri",
+     "tie_quote": "I am a Nanyang Assistant Professor in the College of Computing and Data Science at Nanyang Technological University in Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by a second search; states his NTU post."
     }
    ],
    "places_checked": [
@@ -10544,17 +11207,64 @@
    "checked_at": "2026-12-22T14:24:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://yeshwanth94.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "4d648595e06245c0626e3056044229fd600e6406e59f3438db0ac58e94c3b61d",
+   "evidence": {
+    "url": "https://yeshwanth94.github.io/",
+    "sha256": "4d648595e06245c0626e3056044229fd600e6406e59f3438db0ac58e94c3b61d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yeshwanth94.github.io/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "4d648595e06245c0626e3056044229fd600e6406e59f3438db0ac58e94c3b61d",
+     "name_quote": "Yeshwanth Cherapanamjeri",
+     "tie_quote": "I am a Nanyang Assistant Professor in the College of Computing and Data Science at Nanyang Technological University in Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by a second search; states his NTU post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): github.io page found by a second search; states his NTU post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yeshwanth Cherapanamjeri",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Yeshwanth Cherapanamjeri') the full-name verifier cannot match; official source https://yeshwanth94.github.io/ binds it to the registered person ('I am a Nanyang Assistant Professor in the College of Computing and Data Science at Nanyang Technological University in Singapore.'). github.io page found by a second search; states his NTU post.",
+    "selected_url": "https://yeshwanth94.github.io/",
+    "selected_sha256": "4d648595e06245c0626e3056044229fd600e6406e59f3438db0ac58e94c3b61d",
+    "name_quote": "Yeshwanth Cherapanamjeri",
+    "tie_quote": "I am a Nanyang Assistant Professor in the College of Computing and Data Science at Nanyang Technological University in Singapore.",
+    "binding_source": {
+     "url": "https://yeshwanth94.github.io/",
+     "sha256": "4d648595e06245c0626e3056044229fd600e6406e59f3438db0ac58e94c3b61d",
+     "quote": "I am a Nanyang Assistant Professor in the College of Computing and Data Science at Nanyang Technological University in Singapore."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Rob Cornish",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Rob-Cornish: off_limits; dblp_person_url https://dblp.org/pid/287/4892: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:24:01+00:00",
    "checks": [
     {
@@ -10590,6 +11300,18 @@
      "url": null,
      "at": "2026-12-22T14:24:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jrmcornish.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "c722579f276bfdaa85d78c1dde4040e3e04ab71ac3caf0d3e70dda93d8e76115",
+     "name_quote": "Rob Cornish",
+     "tie_quote": "I'm a Nanyang Assistant Professor and NRF-AI Fellow in the College of Computing and Data Science at Nanyang Technological University, Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found because the stored CCDS 2025 new-faculty page prints a Homepage link to it; the page states his NTU post."
     }
    ],
    "places_checked": [
@@ -10600,17 +11322,64 @@
    "checked_at": "2026-12-22T14:24:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jrmcornish.github.io",
+   "kind": "pi_homepage",
+   "sha256": "c722579f276bfdaa85d78c1dde4040e3e04ab71ac3caf0d3e70dda93d8e76115",
+   "evidence": {
+    "url": "https://jrmcornish.github.io",
+    "sha256": "c722579f276bfdaa85d78c1dde4040e3e04ab71ac3caf0d3e70dda93d8e76115",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jrmcornish.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "c722579f276bfdaa85d78c1dde4040e3e04ab71ac3caf0d3e70dda93d8e76115",
+     "name_quote": "Rob Cornish",
+     "tie_quote": "I'm a Nanyang Assistant Professor and NRF-AI Fellow in the College of Computing and Data Science at Nanyang Technological University, Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found because the stored CCDS 2025 new-faculty page prints a Homepage link to it; the page states his NTU post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found because the stored CCDS 2025 new-faculty page prints a Homepage link to it; the page states his NTU post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Rob Cornish",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Rob Cornish') the full-name verifier cannot match; official source https://jrmcornish.github.io binds it to the registered person (\"I'm a Nanyang Assistant Professor and NRF-AI Fellow in the College of Computing and Data Science at Nanyang Technological University, Singapore.\"). Own github.io page found because the stored CCDS 2025 new-faculty page prints a Homepage link to it; the page states his NTU post.",
+    "selected_url": "https://jrmcornish.github.io",
+    "selected_sha256": "c722579f276bfdaa85d78c1dde4040e3e04ab71ac3caf0d3e70dda93d8e76115",
+    "name_quote": "Rob Cornish",
+    "tie_quote": "I'm a Nanyang Assistant Professor and NRF-AI Fellow in the College of Computing and Data Science at Nanyang Technological University, Singapore.",
+    "binding_source": {
+     "url": "https://jrmcornish.github.io",
+     "sha256": "c722579f276bfdaa85d78c1dde4040e3e04ab71ac3caf0d3e70dda93d8e76115",
+     "quote": "I'm a Nanyang Assistant Professor and NRF-AI Fellow in the College of Computing and Data Science at Nanyang Technological University, Singapore."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hai Dang Dau",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Hai-Dang-Dau: off_limits; dblp_person_url https://dblp.org/pid/368/6811: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:24:44+00:00",
    "checks": [
     {
@@ -10646,6 +11415,18 @@
      "url": null,
      "at": "2026-12-22T14:24:44+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hai-dang-dau.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "5e6898e2a5ff6c749c05250bba10a7ab933b15ca8add221bd57e84eb9fe28a95",
+     "name_quote": "Hai Dang DAU",
+     "tie_quote": "I am a Nanyang Assistant Professor at NTU, jointly appointed at College of Computing and Data Science and School of Physical and Mathematical Sciences.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page returned by search query \"Hai-Dang Dau\" NTU homepage OR lab; the page states his NTU appointment."
     }
    ],
    "places_checked": [
@@ -10656,11 +11437,58 @@
    "checked_at": "2026-12-22T14:24:44+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://hai-dang-dau.github.io",
+   "kind": "pi_homepage",
+   "sha256": "5e6898e2a5ff6c749c05250bba10a7ab933b15ca8add221bd57e84eb9fe28a95",
+   "evidence": {
+    "url": "https://hai-dang-dau.github.io",
+    "sha256": "5e6898e2a5ff6c749c05250bba10a7ab933b15ca8add221bd57e84eb9fe28a95",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hai-dang-dau.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "5e6898e2a5ff6c749c05250bba10a7ab933b15ca8add221bd57e84eb9fe28a95",
+     "name_quote": "Hai Dang DAU",
+     "tie_quote": "I am a Nanyang Assistant Professor at NTU, jointly appointed at College of Computing and Data Science and School of Physical and Mathematical Sciences.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page returned by search query \"Hai-Dang Dau\" NTU homepage OR lab; the page states his NTU appointment."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): github.io page returned by search query \"Hai-Dang Dau\" NTU homepage OR lab; the page states his NTU appointment.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Hai Dang DAU",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Hai Dang DAU') the full-name verifier cannot match; official source https://hai-dang-dau.github.io binds it to the registered person ('I am a Nanyang Assistant Professor at NTU, jointly appointed at College of Computing and Data Science and School of Physical and Mathematical Sciences.'). github.io page returned by search query \"Hai-Dang Dau\" NTU homepage OR lab; the page states his NTU appointment.",
+    "selected_url": "https://hai-dang-dau.github.io",
+    "selected_sha256": "5e6898e2a5ff6c749c05250bba10a7ab933b15ca8add221bd57e84eb9fe28a95",
+    "name_quote": "Hai Dang DAU",
+    "tie_quote": "I am a Nanyang Assistant Professor at NTU, jointly appointed at College of Computing and Data Science and School of Physical and Mathematical Sciences.",
+    "binding_source": {
+     "url": "https://hai-dang-dau.github.io",
+     "sha256": "5e6898e2a5ff6c749c05250bba10a7ab933b15ca8add221bd57e84eb9fe28a95",
+     "quote": "I am a Nanyang Assistant Professor at NTU, jointly appointed at College of Computing and Data Science and School of Physical and Mathematical Sciences."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sean Du",
@@ -10780,8 +11608,8 @@
   {
    "pi": "Pranjal Dutta",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Pranjal-Dutta: off_limits; dblp_person_url https://dblp.org/pid/172/4071: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:31:39+00:00",
    "checks": [
     {
@@ -10817,6 +11645,18 @@
      "url": null,
      "at": "2026-12-22T14:31:39+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/pduttashomepage",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "6bffcd520af8adf1c37840f1c46b9192e89acda7910ad077f2256f392adb9cff",
+     "name_quote": "Pranjal Dutta",
+     "tie_quote": "I am a Nanyang Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU) Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Google Sites homepage returned by search; states his CCDS post."
     }
    ],
    "places_checked": [
@@ -10827,11 +11667,58 @@
    "checked_at": "2026-12-22T14:31:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/pduttashomepage",
+   "kind": "pi_homepage",
+   "sha256": "6bffcd520af8adf1c37840f1c46b9192e89acda7910ad077f2256f392adb9cff",
+   "evidence": {
+    "url": "https://sites.google.com/view/pduttashomepage",
+    "sha256": "6bffcd520af8adf1c37840f1c46b9192e89acda7910ad077f2256f392adb9cff",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/pduttashomepage",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "6bffcd520af8adf1c37840f1c46b9192e89acda7910ad077f2256f392adb9cff",
+     "name_quote": "Pranjal Dutta",
+     "tie_quote": "I am a Nanyang Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU) Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Google Sites homepage returned by search; states his CCDS post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Google Sites homepage returned by search; states his CCDS post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Pranjal Dutta",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Pranjal Dutta') the full-name verifier cannot match; official source https://sites.google.com/view/pduttashomepage binds it to the registered person ('I am a Nanyang Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU) Singapore.'). Google Sites homepage returned by search; states his CCDS post.",
+    "selected_url": "https://sites.google.com/view/pduttashomepage",
+    "selected_sha256": "6bffcd520af8adf1c37840f1c46b9192e89acda7910ad077f2256f392adb9cff",
+    "name_quote": "Pranjal Dutta",
+    "tie_quote": "I am a Nanyang Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU) Singapore.",
+    "binding_source": {
+     "url": "https://sites.google.com/view/pduttashomepage",
+     "sha256": "6bffcd520af8adf1c37840f1c46b9192e89acda7910ad077f2256f392adb9cff",
+     "quote": "I am a Nanyang Assistant Professor in the College of Computing and Data Science (CCDS) at Nanyang Technological University (NTU) Singapore."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wei Lu",
@@ -11013,8 +11900,8 @@
   {
    "pi": "Atsushi Nitanda",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Atsushi-Nitanda: off_limits; dblp_person_url https://dblp.org/pid/155/1884: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:24:48+00:00",
    "checks": [
     {
@@ -11050,6 +11937,18 @@
      "url": null,
      "at": "2026-12-22T14:24:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/atsushinitanda",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "55807550e4de1530beacec6988e6cc4e812da5dba6e0474eae5365ae834748ec",
+     "name_quote": "Atsushi Nitanda",
+     "tie_quote": "Associate Professor College of Computing and Data Science (CCDS), Nanyang Technological University (NTU)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Google Sites homepage returned by search; lists a CCDS Associate Professor post with an NTU office alongside the A*STAR role."
     }
    ],
    "places_checked": [
@@ -11060,17 +11959,64 @@
    "checked_at": "2026-12-22T14:24:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/site/atsushinitanda",
+   "kind": "pi_homepage",
+   "sha256": "55807550e4de1530beacec6988e6cc4e812da5dba6e0474eae5365ae834748ec",
+   "evidence": {
+    "url": "https://sites.google.com/site/atsushinitanda",
+    "sha256": "55807550e4de1530beacec6988e6cc4e812da5dba6e0474eae5365ae834748ec",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/atsushinitanda",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "55807550e4de1530beacec6988e6cc4e812da5dba6e0474eae5365ae834748ec",
+     "name_quote": "Atsushi Nitanda",
+     "tie_quote": "Associate Professor College of Computing and Data Science (CCDS), Nanyang Technological University (NTU)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Google Sites homepage returned by search; lists a CCDS Associate Professor post with an NTU office alongside the A*STAR role."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Google Sites homepage returned by search; lists a CCDS Associate Professor post with an NTU office alongside the A*STAR role.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Atsushi Nitanda",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Atsushi Nitanda') the full-name verifier cannot match; official source https://sites.google.com/site/atsushinitanda binds it to the registered person ('Associate Professor College of Computing and Data Science (CCDS), Nanyang Technological University (NTU)'). Google Sites homepage returned by search; lists a CCDS Associate Professor post with an NTU office alongside the A*STAR role.",
+    "selected_url": "https://sites.google.com/site/atsushinitanda",
+    "selected_sha256": "55807550e4de1530beacec6988e6cc4e812da5dba6e0474eae5365ae834748ec",
+    "name_quote": "Atsushi Nitanda",
+    "tie_quote": "Associate Professor College of Computing and Data Science (CCDS), Nanyang Technological University (NTU)",
+    "binding_source": {
+     "url": "https://sites.google.com/site/atsushinitanda",
+     "sha256": "55807550e4de1530beacec6988e6cc4e812da5dba6e0474eae5365ae834748ec",
+     "quote": "Associate Professor College of Computing and Data Science (CCDS), Nanyang Technological University (NTU)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yewen Pu",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Yewen-Pu: off_limits; dblp_person_url https://dblp.org/pid/53/10322: no_homepage_url; orcid_researcher_urls https://orcid.org/0009-0000-4190-0636/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:38:48+00:00",
    "checks": [
     {
@@ -11106,6 +12052,18 @@
      "url": "https://orcid.org/0009-0000-4190-0636/person.json",
      "at": "2026-12-22T14:38:48+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://natural-programming-lab.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "f59b8d26a9c404b4fc8c5f9dfeca0d5f52fb92931c3019b7a8c20b6a4033eac2",
+     "name_quote": "Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.",
+     "tie_quote": "Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Lab site natural-programming-lab.github.io, found by search; names him as lead at NTU. His personal page evanthebouncy.github.io also says he leads the lab at NTU since June 2025."
     }
    ],
    "places_checked": [
@@ -11117,11 +12075,58 @@
    "checked_at": "2026-12-22T14:38:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://natural-programming-lab.github.io",
+   "kind": "pi_homepage",
+   "sha256": "f59b8d26a9c404b4fc8c5f9dfeca0d5f52fb92931c3019b7a8c20b6a4033eac2",
+   "evidence": {
+    "url": "https://natural-programming-lab.github.io",
+    "sha256": "f59b8d26a9c404b4fc8c5f9dfeca0d5f52fb92931c3019b7a8c20b6a4033eac2",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://natural-programming-lab.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "f59b8d26a9c404b4fc8c5f9dfeca0d5f52fb92931c3019b7a8c20b6a4033eac2",
+     "name_quote": "Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.",
+     "tie_quote": "Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Lab site natural-programming-lab.github.io, found by search; names him as lead at NTU. His personal page evanthebouncy.github.io also says he leads the lab at NTU since June 2025."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Lab site natural-programming-lab.github.io, found by search; names him as lead at NTU. His personal page evanthebouncy.github.io also says he leads the lab at NTU since June 2025.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.') the full-name verifier cannot match; official source https://natural-programming-lab.github.io binds it to the registered person ('Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.'). Lab site natural-programming-lab.github.io, found by search; names him as lead at NTU. His personal page evanthebouncy.github.io also says he leads the lab at NTU since June 2025.",
+    "selected_url": "https://natural-programming-lab.github.io",
+    "selected_sha256": "f59b8d26a9c404b4fc8c5f9dfeca0d5f52fb92931c3019b7a8c20b6a4033eac2",
+    "name_quote": "Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.",
+    "tie_quote": "Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University.",
+    "binding_source": {
+     "url": "https://natural-programming-lab.github.io",
+     "sha256": "f59b8d26a9c404b4fc8c5f9dfeca0d5f52fb92931c3019b7a8c20b6a4033eac2",
+     "quote": "Natural Programming Lab (NPL) is led by Prof. Yewen Pu at Nanyang Technological University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Stefano V. Albrecht",
@@ -11280,8 +12285,8 @@
   {
    "pi": "Yoonchang Sung",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Yoonchang-Sung: off_limits; dblp_person_url https://dblp.org/pid/122/1897: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:25:26+00:00",
    "checks": [
     {
@@ -11317,6 +12322,18 @@
      "url": null,
      "at": "2026-12-22T14:25:26+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yoonchangsung.com/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "20ecf6261a44c982d310a2a3b396cf19feb1ed8f3cb93c741d774b3079c18d68",
+     "name_quote": "Yoonchang Sung",
+     "tie_quote": "I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University, Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Own page yoonchangsung.com, linked from the Algorithmic Robotics Group people page (which lists him as principal investigator) on algrobogroup.github.io."
     }
    ],
    "places_checked": [
@@ -11327,17 +12344,64 @@
    "checked_at": "2026-12-22T14:25:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://yoonchangsung.com/",
+   "kind": "pi_homepage",
+   "sha256": "20ecf6261a44c982d310a2a3b396cf19feb1ed8f3cb93c741d774b3079c18d68",
+   "evidence": {
+    "url": "https://yoonchangsung.com/",
+    "sha256": "20ecf6261a44c982d310a2a3b396cf19feb1ed8f3cb93c741d774b3079c18d68",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yoonchangsung.com/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "20ecf6261a44c982d310a2a3b396cf19feb1ed8f3cb93c741d774b3079c18d68",
+     "name_quote": "Yoonchang Sung",
+     "tie_quote": "I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University, Singapore.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Own page yoonchangsung.com, linked from the Algorithmic Robotics Group people page (which lists him as principal investigator) on algrobogroup.github.io."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page yoonchangsung.com, linked from the Algorithmic Robotics Group people page (which lists him as principal investigator) on algrobogroup.github.io.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yoonchang Sung",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Yoonchang Sung') the full-name verifier cannot match; official source https://yoonchangsung.com/ binds it to the registered person ('I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University, Singapore.'). Own page yoonchangsung.com, linked from the Algorithmic Robotics Group people page (which lists him as principal investigator) on algrobogroup.github.io.",
+    "selected_url": "https://yoonchangsung.com/",
+    "selected_sha256": "20ecf6261a44c982d310a2a3b396cf19feb1ed8f3cb93c741d774b3079c18d68",
+    "name_quote": "Yoonchang Sung",
+    "tie_quote": "I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University, Singapore.",
+    "binding_source": {
+     "url": "https://yoonchangsung.com/",
+     "sha256": "20ecf6261a44c982d310a2a3b396cf19feb1ed8f3cb93c741d774b3079c18d68",
+     "quote": "I am an Assistant Professor in the College of Computing and Data Science at Nanyang Technological University, Singapore."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jayne Thompson",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Jayne-Thompson: off_limits; dblp_person_url https://dblp.org/pid/184/2281: no_homepage_url.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for her. Two searches, queries: \"Jayne Thompson\" NTU Singapore homepage OR lab and \"Jayne Thompson\" quantum complexity Nanyang Technological University personal website; only CQT and QuantumLah profile pages (not her own site) and a different NTU person, Janelle Thompson, came back.",
    "audited_at": "2026-12-22T14:31:42+00:00",
    "checks": [
     {
@@ -11373,6 +12437,14 @@
      "url": null,
      "at": "2026-12-22T14:31:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Jayne Thompson"
     }
    ],
    "places_checked": [
@@ -11385,15 +12457,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for her. Two searches, queries: \"Jayne Thompson\" NTU Singapore homepage OR lab and \"Jayne Thompson\" quantum complexity Nanyang Technological University personal website; only CQT and QuantumLah profile pages (not her own site) and a different NTU person, Janelle Thompson, came back.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Assoc Prof Jayne Thompson"
+    }
+   ]
   },
   {
    "pi": "Qichen Wang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Qichen-Wang: off_limits; dblp_person_url https://dblp.org/pid/130/8513-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-0959-5536/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:31:45+00:00",
    "checks": [
     {
@@ -11429,6 +12508,18 @@
      "url": "https://orcid.org/0000-0002-0959-5536/person.json",
      "at": "2026-12-22T14:31:45+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qichen-wang.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "af1474a51c24cf550eb58c0600c23f68a07f6dafe7feb07f45e6e3c400ba1ea0",
+     "name_quote": "Qichen Wang",
+     "tie_quote": "I am currently a Tenure-Track Assistant Professor at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; says he joined NTU in September 2025."
     }
    ],
    "places_checked": [
@@ -11440,17 +12531,64 @@
    "checked_at": "2026-12-22T14:31:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://qichen-wang.github.io",
+   "kind": "pi_homepage",
+   "sha256": "af1474a51c24cf550eb58c0600c23f68a07f6dafe7feb07f45e6e3c400ba1ea0",
+   "evidence": {
+    "url": "https://qichen-wang.github.io",
+    "sha256": "af1474a51c24cf550eb58c0600c23f68a07f6dafe7feb07f45e6e3c400ba1ea0",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://qichen-wang.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "af1474a51c24cf550eb58c0600c23f68a07f6dafe7feb07f45e6e3c400ba1ea0",
+     "name_quote": "Qichen Wang",
+     "tie_quote": "I am currently a Tenure-Track Assistant Professor at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; says he joined NTU in September 2025."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): github.io page found by search; says he joined NTU in September 2025.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Qichen Wang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Qichen Wang') the full-name verifier cannot match; official source https://qichen-wang.github.io binds it to the registered person ('I am currently a Tenure-Track Assistant Professor at Nanyang Technological University.'). github.io page found by search; says he joined NTU in September 2025.",
+    "selected_url": "https://qichen-wang.github.io",
+    "selected_sha256": "af1474a51c24cf550eb58c0600c23f68a07f6dafe7feb07f45e6e3c400ba1ea0",
+    "name_quote": "Qichen Wang",
+    "tie_quote": "I am currently a Tenure-Track Assistant Professor at Nanyang Technological University.",
+    "binding_source": {
+     "url": "https://qichen-wang.github.io",
+     "sha256": "af1474a51c24cf550eb58c0600c23f68a07f6dafe7feb07f45e6e3c400ba1ea0",
+     "quote": "I am currently a Tenure-Track Assistant Professor at Nanyang Technological University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xiaofeng Wang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Wang-Xiaofeng: off_limits; dblp_person_url https://dblp.org/pid/06/6268: no_homepage_url; pi_evidence_url https://dr.ntu.edu.sg/entities/person/Wang-Xiaofeng: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:31:48+00:00",
    "checks": [
     {
@@ -11492,6 +12630,18 @@
      "url": "https://orcid.org/0000-0002-0607-4946/person.json",
      "at": "2026-12-22T14:31:48+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wangxiaofeng7.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "f91bb623e516c512dab28cf6a433d152d8a609474ea695463d288c94d3037bd4",
+     "name_quote": "XiaoFeng Wang",
+     "tie_quote": "He is Associate Vice President (Cybersecurity) and President’s Chair Professor, Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; states his NTU post."
     }
    ],
    "places_checked": [
@@ -11504,11 +12654,58 @@
    "checked_at": "2026-12-22T14:31:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://wangxiaofeng7.github.io",
+   "kind": "pi_homepage",
+   "sha256": "f91bb623e516c512dab28cf6a433d152d8a609474ea695463d288c94d3037bd4",
+   "evidence": {
+    "url": "https://wangxiaofeng7.github.io",
+    "sha256": "f91bb623e516c512dab28cf6a433d152d8a609474ea695463d288c94d3037bd4",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wangxiaofeng7.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "f91bb623e516c512dab28cf6a433d152d8a609474ea695463d288c94d3037bd4",
+     "name_quote": "XiaoFeng Wang",
+     "tie_quote": "He is Associate Vice President (Cybersecurity) and President’s Chair Professor, Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; states his NTU post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): github.io page found by search; states his NTU post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "XiaoFeng Wang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('XiaoFeng Wang') the full-name verifier cannot match; official source https://wangxiaofeng7.github.io binds it to the registered person ('He is Associate Vice President (Cybersecurity) and President’s Chair Professor, Nanyang Technological University.'). github.io page found by search; states his NTU post.",
+    "selected_url": "https://wangxiaofeng7.github.io",
+    "selected_sha256": "f91bb623e516c512dab28cf6a433d152d8a609474ea695463d288c94d3037bd4",
+    "name_quote": "XiaoFeng Wang",
+    "tie_quote": "He is Associate Vice President (Cybersecurity) and President’s Chair Professor, Nanyang Technological University.",
+    "binding_source": {
+     "url": "https://wangxiaofeng7.github.io",
+     "sha256": "f91bb623e516c512dab28cf6a433d152d8a609474ea695463d288c94d3037bd4",
+     "quote": "He is Associate Vice President (Cybersecurity) and President’s Chair Professor, Nanyang Technological University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jaehong Yoon",
@@ -11744,8 +12941,8 @@
   {
    "pi": "Yingzhen Li",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Yingzhen-Li: off_limits; dblp_person_url https://dblp.org/pid/117/9230: no_homepage_url.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the August 2026 CCDS faculty listing (Wayback) entry for her. Three searches, queries: \"Yingzhen Li\" NTU Nanyang associate professor homepage, Yingzhen Li Bayesian machine learning homepage Nanyang Technological University, and yingzhenli.net Yingzhen Li homepage; only Imperial College and Cambridge MLG profiles and an alphaXiv entry came back, none stating an NTU post on a page of her own. She appears to be based at Imperial, so identity and post here are doubtful.",
    "audited_at": "2026-12-22T14:25:29+00:00",
    "checks": [
     {
@@ -11781,6 +12978,14 @@
      "url": null,
      "at": "2026-12-22T14:25:29+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+     "quote": "Yingzhen Li"
     }
    ],
    "places_checked": [
@@ -11793,15 +12998,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the August 2026 CCDS faculty listing (Wayback) entry for her. Three searches, queries: \"Yingzhen Li\" NTU Nanyang associate professor homepage, Yingzhen Li Bayesian machine learning homepage Nanyang Technological University, and yingzhenli.net Yingzhen Li homepage; only Imperial College and Cambridge MLG profiles and an alphaXiv entry came back, none stating an NTU post on a page of her own. She appears to be based at Imperial, so identity and post here are doubtful.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260810082316id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+     "quote": "Yingzhen Li"
+    }
+   ]
   },
   {
    "pi": "Gong Tiantian",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.ntu.edu.sg/computing/our-faculty: ok; dblp_person_url https://dblp.org/pid/270/9951: no_homepage_url.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the CCDS our-faculty page, which lists her as a new assistant professor in Computing Security, Cryptography and Digital Trust. Three searches, queries: \"Tiantian Gong\" NTU Singapore assistant professor homepage OR lab, a topical one, and \"Tiantian Gong\" Purdue Aniket Kate PhD; only a Purdue graduate-student directory entry came back (not a site of hers). Tried tiantiangong.github.io: 404.",
    "audited_at": "2026-12-22T14:24:58+00:00",
    "checks": [
     {
@@ -11829,6 +13041,14 @@
      "url": null,
      "at": "2026-12-22T14:24:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.ntu.edu.sg/computing/our-faculty",
+     "at": "2026-12-23T23:15:37+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5dd779e3e641c422302d60e8bdbd0c97129d955bf34f52002b349cad8f6ada17",
+     "quote": "Gong Tiantian"
     }
    ],
    "places_checked": [
@@ -11842,7 +13062,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the CCDS our-faculty page, which lists her as a new assistant professor in Computing Security, Cryptography and Digital Trust. Three searches, queries: \"Tiantian Gong\" NTU Singapore assistant professor homepage OR lab, a topical one, and \"Tiantian Gong\" Purdue Aniket Kate PhD; only a Purdue graduate-student directory entry came back (not a site of hers). Tried tiantiangong.github.io: 404.",
+   "review_sources": [
+    {
+     "url": "https://www.ntu.edu.sg/computing/our-faculty",
+     "sha256": "5dd779e3e641c422302d60e8bdbd0c97129d955bf34f52002b349cad8f6ada17",
+     "quote": "Gong Tiantian"
+    }
+   ]
   },
   {
    "pi": "Cheng Yu",
@@ -11972,8 +13199,8 @@
   {
    "pi": "Li Penghui",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.ntu.edu.sg/computing/our-faculty: ok; dblp_person_url https://dblp.org/pid/81/8013-1: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:31:51+00:00",
    "checks": [
     {
@@ -12001,6 +13228,18 @@
      "url": null,
      "at": "2026-12-22T14:31:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://peng-hui.github.io/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "fb8abe35d088610244dcb1ff066b393bc41b91a429e9895e9982f0e2808056fe",
+     "name_quote": "Penghui Li",
+     "tie_quote": "I am an Assistant Professor at the College of Computing and Data Science, Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; states his NTU post."
     }
    ],
    "places_checked": [
@@ -12010,11 +13249,58 @@
    "checked_at": "2026-12-22T14:31:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://peng-hui.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "fb8abe35d088610244dcb1ff066b393bc41b91a429e9895e9982f0e2808056fe",
+   "evidence": {
+    "url": "https://peng-hui.github.io/",
+    "sha256": "fb8abe35d088610244dcb1ff066b393bc41b91a429e9895e9982f0e2808056fe",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://peng-hui.github.io/",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "fb8abe35d088610244dcb1ff066b393bc41b91a429e9895e9982f0e2808056fe",
+     "name_quote": "Penghui Li",
+     "tie_quote": "I am an Assistant Professor at the College of Computing and Data Science, Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; states his NTU post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): github.io page found by search; states his NTU post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Penghui Li",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Penghui Li') the full-name verifier cannot match; official source https://peng-hui.github.io/ binds it to the registered person ('I am an Assistant Professor at the College of Computing and Data Science, Nanyang Technological University.'). github.io page found by search; states his NTU post.",
+    "selected_url": "https://peng-hui.github.io/",
+    "selected_sha256": "fb8abe35d088610244dcb1ff066b393bc41b91a429e9895e9982f0e2808056fe",
+    "name_quote": "Penghui Li",
+    "tie_quote": "I am an Assistant Professor at the College of Computing and Data Science, Nanyang Technological University.",
+    "binding_source": {
+     "url": "https://peng-hui.github.io/",
+     "sha256": "fb8abe35d088610244dcb1ff066b393bc41b91a429e9895e9982f0e2808056fe",
+     "quote": "I am an Assistant Professor at the College of Computing and Data Science, Nanyang Technological University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Will Cong",
@@ -12165,8 +13451,8 @@
   {
    "pi": "Tao Dacheng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok; department_listing https://www.ntu.edu.sg/computing/our-people/faculty: ok_wayback; school_profile https://dr.ntu.edu.sg/entities/person/Tao-Dacheng: off_limits; dblp_person_url https://dblp.org/pid/46/3391: listed; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:31:54+00:00",
    "checks": [
     {
@@ -12228,6 +13514,18 @@
      "at": "2026-12-22T14:31:54+00:00",
      "result": "off_limits",
      "via": "dblp_person_url"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "d61974a8e7d0d06395868163b84e381099eed0a842f1046cfa7ad94c61903b01",
+     "name_quote": "Professor Tao Dacheng",
+     "tie_quote": "Professor Tao Dacheng is currently a Distinguished University Professor in the College of Computing and Data Science at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Generative AI Lab (GRAIL) people page on ntu.edu.sg; the lab home page says it is led by Prof Tao Dacheng with two colleagues."
     }
    ],
    "places_checked": [
@@ -12240,17 +13538,64 @@
    "checked_at": "2026-12-22T14:31:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people",
+   "kind": "pi_homepage",
+   "sha256": "d61974a8e7d0d06395868163b84e381099eed0a842f1046cfa7ad94c61903b01",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people",
+    "sha256": "d61974a8e7d0d06395868163b84e381099eed0a842f1046cfa7ad94c61903b01",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "d61974a8e7d0d06395868163b84e381099eed0a842f1046cfa7ad94c61903b01",
+     "name_quote": "Professor Tao Dacheng",
+     "tie_quote": "Professor Tao Dacheng is currently a Distinguished University Professor in the College of Computing and Data Science at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Generative AI Lab (GRAIL) people page on ntu.edu.sg; the lab home page says it is led by Prof Tao Dacheng with two colleagues."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Generative AI Lab (GRAIL) people page on ntu.edu.sg; the lab home page says it is led by Prof Tao Dacheng with two colleagues.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Professor Tao Dacheng",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Professor Tao Dacheng') the full-name verifier cannot match; official source https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people binds it to the registered person ('Professor Tao Dacheng is currently a Distinguished University Professor in the College of Computing and Data Science at Nanyang Technological University.'). Generative AI Lab (GRAIL) people page on ntu.edu.sg; the lab home page says it is led by Prof Tao Dacheng with two colleagues.",
+    "selected_url": "https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people",
+    "selected_sha256": "d61974a8e7d0d06395868163b84e381099eed0a842f1046cfa7ad94c61903b01",
+    "name_quote": "Professor Tao Dacheng",
+    "tie_quote": "Professor Tao Dacheng is currently a Distinguished University Professor in the College of Computing and Data Science at Nanyang Technological University.",
+    "binding_source": {
+     "url": "https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people",
+     "sha256": "d61974a8e7d0d06395868163b84e381099eed0a842f1046cfa7ad94c61903b01",
+     "quote": "Professor Tao Dacheng is currently a Distinguished University Professor in the College of Computing and Data Science at Nanyang Technological University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Djordje Zikelic",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds: ok; school_profile https://dr.ntu.edu.sg/entities/person/Djordje-Zikelic: off_limits; dblp_person_url https://dblp.org/pid/150/8968: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-22T14:25:33+00:00",
    "checks": [
     {
@@ -12284,6 +13629,18 @@
      "url": null,
      "at": "2026-12-22T14:25:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://djordjezikelic.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "4fb1795f9c264c250a0f7e479537b9b0479214f3e0ff83206d1d161d23313e6e",
+     "name_quote": "Djordje Zikelic",
+     "tie_quote": "I am an assistant professor at Nanyang Technological University (NTU).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; says he moved from SMU to NTU."
     }
    ],
    "places_checked": [
@@ -12294,11 +13651,58 @@
    "checked_at": "2026-12-22T14:25:33+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://djordjezikelic.github.io",
+   "kind": "pi_homepage",
+   "sha256": "4fb1795f9c264c250a0f7e479537b9b0479214f3e0ff83206d1d161d23313e6e",
+   "evidence": {
+    "url": "https://djordjezikelic.github.io",
+    "sha256": "4fb1795f9c264c250a0f7e479537b9b0479214f3e0ff83206d1d161d23313e6e",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://djordjezikelic.github.io",
+     "at": "2026-12-23T23:15:37+00:00",
+     "sha256": "4fb1795f9c264c250a0f7e479537b9b0479214f3e0ff83206d1d161d23313e6e",
+     "name_quote": "Djordje Zikelic",
+     "tie_quote": "I am an assistant professor at Nanyang Technological University (NTU).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): github.io page found by search; says he moved from SMU to NTU."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): github.io page found by search; says he moved from SMU to NTU.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Djordje Zikelic",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('Djordje Zikelic') the full-name verifier cannot match; official source https://djordjezikelic.github.io binds it to the registered person ('I am an assistant professor at Nanyang Technological University (NTU).'). github.io page found by search; says he moved from SMU to NTU.",
+    "selected_url": "https://djordjezikelic.github.io",
+    "selected_sha256": "4fb1795f9c264c250a0f7e479537b9b0479214f3e0ff83206d1d161d23313e6e",
+    "name_quote": "Djordje Zikelic",
+    "tie_quote": "I am an assistant professor at Nanyang Technological University (NTU).",
+    "binding_source": {
+     "url": "https://djordjezikelic.github.io",
+     "sha256": "4fb1795f9c264c250a0f7e479537b9b0479214f3e0ff83206d1d161d23313e6e",
+     "quote": "I am an assistant professor at Nanyang Technological University (NTU)."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jordan Boyd-Graber Ying",
