@@ -11,9 +11,9 @@ verdicts  robots     allowed | disallowed (our UA or '*') | disallowed-for-ai-ag
 The gate passes when every host is consistent. Learned from Michigan (2026-10-29): robots.txt allowing a host proves
 nothing about a Cloudflare challenge in front of it (cse/ece.engin.umich.edu), so the probe is part of the gate.
 
-usage: school_hosts.py <key> [--refresh]
+usage: school_hosts.py <key> [--refresh] [--host HOST ...]
 """
-import json, sys, time, urllib.parse
+import argparse, json, sys, time, urllib.parse
 
 import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
@@ -36,9 +36,53 @@ def urls_on_host(cfg, host):
     return out
 
 
-def main(key, refresh=False):
-    cfg = S.get(key); c = W.con(key); out = []
+def selected_state(key, cfg, hosts):
+    """A bounded refresh needs complete unchanged verdicts for every unselected charter host."""
+    if hosts is None:
+        return None, None
+    if not isinstance(hosts, (list, tuple)) or not hosts or any(not isinstance(h, str) or not h for h in hosts):
+        raise ValueError('Host subset needs nonempty exact host names')
+    selected = set(hosts)
+    if len(selected) != len(hosts):
+        raise ValueError('Host subset contains duplicates')
+    specs = {h['host']: h for h in cfg.get('hosts') or []}
+    if selected - specs.keys():
+        raise ValueError('Unknown charter host in subset: ' + ', '.join(sorted(selected - specs.keys())))
+    path = P.data('hosts.json', key)
+    if not path.is_file():
+        raise ValueError('Host subset needs an existing complete hosts.json')
+    previous = json.loads(path.read_text())
+    if not isinstance(previous, dict) or previous.get('school') != key or not isinstance(previous.get('hosts'), list):
+        raise ValueError('Host subset needs this school and an existing hosts list')
+    rows = previous['hosts']
+    if any(not isinstance(r, dict) or not isinstance(r.get('host'), str) for r in rows):
+        raise ValueError('Invalid existing host rows')
+    saved = {r['host']: r for r in rows}
+    if len(saved) != len(rows):
+        raise ValueError('Duplicate existing host rows')
+    required = {'host', 'use', 'purpose', 'robots', 'robots_status', 'crawl_delay', 'probe',
+                'probe_result', 'blocked', 'consistent', 'problems', 'checked_at'}
+    for host in specs.keys() - selected:
+        row = saved.get(host)
+        if (row is None or not required.issubset(row) or not isinstance(row['consistent'], bool)
+                or not isinstance(row['problems'], list) or not row['checked_at']):
+            raise ValueError('Missing or incomplete unselected host row: ' + host)
+        expected = dict(use=specs[host].get('use') or 'live', probe=specs[host].get('probe') or '',
+                        purpose=specs[host].get('purpose'))
+        if any(row[field] != value for field, value in expected.items()):
+            raise ValueError('Unselected host configuration changed: ' + host)
+        if row['consistent'] and row['problems']:
+            raise ValueError('Contradictory unselected host verdict: ' + host)
+    return selected, previous
+
+
+def main(key, refresh=False, hosts=None):
+    cfg = S.get(key)
+    selected, previous = selected_state(key, cfg, hosts)
+    c = W.con(key); out = []
     for h in cfg.get('hosts') or []:
+        if selected is not None and h['host'] not in selected:
+            continue
         host, use, probe = h['host'], h.get('use') or 'live', h.get('probe') or ''
         http_origin = h.get('http_origin') is True
         if http_origin:
@@ -98,11 +142,29 @@ def main(key, refresh=False):
                         **({'robots_note': D0106.NOTE} if d0106 else {}),
                         checked_at=time.strftime('%Y-%m-%dT%H:%M:%S')))
         print(json.dumps(out[-1], ensure_ascii=False), flush=True)
-    P.data_w('hosts.json', key).write_text(json.dumps(dict(school=key, hosts=out, gate=all(x['consistent'] for x in out)), indent=1, ensure_ascii=False))
+    if previous is None:
+        result = dict(school=key, hosts=out)
+    else:
+        updated = {row['host']: row for row in out}
+        result = dict(previous)
+        out = [updated.pop(row['host'], row) for row in previous['hosts']]
+        out.extend(updated.values())
+        result['hosts'] = out
+    result['gate'] = all(x['consistent'] for x in out)
+    P.data_w('hosts.json', key).write_text(json.dumps(result, indent=1, ensure_ascii=False))
     bad = [x for x in out if not x['consistent']]
     print(f'{key}: {len(out)} hosts, {len(bad)} inconsistent' + (': ' + '; '.join(f"{x['host']}: {', '.join(x['problems'])}" for x in bad) if bad else ''))
     return not bad
 
 
+def cli(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('key')
+    parser.add_argument('--refresh', action='store_true')
+    parser.add_argument('--host', dest='hosts', action='append', help='Refresh only this exact charter host; repeat for a bounded subset')
+    args = parser.parse_args(argv)
+    return 0 if main(args.key, refresh=args.refresh, hosts=args.hosts) else 1
+
+
 if __name__ == '__main__':
-    sys.exit(0 if main(sys.argv[1], '--refresh' in sys.argv) else 1)
+    sys.exit(cli())
