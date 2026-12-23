@@ -461,8 +461,6 @@
   }
  },
  "Sibel Alumur Alev": {
-  "no_identity": true,
-  "why_no_identity": "Actual primary source establishes this ordinary faculty person and computing-method research. Listed discovery author IDs remain unowned pending separate identity evidence; no person identifier is inferred from the name/title alone.",
   "pi_basis": {
    "kind": "ladder_faculty",
    "url": "https://uwaterloo.ca/management-science-engineering/profile/salumura",
@@ -488,16 +486,21 @@
   "openalex": [
    "https://openalex.org/A5003981492"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/uwaterloo/cs-related-review.json, University of Waterloo): A5003981492: full name: Sibel Alumur Alev",
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5003981492 (ORCID 0000-0003-1550-8053, 'Sibel A. Alumur') holds 30 University of Waterloo-affiliated works 2016-2026 bylined Department of Management Science and Engineering, the department of the listing, e.g. 'Optimizing hub networks for truck platooning under uncertain ...' (2026). Replaces the earlier no_identity hold.",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W7124831876",
-    "sha256": "5fc7df72fd75c0983ee435984bba4d8065b08f9dddbbf25b61353803445e9062",
+    "sha256": "1a45583c32d4734d662472b9cbe31673b40977357eb719f9403064c3a7828816",
     "quote": "Sibel A. Alumur | Department of Management Science and Engineering, University of Waterloo, Ontario, Canada",
     "observed": "2026-01-19",
-    "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
    }
-  ]
+  ],
+  "aliases": [
+   "Sibel A. Alumur",
+   "Sibel Alumur"
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): Papers are bylined 'Sibel A. Alumur' (OpenAlex A5003981492)."
  },
  "Amir Khajepour": {
   "home_department": "Mechanical and Mechatronics Engineering",
@@ -1385,7 +1388,55 @@
    "rounds": 3,
    "decision": "D-0191",
    "note": "No CS roster is archived for 2018 and the 2018 Ontario salary file has a row only under the short given name Shai, which the name rule does not accept."
-  }
+  },
+  "dblp": [
+   "https://dblp.org/pid/14/8614"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/14/8614",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/14/8614)",
+    "sha256": "367df7f42d327a7e91e47dc034ce4d12f7d9e00db42b734c1096e41e0a93a3a2",
+    "quote": "Shalev Ben-David | 68 records"
+   }
+  ],
+  "why_dblp": "14/8614 'Shalev Ben-David' (68 records) shares 36 titles with the Waterloo-affiliated works of OpenAlex A5010258967, e.g. 'When Is Amplification Necessary for Composition in Randomized Query Complexity?' (2020).",
+  "dblp_identity_review": {
+   "pi": "Shalev Ben-David",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "14/8614"
+   ],
+   "dblp_names": [
+    "Shalev Ben-David"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "14/8614",
+     "verdict": "this PI",
+     "records": 68
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Shalev Ben-David')"
+  },
+  "openalex": [
+   "https://openalex.org/A5010258967"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5010258967 holds University of Waterloo-bylined works matching DBLP 14/8614, e.g. 'When Is Amplification Necessary for Composition in Randomized Query Complexity?' (2020); see openalex_evidence.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4406840771",
+    "sha256": "ff248e38441ff25e0487e32967ef013f1cb346517d1e5bd9f4d656b6b40a1ac1",
+    "quote": "Shalev Ben-David | University of Waterloo, Waterloo Ontario, Canada",
+    "observed": "2026-01-28",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Jonathan Li": {
   "home_department": "Geography and Environmental Management",
@@ -6365,6 +6416,54 @@
     "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
     "reviewed": "s4_ladder_20261217"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/68/8"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/68/8",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/68/8)",
+    "sha256": "9fae44669f51dd5585f3ff400e667f948c5beda03be704de0d158c70182cf178",
+    "quote": "Chris Eliasmith | url orcid.org/0000-0003-2933-0209"
+   }
+  ],
+  "why_dblp": "68/8 links ORCID 0000-0003-2933-0209, the ORCID of the Waterloo-affiliated OpenAlex author A5055630059; 39 shared titles.",
+  "dblp_identity_review": {
+   "pi": "Chris Eliasmith",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "68/8"
+   ],
+   "dblp_names": [
+    "Chris Eliasmith"
+   ],
+   "route": "orcid_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "68/8",
+     "verdict": "this PI",
+     "records": 148
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chris Eliasmith')"
+  },
+  "openalex": [
+   "https://openalex.org/A5055630059"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5055630059 (ORCID 0000-0003-2933-0209) holds 69 University of Waterloo-affiliated works 2016-2026, e.g. 'Efficient SpiNNaker simulation of a heteroassociative memory using the Neural Engineering Framework' (2016).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7158200567",
+    "sha256": "37456902d8ad914b49448ac7afe8776b3e52c046231673e9f7a6be3b632444b9",
+    "quote": "Eliasmith, Chris | University of Waterloo",
+    "observed": "2026-04-29",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
   ]
  },
  "John McPhee": {
@@ -7155,7 +7254,55 @@
    "rounds": 3,
    "decision": "D-0191",
    "note": "No archived 2022 or 2023 department roster names him and the Waterloo salary disclosures of 2022 and 2023 give no matching professor row."
-  }
+  },
+  "dblp": [
+   "https://dblp.org/pid/73/1688"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/73/1688",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/73/1688)",
+    "sha256": "ec3a9430be349bf28d2126c6ed6aeff8fe12b96d290b13e08625371bc8d4eb75",
+    "quote": "Thomas F. Coleman | 62 records"
+   }
+  ],
+  "why_dblp": "73/1688 'Thomas F. Coleman' (62 records) shares 3 titles with the Waterloo-affiliated works of OpenAlex A5103420876, e.g. 'Bounding the difference between RankRC and RankSVM ...' (2017-2018).",
+  "dblp_identity_review": {
+   "pi": "Thomas F. Coleman",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "73/1688"
+   ],
+   "dblp_names": [
+    "Thomas F. Coleman"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "73/1688",
+     "verdict": "this PI",
+     "records": 62
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Thomas F. Coleman')"
+  },
+  "openalex": [
+   "https://openalex.org/A5103420876"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5103420876 holds University of Waterloo-bylined works matching DBLP 73/1688, e.g. 'Bounding the difference between RankRC and RankSVM ...' (2017-2018); see openalex_evidence.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3186355028",
+    "sha256": "2a4b3eb4890b8b4f70dc7146fa77b772df03c1bd1201e848ceab817db54ef6d4",
+    "quote": "Thomas F Coleman | Combinatorics and Optimization, University of Waterloo, Waterloo, ON, Canada N2L 3G1 Canada",
+    "observed": "2021-07-27",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Mark Giesbrecht": {
   "gap_ladder": {
@@ -8444,5 +8591,350 @@
    2018
   ],
   "why_unproven": "merged-years gate (D-0187, 2026-12-18): Oussama Damen (2023-2026) and Mohamed Oussama Damen (2016-2017) are one person (reviewed native merge); the union leaves 2018-2022. 2019-2022 are closed by ECE department pages (gap_year_evidence); 2018 has no stored or archived ECE people list."
+ },
+ "Kimon Fountoulakis": {
+  "dblp": [
+   "https://dblp.org/pid/149/5799"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/149/5799",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/149/5799)",
+    "sha256": "2661ef385302820a10955ebdc665280ebb7fabf38645fa46ff4490370a917fc4",
+    "quote": "Kimon Fountoulakis | 63 records"
+   }
+  ],
+  "why_dblp": "149/5799 'Kimon Fountoulakis' (63 records) shares 25 titles with the Waterloo-affiliated works of OpenAlex A5050838896, e.g. 'p-Norm Flow Diffusion for Local Graph Clustering' (2020).",
+  "dblp_identity_review": {
+   "pi": "Kimon Fountoulakis",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "149/5799"
+   ],
+   "dblp_names": [
+    "Kimon Fountoulakis"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "149/5799",
+     "verdict": "this PI",
+     "records": 63
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Kimon Fountoulakis')"
+  },
+  "openalex": [
+   "https://openalex.org/A5050838896"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5050838896 holds University of Waterloo-bylined works matching DBLP 149/5799, e.g. 'p-Norm Flow Diffusion for Local Graph Clustering' (2020); see openalex_evidence.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7127148066",
+    "sha256": "486ef38d50be19c0449ef0682ba27ff67d0876a7c524faee6004051d5bca74f0",
+    "quote": "Fountoulakis, Kimon | University of Waterloo",
+    "observed": "2026-09-29",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Victor Zhong": {
+  "dblp": [
+   "https://dblp.org/pid/182/8931"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/182/8931",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/182/8931)",
+    "sha256": "97f052b50f31b27447209c88ef5790f745b6b5f3b0d94e453361f819ab8462d8",
+    "quote": "Victor Zhong | 63 records"
+   }
+  ],
+  "why_dblp": "182/8931 'Victor Zhong' (63 records) shares 5 titles with the Waterloo-affiliated works of OpenAlex A5124661275, e.g. 'DSCode Comparator ...' (2026, Cheriton School of Computer Science).",
+  "dblp_identity_review": {
+   "pi": "Victor Zhong",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "182/8931"
+   ],
+   "dblp_names": [
+    "Victor Zhong"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "182/8931",
+     "verdict": "this PI",
+     "records": 63
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Victor Zhong')"
+  },
+  "openalex": [
+   "https://openalex.org/A5124661275"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5124661275 holds University of Waterloo-bylined works matching DBLP 182/8931, e.g. 'DSCode Comparator ...' (2026, Cheriton School of Computer Science); see openalex_evidence.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7133340504",
+    "sha256": "6eed8c933f90cf5c4e03ebb16994fef129b4414eabd051a4e969cbc4a188ebe1",
+    "quote": "Victor Zhong | Cheriton School of Computer Science, University of Waterloo, Waterloo, Ontario, Canada",
+    "observed": "2026-03-22",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Elliot Creager": {
+  "dblp": [
+   "https://dblp.org/pid/182/2055"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/182/2055",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/182/2055)",
+    "sha256": "d8367751522952651afffc883e57319a79afc1c78da3ddac664e02940a441815",
+    "quote": "Elliot Creager | 44 records"
+   }
+  ],
+  "why_dblp": "182/2055 'Elliot Creager' (44 records) shares 10 titles with the Waterloo-affiliated works of OpenAlex A5029835581, e.g. 'Out of the Ordinary: Spectrally Adapting Regression for Covariate Shift' (2024).",
+  "dblp_identity_review": {
+   "pi": "Elliot Creager",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "182/2055"
+   ],
+   "dblp_names": [
+    "Elliot Creager"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "182/2055",
+     "verdict": "this PI",
+     "records": 44
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Elliot Creager')"
+  },
+  "openalex": [
+   "https://openalex.org/A5029835581"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5029835581 holds University of Waterloo-bylined works matching DBLP 182/2055, e.g. 'Out of the Ordinary: Spectrally Adapting Regression for Covariate Shift' (2024); see openalex_evidence.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4417085043",
+    "sha256": "6a7265f9a25b8a25eecb05ec3a9a9ecb8806f28ce0d0d4352eccfbe27b6fb6b3",
+    "quote": "Elliot Creager | Department of Electrical and Computer Engineering, University of Waterloo, Waterloo, Ontario, Canada, and Vector Institute, Toronto, Ontario, Canada",
+    "observed": "2026-06-25",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Vijay Bhattiprolu": {
+  "dblp": [
+   "https://dblp.org/pid/140/7656"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/140/7656",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/140/7656)",
+    "sha256": "3e01f6aaf19ddda55f75a6869af2454eb32febf8e8980b03c566e422d9496c89",
+    "quote": "Vijay Bhattiprolu | 18 records"
+   }
+  ],
+  "why_dblp": "140/7656 'Vijay Bhattiprolu' (18 records) shares 1 titles with the Waterloo-affiliated works of OpenAlex A5076002966, e.g. 'Inapproximability of Finding Sparse Vectors in Codes, Subspaces, and Lattices' (2025, Combinatorics & Optimization).",
+  "dblp_identity_review": {
+   "pi": "Vijay Bhattiprolu",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "140/7656"
+   ],
+   "dblp_names": [
+    "Vijay Bhattiprolu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "140/7656",
+     "verdict": "this PI",
+     "records": 18
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Vijay Bhattiprolu')"
+  },
+  "openalex": [
+   "https://openalex.org/A5076002966"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5076002966 holds University of Waterloo-bylined works matching DBLP 140/7656, e.g. 'Inapproximability of Finding Sparse Vectors in Codes, Subspaces, and Lattices' (2025, Combinatorics & Optimization); see openalex_evidence.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7128646609",
+    "sha256": "99cb347dbe1ced93b16aa3ab8fa4aabe0bb44c7fc180909eb0c43ba9d5d52f93",
+    "quote": "Vijay Bhattiprolu | Combinatorics & Optimization University of Waterloo,Waterloo,Canada",
+    "observed": "2025-12-14",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Helen Chen": {
+  "dblp": [
+   "https://dblp.org/pid/71/6283"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/71/6283",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/71/6283)",
+    "sha256": "d30fbb41b28885eb8f8a3720e2c6bba3f75a367d9ae11d43ec134ab4f68962c6",
+    "quote": "Helen Chen | 24 records"
+   }
+  ],
+  "why_dblp": "71/6283 'Helen Chen' (24 records) shares 3 titles with the Waterloo-affiliated works of OpenAlex A5051935412, e.g. 'SynQP: A Framework and Metrics for Evaluating the Quality and Privacy Risk of Synthetic Data' (2025).",
+  "dblp_identity_review": {
+   "pi": "Helen Chen",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "71/6283"
+   ],
+   "dblp_names": [
+    "Helen Chen"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "71/6283",
+     "verdict": "this PI",
+     "records": 24
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Helen Chen')"
+  },
+  "openalex": [
+   "https://openalex.org/A5051935412",
+   "https://openalex.org/A5135137468"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5051935412 holds University of Waterloo-bylined works matching DBLP 71/6283, e.g. 'SynQP: A Framework and Metrics for Evaluating the Quality and Privacy Risk of Synthetic Data' (2025); see openalex_evidence. A5135137468 carries the same ORCID 0000-0002-9401-7895 (3 Waterloo School of Public Health Sciences works, 2026).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4408004265",
+    "sha256": "47c5ef9b857f63b0693e23abbbce4f568ec62bc68425f61492bd89314d3fe1b3",
+    "quote": "Helen H. Chen | University of Waterloo",
+    "observed": "2025-02-26",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "William Cowan": {
+  "dblp": [
+   "https://dblp.org/pid/58/5983"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/58/5983",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/58/5983)",
+    "sha256": "a35632ec2bef04620a4359959bddb07024ce3d443da20d3569ca722e4a7e16a0",
+    "quote": "William B. Cowan | 25 records"
+   }
+  ],
+  "why_dblp": "58/5983 'William B. Cowan' (25 records) shares 1 titles with the Waterloo-affiliated works of OpenAlex A5111640285, e.g. 'Analysis of Speed in Traditional Animation' (2019).",
+  "dblp_identity_review": {
+   "pi": "William Cowan",
+   "school": "uwaterloo",
+   "dblp_pids": [
+    "58/5983"
+   ],
+   "dblp_names": [
+    "William B. Cowan"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "58/5983",
+     "verdict": "this PI",
+     "records": 25
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'William Cowan')"
+  },
+  "openalex": [
+   "https://openalex.org/A5111640285"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5111640285 holds University of Waterloo-bylined works matching DBLP 58/5983, e.g. 'Analysis of Speed in Traditional Animation' (2019); see openalex_evidence.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3163772508",
+    "sha256": "9da42fa66cff5f0faa0c0256630e6bda88c32278ab4400a9ecfe1b440b8aaa69",
+    "quote": "William Cowan | Department of Computer Science, University of Waterloo",
+    "observed": "2021-09-01",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ],
+  "aliases": [
+   "William B. Cowan"
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): DBLP 58/5983 and OpenAlex A5111640285 name the person 'William B. Cowan'."
+ },
+ "Alex Lopez-Ortiz": {
+  "openalex": [
+   "https://openalex.org/A5089947217"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5089947217 (ORCID 0000-0003-2671-6173) holds 18 Waterloo-affiliated works 2016-2020 sharing 30 titles with the bound DBLP person l/ALopezOrtiz (note: University of Waterloo, School of Computer Science), e.g. 'Intersections of Inverted Lists' (2016).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2284684210",
+    "sha256": "3fb1f1aa3e89d662a96b3eb00cedb4f43c41491602bddf1a45c17b1bdc02dd5c",
+    "quote": "Alejandro López-Ortiz | University of Waterloo, Canada",
+    "observed": "2020-02-03",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ],
+  "aliases": [
+   "Alejandro López-Ortiz",
+   "Alex López-Ortiz",
+   "Alejandro Lopez-Ortiz"
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): DBLP l/ALopezOrtiz lists 'Alejandro López-Ortiz' and 'Alex López-Ortiz'; papers are bylined 'Alejandro López-Ortiz'."
+ },
+ "Marina Meila": {
+  "openalex": [
+   "https://openalex.org/A5023568227"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5023568227 (ORCID 0000-0002-3989-8853, 'Marina Meilă') holds 'Interactive visualization of metric distortion in nonlinear ...' (2026) bylined 'Department of Computer Science, University of Waterloo', within the 2024-2026 listings.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7143487738",
+    "sha256": "4ea2694202393900a5633683be3b9978b1353af559d839438be85bc1983d8bf7",
+    "quote": "Marina Meilă | Department of Computer Science, University of Waterloo , 200 University Avenue West, Waterloo N2L 3G1, Canada",
+    "observed": "2026-03-01",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/uwaterloo/raw/school-captures.sqlite live"
+   }
+  ],
+  "aliases": [
+   "Marina Meilă"
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): OpenAlex A5023568227 spells the name 'Marina Meilă'."
  }
 }

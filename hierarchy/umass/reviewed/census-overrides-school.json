@@ -1,7 +1,8 @@
 {
  "Chip Weems": {
   "aliases": [
-   "Charles C. Weems"
+   "Charles C. Weems",
+   "Charles Weems"
   ],
   "stage2_alias_evidence": {
    "reviewed_by": "codex-stage2-20261203",
@@ -59,7 +60,56 @@
     }
    ],
    "why": "Literal institutional name expansion/variant, corroborated by the exact sampled discovery record. No name-only ownership of an OpenAlex author is asserted."
-  }
+  },
+  "dblp": [
+   "https://dblp.org/pid/w/CharlesCWeems"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/w/CharlesCWeems",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/w/CharlesCWeems)",
+    "sha256": "b69d54def06678e9c6550dd22d2350c5848e6bae955264f5aeb0b4c9e76540c9",
+    "quote": "Charles C. Weems | note University of Massachusetts Amherst, USA"
+   }
+  ],
+  "why_dblp": "w/CharlesCWeems notes University of Massachusetts Amherst, links www.cs.umass.edu/~weems/ and ORCID 0000-0002-8535-0258.",
+  "dblp_identity_review": {
+   "pi": "Chip Weems",
+   "school": "umass",
+   "dblp_pids": [
+    "w/CharlesCWeems"
+   ],
+   "dblp_names": [
+    "Charles C. Weems"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "w/CharlesCWeems",
+     "verdict": "this PI",
+     "records": 101
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chip Weems')"
+  },
+  "openalex": [
+   "https://openalex.org/A5069608160"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5069608160 (ORCID 0000-0002-8535-0258, the ORCID on DBLP w/CharlesCWeems) holds 19 UMass-affiliated works, 20 titles shared with DBLP, e.g. 'Envisioning CS1 and CS2' (2026).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7128784948",
+    "sha256": "63ffa3bb73372e25f50511b3b890895dffb17ff248cac87e481908806f10b548",
+    "quote": "Charles Weems | University of Massachusetts, Amherst, MA, USA",
+    "observed": "2026-02-17",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): Chip Weems publishes as Charles C. Weems (DBLP w/CharlesCWeems, OpenAlex A5069608160)."
  },
  "Ivan Lee": {
   "aliases": [
@@ -121,7 +171,21 @@
     }
    ],
    "why": "Literal institutional name expansion/variant, corroborated by the exact sampled discovery record. No name-only ownership of an OpenAlex author is asserted."
-  }
+  },
+  "openalex": [
+   "https://openalex.org/A5031228774"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5031228774 (ORCID 0000-0001-5935-125X, 'Sunghoon Ivan Lee') holds 80 UMass CICS-affiliated works 2016-2026, e.g. 'Leveraging Language Embeddings from EMA Surveys ...' (2026) bylined Manning College of Information and Computer Sciences. The DBLP persons 'Ivan Lee' (378/9127) and 'Ivan Lee 0001' (54/5625, University of South Australia) share no title with it, so no DBLP id is bound.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4412872779",
+    "sha256": "b4137c9162dd6e080e9dc072d0450320a5bd52e7c233a6a5e24218d6738801fb",
+    "quote": "Sunghoon Ivan Lee | Manning College of Information and Computer Sciences, University of Massachusetts Amherst, Amherst, MA, USA",
+    "observed": "2026-04-28",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): OpenAlex A5031228774 bylines the person as 'Sunghoon Ivan Lee'."
  },
  "C. Mani Krishna": {
   "home_department": "Electrical and Computer Engineering",
@@ -308,7 +372,55 @@
     "quote": "Senay Solak John F. Smith Memorial Professor | Department Chair Operations & Information Management"
    }
   ],
-  "why_home_department": "Their own Isenberg School of Management profile titles them 'John F. Smith Memorial Professor | Department Chair Operations & Information Management': the appointment is in the Operations & Information Management department at Isenberg, not CICS (the 2026 listing was a CS-related addition from another unit; homes audit r2 fail, reviewed claude-cohort-stage3-1204, 2026-12-09)."
+  "why_home_department": "Their own Isenberg School of Management profile titles them 'John F. Smith Memorial Professor | Department Chair Operations & Information Management': the appointment is in the Operations & Information Management department at Isenberg, not CICS (the 2026 listing was a CS-related addition from another unit; homes audit r2 fail, reviewed claude-cohort-stage3-1204, 2026-12-09).",
+  "dblp": [
+   "https://dblp.org/pid/57/6449"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/57/6449",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/57/6449)",
+    "sha256": "d2f05b75f312d44a184f8ad8fadff73a7502e107a8d1b2cbff2833fc84718d8e",
+    "quote": "Senay Solak | 25 records"
+   }
+  ],
+  "why_dblp": "57/6449 'Senay Solak' (25 records) shares 9 titles with the UMass-affiliated works of OpenAlex A5026916515, e.g. 'Building a Private Bitcoin-Based Payment Network Among Electric Vehicles and Charging Stations' (2018).",
+  "dblp_identity_review": {
+   "pi": "Senay Solak",
+   "school": "umass",
+   "dblp_pids": [
+    "57/6449"
+   ],
+   "dblp_names": [
+    "Senay Solak"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "57/6449",
+     "verdict": "this PI",
+     "records": 25
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Senay Solak')"
+  },
+  "openalex": [
+   "https://openalex.org/A5026916515"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5026916515 holds UMass Amherst-bylined works matching DBLP 57/6449, e.g. 'Building a Private Bitcoin-Based Payment Network Among Electric Vehicles and Charging Stations' (2018); see openalex_evidence for the byline.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4410613385",
+    "sha256": "6cdc0301e42a9a66aa544703940849601b6e3bb12c16992830981f754d4962be",
+    "quote": "Senay Solak | Isenberg School of Management, University of Massachusetts Amherst, Amherst, MA 01003-4910, United States",
+    "observed": "2025-01-01",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Cindy Xiong Bearfield": {
   "periods": [
@@ -1113,5 +1225,452 @@
    }
   ],
   "why_home_department": "R-HOME-01: his School of Public Policy profile gives one ordinary title spanning Public Policy, Communication, and Information and Computer Sciences, and no captured page states which is primary; CICS is the reporting unit only. Failed as CICS-only in homes audit r4 (claude-s3-1212-umass-homes-reviewer-r4)."
+ },
+ "Justin Domke": {
+  "dblp": [
+   "https://dblp.org/pid/39/5186"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/39/5186",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/39/5186)",
+    "sha256": "11ee14aa06c0b321563cff2f2fdd069a46f4eef7e104dbb0c7677548848ab6dd",
+    "quote": "Justin Domke | 93 records"
+   }
+  ],
+  "why_dblp": "39/5186 'Justin Domke' (93 records) shares 41 titles with the UMass-affiliated works of OpenAlex A5062483608, e.g. 'Provable Smoothness Guarantees for Black-Box Variational Inference'.",
+  "dblp_identity_review": {
+   "pi": "Justin Domke",
+   "school": "umass",
+   "dblp_pids": [
+    "39/5186"
+   ],
+   "dblp_names": [
+    "Justin Domke"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "39/5186",
+     "verdict": "this PI",
+     "records": 93
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Justin Domke')"
+  },
+  "openalex": [
+   "https://openalex.org/A5062483608"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5062483608 holds UMass Amherst-bylined works matching DBLP 39/5186, e.g. 'Provable Smoothness Guarantees for Black-Box Variational Inference'; see openalex_evidence for the byline.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7196928257",
+    "sha256": "2f0b8d1bad0de42978d618a2e6b85b22e3b0b373614e4fb11ee20b899bacb147",
+    "quote": "Justin Domke | University of Massachusetts, Amherst",
+    "observed": "2025-01-01",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Mingda Qiao": {
+  "dblp": [
+   "https://dblp.org/pid/185/0592"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/185/0592",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/185/0592)",
+    "sha256": "f8f47e95975ca8b86b7890f2dcf823e7bcdb643a1ead5173aec41791c53088e8",
+    "quote": "Mingda Qiao | 56 records"
+   }
+  ],
+  "why_dblp": "185/0592 'Mingda Qiao' (56 records) shares 10 titles with the UMass-affiliated works of OpenAlex A5023118987, e.g. 'Limitations of Membership Queries in Testable Learning'.",
+  "dblp_identity_review": {
+   "pi": "Mingda Qiao",
+   "school": "umass",
+   "dblp_pids": [
+    "185/0592"
+   ],
+   "dblp_names": [
+    "Mingda Qiao"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "185/0592",
+     "verdict": "this PI",
+     "records": 56
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Mingda Qiao')"
+  },
+  "openalex": [
+   "https://openalex.org/A5023118987"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5023118987 holds UMass Amherst-bylined works matching DBLP 185/0592, e.g. 'Limitations of Membership Queries in Testable Learning'; see openalex_evidence for the byline.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7139956277",
+    "sha256": "720aa3c0922bc122eed2521f8e634a95a1f68900237749a1494814b0194092f8",
+    "quote": "Qiao, Mingda | University of Massachusetts Amherst",
+    "observed": "2026-03-19",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Scott Niekum": {
+  "dblp": [
+   "https://dblp.org/pid/62/8399"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/62/8399",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/62/8399)",
+    "sha256": "7ef2449aacb6fd55edad71b4ad5bc1462b0deb7b66d57e11730aeb1a3cc55f9f",
+    "quote": "Scott Niekum | 160 records"
+   }
+  ],
+  "why_dblp": "62/8399 'Scott Niekum' (160 records) shares 24 titles with the UMass-affiliated works of OpenAlex A5043572737, e.g. 'Safe RLHF Beyond Expectation' (2026).",
+  "dblp_identity_review": {
+   "pi": "Scott Niekum",
+   "school": "umass",
+   "dblp_pids": [
+    "62/8399"
+   ],
+   "dblp_names": [
+    "Scott Niekum"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "62/8399",
+     "verdict": "this PI",
+     "records": 160
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Scott Niekum')"
+  },
+  "openalex": [
+   "https://openalex.org/A5043572737"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5043572737 holds UMass Amherst-bylined works matching DBLP 62/8399, e.g. 'Safe RLHF Beyond Expectation' (2026); see openalex_evidence for the byline.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7135057308",
+    "sha256": "0aae142ce8ba97505c3da26d3f32b5281fab5af3a0016527f1f53bc760112d91",
+    "quote": "Niekum, Scott | University of Massachusetts Amherst",
+    "observed": "2026-03-11",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Adam O'Neill": {
+  "dblp": [
+   "https://dblp.org/pid/55/3477"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/55/3477",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/55/3477)",
+    "sha256": "7646c7c819a57494c9b315d92a91f01b668f47b95e0ba43e47c10dbfca9a3ecc",
+    "quote": "Adam O'Neill | 85 records"
+   }
+  ],
+  "why_dblp": "55/3477 'Adam O'Neill' (85 records) shares 25 titles with the UMass-affiliated works of OpenAlex A5110153094, e.g. 'Schnorr Signatures are Tightly Secure in the ROM Under a Non-interactive Assumption' (2025).",
+  "dblp_identity_review": {
+   "pi": "Adam O'Neill",
+   "school": "umass",
+   "dblp_pids": [
+    "55/3477"
+   ],
+   "dblp_names": [
+    "Adam O'Neill"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "55/3477",
+     "verdict": "this PI",
+     "records": 85
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Adam O'Neill')"
+  },
+  "openalex": [
+   "https://openalex.org/A5110153094"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5110153094 holds UMass Amherst-bylined works matching DBLP 55/3477, e.g. 'Schnorr Signatures are Tightly Secure in the ROM Under a Non-interactive Assumption' (2025); see openalex_evidence for the byline.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7168348864",
+    "sha256": "d4b9cf4255ef71134f1893c25ad9d3b8c411f2d527e8a1577c8604dc8b195079",
+    "quote": "Adam O'Neill | University of Massachusetts Amherst",
+    "observed": "2026-04-01",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Hedyeh Beyhaghi": {
+  "dblp": [
+   "https://dblp.org/pid/125/4162"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/125/4162",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/125/4162)",
+    "sha256": "4065e228799abb6bede035f794a84249b06566e9518f4b7efa8e3ad3faabc41c",
+    "quote": "Hedyeh Beyhaghi | 37 records"
+   }
+  ],
+  "why_dblp": "125/4162 'Hedyeh Beyhaghi' (37 records) shares 5 titles with the UMass-affiliated works of OpenAlex A5013622170, e.g. 'The Secretary Problem with Predictions and a Chosen Order' (2026).",
+  "dblp_identity_review": {
+   "pi": "Hedyeh Beyhaghi",
+   "school": "umass",
+   "dblp_pids": [
+    "125/4162"
+   ],
+   "dblp_names": [
+    "Hedyeh Beyhaghi"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "125/4162",
+     "verdict": "this PI",
+     "records": 37
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Hedyeh Beyhaghi')"
+  },
+  "openalex": [
+   "https://openalex.org/A5013622170"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5013622170 holds UMass Amherst-bylined works matching DBLP 125/4162, e.g. 'The Secretary Problem with Predictions and a Chosen Order' (2026); see openalex_evidence for the byline.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7123761141",
+    "sha256": "ade91e0005b3d47e6b3231baf289537ca0b2e76c1969d4209bc11f14c7a8f64f",
+    "quote": "Beyhaghi, Hedyeh | University of Massachusetts Amherst, MA, USA",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Pubali Datta": {
+  "dblp": [
+   "https://dblp.org/pid/154/4512"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/154/4512",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/154/4512)",
+    "sha256": "9489b22d318979124ced1ebed7c2a8c85daa5ae1d82233dd220dd277e035f73e",
+    "quote": "Pubali Datta | 24 records"
+   }
+  ],
+  "why_dblp": "154/4512 'Pubali Datta' (24 records) shares 7 titles with the UMass-affiliated works of OpenAlex A5101917630, e.g. 'International Students and Scams: At Risk Abroad' (2026).",
+  "dblp_identity_review": {
+   "pi": "Pubali Datta",
+   "school": "umass",
+   "dblp_pids": [
+    "154/4512"
+   ],
+   "dblp_names": [
+    "Pubali Datta"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "154/4512",
+     "verdict": "this PI",
+     "records": 24
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Pubali Datta')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101917630"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5101917630 holds UMass Amherst-bylined works matching DBLP 154/4512, e.g. 'International Students and Scams: At Risk Abroad' (2026); see openalex_evidence for the byline.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4416057051",
+    "sha256": "7fbc60debe0ff7a821e46dc49fa040b8e82508e92e25be132f4ec6345eaff2d1",
+    "quote": "Pubali Datta | University of Massachusetts Amherst",
+    "observed": "2026-05-18",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Mark D. Corner": {
+  "dblp": [
+   "https://dblp.org/pid/94/3854"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/94/3854",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/94/3854)",
+    "sha256": "91aa83f5e95227226f6b5d81543fed1d1838461644e23c47827287b2967f6695",
+    "quote": "Mark D. Corner | 57 records"
+   }
+  ],
+  "why_dblp": "94/3854 'Mark D. Corner' (57 records) shares 1 titles with the UMass-affiliated works of OpenAlex A5112567796, e.g. 'Re-identification of mobile devices using real-time bidding advertising networks' (2020).",
+  "dblp_identity_review": {
+   "pi": "Mark D. Corner",
+   "school": "umass",
+   "dblp_pids": [
+    "94/3854"
+   ],
+   "dblp_names": [
+    "Mark D. Corner"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "94/3854",
+     "verdict": "this PI",
+     "records": 57
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Mark D. Corner')"
+  },
+  "openalex": [
+   "https://openalex.org/A5112567796"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5112567796 holds UMass Amherst-bylined works matching DBLP 94/3854, e.g. 'Re-identification of mobile devices using real-time bidding advertising networks' (2020); see openalex_evidence for the byline.",
+  "openalex_evidence": []
+ },
+ "W. Bruce Croft": {
+  "dblp": [
+   "https://dblp.org/pid/c/WBruceCroft"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/c/WBruceCroft",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/c/WBruceCroft)",
+    "sha256": "375af5d766c47efa7032518a6c7b6d5f1259a50d437d66548caff41abc529172",
+    "quote": "W. Bruce Croft | note University of Massachusetts Amherst, MA, USA"
+   }
+  ],
+  "why_dblp": "c/WBruceCroft notes University of Massachusetts Amherst and links ciir.cs.umass.edu/personnel/croft.html.",
+  "dblp_identity_review": {
+   "pi": "W. Bruce Croft",
+   "school": "umass",
+   "dblp_pids": [
+    "c/WBruceCroft"
+   ],
+   "dblp_names": [
+    "W. Bruce Croft"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "c/WBruceCroft",
+     "verdict": "this PI",
+     "records": 457
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'W. Bruce Croft')"
+  },
+  "openalex": [
+   "https://openalex.org/A5105659698",
+   "https://openalex.org/A5067236943"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5105659698 (83 UMass-affiliated works, 104 titles shared with c/WBruceCroft) and A5067236943 (6 UMass works, 8 shared titles, e.g. 'An Intent Taxonomy for Questions Asked in Web Search', 2021) are split ids of the same author.",
+  "openalex_evidence": []
+ },
+ "J. Eliot Moss": {
+  "dblp": [
+   "https://dblp.org/pid/m/JEliotBMoss"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/m/JEliotBMoss",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/m/JEliotBMoss)",
+    "sha256": "1dbec51b205787d8244ef545f0363ce4eb56c8b0301cbf5d09af3b9a026984a9",
+    "quote": "J. Eliot B. Moss | note University of Massachusetts Amherst, USA"
+   }
+  ],
+  "why_dblp": "m/JEliotBMoss notes University of Massachusetts Amherst and links www-ali.cs.umass.edu/~moss/.",
+  "dblp_identity_review": {
+   "pi": "J. Eliot Moss",
+   "school": "umass",
+   "dblp_pids": [
+    "m/JEliotBMoss"
+   ],
+   "dblp_names": [
+    "J. Eliot B. Moss"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "m/JEliotBMoss",
+     "verdict": "this PI",
+     "records": 114
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'J. Eliot Moss')"
+  },
+  "openalex": [
+   "https://openalex.org/A5015046489"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5015046489 (ORCID 0000-0001-6637-3641) holds 13 UMass-affiliated works sharing 5 titles with m/JEliotBMoss, e.g. 'Extending OpenJDK to support hybrid STM/HTM: preliminary design' (2016).",
+  "openalex_evidence": [],
+  "aliases": [
+   "J. Eliot B. Moss",
+   "Eliot Moss"
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): DBLP m/JEliotBMoss lists 'J. Eliot B. Moss' and 'Eliot Moss'."
+ },
+ "Carlos Soto": {
+  "openalex": [
+   "https://openalex.org/A5112030629"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5112030629 holds 'Intrinsic Riemannian Cross-covariance for Manifold-valued ...' (2026) bylined 'Carlos J. Soto | Department of Mathematics and Statistics, University of Massachusetts Amherst', the department of the 2026 listing; DBLP 191/6617-2 (already bound) also notes University of Massachusetts Amherst.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7164182628",
+    "sha256": "03efb8746cd9d2823eb60acef45fdd703b7a6fce5bc1d4033308137a60081e05",
+    "quote": "Soto, Carlos | Department of Mathematics and Statistics University of Massachusetts Amherst Amherst , MA 01002",
+    "observed": "2026-06-08",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/umass/raw/school-captures.sqlite live"
+   }
+  ]
  }
 }
