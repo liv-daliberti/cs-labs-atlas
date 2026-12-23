@@ -306,8 +306,8 @@
   {
    "pi": "陈学青",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 陈学青 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/cxq/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/chenxueqing/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 陈学青 复旦大学 个人主页; no page found for this person.",
    "audited_at": "2026-12-23T01:13:54+00:00",
    "checks": [
     {
@@ -364,6 +364,22 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/eb/c25886a278507/page.psp"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/cxq/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f8deabb116bf6048b6fc1ceaeadcbb96a95acde8f91eb2d01d12ee3a7b7f9502",
+     "quote": "当前位置：首页 师资队伍 教职工概况 陈学青 中文信息 个人页面 个人主页 陈学青 职称：副教授、硕导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/chenxueqing/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -375,13 +391,23 @@
    "checked_at": "2026-12-23T01:13:54+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/eb/c25886a278507/page.htm",
-   "rejected_reason": "stored page does not name 陈学青 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/cxq/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/chenxueqing/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 陈学青 复旦大学 个人主页; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/cxq/list.htm",
+     "sha256": "f8deabb116bf6048b6fc1ceaeadcbb96a95acde8f91eb2d01d12ee3a7b7f9502",
+     "quote": "当前位置：首页 师资队伍 教职工概况 陈学青 中文信息 个人页面 个人主页 陈学青 职称：副教授、硕导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/chenxueqing/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "陈雁秋",
@@ -468,7 +494,7 @@
    "pi": "陈阳",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 陈阳 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:15:30+00:00",
    "checks": [
     {
@@ -525,6 +551,18 @@
      "url": "https://orcid.org/0000-0003-4749-3060/person.json",
      "at": "2026-12-23T01:15:30+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chenyang03.wordpress.com/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "ad12d6cb7aa98b81f81beff633126b07c73fd6c36783bbb2aa4d64a9d8f25669",
+     "name_quote": "Yang Chen's Homepage College of",
+     "tie_quote": "Intelligence, Fudan University Menu Skip to content Hom",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -538,13 +576,66 @@
    "checked_at": "2026-12-23T01:15:30+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://chenyang03.wordpress.com/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "ad12d6cb7aa98b81f81beff633126b07c73fd6c36783bbb2aa4d64a9d8f25669",
+   "evidence": {
+    "url": "https://chenyang03.wordpress.com/",
+    "sha256": "ad12d6cb7aa98b81f81beff633126b07c73fd6c36783bbb2aa4d64a9d8f25669",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chenyang03.wordpress.com/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "ad12d6cb7aa98b81f81beff633126b07c73fd6c36783bbb2aa4d64a9d8f25669",
+     "name_quote": "Yang Chen's Homepage College of",
+     "tie_quote": "Intelligence, Fudan University Menu Skip to content Hom",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/e9/c25886a278505/page.htm",
-   "rejected_reason": "stored page does not name 陈阳 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://chenyang03.wordpress.com/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://chenyang03.wordpress.com/",
+     "sha256": "ad12d6cb7aa98b81f81beff633126b07c73fd6c36783bbb2aa4d64a9d8f25669",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Yang Chen's Homepage College of",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form (\"Yang Chen's Homepage College of\") the full-name verifier cannot match; official source https://ai.fudan.edu.cn/cy_37066/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 陈阳 中文信息 个人页面 个人主页 陈阳 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://chenyang03.wordpress.com/",
+    "selected_sha256": "ad12d6cb7aa98b81f81beff633126b07c73fd6c36783bbb2aa4d64a9d8f25669",
+    "name_quote": "Yang Chen's Homepage College of",
+    "tie_quote": "Intelligence, Fudan University Menu Skip to content Hom",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/cy_37066/list.htm",
+     "sha256": "103af19c2ccc5c9ac83d75789035654957813f20e3b637797709ac5c2c472713",
+     "quote": "当前位置：首页 师资队伍 教职工概况 陈阳 中文信息 个人页面 个人主页 陈阳 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "陈翌佳",
@@ -652,7 +743,7 @@
    "pi": "池明旻",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 池明旻 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:13:45+00:00",
    "checks": [
     {
@@ -709,6 +800,18 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/e6/c25886a278502/page.psp"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/chimingmin/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "7a2170038919b3331b874bf35599c574b379f34e87f6ea3ea76394a23db14b02",
+     "name_quote": "池明旻 ( 副教授 博士生导师",
+     "tie_quote": "English 复旦大学 首页 Publications 科学研究 研究领",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -721,19 +824,72 @@
    "checked_at": "2026-12-23T01:13:45+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/chimingmin/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "7a2170038919b3331b874bf35599c574b379f34e87f6ea3ea76394a23db14b02",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/chimingmin/zh_CN/index.htm",
+    "sha256": "7a2170038919b3331b874bf35599c574b379f34e87f6ea3ea76394a23db14b02",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/chimingmin/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "7a2170038919b3331b874bf35599c574b379f34e87f6ea3ea76394a23db14b02",
+     "name_quote": "池明旻 ( 副教授 博士生导师",
+     "tie_quote": "English 复旦大学 首页 Publications 科学研究 研究领",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/e6/c25886a278502/page.htm",
-   "rejected_reason": "stored page does not name 池明旻 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/chimingmin/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/chimingmin/zh_CN/index.htm",
+     "sha256": "7a2170038919b3331b874bf35599c574b379f34e87f6ea3ea76394a23db14b02",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "池明旻 ( 副教授 博士生导师",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('池明旻 ( 副教授 博士生导师') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/cmm/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 池明旻 中文信息 个人页面 个人主页 池明旻 职称：副教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/chimingmin/zh_CN/index.htm",
+    "selected_sha256": "7a2170038919b3331b874bf35599c574b379f34e87f6ea3ea76394a23db14b02",
+    "name_quote": "池明旻 ( 副教授 博士生导师",
+    "tie_quote": "English 复旦大学 首页 Publications 科学研究 研究领",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/cmm/list.htm",
+     "sha256": "322d334c6291da978281573281ff909594d6d8d07d053e8711ef223fd0ee64f9",
+     "quote": "当前位置：首页 师资队伍 教职工概况 池明旻 中文信息 个人页面 个人主页 池明旻 职称：副教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "戴开宇",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 戴开宇 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:15:42+00:00",
    "checks": [
     {
@@ -790,6 +946,18 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/e4/c25887a278500/page.psp"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wenuanhappy.github.io/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "5adb5b88a537e857d11c0c18dce229a780711c16b00e3d7ae0f75f0516804477",
+     "name_quote": "戴开宇Kaiyu Dai 简介",
+     "tie_quote": "N 戴开宇Kaiyu Dai 复旦大学 计算与智能创新学院 · 教授|中国计算机学会（C",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -802,13 +970,66 @@
    "checked_at": "2026-12-23T01:15:42+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://wenuanhappy.github.io/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "5adb5b88a537e857d11c0c18dce229a780711c16b00e3d7ae0f75f0516804477",
+   "evidence": {
+    "url": "https://wenuanhappy.github.io/",
+    "sha256": "5adb5b88a537e857d11c0c18dce229a780711c16b00e3d7ae0f75f0516804477",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wenuanhappy.github.io/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "5adb5b88a537e857d11c0c18dce229a780711c16b00e3d7ae0f75f0516804477",
+     "name_quote": "戴开宇Kaiyu Dai 简介",
+     "tie_quote": "N 戴开宇Kaiyu Dai 复旦大学 计算与智能创新学院 · 教授|中国计算机学会（C",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/e4/c25887a278500/page.htm",
-   "rejected_reason": "stored page does not name 戴开宇 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://wenuanhappy.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://wenuanhappy.github.io/",
+     "sha256": "5adb5b88a537e857d11c0c18dce229a780711c16b00e3d7ae0f75f0516804477",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "戴开宇Kaiyu Dai 简介",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('戴开宇Kaiyu Dai 简介') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/dky/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 戴开宇 中文信息 个人页面 个人主页 戴开宇 职称：教授、硕导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://wenuanhappy.github.io/",
+    "selected_sha256": "5adb5b88a537e857d11c0c18dce229a780711c16b00e3d7ae0f75f0516804477",
+    "name_quote": "戴开宇Kaiyu Dai 简介",
+    "tie_quote": "N 戴开宇Kaiyu Dai 复旦大学 计算与智能创新学院 · 教授|中国计算机学会（C",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/dky/list.htm",
+     "sha256": "6cbcc9fd8face17c9a861d1aff800df577475ec65fb751eb15eb0dfbe58f8a51",
+     "quote": "当前位置：首页 师资队伍 教职工概况 戴开宇 中文信息 个人页面 个人主页 戴开宇 职称：教授、硕导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "丁向华",
@@ -988,7 +1209,7 @@
    "pi": "冯瑞",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 冯瑞 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:13:51+00:00",
    "checks": [
     {
@@ -1045,6 +1266,18 @@
      "url": "https://orcid.org/0000-0002-4747-0574/person.json",
      "at": "2026-12-23T01:13:51+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/fengrui/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "ddb06a1d6a2b91fa9b288213b1bcbfc62463176247197573b7a5bd07fcb008b3",
+     "name_quote": "冯瑞 研究员 博士生导师 个",
+     "tie_quote": "复旦大学 English 首页 科学研究 研究领域 科研项",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -1058,13 +1291,66 @@
    "checked_at": "2026-12-23T01:13:51+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/fengrui/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "ddb06a1d6a2b91fa9b288213b1bcbfc62463176247197573b7a5bd07fcb008b3",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/fengrui/zh_CN/index.htm",
+    "sha256": "ddb06a1d6a2b91fa9b288213b1bcbfc62463176247197573b7a5bd07fcb008b3",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/fengrui/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "ddb06a1d6a2b91fa9b288213b1bcbfc62463176247197573b7a5bd07fcb008b3",
+     "name_quote": "冯瑞 研究员 博士生导师 个",
+     "tie_quote": "复旦大学 English 首页 科学研究 研究领域 科研项",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/d6/c25889a278486/page.htm",
-   "rejected_reason": "stored page does not name 冯瑞 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/fengrui/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/fengrui/zh_CN/index.htm",
+     "sha256": "ddb06a1d6a2b91fa9b288213b1bcbfc62463176247197573b7a5bd07fcb008b3",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "冯瑞 研究员 博士生导师 个",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('冯瑞 研究员 博士生导师 个') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/fr/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 冯瑞 中文信息 个人页面 个人主页 冯瑞 职称：研究员、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/fengrui/zh_CN/index.htm",
+    "selected_sha256": "ddb06a1d6a2b91fa9b288213b1bcbfc62463176247197573b7a5bd07fcb008b3",
+    "name_quote": "冯瑞 研究员 博士生导师 个",
+    "tie_quote": "复旦大学 English 首页 科学研究 研究领域 科研项",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/fr/list.htm",
+     "sha256": "ae1bcd9d2a021cbf251568e48365febbdf5c2d1e8a7c8e250556b3de3042dcae",
+     "quote": "当前位置：首页 师资队伍 教职工概况 冯瑞 中文信息 个人页面 个人主页 冯瑞 职称：研究员、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "郭跃飞",
@@ -1242,7 +1528,7 @@
    "pi": "韩伟力",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 韩伟力 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:15:36+00:00",
    "checks": [
     {
@@ -1299,6 +1585,18 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/cb/c25891a278475/page.psp"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/weili/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "6fa84898de5f11e358df873eae4207b0a753fd998cf42b6393416ef041e702da",
+     "name_quote": "韩伟力 ( 教授 ) 办公地点",
+     "tie_quote": "English 复旦大学 首页 代表性论文 科研项目 社会服务 学术组织",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -1311,19 +1609,72 @@
    "checked_at": "2026-12-23T01:15:36+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/weili/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "6fa84898de5f11e358df873eae4207b0a753fd998cf42b6393416ef041e702da",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/weili/zh_CN/index.htm",
+    "sha256": "6fa84898de5f11e358df873eae4207b0a753fd998cf42b6393416ef041e702da",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/weili/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "6fa84898de5f11e358df873eae4207b0a753fd998cf42b6393416ef041e702da",
+     "name_quote": "韩伟力 ( 教授 ) 办公地点",
+     "tie_quote": "English 复旦大学 首页 代表性论文 科研项目 社会服务 学术组织",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/cb/c25891a278475/page.htm",
-   "rejected_reason": "stored page does not name 韩伟力 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/weili/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/weili/zh_CN/index.htm",
+     "sha256": "6fa84898de5f11e358df873eae4207b0a753fd998cf42b6393416ef041e702da",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "韩伟力 ( 教授 ) 办公地点",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('韩伟力 ( 教授 ) 办公地点') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/hwl/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 韩伟力 中文信息 个人页面 个人主页 韩伟力 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/weili/zh_CN/index.htm",
+    "selected_sha256": "6fa84898de5f11e358df873eae4207b0a753fd998cf42b6393416ef041e702da",
+    "name_quote": "韩伟力 ( 教授 ) 办公地点",
+    "tie_quote": "English 复旦大学 首页 代表性论文 科研项目 社会服务 学术组织",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/hwl/list.htm",
+     "sha256": "da7dd2cce3cddd95cf8505a7e2996caaa487ab0d29ab05f9f9e9ab1a3c428cd1",
+     "quote": "当前位置：首页 师资队伍 教职工概况 韩伟力 中文信息 个人页面 个人主页 韩伟力 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "何震瀛",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 何震瀛 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:17:19+00:00",
    "checks": [
     {
@@ -1380,6 +1731,18 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/c8/c25891a278472/page.psp"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/hezhenying/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "3ce29e7569503daf04996d473ebe7725e8bb6f8220eb05e6b334f47895f09443",
+     "name_quote": "何震瀛 个人简介 About",
+     "tie_quote": "bout Me I am a Professor in School of Computer",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -1392,19 +1755,72 @@
    "checked_at": "2026-12-23T01:17:19+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/hezhenying/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "3ce29e7569503daf04996d473ebe7725e8bb6f8220eb05e6b334f47895f09443",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/hezhenying/zh_CN/index.htm",
+    "sha256": "3ce29e7569503daf04996d473ebe7725e8bb6f8220eb05e6b334f47895f09443",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/hezhenying/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "3ce29e7569503daf04996d473ebe7725e8bb6f8220eb05e6b334f47895f09443",
+     "name_quote": "何震瀛 个人简介 About",
+     "tie_quote": "bout Me I am a Professor in School of Computer",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/c8/c25891a278472/page.htm",
-   "rejected_reason": "stored page does not name 何震瀛 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/hezhenying/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/hezhenying/zh_CN/index.htm",
+     "sha256": "3ce29e7569503daf04996d473ebe7725e8bb6f8220eb05e6b334f47895f09443",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "何震瀛 个人简介 About",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('何震瀛 个人简介 About') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/hzy2/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 何震瀛 中文信息 个人页面 个人主页 何震瀛 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/hezhenying/zh_CN/index.htm",
+    "selected_sha256": "3ce29e7569503daf04996d473ebe7725e8bb6f8220eb05e6b334f47895f09443",
+    "name_quote": "何震瀛 个人简介 About",
+    "tie_quote": "bout Me I am a Professor in School of Computer",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/hzy2/list.htm",
+     "sha256": "d4d2aacd395b9515c7e50bb4e639cf2cf713ab85a76b87a51f3fb258b9c3cffc",
+     "quote": "当前位置：首页 师资队伍 教职工概况 何震瀛 中文信息 个人页面 个人主页 何震瀛 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "黄萱菁",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 黄萱菁 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:12:52+00:00",
    "checks": [
     {
@@ -1461,6 +1877,18 @@
      "url": "https://orcid.org/0000-0001-9197-9426/person.json",
      "at": "2026-12-23T01:12:52+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xuanjing-huang.github.io/chinese/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "4f8ff893dabd171891fbc8f2ae273ac7191348f49226568764bd048cc357db26",
+     "name_quote": "黄萱菁) Professor",
+     "tie_quote": "an University, 复旦大学教授 Follow Shanghai, China",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -1474,13 +1902,66 @@
    "checked_at": "2026-12-23T01:12:52+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://xuanjing-huang.github.io/chinese/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "4f8ff893dabd171891fbc8f2ae273ac7191348f49226568764bd048cc357db26",
+   "evidence": {
+    "url": "https://xuanjing-huang.github.io/chinese/",
+    "sha256": "4f8ff893dabd171891fbc8f2ae273ac7191348f49226568764bd048cc357db26",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xuanjing-huang.github.io/chinese/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "4f8ff893dabd171891fbc8f2ae273ac7191348f49226568764bd048cc357db26",
+     "name_quote": "黄萱菁) Professor",
+     "tie_quote": "an University, 复旦大学教授 Follow Shanghai, China",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/c7/c25891a278471/page.htm",
-   "rejected_reason": "stored page does not name 黄萱菁 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://xuanjing-huang.github.io/chinese/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://xuanjing-huang.github.io/chinese/",
+     "sha256": "4f8ff893dabd171891fbc8f2ae273ac7191348f49226568764bd048cc357db26",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "黄萱菁) Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('黄萱菁) Professor') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/hxj/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 黄萱菁 中文信息 个人页面 个人主页 黄萱菁 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://xuanjing-huang.github.io/chinese/",
+    "selected_sha256": "4f8ff893dabd171891fbc8f2ae273ac7191348f49226568764bd048cc357db26",
+    "name_quote": "黄萱菁) Professor",
+    "tie_quote": "an University, 复旦大学教授 Follow Shanghai, China",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/hxj/list.htm",
+     "sha256": "82a44b6fadde0811949c7a527caf3b225b43c685fd4fa4da9a7f30f2d2f3f040",
+     "quote": "当前位置：首页 师资队伍 教职工概况 黄萱菁 中文信息 个人页面 个人主页 黄萱菁 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "姜育刚",
@@ -1612,8 +2093,8 @@
   {
    "pi": "姜忠鼎",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 姜忠鼎 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/jzd/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/jiangzhongding/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Zhongding Jiang\" Fudan University homepage; no page found for this person.",
    "audited_at": "2026-12-23T01:14:10+00:00",
    "checks": [
     {
@@ -1670,6 +2151,22 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/b9/c25893a278457/page.psp"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/jzd/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e977b106795932a0480dd3d4bf9324768553352da7860964dd040b9123f625da",
+     "quote": "当前位置：首页 师资队伍 教职工概况 姜忠鼎 中文信息 个人页面 个人主页 姜忠鼎 职称：副教授、硕导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/jiangzhongding/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -1682,19 +2179,29 @@
    "checked_at": "2026-12-23T01:14:10+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/b9/c25893a278457/page.htm",
-   "rejected_reason": "stored page does not name 姜忠鼎 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/jzd/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/jiangzhongding/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Zhongding Jiang\" Fudan University homepage; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/jzd/list.htm",
+     "sha256": "e977b106795932a0480dd3d4bf9324768553352da7860964dd040b9123f625da",
+     "quote": "当前位置：首页 师资队伍 教职工概况 姜忠鼎 中文信息 个人页面 个人主页 姜忠鼎 职称：副教授、硕导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/jiangzhongding/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "金城",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 金城 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:15:49+00:00",
    "checks": [
     {
@@ -1762,6 +2269,18 @@
      "url": "https://orcid.org/0000-0003-3063-1957/person.json",
      "at": "2026-12-23T01:15:49+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cjinfdu.github.io/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "86504476994b93c21696210c2b62c008fb7f501f9203449a8937234637066c29",
+     "name_quote": "金城 教授，博士生导师，复旦",
+     "tie_quote": "金城 教授，博士生导师，复旦大学计算与智能创新学院 首页 | 团队 | 科研 |",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -1776,19 +2295,72 @@
    "checked_at": "2026-12-23T01:15:49+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://cjinfdu.github.io/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "86504476994b93c21696210c2b62c008fb7f501f9203449a8937234637066c29",
+   "evidence": {
+    "url": "https://cjinfdu.github.io/",
+    "sha256": "86504476994b93c21696210c2b62c008fb7f501f9203449a8937234637066c29",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cjinfdu.github.io/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "86504476994b93c21696210c2b62c008fb7f501f9203449a8937234637066c29",
+     "name_quote": "金城 教授，博士生导师，复旦",
+     "tie_quote": "金城 教授，博士生导师，复旦大学计算与智能创新学院 首页 | 团队 | 科研 |",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/b7/c25893a278455/page.htm",
-   "rejected_reason": "stored page does not name 金城 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cjinfdu.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://cjinfdu.github.io/",
+     "sha256": "86504476994b93c21696210c2b62c008fb7f501f9203449a8937234637066c29",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "金城 教授，博士生导师，复旦",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('金城 教授，博士生导师，复旦') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/jc/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 金城 中文信息 个人页面 个人主页 金城 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://cjinfdu.github.io/",
+    "selected_sha256": "86504476994b93c21696210c2b62c008fb7f501f9203449a8937234637066c29",
+    "name_quote": "金城 教授，博士生导师，复旦",
+    "tie_quote": "金城 教授，博士生导师，复旦大学计算与智能创新学院 首页 | 团队 | 科研 |",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/jc/list.htm",
+     "sha256": "a163963cb4d827ca640c6dbd55d418f670761ff6eb715eb14d2ae5566a7b26eb",
+     "quote": "当前位置：首页 师资队伍 教职工概况 金城 中文信息 个人页面 个人主页 金城 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "金玲飞",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/jlf/list.htm) with outbound links. The card has no outbound personal link. Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/jinlingfei/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 金玲飞 复旦大学 教授 编码 个人主页 Lingfei Jin; no page found for this person.",
    "audited_at": "2026-12-23T01:13:36+00:00",
    "checks": [
     {
@@ -1796,24 +2368,50 @@
      "url": null,
      "at": "2026-12-23T01:13:36+00:00",
      "result": "OperationalError('attempt to write a readonly database')"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/jlf/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c4a09dd9dce3699daf555ddd52176d32e68090b8fbd8f9072cb069d0a255cd18",
+     "quote": "当前位置：首页 师资队伍 教职工概况 金玲飞 中文信息 个人页面 个人主页 金玲飞 职称：教授、博导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/jinlingfei/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/jlf/list.htm) with outbound links. The card has no outbound personal link. Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/jinlingfei/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 金玲飞 复旦大学 教授 编码 个人主页 Lingfei Jin; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/jlf/list.htm",
+     "sha256": "c4a09dd9dce3699daf555ddd52176d32e68090b8fbd8f9072cb069d0a255cd18",
+     "quote": "当前位置：首页 师资队伍 教职工概况 金玲飞 中文信息 个人页面 个人主页 金玲飞 职称：教授、博导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/jinlingfei/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
    ]
   },
   {
    "pi": "荆一楠",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 荆一楠 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/jyn/list.htm) with outbound links. The card links a DASLab member profile. DASLab members page lists him as a member of a lab led by 王晓阳, not a site he leads. Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/jingyinan/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Yinan Jing\" Fudan University homepage; no page found for this person.",
    "audited_at": "2026-12-23T01:17:28+00:00",
    "checks": [
     {
@@ -1870,6 +2468,30 @@
      "url": "https://orcid.org/0000-0002-1169-8032/person.json",
      "at": "2026-12-23T01:17:28+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/jyn/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7957bab7cce1f767a8cfb7cb8516b5b76a6dafe29436f1cc2e2db66386b9ac6a",
+     "quote": "当前位置：首页 师资队伍 教职工概况 荆一楠 中文信息 个人页面 个人主页 荆一楠 职称：教授、博导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/jingyinan/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://daslab.fudan.edu.cn/26843/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f15c0c9110f2f256620186a0cdadfc64e44e6f2ef49b07cf51e0feb1064d2735",
+     "quote": "荆一楠 教授、博导 View details"
     }
    ],
    "places_checked": [
@@ -1883,19 +2505,34 @@
    "checked_at": "2026-12-23T01:17:28+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/b4/c25893a278452/page.htm",
-   "rejected_reason": "stored page does not name 荆一楠 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/jyn/list.htm) with outbound links. The card links a DASLab member profile. DASLab members page lists him as a member of a lab led by 王晓阳, not a site he leads. Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/jingyinan/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Yinan Jing\" Fudan University homepage; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/jyn/list.htm",
+     "sha256": "7957bab7cce1f767a8cfb7cb8516b5b76a6dafe29436f1cc2e2db66386b9ac6a",
+     "quote": "当前位置：首页 师资队伍 教职工概况 荆一楠 中文信息 个人页面 个人主页 荆一楠 职称：教授、博导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/jingyinan/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    },
+    {
+     "url": "https://daslab.fudan.edu.cn/26843/list.htm",
+     "sha256": "f15c0c9110f2f256620186a0cdadfc64e44e6f2ef49b07cf51e0feb1064d2735",
+     "quote": "荆一楠 教授、博导 View details"
+    }
+   ]
   },
   {
    "pi": "阚海斌",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 阚海斌 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-23T01:17:06+00:00",
    "checks": [
     {
@@ -1952,6 +2589,18 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/b3/c25894a278451/page.psp"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cis.cs.fudan.edu.cn/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "0cb881bd2be25c5161b4a372c92a52fad9890a5224a777c8b21c5d260f8efe14",
+     "name_quote": "阚海斌个人主页 个人信息 实验",
+     "tie_quote": "中心主任2017年1月–目前，复旦大学发展规划处副处长2016年1月–目前... 实验室信息 更多>>",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -1964,19 +2613,72 @@
    "checked_at": "2026-12-23T01:17:06+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://cis.cs.fudan.edu.cn/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "0cb881bd2be25c5161b4a372c92a52fad9890a5224a777c8b21c5d260f8efe14",
+   "evidence": {
+    "url": "https://cis.cs.fudan.edu.cn/",
+    "sha256": "0cb881bd2be25c5161b4a372c92a52fad9890a5224a777c8b21c5d260f8efe14",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cis.cs.fudan.edu.cn/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "0cb881bd2be25c5161b4a372c92a52fad9890a5224a777c8b21c5d260f8efe14",
+     "name_quote": "阚海斌个人主页 个人信息 实验",
+     "tie_quote": "中心主任2017年1月–目前，复旦大学发展规划处副处长2016年1月–目前... 实验室信息 更多>>",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/b3/c25894a278451/page.htm",
-   "rejected_reason": "stored page does not name 阚海斌 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://cis.cs.fudan.edu.cn/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://cis.cs.fudan.edu.cn/",
+     "sha256": "0cb881bd2be25c5161b4a372c92a52fad9890a5224a777c8b21c5d260f8efe14",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "阚海斌个人主页 个人信息 实验",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('阚海斌个人主页 个人信息 实验') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/khb/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 阚海斌 中文信息 个人页面 个人主页 阚海斌 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://cis.cs.fudan.edu.cn/",
+    "selected_sha256": "0cb881bd2be25c5161b4a372c92a52fad9890a5224a777c8b21c5d260f8efe14",
+    "name_quote": "阚海斌个人主页 个人信息 实验",
+    "tie_quote": "中心主任2017年1月–目前，复旦大学发展规划处副处长2016年1月–目前... 实验室信息 更多>>",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/khb/list.htm",
+     "sha256": "fe458b23caac683456c8fc1eeeb9546d1352597b6fcafed3577144066538fd2d",
+     "quote": "当前位置：首页 师资队伍 教职工概况 阚海斌 中文信息 个人页面 个人主页 阚海斌 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "李景涛",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 李景涛 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/ljt/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/lijingtao/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Jingtao Li\" OR \"李景涛\" 复旦大学 计算与智能创新学院 homepage; no page found for this person.",
    "audited_at": "2026-12-23T01:18:40+00:00",
    "checks": [
     {
@@ -2033,6 +2735,22 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/ad/c25895a278445/page.psp"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/ljt/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4a91683d1b5f6600b2212e1a2d317a0e15a1e8bf3d22fdd3102016a5bdc7b066",
+     "quote": "当前位置：首页 师资队伍 教职工概况 李景涛 中文信息 个人页面 个人主页 李景涛 职称：副教授、硕导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/lijingtao/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -2045,19 +2763,29 @@
    "checked_at": "2026-12-23T01:18:40+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/ad/c25895a278445/page.htm",
-   "rejected_reason": "stored page does not name 李景涛 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/ljt/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/lijingtao/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Jingtao Li\" OR \"李景涛\" 复旦大学 计算与智能创新学院 homepage; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/ljt/list.htm",
+     "sha256": "4a91683d1b5f6600b2212e1a2d317a0e15a1e8bf3d22fdd3102016a5bdc7b066",
+     "quote": "当前位置：首页 师资队伍 教职工概况 李景涛 中文信息 个人页面 个人主页 李景涛 职称：副教授、硕导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/lijingtao/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "李敏波",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 李敏波 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:19:07+00:00",
    "checks": [
     {
@@ -2114,6 +2842,18 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/4a/c25895a278346/page.psp"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/liminbo/zh_CN/jsxx/123491/jsxx/jsxx.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "555cfe453681791f4e14532ad44b7f5bf8ea61147c6739056e0c0b80ac4f9744",
+     "name_quote": "李敏波( 副教授 硕士生导师)",
+     "tie_quote": "an.edu.cn 所在单位：计算与智能创新学院 办公地点：上海淞沪路2005号复旦大学二号交叉学",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -2126,19 +2866,72 @@
    "checked_at": "2026-12-23T01:19:07+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/liminbo/zh_CN/jsxx/123491/jsxx/jsxx.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "555cfe453681791f4e14532ad44b7f5bf8ea61147c6739056e0c0b80ac4f9744",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/liminbo/zh_CN/jsxx/123491/jsxx/jsxx.htm",
+    "sha256": "555cfe453681791f4e14532ad44b7f5bf8ea61147c6739056e0c0b80ac4f9744",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/liminbo/zh_CN/jsxx/123491/jsxx/jsxx.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "555cfe453681791f4e14532ad44b7f5bf8ea61147c6739056e0c0b80ac4f9744",
+     "name_quote": "李敏波( 副教授 硕士生导师)",
+     "tie_quote": "an.edu.cn 所在单位：计算与智能创新学院 办公地点：上海淞沪路2005号复旦大学二号交叉学",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/4a/c25895a278346/page.htm",
-   "rejected_reason": "stored page does not name 李敏波 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/liminbo/zh_CN/jsxx/123491/jsxx/jsxx.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/liminbo/zh_CN/jsxx/123491/jsxx/jsxx.htm",
+     "sha256": "555cfe453681791f4e14532ad44b7f5bf8ea61147c6739056e0c0b80ac4f9744",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "李敏波( 副教授 硕士生导师)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('李敏波( 副教授 硕士生导师)') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/lmb/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 李敏波 中文信息 个人页面 个人主页 李敏波 职称：副教授、硕导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/liminbo/zh_CN/jsxx/123491/jsxx/jsxx.htm",
+    "selected_sha256": "555cfe453681791f4e14532ad44b7f5bf8ea61147c6739056e0c0b80ac4f9744",
+    "name_quote": "李敏波( 副教授 硕士生导师)",
+    "tie_quote": "an.edu.cn 所在单位：计算与智能创新学院 办公地点：上海淞沪路2005号复旦大学二号交叉学",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/lmb/list.htm",
+     "sha256": "d5a70a47144f68460e92f252363faf602e9e2bd30247d103f317a41935ac28f0",
+     "quote": "当前位置：首页 师资队伍 教职工概况 李敏波 中文信息 个人页面 个人主页 李敏波 职称：副教授、硕导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "李伟",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 李伟 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:15:52+00:00",
    "checks": [
     {
@@ -2195,6 +2988,18 @@
      "url": "https://orcid.org/0000-0002-4486-8341/person.json",
      "at": "2026-12-23T01:15:52+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/weilics/zh_CN",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "f5496b5061e3d50668e0fa85f54754e0d508d9dfd4925714c11ebdd575ff4c91",
+     "name_quote": "李伟 教授 个人信息Pers",
+     "tie_quote": "复旦大学 English 首页 音频音乐技术实验室(FD-",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -2208,19 +3013,72 @@
    "checked_at": "2026-12-23T01:15:52+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/weilics/zh_CN",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "f5496b5061e3d50668e0fa85f54754e0d508d9dfd4925714c11ebdd575ff4c91",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/weilics/zh_CN",
+    "sha256": "f5496b5061e3d50668e0fa85f54754e0d508d9dfd4925714c11ebdd575ff4c91",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/weilics/zh_CN",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "f5496b5061e3d50668e0fa85f54754e0d508d9dfd4925714c11ebdd575ff4c91",
+     "name_quote": "李伟 教授 个人信息Pers",
+     "tie_quote": "复旦大学 English 首页 音频音乐技术实验室(FD-",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/4c/c25895a278348/page.htm",
-   "rejected_reason": "stored page does not name 李伟 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/weilics/zh_CN",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/weilics/zh_CN",
+     "sha256": "f5496b5061e3d50668e0fa85f54754e0d508d9dfd4925714c11ebdd575ff4c91",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "李伟 教授 个人信息Pers",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('李伟 教授 个人信息Pers') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/lw/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 李伟 中文信息 个人页面 个人主页 李伟 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/weilics/zh_CN",
+    "selected_sha256": "f5496b5061e3d50668e0fa85f54754e0d508d9dfd4925714c11ebdd575ff4c91",
+    "name_quote": "李伟 教授 个人信息Pers",
+    "tie_quote": "复旦大学 English 首页 音频音乐技术实验室(FD-",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/lw/list.htm",
+     "sha256": "05782b5ac5cf7d1c96ecbedeb91cf6b9737286d416e2579f8e1253a3ba6a7386",
+     "quote": "当前位置：首页 师资队伍 教职工概况 李伟 中文信息 个人页面 个人主页 李伟 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "李银胜",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 李银胜 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/lys/list.htm) with outbound links. The card has no outbound personal link. Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/liyinsheng/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 李银胜 复旦大学 计算机科学技术学院 副教授; no page found for this person.",
    "audited_at": "2026-12-23T01:20:05+00:00",
    "checks": [
     {
@@ -2277,6 +3135,22 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/4e/c25895a278350/page.psp"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/lys/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "bca225f8f5b4e6ab66efc2ea0b69f04445b9b51c126c3dd73d09a11ed6a5ebe4",
+     "quote": "当前位置：首页 师资队伍 教职工概况 李银胜 中文信息 个人页面 个人主页 李银胜 职称：副教授、博导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/liyinsheng/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -2289,19 +3163,29 @@
    "checked_at": "2026-12-23T01:20:05+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/4e/c25895a278350/page.htm",
-   "rejected_reason": "stored page does not name 李银胜 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/lys/list.htm) with outbound links. The card has no outbound personal link. Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/liyinsheng/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 李银胜 复旦大学 计算机科学技术学院 副教授; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/lys/list.htm",
+     "sha256": "bca225f8f5b4e6ab66efc2ea0b69f04445b9b51c126c3dd73d09a11ed6a5ebe4",
+     "quote": "当前位置：首页 师资队伍 教职工概况 李银胜 中文信息 个人页面 个人主页 李银胜 职称：副教授、博导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/liyinsheng/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "卢暾",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 卢暾 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-23T01:21:44+00:00",
    "checks": [
     {
@@ -2358,6 +3242,18 @@
      "url": "https://orcid.org/0000-0002-6633-4826/person.json",
      "at": "2026-12-23T01:21:44+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cscw.fudan.edu.cn/tunlu/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "111e818af9b120ab081a6911754ab7afa6e53dd1a8b1cfef03cd9b83e35f26f9",
+     "name_quote": "卢暾 Ph.D, Full",
+     "tie_quote": "Full Professor School of Computer Science Fudan University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -2371,19 +3267,72 @@
    "checked_at": "2026-12-23T01:21:44+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://cscw.fudan.edu.cn/tunlu/list.htm",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "111e818af9b120ab081a6911754ab7afa6e53dd1a8b1cfef03cd9b83e35f26f9",
+   "evidence": {
+    "url": "https://cscw.fudan.edu.cn/tunlu/list.htm",
+    "sha256": "111e818af9b120ab081a6911754ab7afa6e53dd1a8b1cfef03cd9b83e35f26f9",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cscw.fudan.edu.cn/tunlu/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "111e818af9b120ab081a6911754ab7afa6e53dd1a8b1cfef03cd9b83e35f26f9",
+     "name_quote": "卢暾 Ph.D, Full",
+     "tie_quote": "Full Professor School of Computer Science Fudan University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/5a/c25895a278362/page.htm",
-   "rejected_reason": "stored page does not name 卢暾 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://cscw.fudan.edu.cn/tunlu/list.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://cscw.fudan.edu.cn/tunlu/list.htm",
+     "sha256": "111e818af9b120ab081a6911754ab7afa6e53dd1a8b1cfef03cd9b83e35f26f9",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "卢暾 Ph.D, Full",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('卢暾 Ph.D, Full') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/lt/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 卢暾 中文信息 个人页面 个人主页 卢暾 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://cscw.fudan.edu.cn/tunlu/list.htm",
+    "selected_sha256": "111e818af9b120ab081a6911754ab7afa6e53dd1a8b1cfef03cd9b83e35f26f9",
+    "name_quote": "卢暾 Ph.D, Full",
+    "tie_quote": "Full Professor School of Computer Science Fudan University",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/lt/list.htm",
+     "sha256": "92fb84add528b6ada027814dd2e6ab2ce91697e4a2571e78baf7f5a070f007c1",
+     "quote": "当前位置：首页 师资队伍 教职工概况 卢暾 中文信息 个人页面 个人主页 卢暾 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "路红",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 路红 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:24:22+00:00",
    "checks": [
     {
@@ -2450,6 +3399,18 @@
      "url": "https://orcid.org/0000-0002-4572-2854/person.json",
      "at": "2026-12-23T01:24:22+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/mvl/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "1505be355f8386c96de5cf77f2e4b814ccbd64ccb8c68df06c3242f22103810d",
+     "name_quote": "路红 Home Machin",
+     "tie_quote": "Intelligence, Fudan University Let Machines See the Wor",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -2464,19 +3425,72 @@
    "checked_at": "2026-12-23T01:24:22+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/mvl/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "1505be355f8386c96de5cf77f2e4b814ccbd64ccb8c68df06c3242f22103810d",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/mvl/zh_CN/index.htm",
+    "sha256": "1505be355f8386c96de5cf77f2e4b814ccbd64ccb8c68df06c3242f22103810d",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/mvl/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "1505be355f8386c96de5cf77f2e4b814ccbd64ccb8c68df06c3242f22103810d",
+     "name_quote": "路红 Home Machin",
+     "tie_quote": "Intelligence, Fudan University Let Machines See the Wor",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/5d/c25895a278365/page.htm",
-   "rejected_reason": "stored page does not name 路红 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/mvl/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/mvl/zh_CN/index.htm",
+     "sha256": "1505be355f8386c96de5cf77f2e4b814ccbd64ccb8c68df06c3242f22103810d",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "路红 Home Machin",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('路红 Home Machin') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/lh_37422/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 路红 中文信息 个人页面 个人主页 路红 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/mvl/zh_CN/index.htm",
+    "selected_sha256": "1505be355f8386c96de5cf77f2e4b814ccbd64ccb8c68df06c3242f22103810d",
+    "name_quote": "路红 Home Machin",
+    "tie_quote": "Intelligence, Fudan University Let Machines See the Wor",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/lh_37422/list.htm",
+     "sha256": "52d80fc44f1b5a537e1cbe2bc3812fd73f6178b55499e3e7bfcbc3fd5295b3a3",
+     "quote": "当前位置：首页 师资队伍 教职工概况 路红 中文信息 个人页面 个人主页 路红 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "吕智慧",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 吕智慧 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/lzh/list.htm) with outbound links. The card links only to a dblp.org page, which is not fetched and is not a personal site. Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/lvzhihui and luzhihui/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Zhihui Lu\" Fudan University cloud computing homepage; no page found for this person.",
    "audited_at": "2026-12-23T01:17:34+00:00",
    "checks": [
     {
@@ -2533,6 +3547,22 @@
      "url": "https://orcid.org/0000-0001-5706-7503/person.json",
      "at": "2026-12-23T01:17:34+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/lzh/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b3d7a890d22d016b0b5a31f5dda76711a0b16fc49036e7e51a1ffcdc19092f24",
+     "quote": "当前位置：首页 师资队伍 教职工概况 吕智慧 中文信息 个人页面 个人主页 吕智慧 职称：教授、博导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/lvzhihui/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -2546,19 +3576,29 @@
    "checked_at": "2026-12-23T01:17:34+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/5e/c25895a278366/page.htm",
-   "rejected_reason": "stored page does not name 吕智慧 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/lzh/list.htm) with outbound links. The card links only to a dblp.org page, which is not fetched and is not a personal site. Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/lvzhihui and luzhihui/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Zhihui Lu\" Fudan University cloud computing homepage; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/lzh/list.htm",
+     "sha256": "b3d7a890d22d016b0b5a31f5dda76711a0b16fc49036e7e51a1ffcdc19092f24",
+     "quote": "当前位置：首页 师资队伍 教职工概况 吕智慧 中文信息 个人页面 个人主页 吕智慧 职称：教授、博导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/lvzhihui/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "牛军钰",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 牛军钰 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/njy/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/niujunyu/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Junyu Niu\" Fudan University homepage; no page found for this person.",
    "audited_at": "2026-12-23T01:20:32+00:00",
    "checks": [
     {
@@ -2615,6 +3655,22 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/62/c25897a278370/page.psp"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/njy/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3078e11457aaf9900cd7c48d8b21db3371c6f5b1ef846cbe792fff08756d39ec",
+     "quote": "当前位置：首页 师资队伍 教职工概况 牛军钰 中文信息 个人页面 个人主页 牛军钰 职称：教授、博导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/niujunyu/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -2627,19 +3683,29 @@
    "checked_at": "2026-12-23T01:20:32+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/62/c25897a278370/page.htm",
-   "rejected_reason": "stored page does not name 牛军钰 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/njy/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/niujunyu/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Junyu Niu\" Fudan University homepage; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/njy/list.htm",
+     "sha256": "3078e11457aaf9900cd7c48d8b21db3371c6f5b1ef846cbe792fff08756d39ec",
+     "quote": "当前位置：首页 师资队伍 教职工概况 牛军钰 中文信息 个人页面 个人主页 牛军钰 职称：教授、博导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/niujunyu/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "彭鑫",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 彭鑫 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:22:11+00:00",
    "checks": [
     {
@@ -2696,6 +3762,18 @@
      "url": "https://orcid.org/0000-0003-3376-2581/person.json",
      "at": "2026-12-23T01:22:11+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/pengxin/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "029781c9c0cfb76ef429960940dc8b66737cdac137276064ab8175746b5359d3",
+     "name_quote": "彭鑫 ( 教授 博士生导师",
+     "tie_quote": "English 复旦大学 首页 教育教学 课程信息 学生信息 科学研究 学",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -2709,19 +3787,72 @@
    "checked_at": "2026-12-23T01:22:11+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/pengxin/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "029781c9c0cfb76ef429960940dc8b66737cdac137276064ab8175746b5359d3",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/pengxin/",
+    "sha256": "029781c9c0cfb76ef429960940dc8b66737cdac137276064ab8175746b5359d3",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/pengxin/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "029781c9c0cfb76ef429960940dc8b66737cdac137276064ab8175746b5359d3",
+     "name_quote": "彭鑫 ( 教授 博士生导师",
+     "tie_quote": "English 复旦大学 首页 教育教学 课程信息 学生信息 科学研究 学",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/63/c25899a278371/page.htm",
-   "rejected_reason": "stored page does not name 彭鑫 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/pengxin/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/pengxin/",
+     "sha256": "029781c9c0cfb76ef429960940dc8b66737cdac137276064ab8175746b5359d3",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "彭鑫 ( 教授 博士生导师",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('彭鑫 ( 教授 博士生导师') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/px/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 彭鑫 中文信息 个人页面 个人主页 彭鑫 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/pengxin/",
+    "selected_sha256": "029781c9c0cfb76ef429960940dc8b66737cdac137276064ab8175746b5359d3",
+    "name_quote": "彭鑫 ( 教授 博士生导师",
+    "tie_quote": "English 复旦大学 首页 教育教学 课程信息 学生信息 科学研究 学",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/px/list.htm",
+     "sha256": "30b8dfd455a0ddfd072c1fd2f81cb07d7b9f6f7e3f985ce31b59a21ce5df3ecf",
+     "quote": "当前位置：首页 师资队伍 教职工概况 彭鑫 中文信息 个人页面 个人主页 彭鑫 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "邱锡鹏",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 邱锡鹏 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:26:51+00:00",
    "checks": [
     {
@@ -2788,6 +3919,18 @@
      "url": "https://orcid.org/0000-0001-7163-5247/person.json",
      "at": "2026-12-23T01:26:51+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xpqiu.github.io/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "f733f25158f14d80603f2753597bf1d450254bb6ebff6a10aeef5a35c09e95ca",
+     "name_quote": "邱锡鹏 复旦大学 / 上海创智",
+     "tie_quote": "邱锡鹏 复旦大学 / 上海创智学院 OpenMOSS 团队负责人",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -2802,19 +3945,72 @@
    "checked_at": "2026-12-23T01:26:51+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://xpqiu.github.io/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "f733f25158f14d80603f2753597bf1d450254bb6ebff6a10aeef5a35c09e95ca",
+   "evidence": {
+    "url": "https://xpqiu.github.io/",
+    "sha256": "f733f25158f14d80603f2753597bf1d450254bb6ebff6a10aeef5a35c09e95ca",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xpqiu.github.io/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "f733f25158f14d80603f2753597bf1d450254bb6ebff6a10aeef5a35c09e95ca",
+     "name_quote": "邱锡鹏 复旦大学 / 上海创智",
+     "tie_quote": "邱锡鹏 复旦大学 / 上海创智学院 OpenMOSS 团队负责人",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/65/c25900a278373/page.htm",
-   "rejected_reason": "stored page does not name 邱锡鹏 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://xpqiu.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://xpqiu.github.io/",
+     "sha256": "f733f25158f14d80603f2753597bf1d450254bb6ebff6a10aeef5a35c09e95ca",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "邱锡鹏 复旦大学 / 上海创智",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('邱锡鹏 复旦大学 / 上海创智') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/qxp/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 邱锡鹏 中文信息 个人页面 个人主页 邱锡鹏 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://xpqiu.github.io/",
+    "selected_sha256": "f733f25158f14d80603f2753597bf1d450254bb6ebff6a10aeef5a35c09e95ca",
+    "name_quote": "邱锡鹏 复旦大学 / 上海创智",
+    "tie_quote": "邱锡鹏 复旦大学 / 上海创智学院 OpenMOSS 团队负责人",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/qxp/list.htm",
+     "sha256": "88a7de105989fa41537701d520df07adefb20aab5a83baf01d52a601bdc70a58",
+     "quote": "当前位置：首页 师资队伍 教职工概况 邱锡鹏 中文信息 个人页面 个人主页 邱锡鹏 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "沙朝锋",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 沙朝锋 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/scf/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/shachaofeng/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Chaofeng Sha\" Fudan University homepage; no page found for this person.",
    "audited_at": "2026-12-23T01:23:45+00:00",
    "checks": [
     {
@@ -2871,6 +4067,22 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/6d/c25902a278381/page.psp"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/scf/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "651db08416b19da6c3979d5a6cfb3ec98b0a829f1c4c5242d31b52ef9e8430bf",
+     "quote": "当前位置：首页 师资队伍 教职工概况 沙朝锋 中文信息 个人页面 个人主页 沙朝锋 职称：副教授、硕导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/shachaofeng/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -2883,13 +4095,23 @@
    "checked_at": "2026-12-23T01:23:45+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/6d/c25902a278381/page.htm",
-   "rejected_reason": "stored page does not name 沙朝锋 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/scf/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/shachaofeng/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Chaofeng Sha\" Fudan University homepage; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/scf/list.htm",
+     "sha256": "651db08416b19da6c3979d5a6cfb3ec98b0a829f1c4c5242d31b52ef9e8430bf",
+     "quote": "当前位置：首页 师资队伍 教职工概况 沙朝锋 中文信息 个人页面 个人主页 沙朝锋 职称：副教授、硕导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/shachaofeng/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "沈建蓉",
@@ -3024,8 +4246,8 @@
   {
    "pi": "沈一帆",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 沈一帆 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/syf/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/shenyifan/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 沈一帆 复旦大学 计算机 个人主页; no page found for this person.",
    "audited_at": "2026-12-23T01:19:22+00:00",
    "checks": [
     {
@@ -3082,6 +4304,22 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/69/c25902a278377/page.psp"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/syf/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c312ba4acf5c83fe1fd38f4fbcbc6c2d1dc744c6f6aea99be022769c125a54ec",
+     "quote": "当前位置：首页 师资队伍 教职工概况 沈一帆 中文信息 个人页面 个人主页 沈一帆 职称：教授、博导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/shenyifan/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -3094,19 +4332,29 @@
    "checked_at": "2026-12-23T01:19:22+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/69/c25902a278377/page.htm",
-   "rejected_reason": "stored page does not name 沈一帆 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/syf/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/shenyifan/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 沈一帆 复旦大学 计算机 个人主页; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/syf/list.htm",
+     "sha256": "c312ba4acf5c83fe1fd38f4fbcbc6c2d1dc744c6f6aea99be022769c125a54ec",
+     "quote": "当前位置：首页 师资队伍 教职工概况 沈一帆 中文信息 个人页面 个人主页 沈一帆 职称：教授、博导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/shenyifan/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "孙未未",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 孙未未 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:13:39+00:00",
    "checks": [
     {
@@ -3163,6 +4411,18 @@
      "url": "https://orcid.org/0000-0001-9483-4599/person.json",
      "at": "2026-12-23T01:13:39+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/sunweiwei1/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "bea6dd18835213e1a962699226f9022ed6c87b3590d55d982a5250aa1e8c7e81",
+     "name_quote": "孙未未 ( 教授 博士生导师",
+     "tie_quote": "English 复旦大学 首页 科学研究 论文成果 专利 科研项目 教学研",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -3176,19 +4436,72 @@
    "checked_at": "2026-12-23T01:13:39+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/sunweiwei1/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "bea6dd18835213e1a962699226f9022ed6c87b3590d55d982a5250aa1e8c7e81",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/sunweiwei1/",
+    "sha256": "bea6dd18835213e1a962699226f9022ed6c87b3590d55d982a5250aa1e8c7e81",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/sunweiwei1/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "bea6dd18835213e1a962699226f9022ed6c87b3590d55d982a5250aa1e8c7e81",
+     "name_quote": "孙未未 ( 教授 博士生导师",
+     "tie_quote": "English 复旦大学 首页 科学研究 论文成果 专利 科研项目 教学研",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/68/c25902a278376/page.htm",
-   "rejected_reason": "stored page does not name 孙未未 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/sunweiwei1/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/sunweiwei1/",
+     "sha256": "bea6dd18835213e1a962699226f9022ed6c87b3590d55d982a5250aa1e8c7e81",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "孙未未 ( 教授 博士生导师",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('孙未未 ( 教授 博士生导师') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/sww/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 孙未未 中文信息 个人页面 个人主页 孙未未 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/sunweiwei1/",
+    "selected_sha256": "bea6dd18835213e1a962699226f9022ed6c87b3590d55d982a5250aa1e8c7e81",
+    "name_quote": "孙未未 ( 教授 博士生导师",
+    "tie_quote": "English 复旦大学 首页 科学研究 论文成果 专利 科研项目 教学研",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/sww/list.htm",
+     "sha256": "0dfaeb09e83120684dc66ca1eaaa21bbd53bc25230d941e64c2609f52927c57c",
+     "quote": "当前位置：首页 师资队伍 教职工概况 孙未未 中文信息 个人页面 个人主页 孙未未 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "孙晓光",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 孙晓光 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/sxg/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/sunxiaoguang/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 孙晓光 复旦大学 计算机科学技术学院 个人主页; no page found for this person.",
    "audited_at": "2026-12-23T01:25:00+00:00",
    "checks": [
     {
@@ -3245,6 +4558,22 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/67/c25902a278375/page.psp"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/sxg/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "71b5f13e5b6fc6f3c81b3157f7ad798e5aa1cbc28262a69f5fcb908e18570f9d",
+     "quote": "当前位置：首页 师资队伍 教职工概况 孙晓光 中文信息 个人页面 个人主页 孙晓光 职称：副教授、硕导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/sunxiaoguang/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -3256,19 +4585,29 @@
    "checked_at": "2026-12-23T01:25:00+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/67/c25902a278375/page.htm",
-   "rejected_reason": "stored page does not name 孙晓光 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/sxg/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/sunxiaoguang/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: 孙晓光 复旦大学 计算机科学技术学院 个人主页; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/sxg/list.htm",
+     "sha256": "71b5f13e5b6fc6f3c81b3157f7ad798e5aa1cbc28262a69f5fcb908e18570f9d",
+     "quote": "当前位置：首页 师资队伍 教职工概况 孙晓光 中文信息 个人页面 个人主页 孙晓光 职称：副教授、硕导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/sunxiaoguang/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "谈子敬",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 谈子敬 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:17:37+00:00",
    "checks": [
     {
@@ -3325,6 +4664,18 @@
      "via": "department_listing_link",
      "sha256": "8aad379608a4772596aebd6cd74155cd9947d7acf2d710c3d0426201055869ae",
      "final_url": "https://cs.fudan.edu.cn:443/3f/71/c25903a278385/page.psp"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/tanzijing/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "3ae8086c220e432f4436afdbb9958b4e9bbb2e31df6c7279430d746c38a03891",
+     "name_quote": "谈子敬 ( 副教授 ) 学历：",
+     "tie_quote": "English 复旦大学 首页 学生情况 科学研究 研究领域 论文成果 专",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -3337,13 +4688,66 @@
    "checked_at": "2026-12-23T01:17:37+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://faculty.fudan.edu.cn/tanzijing/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "3ae8086c220e432f4436afdbb9958b4e9bbb2e31df6c7279430d746c38a03891",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/tanzijing/zh_CN/index.htm",
+    "sha256": "3ae8086c220e432f4436afdbb9958b4e9bbb2e31df6c7279430d746c38a03891",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/tanzijing/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "3ae8086c220e432f4436afdbb9958b4e9bbb2e31df6c7279430d746c38a03891",
+     "name_quote": "谈子敬 ( 副教授 ) 学历：",
+     "tie_quote": "English 复旦大学 首页 学生情况 科学研究 研究领域 论文成果 专",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/71/c25903a278385/page.htm",
-   "rejected_reason": "stored page does not name 谈子敬 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.fudan.edu.cn/tanzijing/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://faculty.fudan.edu.cn/tanzijing/zh_CN/index.htm",
+     "sha256": "3ae8086c220e432f4436afdbb9958b4e9bbb2e31df6c7279430d746c38a03891",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "谈子敬 ( 副教授 ) 学历：",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('谈子敬 ( 副教授 ) 学历：') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/tzj/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 谈子敬 中文信息 个人页面 个人主页 谈子敬 职称：副教授、硕导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://faculty.fudan.edu.cn/tanzijing/zh_CN/index.htm",
+    "selected_sha256": "3ae8086c220e432f4436afdbb9958b4e9bbb2e31df6c7279430d746c38a03891",
+    "name_quote": "谈子敬 ( 副教授 ) 学历：",
+    "tie_quote": "English 复旦大学 首页 学生情况 科学研究 研究领域 论文成果 专",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/tzj/list.htm",
+     "sha256": "b9721a8a0edc1812927bacfb95babd2af3ea241c96c2943452cb038ce238ae98",
+     "quote": "当前位置：首页 师资队伍 教职工概况 谈子敬 中文信息 个人页面 个人主页 谈子敬 职称：副教授、硕导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "唐渊",
@@ -3514,8 +4918,8 @@
   {
    "pi": "汪卫",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 汪卫 (no surname on the page, none in the address) and the URL is not linked from an official page; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/ww/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/wangwei/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Wei Wang\" Fudan University data management homepage 汪卫; no page found for this person.",
    "audited_at": "2026-12-23T01:18:10+00:00",
    "checks": [
     {
@@ -3565,6 +4969,22 @@
      "url": "https://orcid.org/0000-0003-0264-788X/person.json",
      "at": "2026-12-23T01:18:10+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/ww/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "dc3ba5dda1ba974b1acdc2c08b439ea1124d58cef6eb1d0aa177c8a470aa640c",
+     "quote": "当前位置：首页 师资队伍 教职工概况 汪卫 中文信息 个人页面 个人主页 汪卫 职称：教授、博导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/wangwei/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -3577,13 +4997,23 @@
    "checked_at": "2026-12-23T01:18:10+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "http://www.cs.fudan.edu.cn/en/?page_id=2439",
-   "rejected_reason": "stored page does not name 汪卫 (no surname on the page, none in the address) and the URL is not linked from an official page"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/ww/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/wangwei/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Wei Wang\" Fudan University data management homepage 汪卫; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/ww/list.htm",
+     "sha256": "dc3ba5dda1ba974b1acdc2c08b439ea1124d58cef6eb1d0aa177c8a470aa640c",
+     "quote": "当前位置：首页 师资队伍 教职工概况 汪卫 中文信息 个人页面 个人主页 汪卫 职称：教授、博导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/wangwei/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "王放",
@@ -3659,8 +5089,8 @@
   {
    "pi": "王飞",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 王飞 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/wf/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/wangfei/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Fei Wang\" Fudan University 王飞 computer science homepage; no page found for this person.",
    "audited_at": "2026-12-23T01:26:24+00:00",
    "checks": [
     {
@@ -3717,6 +5147,22 @@
      "url": "https://orcid.org/0000-0001-5890-0448/person.json",
      "at": "2026-12-23T01:26:24+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ai.fudan.edu.cn/wf/list.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "02e712cb74d461392d2f2df597f8786f3ed25985f29ed8e50a21c139566d3f06",
+     "quote": "当前位置：首页 师资队伍 教职工概况 王飞 中文信息 个人页面 个人主页 王飞 职称：副教授、硕导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/wangfei/zh_CN/index.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
     }
    ],
    "places_checked": [
@@ -3730,19 +5176,29 @@
    "checked_at": "2026-12-23T01:26:24+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://cs.fudan.edu.cn/3f/87/c25906a278407/page.htm",
-   "rejected_reason": "stored page does not name 王飞 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the ai.fudan.edu.cn staff card (https://ai.fudan.edu.cn/wf/list.htm) with outbound links. The card page links to a cs.fudan.edu.cn page.htm profile (live fetch returned a 301, no content). Tried the faculty.fudan.edu.cn personal-page platform at faculty.fudan.edu.cn/wangfei/zh_CN/index.htm (not opened). Lab listing and old archived cs list page printed no lab site for this person. One web search: \"Fei Wang\" Fudan University 王飞 computer science homepage; no page found for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ai.fudan.edu.cn/wf/list.htm",
+     "sha256": "02e712cb74d461392d2f2df597f8786f3ed25985f29ed8e50a21c139566d3f06",
+     "quote": "当前位置：首页 师资队伍 教职工概况 王飞 中文信息 个人页面 个人主页 王飞 职称：副教授、硕导"
+    },
+    {
+     "url": "https://faculty.fudan.edu.cn/wangfei/zh_CN/index.htm",
+     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
+     "quote": "您访问的教师个人主页暂未开通。"
+    }
+   ]
   },
   {
    "pi": "王鹏",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 王鹏 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:19:53+00:00",
    "checks": [
     {
@@ -3799,6 +5255,18 @@
      "url": "https://orcid.org/0000-0002-8136-9621/person.json",
      "at": "2026-12-23T01:19:53+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://pengwang511.github.io/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "19311382fb8d0f3e4b55ee2ce2b4cf5c3d335f98b9707d3e8020f39c72c0e17c",
+     "name_quote": "王鹏) 教授，博导 复旦大学",
+     "tie_quote": "ang (王鹏) 教授，博导 复旦大学,计算机科学技术学院 上海数据科学重点实验室，副主",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
     }
    ],
    "places_checked": [
@@ -3812,19 +5280,72 @@
    "checked_at": "2026-12-23T01:19:53+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://pengwang511.github.io/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.fudan.edu.cn/24826/list.htm",
+   "sha256": "19311382fb8d0f3e4b55ee2ce2b4cf5c3d335f98b9707d3e8020f39c72c0e17c",
+   "evidence": {
+    "url": "https://pengwang511.github.io/",
+    "sha256": "19311382fb8d0f3e4b55ee2ce2b4cf5c3d335f98b9707d3e8020f39c72c0e17c",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://pengwang511.github.io/",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "19311382fb8d0f3e4b55ee2ce2b4cf5c3d335f98b9707d3e8020f39c72c0e17c",
+     "name_quote": "王鹏) 教授，博导 复旦大学",
+     "tie_quote": "ang (王鹏) 教授，博导 复旦大学,计算机科学技术学院 上海数据科学重点实验室，副主",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan."
+    }
    ],
-   "rejected_url": "https://cs.fudan.edu.cn/3f/81/c25906a278401/page.htm",
-   "rejected_reason": "stored page does not name 王鹏 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://pengwang511.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://pengwang511.github.io/",
+     "sha256": "19311382fb8d0f3e4b55ee2ce2b4cf5c3d335f98b9707d3e8020f39c72c0e17c",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "王鹏) 教授，博导 复旦大学",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('王鹏) 教授，博导 复旦大学') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/wp/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 王鹏 中文信息 个人页面 个人主页 王鹏 职称：教授、博导'). Fudan college staff profile card links this site as 个人主页; site names the person and Fudan.",
+    "selected_url": "https://pengwang511.github.io/",
+    "selected_sha256": "19311382fb8d0f3e4b55ee2ce2b4cf5c3d335f98b9707d3e8020f39c72c0e17c",
+    "name_quote": "王鹏) 教授，博导 复旦大学",
+    "tie_quote": "ang (王鹏) 教授，博导 复旦大学,计算机科学技术学院 上海数据科学重点实验室，副主",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/wp/list.htm",
+     "sha256": "faf1ac9ed894a945ec4273106d4203aa59644754ebe07b0053a19e2e03d74f8b",
+     "quote": "当前位置：首页 师资队伍 教职工概况 王鹏 中文信息 个人页面 个人主页 王鹏 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "王晓阳",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-23T01:29:08+00:00",
    "checks": [
     {
@@ -3901,6 +5422,18 @@
      "url": "https://orcid.org/0000-0002-9059-3713/person.json",
      "at": "2026-12-23T01:29:07+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://daslab.fudan.edu.cn/main.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "1fc827366b3192cb5334a883cde512610c492c21aa40f3217f9382f9b7a01305",
+     "name_quote": "数据分析与安全实验室由王晓阳教授领衔于2011年创立",
+     "tie_quote": "复旦大学数据分析与安全实验室（DASLab）主任王晓阳教授",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): DASLab (Fudan) founded and led by him; Fudan staff card links his DASLab profile as 个人主页."
     }
    ],
    "places_checked": [
@@ -3916,26 +5449,66 @@
    "checked_at": "2026-12-23T01:29:07+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.cs.fudan.edu.cn/?page_id=1249?lang=eng",
-   "kind": "pi_homepage",
+   "url": "https://daslab.fudan.edu.cn/main.htm",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "dblp_person_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "e20256f827f03c33939a39c2ad543762bb7924f82c81772978444c79f38e282f",
+   "sha256": "1fc827366b3192cb5334a883cde512610c492c21aa40f3217f9382f9b7a01305",
    "evidence": {
-    "url": "http://www.cs.fudan.edu.cn/?page_id=1249?lang=eng",
-    "sha256": "e20256f827f03c33939a39c2ad543762bb7924f82c81772978444c79f38e282f",
-    "quote": "为期四天的参访交流，此次交流由复旦大学计算与智能创新学院副院长彭鑫、上海复旦大学校友会计算与智能同学会（IT同学会）会长王晓阳带队。代表团先后走访新加坡管理大学、新加坡国立大学、南洋理工大学三所本地顶尖高校，参访Kamet Capital、Top"
+    "url": "https://daslab.fudan.edu.cn/main.htm",
+    "sha256": "1fc827366b3192cb5334a883cde512610c492c21aa40f3217f9382f9b7a01305",
+    "source": "web_search_reviewed"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://daslab.fudan.edu.cn/main.htm",
+     "at": "2026-12-23T20:49:23+00:00",
+     "sha256": "1fc827366b3192cb5334a883cde512610c492c21aa40f3217f9382f9b7a01305",
+     "name_quote": "数据分析与安全实验室由王晓阳教授领衔于2011年创立",
+     "tie_quote": "复旦大学数据分析与安全实验室（DASLab）主任王晓阳教授",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): DASLab (Fudan) founded and led by him; Fudan staff card links his DASLab profile as 个人主页."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "校友会计算与智能同学会（IT同学会）会长王晓阳带队。代表团先后走访新加坡管理大学、新加"
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): DASLab (Fudan) founded and led by him; Fudan staff card links his DASLab profile as 个人主页.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://daslab.fudan.edu.cn/main.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://daslab.fudan.edu.cn/main.htm",
+     "sha256": "1fc827366b3192cb5334a883cde512610c492c21aa40f3217f9382f9b7a01305",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "数据分析与安全实验室由王晓阳教授领衔于2011年创立",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('数据分析与安全实验室由王晓阳教授领衔于2011年创立') the full-name verifier cannot match; official source https://ai.fudan.edu.cn/wxy/list.htm binds it to the registered person ('当前位置：首页 师资队伍 教职工概况 王晓阳 中文信息 个人页面 个人主页 王晓阳 职称：教授、博导'). DASLab (Fudan) founded and led by him; Fudan staff card links his DASLab profile as 个人主页.",
+    "selected_url": "https://daslab.fudan.edu.cn/main.htm",
+    "selected_sha256": "1fc827366b3192cb5334a883cde512610c492c21aa40f3217f9382f9b7a01305",
+    "name_quote": "数据分析与安全实验室由王晓阳教授领衔于2011年创立",
+    "tie_quote": "复旦大学数据分析与安全实验室（DASLab）主任王晓阳教授",
+    "binding_source": {
+     "url": "https://ai.fudan.edu.cn/wxy/list.htm",
+     "sha256": "f7bc5b17c4d3f925717d0f34066fb0af6d8e2eb4db539169100e9eeba2563535",
+     "quote": "当前位置：首页 师资队伍 教职工概况 王晓阳 中文信息 个人页面 个人主页 王晓阳 职称：教授、博导"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "王新",
