@@ -362,6 +362,7 @@ def main(key, write_shared=False):
     for r in rows:
         by_name[r['name']].append(r)
     reviewed = CO.section(key)
+    skip_excluded = bool(S.field(cfg, 'census.homes_skip_excluded'))
     cap_text = listing_text_reader(key)
     # Existing PI aliases are already accepted identity bindings. A reviewed
     # canonical census record must not gain another home row for an alias.
@@ -385,6 +386,8 @@ def main(key, write_shared=False):
     for x in census:
         if x['name'] in merged_aliases or (x['name'] in merged_variants and x.get('is_pi')):
             continue   # a merged spelling (gate grouping, main) or an opted-in reviewed native merge (ETH): the canonical PI carries its rows
+        if skip_excluded and (reviewed.get(x['name']) or {}).get('exclude'):
+            continue   # opt-in [census].homes_skip_excluded: a reviewed exclusion (D-0209 teaching track) is out of the package, so no home row (Buffalo 2026-12-22)
         if not x.get('is_pi'):
             # A reviewed unit affiliation is useful for teaching, emeritus and
             # other faculty records too. It does not admit another PI or lab.
