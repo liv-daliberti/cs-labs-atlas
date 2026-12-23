@@ -216,10 +216,41 @@
    "Computer and Information Science",
    "Electrical and Systems Engineering"
   ],
-  "no_identity": true,
-  "why_no_identity": "claude-s5-1222 2026-12-23: listed 2016-2026 in CIS (Lecturer, then Practice Associate Professor and Director of the MCIT Online Master's program). The local DBLP dump (dblp-2026-09-01) has no person 'Thomas Farmer'. In the Penn OpenAlex sweep the name has one Penn-bylined work, 'No Benefit for High-Dosage Time Management Interventions in Online Education' (2023), with no author id; its ORCID 0009-0004-8731-1422 is the one OpenAlex A5047606668 carries on a 2022 University of Pittsburgh School of Education paper, so it cannot be tied to this PI. Nothing attributable exists to bind.",
-  "no_papers": true,
-  "why_no_papers": "claude-s5-1222 2026-12-23: a teaching-practice and program-director appointment with no publication record that can be tied to him: no DBLP person and no Penn-affiliated OpenAlex author id under the name 2016-2026."
+  "dblp": [
+   "https://dblp.org/pid/30/8700"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/30/8700",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/30/8700)",
+    "sha256": "6d9a3bb2705e88b300595cfccf94bd95ef2eea49880fb3bbdbea302c0ff54d1a",
+    "quote": "Thomas A. Farmer | 9 records 2007-2023"
+   }
+  ],
+  "why_dblp": "30/8700 'Thomas A. Farmer' holds 'No Benefit for High-Dosage Time Management Interventions in Online Courses' (Learning@Scale 2023, DOI 10.1145/3573051.3596176) with Penn's Jiayi Zhang and Ryan S. Baker; Crossref gives all three authors the affiliation 'University of Pennsylvania, Philadelphia, PA, USA', and the study is of an online computer-science course, matching his post as Director of the MCIT Online program. Its other 8 records (2007-2015) are psycholinguistics; whether or not DBLP pools another person there, the in-window record is his (pooled-profile rule, 2026-12-17). The ORCID DBLP attaches to the 2023 record, 0009-0004-8731-1422, is also on OpenAlex A5047606668 (a Pittsburgh education researcher) and is not bound. Found by the independent identity review (verdicts/upenn-identity-r1, claude-s5-1222-rev-upenn-identity), which failed the earlier no-identity hold.",
+  "dblp_identity_review": {
+   "pi": "Thomas Farmer",
+   "school": "upenn",
+   "dblp_pids": [
+    "30/8700"
+   ],
+   "dblp_names": [
+    "Thomas A. Farmer"
+   ],
+   "route": "title_match_with_school_affiliated_crossref",
+   "evidence": [
+    {
+     "pid": "30/8700",
+     "verdict": "this PI",
+     "records": 9
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Thomas Farmer')"
+  }
  },
  "Yoseph Barash": {
   "home_department": "Genetics",
