@@ -1756,7 +1756,19 @@
     "observed": "2026-03-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/buffalo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "guest_title_not_ladder",
+  "evidence": [
+   {
+    "url": "https://web.archive.org/web/20260719061843id_/https://medicine.buffalo.edu/departments/biomedical-informatics/education/bright/faculty.html",
+    "sha256": "be5b2e4407eacefa6b24124f4033c38f4ed115bcfabe2f13819582d7631b9c38",
+    "quote": "Guest Faculty Member Ross Koppel, PhD Professor, Biomedical Informatics Perelman School of Medicine University of Pennsylvania"
+   }
+  ],
+  "why": "The only UB page naming him lists him as a Guest Faculty Member of the BMI BRIGHT program with a University of Pennsylvania professorship; he is not on the UB BMI faculty list (2026-08). No UB ladder appointment: not a PI of this school. Reversible.",
+  "review_note": "claude-s3-all-1219 2026-12-23, homes audit r3 (Koppel cited a talk flyer); same basis as Kevin R. Keane's research-track exclusion."
  },
  "Andrew Crooks": {
   "openalex": [
