@@ -6900,7 +6900,16 @@ def record_round(spec):
     """Record one hand-check round (docs/LAB-PAGES.md, acceptance bar) in the school's labpage-handcheck.json, and, when the spec
     carries `acceptance` ({kind: decision}), in labpage-acceptance.json stamped with the current additions file's sha256.
     spec: school, round, label, result, membership_score, paper_score, students / papers (sampled, seed, errors, items...)."""
+    if spec.get('kind') == 'native_membership':
+        import native_student_acceptance as N
+        return N.record(spec)
+    if ((spec.get('acceptance') or {}).get('students') or {}).get('kind') == 'native_membership':
+        raise ValueError('Native membership needs the explicit native recorder and its certified population, not an LP label')
     school = spec['school']
+    if spec.get('students') is not None:
+        import native_student_acceptance as N
+        if N.ledger_path(school).exists():
+            N.total_history(school, pending_lp=spec['round'])
     hp, ap, add = P.data_w('labpage-handcheck.json', school), P.data_w('labpage-acceptance.json', school), P.data('labpage-additions.json', school)
     d = json.loads(hp.read_text(encoding='utf-8')) if hp.exists() else {'school': school, 'bar': 'docs/LAB-PAGES.md, acceptance bar (2026-10-31)', 'rounds': []}
     raw = add.read_bytes()

@@ -408,6 +408,7 @@ DATA_FILES = [  # (name, kind, path today, path after the move); {school} is the
     ('labpage-audit-history.jsonl', 'raw', 'hierarchy/{school}/labpage-audit-history.jsonl', 'hierarchy/{school}/raw/labpage-audit-history.jsonl'),   # V4a: the students track's Wayback history; labpage_audit.read_history / discovery_marker read it (absent file = no history)
     ('labpage-audit-recover', 'work', 'hierarchy/{school}/labpage-audit-recover', 'hierarchy/{school}/work/labpage-audit-recover'),
     ('labpage-handcheck.json', 'reviewed', 'hierarchy/{school}/labpage-handcheck.json', 'hierarchy/{school}/reviewed/labpage-handcheck.json'),
+    ('native-student-acceptance.json', 'work', 'hierarchy/{school}/native-student-acceptance.json', 'hierarchy/{school}/work/native-student-acceptance.json'),
     ('gate-exceptions.json', 'reviewed', 'hierarchy/{school}/gate-exceptions.json', 'hierarchy/{school}/reviewed/gate-exceptions.json'),
     ('labpage-departure-review.json', 'reviewed', 'hierarchy/labpage-departure-review.json', 'hierarchy/reviewed/labpage-departure-review.json'),
     ('labpage-audit-summary.json', 'derived', 'hierarchy/labpage-audit-summary.json', 'hierarchy/derived/labpage-audit-summary.json'),

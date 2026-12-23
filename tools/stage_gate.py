@@ -788,6 +788,22 @@ def audit_open(key, checks):
 
 def acceptance_gate(key, part):
     a = read(P.data('labpage-acceptance.json', key))
+    if part == 'students':
+        import native_student_acceptance as N
+        if a and isinstance(a.get('students'), dict) and a['students'].get('kind') == N.KIND:
+            return ['native-membership acceptance must use its hash-bound audit ledger, not an LP acceptance label']
+        if N.ledger_path(key).exists():
+            try:
+                N.total_history(key)
+            except (OSError, ValueError, KeyError, TypeError) as exc:
+                return ['student acceptance history: ' + str(exc)]
+            try:
+                N.no_lp_additions(key)
+            except ValueError:
+                # A native-kind review can never substitute for a nonempty LP pool.
+                pass
+            else:
+                return N.findings(key)
     if not a:
         return [f'lab-page {part} acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)']
     r = a.get(part) or {}

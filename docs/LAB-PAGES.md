@@ -261,6 +261,38 @@ membership score <= 1.5, role/year errors <= 3, doubtful = 0.5. A numerical pass
 does not clear unresolved source-correctness holds. This exception changes no
 paper acceptance limit or final precision, recall or Stage 0–6 requirement.
 
+**Native membership acceptance without LP additions** (first-ten closeout,
+2026-12-23): a school whose native members come from reviewed sources rather
+than a nonempty `labpage-additions.json.students` pool uses the explicit
+`native_membership` acceptance kind. This is a separate audit output, never a
+fabricated LP pool or LP acceptance SHA. The native producer must first complete
+normal stages0–6 maintenance certification. The draw binds the exact new
+`students.json` and `pis.json` bytes, the full native member/PI facts, the sealed
+producer and its successful Slurm job. A read-only gate never rebuilds those
+facts from source inputs.
+
+`tools/native_student_acceptance.py draw SCHOOL --run-dir RUN --worker ACTOR`
+persists one fresh fixed30 draw in the routed work artifact
+`native-student-acceptance.json` (the whole population when fewer than30).
+An unjudged draw resumes unchanged. Every prior student round, including LP
+rounds, counts toward the same20-round owner limit; history is appended, never
+replaced. A judged pool cannot be repeatedly sampled without a genuine native
+population change. The distinct reviewer supplies every row in original order,
+separate membership and role/year judgments, actual original URL/path/SHA256
+bindings and explicit source-correctness holds. The same scaled limits apply:
+membership <=1.5/30, role/year <=3/30, doubtful=0.5. A known incorrect claim or
+source hold remains unapproved even if its numerical score is within the bar.
+
+The normal `labpage_audit.record_round(spec)` dispatches
+`kind: "native_membership"` to the native recorder; its spec has `school`,
+`round`, `draw_sha256`, actual `reviewer` and `filled_by`, `source_holds`, and
+`verdicts` containing `id`, `membership`, `role_year`, `evidence`, and
+`originals: [{url, path, sha256}]`. Decisions are `pass`, `fail`, `doubtful`, or
+`hold`. The reviewer must differ from drawer and source filler. No acceptance
+or historical LP file is rewritten. A nonempty LP pool cannot be displaced by
+this kind. Different native student or PI hashes invalidate the acceptance.
+The separate final50 precision and stratified recall30 remain mandatory.
+
 Roles and years in additions are only what the entry states: `role` / `years` are null with `role_basis` / `years_basis`
 `none` when the entry does not state them (`entry_role`, `entry_years`); the build keeps undated students.
 

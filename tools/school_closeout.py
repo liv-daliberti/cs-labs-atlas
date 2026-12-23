@@ -224,7 +224,7 @@ def private_stage06_outputs(school):
     root = Path(P.CODE).resolve()
     if not root.is_relative_to(Path(P.SCRATCH).resolve()):
         raise ValueError('Stages0-6 closeout requires a private candidate under scratch')
-    names = OUTPUTS['build'] + OUTPUTS['diagnose'] + OUTPUTS['students'] + ('student-recall-check.json', 'audit-students.json')
+    names = OUTPUTS['build'] + OUTPUTS['diagnose'] + OUTPUTS['students'] + ('student-recall-check.json', 'audit-students.json', 'native-student-acceptance.json')
     paths = [Path(P.data(name, school)) for name in names] + [Path(P.data('student-audit.json'))]
     if any(not path.resolve().is_relative_to(root) for path in paths):
         raise ValueError('Stages0-6 outputs must all resolve inside the private candidate')
@@ -263,7 +263,7 @@ def input_specs(school):
     # output and must stay fixed through execution and review certification.
     paths[str(P.data('hosts.json', school))] = dict(content=True)
     for name, kind, flat, _split in P.DATA_FILES:
-        if kind not in ('raw', 'reviewed') or name == 'student-recall-check.json':
+        if kind not in ('raw', 'reviewed') or name in ('student-recall-check.json', 'audit-students.json'):
             continue
         if '{school}' not in flat and kind != 'reviewed':
             continue
@@ -373,6 +373,11 @@ def validate_seal(school, directory):
     changed = changed_inputs(seal)
     if changed:
         raise ValueError('Inputs changed; finish one new repair batch, then seal a new run: ' + ', '.join(changed))
+    state = read(Path(directory) / 'state.json')
+    if state.get('status') == 'ready_for_promotion':
+        for name, item in state.get('audit_artifacts', {}).items():
+            if fingerprint(item['path']) != item['fingerprint']:
+                raise ValueError('Finished audit output changed: ' + name)
     return seal
 
 
@@ -709,6 +714,10 @@ def finish_stage06(school, directory, evaluate=None, precision_audit=None, home_
                             open=max(student_gate.get('open') or 0, len(existing)) + sum(item not in existing for item in audit_items))
     passed = all(g.get('gate') == 'pass' and not g.get('open') and not g.get('waived_items') and not g.get('waiver')
                  for g in state['final_gates'].values())
+    state['audit_artifacts'] = {
+        name: dict(path=str(P.data(name, school)), fingerprint=fingerprint(P.data(name, school)))
+        for name in ('audit-students.json', 'student-recall-check.json', 'native-student-acceptance.json')
+    }
     state.update(status='ready_for_promotion' if passed else 'review_failed')
     if passed:
         state['finished'] = now()

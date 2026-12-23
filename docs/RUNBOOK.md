@@ -334,11 +334,31 @@ bin/atlas closeout seal SCHOOL --through 6 --run-dir RUN --repairs BOARD
 bin/atlas closeout submit SCHOOL --run-dir RUN
 bin/atlas closeout status SCHOOL --run-dir RUN
 bin/atlas closeout certify SCHOOL --run-dir RUN
+# First-ten schools without a nonempty LP additions pool also need the separate
+# certified-native membership30 acceptance (docs/LAB-PAGES.md). Draw only here,
+# after certification, using the pinned producer checkout and private outputs:
+# PYTHONPATH=tools "$CS_ATLAS_PY" tools/native_student_acceptance.py draw SCHOOL --run-dir RUN --worker ACTUAL_DRAWER
 # Audit operations use the private audit store for store-sourced schools.
 bin/atlas closeout draw SCHOOL --run-dir RUN
 # Complete independent precision50 and recall30 judgments before finishing.
 bin/atlas closeout finish SCHOOL --run-dir RUN
 ```
+
+JSON-sourced final `audit-students.json`, the recall worksheet and the native
+membership acceptance ledger are post-native audit outputs. They do not change
+the frozen scientific inputs; LP additions, LP acceptance/handcheck files,
+few-student/thesis sources, corrections and PI inputs stay sealed. All audit
+outputs must resolve inside the private candidate. A successful maintenance
+finish records their exact paths/hashes in `state.json.audit_artifacts`;
+changing a finished audit invalidates that finished package.
+
+Controlled canonical handoff must preserve the native acceptance ledger's full
+draw/judgment history and its exact source/certification receipts, alongside
+the certified native student and PI bytes, final precision and recall. Verify
+every `audit_artifacts` hash before copying, copy the routed native acceptance
+work artifact as well as the existing audit files, and rerun canonical stages
+0–6. Never regenerate the acceptance against canonical data or relabel its
+producer. A report-only commit does not require a new native build.
 
 `status` reports remaining measured requirements (unknown before measurement),
 unresolved source families on the frozen repair board, qualified source holds,
