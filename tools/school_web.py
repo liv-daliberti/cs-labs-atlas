@@ -98,6 +98,17 @@ def path_denial(status, body):
     return apache_path_denial(status, body) or cms_path_denial(status, body)
 
 
+WAYBACK_REPLAY = re.compile(r'^https?://web\.archive\.org/web/\d+(?:id_)?/')
+
+
+def wayback_replay_challenge(url, status):
+    """A Wayback replay that the archive served (HTTP 200) whose archived body is the original site's bot check. Owner 2026-11-25:
+    'an archived page that shows a security check counts against that page only. Skip the snapshot, try another, keep using
+    Wayback.' The snapshot is recorded (999) and never retried; web.archive.org stays open. A 403/429 or a challenge the
+    archive itself serves (non-200) still blocks web.archive.org."""
+    return status == 200 and bool(WAYBACK_REPLAY.match(url or ''))
+
+
 def apache_path_denial(status, body):
     """A plain Apache directory-permission 403 ('You don't have permission to access /~sam/ on this server'): the server denies that path,
     not automated clients. It is a per-path denial (the page is recorded, never retried), not a host block (cs.toronto.edu, 2026-11-10).
@@ -144,6 +155,8 @@ def _stored_path_denial(c, url, st, raw):
         except sqlite3.Error:
             t = None
         st = t[0] if t else st
+        if wayback_replay_challenge(url, st):
+            return True
     return path_denial(st, body)
 
 
@@ -505,8 +518,9 @@ def live(c, url, refresh=False, same_origin=False, min_delay=0):
         if st in (401, 403, 429) and not path_denial(st, body):
             block(c, host, f'HTTP {st} access refusal at {url}')
         if st in (200, 403, 429, 503) and CHALLENGE.search(body[:20000].decode('utf-8', 'replace')):
-            st = 999  # a bot challenge: recorded, never worked around; the host is not used again
-            block(c, host, f'challenge at {url}')
+            if not wayback_replay_challenge(url, st):
+                block(c, host, f'challenge at {url}')   # the host is not used again
+            st = 999  # a bot challenge: recorded, never worked around (a Wayback replay's archived challenge closes that snapshot only)
         sha = hashlib.sha256(body).hexdigest() if body else None
         # Keep the HTTP status separate from synthetic classifications (e.g. 999).
         c.execute('create table if not exists live_transport (url text primary key, http_status int, classified_status int, sha256 text)')
