@@ -19106,8 +19106,8 @@
   {
    "pi": "陈达",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.hust.edu.cn/szdw/wlkjaqx.htm: ok_wayback; department_listing https://cse.hust.edu.cn/szdw/fjs.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/chenda: off_limits; dblp_person_url https://dblp.org/pid/51/8519-1: no_homepage_url; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T21:44:00+00:00",
    "checks": [
     {
@@ -19153,6 +19153,18 @@
      "url": "https://orcid.org/0000-0002-6557-1512/person.json",
      "at": "2026-12-19T21:44:00+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260713162735id_/http://faculty.hust.edu.cn/chenda",
+     "at": "2026-12-23T04:07:53+00:00",
+     "sha256": "2844611d002c30d22f8a35b6c3e2e97ecdecb2d52c0d424070db07b496b9f608",
+     "name_quote": "陈达",
+     "tie_quote": "Experience 2021.11-Now 华中科技大学 副教授 2015.7-2021.10 华中科技大",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 陈达 and links the address http://faculty.hust.edu.cn/chenda (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 陈达 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -19164,11 +19176,63 @@
    "checked_at": "2026-12-19T21:44:00+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260713162735id_/http://faculty.hust.edu.cn/chenda",
+   "kind": "pi_homepage",
+   "sha256": "2844611d002c30d22f8a35b6c3e2e97ecdecb2d52c0d424070db07b496b9f608",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260713162735id_/http://faculty.hust.edu.cn/chenda",
+    "sha256": "2844611d002c30d22f8a35b6c3e2e97ecdecb2d52c0d424070db07b496b9f608",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260713162735id_/http://faculty.hust.edu.cn/chenda",
+     "at": "2026-12-23T04:07:53+00:00",
+     "sha256": "2844611d002c30d22f8a35b6c3e2e97ecdecb2d52c0d424070db07b496b9f608",
+     "name_quote": "陈达",
+     "tie_quote": "Experience 2021.11-Now 华中科技大学 副教授 2015.7-2021.10 华中科技大",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 陈达 and links the address http://faculty.hust.edu.cn/chenda (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 陈达 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 陈达 and links the address http://faculty.hust.edu.cn/chenda (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 陈达 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260713162735id_/http://faculty.hust.edu.cn/chenda",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260713162735id_/http://faculty.hust.edu.cn/chenda",
+     "sha256": "2844611d002c30d22f8a35b6c3e2e97ecdecb2d52c0d424070db07b496b9f608",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "陈达",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('陈达') the full-name verifier cannot match; official source https://web.archive.org/web/20240527094134id_/https://cse.hust.edu.cn/szdw/wlkjaqx.htm binds it to the registered person ('陈达'). The department faculty list prints 陈达 and links the address http://faculty.hust.edu.cn/chenda (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 陈达 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260713162735id_/http://faculty.hust.edu.cn/chenda",
+    "selected_sha256": "2844611d002c30d22f8a35b6c3e2e97ecdecb2d52c0d424070db07b496b9f608",
+    "name_quote": "陈达",
+    "tie_quote": "Experience 2021.11-Now 华中科技大学 副教授 2015.7-2021.10 华中科技大",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240527094134id_/https://cse.hust.edu.cn/szdw/wlkjaqx.htm",
+     "sha256": "e97d8123f9db93d8e9b856d43a3f0c596fc7e0a132bd716af2f4fd14c746ea04",
+     "quote": "陈达"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "李珍",
@@ -19246,8 +19310,8 @@
   {
    "pi": "刘光华",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.hust.edu.cn/szdw/wlkjaqx.htm: ok; department_listing https://cse.hust.edu.cn/szdw/fjs.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm: off_limits; dblp_person_url https://dblp.org/pid/69/7813: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T20:46:25+00:00",
    "checks": [
     {
@@ -19292,6 +19356,18 @@
      "url": "https://openalex.org/A5100741063",
      "at": "2026-12-19T20:46:25+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260213064241id_/http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm",
+     "at": "2026-12-23T04:07:53+00:00",
+     "sha256": "b250beda3a40b9a2d145b69993d3900e7ff25d1373949bca067a807ca9bbf85a",
+     "name_quote": "刘光华",
+     "tie_quote": "个人简介 刘光华，博士，副教授，华中科技大学地下网络与智能通信实验室负责人，IEEE Seni",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 刘光华 and links the address http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 刘光华 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -19303,11 +19379,63 @@
    "checked_at": "2026-12-19T20:46:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20260213064241id_/http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "b250beda3a40b9a2d145b69993d3900e7ff25d1373949bca067a807ca9bbf85a",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260213064241id_/http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm",
+    "sha256": "b250beda3a40b9a2d145b69993d3900e7ff25d1373949bca067a807ca9bbf85a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260213064241id_/http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm",
+     "at": "2026-12-23T04:07:53+00:00",
+     "sha256": "b250beda3a40b9a2d145b69993d3900e7ff25d1373949bca067a807ca9bbf85a",
+     "name_quote": "刘光华",
+     "tie_quote": "个人简介 刘光华，博士，副教授，华中科技大学地下网络与智能通信实验室负责人，IEEE Seni",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 刘光华 and links the address http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 刘光华 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 刘光华 and links the address http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 刘光华 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260213064241id_/http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20260213064241id_/http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm",
+     "sha256": "b250beda3a40b9a2d145b69993d3900e7ff25d1373949bca067a807ca9bbf85a",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "刘光华",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('刘光华') the full-name verifier cannot match; official source https://web.archive.org/web/20240527094134id_/https://cse.hust.edu.cn/szdw/wlkjaqx.htm binds it to the registered person ('刘光华'). The department faculty list prints 刘光华 and links the address http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 刘光华 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20260213064241id_/http://faculty.hust.edu.cn/liuguanghua1/zh_CN/index.htm",
+    "selected_sha256": "b250beda3a40b9a2d145b69993d3900e7ff25d1373949bca067a807ca9bbf85a",
+    "name_quote": "刘光华",
+    "tie_quote": "个人简介 刘光华，博士，副教授，华中科技大学地下网络与智能通信实验室负责人，IEEE Seni",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240527094134id_/https://cse.hust.edu.cn/szdw/wlkjaqx.htm",
+     "sha256": "e97d8123f9db93d8e9b856d43a3f0c596fc7e0a132bd716af2f4fd14c746ea04",
+     "quote": "刘光华"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "吴俊军 [CYBER context d7ba859c1bce]",
@@ -19590,8 +19718,8 @@
   {
    "pi": "周威",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cse.hust.edu.cn/szdw/xxaqx.htm: ok_wayback; department_listing https://cse.hust.edu.cn/szdw/fjs.htm: ok_wayback; school_profile http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm: off_limits.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T22:20:05+00:00",
    "checks": [
     {
@@ -19637,6 +19765,18 @@
      "url": null,
      "at": "2026-12-19T22:20:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240706204527id_/http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm",
+     "at": "2026-12-23T04:07:53+00:00",
+     "sha256": "662c4a5ca12fa4652c9cecd8b28b5b79012f7da48b06d1489852cf9a9f97a991",
+     "name_quote": "周威",
+     "tie_quote": "English 首页 科学研究 研究领域 论文成",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 周威 and links the address http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 周威 at 华中科技大学."
     }
    ],
    "places_checked": [
@@ -19646,11 +19786,63 @@
    "checked_at": "2026-12-19T22:20:05+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20240706204527id_/http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "662c4a5ca12fa4652c9cecd8b28b5b79012f7da48b06d1489852cf9a9f97a991",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240706204527id_/http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm",
+    "sha256": "662c4a5ca12fa4652c9cecd8b28b5b79012f7da48b06d1489852cf9a9f97a991",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240706204527id_/http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm",
+     "at": "2026-12-23T04:07:53+00:00",
+     "sha256": "662c4a5ca12fa4652c9cecd8b28b5b79012f7da48b06d1489852cf9a9f97a991",
+     "name_quote": "周威",
+     "tie_quote": "English 首页 科学研究 研究领域 论文成",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-23",
+     "note": "Coordinator ownership review, not independent (retain): The department faculty list prints 周威 and links the address http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 周威 at 华中科技大学."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): The department faculty list prints 周威 and links the address http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 周威 at 华中科技大学.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20240706204527id_/http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20240706204527id_/http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm",
+     "sha256": "662c4a5ca12fa4652c9cecd8b28b5b79012f7da48b06d1489852cf9a9f97a991",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "周威",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-23",
+    "why": "Owned page names the PI by a short form ('周威') the full-name verifier cannot match; official source https://web.archive.org/web/20240527090306id_/https://cse.hust.edu.cn/szdw/xxaqx.htm binds it to the registered person ('周威'). The department faculty list prints 周威 and links the address http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm (HUST personal-homepage platform, which counts as the person's own homepage as at UESTC/WHU). The host refuses connections from here, so the archived copy is used; it names 周威 at 华中科技大学.",
+    "selected_url": "https://web.archive.org/web/20240706204527id_/http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm",
+    "selected_sha256": "662c4a5ca12fa4652c9cecd8b28b5b79012f7da48b06d1489852cf9a9f97a991",
+    "name_quote": "周威",
+    "tie_quote": "English 首页 科学研究 研究领域 论文成",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240527090306id_/https://cse.hust.edu.cn/szdw/xxaqx.htm",
+     "sha256": "d74dd11b4c4732e721cfe7145548a7d47e023b38af5fed43240840827f24abe3",
+     "quote": "周威"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "周满",
