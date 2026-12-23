@@ -20,7 +20,7 @@ error thresholds and independent final reviews remain required.
   failed rounds and paper acceptance were preserved. The original launcher's
   store routing was corrected before application. The worker reports the exact
   private application completed as job 33134752, followed by the guarded actual
-  postcheck. Final native work, audits and canonical promotion remain separate.
+  postcheck. The subsequent native refresh, job 33135427, is certified review-ready with all 149 sealed inputs unchanged and stages 0–5 passing. Fresh final audits and canonical promotion remain separate.
 - Cambridge: independently replayed all 32 existing authorship proofs against
   their retained original bytes and exact current scientific facts. Twenty-six
   required new preimage bindings for rank-only listing metadata and empty ORCID
@@ -35,26 +35,36 @@ error thresholds and independent final reviews remain required.
   the school by one student–lab row. Its student coverage gap increases from
   47 to 48; the correction is retained.
 
+- CMU: independently read all 30 round-14 sampled entries against 25 exact
+  retained originals. Membership error score is 0 and role/year error score is
+  1, a numerical pass. Application remains held: Rika Antonova is explicitly
+  reported to have finished her master's in 2016, so the stale Masters heading
+  cannot extend that degree phase into 2017. The complete Brunskill source
+  family is being repaired; positive membership is preserved and a fresh
+  acceptance round follows any changed pool.
+
 The review JSON files bind each exact proposal, source replay and approval
 scope. Original source bodies, database replay fixtures and full diagnostic
 logs are private working artifacts and are not publication assets.
 
 ## Current school work
 
-- MIT: recovered the exact original collection from retained release source
-  material, with its original native-provenance hash. An unchanged-input private
-  maintenance run is sealed and executing as job 33134771. Fresh independent
-  precision50 and recall30 reviews are required after certification.
-- CMU: newer private inputs already contain both source-backed author-anchor
-  fixes and accepted round 13. Source reconciliation identified one further
-  eligible omission, Erik Zawadzki in a captured 2023 owned advising list with
-  same-year official PI appointment evidence. A finite 597-member proposal,
-  preserving the previous 596 entries and 213 papers, is being frozen for
-  independent source review and a genuine fresh round 14. Earlier failed
-  recall and identity/timing holds remain visible.
-- Princeton: three exact approved private views have been handed off and
-  committed on the worker's isolated branch. Private candidate construction
-  and final native/audit preparation continue without canonical store sync.
+- MIT: private maintenance job 33134771 completed and is certified review-ready.
+  Its fixed precision50 and recall30 draws are undergoing fresh independent
+  original-source review. A precision reviewer confirmed one 2011 record
+  outside the coverage window; undated, attribution and missing-source holds
+  are also being recorded. Sealed inputs remain unchanged until both complete
+  review panels are preserved, then matching source families will be repaired.
+- CMU: the 597-member exact proposal and round-14 draw are frozen. The independent
+  review has a source-correctness application hold despite a numerical pass.
+  Four dependent Brunskill degree-date records are being qualified without
+  removing people or positive working-with observations. Both private author
+  anchor repairs are present; canonical Stage 5 still requires controlled
+  promotion. Earlier failed recall and positive identity/timing holds remain.
+- Princeton: exact private scientific application and three-view handoff are
+  complete. Its native refresh is certified review-ready with all inputs
+  unchanged and stages 0–5 passing. The worker is preparing the required
+  isolated audit store and once-only final precision50/recall30 draws.
 - Cambridge: the reviewed finite batch is committed privately; further student,
   identity, paper-link and final audit requirements remain open.
 - Stanford, Berkeley, Oxford, U Washington and JHU: their current baseline
