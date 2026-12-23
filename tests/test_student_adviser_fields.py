@@ -33,3 +33,15 @@ def test_each_source_must_exclude_the_pi_before_dropping():
         {'quote': 'Creators Student, Alex | Advisor: Li, Bo; Zhang, Ce | Dissertation'},
     ]}
     assert not relation_names_other_adviser(row, ['Ce Zhang'])
+
+
+def test_inverted_family_given_advisor_role():
+    """Brown Digital Repository contributor_display: 'Family, Given (Advisor)' names the family, not just the given name."""
+    q = '"contributor_display": ["Ivanov, Milen Kamenov (creator)", "Sandstede, Bjorn (Advisor)", "Pausader, Benoit (Reader)"]'
+    assert not relation_names_other_adviser(relation(q), ['Björn Sandstede'])
+    assert relation_names_other_adviser(relation(q), ['Benoit Pausader'])
+    q = '"contributor_display": ["Song, Carson (creator)", "Sandstede, Bjorn (thesis advisor)", "Pavlick, Ellie (reader)"]'
+    assert not relation_names_other_adviser(relation(q), ['Bjorn Sandstede'])
+    assert relation_names_other_adviser(relation(q), ['Ellie Pavlick'])
+    q = '"contributor_display": ["Walker, Alexander Walker (creator)", "Van Dam, Andries (Advisor)"]'
+    assert not relation_names_other_adviser(relation(q), ['Andries van Dam'])

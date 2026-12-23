@@ -77,7 +77,9 @@ def advising_label(quote, names):
     return None
 
 
-ADVISER_NAMED = re.compile(r"advis[oe]rs?(?:\(s\))?\s*:\s*([^;\n]{3,120})|([A-Z][\w.'\- ]{2,40}?)\s*\(advis[oe]r\)", re.I)
+# 'Family, Given (Advisor)' / '(thesis advisor)' (Brown Digital Repository contributor_display, 2026-12-22): the inverted form is tried
+# first, else the comma cut the match down to the given name alone and the row read as naming another adviser.
+ADVISER_NAMED = re.compile(r"advis[oe]rs?(?:\(s\))?\s*:\s*([^;\n]{3,120})|([A-Z][\w.'\-]+(?: [\w.'\-]+)?, [A-Z][\w.'\- ]{0,40}?)\s*\((?:thesis )?advis[oe]r\)|([A-Z][\w.'\- ]{2,40}?)\s*\((?:thesis )?advis[oe]r\)", re.I)
 PIPE_ADVISER_FIELD = re.compile(r"(?:^|\|)\s*advis[oe]rs?(?:\(s\))?\s*:\s*([^|\n]+)", re.I)
 
 
@@ -92,7 +94,7 @@ def named_advisers(quote):
     fields = PIPE_ADVISER_FIELD.findall(quote) if '|' in quote else []
     if fields:
         return ' '.join(re.split(r';\s*[\w ()-]{1,40}:', field, maxsplit=1)[0] for field in fields)
-    return ' '.join((m.group(1) or m.group(2) or '') for m in ADVISER_NAMED.finditer(quote))
+    return ' '.join((m.group(1) or m.group(2) or m.group(3) or '') for m in ADVISER_NAMED.finditer(quote))
 
 
 def relation_names_other_adviser(r, pi_names):
