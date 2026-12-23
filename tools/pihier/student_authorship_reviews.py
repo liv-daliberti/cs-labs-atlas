@@ -326,6 +326,28 @@ def author_columns(original, printed, words):
     return None
 
 
+def indexed_marker_name(author, original):
+    """Recognize only the complete, explicitly mapped numeric author suffix.
+
+    PDF text can attach superscript affiliation numbers to the surname. Keep
+    ordinary name boundaries unchanged; this exception belongs to the typed
+    numbered-affiliation proof and must replay every original marker.
+    """
+    name = norm(author['printed'])
+    quote = norm(author.get('marker_quote', ''))
+    marks = author.get('affiliation_markers') or []
+    suffix = r'\s*[1-9]\d*(?:\s*,\s*[1-9]\d*)*(?:\s*[,]*[*†‡])*'
+    if not re.fullmatch(re.escape(name) + suffix, quote):
+        return False
+    if re.findall(r'\d+', quote[len(name):]) != marks:
+        return False
+    header = norm(re.split(r'(?i)\b(?:Abstract|Correspondence|Corresponding author)\b',
+                           original, maxsplit=1)[0])
+    found = list(re.finditer(r"(?<![\w'-])" + re.escape(name) + '(' + suffix
+                            + r")(?![\w'-]|\s*,\s*[-+]?\d)", header))
+    return len(found) == 1 and re.findall(r'\d+', found[0][1]) == marks
+
+
 def indexed_correspondence_error(proof, original, author_index):
     """Literal numbered affiliations plus a complete named correspondence block."""
     pdf=proof['pdf'];authors=proof['authors'];blocks=proof.get('affiliation_blocks') or []
@@ -342,7 +364,7 @@ def indexed_correspondence_error(proof, original, author_index):
             return 'unbound_affiliation_definition'
     for a in authors:
         q=a.get('marker_quote','');marks=a.get('affiliation_markers') or []
-        if not q or not marks or not literal_occurrences(q,plain) or not starts_name(q,a['printed']):return 'unbound_author_affiliation_marker'
+        if not q or not marks or not literal_occurrences(q,plain) or not indexed_marker_name(a,original):return 'unbound_author_affiliation_marker'
         tail=norm(q)[len(norm(a['printed'])):]
         if (re.findall(r'\d+',tail)!=marks or any(m not in bymarker for m in marks)
                 or re.search(r'[^\d\s,*†‡]',tail)):
@@ -351,12 +373,20 @@ def indexed_correspondence_error(proof, original, author_index):
         if a['affiliations']!=expected:return 'different_indexed_affiliation_map'
     # A whole publisher block ends at the next labelled sidebar item. Within it,
     # author-name and email events must strictly alternate, never a clipped matrix.
-    start=re.search(r'(?i)\*?\s*Correspondence\s*:',plain)
+    start=re.search(r"(?i)(?<![\w'-])\*?\s*(Correspondence|Corresponding author)\s*:",plain)
     if not start:return 'missing_named_correspondence_block'
     end=re.search(r'(?i)\b(?:Specialty section|Received|Accepted|Published|Citation|Edited by|Reviewed by)\s*:',plain[start.end():])
     if not end:return 'unbounded_named_correspondence_block'
     block=plain[start.start():start.end()+end.start()].strip()
     if not pdf.get('correspondence_quote') or ' '.join(pdf['correspondence_quote'].split())!=block:return 'different_complete_correspondence_block'
+    if start[1].casefold() == 'corresponding author':
+        # This publisher form is one complete personal contact, not a matrix
+        # or an arbitrary new contact label. The ordinary event checks below
+        # still bind its unique named author to the exact literal mailbox.
+        names = '|'.join(re.escape(norm(a['printed'])) for a in authors)
+        if not re.fullmatch(r'corresponding author\s*:\s*(?:' + names
+                            + r')\s*;\s*email\s*:\s*[^\s;]+@[^\s;]+', norm(block)):
+            return 'ambiguous_corresponding_author_clause'
     events=[]
     for i,a in enumerate(authors):
         for m in re.finditer(r"(?<![\w'-])"+re.escape(norm(a['printed']))+r"(?![\w'-])",norm(block)):
@@ -541,7 +571,10 @@ def proof_error(d, member, paper, pi, school, *, source=None, directory_raw=None
         return 'incomplete_or_ambiguous_native_byline'
     printed = [a['printed'] for a in authors]
     for a in authors:
-        if (not has_name(a['source_quote'], a['printed'])
+        indexed_name = (pdf['mapping'] == 'indexed_correspondence'
+                        and a['source_quote'] == a.get('marker_quote')
+                        and indexed_marker_name(a, first_page))
+        if (not (has_name(a['source_quote'], a['printed']) or indexed_name)
                 or (pdf['mapping'] != 'indexed_correspondence'
                     and any(norm(f) not in norm(a['source_quote']) for f in a['affiliations']))):
             return 'unbound_complete_affiliation_map'
