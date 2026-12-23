@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "school": "cambridge",
+  "reviewer": "codex-root-first10-stage6-20261222",
+  "reviewed_on": "2026-12-23T16:39:52.692165+00:00",
+  "decision": "approve_narrow_bbox_XML_compatibility_and_exact_Emma_work_proof",
+  "packet": {
+    "path": "/n/fs/resemble/homogenizing-science/schools/cambridge/work/tmp/stage06-20261223/emma-parser-and-exact-work-independent-review-packet.v1.json",
+    "sha256": "7e9c6e2763e8396e224e49349234e4228a9b50d1a888ac13694bee05f3ed8cf3"
+  },
+  "reviewed_commit": "23b49452927933f277c45ae22c38bd18af72e54b",
+  "code_files": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/cambridge-bbox-xml-1223/tools/pihier/student_authorship_reviews.py",
+      "frozen_path": "/n/fs/resemble/homogenizing-science/schools/cambridge/work/tmp/stage06-20261223/bbox-xml-fix-frozen-v1/student_authorship_reviews.py",
+      "sha256": "93c42721871d4aad1636c098f8ffce2e9d0fdb7152e9dc0b0e7d2676177eaf6a"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/cambridge-bbox-xml-1223/tests/test_student_authorship_bbox_xml.py",
+      "frozen_path": "/n/fs/resemble/homogenizing-science/schools/cambridge/work/tmp/stage06-20261223/bbox-xml-fix-frozen-v1/test_student_authorship_bbox_xml.py",
+      "sha256": "8d282e36162471790afcd60fe6ddb0b1bede710e2bf80fef76a902eca0b45b6a"
+    }
+  ],
+  "code_scope": "Replace only XML1.0-illegal literal C0 bytes in generated bbox XML with visible U+FFFD; never delete or alter original PDF/fulltext. Existing name/order/same-row/account/affiliation/hash and malformed-XML guards unchanged.",
+  "actual_replay": {
+    "original_XML_parse_failed": true,
+    "invalid_control_occurrences": 275,
+    "source_sha256": "ada510a8ca8f71e56fce5678c918f35cc2b13614a42dc4d0e4d5f14372eb7612",
+    "source_bytes": 716007,
+    "full_text_sha256": "9727fdd9c05db62090b031465edf91cfe7617396cfe8c92b1c9ce096685807ea",
+    "full_text_pages": 11,
+    "bbox_pages": 11,
+    "strict_ordered_author_columns": [
+      "Emma Rocheteau",
+      "Pietro Liò",
+      "Stephanie Hyland"
+    ],
+    "actual_column_mailboxes": [
+      [
+        "ecr38@cam.ac.uk"
+      ],
+      [
+        "pl219@cam.ac.uk"
+      ],
+      [
+        "stephanie.hyland@microsoft.com"
+      ]
+    ],
+    "unchanged_proof_error": null
+  },
+  "proof_id": "cambridge-primary-8f71e3a99415cca4ca9c",
+  "pi": "Pietro Liò",
+  "member": "ext:cambridge:emma-rocheteau-source-e18d2f879b1ef5ac671e",
+  "match": {
+    "oa": "https://openalex.org/W3042777221",
+    "work": null
+  },
+  "preimages": {
+    "member": "2e98749414288b292ad4384823b403c852e104a2d33c2106e59866d6545d24fa",
+    "paper": "55d2edbeb0428562bc21d32c7ed83058feeff615208a3420e693c12b64281642",
+    "pi": "3b0ff5c2035029afcfe6e2afed139c2ee8eb2a3a9860be3a12018ff8539db3be",
+    "source_work": "9c607b9c35a55d7c6fb60a3ce5284cf8a79e5eb1ca4ac9b89ab56e4a2a6dbf99"
+  },
+  "independent_source_findings": [
+    "Original university li s-ecr38 has EmmaRocheteau,2017-10-01–2023-04-25,underpl219. Own Apollo pubs.staff-id:ecr38 AND local files/ecr38-thesis.pdf bindtheaccount without name-only inference; mail policy rehashed and read with preceding Ramonreview.",
+    "Read complete actualfirstpage: exacttitle,DOI10.1145/3450439.3451860,2021conference/reference/date,threeorderedauthorcolumns. EmmaandPietroUniversityofCambridge,StephanieHylandMicrosoftResearch; UKcity alone notCambridgeUniversity. Eachownmailbox preserved.",
+    "Rehashed originals,parsedcomplete11pagebodyexacthash,observedrawgeneratedbboxXMLparsefailure,replayedfixedparserusingexactverifiedPDFbytes. Thestrictorderedthree-columnmapreturnstheactualmailboxes; unchangedfullproofvalidatorNone withallcurrentpreimages.",
+    "Reviewed complete regressioncode: all29illegalC0characters,legalUnicode/whitespace,corruptedauthor/mailbox remainmismatches,distinctauthorrows andwrongcolumnsreject,invalidhash/malformedXML/extractorerrors remainclosed.",
+    "Prior33linkconservation receipt is separatelybound; fullintegrationtests andnormaltestedlanding remainrequiredbefore sharedhelperintegration."
+  ],
+  "previous33_consumer_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/schools/cambridge/work/tmp/stage06-20261223/authorship33-parser-fix-consumer-validation.json",
+    "sha256": "fc73601519fde20b34df841c86912bc940694394245f610d6efab0671cb67449"
+  },
+  "source_only_approved": true,
+  "source_application_holds": [],
+  "shared_code_approved_subject_to_required_full_checks": true,
+  "scientific_writes": 0,
+  "final_audit_approved": false,
+  "scope": "After required tested helper landing, integrate only exact Emma one-work proof with ordinary independent reviewer/date assignment and actual full34consumer/conservation/schema checks. No rule expansion,globalidentity/datechange,native/final/canonicalStage6approval."
+}

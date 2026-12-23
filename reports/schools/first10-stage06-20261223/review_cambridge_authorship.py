@@ -6,6 +6,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+import atlas_paths as P
 from pihier import student_authorship_reviews as V
 
 
@@ -22,8 +23,7 @@ def without_listing_ranks(pi):
 
 
 def main():
-    packet_path = Path('/n/fs/resemble/homogenizing-science/schools/cambridge/'
-                       'work/tmp/stage06-20261223/authorship32-revalidation-diagnostic.json')
+    packet_path = P.school_part('cambridge', 'work') / 'tmp/stage06-20261223/authorship32-revalidation-diagnostic.json'
     expected = '917b4f7570cd5ec5c6aab667d7366aefbc50d41f101a8799fdc6d58d295f43f8'
     assert file_hash(packet_path) == expected
     packet = json.loads(packet_path.read_text())

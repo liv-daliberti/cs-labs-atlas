@@ -40,8 +40,12 @@ error thresholds and independent final reviews remain required.
   1, a numerical pass. Application remains held: Rika Antonova is explicitly
   reported to have finished her master's in 2016, so the stale Masters heading
   cannot extend that degree phase into 2017. The complete Brunskill source
-  family is being repaired; positive membership is preserved and a fresh
-  acceptance round follows any changed pool.
+  family was qualified and a second omitted positive member restored. The
+  exact 598-member successor passed independent source and actual consumer
+  conservation checks. Its genuine fresh round 15 scored 0 membership and
+  0.5 role/year errors, but application remains held for a newly found
+  current-versus-alumni conflict and related identity/completeness findings
+  in the Vanessa Chen source family. All failed and held rounds are retained.
 
 The review JSON files bind each exact proposal, source replay and approval
 scope. Original source bodies, database replay fixtures and full diagnostic
@@ -57,18 +61,32 @@ logs are private working artifacts and are not publication assets.
   review panels are preserved, then matching source families will be repaired.
 - CMU: the 597-member exact proposal and round-14 draw are frozen. The independent
   review has a source-correctness application hold despite a numerical pass.
-  Four dependent Brunskill degree-date records are being qualified without
-  removing people or positive working-with observations. Both private author
+  Four dependent Brunskill degree-date records were qualified without
+  removing people or positive working-with observations. The actual private
+  consumer has 7,438 members, with 7,433 unaffected full objects conserved.
+  Round 15 is preserved with its new source application hold. Both private author
   anchor repairs are present; canonical Stage 5 still requires controlled
   promotion. Earlier failed recall and positive identity/timing holds remain.
 - Princeton: exact private scientific application and three-view handoff are
   complete. Its native refresh is certified review-ready with all inputs
   unchanged and stages 0–5 passing. The worker is preparing the required
-  isolated audit store and once-only final precision50/recall30 draws.
-- Cambridge: the reviewed finite batch is committed privately; further student,
-  identity, paper-link and final audit requirements remain open.
+  isolated audit store and once-only final precision50/recall30 draws. Both
+  are now frozen and original-source reviews are underway. All 27 precision
+  source hashes missing from current capture stores were recovered exactly
+  from the project's verified private archive, together with two original URL
+  manifests. The recovery used byte ranges and changed no scientific inputs.
+- Cambridge: the reviewed finite batch and one further exact Ramon paper link
+  are committed privately. Actual consumer replay verifies 33 proofs with no
+  held proof. An independently reviewed XML parser compatibility fix and exact
+  Emma proof await normal tested code integration. Further student, identity,
+  paper-link and final audit requirements remain open.
 - Stanford, Berkeley, Oxford, U Washington and JHU: their current baseline
   requirements remain open. Existing newer source handoffs and failed samples
   must be preserved before further repairs or final draws.
 
 No website publication or Git push is part of this work.
+
+Integration check: the first full suite passed 10,315 tests and found one
+path-routing violation in the owned review replay helper. The helper now uses
+`atlas_paths.school_part`; its routing tests, lint and all 105 charter checks
+pass. Main remained unchanged and the required full suite is being repeated.
