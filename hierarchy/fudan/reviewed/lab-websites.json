@@ -16003,8 +16003,8 @@
   {
    "pi": "Chang Wu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Chang Wu (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official SME list entry (sme.fudan.edu.cn page.htm, which does not carry the name) and faculty.fudan.edu.cn/wuchang (\"home not found\"). One search \"吴昌 复旦大学 微电子学院 教授 个人主页\" found nothing for him; the school is now listed as ICMNE.",
    "audited_at": "2026-12-23T02:13:51+00:00",
    "checks": [
     {
@@ -16050,6 +16050,14 @@
      "url": "https://orcid.org/0000-0003-2590-6338/person.json",
      "at": "2026-12-23T02:13:51+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.fudan.edu.cn/wuchang/zh_CN/index.htm",
+     "at": "2026-12-23T22:16:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "88b588952fb9dd7da65e9e98399a8736b3c42af468614cd0a4257b5b706645da",
+     "quote": "你访问的主页不存在或没有上线发布"
     }
    ],
    "places_checked": [
@@ -16062,13 +16070,18 @@
    "checked_at": "2026-12-23T02:13:51+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://sme.fudan.edu.cn/60/c7/c31133a352455/page.htm",
-   "rejected_reason": "stored page does not name Chang Wu (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the official SME list entry (sme.fudan.edu.cn page.htm, which does not carry the name) and faculty.fudan.edu.cn/wuchang (\"home not found\"). One search \"吴昌 复旦大学 微电子学院 教授 个人主页\" found nothing for him; the school is now listed as ICMNE.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://faculty.fudan.edu.cn/wuchang/zh_CN/index.htm",
+     "sha256": "88b588952fb9dd7da65e9e98399a8736b3c42af468614cd0a4257b5b706645da",
+     "quote": "你访问的主页不存在或没有上线发布"
+    }
+   ]
   },
   {
    "pi": "Chao Shen",
