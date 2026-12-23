@@ -7056,6 +7056,174 @@
   ]
  },
  {
+  "pi": "Thomas Serre",
+  "reviewed_on": "2026-12-22",
+  "reviewed_by": "claude-s6-1222",
+  "review": "Lab-by-lab source review (stage 6, worker brief scratch/s6-1222/LAB-BRIEF.md); every quote re-checked by the coordinator as a substring of the stored page with that sha256; capture-year dating for undated current members (R-STU-14); alumni only with stated years; previous-school members excluded.",
+  "sources_checked": [
+   {
+    "url": "https://serre-lab.clps.brown.edu/",
+    "sha256": null,
+    "what": "old lab host NOT fetched (robots/AI opt-out); its robots.txt just redirects to serre.lab.brown.edu",
+    "students_found": 0
+   },
+   {
+    "url": "https://serre.lab.brown.edu/",
+    "sha256": "efacc0724a0a9f5fd6262eb42d9d401df73de40a7894a3c268f617f7990ecd03",
+    "what": "new lab host: JS shell (20 chars), /people 301->404",
+    "students_found": 0
+   },
+   {
+    "url": "https://serre.lab.brown.edu/ (Selenium render, Slurm 33110928)",
+    "what": "SPA shell; /people route is client-side"
+   },
+   {
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "what": "People roster chunk: 15 entries; 4 Brown PhD + 4 Brown MSc recorded; 3 ANITI PhD, postdoc, research faculty, CNRS researcher skipped",
+    "students_found": 8
+   }
+  ],
+  "students": [
+   {
+    "name": "Akash Nagaraj",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "People (serre.lab.brown.edu/people; roster shipped in the page's People JS chunk)",
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "captured": "2026-12-22",
+    "quote": "{\"fullName\":\"Akash Nagaraj\",\"title\":\"PhD student\",\"university\":\"Brown\"",
+    "rule": "R-STU-01",
+    "note": "Serre Lab People roster: PhD student, university Brown; current member dated by capture year (R-STU-14). Coordinator-recorded from the stored JS chunk (the /people route is client-rendered)."
+   },
+   {
+    "name": "Sixuan Chen",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "People (serre.lab.brown.edu/people; roster shipped in the page's People JS chunk)",
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "captured": "2026-12-22",
+    "quote": "{\"fullName\":\"Sixuan Chen\",\"title\":\"PhD student\",\"university\":\"Brown\"",
+    "rule": "R-STU-01",
+    "note": "Serre Lab People roster: PhD student, university Brown; current member dated by capture year (R-STU-14). Coordinator-recorded from the stored JS chunk (the /people route is client-rendered)."
+   },
+   {
+    "name": "Yu-Ang Cheng",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "People (serre.lab.brown.edu/people; roster shipped in the page's People JS chunk)",
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "captured": "2026-12-22",
+    "quote": "{\"fullName\":\"Yu-Ang Cheng\",\"title\":\"PhD student\",\"university\":\"Brown\"",
+    "rule": "R-STU-01",
+    "note": "Serre Lab People roster: PhD student, university Brown; current member dated by capture year (R-STU-14). Coordinator-recorded from the stored JS chunk (the /people route is client-rendered)."
+   },
+   {
+    "name": "Peisen Zhou",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "People (serre.lab.brown.edu/people; roster shipped in the page's People JS chunk)",
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "captured": "2026-12-22",
+    "quote": "{\"fullName\":\"Peisen Zhou\",\"title\":\"PhD student\",\"university\":\"Brown\"",
+    "rule": "R-STU-01",
+    "note": "Serre Lab People roster: PhD student, university Brown; current member dated by capture year (R-STU-14). Coordinator-recorded from the stored JS chunk (the /people route is client-rendered)."
+   },
+   {
+    "name": "Tekin Gunasar",
+    "role": "masters",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "People (serre.lab.brown.edu/people; roster shipped in the page's People JS chunk)",
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "captured": "2026-12-22",
+    "quote": "{\"fullName\":\"Tekin Gunasar\",\"title\":\"MSc student\",\"university\":\"Brown\"",
+    "rule": "R-STU-01",
+    "note": "Serre Lab People roster: MSc student, university Brown; current member dated by capture year (R-STU-14). Coordinator-recorded from the stored JS chunk (the /people route is client-rendered)."
+   },
+   {
+    "name": "Athulith Paraselli",
+    "role": "masters",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "People (serre.lab.brown.edu/people; roster shipped in the page's People JS chunk)",
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "captured": "2026-12-22",
+    "quote": "{\"fullName\":\"Athulith Paraselli\",\"title\":\"MSc student\",\"university\":\"Brown\"",
+    "rule": "R-STU-01",
+    "note": "Serre Lab People roster: MSc student, university Brown; current member dated by capture year (R-STU-14). Coordinator-recorded from the stored JS chunk (the /people route is client-rendered)."
+   },
+   {
+    "name": "Madeleine Fenner",
+    "role": "masters",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "People (serre.lab.brown.edu/people; roster shipped in the page's People JS chunk)",
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "captured": "2026-12-22",
+    "quote": "{\"fullName\":\"Madeleine Fenner\",\"title\":\"MSc student\",\"university\":\"Brown\"",
+    "rule": "R-STU-01",
+    "note": "Serre Lab People roster: MSc student, university Brown; current member dated by capture year (R-STU-14). Coordinator-recorded from the stored JS chunk (the /people route is client-rendered)."
+   },
+   {
+    "name": "Chealyfey Vutha",
+    "role": "masters",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "People (serre.lab.brown.edu/people; roster shipped in the page's People JS chunk)",
+    "url": "https://serre.lab.brown.edu/assets/People-DeP5wNJC.js",
+    "sha256": "d15d0d28d75427959488116889898a4b380f744fbc9777be986a1f3aaf5459b7",
+    "captured": "2026-12-22",
+    "quote": "{\"fullName\":\"Chealyfey (Lyfey) Vutha\",\"title\":\"MSc student\",\"university\":\"Brown\"",
+    "rule": "R-STU-01",
+    "note": "Serre Lab People roster: MSc student, university Brown; current member dated by capture year (R-STU-14). Coordinator-recorded from the stored JS chunk (the /people route is client-rendered)."
+   }
+  ]
+ },
+ {
   "pi": "Will Crichton",
   "reviewed_on": "2026-12-22",
   "reviewed_by": "claude-s6-1222",
