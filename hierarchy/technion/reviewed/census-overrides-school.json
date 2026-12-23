@@ -278,7 +278,27 @@
     "quote": "2025 Associate Professor, Faculty of Biomedical Engineering, Technion, Israel"
    }
   ],
-  "why_home_department": "The Faculty of Biomedical Engineering's own page gives his current appointment there. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+  "why_home_department": "The Faculty of Biomedical Engineering's own page gives his current appointment there. (reviewed by claude-cohort-stage3-1204, 2026-12-08)",
+  "periods": [
+   {
+    "id": "override_period_technion_moti_freiman_2019",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bme.technion.ac.il/en/team/dr-freiman-moti/",
+      "sha256": "239ffd0f4cdc52ec517a49570b296c98cfc0bc08cef0a2de9f4cebbac01e4798",
+      "quote": "2025 Associate Professor, Faculty of Biomedical Engineering, Technion, Israel 2019 Assistant Professor, Faculty of Biomedical Engineering, Technion, Israel",
+      "observed": "2026-12-03",
+      "kind": "official_profile_dated_cv"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): The Faculty of Biomedical Engineering's own profile dates his Technion appointment: Assistant Professor from 2019, Associate Professor from 2025. Open (current)."
+   }
+  ]
  },
  "Sagi Dalyot": {
   "home_department": "Civil and Environmental Engineering",
@@ -289,7 +309,79 @@
     "quote": "I am an Assistant Professor at the Mapping and Geoinformation Engineering Department, Faculty of Civil and Environmental Engineering, Technion"
    }
   ],
-  "why_home_department": "His lab page gives his post: Mapping and Geoinformation Engineering is a department within the Faculty of Civil and Environmental Engineering. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+  "why_home_department": "His lab page gives his post: Mapping and Geoinformation Engineering is a department within the Faculty of Civil and Environmental Engineering. (reviewed by claude-cohort-stage3-1204, 2026-12-08)",
+  "dblp": [
+   "https://dblp.org/pid/85/3357"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/85/3357",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/85/3357)",
+    "sha256": "d9f15c79e4470fcbb0021def01797aa9c87b2bb6273e42743d05f4e2bb7ea0be",
+    "quote": "Sagi Dalyot | url https://orcid.org/0000-0002-5639-8009"
+   }
+  ],
+  "why_dblp": "85/3357 is the only DBLP person named Sagi Dalyot; its 26 records (2007-2026) are geoinformation / mapping work, and the record links ORCID 0000-0002-5639-8009, the ORCID OpenAlex A5079092416 carries on his Technion Civil and Environmental Engineering works.",
+  "dblp_identity_review": {
+   "pi": "Sagi Dalyot",
+   "school": "technion",
+   "dblp_pids": [
+    "85/3357"
+   ],
+   "dblp_names": [
+    "Sagi Dalyot"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "85/3357",
+     "verdict": "this PI",
+     "records": 26
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-22",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Sagi Dalyot')"
+  },
+  "orcid": [
+   "0000-0002-5639-8009"
+  ],
+  "why_orcid": "2026-12-22 (claude-s5-1222): linked from his DBLP person 85/3357 and carried by OpenAlex A5079092416 on his Technion works.",
+  "openalex": [
+   "https://openalex.org/A5079092416"
+  ],
+  "why_openalex": "2026-12-22 (claude-s5-1222): A5079092416 holds 'Wikipedia entries as a source of car navigation landmarks' (2016), bylined 'S. Dalyot | Mapping and Geo-Information Engineering, Civil and Environmental Engineering Faculty, The Technion'; 53 Technion works 2016-2025.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2469333040",
+    "sha256": "9e67ef27c60a339ce4308012582dc64ccc999398e3fc6135fc9eb17fb0f42020",
+    "quote": "S. Dalyot | Mapping and Geo-Information Engineering, Civil and Environmental Engineering Faculty, The Technion, Haifa, Israel",
+    "observed": "2016-06-02",
+    "source": "OpenAlex API record fetched 2026-12-22, stored in schools/technion/raw/school-captures.sqlite live"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_technion_sagi_dalyot_2020",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ecsl.net.technion.ac.il/members/asst-prof-sagi-dalyot/",
+      "sha256": "af3db1192799ac3e777409bb279c6162f093e93564e072c805449a824e52dc8e",
+      "quote": "I am an Assistant Professor at the Mapping and Geoinformation Engineering Department, Faculty of Civil and Environmental Engineering, Technion",
+      "observed": "2020-11-22",
+      "kind": "dated_lab_member_page"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): His Technion lab's member page, posted 22/11/2020, gives him as Assistant Professor in Civil and Environmental Engineering at Technion. The census had no dated listing; the period opens at the page's year and stays open (he is on the 2026 listings)."
+   }
+  ]
  },
  "Fadi Kizel": {
   "home_department": "Civil and Environmental Engineering",
@@ -2658,5 +2750,149 @@
    "2020": "profile_capture: dated capture 2020-11-01 of https://webee.technion.ac.il/people/ittay/",
    "2021": "profile_capture: dated capture 2021-01-11 of https://webee.technion.ac.il/people/ittay/"
   }
+ },
+ "Marius Ungarish": {
+  "openalex": [
+   "https://openalex.org/A5067796739"
+  ],
+  "why_openalex": "2026-12-22 (claude-s5-1222): A5067796739 holds 'Gravity currents produced by constant and time varying inflow in a circular cross-section channel' (2016), bylined 'M. Ungarish | Department of Computer Science, Technion'; its 44 Technion works 2016-2026 are one career in gravity currents / fluid mechanics, matching the Technion CS listing (ladder 2016-2019, emeritus from 2020).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2263392721",
+    "sha256": "5a2006219937e17004d94d666082a39371f0f7d9f31e580018403ccb1380c088",
+    "quote": "M. Ungarish | Department of Computer Science, Technion, Israel Institute of Technology, Haifa 32000, Israel",
+    "observed": "2016-02-08",
+    "source": "OpenAlex API record fetched 2026-12-22, stored in schools/technion/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Joachim Neu": {
+  "dblp": [
+   "https://dblp.org/pid/205/3153"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/205/3153",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/205/3153)",
+    "sha256": "8a5ec19e837e6c5c59cb00b7b53238cf7bbd905b1cab6540106653889ef5ff49",
+    "quote": "Joachim Neu"
+   }
+  ],
+  "why_dblp": "205/3153 is the only DBLP person named Joachim Neu (no numbered homonyms). Its 73 records (2017-2026) are one career in blockchain consensus and information theory (e.g. 'Optimal Good-Case Latency for Sleepy Consensus' 2026), matching the new Technion computer-science faculty listing of 2026.",
+  "dblp_identity_review": {
+   "pi": "Joachim Neu",
+   "school": "technion",
+   "dblp_pids": [
+    "205/3153"
+   ],
+   "dblp_names": [
+    "Joachim Neu"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "205/3153",
+     "verdict": "this PI",
+     "records": 73
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-22",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Joachim Neu')"
+  }
+ },
+ "Ron Rosenthal": {
+  "dblp": [
+   "https://dblp.org/pid/182/4768"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/182/4768",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/182/4768)",
+    "sha256": "de5334c8976303019742f95228e6e8732eab7a0298d1dbe67875d7e186071e7f",
+    "quote": "Ron Rosenthal"
+   }
+  ],
+  "why_dblp": "182/4768 is the only DBLP person named Ron Rosenthal; its 7 records (2016-2024) are random simplicial complexes and spectral graph theory (e.g. 'Simplicial branching random walks' 2024), the same papers OpenAlex A5039794487 credits to 'Ron Rosenthal | Department of mathematics, Technion'.",
+  "dblp_identity_review": {
+   "pi": "Ron Rosenthal",
+   "school": "technion",
+   "dblp_pids": [
+    "182/4768"
+   ],
+   "dblp_names": [
+    "Ron Rosenthal"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "182/4768",
+     "verdict": "this PI",
+     "records": 7
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-22",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Ron Rosenthal')"
+  },
+  "openalex": [
+   "https://openalex.org/A5039794487"
+  ],
+  "why_openalex": "2026-12-22 (claude-s5-1222): A5039794487 holds 'Simplicial branching random walks' (2023), bylined 'Ron Rosenthal | Department of mathematics, Technion', also on DBLP 182/4768; 11 Technion works 2017-2025.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4388574934",
+    "sha256": "a00365b5f7de0d8530dd3eddc7c621605ab2eeb6c707dc71b50525d3cb637c22",
+    "quote": "Ron Rosenthal | Department of mathematics, Technion, Haifa, Israel",
+    "observed": "2023-11-10",
+    "source": "OpenAlex API record fetched 2026-12-22, stored in schools/technion/raw/school-captures.sqlite live"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_technion_ron_rosenthal_2024",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20241207053149id_/https://math.technion.ac.il/en/tg_members/rosenthal-ron/",
+      "sha256": "312cf15864b2619146246e67a194ec3d39ffb15392306d484cde4beab4da3d19",
+      "quote": "Faculty Members » Rosenthal, Ron Ron Rosenthal Associate Professor",
+      "observed": "20241207053149",
+      "kind": "dated_archived_official_faculty_listing"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): Technion Mathematics' own faculty profile, archived 2024-12-07, lists him as Associate Professor. The census had no dated listing; the period opens at the archived year and stays open (he is on the 2026 listings)."
+   }
+  ]
+ },
+ "Uri Shalit": {
+  "periods": [
+   {
+    "id": "override_period_technion_uri_shalit_2019",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://lokeycenter.net.technion.ac.il/members/uri-shalit-assistant-professor/",
+      "sha256": "9b82905a41e2f02dd082db2083256a53c1a17dcc5efbd5bdd7ddbbf8c2f02353",
+      "quote": "I am a senior lecturer (assistant professor) at the Technion",
+      "observed": "2019-03-11",
+      "kind": "dated_center_member_page"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-22 (claude-s5-1222): The Technion Lokey Center member page, dated 2019-03-11, gives him as senior lecturer (assistant professor) at the Technion; his Technion-affiliated works (A5039663119) run 2018-2025. Open (he is on the 2026 listings)."
+   }
+  ]
  }
 }
