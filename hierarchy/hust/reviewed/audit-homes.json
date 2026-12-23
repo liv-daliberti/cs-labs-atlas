@@ -305,6 +305,458 @@
   "陈加忠"
  ],
  "sample_hash": "a850603bc189059c",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-all-1219-audit-hust-homes-r1",
+ "verdicts": [
+  {
+   "name": "Changxin Gao",
+   "verdict": "pass",
+   "evidence": "https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm | read: '高常鑫' | School of AIA faculty list by pinyin prints the name; recorded ORCID note names same school. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Cheng He",
+   "verdict": "pass",
+   "evidence": "https://seee.hust.edu.cn/szdw/jsml1/qyjs.htm | read: '何 成' | SEEE faculty list prints the name; ORCID school agrees per row note. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Gaoyang Liu",
+   "verdict": "fail",
+   "evidence": "https://eic.hust.edu.cn/xygk/szdw/xxgcx.htm+ | read: '刘高扬' listed under 讲师 in EIC info-engineering list | The only link between Gaoyang Liu and 刘高扬 is pinyin; the row's own note says support is by field only, so nothing else agrees. Fail per romanised-match rule; fix: add a second source (own page/ORCID/papers printing the school) or drop.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Hao Wu",
+   "verdict": "pass",
+   "evidence": "https://mse.hust.edu.cn/szdw/jsml/jsml/qb.htm | read: '吴豪' | Mechanical school full faculty list prints the name; ORCID school agrees per row note. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Ju Ming",
+   "verdict": "pass",
+   "evidence": "https://maths.hust.edu.cn/szdw/szdw.htm | read: '明炬' | Maths school faculty page prints the name; ORCID school agrees per row note. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Jun Zhang",
+   "verdict": "pass",
+   "evidence": "https://aia.hust.edu.cn/szdw/xysz/axmpyszmlb.htm | read: '张钧' | AIA faculty list prints the name; ORCID school agrees per row note. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Lei Lei",
+   "verdict": "fail",
+   "evidence": "https://openalex.org/W3035314682 | quote 'School of Foreign Languages, Huazhong University...' | Evidence is a paper affiliation line from an OpenAlex sweep, not an official HUST page or personal page; I could not re-fetch it (not in a store page.py can show). Common name. Fix: find an official School of Foreign Languages list or personal page naming 雷蕾 or fail.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Li Yu",
+   "verdict": "pass",
+   "evidence": "https://eic.hust.edu.cn/xygk/szdw/xxgcx.htm | read: '喻莉' | EIC information-engineering department list names her among professors; ORCID school agrees per row note. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Peng",
+   "verdict": "fail",
+   "evidence": "https://openalex.org/W3175302993 | quote 'State Key Laboratory of Coal Combustion' | Recorded home is a state key laboratory, not a school (学院), and the person is a bare first name 'Peng' printed as Peng Wang on a paper; no official page read. Fix: resolve to a school list entry (likely Energy and Power Engineering or Mechanics) with an official page, else drop.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Wang, Chao",
+   "verdict": "pass",
+   "evidence": "https://oei.hust.edu.cn/szdw/wbygdjcx.htm | read: '王超' | OEI faculty list prints the name; ORCID school agrees per row note. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Wei Wang",
+   "verdict": "pass",
+   "evidence": "https://eic.hust.edu.cn/xygk/szdw/txgcx.htm | read: '王巍' | EIC communications department list prints the name; ORCID school agrees per row note. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Yan Dong",
+   "verdict": "pass",
+   "evidence": "https://eic.hust.edu.cn/xygk/szdw/txgcx.htm | read: '董燕' | EIC list prints the name; own bio also names the school per row note. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Yang Zhou",
+   "verdict": "fail",
+   "evidence": "https://orcid.org/0000-0002-8921-312X/affiliationGroups.json | quote 'School of Electronic Information and Communications' | Only a self-stated ORCID record (job 2017-12 to 2019-03, not read live: orcid.org is off limits), no official HUST page or own page; Yang Zhou is a very common name. Fix: official or archived EIC list naming the person, else fail.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "Zeyu Gong",
+   "verdict": "pass",
+   "evidence": "https://mse.hust.edu.cn/szdw/jsml/jsml/qb.htm | read: '龚泽宇' | Mechanical school list prints the name; ORCID names a lab hosted by that school. (page re-read; name present).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "万琳",
+   "verdict": "fail",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/fjs.htm | the list is headed 外聘教师 and prints 万琳 there | 万琳 appears only under the external-appointment (外聘) list of the cyber school, i.e. adjunct, not a home. Fix: home must be her own school's list; not Cyber Science.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "万继光",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20200215115416id_/http://www.cs.hust.edu.cn:80/szdw/szll/1.htm | read: '万继光 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "于东晓",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20190919050908id_/http://www.cs.hust.edu.cn:80/szdw/szll/4.htm | read: '于东晓 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "付才",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm | read: '付才 ... 教授' | Name printed in 学院教师 (own faculty) block of the cyber school list; I read the page and the person is a regular title-holder there, matching recorded home School of Cyber Science and Engineering (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "代玥玥",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230308072841id_/http://cse.hust.edu.cn/szdw/fjs.htm | read: '代玥玥 ... 副教授' | Name printed in 学院教师 (own faculty) block of the cyber school list; I read the page and the person is a regular title-holder there, matching recorded home School of Cyber Science and Engineering (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "何琨",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20211205113725id_/http://cs.hust.edu.cn/szdw/szll.htm | read: '何琨 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "余林琛 [HUST source e89daa9b6392]",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230308072841id_/http://cse.hust.edu.cn/szdw/fjs.htm | read: '余林琛 ... 副教授' | Name printed in 学院教师 (own faculty) block of the cyber school list; I read the page and the person is a regular title-holder there, matching recorded home School of Cyber Science and Engineering (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "余辰",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20200215113756id_/http://www.cs.hust.edu.cn:80/szdw/szll/3.htm | read: '余辰 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "凌贺飞",
+   "verdict": "fail",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm | read: '凌贺飞' under 外聘教师; but https://web.archive.org/web/20210619154459id_/http://cs.hust.edu.cn/szdw/szll/mts.htm prints '凌贺飞 教授' | Cyber entry is adjunct; CS list shows the real home. Fix: School of Computer Science and Technology (计算机科学与技术学院).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "刘宏",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210619154459id_/http://cs.hust.edu.cn/szdw/szll/mts.htm | read: '刘宏 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "刘芳",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index? | read: '刘芳 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "吴俊军",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230308072841id_/http://cse.hust.edu.cn/szdw/fjs.htm | read: '吴俊军 ... 副教授' | Name printed in 学院教师 (own faculty) block of the cyber school list; I read the page and the person is a regular title-holder there, matching recorded home School of Cyber Science and Engineering (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "周功业",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index? | read: '周功业 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "周潘",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm | read: '周潘 ... 教授' | Name printed in 学院教师 (own faculty) block of the cyber school list; I read the page and the person is a regular title-holder there, matching recorded home School of Cyber Science and Engineering (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "宋恩民",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210619154459id_/http://cs.hust.edu.cn/szdw/szll/mts.htm | read: '宋恩民 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "徐丽萍",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210619163101id_/http://cs.hust.edu.cn/szdw/szll/6.htm | read: '徐丽萍 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "李剑军",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210619144225id_/http://cs.hust.edu.cn/szdw/szll/sjs.htm | read: '李剑军 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "李国徽",
+   "verdict": "fail",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm | read: '李国徽' under 外聘教师; but https://web.archive.org/web/20210619144225id_/http://cs.hust.edu.cn/szdw/szll/sjs.htm prints '李国徽 教授' | Cyber entry is adjunct; the CS school list shows the real home. Fix: School of Computer Science and Technology (计算机科学与技术学院).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "李珍",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230308072841id_/http://cse.hust.edu.cn/szdw/fjs.htm | read: '李珍 ... 副教授' | Name printed in 学院教师 (own faculty) block of the cyber school list; I read the page and the person is a regular title-holder there, matching recorded home School of Cyber Science and Engineering (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "林安",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index? | read: '林安 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "柯昌剑",
+   "verdict": "fail",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm | read: '柯昌剑' under the 外聘教师 block (after 于俊清 尤新革), the live page now has a separate 兼职教师 section | Listed in the cyber school as externally appointed, i.e. adjunct/courtesy, not a home. Fix: the person's own school list (not Cyber Science); no source read here gives it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "潘鹏",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210619144225id_/http://cs.hust.edu.cn/szdw/szll/sjs.htm | read: '潘鹏 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "王桦",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20200215115416id_/http://www.cs.hust.edu.cn:80/szdw/szll/1.htm | read: '王桦 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "王海卫",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20200215115416id_/http://www.cs.hust.edu.cn:80/szdw/szll/1.htm | read: '王海卫 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "石宣化",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20211205113725id_/http://cs.hust.edu.cn/szdw/szll.htm | read: '石宣化 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "秦磊华",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210619154813id_/http://cs.hust.edu.cn/szdw/szll/ccs.htm | read: '秦磊华 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "章勤",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20180315120623id_/http://cs.hust.edu.cn:80/teacher/index? | read: '章勤 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "胡侃",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20211205113725id_/http://cs.hust.edu.cn/szdw/szll.htm | read: '胡侃 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "胡汉平",
+   "verdict": "fail",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm | read: '胡汉平' under the 外聘教师 block (after 于俊清 尤新革), the live page now has a separate 兼职教师 section | Listed in the cyber school as externally appointed, i.e. adjunct/courtesy, not a home. Fix: the person's own school list (not Cyber Science); no source read here gives it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "许贵平",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210619163101id_/http://cs.hust.edu.cn/szdw/szll/6.htm | read: '许贵平 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "谢夏",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20200215113756id_/http://www.cs.hust.edu.cn:80/szdw/szll/3.htm | read: '谢夏 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "谭志虎",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20200205193418id_/http://www.cs.hust.edu.cn:80/szdw/szll/2.htm | read: '谭志虎 ... 教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "赵贻竹",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230308072841id_/http://cse.hust.edu.cn/szdw/fjs.htm | read: '赵贻竹 ... 副教授' | Name printed in 学院教师 (own faculty) block of the cyber school list; I read the page and the person is a regular title-holder there, matching recorded home School of Cyber Science and Engineering (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "邓磊",
+   "verdict": "fail",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm | read: '邓磊' under the 外聘教师 block (after 于俊清 尤新革), the live page now has a separate 兼职教师 section | Listed in the cyber school as externally appointed, i.e. adjunct/courtesy, not a home. Fix: the person's own school list (not Cyber Science); no source read here gives it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "邓贤君",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230308072835id_/http://cse.hust.edu.cn/szdw/js.htm | read: '邓贤君 ... 教授' | Name printed in 学院教师 (own faculty) block of the cyber school list; I read the page and the person is a regular title-holder there, matching recorded home School of Cyber Science and Engineering (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  },
+  {
+   "name": "陈加忠",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20210619154813id_/http://cs.hust.edu.cn/szdw/szll/ccs.htm | read: '陈加忠 ... 副教授' | Name printed in the CS school 师资力量 table with a title column; I read the page and the person is a regular title-holder there, matching recorded home School of Computer Science and Technology (2016-2026 span plausible from the capture year).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-audit-hust-homes-r1",
+   "seed": "10cbcee6b719",
+   "sample_hash": "a850603bc189059c"
+  }
+ ],
+ "reviewed_at": "2026-12-23T15:36:15Z"
 }
