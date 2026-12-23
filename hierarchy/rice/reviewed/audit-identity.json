@@ -1,0 +1,29 @@
+{
+ "school": "rice",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-23T01:09:34Z",
+ "seed": "53427a23d71c",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "Scott Cutler": "3bf9a05cfd6f93bf"
+ },
+ "sample": [
+  "Scott Cutler"
+ ],
+ "sample_hash": "dd3e0c645275d796",
+ "reviewer": "claude-s5-1222-rev-rice-identity",
+ "verdicts": [
+  {
+   "name": "Scott Cutler",
+   "verdict": "pass",
+   "evidence": "Read local DBLP persons dump for rice (schools/rice/raw/dblp-dump-persons-school.json.gz): only 'Cutler' names are Harvey Cutler and William Cutler (a Tiwari-lab student coauthor, ORCID 0009-0003-4900-0853), no 'Scott Cutler'/'Scott E. Cutler'. derived/oa-author-stats.json.gz: no 'Cutler' string at all. openalex-sweep.sqlite pages: scanned every authorship, no author named Scott/S. Cutler (any affiliation). Nothing found that is this PI; no in-window Rice paper attributable. Did not re-read the Rice faculty pages (appointment text taken from the row).",
+   "fixed": false,
+   "reviewed_by": "claude-s5-1222-rev-rice-identity",
+   "seed": "53427a23d71c",
+   "sample_hash": "dd3e0c645275d796"
+  }
+ ],
+ "reviewed_at": "2026-12-23T01:10:41Z"
+}
