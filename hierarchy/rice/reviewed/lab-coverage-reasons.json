@@ -12,8 +12,8 @@
    ]
   },
   "students": {
-   "code": "primary_source_access_gap",
-   "why": "Rice CS/ECE professor (listed 2016-2026). His personal pages (home, research, bio, publications, activities) list no students; the Monarch group site www.monarch.cs.rice.edu that held members hangs on every live fetch and the Internet Archive was offline on 2026-12-23 (retry queued). No Rice thesis 2016-2026 names him as advisor.",
+   "code": "sources_exhausted",
+   "why": "Rice CS/ECE professor (listed 2016-2026). His personal pages (home, research, bio, publications, activities) list no students. The Monarch group site www.monarch.cs.rice.edu hangs on every live fetch; its archived copies (Wayback retry 2026-12-23) are a home page last modified Aug 2014 and a people.html captured 2015-09-12 that is a copy of a 2004 page, the only people capture returned for 2016-2020, so no in-window member list exists. No Rice thesis 2016-2026 names him as advisor.",
    "reviewed_at": "2026-12-23",
    "reviewed_by": "claude-s6-1222",
    "sources_checked": [
@@ -22,7 +22,9 @@
     "https://www.cs.rice.edu/~dbj/research.html (research page (Monarch group; no members list))",
     "https://www.cs.rice.edu/~dbj/bio.html (bio)",
     "https://www.cs.rice.edu/~dbj/pubs.html (publications)",
-    "https://www.cs.rice.edu/~dbj/activities.html (activities)"
+    "https://www.cs.rice.edu/~dbj/activities.html (activities)",
+    "https://web.archive.org/web/20160403195248id_/http://www.monarch.cs.rice.edu/ (Monarch home, Wayback 2016-04-03, last modified Aug 2014; sha256 6a834e12fe79b9d90733057e1f34e39b032eafda5fc092a29baaf27df4dd1408)",
+    "https://web.archive.org/web/20150912135044id_/http://www.monarch.cs.rice.edu/people.html (Monarch people.html, Wayback 2015-09-12, copy of a 2004 page; sha256 2c6aaee60e62356b03fca067fbdba335fcc66152092da2c156f3f8dc9c8c7543)"
    ]
   }
  },
@@ -40,7 +42,7 @@
   },
   "students": {
    "code": "primary_source_access_gap",
-   "why": "Joint-appointment professor listed on the Rice CS faculty page 2016-2018 only. His business.rice.edu person page is refused by our fetcher (robots/AI opt-out/blocked; not worked around); profiles.rice.edu returns 404; no homepage; Internet Archive offline on 2026-12-23 (retry queued). No Rice thesis 2016-2026 names him as advisor.",
+   "why": "Joint-appointment professor listed on the Rice CS faculty page 2016-2018 only. His business.rice.edu person page is refused by our fetcher (not worked around; owner decided 2026-12-23 not to use archived copies of that host either); profiles.rice.edu returns 404; no homepage; no other Rice page, live or archived, names his students. No Rice thesis 2016-2026 names him as advisor.",
    "reviewed_at": "2026-12-23",
    "reviewed_by": "claude-s6-1222",
    "sources_checked": [
@@ -213,13 +215,14 @@
  "Guodong Pang": {
   "students": {
    "code": "primary_source_access_gap",
-   "why": "Rice CMOR professor. His Rice profile lists no students; his research site www.cmor-faculty.rice.edu/~gp36/ first failed to respond and is now refused by our fetcher (not worked around); Internet Archive offline on 2026-12-23 (retry queued). No Rice thesis 2016-2026 names him as advisor.",
+   "why": "Rice CMOR professor. His Rice profile lists no students; his research site www.cmor-faculty.rice.edu/~gp36/ first failed to respond and is now refused by our fetcher (not worked around; owner decided 2026-12-23 not to use archived copies of it either). The archived CMOR graduate-students page (Wayback 2022-12-06) lists professional-master students with no adviser. No Rice thesis 2016-2026 names him as advisor.",
    "reviewed_at": "2026-12-23",
    "reviewed_by": "claude-s6-1222",
    "sources_checked": [
     "Rice ETD repository (repository.rice.edu DSpace REST), all 3,234 graduate theses dated 2016-2026, dc.contributor.advisor field: none names this PI",
     "https://profiles.rice.edu/faculty/guodong-pang (Rice profile, no students)",
-    "https://www.cmor-faculty.rice.edu/~gp36/ (research site: fetch failed status -1 (host unreachable))"
+    "https://www.cmor-faculty.rice.edu/~gp36/ (research site: fetch failed status -1 (host unreachable))",
+    "https://web.archive.org/web/20221206135530id_/https://cmor.rice.edu/people/graduate-students (CMOR graduate students, Wayback 2022-12-06, no adviser named; sha256 5564a32b36a6f2c27d6ecc41d242dc6e5aae7d3bfce75a3850612e905c05f304)"
    ]
   }
  }
