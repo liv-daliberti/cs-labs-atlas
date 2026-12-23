@@ -245,7 +245,20 @@
     "quote": "Information Studies"
    }
   ],
-  "why_home_department": "2021-22 UCLA General Catalog (registrar PDF): 'Anne J. Gilliland-Swetland, PhD' is listed on the Information Studies department roster (heading 216 characters above the row); 2026-12-05 re-read of the stored catalog text, latest 2016-2026 listing of the person."
+  "why_home_department": "2021-22 UCLA General Catalog (registrar PDF): 'Anne J. Gilliland-Swetland, PhD' is listed on the Information Studies department roster (heading 216 characters above the row); 2026-12-05 re-read of the stored catalog text, latest 2016-2026 listing of the person.",
+  "openalex": [
+   "https://openalex.org/A5075849118"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5075849118 carries ORCID 0000-0002-4897-7780, the ORCID on her DBLP person 78/1918 ('Anne J. Gilliland-Swetland' / 'Anne J. Gilliland', note UCLA); it holds 24 UCLA-affiliated works 2016-2025 bylined 'Anne J. Gilliland | Department of Information Studies University of California, Los Angeles'. She publishes as Gilliland, so name matching on the census name found none.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4411285895",
+    "sha256": "0446d030e6ee64e19c45ac95a4d77f1bba8b8f844e6d4535725ed771fb1878c5",
+    "quote": "Anne J. Gilliland | Department of Information Studies University of California , Los Angeles",
+    "observed": "2025-01-01",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Brett Thomas Lopez": {
   "home_department": "Mechanical and Aerospace Engineering",
@@ -508,7 +521,66 @@
     "quote": "Mechanical and Aerospace Engineering"
    }
   ],
-  "why_home_department": "2021-22 UCLA General Catalog (registrar PDF): 'Yong Chen, PhD' is listed on the Mechanical and Aerospace Engineering department roster (heading 441 characters above the row); 2026-12-05 re-read of the stored catalog text, latest 2016-2026 listing of the person."
+  "why_home_department": "2021-22 UCLA General Catalog (registrar PDF): 'Yong Chen, PhD' is listed on the Mechanical and Aerospace Engineering department roster (heading 441 characters above the row); 2026-12-05 re-read of the stored catalog text, latest 2016-2026 listing of the person.",
+  "dblp_drop": [
+   "https://dblp.org/pid/67/6351-11"
+  ],
+  "orcid_drop": [
+   "0000-0002-0279-9405"
+  ],
+  "why_dblp_drop": "claude-s5-1222 2026-12-23: the addition bound DBLP 67/6351-11 ('Yong Chen 0011'), whose record names University of Maryland ESSIC and Colorado State CIRA (satellite sounder calibration, e.g. 'Reprocessing of Suomi NPP CrIS sensor data records'), with ORCID 0000-0002-0279-9405. The UCLA listing is 'Yong Chen, PhD' in Mechanical and Aerospace Engineering; that person is DBLP 67/6351-29 (below). 67/6351-11 and its ORCID are dropped for this PI.",
+  "dblp": [
+   "https://dblp.org/pid/67/6351-29"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/67/6351-29",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/67/6351-29)",
+    "sha256": "95507a7898abaf724831d217f115e3660a665146b3e58c098db6d0757a8a9949",
+    "quote": "Yong Chen 0029 | affiliation University of California, Department of Electrical and Computer Engineering / Department of Mechanical and Aerospace Engineering / Department of Materials Science and Engineering, Los Angeles, CA, USA | url https://orcid.org/0000-0002-4846-7131"
+   }
+  ],
+  "why_dblp": "67/6351-29 names UCLA's Electrical and Computer Engineering, Mechanical and Aerospace Engineering and Materials Science departments and links ORCID 0000-0002-4846-7131, the ORCID of OpenAlex A5100454403 whose UCLA works (2019-2025, synaptic resistors and neuromorphic circuits) match the record's titles, e.g. 'Self-Programming Synaptic Resistor Circuit' (2021).",
+  "dblp_identity_review": {
+   "pi": "Yong Chen",
+   "school": "ucla",
+   "dblp_pids": [
+    "67/6351-29"
+   ],
+   "dblp_names": [
+    "Yong Chen 0029"
+   ],
+   "route": "affiliation_and_orcid_match",
+   "evidence": [
+    {
+     "pid": "67/6351-29",
+     "verdict": "this PI",
+     "records": 4
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Yong Chen')"
+  },
+  "orcid": [
+   "0000-0002-4846-7131"
+  ],
+  "why_orcid": "2026-12-23 (claude-s5-1222): linked from DBLP 67/6351-29 (UCLA ECE/MAE/MSE) and carried by OpenAlex A5100454403 on his UCLA works.",
+  "openalex": [
+   "https://openalex.org/A5100454403"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5100454403 (ORCID 0000-0002-4846-7131) holds 13 UCLA-affiliated works 2019-2025, e.g. 'HfZrO-based synaptic resistor circuit' (2025) bylined 'Yong Chen | Departments of Materials Science and Engineering, Mechanical and Aerospace Engineering, Electrical and Computer Engineering'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4408029997",
+    "sha256": "cee7ab9ea4f51288a7dfad9bb9bd02f0c3045e1dfb773710ede177e7b5a894c8",
+    "quote": "Yong Chen | Departments of Materials Science and Engineering, Mechanical and Aerospace Engineering, Electrical and Computer Engineering, California NanoSystems Institute, University of California, Los Angeles, Los Angeles, CA 90095, USA",
+    "observed": "2025-02-28",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Dennis Hong": {
   "home_department": "Mechanical and Aerospace Engineering",
@@ -906,7 +978,63 @@
     "quote": "Sociology"
    }
   ],
-  "why_home_department": "2021-22 UCLA General Catalog (registrar PDF): 'Jacob G. Foster, PhD' is listed on the Sociology department roster (heading 1890 characters above the row); 2026-12-05 re-read of the stored catalog text, latest 2016-2026 listing of the person."
+  "why_home_department": "2021-22 UCLA General Catalog (registrar PDF): 'Jacob G. Foster, PhD' is listed on the Sociology department roster (heading 1890 characters above the row); 2026-12-05 re-read of the stored catalog text, latest 2016-2026 listing of the person.",
+  "dblp": [
+   "https://dblp.org/pid/86/8910"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/86/8910",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/86/8910)",
+    "sha256": "f96360203aaef9696f349a1578da0879992835f95b42c6fcf138fddc9849b2de",
+    "quote": "Jacob G. Foster / Jacob Gates Foster"
+   }
+  ],
+  "why_dblp": "86/8910 is the only DBLP person named Jacob G. Foster (11 records 2010-2022, science of science and computational sociology, e.g. 'Reduced, Reused and Recycled: The Life of a Dataset' 2021), matching the UCLA Sociology professor listed 2016-2021.",
+  "dblp_identity_review": {
+   "pi": "Jacob G. Foster",
+   "school": "ucla",
+   "dblp_pids": [
+    "86/8910"
+   ],
+   "dblp_names": [
+    "Jacob G. Foster / Jacob Gates Foster"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "86/8910",
+     "verdict": "this PI",
+     "records": 11
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Jacob G. Foster')"
+  },
+  "openalex": [
+   "https://openalex.org/A5007362138",
+   "https://openalex.org/A5102751534"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): Two OpenAlex ids carry his UCLA Sociology works: A5007362138 (20 UCLA works 2018-2024, e.g. 2024 bylined 'Jacob Gates Foster | Department of Sociology, University of California, Los Angeles') and A5102751534 (5 UCLA works, e.g. 'What Makes Inventions Become Traditions?' 2022 bylined 'Jacob G. Foster | Department of Sociology, University of California, Los Angeles').",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4390878858",
+    "sha256": "a28d63976cb5ffa2939608be2369537db8d71e3409610fca1ab41a454733630a",
+    "quote": "Jacob Gates Foster | Department of Sociology, University of California, Los Angeles (UCLA), Los Angeles, CA 90095, USA",
+    "observed": "2024-01-15",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4281480909",
+    "sha256": "72239422705eff4826517acf5a3b3c584f79537d1575a39e1ca0e51a7cdf6c7a",
+    "quote": "Jacob G. Foster | Department of Sociology, University of California, Los Angeles, California, USA",
+    "observed": "2022-10-24",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Panagiotis D. Christofides": {
   "home_department": "Chemical and Biomolecular Engineering",
@@ -1061,5 +1189,285 @@
   "gap_ladder": {
    "2025": "step 3: General Catalog 2025-26 Anthropology roster (rendered 2026-12-10), Professors: \"P. Jeffrey Brantingham, PhD\""
   }
+ },
+ "C.-K. Ken Yang": {
+  "dblp": [
+   "https://dblp.org/pid/57/3101"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/57/3101",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/57/3101)",
+    "sha256": "99b133e08db437891eb01274bc8e62cc26e89acb198906fcee2965875d5ec449",
+    "quote": "Chih-Kong Ken Yang"
+   }
+  ],
+  "why_dblp": "57/3101 'Chih-Kong Ken Yang' (97 records, 1996-2026) is one career in high-speed mixed-signal circuits and serial links; its 2026 record 'A 6-bit 2.15-GS/s 1.05-mW Flash-Assisted Time-Domain ADC' is the work OpenAlex A5088500459 credits to 'Chih-Kong Ken Yang | University of California, Electrical and Computer Engineering Department, Los Angeles'.",
+  "dblp_identity_review": {
+   "pi": "C.-K. Ken Yang",
+   "school": "ucla",
+   "dblp_pids": [
+    "57/3101"
+   ],
+   "dblp_names": [
+    "Chih-Kong Ken Yang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "57/3101",
+     "verdict": "this PI",
+     "records": 97
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'C.-K. Ken Yang')"
+  },
+  "openalex": [
+   "https://openalex.org/A5088500459"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5088500459 (ORCID 0000-0002-2993-7724) holds 28 UCLA-affiliated works 2017-2026 in mixed-signal circuits, e.g. the 2026 ADC paper bylined 'Chih-Kong Ken Yang | University of California, Electrical and Computer Engineering Department'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7165171596",
+    "sha256": "a92a1dbfdab39138428eabb41769d1730e3b8bd2e972052db3f447975474690a",
+    "quote": "Chih-Kong Ken Yang | University of California,Electrical and Computer Engineering Department,Los Angeles,CA,USA,90095",
+    "observed": "2026-05-24",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Choi-Jui Hsieh": {
+  "dblp": [
+   "https://dblp.org/pid/14/2770"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/14/2770",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/14/2770)",
+    "sha256": "a1303790b80f915b9789a8f2c69d8f9c11fd02b87658326fb411806a7dc22d4f",
+    "quote": "Cho-Jui Hsieh | url https://orcid.org/0000-0002-3520-9627"
+   }
+  ],
+  "why_dblp": "The census row spells the name 'Choi-Jui'; the PI is Cho-Jui Hsieh. 14/2770 is the only DBLP person of that name (501 records, machine learning) and links ORCID 0000-0002-3520-9627, the ORCID OpenAlex A5010841999 carries on his UCLA Computer Science works.",
+  "dblp_identity_review": {
+   "pi": "Choi-Jui Hsieh",
+   "school": "ucla",
+   "dblp_pids": [
+    "14/2770"
+   ],
+   "dblp_names": [
+    "Cho-Jui Hsieh"
+   ],
+   "route": "orcid_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "14/2770",
+     "verdict": "this PI",
+     "records": 501
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Choi-Jui Hsieh')"
+  },
+  "openalex": [
+   "https://openalex.org/A5010841999"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5010841999 (ORCID 0000-0002-3520-9627, also on DBLP 14/2770) holds 206 UCLA-affiliated works 2018-2026, e.g. 2026 bylined 'Cho-Jui Hsieh | Computer Science Department University of California Los Angeles'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4416378049",
+    "sha256": "b404c1d81dfdef3ebd179b624d371eeefbe3e70291a56d9cc2c880733dff8b54",
+    "quote": "Cho‐Jui Hsieh | Computer Science Department University of California  Los Angeles CA USA",
+    "observed": "2026-04-22",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Remy Wang": {
+  "dblp": [
+   "https://dblp.org/pid/185/9964"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/185/9964",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/185/9964)",
+    "sha256": "7266c567c0a4ea813c8ec5de308df17a1de83a591acf3c1020ba08b68cb5db8a",
+    "quote": "Yisu Remy Wang | url https://orcid.org/0000-0002-6887-9395"
+   }
+  ],
+  "why_dblp": "185/9964 'Yisu Remy Wang' (36 records 2016-2026, databases and equality saturation) links ORCID 0000-0002-6887-9395, the ORCID of OpenAlex A5042994585, whose works carry 'Yisu Remy Wang | University of California Los Angeles'.",
+  "dblp_identity_review": {
+   "pi": "Remy Wang",
+   "school": "ucla",
+   "dblp_pids": [
+    "185/9964"
+   ],
+   "dblp_names": [
+    "Yisu Remy Wang"
+   ],
+   "route": "orcid_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "185/9964",
+     "verdict": "this PI",
+     "records": 36
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Remy Wang')"
+  },
+  "openalex": [
+   "https://openalex.org/A5042994585"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5042994585 (ORCID 0000-0002-6887-9395) holds 8 UCLA-affiliated works 2024-2026 bylined 'Yisu Remy Wang | University of California Los Angeles', matching his 2024-2026 UCLA listing.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3117137355",
+    "sha256": "b287913da819947f27a2c032cafdace301e24de08d62045f28253c1a01893dc3",
+    "quote": "Yisu Remy Wang | University of California Los Angeles, Los Angeles, CA, USA",
+    "observed": "2026-07-29",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Yangruibo Robin Ding": {
+  "dblp": [
+   "https://dblp.org/pid/273/4276"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/273/4276",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/273/4276)",
+    "sha256": "49a8494e1f87d0c93c94b91665ac2d757033fbab6e04def03a2853f117cd10a3",
+    "quote": "Yangruibo Ding"
+   }
+  ],
+  "why_dblp": "273/4276 is the only DBLP person named Yangruibo Ding (39 records 2020-2026, code LLMs and software engineering); its 2026 records 'OpenSage' and 'SWE-Spot' are works OpenAlex credits to 'Yangruibo Ding | UC Los Angeles'.",
+  "dblp_identity_review": {
+   "pi": "Yangruibo Robin Ding",
+   "school": "ucla",
+   "dblp_pids": [
+    "273/4276"
+   ],
+   "dblp_names": [
+    "Yangruibo Ding"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "273/4276",
+     "verdict": "this PI",
+     "records": 39
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Yangruibo Robin Ding')"
+  },
+  "openalex": [
+   "https://openalex.org/A5064527453"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5064527453 (ORCID 0000-0003-3224-6876) holds 'OpenSage: Self-programming Agent Generation Engine' (2026) bylined 'Ding, Yangruibo | UC Los Angeles', also on DBLP 273/4276.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7130700849",
+    "sha256": "5cf0fabca9ae22f382f26eb3764bfda9c7082656116fd99bd2f30bbdbf94b9a2",
+    "quote": "Ding, Yangruibo | UC Los Angeles ",
+    "observed": "2026-09-29",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Yuzhe Yang": {
+  "dblp": [
+   "https://dblp.org/pid/213/0962-3"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/213/0962-3",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/213/0962-3)",
+    "sha256": "a779ad082dc21e6b7334f1ae237c5a2fea888e107f08c4c352b387f7a6346b2a",
+    "quote": "Yuzhe Yang 0003 | affiliation University of California at Los Angeles, CA, USA | url https://orcid.org/0000-0002-7634-8295"
+   }
+  ],
+  "why_dblp": "Of the numbered DBLP persons named Yuzhe Yang, 213/0962-3 is the one whose record names UCLA (and MIT before it) and links ORCID 0000-0002-7634-8295, the ORCID of OpenAlex A5036229509 whose 2025-2026 works carry UCLA. 213/0962-1 is OPPO Research Shanghai and the unnumbered 213/0962 pools others; neither is bound.",
+  "dblp_identity_review": {
+   "pi": "Yuzhe Yang",
+   "school": "ucla",
+   "dblp_pids": [
+    "213/0962-3"
+   ],
+   "dblp_names": [
+    "Yuzhe Yang 0003"
+   ],
+   "route": "affiliation_and_orcid_match",
+   "evidence": [
+    {
+     "pid": "213/0962-3",
+     "verdict": "this PI",
+     "records": 58
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Yuzhe Yang')"
+  },
+  "openalex": [
+   "https://openalex.org/A5036229509"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5036229509 (ORCID 0000-0002-7634-8295, also on DBLP 213/0962-3) holds 18 UCLA-affiliated works 2025-2026, e.g. 'Overview of the CXR-LT 2026 Challenge' bylined 'Yuzhe Yang | University of California, Los Angeles'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7131718075",
+    "sha256": "0261bd7d9f845129db76b229ace6744fea56946b45b405c521bc2efdb1161c1a",
+    "quote": "Yuzhe Yang | University of California,Los Angeles",
+    "observed": "2026-04-08",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Eliezer M. Gafni": {
+  "openalex": [
+   "https://openalex.org/A5031972040"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5031972040 carries ORCID 0009-0008-6799-2784, the ORCID on his DBLP person g/EliGafni ('Eli Gafni', note UCLA); it holds 26 UCLA-affiliated works 2016-2026 in distributed computing, e.g. 'How Exhaustive Does an Extension-Based Proof Need to Be?' bylined 'Gafni, Eli | University of California, Los Angeles'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7118430415",
+    "sha256": "caaef032f4858cd800e77fdc00cfa69d0c8bad33660a997fb4343aac9dc3eea4",
+    "quote": "Gafni, Eli | University of California, Los Angeles, CA, USA",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Christopher J. Lee": {
+  "openalex": [
+   "https://openalex.org/A5039950841"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5039950841 holds 'Error-Discovery Learning Boosts Student Engagement and Performance, while Reducing Student Attrition in a Bioinformatics Course' (2018) bylined 'Christopher J. Lee | Department of Chemistry and Biochemistry, University of California, Los Angeles', the department his DBLP person 44/4095 names; it is his UCLA work inside the 2017-2019 listing. DBLP 44/4095's 2023-2026 HCI records look like a different Christopher J. Lee and give no UCLA work.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2883430638",
+    "sha256": "e87b5a44de56826d820058964705b5615c14d02b58cfaf1bcd480157cd4d4bb5",
+    "quote": "Christopher J. Lee | Department of Chemistry and Biochemistry, University of California, Los Angeles, Los Angeles, CA 90095",
+    "observed": "2018-07-24",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/ucla/raw/school-captures.sqlite live"
+   }
+  ]
  }
 }
