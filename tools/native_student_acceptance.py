@@ -12,6 +12,8 @@ import json
 import os
 from pathlib import Path
 import random
+import re
+from urllib.parse import urlsplit
 
 import atlas_paths as P
 
@@ -101,7 +103,9 @@ def certified(school, run_dir, binds):
 def source_prerequisites(state):
     for number in range(6):
         gate = (state.get('gates') or {}).get(str(number)) or {}
-        if gate.get('gate') != 'pass' or gate.get('open') or gate.get('waived_items') or gate.get('waiver'):
+        if (gate.get('gate') != 'pass' or type(gate.get('open')) is not int or gate['open'] != 0
+                or gate.get('items') != [] or gate.get('unwaived_items') != []
+                or gate.get('waived_items') or gate.get('waiver')):
             raise ValueError('Certified native stages0-5 must pass without waivers')
 
 
@@ -252,6 +256,16 @@ def validate_draw(school, drawn, binds, rows):
         raise ValueError('Native acceptance fixed sample or full facts changed')
 
 
+def source_url(value):
+    if not isinstance(value, str) or any(ch.isspace() or ord(ch) < 32 for ch in value):
+        return False
+    try:
+        parsed = urlsplit(value)
+        return parsed.scheme in ('http', 'https') and bool(parsed.hostname)
+    except ValueError:
+        return False
+
+
 def review_result(drawn, spec, *, check_originals=True):
     reviewer, filler = spec.get('reviewer'), spec.get('filled_by')
     if not all(isinstance(x, str) and x.strip() for x in (reviewer, filler)):
@@ -288,8 +302,8 @@ def review_result(drawn, spec, *, check_originals=True):
         if not isinstance(originals, list) or (not originals and 'hold' not in (verdict['membership'], verdict['role_year'])):
             raise ValueError('Readable original bindings are required; unavailable sources remain held')
         for original in originals:
-            if (not isinstance(original, dict) or not isinstance(original.get('url'), str) or not original['url'].strip()
-                    or not isinstance(original.get('sha256'), str) or len(original['sha256']) != 64
+            if (not isinstance(original, dict) or not source_url(original.get('url'))
+                    or not isinstance(original.get('sha256'), str) or not re.fullmatch('[0-9a-f]{64}', original['sha256'])
                     or not isinstance(original.get('path'), str) or not original['path']):
                 raise ValueError('Original source URL, path and SHA256 are required')
             if check_originals and file_hash(original['path']) != original['sha256']:

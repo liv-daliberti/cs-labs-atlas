@@ -33,7 +33,7 @@ def candidate(tmp_path, monkeypatch):
                  for name in ('students.json', 'pis.json')}
     state = dict(status='review_ready', ready_for_reviews=True, job='123', slurm=['123', 'COMPLETED', '0:0'],
                  phase_names=['build', 'diagnose', 'students'], phases=['build', 'diagnose', 'students'], artifacts=artifacts,
-                 gates={str(i): dict(gate='pass', open=0, waived_items=[]) for i in range(6)})
+                 gates={str(i): dict(gate='pass', open=0, items=[], unwaived_items=[], waived_items=[]) for i in range(6)})
     C.write(directory / 'state.json', state)
     monkeypatch.setattr(C, 'validate_seal', lambda school, run_dir: seal)
     monkeypatch.setattr(C, 'private_stage06_outputs', lambda school: None)
@@ -85,11 +85,14 @@ def test_uncertified_or_failed_producer_cannot_draw(candidate, status):
     assert not N.ledger_path('cambridge').exists()
 
 
-@pytest.mark.parametrize('failure', ['missing', 'fail', 'waiver'])
+@pytest.mark.parametrize('failure', ['missing', 'fail', 'waiver', 'missing_open', 'unwaived', 'items'])
 def test_native_kind_cannot_waive_source_prerequisites(candidate, failure):
     state = candidate['state']
     if failure == 'missing': state['gates'].pop('5')
     elif failure == 'fail': state['gates']['5']['gate'] = 'fail'
+    elif failure == 'missing_open': state['gates']['5'].pop('open')
+    elif failure == 'unwaived': state['gates']['5']['unwaived_items'] = ['Unresolved source finding']
+    elif failure == 'items': state['gates']['5']['items'] = ['Contradictory visible finding']
     else: state['gates']['5']['waiver'] = 'not permitted'
     C.write(candidate['directory'] / 'state.json', state)
     with pytest.raises(ValueError, match='stages0-5'):
@@ -128,6 +131,26 @@ def test_sample_source_or_draw_mutations_fail_closed(candidate, change):
     with pytest.raises((ValueError, OSError)):
         N.record(spec)
     assert len(N.load('cambridge')['events']) == 1
+
+
+@pytest.mark.parametrize('url', ['', 'not-a-url', 'ftp://owned.example/file', 'file:///retained/file',
+                                 'http:/missing-host', 'https://', 'https://bad host/file',
+                                 '\nhttps://owned.example/file', 'https://[broken'])
+def test_source_bindings_require_real_http_url_and_hostname(candidate, url):
+    sample = drawn(candidate)
+    spec = review(candidate, sample)
+    spec['verdicts'][0]['originals'][0]['url'] = url
+    with pytest.raises(ValueError, match='Original source URL'):
+        N.review_result(sample, spec, check_originals=False)
+
+
+@pytest.mark.parametrize('sha', ['A' * 64, 'g' * 64, '0' * 63, '0' * 65])
+def test_source_bindings_require_exact_lowercase_hex_sha(candidate, sha):
+    sample = drawn(candidate)
+    spec = review(candidate, sample)
+    spec['verdicts'][0]['originals'][0]['sha256'] = sha
+    with pytest.raises(ValueError, match='Original source URL'):
+        N.review_result(sample, spec, check_originals=False)
 
 
 def test_error_bars_and_source_correctness_are_separate(candidate):
