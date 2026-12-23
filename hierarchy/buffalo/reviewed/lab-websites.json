@@ -4075,8 +4075,8 @@
   {
    "pi": "Hung Ngo",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.html: ok_wayback; department_listing https://www.cse.buffalo.edu/people/?: ok_wayback; department_listing_link http://www.cse.buffalo.edu/people/?u=hungngo: listed; school_profile https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ngo-hung.html: wayback_only_host; 1 further dated checks retained.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): He left UB in 2017. His own site hung-q-ngo.github.io now describes his post-Buffalo career and names Buffalo only as a past post (2001-2017); his UB CSE address cse.buffalo.edu/~hungngo/ now only says the page has moved there. Two Wayback look-ups for a pre-2018 copy of the CSE page (2026-12-23) timed out, so no Buffalo-era copy of his own site could be read.",
    "audited_at": "2026-12-18T19:48:07+00:00",
    "checks": [
     {
@@ -4141,6 +4141,22 @@
      "via": "department_listing_link",
      "final_url": "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.html",
      "sha256": "27c99250db87f7f0429a2c96f6580dd508e7fd14219f8014d290ef26ec415ae6"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://hung-q-ngo.github.io/",
+     "at": "2026-12-23T03:06:56+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "6e998d517f9408f3b54701ec61b58a1a6a3dd8b4df60f571b9f1fe611b43c430",
+     "quote": "2001-2017: (Assistant → Associate → Full) Professor of Computer Science and Engineering, State University of New York at Buffalo."
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250819002755id_/http://www.cse.buffalo.edu/~hungngo/",
+     "at": "2026-12-23T03:06:56+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "30d93d8bb03cba9bb84e8960f4b686678e69d80a7791e3ae8c75186a97f8f12f",
+     "quote": "The page has moved to: http://hung-q-ngo.github.io/"
     }
    ],
    "places_checked": [
@@ -4154,9 +4170,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "He left UB in 2017. His own site hung-q-ngo.github.io now describes his post-Buffalo career and names Buffalo only as a past post (2001-2017); his UB CSE address cse.buffalo.edu/~hungngo/ now only says the page has moved there. Two Wayback look-ups for a pre-2018 copy of the CSE page (2026-12-23) timed out, so no Buffalo-era copy of his own site could be read.",
+   "review_sources": [
+    {
+     "url": "http://hung-q-ngo.github.io/",
+     "sha256": "6e998d517f9408f3b54701ec61b58a1a6a3dd8b4df60f571b9f1fe611b43c430",
+     "quote": "2001-2017: (Assistant → Associate → Full) Professor of Computer Science and Engineering, State University of New York at Buffalo."
+    },
+    {
+     "url": "https://web.archive.org/web/20250819002755id_/http://www.cse.buffalo.edu/~hungngo/",
+     "sha256": "30d93d8bb03cba9bb84e8960f4b686678e69d80a7791e3ae8c75186a97f8f12f",
+     "quote": "The page has moved to: http://hung-q-ngo.github.io/"
+    }
+   ]
   },
   {
    "pi": "H. R. Rao",
