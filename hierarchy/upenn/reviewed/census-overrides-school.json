@@ -215,7 +215,11 @@
   "primary_unresolved": [
    "Computer and Information Science",
    "Electrical and Systems Engineering"
-  ]
+  ],
+  "no_identity": true,
+  "why_no_identity": "claude-s5-1222 2026-12-23: listed 2016-2026 in CIS (Lecturer, then Practice Associate Professor and Director of the MCIT Online Master's program). The local DBLP dump (dblp-2026-09-01) has no person 'Thomas Farmer'. In the Penn OpenAlex sweep the name has one Penn-bylined work, 'No Benefit for High-Dosage Time Management Interventions in Online Education' (2023), with no author id; its ORCID 0009-0004-8731-1422 is the one OpenAlex A5047606668 carries on a 2022 University of Pittsburgh School of Education paper, so it cannot be tied to this PI. Nothing attributable exists to bind.",
+  "no_papers": true,
+  "why_no_papers": "claude-s5-1222 2026-12-23: a teaching-practice and program-director appointment with no publication record that can be tied to him: no DBLP person and no Penn-affiliated OpenAlex author id under the name 2016-2026."
  },
  "Yoseph Barash": {
   "home_department": "Genetics",
@@ -1417,7 +1421,42 @@
    }
   ],
   "why_home_department": "The Penn Engineering directory marks Mechanical Engineering and Applied Mechanics as the primary unit; Computer and Information Science is a second appointment. (claude-cohort-stage3-1204, 2026-12-08)",
-  "primary_stated": true
+  "primary_stated": true,
+  "dblp": [
+   "https://dblp.org/pid/431/0537"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/431/0537",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/431/0537)",
+    "sha256": "1a5144db433c695c0c7dadcc3e23ceb8c4ea0feae7c1488558f49133d92092d7",
+    "quote": "Rachel Holladay | 2 records 2026"
+   }
+  ],
+  "why_dblp": "431/0537 is the only DBLP person 'Rachel Holladay' (2 records, both 2026, robot planning: 'LENS: LLM-guided Environment Simplification for Planning and Control in Clutter' with Penn's Dinesh Jayaraman and Michael Posa).",
+  "dblp_identity_review": {
+   "pi": "Rachel Holladay",
+   "school": "upenn",
+   "dblp_pids": [
+    "431/0537"
+   ],
+   "dblp_names": [
+    "Rachel Holladay"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "431/0537",
+     "verdict": "this PI",
+     "records": 2
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Rachel Holladay')"
+  }
  },
  "Bogdan Pasaniuc": {
   "home_department": "Medicine",
@@ -2965,6 +3004,480 @@
      "capture_store": "/n/fs/resemble/homogenizing-science/schools/upenn/raw/labpage-audit-captures.sqlite"
     }
    ]
+  },
+  "dblp": [
+   "https://dblp.org/pid/55/7873"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/55/7873",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/55/7873)",
+    "sha256": "0b9e19335fb8e74a4914149ab0daa74e77950a21b05f4ae9b893f27ee68aa08f",
+    "quote": "Z. John Zhang | 21 records 2002-2024"
+   }
+  ],
+  "why_dblp": "55/7873 is the DBLP person 'Z. John Zhang' (21 records 2002-2024, marketing); its 2024 record 'Retail Buyer and Manufacturer Influence' with Upender Subramanian is the work OpenAlex A5069259977 bylines 'Z. John Zhang | The Wharton School'. The namesake 43/6524-11 stays dropped.",
+  "dblp_identity_review": {
+   "pi": "Z. John Zhang",
+   "school": "upenn",
+   "dblp_pids": [
+    "55/7873"
+   ],
+   "dblp_names": [
+    "Z. John Zhang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "55/7873",
+     "verdict": "this PI",
+     "records": 21
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Z. John Zhang')"
+  },
+  "openalex": [
+   "https://openalex.org/A5069259977"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5069259977 (ORCID 0000-0001-5865-7871) holds 15 Penn-affiliated marketing works 2016-2024, e.g. 'Retail Buyer and Manufacturer Influence' (2024) bylined 'Z. John Zhang | The Wharton School, University of Pennsylvania'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4391531469",
+    "sha256": "8143467e1827a79172af95096f7f8d8e411e3f2011a12d01bac5de7134f06e79",
+    "quote": "Z. John Zhang | The Wharton School, University of Pennsylvania, Philadelphia, Pennsylvania 19104",
+    "observed": "2024-02-05",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/upenn/raw/school-captures.sqlite live"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_upenn_z_john_zhang_2016",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-23",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160701193453id_/https://marketing.wharton.upenn.edu/faculty/faculty-list/",
+      "sha256": "300abd849b244d4e1921fe81ac580784cd98dc44605e6746982a81f73499a6c5",
+      "quote": "Z. John Zhang, Murrel J. Ades Professor, Professor of Marketing",
+      "observed": "2016-07-01",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://www.wharton.upenn.edu/faculty-directory/",
+      "sha256": "8067eb3eb18b5cde20eda347573e77774bd5d5514be543a08cdbc426a0c294f5",
+      "quote": "Z. John Zhang | Tsai Wan-Tsai Professor, Professor of Marketing, Founding Director, Penn Wharton China Center",
+      "observed": "2026-12-02",
+      "kind": "unit_listing"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-23 (claude-s5-1222): Wharton Marketing's own faculty list names him Professor of Marketing among the standing faculty in its July 2016 Wayback capture; the 2026 Wharton directory lists him as Professor of Marketing. The census had only 2026. Open."
+   }
+  ]
+ },
+ "Max Mintz": {
+  "dblp": [
+   "https://dblp.org/pid/24/5228"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/24/5228",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/24/5228)",
+    "sha256": "b74b4dcaa79ab395add6c4a1188eef814979b5133e2e13d37b4793d5b119ed9a",
+    "quote": "Max Mintz | 16 records 1987-2013"
+   }
+  ],
+  "why_dblp": "24/5228 is the only DBLP person 'Max Mintz' (16 records 1987-2013: robust sensor control with Gregory D. Hager, haptic textures with Penn's Culbertson and Romano, TESS annotation with Penn's Christian J. Stoeckert Jr.), the Penn CIS professor.",
+  "dblp_identity_review": {
+   "pi": "Max Mintz",
+   "school": "upenn",
+   "dblp_pids": [
+    "24/5228"
+   ],
+   "dblp_names": [
+    "Max Mintz"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "24/5228",
+     "verdict": "this PI",
+     "records": 16
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Max Mintz')"
   }
+ },
+ "Chris Murphy": {
+  "aliases": [
+   "Christian Murphy"
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): he publishes as 'Christian Murphy' (DBLP 84/2038, OpenAlex A5002151898).",
+  "dblp": [
+   "https://dblp.org/pid/84/2038"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/84/2038",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/84/2038)",
+    "sha256": "1b3e3a62924f45f5e2ab72cacee9f84ed63df4d2e03c54331fb3a755fac646b7",
+    "quote": "Christian Murphy | 47 records 2008-2026"
+   }
+  ],
+  "why_dblp": "84/2038 'Christian Murphy' (47 records 2008-2026, software testing and computing education) holds 'Supporting CS Students Living with Mental Illnesses' (2020), the work OpenAlex A5002151898 bylines 'Christian Murphy | University of Pennsylvania'. DBLP 12/3374 'Chris Murphy' (networking digital twins, 6G) is a different person and is not bound.",
+  "dblp_identity_review": {
+   "pi": "Chris Murphy",
+   "school": "upenn",
+   "dblp_pids": [
+    "84/2038"
+   ],
+   "dblp_names": [
+    "Christian Murphy"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "84/2038",
+     "verdict": "this PI",
+     "records": 47
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chris Murphy')"
+  },
+  "openalex": [
+   "https://openalex.org/A5002151898"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5002151898 (ORCID 0009-0007-6420-698X) holds 11 Penn-affiliated works 2016-2020 in computing education, e.g. 'Supporting CS Students Living with Mental Illnesses' (2020) bylined 'Christian Murphy | University of Pennsylvania', matching his 2016-2020 CIS listing.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3008421105",
+    "sha256": "43ed0e9f8a13e4047b094cf987e9b239dec8348a8a67a2e06c6f3209126fb2a1",
+    "quote": "Christian Murphy | University of Pennsylvania, Philadelphia , PA, USA",
+    "observed": "2020-02-26",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/upenn/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Meena Jagadeesan": {
+  "dblp": [
+   "https://dblp.org/pid/205/2407"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/205/2407",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/205/2407)",
+    "sha256": "a7c7970e40530fdfd134f5bd48898966a8429696f4726553953861d0a25701c3",
+    "quote": "Meena Jagadeesan | url https://orcid.org/0000-0002-3521-440X"
+   }
+  ],
+  "why_dblp": "205/2407 is the only DBLP person 'Meena Jagadeesan' (50 records 2017-2026, ML and economics) and links ORCID 0000-0002-3521-440X, the ORCID OpenAlex A5005798722 carries on her Penn-bylined 2026 works.",
+  "dblp_identity_review": {
+   "pi": "Meena Jagadeesan",
+   "school": "upenn",
+   "dblp_pids": [
+    "205/2407"
+   ],
+   "dblp_names": [
+    "Meena Jagadeesan"
+   ],
+   "route": "orcid_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "205/2407",
+     "verdict": "this PI",
+     "records": 50
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Meena Jagadeesan')"
+  },
+  "openalex": [
+   "https://openalex.org/A5005798722"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5005798722 (ORCID 0000-0002-3521-440X) holds two 2026 works whose bylines list 'Jagadeesan, Meena' at 'Stanford University' and 'University of Pennsylvania', e.g. 'LLM Detection as an Intervention' (2026).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7170071712",
+    "sha256": "38df86edb4f1d0522cfb6eb1b970fe1fd84c3ff180e9e8bf461183a2614e3fc0",
+    "quote": "Jagadeesan, Meena | University of Pennsylvania",
+    "observed": "2026-07-21",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/upenn/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Josh Fried": {
+  "aliases": [
+   "Joshua Fried"
+  ],
+  "why_aliases": "2026-12-23 (claude-s5-1222): he publishes as 'Joshua Fried' (DBLP 170/3621, OpenAlex A5031595297).",
+  "dblp": [
+   "https://dblp.org/pid/170/3621"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/170/3621",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/170/3621)",
+    "sha256": "026ebe1d38afa09f6fe9a8f30e7087f2659b2fcfd3de3379decaec4273d809d1",
+    "quote": "Joshua Fried | 25 records 2015-2026"
+   }
+  ],
+  "why_dblp": "170/3621 is the only DBLP person 'Joshua Fried' (25 records 2015-2026, datacenter systems); its 2026 record 'Capybara: Dynamic Load Balancing with Microsecond-Scale TCP Migration' is the work OpenAlex A5031595297 bylines 'Joshua Fried | University of Pennsylvania'.",
+  "dblp_identity_review": {
+   "pi": "Josh Fried",
+   "school": "upenn",
+   "dblp_pids": [
+    "170/3621"
+   ],
+   "dblp_names": [
+    "Joshua Fried"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "170/3621",
+     "verdict": "this PI",
+     "records": 25
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Josh Fried')"
+  },
+  "openalex": [
+   "https://openalex.org/A5031595297"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5031595297 (ORCID 0000-0002-5761-3516) holds 'Capybara' (2026) bylined 'Joshua Fried | University of Pennsylvania, Philadelphia, USA', matching his 2026 CIS listing.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7202205906",
+    "sha256": "d2398fa739a2b2555fbad4a172d7c0a3f369c16a44b3ae1c8b62bfef6529c747",
+    "quote": "Joshua Fried | University of Pennsylvania, Philadelphia, USA",
+    "observed": "2026-08-11",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/upenn/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Lorin M. Hitt": {
+  "dblp": [
+   "https://dblp.org/pid/23/4063"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/23/4063",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/23/4063)",
+    "sha256": "56841ef3f36c0dcd1cd22e99c4572bd0a3a27e081165674355edfb8d76c5f9dc",
+    "quote": "Lorin M. Hitt | url https://orcid.org/0000-0003-1736-5711"
+   }
+  ],
+  "why_dblp": "23/4063 is the only DBLP person 'Lorin M. Hitt' (61 records 1993-2025, IT economics) and links ORCID 0000-0003-1736-5711, the ORCID OpenAlex A5008423326 carries on his Wharton works.",
+  "dblp_identity_review": {
+   "pi": "Lorin M. Hitt",
+   "school": "upenn",
+   "dblp_pids": [
+    "23/4063"
+   ],
+   "dblp_names": [
+    "Lorin M. Hitt"
+   ],
+   "route": "orcid_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "23/4063",
+     "verdict": "this PI",
+     "records": 61
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Lorin M. Hitt')"
+  },
+  "openalex": [
+   "https://openalex.org/A5008423326"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5008423326 (ORCID 0000-0003-1736-5711) holds 17 Penn-affiliated works 2016-2024, e.g. 'Innovation Strategy After IPO' (2024) bylined 'Lorin M. Hitt | Operations, Information and Decisions Department, Wharton School'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4399361543",
+    "sha256": "925712b7c4a8424594dac1cccdfe79304b00e8a3357f515dfb2e26433cef28fe",
+    "quote": "Lorin M. Hitt | Operations, Information and Decisions Department, Wharton School, University of Pennsylvania, Philadelphia, Pennsylvania 19104",
+    "observed": "2024-06-05",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/upenn/raw/school-captures.sqlite live"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_upenn_lorin_hitt_2016",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-23",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160818132138id_/https://oid.wharton.upenn.edu/faculty/faculty-list/",
+      "sha256": "77ba8b05ae925cdc240fe28ace28e72963db280fd5000fb73c66b25a9443a926",
+      "quote": "Lorin M. Hitt, Zhang Jindong Professor, Professor of Operations, Information and Decisions",
+      "observed": "2016-08-18",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://www.wharton.upenn.edu/faculty-directory/",
+      "sha256": "8067eb3eb18b5cde20eda347573e77774bd5d5514be543a08cdbc426a0c294f5",
+      "quote": "Lorin M. Hitt | Zhang Jindong Professor, Professor of Operations, Information and Decisions",
+      "observed": "2026-12-02",
+      "kind": "unit_listing"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-23 (claude-s5-1222): Wharton OID's own faculty list names him among the standing faculty, with the same chair, in its August 2016 Wayback capture; the 2026 Wharton directory lists the same post. The census had only 2026. Same post at both ends of the window; open."
+   }
+  ]
+ },
+ "Xuanming Su": {
+  "dblp": [
+   "https://dblp.org/pid/08/7280"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/08/7280",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/08/7280)",
+    "sha256": "7faa2d19464bd9743dcc12c05422148ce830c0d93b43842a9592e25b7bf9de7a",
+    "quote": "Xuanming Su | 21 records 2004-2026"
+   }
+  ],
+  "why_dblp": "08/7280 is the only DBLP person 'Xuanming Su' (21 records 2004-2026, operations); its 2026 record 'Food Ordering and Delivery: How Platforms and Restaurants Should Split the Pie' is the work OpenAlex A5103214705 bylines 'Xuanming Su | The Wharton School'.",
+  "dblp_identity_review": {
+   "pi": "Xuanming Su",
+   "school": "upenn",
+   "dblp_pids": [
+    "08/7280"
+   ],
+   "dblp_names": [
+    "Xuanming Su"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "08/7280",
+     "verdict": "this PI",
+     "records": 21
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Xuanming Su')"
+  },
+  "openalex": [
+   "https://openalex.org/A5103214705"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5103214705 (ORCID 0000-0003-4862-3074) holds 11 Penn-affiliated works 2016-2025, e.g. 'Food Ordering and Delivery' (2025) bylined 'Xuanming Su | The Wharton School, University of Pennsylvania'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4411931917",
+    "sha256": "1363c537127946e78fa934256b54df010d98a3e673424d589e09fb55c386efdf",
+    "quote": "Xuanming Su | The Wharton School, University of Pennsylvania, Philadelphia, Pennsylvania 19104",
+    "observed": "2025-07-02",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/upenn/raw/school-captures.sqlite live"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_upenn_xuanming_su_2016",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-23",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160818132138id_/https://oid.wharton.upenn.edu/faculty/faculty-list/",
+      "sha256": "77ba8b05ae925cdc240fe28ace28e72963db280fd5000fb73c66b25a9443a926",
+      "quote": "Xuanming Su, Professor",
+      "observed": "2016-08-18",
+      "kind": "dated_archived_official_faculty_listing"
+     },
+     {
+      "url": "https://www.wharton.upenn.edu/faculty-directory/",
+      "sha256": "8067eb3eb18b5cde20eda347573e77774bd5d5514be543a08cdbc426a0c294f5",
+      "quote": "Xuanming Su | Murrel J. Ades Professor, Professor of Operations, Information and Decisions",
+      "observed": "2026-12-02",
+      "kind": "unit_listing"
+     }
+    ],
+    "reviewed": "claude-s5-1222",
+    "why": "2026-12-23 (claude-s5-1222): Wharton OID's own faculty list names him as Professor among the standing faculty in its August 2016 Wayback capture; the 2026 Wharton directory lists him as Professor of Operations, Information and Decisions. The census had only 2026. Open."
+   }
+  ]
+ },
+ "Zhimei Ren": {
+  "dblp": [
+   "https://dblp.org/pid/239/5969"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/239/5969",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/239/5969)",
+    "sha256": "7902cc6937feaf7888849e278eb609761522090f47cf7c931ae8899df6c5b892",
+    "quote": "Zhimei Ren | 28 records 2019-2026"
+   }
+  ],
+  "why_dblp": "239/5969 is the only DBLP person 'Zhimei Ren' (28 records 2019-2026, conformal inference and causal inference, with Penn's Yuxin Chen and Hamsa and Osbert Bastani).",
+  "dblp_identity_review": {
+   "pi": "Zhimei Ren",
+   "school": "upenn",
+   "dblp_pids": [
+    "239/5969"
+   ],
+   "dblp_names": [
+    "Zhimei Ren"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "239/5969",
+     "verdict": "this PI",
+     "records": 28
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-23",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Zhimei Ren')"
+  },
+  "openalex": [
+   "https://openalex.org/A5016243877"
+  ],
+  "why_openalex": "2026-12-23 (claude-s5-1222): A5016243877 (ORCID 0000-0002-2872-5842) holds 25 Penn-affiliated statistics works 2022-2026, e.g. 'Watermark in the Classroom: A Conformal Framework' (2026) bylined 'Zhimei Ren | University of Pennsylvania'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7125524886",
+    "sha256": "680a545ad1d9eafbad32e44aded4dcff26d0a3571ec93714464b2c9f32a8a667",
+    "quote": "Zhimei Ren | University of Pennsylvania, Philadelphia, Pennsylvania, United States of America",
+    "observed": "2026-02-18",
+    "source": "OpenAlex API record fetched 2026-12-23, stored in schools/upenn/raw/school-captures.sqlite live"
+   }
+  ]
  }
 }
