@@ -257,7 +257,11 @@ def original_pdf_boxes(school, pdf, *, root=None):
             parsed = subprocess.run(['pdftotext', '-bbox', '-', '-'], input=raw, capture_output=True, timeout=60)
             if parsed.returncode:
                 return None
-            tree = ET.fromstring(parsed.stdout)
+            # Poppler can emit XML-1.0-illegal C0 controls from PDF font maps.
+            # Keep a visible replacement in each word, so a corrupt name or
+            # account cannot become a valid one by deleting a character.
+            bbox_xml = re.sub(rb'[\x00-\x08\x0b\x0c\x0e-\x1f]', b'\xef\xbf\xbd', parsed.stdout)
+            tree = ET.fromstring(bbox_xml)
             _PDF_BOXES[pdf['sha256']] = [[dict(text=w.text or '', **{k:float(w.attrib[k]) for k in ['xMin','xMax','yMin','yMax']})
                                         for w in page.iter() if w.tag.rsplit('}',1)[-1]=='word']
                                        for page in tree.iter() if page.tag.rsplit('}',1)[-1]=='page']
