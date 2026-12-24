@@ -31585,8 +31585,8 @@
   {
    "pi": "GLUZA, Marek",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the SPMS physics faculty page, which prints no link for him. One web search, query: \"Marek Gluza\" Nanyang Technological University homepage; found a TU Wien repository profile naming NTU as main affiliation and no personal site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:54:44+00:00",
    "checks": [
     {
@@ -31615,12 +31615,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
-     "at": "2026-12-23T23:48:39+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
-     "quote": "GLUZA, Marek Nanyang Assistant Professor"
+     "source": "web_search_reviewed",
+     "url": "https://marekgluza.github.io/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "sha256": "5570f52cc35a2f970220c1392e34b300a24c92aec324247e06ae0999e6e3e91e",
+     "name_quote": "Managed by Marek Gluza, the group invites diverse talents",
+     "tie_quote": "NQS is anchored at Nanyang Technological University, where we do our work.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own GitHub Pages site of the Nanyang Quantum Solutions group that he manages; found by web search. Earlier no-website reason was wrong."
     }
    ],
    "places_checked": [
@@ -31629,18 +31633,58 @@
    "checked_at": "2026-12-02T03:54:38+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the SPMS physics faculty page, which prints no link for him. One web search, query: \"Marek Gluza\" Nanyang Technological University homepage; found a TU Wien repository profile naming NTU as main affiliation and no personal site.",
-   "review_sources": [
+   "url": "https://marekgluza.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "5570f52cc35a2f970220c1392e34b300a24c92aec324247e06ae0999e6e3e91e",
+   "evidence": {
+    "url": "https://marekgluza.github.io/",
+    "sha256": "5570f52cc35a2f970220c1392e34b300a24c92aec324247e06ae0999e6e3e91e",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
-     "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
-     "quote": "GLUZA, Marek Nanyang Assistant Professor"
+     "source": "web_search_reviewed",
+     "url": "https://marekgluza.github.io/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "sha256": "5570f52cc35a2f970220c1392e34b300a24c92aec324247e06ae0999e6e3e91e",
+     "name_quote": "Managed by Marek Gluza, the group invites diverse talents",
+     "tie_quote": "NQS is anchored at Nanyang Technological University, where we do our work.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own GitHub Pages site of the Nanyang Quantum Solutions group that he manages; found by web search. Earlier no-website reason was wrong."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own GitHub Pages site of the Nanyang Quantum Solutions group that he manages; found by web search. Earlier no-website reason was wrong.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Managed by Marek Gluza, the group invites diverse talents') the full-name verifier cannot match; official source https://marekgluza.github.io/ binds it to the registered person ('NQS is anchored at Nanyang Technological University, where we do our work.'). Own GitHub Pages site of the Nanyang Quantum Solutions group that he manages; found by web search. Earlier no-website reason was wrong.",
+    "selected_url": "https://marekgluza.github.io/",
+    "selected_sha256": "5570f52cc35a2f970220c1392e34b300a24c92aec324247e06ae0999e6e3e91e",
+    "name_quote": "Managed by Marek Gluza, the group invites diverse talents",
+    "tie_quote": "NQS is anchored at Nanyang Technological University, where we do our work.",
+    "binding_source": {
+     "url": "https://marekgluza.github.io/",
+     "sha256": "5570f52cc35a2f970220c1392e34b300a24c92aec324247e06ae0999e6e3e91e",
+     "quote": "NQS is anchored at Nanyang Technological University, where we do our work."
+    }
+   },
+   "verification_quote": "Managed by Marek Gluza, the group invites diverse talents",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zhiguo DING",
@@ -31766,7 +31810,7 @@
    "pi": "Wang Ling GOH",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2025 Wayback EEE faculty page; the batch recorded only the DR-NTU profile. One web search, query: \"Wang Ling Goh\" NTU homepage OR lab; found an IEEE WIE profile, AMiner and the TUM Asia page, no own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2025 archived EEE faculty list and the current EEE people page; her Website link goes to the research-portal (DR-NTU) profile, which the fetch tool does not read. Earlier web search, query: \"Wang Ling Goh\" NTU homepage OR lab; no own site. Tried personal.ntu.edu.sg/ewlgoh/ (404, id from the listed address).",
    "audited_at": "2026-12-02T03:56:14+00:00",
    "checks": [
     {
@@ -31810,11 +31854,19 @@
     },
     {
      "source": "reviewed_absence_source",
+     "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "at": "2026-12-24T19:46:23+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+     "quote": "Wang Ling GOH Associate Professor"
+    },
+    {
+     "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-23T23:48:39+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
-     "quote": "Goh Wang Ling Associate Professor"
+     "quote": "Assoc Prof Goh Wang Ling"
     }
    ],
    "places_checked": [
@@ -31829,12 +31881,17 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the 2025 Wayback EEE faculty page; the batch recorded only the DR-NTU profile. One web search, query: \"Wang Ling Goh\" NTU homepage OR lab; found an IEEE WIE profile, AMiner and the TUM Asia page, no own site.",
+   "rejected_reason": "Read the 2025 archived EEE faculty list and the current EEE people page; her Website link goes to the research-portal (DR-NTU) profile, which the fetch tool does not read. Earlier web search, query: \"Wang Ling Goh\" NTU homepage OR lab; no own site. Tried personal.ntu.edu.sg/ewlgoh/ (404, id from the listed address).",
    "review_sources": [
+    {
+     "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+     "quote": "Wang Ling GOH Associate Professor"
+    },
     {
      "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
      "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
-     "quote": "Goh Wang Ling Associate Professor"
+     "quote": "Assoc Prof Goh Wang Ling"
     }
    ]
   },
@@ -31842,7 +31899,7 @@
    "pi": "Suhas KUMAR",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): The EEE people page prints a Website link for him to suhaskumar.us; page.py refused that address (robots, opt-out or host block) so it could not be read. No search run since the official link exists.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The EEE people page prints a Website link for him to suhaskumar.us; the fetch tool refuses that address (robots, opt-out or host block), so it was not read. One web search, query: \"Suhas Kumar\" Nanyang Technological University associate professor homepage OR lab. It showed no other site.",
    "audited_at": "2026-12-02T03:53:12+00:00",
    "checks": [
     {
@@ -31888,7 +31945,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
-     "at": "2026-12-23T23:48:39+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_host_access_blocked",
      "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
      "quote": "Suhas KUMAR Associate Professor"
@@ -31906,7 +31963,7 @@
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The EEE people page prints a Website link for him to suhaskumar.us; page.py refused that address (robots, opt-out or host block) so it could not be read. No search run since the official link exists.",
+   "rejected_reason": "The EEE people page prints a Website link for him to suhaskumar.us; the fetch tool refuses that address (robots, opt-out or host block), so it was not read. One web search, query: \"Suhas Kumar\" Nanyang Technological University associate professor homepage OR lab. It showed no other site.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
@@ -31919,7 +31976,7 @@
    "pi": "Beng Koon NG",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2025 Wayback EEE faculty page. One web search, query: \"Ng Beng Koon\" NTU Nanyang Technological University homepage OR lab; it returned his directory entry, and blogs.ntu.edu.sg/ngbf/, which I opened and found to be the Aero and Energy Sciences group of a different person (contact name bingfeng), so rejected.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2025 archived EEE faculty list and the current EEE people page; only the research-portal profile is linked. Earlier web search, query: \"Ng Beng Koon\" NTU Nanyang Technological University homepage OR lab; no own site. Tried personal.ntu.edu.sg/ebkng/ (404).",
    "audited_at": "2026-12-02T04:18:00+00:00",
    "checks": [
     {
@@ -31963,11 +32020,19 @@
     },
     {
      "source": "reviewed_absence_source",
+     "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "at": "2026-12-24T19:46:23+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+     "quote": "Beng Koon NG Associate Professor"
+    },
+    {
+     "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-23T23:48:39+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
-     "quote": "Ng Beng Koon Associate Professor Associate Chair (Students)"
+     "quote": "Assoc Prof Ng Beng Koon"
     }
    ],
    "places_checked": [
@@ -31982,12 +32047,17 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the 2025 Wayback EEE faculty page. One web search, query: \"Ng Beng Koon\" NTU Nanyang Technological University homepage OR lab; it returned his directory entry, and blogs.ntu.edu.sg/ngbf/, which I opened and found to be the Aero and Energy Sciences group of a different person (contact name bingfeng), so rejected.",
+   "rejected_reason": "Read the 2025 archived EEE faculty list and the current EEE people page; only the research-portal profile is linked. Earlier web search, query: \"Ng Beng Koon\" NTU Nanyang Technological University homepage OR lab; no own site. Tried personal.ntu.edu.sg/ebkng/ (404).",
    "review_sources": [
+    {
+     "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+     "quote": "Beng Koon NG Associate Professor"
+    },
     {
      "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
      "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
-     "quote": "Ng Beng Koon Associate Professor Associate Chair (Students)"
+     "quote": "Assoc Prof Ng Beng Koon"
     }
    ]
   },
@@ -31995,7 +32065,7 @@
    "pi": "Shuping DANG",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the EEE people page, which lists a Google Scholar link but no site. One web search, query: \"Shuping Dang\" NTU Nanyang Technological University assistant professor homepage; found a University of Bristol staff profile (not opened, may be same person pre-move) and unrelated NTU pages.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the EEE people page, which links only a Google Scholar profile. Earlier web search for \"Shuping Dang\" NTU found no own site.",
    "audited_at": "2026-12-02T03:56:23+00:00",
    "checks": [
     {
@@ -32026,7 +32096,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
-     "at": "2026-12-23T23:48:39+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
      "quote": "Shuping DANG Assistant Professor"
@@ -32042,7 +32112,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the EEE people page, which lists a Google Scholar link but no site. One web search, query: \"Shuping Dang\" NTU Nanyang Technological University assistant professor homepage; found a University of Bristol staff profile (not opened, may be same person pre-move) and unrelated NTU pages.",
+   "rejected_reason": "Read the EEE people page, which links only a Google Scholar profile. Earlier web search for \"Shuping Dang\" NTU found no own site.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
@@ -32167,7 +32237,7 @@
    "pi": "Bo PENG",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the EEE people page, which prints a Google Scholar link but no site. One web search, query: \"Bo Peng\" Nanyang Assistant Professor NTU EEE homepage; results named other NTU people and no page for him.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the EEE people page, which links only a Google Scholar profile. Earlier web search, query: \"Bo Peng\" Nanyang Assistant Professor NTU EEE homepage. Read mtubpeng1.github.io: it belongs to a different Bo Peng (Southwest Petroleum University).",
    "audited_at": "2026-12-02T03:56:32+00:00",
    "checks": [
     {
@@ -32198,10 +32268,18 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
-     "at": "2026-12-23T23:48:39+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
      "quote": "Bo PENG Nanyang Assistant Professor"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mtubpeng1.github.io/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "22a6f81f38465ef059dbcbc28c19da22063c3971b9bdb8c543cfc134e3539a11",
+     "quote": "Lab of Image Processing and Parallel Computing School of Computer Science and Software Engineering Southwest Petroleum University"
     }
    ],
    "places_checked": [
@@ -32214,12 +32292,17 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the EEE people page, which prints a Google Scholar link but no site. One web search, query: \"Bo Peng\" Nanyang Assistant Professor NTU EEE homepage; results named other NTU people and no page for him.",
+   "rejected_reason": "Read the EEE people page, which links only a Google Scholar profile. Earlier web search, query: \"Bo Peng\" Nanyang Assistant Professor NTU EEE homepage. Read mtubpeng1.github.io: it belongs to a different Bo Peng (Southwest Petroleum University).",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
      "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
      "quote": "Bo PENG Nanyang Assistant Professor"
+    },
+    {
+     "url": "https://mtubpeng1.github.io/",
+     "sha256": "22a6f81f38465ef059dbcbc28c19da22063c3971b9bdb8c543cfc134e3539a11",
+     "quote": "Lab of Image Processing and Parallel Computing School of Computer Science and Software Engineering Southwest Petroleum University"
     }
    ]
   },
@@ -32340,7 +32423,7 @@
    "pi": "Boon-Hee Soong",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived 2024 NTU EEE faculty list printing Soong, Boon Hee (no site linked). Tried personal.ntu.edu.sg/ebhsoong/home.html (404, id guessed). Web search, query: \"Boon-Hee Soong\" Nanyang Technological University homepage; found a SinBerBEST (Berkeley) team page (refused by the fetch tool) and unrelated NTU pages.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2024 and 2025 archived EEE faculty lists, which link only a research-portal profile. Earlier web search found no own site. Tried personal.ntu.edu.sg/ebhsoong/ and ebhsoong/home.html (404).",
    "audited_at": "2026-12-02T03:55:41+00:00",
    "checks": [
     {
@@ -32363,11 +32446,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240812050312id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-24T02:34:28+00:00",
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
-     "sha256": "5594a01a339fee4d8b24fc469d9764f15be59f1d63b40d67046c91fa6658bfa2",
-     "quote": "Soong, Boon Hee"
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Assoc Prof Soong Boon Hee"
     }
    ],
    "places_checked": [],
@@ -32376,13 +32459,13 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the archived 2024 NTU EEE faculty list printing Soong, Boon Hee (no site linked). Tried personal.ntu.edu.sg/ebhsoong/home.html (404, id guessed). Web search, query: \"Boon-Hee Soong\" Nanyang Technological University homepage; found a SinBerBEST (Berkeley) team page (refused by the fetch tool) and unrelated NTU pages.",
+   "rejected_reason": "Read the 2024 and 2025 archived EEE faculty lists, which link only a research-portal profile. Earlier web search found no own site. Tried personal.ntu.edu.sg/ebhsoong/ and ebhsoong/home.html (404).",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20240812050312id_/https://www.ntu.edu.sg/eee/faculty",
-     "sha256": "5594a01a339fee4d8b24fc469d9764f15be59f1d63b40d67046c91fa6658bfa2",
-     "quote": "Soong, Boon Hee"
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Assoc Prof Soong Boon Hee"
     }
    ]
   },
@@ -32390,7 +32473,7 @@
    "pi": "Jasmine Siu Lee Lam",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2020 Wayback copy of the CEE faculty directory listing her. One web search, query: \"Jasmine Siu Lee Lam\" Nanyang Technological University homepage; snippets say she is now at the Technical University of Denmark (sipmm.edu.sg page returned an unfollowable 301, not read) and found no NTU-hosted personal page.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2020 archived CEE faculty directory and a PolyU forum page naming her. One web search, query: \"Jasmine Siu Lee Lam\" Nanyang Technological University homepage maritime lab. No own or led-group site; the MARINA lab it surfaced is another person's. Tried personal.ntu.edu.sg/sllam/ (404).",
    "audited_at": "2026-12-02T04:18:03+00:00",
    "checks": [
     {
@@ -32421,10 +32504,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20200723104925id_/http://www.cee.ntu.edu.sg/aboutus/FacultyDir/Pages/Faculty_Directory.aspx",
-     "at": "2026-12-23T23:48:39+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "6446a8430da4a19b5aff69fc6bfca3a6dc9ad0ad5299642d04fb6c91c1ad9ef9",
-     "quote": "Jasmine Associate Professor Research Area: Maritime Studies"
+     "quote": "Lam Siu Lee, Jasmine Associate Professor"
     }
    ],
    "places_checked": [
@@ -32437,12 +32520,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the 2020 Wayback copy of the CEE faculty directory listing her. One web search, query: \"Jasmine Siu Lee Lam\" Nanyang Technological University homepage; snippets say she is now at the Technical University of Denmark (sipmm.edu.sg page returned an unfollowable 301, not read) and found no NTU-hosted personal page.",
+   "rejected_reason": "Read the 2020 archived CEE faculty directory and a PolyU forum page naming her. One web search, query: \"Jasmine Siu Lee Lam\" Nanyang Technological University homepage maritime lab. No own or led-group site; the MARINA lab it surfaced is another person's. Tried personal.ntu.edu.sg/sllam/ (404).",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20200723104925id_/http://www.cee.ntu.edu.sg/aboutus/FacultyDir/Pages/Faculty_Directory.aspx",
      "sha256": "6446a8430da4a19b5aff69fc6bfca3a6dc9ad0ad5299642d04fb6c91c1ad9ef9",
-     "quote": "Jasmine Associate Professor Research Area: Maritime Studies"
+     "quote": "Lam Siu Lee, Jasmine Associate Professor"
     }
    ]
   },
@@ -32571,7 +32654,7 @@
    "pi": "Tegoeh Tjahjowidodo",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived NTU MAE faculty page (T-Z) naming Tegoeh Tjahjowidodo (no site linked). Web search, query: \"Tegoeh Tjahjowidodo\" Nanyang Technological University homepage; only a csauthors profile and unrelated NTU directory pages surfaced, no own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2018 and 2019 archived MAE faculty pages; the name links only a school profile page. One web search, query: \"Tegoeh Tjahjowidodo\" homepage KU Leuven OR Nanyang lab. No own site. Tried personal.ntu.edu.sg/ttegoeh/ (404).",
    "audited_at": "2026-12-02T03:54:50+00:00",
    "checks": [
     {
@@ -32594,11 +32677,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20180706113659id_/http://www.mae.ntu.edu.sg:80/aboutus/FacultyandStaff/Faculty/Pages/T-Z.aspx",
-     "at": "2026-12-24T02:34:28+00:00",
+     "url": "https://web.archive.org/web/20190810123415id_/http://www.mae.ntu.edu.sg:80/aboutus/FacultyandStaff/Faculty/Pages/T-Z.aspx",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
-     "sha256": "f39224936e8291168a6698debbd0145f09ffb67c47578c7d6222dad9df1101a8",
-     "quote": "Tegoeh Tjahjowidodo"
+     "sha256": "5c780b2ebff860b7810b4768d47770ac00f24677f4787e4243cf1a1db8bb02f1",
+     "quote": "Tegoeh Tjahjowidodo Associate Professor"
     }
    ],
    "places_checked": [],
@@ -32607,13 +32690,13 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the archived NTU MAE faculty page (T-Z) naming Tegoeh Tjahjowidodo (no site linked). Web search, query: \"Tegoeh Tjahjowidodo\" Nanyang Technological University homepage; only a csauthors profile and unrelated NTU directory pages surfaced, no own site.",
+   "rejected_reason": "Read the 2018 and 2019 archived MAE faculty pages; the name links only a school profile page. One web search, query: \"Tegoeh Tjahjowidodo\" homepage KU Leuven OR Nanyang lab. No own site. Tried personal.ntu.edu.sg/ttegoeh/ (404).",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20180706113659id_/http://www.mae.ntu.edu.sg:80/aboutus/FacultyandStaff/Faculty/Pages/T-Z.aspx",
-     "sha256": "f39224936e8291168a6698debbd0145f09ffb67c47578c7d6222dad9df1101a8",
-     "quote": "Tegoeh Tjahjowidodo"
+     "url": "https://web.archive.org/web/20190810123415id_/http://www.mae.ntu.edu.sg:80/aboutus/FacultyandStaff/Faculty/Pages/T-Z.aspx",
+     "sha256": "5c780b2ebff860b7810b4768d47770ac00f24677f4787e4243cf1a1db8bb02f1",
+     "quote": "Tegoeh Tjahjowidodo Associate Professor"
     }
    ]
   },
@@ -35039,7 +35122,7 @@
    "pi": "Ng Boon Poh",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the EEE faculty list (Wayback 2024 copy), which prints only a research-portal profile link for Assoc Prof Ng Boon Poh, and the current EEE faculty-awards page that names him. One web search, query: \"Ng Boon Poh\" NTU EEE homepage OR lab; it returned only school pages and other staff homepages. Tried personal.ntu.edu.sg/ebpng/ (404). EEE has no lab listing page that names a group of his.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2024 archived EEE faculty list (research-portal link only) and the EEE faculty awards page. Earlier web search found no own site. Tried personal.ntu.edu.sg/ebpng/ (404).",
    "audited_at": "2026-12-02T03:59:41+00:00",
    "checks": [
     {
@@ -35070,7 +35153,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240812050312id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "5594a01a339fee4d8b24fc469d9764f15be59f1d63b40d67046c91fa6658bfa2",
      "quote": "Assoc Prof Ng Boon Poh"
@@ -35086,7 +35169,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the EEE faculty list (Wayback 2024 copy), which prints only a research-portal profile link for Assoc Prof Ng Boon Poh, and the current EEE faculty-awards page that names him. One web search, query: \"Ng Boon Poh\" NTU EEE homepage OR lab; it returned only school pages and other staff homepages. Tried personal.ntu.edu.sg/ebpng/ (404). EEE has no lab listing page that names a group of his.",
+   "rejected_reason": "Read the 2024 archived EEE faculty list (research-portal link only) and the EEE faculty awards page. Earlier web search found no own site. Tried personal.ntu.edu.sg/ebpng/ (404).",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20240812050312id_/https://www.ntu.edu.sg/eee/faculty",
@@ -35098,8 +35181,8 @@
   {
    "pi": "Liu Aiqun",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the EEE faculty list (Wayback 2024 copy), which links only to the research portal profile for Prof Liu Aiqun. One web search, query: \"Liu Aiqun\" NTU Singapore homepage OR lab; it returned an NTU research-hub news item and a NITHM centre blog profile card (a centre page, not hers) and an unconfirmed PolyU namesake. Tried personal.ntu.edu.sg/eaqliu/ (404).",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2023 and 2024 archived EEE faculty lists (research-portal link only) and his current PolyU profile, which links a Personal Website at www.eie.polyu.edu.hk/research/MEMS_Home/; the fetch tool refuses that address, so it was not read and whether it names NTU is unknown. Earlier web search for \"Liu Aiqun\" NTU found no other own site. Tried personal.ntu.edu.sg/eaqliu/ (404).",
    "audited_at": "2026-12-02T03:56:18+00:00",
    "checks": [
     {
@@ -35130,10 +35213,18 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240812050312id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-24T19:46:23+00:00",
+     "result": "reviewed_host_blocked_by_robots",
      "sha256": "5594a01a339fee4d8b24fc469d9764f15be59f1d63b40d67046c91fa6658bfa2",
-     "quote": "Prof Liu Aiqun"
+     "quote": "Prof Liu Aiqun Professor"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/prof-liu-ai-qun/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "76efe898ec872a2ff9ac78aa13674ccfb26e940a4b06ac632d03ea131e11329e",
+     "quote": "Personal Website"
     }
    ],
    "places_checked": [
@@ -35144,14 +35235,19 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the EEE faculty list (Wayback 2024 copy), which links only to the research portal profile for Prof Liu Aiqun. One web search, query: \"Liu Aiqun\" NTU Singapore homepage OR lab; it returned an NTU research-hub news item and a NITHM centre blog profile card (a centre page, not hers) and an unconfirmed PolyU namesake. Tried personal.ntu.edu.sg/eaqliu/ (404).",
+   "rejected_reason": "Read the 2023 and 2024 archived EEE faculty lists (research-portal link only) and his current PolyU profile, which links a Personal Website at www.eie.polyu.edu.hk/research/MEMS_Home/; the fetch tool refuses that address, so it was not read and whether it names NTU is unknown. Earlier web search for \"Liu Aiqun\" NTU found no other own site. Tried personal.ntu.edu.sg/eaqliu/ (404).",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20240812050312id_/https://www.ntu.edu.sg/eee/faculty",
      "sha256": "5594a01a339fee4d8b24fc469d9764f15be59f1d63b40d67046c91fa6658bfa2",
-     "quote": "Prof Liu Aiqun"
+     "quote": "Prof Liu Aiqun Professor"
+    },
+    {
+     "url": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/prof-liu-ai-qun/",
+     "sha256": "76efe898ec872a2ff9ac78aa13674ccfb26e940a4b06ac632d03ea131e11329e",
+     "quote": "Personal Website"
     }
    ]
   },
@@ -35263,7 +35359,7 @@
    "pi": "GAO Weibo",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the current EEE people list, which prints Weibo GAO with only a research-portal link (no site). One web search, query: \"Weibo Gao\" NTU Singapore homepage OR lab; it surfaced his group site at www1.spms.ntu.edu.sg/~weibogroup (and a web.spms mirror), both on the robots-excluded SPMS hosts, so neither was fetched or archived.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived 2025 EEE faculty list and NTU research news. One web search, query: \"Gao Weibo\" NTU Singapore quantum photonics research group homepage. It showed his group site at www1.spms.ntu.edu.sg/~weibogroup, which redirects to spmslabs.sg/weibogroup/; the fetch tool refuses that host, and also the CQT group page on cqt.sg.",
    "audited_at": "2026-12-02T03:59:20+00:00",
    "checks": [
     {
@@ -35299,11 +35395,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
-     "at": "2026-12-24T00:10:49+00:00",
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_host_blocked_by_robots",
-     "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
-     "quote": "Weibo GAO Professor"
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Prof Gao Weibo Professor"
     }
    ],
    "places_checked": [
@@ -35317,12 +35413,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the current EEE people list, which prints Weibo GAO with only a research-portal link (no site). One web search, query: \"Weibo Gao\" NTU Singapore homepage OR lab; it surfaced his group site at www1.spms.ntu.edu.sg/~weibogroup (and a web.spms mirror), both on the robots-excluded SPMS hosts, so neither was fetched or archived.",
+   "rejected_reason": "Read the archived 2025 EEE faculty list and NTU research news. One web search, query: \"Gao Weibo\" NTU Singapore quantum photonics research group homepage. It showed his group site at www1.spms.ntu.edu.sg/~weibogroup, which redirects to spmslabs.sg/weibogroup/; the fetch tool refuses that host, and also the CQT group page on cqt.sg.",
    "review_sources": [
     {
-     "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
-     "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
-     "quote": "Weibo GAO Professor"
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Prof Gao Weibo Professor"
     }
    ]
   },
@@ -36925,7 +37021,7 @@
    "pi": "Maode Ma",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2021 EEE faculty list (Wayback), which links only a research-portal profile for Assoc Prof Ma Maode, and a 2020 conference programme PDF naming him. One web search, query: \"Maode Ma\" NTU Singapore homepage OR lab; results were a Crunchbase entry and other people named Ma. Tried personal.ntu.edu.sg/emdma/ (404). He no longer appears on later EEE lists.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2021 archived EEE faculty list (research-portal link only) and a 2020 conference programme naming him. Earlier web search found no own site. Tried personal.ntu.edu.sg/emdma/ (404).",
    "audited_at": "2026-12-02T03:53:29+00:00",
    "checks": [
     {
@@ -36956,7 +37052,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20210613142218id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "55691748374177897418cee18521a18208681eb82cca0d16740d353b6c2dd46b",
      "quote": "Assoc Prof Ma Maode"
@@ -36972,7 +37068,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the 2021 EEE faculty list (Wayback), which links only a research-portal profile for Assoc Prof Ma Maode, and a 2020 conference programme PDF naming him. One web search, query: \"Maode Ma\" NTU Singapore homepage OR lab; results were a Crunchbase entry and other people named Ma. Tried personal.ntu.edu.sg/emdma/ (404). He no longer appears on later EEE lists.",
+   "rejected_reason": "Read the 2021 archived EEE faculty list (research-portal link only) and a 2020 conference programme naming him. Earlier web search found no own site. Tried personal.ntu.edu.sg/emdma/ (404).",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20210613142218id_/https://www.ntu.edu.sg/eee/faculty",
@@ -36985,7 +37081,7 @@
    "pi": "Gan Chee Lip",
    "status": "none_found",
    "reason_code": "site_dead_no_wayback",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU MSE faculty-staff page naming Gan Chee Lip (no site linked). Web search, query: \"Gan Chee Lip\" Nanyang Technological University materials homepage, surfaced personal.ntu.edu.sg/clgan and /clgan/about.htm; fetched live, the folder, /home.html and /about.htm all answer 404 now. One Wayback look-up of the bare folder (and of about.htm) found no 200 capture, so no page could be stored.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the current and 2025 archived MSE faculty-staff pages (research-portal link only). One web search, query: \"Gan Chee Lip\" NTU materials research group homepage. It showed his group page at personal.ntu.edu.sg/clgan, which is now 404 (also with a trailing slash, /about.htm and /news.htm); no archived copy of /clgan, /clgan/ or /clgan/about.htm was returned.",
    "audited_at": "2026-12-02T03:59:26+00:00",
    "checks": [
     {
@@ -37008,11 +37104,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250615184622id_/https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-     "at": "2026-12-24T02:34:28+00:00",
+     "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_site_dead_no_wayback",
-     "sha256": "54860fe552e4a597307609dbae3220aed4442a99c0296251aabcd95dfe6925a9",
-     "quote": "Gan Chee Lip"
+     "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+     "quote": "Prof Gan Chee Lip"
     }
    ],
    "places_checked": [],
@@ -37021,13 +37117,13 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the NTU MSE faculty-staff page naming Gan Chee Lip (no site linked). Web search, query: \"Gan Chee Lip\" Nanyang Technological University materials homepage, surfaced personal.ntu.edu.sg/clgan and /clgan/about.htm; fetched live, the folder, /home.html and /about.htm all answer 404 now. One Wayback look-up of the bare folder (and of about.htm) found no 200 capture, so no page could be stored.",
+   "rejected_reason": "Read the current and 2025 archived MSE faculty-staff pages (research-portal link only). One web search, query: \"Gan Chee Lip\" NTU materials research group homepage. It showed his group page at personal.ntu.edu.sg/clgan, which is now 404 (also with a trailing slash, /about.htm and /news.htm); no archived copy of /clgan, /clgan/ or /clgan/about.htm was returned.",
    "reason_type": "site_unavailable",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20250615184622id_/https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-     "sha256": "54860fe552e4a597307609dbae3220aed4442a99c0296251aabcd95dfe6925a9",
-     "quote": "Gan Chee Lip"
+     "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
+     "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+     "quote": "Prof Gan Chee Lip"
     }
    ]
   },
@@ -37035,7 +37131,7 @@
    "pi": "Shum Ping",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the EEE45 anniversary page and an ICCET 2018 call for papers that name Shum Ping; neither links a site. One web search, query: \"Shum Ping\" NTU Singapore homepage OR lab; results were other NTU homepages (Sum Tze Chien etc.) and none named him. Tried personal.ntu.edu.sg/epshum/ (404).",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the EEE 45th anniversary page and a conference call for papers naming him. One web search, query: \"Shum Ping\" Nanyang Technological University photonics lab homepage. It showed a later post at SUSTech with a school profile page only. Tried personal.ntu.edu.sg/epshum/ (404).",
    "audited_at": "2026-12-02T03:53:35+00:00",
    "checks": [
     {
@@ -37066,10 +37162,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/eee/eee45",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "dc454c68d7aa3d61dfb75fca49296f53cccf319526a6c75ada57ef6c3ba2d276",
-     "quote": "Shum Ping"
+     "quote": "Professor Shum Ping was presented Young Scientist Award"
     }
    ],
    "places_checked": [
@@ -37082,12 +37178,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the EEE45 anniversary page and an ICCET 2018 call for papers that name Shum Ping; neither links a site. One web search, query: \"Shum Ping\" NTU Singapore homepage OR lab; results were other NTU homepages (Sum Tze Chien etc.) and none named him. Tried personal.ntu.edu.sg/epshum/ (404).",
+   "rejected_reason": "Read the EEE 45th anniversary page and a conference call for papers naming him. One web search, query: \"Shum Ping\" Nanyang Technological University photonics lab homepage. It showed a later post at SUSTech with a school profile page only. Tried personal.ntu.edu.sg/epshum/ (404).",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/eee/eee45",
      "sha256": "dc454c68d7aa3d61dfb75fca49296f53cccf319526a6c75ada57ef6c3ba2d276",
-     "quote": "Shum Ping"
+     "quote": "Professor Shum Ping was presented Young Scientist Award"
     }
    ]
   },
@@ -37874,7 +37970,7 @@
    "pi": "Wu Dongshuang",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU MSE faculty-staff page naming Wu Dongshuang (link to the DR-NTU profile only). Web search, query: \"Dongshuang Wu\" Nanyang Technological University group homepage; found the ERI@N cluster-director profile, an NTU Pure profile and a journal editorial-board page, no own group site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the current and 2025 archived MSE faculty-staff pages (research-portal link only). One web search, query: \"Dongshuang Wu\" Nanyang Technological University lab website. No lab or own site.",
    "audited_at": "2026-12-02T03:53:41+00:00",
    "checks": [
     {
@@ -37897,11 +37993,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250615184622id_/https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-     "at": "2026-12-24T02:34:28+00:00",
+     "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
-     "sha256": "54860fe552e4a597307609dbae3220aed4442a99c0296251aabcd95dfe6925a9",
-     "quote": "Wu Dongshuang"
+     "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+     "quote": "Asst Prof Wu Dongshuang"
     }
    ],
    "places_checked": [],
@@ -37910,13 +38006,13 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the NTU MSE faculty-staff page naming Wu Dongshuang (link to the DR-NTU profile only). Web search, query: \"Dongshuang Wu\" Nanyang Technological University group homepage; found the ERI@N cluster-director profile, an NTU Pure profile and a journal editorial-board page, no own group site.",
+   "rejected_reason": "Read the current and 2025 archived MSE faculty-staff pages (research-portal link only). One web search, query: \"Dongshuang Wu\" Nanyang Technological University lab website. No lab or own site.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20250615184622id_/https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-     "sha256": "54860fe552e4a597307609dbae3220aed4442a99c0296251aabcd95dfe6925a9",
-     "quote": "Wu Dongshuang"
+     "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
+     "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+     "quote": "Asst Prof Wu Dongshuang"
     }
    ]
   },
@@ -38017,8 +38113,8 @@
   {
    "pi": "Nripan Mathews",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU MSE faculty-staff page naming Nripan Mathews (link to the DR-NTU profile only). Web search, query: \"Nripan Mathews\" Nanyang Technological University group homepage; found the ERI@N profile, an NRF document and a Pure demo profile, no own group site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:59:44+00:00",
    "checks": [
     {
@@ -38040,29 +38136,73 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250615184622id_/https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-     "at": "2026-12-24T02:34:28+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "54860fe552e4a597307609dbae3220aed4442a99c0296251aabcd95dfe6925a9",
-     "quote": "Nripan Mathews"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260814192908id_/https://www.mrglab.yourbrand.studio/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "sha256": "8d89fc999fbcb37f9ca929d652d1e3956a281752dd7ed8cb15d455ada16df533",
+     "name_quote": "Welcome To Mathews Research Group",
+     "tie_quote": "School of Materials Science & Engineering, Nanyang Technological University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): His research group site; his NTU personal page says the website moved there. Found by trying the personal.ntu.edu.sg address from his listed id."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the NTU MSE faculty-staff page naming Nripan Mathews (link to the DR-NTU profile only). Web search, query: \"Nripan Mathews\" Nanyang Technological University group homepage; found the ERI@N profile, an NRF document and a Pure demo profile, no own group site.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260814192908id_/https://www.mrglab.yourbrand.studio/",
+   "kind": "pi_homepage",
+   "sha256": "8d89fc999fbcb37f9ca929d652d1e3956a281752dd7ed8cb15d455ada16df533",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260814192908id_/https://www.mrglab.yourbrand.studio/",
+    "sha256": "8d89fc999fbcb37f9ca929d652d1e3956a281752dd7ed8cb15d455ada16df533",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250615184622id_/https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-     "sha256": "54860fe552e4a597307609dbae3220aed4442a99c0296251aabcd95dfe6925a9",
-     "quote": "Nripan Mathews"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260814192908id_/https://www.mrglab.yourbrand.studio/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "sha256": "8d89fc999fbcb37f9ca929d652d1e3956a281752dd7ed8cb15d455ada16df533",
+     "name_quote": "Welcome To Mathews Research Group",
+     "tie_quote": "School of Materials Science & Engineering, Nanyang Technological University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): His research group site; his NTU personal page says the website moved there. Found by trying the personal.ntu.edu.sg address from his listed id."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): His research group site; his NTU personal page says the website moved there. Found by trying the personal.ntu.edu.sg address from his listed id.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Welcome To Mathews Research Group",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Welcome To Mathews Research Group') the full-name verifier cannot match; official source https://personal.ntu.edu.sg/nripan/ binds it to the registered person ('The new website has moved to https://www.mrglab.yourbrand.studio.'). His research group site; his NTU personal page says the website moved there. Found by trying the personal.ntu.edu.sg address from his listed id.",
+    "selected_url": "https://web.archive.org/web/20260814192908id_/https://www.mrglab.yourbrand.studio/",
+    "selected_sha256": "8d89fc999fbcb37f9ca929d652d1e3956a281752dd7ed8cb15d455ada16df533",
+    "name_quote": "Welcome To Mathews Research Group",
+    "tie_quote": "School of Materials Science & Engineering, Nanyang Technological University",
+    "binding_source": {
+     "url": "https://personal.ntu.edu.sg/nripan/",
+     "sha256": "575a2a5b3a01873f0d2b71c8bcb2b2db25bd5ef4520a847b910402fa1e141554",
+     "quote": "The new website has moved to https://www.mrglab.yourbrand.studio."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yan Qingyu",
@@ -38601,7 +38741,7 @@
    "pi": "Tan Meng How",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU research-cluster people page naming Tan Meng How (no site linked). Web search, query: \"Tan Meng How\" Nanyang Technological University lab homepage; found his NTU directory entry, Coursalytics and iGEM team pages, no lab site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU research-cluster people page (research-portal link only). One web search, query: \"Tan Meng How\" Nanyang Technological University lab website. No lab or own site. Tried personal.ntu.edu.sg/mhtan/ (404).",
    "audited_at": "2026-12-02T03:57:27+00:00",
    "checks": [
     {
@@ -38625,10 +38765,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/research/research-focus/research-cluster-3-BrainandLearning/our-people",
-     "at": "2026-12-24T02:34:28+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "96f1722d7c08afe72a40d873fbbb376d05b5b2527eccf826645831b56663450b",
-     "quote": "Tan Meng How"
+     "quote": "Assoc Prof Tan Meng How"
     }
    ],
    "places_checked": [],
@@ -38637,13 +38777,13 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the NTU research-cluster people page naming Tan Meng How (no site linked). Web search, query: \"Tan Meng How\" Nanyang Technological University lab homepage; found his NTU directory entry, Coursalytics and iGEM team pages, no lab site.",
+   "rejected_reason": "Read the NTU research-cluster people page (research-portal link only). One web search, query: \"Tan Meng How\" Nanyang Technological University lab website. No lab or own site. Tried personal.ntu.edu.sg/mhtan/ (404).",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/research/research-focus/research-cluster-3-BrainandLearning/our-people",
      "sha256": "96f1722d7c08afe72a40d873fbbb376d05b5b2527eccf826645831b56663450b",
-     "quote": "Tan Meng How"
+     "quote": "Assoc Prof Tan Meng How"
     }
    ]
   },
@@ -38849,7 +38989,7 @@
    "pi": "Goh Kim Huat",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU Business School ITOM faculty page naming GOH Kim Huat (no site linked). Web search, query: \"Goh Kim Huat\" Nanyang Business School homepage; found NBS leadership and MBA faculty pages, a news profile and Coursalytics, no own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2025 archived ITOM faculty page and the research-cluster people page (research-portal links only). One web search, query: \"Goh Kim Huat\" Nanyang Business School personal homepage. No own site. Tried personal.ntu.edu.sg/akhgoh/ (404).",
    "audited_at": "2026-12-02T03:57:44+00:00",
    "checks": [
     {
@@ -38873,10 +39013,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20250430140428id_/https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
-     "at": "2026-12-24T02:34:28+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "aa45a7f3dac076a606a943295199ee3c13c0582130a70e83a12b8585bf6b27f2",
-     "quote": "Goh Kim Huat"
+     "quote": "GOH Kim Huat Associate Dean"
     }
    ],
    "places_checked": [],
@@ -38885,13 +39025,13 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the NTU Business School ITOM faculty page naming GOH Kim Huat (no site linked). Web search, query: \"Goh Kim Huat\" Nanyang Business School homepage; found NBS leadership and MBA faculty pages, a news profile and Coursalytics, no own site.",
+   "rejected_reason": "Read the 2025 archived ITOM faculty page and the research-cluster people page (research-portal links only). One web search, query: \"Goh Kim Huat\" Nanyang Business School personal homepage. No own site. Tried personal.ntu.edu.sg/akhgoh/ (404).",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20250430140428id_/https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
      "sha256": "aa45a7f3dac076a606a943295199ee3c13c0582130a70e83a12b8585bf6b27f2",
-     "quote": "Goh Kim Huat"
+     "quote": "GOH Kim Huat Associate Dean"
     }
    ]
   },
@@ -38993,7 +39133,7 @@
    "pi": "Boh Wai Fong",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page, which lists her with a research-portal link only. One web search, query: \"Boh Wai Fong\" NTU Nanyang Business School homepage; results showed her personal site and bio pages on www3.ntu.edu.sg/home/AWFBoh (and awfboh/ subpages), a robots-excluded host, so none could be read or archived.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page and an NTU research news story. One web search, query: \"Boh Wai Fong\" Nanyang Business School personal homepage. It showed her homepage at www3.ntu.edu.sg/home/AWFBoh; robots.txt excludes us from that host, so it was not read, archived copies included.",
    "audited_at": "2026-12-02T03:59:50+00:00",
    "checks": [
     {
@@ -39030,10 +39170,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
-     "quote": "BOH Wai Fong Vice President"
+     "quote": "BOH Wai Fong"
     }
    ],
    "places_checked": [
@@ -39047,12 +39187,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the ITOM faculty page, which lists her with a research-portal link only. One web search, query: \"Boh Wai Fong\" NTU Nanyang Business School homepage; results showed her personal site and bio pages on www3.ntu.edu.sg/home/AWFBoh (and awfboh/ subpages), a robots-excluded host, so none could be read or archived.",
+   "rejected_reason": "Read the ITOM faculty page and an NTU research news story. One web search, query: \"Boh Wai Fong\" Nanyang Business School personal homepage. It showed her homepage at www3.ntu.edu.sg/home/AWFBoh; robots.txt excludes us from that host, so it was not read, archived copies included.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
-     "quote": "BOH Wai Fong Vice President"
+     "quote": "BOH Wai Fong"
     }
    ]
   },
@@ -39281,7 +39421,7 @@
    "pi": "CHAN Chee Keong",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The only recorded page was an undergraduate calculator form. Read the EEE faculty list (Wayback 2023), which lists Dr Chan Chee Keong with a research-portal link only. One web search, query: \"Chan Chee Keong\" NTU EEE homepage OR lab; hits named other people (Chan Pak Kwong etc.). Tried personal.ntu.edu.sg/eckchan/ (404).",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read an undergraduate calculator form and the archived EEE faculty list (research-portal link only). Earlier web search found no own site. Tried personal.ntu.edu.sg/eckchan/ (404).",
    "audited_at": "2026-12-02T03:53:53+00:00",
    "checks": [
     {
@@ -39311,11 +39451,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20230930134905id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "url": "https://www.ntu.edu.sg/docs/librariesprovider121/undergraduate/current_students/calculators/calculator_approval_form_sep2019.pdf",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
-     "sha256": "d3c2c747cd1ccce1878674679add60bd68e7213d94ff57ff9b02f836f81a2f54",
-     "quote": "Dr Chan Chee Keong"
+     "sha256": "19ed4f04a814bcfb2c6570a86f6c230c7549f3f85c8f00d6b21e56e5298b8850",
+     "quote": "Chan Chee Keong"
     }
    ],
    "places_checked": [
@@ -39328,12 +39468,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The only recorded page was an undergraduate calculator form. Read the EEE faculty list (Wayback 2023), which lists Dr Chan Chee Keong with a research-portal link only. One web search, query: \"Chan Chee Keong\" NTU EEE homepage OR lab; hits named other people (Chan Pak Kwong etc.). Tried personal.ntu.edu.sg/eckchan/ (404).",
+   "rejected_reason": "Read an undergraduate calculator form and the archived EEE faculty list (research-portal link only). Earlier web search found no own site. Tried personal.ntu.edu.sg/eckchan/ (404).",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20230930134905id_/https://www.ntu.edu.sg/eee/faculty",
-     "sha256": "d3c2c747cd1ccce1878674679add60bd68e7213d94ff57ff9b02f836f81a2f54",
-     "quote": "Dr Chan Chee Keong"
+     "url": "https://www.ntu.edu.sg/docs/librariesprovider121/undergraduate/current_students/calculators/calculator_approval_form_sep2019.pdf",
+     "sha256": "19ed4f04a814bcfb2c6570a86f6c230c7549f3f85c8f00d6b21e56e5298b8850",
+     "quote": "Chan Chee Keong"
     }
    ]
   },
@@ -39420,7 +39560,7 @@
    "pi": "Ibrahim H. Yeter",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU CRADLE people page naming Ibrahim H. Yeter (no site linked). Web search, query: \"Ibrahim Yeter\" Nanyang Technological University NIE homepage; found NIE NSSE faculty directory pages and a co-authored paper, no own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU CRADLE people page (research-portal link only). One web search, query: \"Ibrahim Yeter\" National Institute of Education NTU lab OR homepage. It showed only an advisory-board bio on the FAIaS project site (fosteringai.github.io), another team's project.",
    "audited_at": "2026-12-02T03:59:59+00:00",
    "checks": [
     {
@@ -39444,10 +39584,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/cradle/our-people",
-     "at": "2026-12-24T02:34:28+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "8ad3195d73078d30fbb13a8527204a956933d331c88599ef52d28145678a54dc",
-     "quote": "Ibrahim H. Yeter"
+     "quote": "Ibrahim H. YETER Assistant Professor"
     }
    ],
    "places_checked": [],
@@ -39456,13 +39596,13 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the NTU CRADLE people page naming Ibrahim H. Yeter (no site linked). Web search, query: \"Ibrahim Yeter\" Nanyang Technological University NIE homepage; found NIE NSSE faculty directory pages and a co-authored paper, no own site.",
+   "rejected_reason": "Read the NTU CRADLE people page (research-portal link only). One web search, query: \"Ibrahim Yeter\" National Institute of Education NTU lab OR homepage. It showed only an advisory-board bio on the FAIaS project site (fosteringai.github.io), another team's project.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/cradle/our-people",
      "sha256": "8ad3195d73078d30fbb13a8527204a956933d331c88599ef52d28145678a54dc",
-     "quote": "Ibrahim H. Yeter"
+     "quote": "Ibrahim H. YETER Assistant Professor"
     }
    ]
   },
@@ -39470,7 +39610,7 @@
    "pi": "Natalie Pang",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read a 2017 Wayback copy of the WKWSCI faculty page naming her. One web search, query: \"Natalie Pang\" NTU Wee Kim Wee homepage; results said she moved from NTU to NUS in 2017 and showed only NUS directory and centre profile cards plus news items; no personal or lab site naming NTU.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read a 2017 archived WKWSCI faculty page naming her (school profile link only). One web search, query: \"Natalie Pang\" NTU Wee Kim Wee personal homepage. It showed NUS profile pages only.",
    "audited_at": "2026-12-02T03:56:51+00:00",
    "checks": [
     {
@@ -39501,10 +39641,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20170714211841id_/http://www.wkwsci.ntu.edu.sg:80/aboutus/OurPeople/Faculty/Pages/Home.aspx",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "569b1352797a6c7ea8eefa893a617bff44cd511f62ee20b916db09a137abb0ad",
-     "quote": "Natalie Pang"
+     "quote": "Asst Prof Natalie PANG Lee San"
     }
    ],
    "places_checked": [
@@ -39517,12 +39657,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read a 2017 Wayback copy of the WKWSCI faculty page naming her. One web search, query: \"Natalie Pang\" NTU Wee Kim Wee homepage; results said she moved from NTU to NUS in 2017 and showed only NUS directory and centre profile cards plus news items; no personal or lab site naming NTU.",
+   "rejected_reason": "Read a 2017 archived WKWSCI faculty page naming her (school profile link only). One web search, query: \"Natalie Pang\" NTU Wee Kim Wee personal homepage. It showed NUS profile pages only.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20170714211841id_/http://www.wkwsci.ntu.edu.sg:80/aboutus/OurPeople/Faculty/Pages/Home.aspx",
      "sha256": "569b1352797a6c7ea8eefa893a617bff44cd511f62ee20b916db09a137abb0ad",
-     "quote": "Natalie Pang"
+     "quote": "Asst Prof Natalie PANG Lee San"
     }
    ]
   },
@@ -39623,8 +39763,8 @@
   {
    "pi": "Justin Dauwels",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived NTU EEE associate-professor page naming Justin Dauwels. Web search, query: \"Justin Dauwels\" homepage Nanyang Technological University; found only TU Delft staff pages (institutional profile cards; tudelft.nl/en/staff/j.h.g.dauwels answered a 301 with no content), conference bios and csauthors; no own site named.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:36:08+00:00",
    "checks": [
     {
@@ -39679,12 +39819,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20190716202952id_/http://www.eee.ntu.edu.sg:80/aboutus/FacultyandStaff/Pages/AssociateProfessor.aspx",
-     "at": "2026-12-24T02:34:28+00:00",
-     "result": "reviewed_site_at_other_institution",
-     "sha256": "70cdaab290a80a7edf92166ea92dcfbeb2e5260cd34777b42d4caf2ee51e9d92",
-     "quote": "Justin Dauwels"
+     "source": "web_search_reviewed",
+     "url": "https://www.dauwelslab.com/justin-dauwels",
+     "at": "2026-12-24T19:46:23+00:00",
+     "sha256": "5223fdfa4077937f4dcf4f43e026eeb153817b4948114e39e7d0433bd55a9bc7",
+     "name_quote": "Dr. Justin Dauwels is an Associate Professor at the TU Delft",
+     "tie_quote": "He was an Associate Professor of the School of Electrical and Electronic Engineering at the Nanyang Technological University (NTU) in Singapore till the end of 2020.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Site of the lab he leads; dauwels.com, listed for him, redirects to it, and it states his NTU post."
     }
    ],
    "places_checked": [
@@ -39697,18 +39841,66 @@
    "checked_at": "2026-12-02T03:36:08+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://transp-or.epfl.ch/wordpress/abstract.php?id=DAUWELS16&type=2",
-   "rejected_reason": "Read the archived NTU EEE associate-professor page naming Justin Dauwels. Web search, query: \"Justin Dauwels\" homepage Nanyang Technological University; found only TU Delft staff pages (institutional profile cards; tudelft.nl/en/staff/j.h.g.dauwels answered a 301 with no content), conference bios and csauthors; no own site named.",
-   "reason_type": "other_institution",
-   "review_sources": [
+   "url": "https://www.dauwelslab.com/justin-dauwels",
+   "kind": "pi_homepage",
+   "people_page": "https://transp-or.epfl.ch/wordpress/abstract.php?id=DAUWELS16&type=2",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "5223fdfa4077937f4dcf4f43e026eeb153817b4948114e39e7d0433bd55a9bc7",
+   "evidence": {
+    "url": "https://www.dauwelslab.com/justin-dauwels",
+    "sha256": "5223fdfa4077937f4dcf4f43e026eeb153817b4948114e39e7d0433bd55a9bc7",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20190716202952id_/http://www.eee.ntu.edu.sg:80/aboutus/FacultyandStaff/Pages/AssociateProfessor.aspx",
-     "sha256": "70cdaab290a80a7edf92166ea92dcfbeb2e5260cd34777b42d4caf2ee51e9d92",
-     "quote": "Justin Dauwels"
+     "source": "web_search_reviewed",
+     "url": "https://www.dauwelslab.com/justin-dauwels",
+     "at": "2026-12-24T19:46:23+00:00",
+     "sha256": "5223fdfa4077937f4dcf4f43e026eeb153817b4948114e39e7d0433bd55a9bc7",
+     "name_quote": "Dr. Justin Dauwels is an Associate Professor at the TU Delft",
+     "tie_quote": "He was an Associate Professor of the School of Electrical and Electronic Engineering at the Nanyang Technological University (NTU) in Singapore till the end of 2020.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Site of the lab he leads; dauwels.com, listed for him, redirects to it, and it states his NTU post."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the lab he leads; dauwels.com, listed for him, redirects to it, and it states his NTU post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://transp-or.epfl.ch/wordpress/abstract.php?id=DAUWELS16&type=2",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://transp-or.epfl.ch/wordpress/abstract.php?id=DAUWELS16&type=2",
+     "sha256": "867e9f588595bb4295070f309cdaf760c9d571694536ef486c039b2955f72a32",
+     "quote": "Dr. Justin Dauwels School of Electrical and Electronic Engineering Nanyang Tec"
+    }
+   },
+   "verification_quote": "Dr. Justin Dauwels is an Associate Professor at the TU Delft",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Dr. Justin Dauwels is an Associate Professor at the TU Delft') the full-name verifier cannot match; official source https://www.dauwelslab.com/justin-dauwels binds it to the registered person ('He was an Associate Professor of the School of Electrical and Electronic Engineering at the Nanyang Technological University (NTU) in Singapore till the end of 2020.'). Site of the lab he leads; dauwels.com, listed for him, redirects to it, and it states his NTU post.",
+    "selected_url": "https://www.dauwelslab.com/justin-dauwels",
+    "selected_sha256": "5223fdfa4077937f4dcf4f43e026eeb153817b4948114e39e7d0433bd55a9bc7",
+    "name_quote": "Dr. Justin Dauwels is an Associate Professor at the TU Delft",
+    "tie_quote": "He was an Associate Professor of the School of Electrical and Electronic Engineering at the Nanyang Technological University (NTU) in Singapore till the end of 2020.",
+    "binding_source": {
+     "url": "https://www.dauwelslab.com/justin-dauwels",
+     "sha256": "5223fdfa4077937f4dcf4f43e026eeb153817b4948114e39e7d0433bd55a9bc7",
+     "quote": "He was an Associate Professor of the School of Electrical and Electronic Engineering at the Nanyang Technological University (NTU) in Singapore till the end of 2020."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Munho KIM",
@@ -39813,7 +40005,7 @@
    "pi": "LIEW, Timothy C.H",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The SPMS physics faculty list prints a Website link to web.spms.ntu.edu.sg/~tchliew/, an SPMS host that robots.txt excludes for us, so page.py refused it and it could not be read or archived. One web search (query: \"Timothy Liew\" NTU physics homepage OR group) returned the same group address (Group.html).",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The SPMS physics faculty page prints a Website link to web.spms.ntu.edu.sg/~tchliew/, which robots.txt excludes us from. One web search, query: \"Timothy Liew\" NTU physics polariton group homepage. It showed the same host and a CQT page on cqt.sg, also refused.",
    "audited_at": "2026-12-02T03:54:03+00:00",
    "checks": [
     {
@@ -39859,10 +40051,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
-     "quote": "LIEW, Timothy C.H"
+     "quote": "LIEW, Timothy C.H Associate Professor"
     }
    ],
    "places_checked": [
@@ -39877,12 +40069,12 @@
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The SPMS physics faculty list prints a Website link to web.spms.ntu.edu.sg/~tchliew/, an SPMS host that robots.txt excludes for us, so page.py refused it and it could not be read or archived. One web search (query: \"Timothy Liew\" NTU physics homepage OR group) returned the same group address (Group.html).",
+   "rejected_reason": "The SPMS physics faculty page prints a Website link to web.spms.ntu.edu.sg/~tchliew/, which robots.txt excludes us from. One web search, query: \"Timothy Liew\" NTU physics polariton group homepage. It showed the same host and a CQT page on cqt.sg, also refused.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
      "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
-     "quote": "LIEW, Timothy C.H"
+     "quote": "LIEW, Timothy C.H Associate Professor"
     }
    ]
   },
@@ -39890,7 +40082,7 @@
    "pi": "Meng Hwa ER",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The EEE faculty lists (Wayback 2022 to 2025) show him first as Professor and Director of the Centre for Information Sciences and Systems and by 2023 as Emeritus Professor; only a research-portal link is printed. One web search, query: \"Er Meng Hwa\" NTU homepage OR lab; hits were other people. Tried personal.ntu.edu.sg/emher/ (404).",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2022 archived EEE faculty list and the current EEE people page, which shows him as Emeritus Professor; his Website link goes to the research portal, which the fetch tool does not read. Earlier web search found no own site. Tried personal.ntu.edu.sg/emher/ (404).",
    "audited_at": "2026-12-02T04:00:11+00:00",
    "checks": [
     {
@@ -39942,11 +40134,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
-     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
-     "quote": "Prof Er Meng Hwa Emeritus Professor"
+     "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+     "quote": "Meng Hwa ER Emeritus Professor"
     }
    ],
    "places_checked": [
@@ -39961,12 +40153,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The EEE faculty lists (Wayback 2022 to 2025) show him first as Professor and Director of the Centre for Information Sciences and Systems and by 2023 as Emeritus Professor; only a research-portal link is printed. One web search, query: \"Er Meng Hwa\" NTU homepage OR lab; hits were other people. Tried personal.ntu.edu.sg/emher/ (404).",
+   "rejected_reason": "Read the 2022 archived EEE faculty list and the current EEE people page, which shows him as Emeritus Professor; his Website link goes to the research portal, which the fetch tool does not read. Earlier web search found no own site. Tried personal.ntu.edu.sg/emher/ (404).",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
-     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
-     "quote": "Prof Er Meng Hwa Emeritus Professor"
+     "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+     "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+     "quote": "Meng Hwa ER Emeritus Professor"
     }
    ]
   },
@@ -39974,7 +40166,7 @@
    "pi": "LI Zhi-Feng, Michael",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page, which prints a research-portal profile link for LI Zhi-Feng, Michael and no site. One web search, query: \"Michael Zhi-Feng Li\" NTU Nanyang Business School homepage; it returned the NTU directory entry and other NBS staff pages only.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page (research-portal link only). One web search, query: \"Michael Li Zhi-Feng\" Nanyang Business School operations homepage. Profiles only.",
    "audited_at": "2026-12-02T03:55:14+00:00",
    "checks": [
     {
@@ -40011,7 +40203,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
      "quote": "LI Zhi-Feng, Michael Associate Professor"
@@ -40028,7 +40220,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the ITOM faculty page, which prints a research-portal profile link for LI Zhi-Feng, Michael and no site. One web search, query: \"Michael Zhi-Feng Li\" NTU Nanyang Business School homepage; it returned the NTU directory entry and other NBS staff pages only.",
+   "rejected_reason": "Read the ITOM faculty page (research-portal link only). One web search, query: \"Michael Li Zhi-Feng\" Nanyang Business School operations homepage. Profiles only.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
@@ -40153,7 +40345,7 @@
    "pi": "Tsuhan Chen",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The only recorded page is a 2018 NUS press annex describing him as former NTU College of Engineering dean who then moved to NUS. One web search, query: \"Tsuhan Chen\" NTU Singapore homepage OR lab; results were NUS faculty pages and Wikipedia; no NTU-era personal site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2018 NUS press annex on him. One web search, query: \"Tsuhan Chen\" homepage lab Nanyang Technological University College of Engineering. It showed NUS profile pages and encyclopedia entries only.",
    "audited_at": "2026-12-02T04:00:13+00:00",
    "checks": [
     {
@@ -40184,10 +40376,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.nus.edu.sg/newshub/pressrel/2018/2018-04/2018-0412%20New%20DPRT/Annex%20-%20Biography%20of%20Professor%20Chen%20Tsuhan.pdf",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "364eead5281ff734c12bbf9a43e9f051df0ec3a003e223f17baad0c22863db62",
-     "quote": "Chen Tsuhan"
+     "quote": "Professor Chen Tsuhan"
     }
    ],
    "places_checked": [
@@ -40200,12 +40392,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The only recorded page is a 2018 NUS press annex describing him as former NTU College of Engineering dean who then moved to NUS. One web search, query: \"Tsuhan Chen\" NTU Singapore homepage OR lab; results were NUS faculty pages and Wikipedia; no NTU-era personal site.",
+   "rejected_reason": "Read the 2018 NUS press annex on him. One web search, query: \"Tsuhan Chen\" homepage lab Nanyang Technological University College of Engineering. It showed NUS profile pages and encyclopedia entries only.",
    "review_sources": [
     {
      "url": "https://www.nus.edu.sg/newshub/pressrel/2018/2018-04/2018-0412%20New%20DPRT/Annex%20-%20Biography%20of%20Professor%20Chen%20Tsuhan.pdf",
      "sha256": "364eead5281ff734c12bbf9a43e9f051df0ec3a003e223f17baad0c22863db62",
-     "quote": "Chen Tsuhan"
+     "quote": "Professor Chen Tsuhan"
     }
    ]
   },
@@ -40213,7 +40405,7 @@
    "pi": "Anandasivam GOPAL",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page, which lists him as Head of the ITOM division with a research-portal link only. One web search, query: \"Anandasivam Gopal\" NTU Nanyang Business School homepage; results were NTU division pages and third-party profiles (edX, a UMD page from his earlier post), no own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page (research-portal link only). One web search, query: \"Anandasivam Gopal\" homepage Nanyang Business School. School and third-party profiles only.",
    "audited_at": "2026-12-02T03:57:48+00:00",
    "checks": [
     {
@@ -40250,10 +40442,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
-     "quote": "Anandasivam GOPAL President’s Chair"
+     "quote": "Anandasivam GOPAL"
     }
    ],
    "places_checked": [
@@ -40267,12 +40459,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the ITOM faculty page, which lists him as Head of the ITOM division with a research-portal link only. One web search, query: \"Anandasivam Gopal\" NTU Nanyang Business School homepage; results were NTU division pages and third-party profiles (edX, a UMD page from his earlier post), no own site.",
+   "rejected_reason": "Read the ITOM faculty page (research-portal link only). One web search, query: \"Anandasivam Gopal\" homepage Nanyang Business School. School and third-party profiles only.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
-     "quote": "Anandasivam GOPAL President’s Chair"
+     "quote": "Anandasivam GOPAL"
     }
    ]
   },
@@ -40280,7 +40472,7 @@
    "pi": "SIA Siew Kien",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page, which prints a research-portal link for SIA Siew Kien and no site. One web search, query: \"Siew Kien Sia\" NTU Nanyang Business School homepage; hits were the NTU directory, the Asian Business Case Centre team page (a centre page) and an aggregator.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page (research-portal link only). One web search, query: \"Sia Siew Kien\" Nanyang Business School homepage. School and third-party profiles only.",
    "audited_at": "2026-12-02T03:58:00+00:00",
    "checks": [
     {
@@ -40317,10 +40509,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
-     "quote": "SIA Siew Kien Associate Vice President"
+     "quote": "SIA Siew Kien"
     }
    ],
    "places_checked": [
@@ -40334,12 +40526,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the ITOM faculty page, which prints a research-portal link for SIA Siew Kien and no site. One web search, query: \"Siew Kien Sia\" NTU Nanyang Business School homepage; hits were the NTU directory, the Asian Business Case Centre team page (a centre page) and an aggregator.",
+   "rejected_reason": "Read the ITOM faculty page (research-portal link only). One web search, query: \"Sia Siew Kien\" Nanyang Business School homepage. School and third-party profiles only.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
-     "quote": "SIA Siew Kien Associate Vice President"
+     "quote": "SIA Siew Kien"
     }
    ]
   },
@@ -40347,7 +40539,7 @@
    "pi": "Ben CHOI",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page, which prints a research-portal link for Ben CHOI and no site. One web search, query: \"Ben Choi\" NTU Nanyang Business School homepage; hits were NTU programme and directory pages, a LinkedIn card and an NUS news item about a PhD-alumnus namesake.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page (research-portal link only). One web search, query: \"Ben Choi\" Nanyang Business School information systems personal website. School and third-party profiles only.",
    "audited_at": "2026-12-02T03:55:20+00:00",
    "checks": [
     {
@@ -40384,7 +40576,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
      "quote": "Ben CHOI Associate Professor"
@@ -40401,7 +40593,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the ITOM faculty page, which prints a research-portal link for Ben CHOI and no site. One web search, query: \"Ben Choi\" NTU Nanyang Business School homepage; hits were NTU programme and directory pages, a LinkedIn card and an NUS news item about a PhD-alumnus namesake.",
+   "rejected_reason": "Read the ITOM faculty page (research-portal link only). One web search, query: \"Ben Choi\" Nanyang Business School information systems personal website. School and third-party profiles only.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
@@ -40636,7 +40828,7 @@
    "pi": "Damien JOSEPH",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page, which prints a research-portal link for Damien JOSEPH and no site. One web search, query: \"Damien Joseph\" NTU Nanyang Business School homepage; hits were NTU directory and IMARC pages, a grant listing and an aggregator, no own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ITOM faculty page (research-portal link only). One web search, query: \"Damien Joseph\" Nanyang Business School personal website. School and third-party profiles only.",
    "audited_at": "2026-12-02T04:00:16+00:00",
    "checks": [
     {
@@ -40673,7 +40865,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
      "quote": "Damien JOSEPH Associate Professor"
@@ -40690,7 +40882,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the ITOM faculty page, which prints a research-portal link for Damien JOSEPH and no site. One web search, query: \"Damien Joseph\" NTU Nanyang Business School homepage; hits were NTU directory and IMARC pages, a grant listing and an aggregator, no own site.",
+   "rejected_reason": "Read the ITOM faculty page (research-portal link only). One web search, query: \"Damien Joseph\" Nanyang Business School personal website. School and third-party profiles only.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/business/research/academic-divisions/itom/our-faculty",
@@ -40814,7 +41006,7 @@
    "pi": "Lu Yilong",
    "status": "none_found",
    "reason_code": "site_dead_no_wayback",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived 2021 NTU EEE faculty list naming Lu Yilong (no site linked). Web search, query: \"Yilong Lu\" Nanyang Technological University EEE homepage, surfaced personal.ntu.edu.sg/eylu and its /lu/ biography pages; fetched live, /eylu, /eylu/home.html, /eylu/lu/lu_NameCard.htm and /lu_RDinterest.htm all answer 404 now. Wayback look-ups of /eylu and /eylu/lu/lu_bio_s.htm found no 200 capture.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the 2021 and 2022 archived EEE faculty lists (research-portal link only). Earlier web search showed his name-card page at personal.ntu.edu.sg/eylu/lu/lu_NameCard.htm and a copy under www3.ntu.edu.sg/home/eylu/. The first is now 404 (also /eylu/) and no archived copy of it was returned; robots.txt excludes us from www3.ntu.edu.sg.",
    "audited_at": "2026-12-02T04:00:20+00:00",
    "checks": [
     {
@@ -40837,11 +41029,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20210613142218id_/https://www.ntu.edu.sg/eee/faculty",
-     "at": "2026-12-24T02:34:28+00:00",
+     "url": "https://web.archive.org/web/20220629012849id_/https://www.ntu.edu.sg/eee/faculty",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_site_dead_no_wayback",
-     "sha256": "55691748374177897418cee18521a18208681eb82cca0d16740d353b6c2dd46b",
-     "quote": "Lu Yilong"
+     "sha256": "a07a8bd7ba864ef85bd26ed0d4e9a1154089480b438273b0697d6f4e753a4406",
+     "quote": "Prof Lu Yilong Professor"
     }
    ],
    "places_checked": [],
@@ -40850,13 +41042,13 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the archived 2021 NTU EEE faculty list naming Lu Yilong (no site linked). Web search, query: \"Yilong Lu\" Nanyang Technological University EEE homepage, surfaced personal.ntu.edu.sg/eylu and its /lu/ biography pages; fetched live, /eylu, /eylu/home.html, /eylu/lu/lu_NameCard.htm and /lu_RDinterest.htm all answer 404 now. Wayback look-ups of /eylu and /eylu/lu/lu_bio_s.htm found no 200 capture.",
+   "rejected_reason": "Read the 2021 and 2022 archived EEE faculty lists (research-portal link only). Earlier web search showed his name-card page at personal.ntu.edu.sg/eylu/lu/lu_NameCard.htm and a copy under www3.ntu.edu.sg/home/eylu/. The first is now 404 (also /eylu/) and no archived copy of it was returned; robots.txt excludes us from www3.ntu.edu.sg.",
    "reason_type": "site_unavailable",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20210613142218id_/https://www.ntu.edu.sg/eee/faculty",
-     "sha256": "55691748374177897418cee18521a18208681eb82cca0d16740d353b6c2dd46b",
-     "quote": "Lu Yilong"
+     "url": "https://web.archive.org/web/20220629012849id_/https://www.ntu.edu.sg/eee/faculty",
+     "sha256": "a07a8bd7ba864ef85bd26ed0d4e9a1154089480b438273b0697d6f4e753a4406",
+     "quote": "Prof Lu Yilong Professor"
     }
    ]
   },
@@ -41072,7 +41264,7 @@
    "pi": "Bo Dai",
    "status": "none_found",
    "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the MMLab@NTU team page naming Bo Dai. His own page daibo.info was read live: it is a short personal page (AnimateDiff, Scaffold-GS, etc.) that never mentions NTU, so it does not name the S-Lab post. Web search, query: \"Bo Dai\" S-Lab Nanyang Technological University homepage github.io; found DBLP/alphaxiv entries and a namesake page (daibopku.github.io, a different person at Peking University).",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the MMLab@NTU team page, which links daibo.info, and that page live: it gives an HKU address and does not name NTU. One web search, query: \"Bo Dai\" NTU S-Lab assistant professor computer vision homepage daibo. No NTU-era own site.",
    "audited_at": "2026-12-02T03:57:08+00:00",
    "checks": [
     {
@@ -41096,10 +41288,18 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.mmlab-ntu.com/person/ccloy/team.html",
-     "at": "2026-12-24T02:34:28+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_site_at_other_institution",
      "sha256": "6064590e5a6705ca9c522d097e64b621506b9cebd90ae47f8f8d8183a7c9c763",
-     "quote": "Bo Dai"
+     "quote": "Bo Dai NTU RAP 2022"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://daibo.info/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "f8ae305ac078834569ff72bc492c8e9c65603a494ee4387c65a6c3d43bfbbb48",
+     "quote": "Exploring Generative AI and its interdisciplinary applications."
     }
    ],
    "places_checked": [],
@@ -41108,13 +41308,18 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the MMLab@NTU team page naming Bo Dai. His own page daibo.info was read live: it is a short personal page (AnimateDiff, Scaffold-GS, etc.) that never mentions NTU, so it does not name the S-Lab post. Web search, query: \"Bo Dai\" S-Lab Nanyang Technological University homepage github.io; found DBLP/alphaxiv entries and a namesake page (daibopku.github.io, a different person at Peking University).",
+   "rejected_reason": "Read the MMLab@NTU team page, which links daibo.info, and that page live: it gives an HKU address and does not name NTU. One web search, query: \"Bo Dai\" NTU S-Lab assistant professor computer vision homepage daibo. No NTU-era own site.",
    "reason_type": "other_institution",
    "review_sources": [
     {
      "url": "https://www.mmlab-ntu.com/person/ccloy/team.html",
      "sha256": "6064590e5a6705ca9c522d097e64b621506b9cebd90ae47f8f8d8183a7c9c763",
-     "quote": "Bo Dai"
+     "quote": "Bo Dai NTU RAP 2022"
+    },
+    {
+     "url": "https://daibo.info/",
+     "sha256": "f8ae305ac078834569ff72bc492c8e9c65603a494ee4387c65a6c3d43bfbbb48",
+     "quote": "Exploring Generative AI and its interdisciplinary applications."
     }
    ]
   },
@@ -41122,7 +41327,7 @@
    "pi": "CHONG Yidong",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The SPMS physics faculty list prints a Website link to www1.spms.ntu.edu.sg/~ydchong/, which robots.txt excludes for us, so page.py refused it. One web search, query: \"Yidong Chong\" NTU physics homepage OR group; it returned the same group at web.spms and www1.spms (both SPMS hosts) and a dataverse page, no readable own site.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The SPMS physics faculty page prints a Website link to www1.spms.ntu.edu.sg/~ydchong/, which redirects to a host robots.txt excludes us from. One web search, query: \"Yidong Chong\" NTU photonics group homepage. Only the same address and data-repository pages.",
    "audited_at": "2026-12-02T03:54:22+00:00",
    "checks": [
     {
@@ -41168,10 +41373,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
-     "quote": "CHONG Yidong Professor (NRF Investigator)"
+     "quote": "CHONG Yidong Professor"
     }
    ],
    "places_checked": [
@@ -41186,12 +41391,12 @@
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The SPMS physics faculty list prints a Website link to www1.spms.ntu.edu.sg/~ydchong/, which robots.txt excludes for us, so page.py refused it. One web search, query: \"Yidong Chong\" NTU physics homepage OR group; it returned the same group at web.spms and www1.spms (both SPMS hosts) and a dataverse page, no readable own site.",
+   "rejected_reason": "The SPMS physics faculty page prints a Website link to www1.spms.ntu.edu.sg/~ydchong/, which redirects to a host robots.txt excludes us from. One web search, query: \"Yidong Chong\" NTU photonics group homepage. Only the same address and data-repository pages.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
      "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
-     "quote": "CHONG Yidong Professor (NRF Investigator)"
+     "quote": "CHONG Yidong Professor"
     }
    ]
   },
@@ -41296,8 +41501,8 @@
   {
    "pi": "Krishna Savani",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read his own site krishnasavani.com (live, 200): it presents him as a behavioral scientist and management scholar but does not mention NTU. Web search, query: \"Krishna Savani\" Nanyang Technological University homepage; results were PolyU staff profiles (institutional cards), an NTU CSI contact page and a DR-NTU data page, none an own site naming the NTU post.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:32:18+00:00",
    "checks": [
     {
@@ -41345,12 +41550,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.krishnasavani.com/research",
-     "at": "2026-12-24T02:34:28+00:00",
-     "result": "reviewed_site_at_other_institution",
-     "sha256": "2d45c79fc1a7fbf354d032c7143019da9ce8f3f02ec33b20fd7f63c4a8140672",
-     "quote": "Krishna Savani"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20201124150544id_/https://www.krishnasavani.com/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "sha256": "6b82950723bc27e9c72edbe5b5ca46ff4fd585165ea23b480f5ab2af9edee69b",
+     "name_quote": "Dr. Krishna Savani is the Provost’s Chair in Business",
+     "tie_quote": "Director of the Culture Science Institute, at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of his own site from his NTU years; the live version is for his later PolyU post."
     }
    ],
    "places_checked": [
@@ -41362,24 +41571,64 @@
    "checked_at": "2026-12-02T03:32:18+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the PI's live site is at another institution; the school-era site is gone",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read his own site krishnasavani.com (live, 200): it presents him as a behavioral scientist and management scholar but does not mention NTU. Web search, query: \"Krishna Savani\" Nanyang Technological University homepage; results were PolyU staff profiles (institutional cards), an NTU CSI contact page and a DR-NTU data page, none an own site naming the NTU post.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20201124150544id_/https://www.krishnasavani.com/",
+   "kind": "pi_homepage",
+   "sha256": "6b82950723bc27e9c72edbe5b5ca46ff4fd585165ea23b480f5ab2af9edee69b",
+   "evidence": {
+    "url": "https://web.archive.org/web/20201124150544id_/https://www.krishnasavani.com/",
+    "sha256": "6b82950723bc27e9c72edbe5b5ca46ff4fd585165ea23b480f5ab2af9edee69b",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.krishnasavani.com/research",
-     "sha256": "2d45c79fc1a7fbf354d032c7143019da9ce8f3f02ec33b20fd7f63c4a8140672",
-     "quote": "Krishna Savani"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20201124150544id_/https://www.krishnasavani.com/",
+     "at": "2026-12-24T19:46:23+00:00",
+     "sha256": "6b82950723bc27e9c72edbe5b5ca46ff4fd585165ea23b480f5ab2af9edee69b",
+     "name_quote": "Dr. Krishna Savani is the Provost’s Chair in Business",
+     "tie_quote": "Director of the Culture Science Institute, at Nanyang Technological University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Archived copy of his own site from his NTU years; the live version is for his later PolyU post."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived copy of his own site from his NTU years; the live version is for his later PolyU post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. Krishna Savani is the Provost’s Chair in Business",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Dr. Krishna Savani is the Provost’s Chair in Business') the full-name verifier cannot match; official source https://web.archive.org/web/20201124150544id_/https://www.krishnasavani.com/ binds it to the registered person ('Director of the Culture Science Institute, at Nanyang Technological University.'). Archived copy of his own site from his NTU years; the live version is for his later PolyU post.",
+    "selected_url": "https://web.archive.org/web/20201124150544id_/https://www.krishnasavani.com/",
+    "selected_sha256": "6b82950723bc27e9c72edbe5b5ca46ff4fd585165ea23b480f5ab2af9edee69b",
+    "name_quote": "Dr. Krishna Savani is the Provost’s Chair in Business",
+    "tie_quote": "Director of the Culture Science Institute, at Nanyang Technological University.",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20201124150544id_/https://www.krishnasavani.com/",
+     "sha256": "6b82950723bc27e9c72edbe5b5ca46ff4fd585165ea23b480f5ab2af9edee69b",
+     "quote": "Director of the Culture Science Institute, at Nanyang Technological University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yeng Chai Soh",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the IEEE ICIEA 2023 speaker bio page for Yeng Chai SOH (event page, not his). Tried personal.ntu.edu.sg/eycsoh/home.html (404, id guessed). Web search, query: \"Yeng Chai Soh\" Nanyang Technological University homepage; found only the NTU EEE faculty list, csauthors and Scinapse entries.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read an IEEE conference speaker page and the 2024 and 2025 archived EEE faculty lists. Earlier web search found no own site. Tried personal.ntu.edu.sg/eycsoh/home.html (404).",
    "audited_at": "2026-12-02T03:29:05+00:00",
    "checks": [
     {
@@ -41436,11 +41685,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.ieeeiciea.org/2023/Prof.YengChaiSOH.html",
-     "at": "2026-12-24T02:34:28+00:00",
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_no_web_presence_found",
-     "sha256": "344a0916a3256a924fcc42bf3708ade1dce780da97961019004473db7f879adf",
-     "quote": "Yeng Chai Soh"
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Prof Soh Yeng Chai Professor"
     }
    ],
    "places_checked": [
@@ -41456,13 +41705,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://www.ieeeiciea.org/2023/Prof.YengChaiSOH.html",
-   "rejected_reason": "Read the IEEE ICIEA 2023 speaker bio page for Yeng Chai SOH (event page, not his). Tried personal.ntu.edu.sg/eycsoh/home.html (404, id guessed). Web search, query: \"Yeng Chai Soh\" Nanyang Technological University homepage; found only the NTU EEE faculty list, csauthors and Scinapse entries.",
+   "rejected_reason": "Read an IEEE conference speaker page and the 2024 and 2025 archived EEE faculty lists. Earlier web search found no own site. Tried personal.ntu.edu.sg/eycsoh/home.html (404).",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://www.ieeeiciea.org/2023/Prof.YengChaiSOH.html",
-     "sha256": "344a0916a3256a924fcc42bf3708ade1dce780da97961019004473db7f879adf",
-     "quote": "Yeng Chai Soh"
+     "url": "https://web.archive.org/web/20250602151046id_/https://www.ntu.edu.sg/eee/faculty",
+     "sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+     "quote": "Prof Soh Yeng Chai Professor"
     }
    ]
   },
@@ -41581,7 +41830,7 @@
    "pi": "SENGUPTA, Pinaki",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The SPMS physics faculty list prints a Website link to web.spms.ntu.edu.sg/~sengupta/, robots-excluded for us, so page.py refused it. One web search, query: \"Pinaki Sengupta\" NTU physics homepage OR group; it showed the same address and NUS graphene-centre cards only.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The SPMS physics faculty page prints a Website link to web.spms.ntu.edu.sg/~sengupta/, which robots.txt excludes us from. One web search, query: \"Pinaki Sengupta\" NTU condensed matter theory group homepage. No other own site.",
    "audited_at": "2026-12-02T03:57:18+00:00",
    "checks": [
     {
@@ -41627,7 +41876,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
      "quote": "SENGUPTA, Pinaki Associate Professor"
@@ -41645,7 +41894,7 @@
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The SPMS physics faculty list prints a Website link to web.spms.ntu.edu.sg/~sengupta/, robots-excluded for us, so page.py refused it. One web search, query: \"Pinaki Sengupta\" NTU physics homepage OR group; it showed the same address and NUS graphene-centre cards only.",
+   "rejected_reason": "The SPMS physics faculty page prints a Website link to web.spms.ntu.edu.sg/~sengupta/, which robots.txt excludes us from. One web search, query: \"Pinaki Sengupta\" NTU condensed matter theory group homepage. No other own site.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
@@ -42098,7 +42347,7 @@
    "pi": "WILKOWSKI, David",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The SPMS physics faculty list prints a Website link to ultracold.quantumlah.org, his Ultracold Gases and Nanophotonics group at CQT; page.py refused it (robots exclusion), so it was not read or archived. One web search, query: \"David Wilkowski\" NTU ultracold atoms homepage OR lab; it confirmed the same group site and a data repository page.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The SPMS physics faculty page prints a Website link to ultracold.quantumlah.org, his group site, which the fetch tool refuses. One web search, query: \"David Wilkowski\" NTU ultracold quantum gases group homepage. The other group pages found (cqt.sg) are refused too.",
    "audited_at": "2026-12-02T04:00:29+00:00",
    "checks": [
     {
@@ -42144,7 +42393,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
      "quote": "WILKOWSKI, David Associate Professor"
@@ -42162,7 +42411,7 @@
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The SPMS physics faculty list prints a Website link to ultracold.quantumlah.org, his Ultracold Gases and Nanophotonics group at CQT; page.py refused it (robots exclusion), so it was not read or archived. One web search, query: \"David Wilkowski\" NTU ultracold atoms homepage OR lab; it confirmed the same group site and a data repository page.",
+   "rejected_reason": "The SPMS physics faculty page prints a Website link to ultracold.quantumlah.org, his group site, which the fetch tool refuses. One web search, query: \"David Wilkowski\" NTU ultracold quantum gases group homepage. The other group pages found (cqt.sg) are refused too.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
@@ -42309,7 +42558,7 @@
    "pi": "Polly KANG",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NBS Leadership, Management and Organisation faculty page, which prints a research-portal link for Polly KANG and no site. One web search, query: \"Polly Kang\" NTU Nanyang Business School homepage; it returned an aggregator profile and pages for other people (Jun-Koo Kang etc.).",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the LMO faculty page (research-portal link only). One web search, query: \"Polly Kang\" Nanyang Business School personal website. No own site.",
    "audited_at": "2026-12-02T03:57:54+00:00",
    "checks": [
     {
@@ -42346,7 +42595,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/business/academic-divisions/lmo/our-faculty",
-     "at": "2026-12-24T00:10:49+00:00",
+     "at": "2026-12-24T19:46:23+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "1a630da317f509fd8baed0c9e0370720e60db6e88afeafba6942a1703162b680",
      "quote": "Polly KANG Assistant Professor"
@@ -42363,7 +42612,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the NBS Leadership, Management and Organisation faculty page, which prints a research-portal link for Polly KANG and no site. One web search, query: \"Polly Kang\" NTU Nanyang Business School homepage; it returned an aggregator profile and pages for other people (Jun-Koo Kang etc.).",
+   "rejected_reason": "Read the LMO faculty page (research-portal link only). One web search, query: \"Polly Kang\" Nanyang Business School personal website. No own site.",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/business/academic-divisions/lmo/our-faculty",
