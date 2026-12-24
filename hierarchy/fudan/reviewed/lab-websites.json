@@ -13733,8 +13733,8 @@
   {
    "pi": "吴俊",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card ai.fudan.edu.cn/wj (its 个人主页 link points to a cs.fudan.edu.cn page.htm returning 301 empty). faculty.fudan.edu.cn/wujun is \"not opened\". One search \"吴俊 复旦大学 计算与智能创新学院 教授 个人主页 Jun Wu Fudan\" returned only the staff card.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): the Wayback copy (2026-07-18) of his CS card cs.fudan.edu.cn/3f/74/c25906a278388/page.htm; live the card answers 301 with no readable body, and the stored copy shows the line 点击进入个人主页 but no link target survives in the stored text. faculty.fudan.edu.cn ids wujun and junwu: wujun says not published, junwu not found. The old Fudan homepage platform address homepage.fudan.edu.cn/wujun/ was asked once through page.py and refused (robots), so it was not read. Web searches \"Jun Wu\" Fudan University computer science homepage and 吴俊 复旦大学 计算机科学技术学院 个人主页 无线通信 视频传输 returned only the same card, DBLP/csauthors records and namesakes (Northwestern Polytechnical, Wuhan), no page of his own.",
    "audited_at": "2026-12-23T02:01:17+00:00",
    "checks": [
     {
@@ -13794,19 +13794,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://ai.fudan.edu.cn/wj/list.htm",
-     "at": "2026-12-23T21:28:48+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "9590759438ce42587e1bda69fb55ed50a0591cc631eae0772673015406a37537",
-     "quote": "吴俊 职称：教授、博导"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://faculty.fudan.edu.cn/wujun/zh_CN/index.htm",
-     "at": "2026-12-23T21:28:48+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
-     "quote": "您访问的教师个人主页暂未开通"
+     "url": "https://web.archive.org/web/20260718020037id_/https://cs.fudan.edu.cn/3f/74/c25906a278388/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "586e35331d2a123f7d74367632d775e4b7212c6dcd096f0e8cd68e6a16040c82",
+     "quote": "吴俊"
     }
    ],
    "places_checked": [
@@ -13823,18 +13815,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://cs.fudan.edu.cn/3f/74/c25906a278388/page.htm",
-   "rejected_reason": "Read the official card ai.fudan.edu.cn/wj (its 个人主页 link points to a cs.fudan.edu.cn page.htm returning 301 empty). faculty.fudan.edu.cn/wujun is \"not opened\". One search \"吴俊 复旦大学 计算与智能创新学院 教授 个人主页 Jun Wu Fudan\" returned only the staff card.",
-   "reason_type": "search_no_eligible_site",
+   "rejected_reason": "the Wayback copy (2026-07-18) of his CS card cs.fudan.edu.cn/3f/74/c25906a278388/page.htm; live the card answers 301 with no readable body, and the stored copy shows the line 点击进入个人主页 but no link target survives in the stored text. faculty.fudan.edu.cn ids wujun and junwu: wujun says not published, junwu not found. The old Fudan homepage platform address homepage.fudan.edu.cn/wujun/ was asked once through page.py and refused (robots), so it was not read. Web searches \"Jun Wu\" Fudan University computer science homepage and 吴俊 复旦大学 计算机科学技术学院 个人主页 无线通信 视频传输 returned only the same card, DBLP/csauthors records and namesakes (Northwestern Polytechnical, Wuhan), no page of his own.",
+   "reason_type": "access_blocked",
    "review_sources": [
     {
-     "url": "https://ai.fudan.edu.cn/wj/list.htm",
-     "sha256": "9590759438ce42587e1bda69fb55ed50a0591cc631eae0772673015406a37537",
-     "quote": "吴俊 职称：教授、博导"
-    },
-    {
-     "url": "https://faculty.fudan.edu.cn/wujun/zh_CN/index.htm",
-     "sha256": "e1ab97e9a2ffa30915da352f345546cb9cb27235c5bb5d1221aec1019b68f6db",
-     "quote": "您访问的教师个人主页暂未开通"
+     "url": "https://web.archive.org/web/20260718020037id_/https://cs.fudan.edu.cn/3f/74/c25906a278388/page.htm",
+     "sha256": "586e35331d2a123f7d74367632d775e4b7212c6dcd096f0e8cd68e6a16040c82",
+     "quote": "吴俊"
     }
    ]
   },
@@ -18594,8 +18581,8 @@
   {
    "pi": "Jun Yu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/50/5754-10: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-4286-9292/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Fudan School of Microelectronics card for 俞军 (professorial-grade engineer, founder of the Fudan Microelectronics company; no personal site printed). Tried faculty.fudan.edu.cn ids yujun, junyu: not published or not found. Web search \"Jun Yu\" Fudan University microelectronics homepage: only company-director records, csauthors/SciSpace author listings and other Yus; no academic page of his own.",
    "audited_at": "2026-12-23T02:02:03+00:00",
    "checks": [
     {
@@ -18615,6 +18602,14 @@
      "url": "https://orcid.org/0000-0003-4286-9292/person.json",
      "at": "2026-12-23T02:02:03+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/5e/c31157a352350/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "82c693f4007fe55328aa43a4c00ce7b284a2a946cf7029ae3dfeaa40665288ab",
+     "quote": "俞 军"
     }
    ],
    "places_checked": [
@@ -18628,13 +18623,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Fudan School of Microelectronics card for 俞军 (professorial-grade engineer, founder of the Fudan Microelectronics company; no personal site printed). Tried faculty.fudan.edu.cn ids yujun, junyu: not published or not found. Web search \"Jun Yu\" Fudan University microelectronics homepage: only company-director records, csauthors/SciSpace author listings and other Yus; no academic page of his own.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/5e/c31157a352350/page.htm",
+     "sha256": "82c693f4007fe55328aa43a4c00ce7b284a2a946cf7029ae3dfeaa40665288ab",
+     "quote": "俞 军"
+    }
+   ]
   },
   {
    "pi": "Junwen Zhang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. The only link on the card is an empty \"http://\" fragment. Searched the web once: \"Junwen Zhang\" Fudan University optical communications homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for ZHANG Junwen (Home Page field empty), the card group and unit listing. Tried faculty.fudan.edu.cn ids zhangjunwen, junwenzhang: not published or not found. Web search \"Junwen Zhang\" Fudan University homepage: third-party SPIE/Frontiers/research.com profiles and other Zhangs (Junliang, Jiawen); no site of his own.",
    "audited_at": "2026-12-23T01:39:07+00:00",
    "checks": [
     {
@@ -18683,11 +18685,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://fit.fudan.edu.cn/Data/View/3814",
-     "at": "2026-12-23T21:41:28+00:00",
+     "url": "https://fit.fudan.edu.cn/En/Data/View/3827",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "2c4d3b16c68d5d430830400dde0eaec2bed6b6514adb12f1d78493c1ac1c6532",
-     "quote": "张俊文 信息与通信工程教研室（通信科学与工程系）"
+     "sha256": "7cd7dddbec36501c44a3f80b52b5e4a4869d3734dc0e1f7776bc660fbe79369e",
+     "quote": "ZHANG Junwen"
     }
    ],
    "places_checked": [
@@ -18703,13 +18705,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://fit.fudan.edu.cn/En/Data/View/3827",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. The only link on the card is an empty \"http://\" fragment. Searched the web once: \"Junwen Zhang\" Fudan University optical communications homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the SIST card for ZHANG Junwen (Home Page field empty), the card group and unit listing. Tried faculty.fudan.edu.cn ids zhangjunwen, junwenzhang: not published or not found. Web search \"Junwen Zhang\" Fudan University homepage: third-party SPIE/Frontiers/research.com profiles and other Zhangs (Junliang, Jiawen); no site of his own.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://fit.fudan.edu.cn/Data/View/3814",
-     "sha256": "2c4d3b16c68d5d430830400dde0eaec2bed6b6514adb12f1d78493c1ac1c6532",
-     "quote": "张俊文 信息与通信工程教研室（通信科学与工程系）"
+     "url": "https://fit.fudan.edu.cn/En/Data/View/3827",
+     "sha256": "7cd7dddbec36501c44a3f80b52b5e4a4869d3734dc0e1f7776bc660fbe79369e",
+     "quote": "ZHANG Junwen"
     }
    ]
   },
@@ -18958,7 +18960,7 @@
    "pi": "Lifeng Wang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Lifeng Wang\" Fudan University electronic engineering homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for WANG Lifeng (no Home Page link). Tried faculty.fudan.edu.cn ids wanglifeng, lifengwang: not published or not found. Web search \"Lifeng Wang\" Fudan University homepage: AMiner, DBLP-type listings and the en-fit faculty page only; no personal site.",
    "audited_at": "2026-12-23T02:03:10+00:00",
    "checks": [
     {
@@ -19008,10 +19010,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://fit.fudan.edu.cn/En/Data/View/3837",
-     "at": "2026-12-23T21:41:28+00:00",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "1e08226549b1dee26ad745f769c72c9acc857bbad1f0399aed0530416660050c",
-     "quote": "WANG Lifeng Department of Electronic Engineering"
+     "quote": "WANG Lifeng"
     }
    ],
    "places_checked": [
@@ -19027,21 +19029,21 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://fit.fudan.edu.cn/En/Data/View/3837",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Lifeng Wang\" Fudan University electronic engineering homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the SIST card for WANG Lifeng (no Home Page link). Tried faculty.fudan.edu.cn ids wanglifeng, lifengwang: not published or not found. Web search \"Lifeng Wang\" Fudan University homepage: AMiner, DBLP-type listings and the en-fit faculty page only; no personal site.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://fit.fudan.edu.cn/En/Data/View/3837",
      "sha256": "1e08226549b1dee26ad745f769c72c9acc857bbad1f0399aed0530416660050c",
-     "quote": "WANG Lifeng Department of Electronic Engineering"
+     "quote": "WANG Lifeng"
     }
    ]
   },
   {
    "pi": "Lirong Zheng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://fit.fudan.edu.cn/En/Data/View/1799: ok; dblp_person_url https://dblp.org/pid/15/7206: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-9588-0239/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for ZHENG Lirong (dean, Micro-Nano System Center; Home Page field blank). Tried faculty.fudan.edu.cn ids zhenglirong, lirongzheng: not published or not found. Web search \"Lirong Zheng\" Fudan University homepage: reviewer/database pages and the same card; no own site or lab site he leads that states so.",
    "audited_at": "2026-12-23T01:39:17+00:00",
    "checks": [
     {
@@ -19070,6 +19072,14 @@
      "url": "https://orcid.org/0000-0001-9588-0239/person.json",
      "at": "2026-12-23T01:39:17+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1799",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "cd11f9f51346fa045ba35f7f80f5773b15b4a1b77382a0532a7d1fe0a34c349d",
+     "quote": "Li-Rong Zheng"
     }
    ],
    "places_checked": [
@@ -19084,13 +19094,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the SIST card for ZHENG Lirong (dean, Micro-Nano System Center; Home Page field blank). Tried faculty.fudan.edu.cn ids zhenglirong, lirongzheng: not published or not found. Web search \"Lirong Zheng\" Fudan University homepage: reviewer/database pages and the same card; no own site or lab site he leads that states so.",
+   "review_sources": [
+    {
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1799",
+     "sha256": "cd11f9f51346fa045ba35f7f80f5773b15b4a1b77382a0532a7d1fe0a34c349d",
+     "quote": "Li-Rong Zheng"
+    }
+   ]
   },
   {
    "pi": "Mingyu Wang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. The search surfaced wangmingfdu.github.io, which is a different person (王明, Frontier Institute of Chip and System), not used. Searched the web once: \"Mingyu Wang\" Fudan University microelectronics 王明宇 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Fudan Microelectronics card for 王明宇. Tried faculty.fudan.edu.cn ids wangmingyu, mingyuwang: not published or not found. Web search \"Mingyu Wang\" Fudan University homepage: only Ming Wang (王明) of the chip frontier institute with wangmingfdu.github.io, a different given name, rejected; nothing for him.",
    "audited_at": "2026-12-23T01:35:06+00:00",
    "checks": [
     {
@@ -19140,10 +19157,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://sme.fudan.edu.cn/60/3e/c31133a352318/page.htm",
-     "at": "2026-12-23T21:41:28+00:00",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "a559ce53f2751087a979507f184d7b6b116d869ccad2a3a80eff2ee2def147fd",
-     "quote": "王明宇 研究员 博士生导师"
+     "quote": "王明宇"
     }
    ],
    "places_checked": [
@@ -19159,13 +19176,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://sme.fudan.edu.cn/60/3e/c31133a352318/page.htm",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. The search surfaced wangmingfdu.github.io, which is a different person (王明, Frontier Institute of Chip and System), not used. Searched the web once: \"Mingyu Wang\" Fudan University microelectronics 王明宇 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the Fudan Microelectronics card for 王明宇. Tried faculty.fudan.edu.cn ids wangmingyu, mingyuwang: not published or not found. Web search \"Mingyu Wang\" Fudan University homepage: only Ming Wang (王明) of the chip frontier institute with wangmingfdu.github.io, a different given name, rejected; nothing for him.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://sme.fudan.edu.cn/60/3e/c31133a352318/page.htm",
      "sha256": "a559ce53f2751087a979507f184d7b6b116d869ccad2a3a80eff2ee2def147fd",
-     "quote": "王明宇 研究员 博士生导师"
+     "quote": "王明宇"
     }
    ]
   },
@@ -19268,8 +19285,8 @@
   {
    "pi": "Ning Gu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cscw.fudan.edu.cn/ninggu/list.htm: ok; dblp_person_url https://dblp.org/pid/68/3554-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-2915-974X/person.json: never_contact_host.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-23T01:35:44+00:00",
    "checks": [
     {
@@ -19298,6 +19315,18 @@
      "url": "https://orcid.org/0000-0002-2915-974X/person.json",
      "at": "2026-12-23T01:35:44+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cscw.fudan.edu.cn/ninggu/list.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "08adf572656797f0c974cade83da1d58563e06fccccf2cb23ff23f0366d5032f",
+     "name_quote": "顾宁 Ning Gu Ph.D, Professor",
+     "tie_quote": "He is currently a professor with School of Computer Science, Fudan University, Shanghai, China.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Ning Gu\" Fudan University homepage returned cscw.fudan.edu.cn/ninggu/list.htm; page read, it is his own profile page on the CSCW lab site and names the Fudan post (Ning Gu 0001 / Fudan CS, not the Nanjing namesake)."
     }
    ],
    "places_checked": [
@@ -19308,17 +19337,64 @@
    "checked_at": "2026-12-23T01:35:44+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cscw.fudan.edu.cn/ninggu/list.htm",
+   "kind": "lab_site",
+   "sha256": "08adf572656797f0c974cade83da1d58563e06fccccf2cb23ff23f0366d5032f",
+   "evidence": {
+    "url": "https://cscw.fudan.edu.cn/ninggu/list.htm",
+    "sha256": "08adf572656797f0c974cade83da1d58563e06fccccf2cb23ff23f0366d5032f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cscw.fudan.edu.cn/ninggu/list.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "08adf572656797f0c974cade83da1d58563e06fccccf2cb23ff23f0366d5032f",
+     "name_quote": "顾宁 Ning Gu Ph.D, Professor",
+     "tie_quote": "He is currently a professor with School of Computer Science, Fudan University, Shanghai, China.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Ning Gu\" Fudan University homepage returned cscw.fudan.edu.cn/ninggu/list.htm; page read, it is his own profile page on the CSCW lab site and names the Fudan post (Ning Gu 0001 / Fudan CS, not the Nanjing namesake)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Ning Gu\" Fudan University homepage returned cscw.fudan.edu.cn/ninggu/list.htm; page read, it is his own profile page on the CSCW lab site and names the Fudan post (Ning Gu 0001 / Fudan CS, not the Nanjing namesake).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "顾宁 Ning Gu Ph.D, Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('顾宁 Ning Gu Ph.D, Professor') the full-name verifier cannot match; official source https://cscw.fudan.edu.cn/ninggu/list.htm binds it to the registered person ('He is currently a professor with School of Computer Science, Fudan University, Shanghai, China.'). Search \"Ning Gu\" Fudan University homepage returned cscw.fudan.edu.cn/ninggu/list.htm; page read, it is his own profile page on the CSCW lab site and names the Fudan post (Ning Gu 0001 / Fudan CS, not the Nanjing namesake).",
+    "selected_url": "https://cscw.fudan.edu.cn/ninggu/list.htm",
+    "selected_sha256": "08adf572656797f0c974cade83da1d58563e06fccccf2cb23ff23f0366d5032f",
+    "name_quote": "顾宁 Ning Gu Ph.D, Professor",
+    "tie_quote": "He is currently a professor with School of Computer Science, Fudan University, Shanghai, China.",
+    "binding_source": {
+     "url": "https://cscw.fudan.edu.cn/ninggu/list.htm",
+     "sha256": "08adf572656797f0c974cade83da1d58563e06fccccf2cb23ff23f0366d5032f",
+     "quote": "He is currently a professor with School of Computer Science, Fudan University, Shanghai, China."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Patrick Chiang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://patrick-group.github.io/: ok; dblp_person_url https://dblp.org/pid/13/1055: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:40:30+00:00",
    "checks": [
     {
@@ -19347,6 +19423,18 @@
      "url": null,
      "at": "2026-12-23T01:40:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://patrick-group.github.io/",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "1adc176a0ac33127bc3022e5e6c3c41777d97d352856fed3c88ccd9b7703fb65",
+     "name_quote": "Prof. Patrick Chiang Professor at Fudan University",
+     "tie_quote": "Professor at Fudan University Wireless Integrated Circuit and System Lab.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Patrick Chiang\" Fudan University homepage found no Fudan page, but the batch row recorded patrick-group.github.io as a read official address; the page was fetched and is his own group site stating Professor at Fudan University and the Wireless IC and System Lab."
     }
    ],
    "places_checked": [
@@ -19356,17 +19444,64 @@
    "checked_at": "2026-12-23T01:40:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://patrick-group.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "1adc176a0ac33127bc3022e5e6c3c41777d97d352856fed3c88ccd9b7703fb65",
+   "evidence": {
+    "url": "https://patrick-group.github.io/",
+    "sha256": "1adc176a0ac33127bc3022e5e6c3c41777d97d352856fed3c88ccd9b7703fb65",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://patrick-group.github.io/",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "1adc176a0ac33127bc3022e5e6c3c41777d97d352856fed3c88ccd9b7703fb65",
+     "name_quote": "Prof. Patrick Chiang Professor at Fudan University",
+     "tie_quote": "Professor at Fudan University Wireless Integrated Circuit and System Lab.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Patrick Chiang\" Fudan University homepage found no Fudan page, but the batch row recorded patrick-group.github.io as a read official address; the page was fetched and is his own group site stating Professor at Fudan University and the Wireless IC and System Lab."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Patrick Chiang\" Fudan University homepage found no Fudan page, but the batch row recorded patrick-group.github.io as a read official address; the page was fetched and is his own group site stating Professor at Fudan University and the Wireless IC and System Lab.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Prof. Patrick Chiang Professor at Fudan University",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Prof. Patrick Chiang Professor at Fudan University') the full-name verifier cannot match; official source https://patrick-group.github.io/ binds it to the registered person ('Professor at Fudan University Wireless Integrated Circuit and System Lab.'). Search \"Patrick Chiang\" Fudan University homepage found no Fudan page, but the batch row recorded patrick-group.github.io as a read official address; the page was fetched and is his own group site stating Professor at Fudan University and the Wireless IC and System Lab.",
+    "selected_url": "https://patrick-group.github.io/",
+    "selected_sha256": "1adc176a0ac33127bc3022e5e6c3c41777d97d352856fed3c88ccd9b7703fb65",
+    "name_quote": "Prof. Patrick Chiang Professor at Fudan University",
+    "tie_quote": "Professor at Fudan University Wireless Integrated Circuit and System Lab.",
+    "binding_source": {
+     "url": "https://patrick-group.github.io/",
+     "sha256": "1adc176a0ac33127bc3022e5e6c3c41777d97d352856fed3c88ccd9b7703fb65",
+     "quote": "Professor at Fudan University Wireless Integrated Circuit and System Lab."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Peng Liu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. His card links www.emwlab.fudan.edu.cn, the Key Laboratory for Information Science of Electromagnetic Waves site (led by others; the search shows him as a member of a group led by Ya-Qiu Jin), so it is not his own lab. Searched the web once: \"Peng Liu\" Fudan University 刘鹏 虚拟电磁环境 海洋微波遥感 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:37:05+00:00",
    "checks": [
     {
@@ -19414,12 +19549,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://fit.fudan.edu.cn/Data/View/1046",
-     "at": "2026-12-23T21:41:28+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "6e036f857c94c7427e5b91523c9149104fdd49e5edcf3b96db116f4eb7f6a12e",
-     "quote": "刘鹏 信息与通信工程教研室（通信科学与工程系）"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/liupeng/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "7d0846ccd394ba48c2abdd2bab700fe1b8e61bc622095ef90ec248e6fc796ed1",
+     "name_quote": "刘鹏 ( 教授 博士生导师 )",
+     "tie_quote": "所在单位：未来信息创新学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Peng Liu\" Fudan University SIST homepage; faculty.fudan.edu.cn/liupeng probed from the pinyin id: page exists, names 刘鹏 professor in the College of Future Information Innovation (the former SIST), consistent with the SIST card."
     }
    ],
    "places_checked": [
@@ -19432,18 +19571,66 @@
    "checked_at": "2026-12-23T01:37:05+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://fit.fudan.edu.cn/Data/View/1046",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. His card links www.emwlab.fudan.edu.cn, the Key Laboratory for Information Science of Electromagnetic Waves site (led by others; the search shows him as a member of a group led by Ya-Qiu Jin), so it is not his own lab. Searched the web once: \"Peng Liu\" Fudan University 刘鹏 虚拟电磁环境 海洋微波遥感 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://faculty.fudan.edu.cn/liupeng/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://fit.fudan.edu.cn/Data/List/fcptx",
+   "sha256": "7d0846ccd394ba48c2abdd2bab700fe1b8e61bc622095ef90ec248e6fc796ed1",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/liupeng/zh_CN/index.htm",
+    "sha256": "7d0846ccd394ba48c2abdd2bab700fe1b8e61bc622095ef90ec248e6fc796ed1",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/liupeng/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "7d0846ccd394ba48c2abdd2bab700fe1b8e61bc622095ef90ec248e6fc796ed1",
+     "name_quote": "刘鹏 ( 教授 博士生导师 )",
+     "tie_quote": "所在单位：未来信息创新学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Peng Liu\" Fudan University SIST homepage; faculty.fudan.edu.cn/liupeng probed from the pinyin id: page exists, names 刘鹏 professor in the College of Future Information Innovation (the former SIST), consistent with the SIST card."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Peng Liu\" Fudan University SIST homepage; faculty.fudan.edu.cn/liupeng probed from the pinyin id: page exists, names 刘鹏 professor in the College of Future Information Innovation (the former SIST), consistent with the SIST card.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://fit.fudan.edu.cn/Data/View/1046",
+    "rejected_url": null,
+    "evidence": {
      "url": "https://fit.fudan.edu.cn/Data/View/1046",
      "sha256": "6e036f857c94c7427e5b91523c9149104fdd49e5edcf3b96db116f4eb7f6a12e",
-     "quote": "刘鹏 信息与通信工程教研室（通信科学与工程系）"
+     "quote": "鹏 信息与通信工程教研室（通信科学与工程系） 尖兵团队： 微波视觉重大任务攻坚队 职称：教授、博导 职务： 电子邮件：pliu@fudan.edu.cn 办公地点：光华楼东主楼1109 电话：65100226 课题组主页： www.emwlab."
     }
-   ]
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('刘鹏 ( 教授 博士生导师 )') the full-name verifier cannot match; official source https://faculty.fudan.edu.cn/liupeng/zh_CN/index.htm binds it to the registered person ('所在单位：未来信息创新学院'). Search \"Peng Liu\" Fudan University SIST homepage; faculty.fudan.edu.cn/liupeng probed from the pinyin id: page exists, names 刘鹏 professor in the College of Future Information Innovation (the former SIST), consistent with the SIST card.",
+    "selected_url": "https://faculty.fudan.edu.cn/liupeng/zh_CN/index.htm",
+    "selected_sha256": "7d0846ccd394ba48c2abdd2bab700fe1b8e61bc622095ef90ec248e6fc796ed1",
+    "name_quote": "刘鹏 ( 教授 博士生导师 )",
+    "tie_quote": "所在单位：未来信息创新学院",
+    "binding_source": {
+     "url": "https://faculty.fudan.edu.cn/liupeng/zh_CN/index.htm",
+     "sha256": "7d0846ccd394ba48c2abdd2bab700fe1b8e61bc622095ef90ec248e6fc796ed1",
+     "quote": "所在单位：未来信息创新学院"
+    }
+   },
+   "verification_quote": "刘鹏 ( 教授 博士生导师 )",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Peng Zhou",
@@ -19773,7 +19960,7 @@
    "pi": "Qingqing Sun",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Qingqing Sun\" Fudan University microelectronics 孙清清 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 孙清清. Tried faculty.fudan.edu.cn ids sunqingqing, qingqingsun: not published or not found. Web search \"Qingqing Sun\" Fudan University microelectronics homepage: csauthors/Scinapse author records and RFIC group pages only; no personal site.",
    "audited_at": "2026-12-23T02:33:59+00:00",
    "checks": [
     {
@@ -19823,10 +20010,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://sme.fudan.edu.cn/60/20/c31133a352288/page.htm",
-     "at": "2026-12-23T21:41:28+00:00",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "a8e3ed0471bc4b31f7ab4011993cc8522ffe9c5ca6712f2ad0222ae285820872",
-     "quote": "孙清清 研究员 博士生导师"
+     "quote": "孙清清"
     }
    ],
    "places_checked": [
@@ -19842,13 +20029,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://sme.fudan.edu.cn/60/20/c31133a352288/page.htm",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Qingqing Sun\" Fudan University microelectronics 孙清清 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the Microelectronics card for 孙清清. Tried faculty.fudan.edu.cn ids sunqingqing, qingqingsun: not published or not found. Web search \"Qingqing Sun\" Fudan University microelectronics homepage: csauthors/Scinapse author records and RFIC group pages only; no personal site.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://sme.fudan.edu.cn/60/20/c31133a352288/page.htm",
      "sha256": "a8e3ed0471bc4b31f7ab4011993cc8522ffe9c5ca6712f2ad0222ae285820872",
-     "quote": "孙清清 研究员 博士生导师"
+     "quote": "孙清清"
     }
    ]
   },
@@ -20289,7 +20476,7 @@
    "pi": "Tao Liu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Also read the IOE 教授名录 card (no site printed). Searched the web once: \"Tao Liu\" Fudan University Institute of Optoelectronics 2D materials homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST faculty list naming 刘陶 (the IOE card address recorded for him was not needed). Tried faculty.fudan.edu.cn ids liutao, taoliu: not published or not found. Web search \"Tao Liu\" Fudan University photonics homepage: a Fudan physics Liu Weitao page, a University of Florida Tao Liu and en-fit cards of others; none is his.",
    "audited_at": "2026-12-23T01:36:19+00:00",
    "checks": [
     {
@@ -20338,11 +20525,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://ioe.fudan.edu.cn/55/f4/c45637a415220/page.htm",
-     "at": "2026-12-23T21:41:28+00:00",
+     "url": "https://fit.fudan.edu.cn/Data/List/cptx",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "5670c61bdd5d82bcb32542471f6750a1f72f74e5c6e485d1faa5aaf296b9cf4a",
-     "quote": "2021年8月-至今，复旦大学光电研究院，青年研究员"
+     "sha256": "0eb5f37fa7265c13228e087a728cf90a3d1b4c8909d5172116296c1af3e0f7d7",
+     "quote": "刘陶"
     }
    ],
    "places_checked": [
@@ -20358,13 +20545,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://ioe.fudan.edu.cn/55/f4/c45637a415220/page.htm",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Also read the IOE 教授名录 card (no site printed). Searched the web once: \"Tao Liu\" Fudan University Institute of Optoelectronics 2D materials homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the SIST faculty list naming 刘陶 (the IOE card address recorded for him was not needed). Tried faculty.fudan.edu.cn ids liutao, taoliu: not published or not found. Web search \"Tao Liu\" Fudan University photonics homepage: a Fudan physics Liu Weitao page, a University of Florida Tao Liu and en-fit cards of others; none is his.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://ioe.fudan.edu.cn/55/f4/c45637a415220/page.htm",
-     "sha256": "5670c61bdd5d82bcb32542471f6750a1f72f74e5c6e485d1faa5aaf296b9cf4a",
-     "quote": "2021年8月-至今，复旦大学光电研究院，青年研究员"
+     "url": "https://fit.fudan.edu.cn/Data/List/cptx",
+     "sha256": "0eb5f37fa7265c13228e087a728cf90a3d1b4c8909d5172116296c1af3e0f7d7",
+     "quote": "刘陶"
     }
    ]
   },
@@ -20372,7 +20559,7 @@
    "pi": "Tao Yang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): The official card (fit.fudan.edu.cn) links the 数字信号处理与传输实验室 (DSPT) site as the 课题组主页. That lab site was read: it lists several faculty with 胡波 (Hu Bo) listed first, so it is a group the person belongs to, not one they lead. No own homepage was found (card read, one web search). Nothing eligible found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for YANG Tao. Tried faculty.fudan.edu.cn ids yangtao, taoyang: not published or not found. Web search \"Tao Yang\" Fudan University information science homepage: DBLP/csauthors lists of several Tao Yangs, a UCSB and a Beihang namesake rejected; no own page of the Fudan Tao Yang.",
    "audited_at": "2026-12-23T01:39:30+00:00",
    "checks": [
     {
@@ -20421,19 +20608,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://fit.fudan.edu.cn/Data/View/1000",
-     "at": "2026-12-23T21:41:28+00:00",
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1939",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "b8f8e35447be0b40f40f5e6008c969bfb7812450c7cf9a15f2c1f5952ada21fc",
-     "quote": "课题组主页：http://dspt.fudan.edu.cn/"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260418062810id_/http://dspt.fudan.edu.cn/",
-     "at": "2026-12-23T21:41:28+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "4b1d871de3ea7f81d813249d28fa9f12c546620156dfe073479c610d8d496b9a",
-     "quote": "杨涛 副教授"
+     "sha256": "3fe07d36b91766de83e6e8f4c69d27a3c8abb977f26a4c34b5e68cf0928b32a0",
+     "quote": "YANG Tao"
     }
    ],
    "places_checked": [
@@ -20449,18 +20628,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://fit.fudan.edu.cn/En/Data/View/1939",
-   "rejected_reason": "The official card (fit.fudan.edu.cn) links the 数字信号处理与传输实验室 (DSPT) site as the 课题组主页. That lab site was read: it lists several faculty with 胡波 (Hu Bo) listed first, so it is a group the person belongs to, not one they lead. No own homepage was found (card read, one web search). Nothing eligible found.",
+   "rejected_reason": "Read the SIST card for YANG Tao. Tried faculty.fudan.edu.cn ids yangtao, taoyang: not published or not found. Web search \"Tao Yang\" Fudan University information science homepage: DBLP/csauthors lists of several Tao Yangs, a UCSB and a Beihang namesake rejected; no own page of the Fudan Tao Yang.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://fit.fudan.edu.cn/Data/View/1000",
-     "sha256": "b8f8e35447be0b40f40f5e6008c969bfb7812450c7cf9a15f2c1f5952ada21fc",
-     "quote": "课题组主页：http://dspt.fudan.edu.cn/"
-    },
-    {
-     "url": "https://web.archive.org/web/20260418062810id_/http://dspt.fudan.edu.cn/",
-     "sha256": "4b1d871de3ea7f81d813249d28fa9f12c546620156dfe073479c610d8d496b9a",
-     "quote": "杨涛 副教授"
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1939",
+     "sha256": "3fe07d36b91766de83e6e8f4c69d27a3c8abb977f26a4c34b5e68cf0928b32a0",
+     "quote": "YANG Tao"
     }
    ]
   },
@@ -20711,8 +20885,8 @@
   {
    "pi": "Wei Lin",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://am.fudan.edu.cn/kyry/list.htm: ok; dblp_person_url https://dblp.org/pid/99/2649-3: listed; candidate_site http://homepage.fudan.edu.cn/weilin/?lang=en: robots_unknown; candidate_site https://www.researcherid.com/rid/C-9640-2011: robots_disallowed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:47:32+00:00",
    "checks": [
     {
@@ -20759,6 +20933,18 @@
      "url": "https://orcid.org/0000-0002-1863-4306/person.json",
      "at": "2026-12-23T01:47:32+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/wlin/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "875186d7da345d90e20be5b94faebef7fbb391a51f7c4855a99a42a26d1e7f8f",
+     "name_quote": "林伟 教授 博士生导师",
+     "tie_quote": "林伟，复旦大学特聘教授",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Wei Lin\" Fudan University mathematics homepage returned faculty.fudan.edu.cn/wlin; page read and names him as Fudan distinguished professor (applied mathematics, matches the MATH row)."
     }
    ],
    "places_checked": [
@@ -20771,17 +20957,64 @@
    "checked_at": "2026-12-23T01:47:32+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.fudan.edu.cn/wlin/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "875186d7da345d90e20be5b94faebef7fbb391a51f7c4855a99a42a26d1e7f8f",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/wlin/zh_CN/index.htm",
+    "sha256": "875186d7da345d90e20be5b94faebef7fbb391a51f7c4855a99a42a26d1e7f8f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/wlin/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "875186d7da345d90e20be5b94faebef7fbb391a51f7c4855a99a42a26d1e7f8f",
+     "name_quote": "林伟 教授 博士生导师",
+     "tie_quote": "林伟，复旦大学特聘教授",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Wei Lin\" Fudan University mathematics homepage returned faculty.fudan.edu.cn/wlin; page read and names him as Fudan distinguished professor (applied mathematics, matches the MATH row)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Wei Lin\" Fudan University mathematics homepage returned faculty.fudan.edu.cn/wlin; page read and names him as Fudan distinguished professor (applied mathematics, matches the MATH row).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "林伟 教授 博士生导师",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('林伟 教授 博士生导师') the full-name verifier cannot match; official source https://faculty.fudan.edu.cn/wlin/zh_CN/index.htm binds it to the registered person ('林伟，复旦大学特聘教授'). Search \"Wei Lin\" Fudan University mathematics homepage returned faculty.fudan.edu.cn/wlin; page read and names him as Fudan distinguished professor (applied mathematics, matches the MATH row).",
+    "selected_url": "https://faculty.fudan.edu.cn/wlin/zh_CN/index.htm",
+    "selected_sha256": "875186d7da345d90e20be5b94faebef7fbb391a51f7c4855a99a42a26d1e7f8f",
+    "name_quote": "林伟 教授 博士生导师",
+    "tie_quote": "林伟，复旦大学特聘教授",
+    "binding_source": {
+     "url": "https://faculty.fudan.edu.cn/wlin/zh_CN/index.htm",
+     "sha256": "875186d7da345d90e20be5b94faebef7fbb391a51f7c4855a99a42a26d1e7f8f",
+     "quote": "林伟，复旦大学特聘教授"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wen Zhou",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://en-fit.fudan.edu.cn/faculty/faculty-3819: ok; dblp_person_url https://dblp.org/pid/87/6026-8: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-4656-5907/person.json: never_contact_host.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the en-fit faculty page for Wen Zhou (electromagnetic-wave key laboratory). Tried faculty.fudan.edu.cn ids zhouwen, wenzhou: not published or not found. Web search \"Wen Zhou\" Fudan University homepage: DBLP/csauthors Wen Zhou 0008 at Fudan (no link) and zhouwen327.github.io, whose owner is at Anhui Normal University not Fudan, rejected; no Fudan site found.",
    "audited_at": "2026-12-23T02:36:09+00:00",
    "checks": [
     {
@@ -20810,6 +21043,14 @@
      "url": "https://orcid.org/0000-0003-4656-5907/person.json",
      "at": "2026-12-23T02:36:09+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://en-fit.fudan.edu.cn/faculty/faculty-3819",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7822badf9355aedc882e6eebb4f4693ba34d809f81b8cf871a4dfbfe6d0fc183",
+     "quote": "Wen Zhou"
     }
    ],
    "places_checked": [
@@ -20824,13 +21065,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the en-fit faculty page for Wen Zhou (electromagnetic-wave key laboratory). Tried faculty.fudan.edu.cn ids zhouwen, wenzhou: not published or not found. Web search \"Wen Zhou\" Fudan University homepage: DBLP/csauthors Wen Zhou 0008 at Fudan (no link) and zhouwen327.github.io, whose owner is at Anhui Normal University not Fudan, rejected; no Fudan site found.",
+   "review_sources": [
+    {
+     "url": "https://en-fit.fudan.edu.cn/faculty/faculty-3819",
+     "sha256": "7822badf9355aedc882e6eebb4f4693ba34d809f81b8cf871a4dfbfe6d0fc183",
+     "quote": "Wen Zhou"
+    }
+   ]
   },
   {
    "pi": "Wenbin Chen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://math.fudan.edu.cn/fa/5c/c30607a326236/page.htm: ok; dblp_person_url https://dblp.org/pid/c/WenbinChen-6: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8305-0764/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:48:48+00:00",
    "checks": [
     {
@@ -20859,6 +21107,18 @@
      "url": "https://orcid.org/0000-0001-8305-0764/person.json",
      "at": "2026-12-23T01:48:48+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/WenbinChen/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "36d9d39b40ebcfe556cbffd22eb7be3e56033cf18cba649051cd20785485e30e",
+     "name_quote": "陈文斌 ( 教授 博士生导师 )",
+     "tie_quote": "所在单位：数学科学学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Wenbin Chen\" Fudan University mathematics homepage pointed to faculty.fudan.edu.cn/WenbinChen (capital ids; lower-case pinyin ids do not exist); thin page read, names him with the School of Mathematical Sciences."
     }
    ],
    "places_checked": [
@@ -20869,11 +21129,58 @@
    "checked_at": "2026-12-23T01:48:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.fudan.edu.cn/WenbinChen/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "36d9d39b40ebcfe556cbffd22eb7be3e56033cf18cba649051cd20785485e30e",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/WenbinChen/zh_CN/index.htm",
+    "sha256": "36d9d39b40ebcfe556cbffd22eb7be3e56033cf18cba649051cd20785485e30e",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/WenbinChen/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "36d9d39b40ebcfe556cbffd22eb7be3e56033cf18cba649051cd20785485e30e",
+     "name_quote": "陈文斌 ( 教授 博士生导师 )",
+     "tie_quote": "所在单位：数学科学学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Wenbin Chen\" Fudan University mathematics homepage pointed to faculty.fudan.edu.cn/WenbinChen (capital ids; lower-case pinyin ids do not exist); thin page read, names him with the School of Mathematical Sciences."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Wenbin Chen\" Fudan University mathematics homepage pointed to faculty.fudan.edu.cn/WenbinChen (capital ids; lower-case pinyin ids do not exist); thin page read, names him with the School of Mathematical Sciences.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('陈文斌 ( 教授 博士生导师 )') the full-name verifier cannot match; official source https://faculty.fudan.edu.cn/WenbinChen/zh_CN/index.htm binds it to the registered person ('所在单位：数学科学学院'). Search \"Wenbin Chen\" Fudan University mathematics homepage pointed to faculty.fudan.edu.cn/WenbinChen (capital ids; lower-case pinyin ids do not exist); thin page read, names him with the School of Mathematical Sciences.",
+    "selected_url": "https://faculty.fudan.edu.cn/WenbinChen/zh_CN/index.htm",
+    "selected_sha256": "36d9d39b40ebcfe556cbffd22eb7be3e56033cf18cba649051cd20785485e30e",
+    "name_quote": "陈文斌 ( 教授 博士生导师 )",
+    "tie_quote": "所在单位：数学科学学院",
+    "binding_source": {
+     "url": "https://faculty.fudan.edu.cn/WenbinChen/zh_CN/index.htm",
+     "sha256": "36d9d39b40ebcfe556cbffd22eb7be3e56033cf18cba649051cd20785485e30e",
+     "quote": "所在单位：数学科学学院"
+    }
+   },
+   "verification_quote": "陈文斌 ( 教授 博士生导师 )",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wenchao Ding",
@@ -21039,8 +21346,8 @@
   {
    "pi": "Xiang Li",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://iics.fudan.edu.cn/f7/3d/c33358a718653/page.htm: ok; dblp_person_url https://dblp.org/pid/40/1491-10: listed; candidate_site https://can.fudan.edu.cn/lix/index.htm: robots_unknown; orcid_researcher_urls https://orcid.org/0000-0002-6482-2535/person.json: never_contact_host.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the IICS faculty page naming 李翔. The search found his own site can.fudan.edu.cn/lix/index.htm (Homepage of Prof. Dr. Xiang Li, 复旦大学李翔教授个人主页) but page.py refuses the host (robots disallow), so it was not fetched. Tried faculty.fudan.edu.cn ids lixiang, xiangli: not published or not found. Web search \"Xiang Li\" Fudan University homepage: can.fudan.edu.cn/lix/index.htm shown only as a title.",
    "audited_at": "2026-12-23T02:06:38+00:00",
    "checks": [
     {
@@ -21079,6 +21386,14 @@
      "url": "https://orcid.org/0000-0002-6482-2535/person.json",
      "at": "2026-12-23T02:06:38+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://iics.fudan.edu.cn/f7/3d/c33358a718653/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "df7b990c069a41626ffaea6d5b5a02a620ef17d3f0cee26a1891f9fd43f73a4e",
+     "quote": "李翔"
     }
    ],
    "places_checked": [
@@ -21094,13 +21409,20 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the IICS faculty page naming 李翔. The search found his own site can.fudan.edu.cn/lix/index.htm (Homepage of Prof. Dr. Xiang Li, 复旦大学李翔教授个人主页) but page.py refuses the host (robots disallow), so it was not fetched. Tried faculty.fudan.edu.cn ids lixiang, xiangli: not published or not found. Web search \"Xiang Li\" Fudan University homepage: can.fudan.edu.cn/lix/index.htm shown only as a title.",
+   "review_sources": [
+    {
+     "url": "https://iics.fudan.edu.cn/f7/3d/c33358a718653/page.htm",
+     "sha256": "df7b990c069a41626ffaea6d5b5a02a620ef17d3f0cee26a1891f9fd43f73a4e",
+     "quote": "李翔"
+    }
+   ]
   },
   {
    "pi": "Xiaodong Gu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://en-fit.fudan.edu.cn/faculty/faculty-982: ok; dblp_person_url https://dblp.org/pid/71/4467-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-7096-1830/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the en-fit faculty page for Xiaodong Gu (electronic engineering department, CV listed). Tried faculty.fudan.edu.cn ids guxiaodong, xiaodonggu: not published or not found. Web search \"Xiaodong Gu\" Fudan University homepage: en-fit faculty CV page, DBLP listing and guxd.github.io (belongs to a Shanghai Jiao Tong Xiaodong Gu, rejected); no own Fudan site.",
    "audited_at": "2026-12-23T01:44:01+00:00",
    "checks": [
     {
@@ -21129,6 +21451,14 @@
      "url": "https://orcid.org/0000-0002-7096-1830/person.json",
      "at": "2026-12-23T01:44:01+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://en-fit.fudan.edu.cn/faculty/faculty-982",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "07dae761303ef4f27012330f87e4695f89a626b243fab57d52c8099716de7cd6",
+     "quote": "Xiaodong Gu"
     }
    ],
    "places_checked": [
@@ -21143,13 +21473,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the en-fit faculty page for Xiaodong Gu (electronic engineering department, CV listed). Tried faculty.fudan.edu.cn ids guxiaodong, xiaodonggu: not published or not found. Web search \"Xiaodong Gu\" Fudan University homepage: en-fit faculty CV page, DBLP listing and guxd.github.io (belongs to a Shanghai Jiao Tong Xiaodong Gu, rejected); no own Fudan site.",
+   "review_sources": [
+    {
+     "url": "https://en-fit.fudan.edu.cn/faculty/faculty-982",
+     "sha256": "07dae761303ef4f27012330f87e4695f89a626b243fab57d52c8099716de7cd6",
+     "quote": "Xiaodong Gu"
+    }
+   ]
   },
   {
    "pi": "Xiaofeng Wu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Xiaofeng Wu\" Fudan University electronic engineering 吴晓峰 homepage. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for WU Xiaofeng (no Home Page link). Tried faculty.fudan.edu.cn ids wuxiaofeng, xiaofengwu: not published or not found. Web search \"Xiaofeng Wu\" Fudan University SIST homepage: only the SIST faculty lists and a Nanjing surgeon namesake; no site.",
    "audited_at": "2026-12-23T01:40:03+00:00",
    "checks": [
     {
@@ -21198,11 +21535,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://fit.fudan.edu.cn/Data/View/1173",
-     "at": "2026-12-23T21:41:28+00:00",
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1936",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "e28ab136f8326b63223e33e2a4a4dcaeacdaf8e26d01058f847b4f2c90ca47c3",
-     "quote": "吴晓峰 电子科学与技术教研室（电子工程系） 职称：副教授（教学为主型）"
+     "sha256": "5ab0838e45ce1b8479267f0b3b1ff4ae5a2ede4b9c8df2c586e9370298c37e37",
+     "quote": "WU Xiaofeng"
     }
    ],
    "places_checked": [
@@ -21218,13 +21555,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://fit.fudan.edu.cn/En/Data/View/1936",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Xiaofeng Wu\" Fudan University electronic engineering 吴晓峰 homepage. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the SIST card for WU Xiaofeng (no Home Page link). Tried faculty.fudan.edu.cn ids wuxiaofeng, xiaofengwu: not published or not found. Web search \"Xiaofeng Wu\" Fudan University SIST homepage: only the SIST faculty lists and a Nanjing surgeon namesake; no site.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://fit.fudan.edu.cn/Data/View/1173",
-     "sha256": "e28ab136f8326b63223e33e2a4a4dcaeacdaf8e26d01058f847b4f2c90ca47c3",
-     "quote": "吴晓峰 电子科学与技术教研室（电子工程系） 职称：副教授（教学为主型）"
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1936",
+     "sha256": "5ab0838e45ce1b8479267f0b3b1ff4ae5a2ede4b9c8df2c586e9370298c37e37",
+     "quote": "WU Xiaofeng"
     }
    ]
   },
@@ -21232,7 +21569,7 @@
    "pi": "Xiaoguang Chen",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Xiaoguang Chen\" Fudan University quantum communication homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for CHEN Xiaoguang (communication science). Tried faculty.fudan.edu.cn ids chenxiaoguang, xiaoguangchen: not published or not found. Web search \"Xiaoguang Chen\" Fudan University homepage: the same card mirrored on fit/ercalt hosts and other Chens; no own page.",
    "audited_at": "2026-12-23T01:41:09+00:00",
    "checks": [
     {
@@ -21282,10 +21619,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://fit.fudan.edu.cn/En/Data/View/1989",
-     "at": "2026-12-23T21:41:28+00:00",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "94fdfc4c831aec720c69e24f1376dddd6c302c966955ef5ad40363f297cc399b",
-     "quote": "CHEN Xiaoguang Department of Communication Science and Engineering"
+     "quote": "CHEN Xiaoguang"
     }
    ],
    "places_checked": [
@@ -21301,13 +21638,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://fit.fudan.edu.cn/En/Data/View/1989",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Xiaoguang Chen\" Fudan University quantum communication homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the SIST card for CHEN Xiaoguang (communication science). Tried faculty.fudan.edu.cn ids chenxiaoguang, xiaoguangchen: not published or not found. Web search \"Xiaoguang Chen\" Fudan University homepage: the same card mirrored on fit/ercalt hosts and other Chens; no own page.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://fit.fudan.edu.cn/En/Data/View/1989",
      "sha256": "94fdfc4c831aec720c69e24f1376dddd6c302c966955ef5ad40363f297cc399b",
-     "quote": "CHEN Xiaoguang Department of Communication Science and Engineering"
+     "quote": "CHEN Xiaoguang"
     }
    ]
   },
@@ -21584,8 +21921,8 @@
   {
    "pi": "Yanwei Fu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://yanweifu.github.io/: ok; dblp_person_url https://dblp.org/pid/63/9065: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-6595-6893/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:51:16+00:00",
    "checks": [
     {
@@ -21614,6 +21951,18 @@
      "url": "https://orcid.org/0000-0002-6595-6893/person.json",
      "at": "2026-12-23T01:51:16+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yanweifu.github.io",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "23ea3e0dc90bf088c45dc97f20147565eaf39019098617bd4af534cc2067635c",
+     "name_quote": "Yanwei Fu 付彦伟 Full Professor (tenured)",
+     "tie_quote": "School of Data Science, Fudan University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Yanwei Fu\" Fudan University homepage returned yanweifu.github.io; page read, names him and the School of Data Science post; the Fudan School of Data Science professor list also names 付彦伟."
     }
    ],
    "places_checked": [
@@ -21624,17 +21973,64 @@
    "checked_at": "2026-12-23T01:51:16+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://yanweifu.github.io",
+   "kind": "pi_homepage",
+   "sha256": "23ea3e0dc90bf088c45dc97f20147565eaf39019098617bd4af534cc2067635c",
+   "evidence": {
+    "url": "https://yanweifu.github.io",
+    "sha256": "23ea3e0dc90bf088c45dc97f20147565eaf39019098617bd4af534cc2067635c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yanweifu.github.io",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "23ea3e0dc90bf088c45dc97f20147565eaf39019098617bd4af534cc2067635c",
+     "name_quote": "Yanwei Fu 付彦伟 Full Professor (tenured)",
+     "tie_quote": "School of Data Science, Fudan University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Yanwei Fu\" Fudan University homepage returned yanweifu.github.io; page read, names him and the School of Data Science post; the Fudan School of Data Science professor list also names 付彦伟."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Yanwei Fu\" Fudan University homepage returned yanweifu.github.io; page read, names him and the School of Data Science post; the Fudan School of Data Science professor list also names 付彦伟.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yanwei Fu 付彦伟 Full Professor (tenured)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Yanwei Fu 付彦伟 Full Professor (tenured)') the full-name verifier cannot match; official source https://sds.fudan.edu.cn/_t2392/17428/list.htm binds it to the registered person ('付彦伟'). Search \"Yanwei Fu\" Fudan University homepage returned yanweifu.github.io; page read, names him and the School of Data Science post; the Fudan School of Data Science professor list also names 付彦伟.",
+    "selected_url": "https://yanweifu.github.io",
+    "selected_sha256": "23ea3e0dc90bf088c45dc97f20147565eaf39019098617bd4af534cc2067635c",
+    "name_quote": "Yanwei Fu 付彦伟 Full Professor (tenured)",
+    "tie_quote": "School of Data Science, Fudan University",
+    "binding_source": {
+     "url": "https://sds.fudan.edu.cn/_t2392/17428/list.htm",
+     "sha256": "cb430cbdded1ce9446aacd22e3d1c9b35654c7a6017918e9cb85e29fb82d8f06",
+     "quote": "付彦伟"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ye Lu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Only a third-party x-mol group page turned up. Searched the web once: \"Ye Lu\" Fudan University SIST 陆叶 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for LU Ye. Tried faculty.fudan.edu.cn ids luye, yelu: not published or not found. Web search \"Ye Lu\" Fudan University SIST homepage: only an x-mol aggregator and lugroup.fudan.edu.cn, which is another professor's group (Hongbin Lu), not his; no site.",
    "audited_at": "2026-12-23T01:40:41+00:00",
    "checks": [
     {
@@ -21684,10 +22080,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://fit.fudan.edu.cn/En/Data/View/3824",
-     "at": "2026-12-23T21:41:28+00:00",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "90d27947ced583c8b93f547d48710cca423b666e4f4568f57c0f18e47ab0c5e7",
-     "quote": "LU Ye Micro-Nano System Center"
+     "quote": "LU Ye"
     }
    ],
    "places_checked": [
@@ -21703,13 +22099,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://fit.fudan.edu.cn/En/Data/View/3824",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Only a third-party x-mol group page turned up. Searched the web once: \"Ye Lu\" Fudan University SIST 陆叶 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the SIST card for LU Ye. Tried faculty.fudan.edu.cn ids luye, yelu: not published or not found. Web search \"Ye Lu\" Fudan University SIST homepage: only an x-mol aggregator and lugroup.fudan.edu.cn, which is another professor's group (Hongbin Lu), not his; no site.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://fit.fudan.edu.cn/En/Data/View/3824",
      "sha256": "90d27947ced583c8b93f547d48710cca423b666e4f4568f57c0f18e47ab0c5e7",
-     "quote": "LU Ye Micro-Nano System Center"
+     "quote": "LU Ye"
     }
    ]
   },
@@ -21717,7 +22113,7 @@
    "pi": "Yi Guo",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Yi Guo\" Fudan University electronic engineering 郭翌 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for GUO Yi. Tried faculty.fudan.edu.cn ids guoyi, yiguo: not published or not found. Web search \"Yi Guo\" Fudan University SIST homepage: DBLP Yi Guo entries, ShanghaiTech/SJTU namesakes; no own page.",
    "audited_at": "2026-12-23T02:38:32+00:00",
    "checks": [
     {
@@ -21767,10 +22163,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://fit.fudan.edu.cn/En/Data/View/1926",
-     "at": "2026-12-23T21:41:28+00:00",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "bd94b887a12ff5bd4990fee0bff41aa11a5d533e401ee3812b726d37c2fc9ab0",
-     "quote": "GUO Yi Center for Biomedical Engineering"
+     "quote": "GUO Yi"
     }
    ],
    "places_checked": [
@@ -21786,21 +22182,21 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://fit.fudan.edu.cn/En/Data/View/1926",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Yi Guo\" Fudan University electronic engineering 郭翌 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the SIST card for GUO Yi. Tried faculty.fudan.edu.cn ids guoyi, yiguo: not published or not found. Web search \"Yi Guo\" Fudan University SIST homepage: DBLP Yi Guo entries, ShanghaiTech/SJTU namesakes; no own page.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://fit.fudan.edu.cn/En/Data/View/1926",
      "sha256": "bd94b887a12ff5bd4990fee0bff41aa11a5d533e401ee3812b726d37c2fc9ab0",
-     "quote": "GUO Yi Center for Biomedical Engineering"
+     "quote": "GUO Yi"
     }
    ]
   },
   {
    "pi": "Yimin Wei",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iics.fudan.edu.cn/c8/96/c43565a641174/page.htm: ok; dblp_person_url https://dblp.org/pid/55/5372: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-6192-0546/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the IICS faculty page for Wei Yimin (professor, School of Mathematical Sciences; no site printed). Tried faculty.fudan.edu.cn ids weiyimin, yiminwei: not published or not found. Web search \"Yimin Wei\" Fudan University homepage: third-party profile pages (carams, research.com) and the same IICS page; no personal homepage.",
    "audited_at": "2026-12-23T01:21:30+00:00",
    "checks": [
     {
@@ -21829,6 +22225,14 @@
      "url": "https://orcid.org/0000-0001-6192-0546/person.json",
      "at": "2026-12-23T01:21:30+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://iics.fudan.edu.cn/c8/96/c43565a641174/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "eedd4ff5ccdd545059a6709aae5a2e76418915ef44f028edcf622ce839c8967d",
+     "quote": "Wei Yimin"
     }
    ],
    "places_checked": [
@@ -21843,13 +22247,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the IICS faculty page for Wei Yimin (professor, School of Mathematical Sciences; no site printed). Tried faculty.fudan.edu.cn ids weiyimin, yiminwei: not published or not found. Web search \"Yimin Wei\" Fudan University homepage: third-party profile pages (carams, research.com) and the same IICS page; no personal homepage.",
+   "review_sources": [
+    {
+     "url": "https://iics.fudan.edu.cn/c8/96/c43565a641174/page.htm",
+     "sha256": "eedd4ff5ccdd545059a6709aae5a2e76418915ef44f028edcf622ce839c8967d",
+     "quote": "Wei Yimin"
+    }
+   ]
   },
   {
    "pi": "Ying Li",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): The official card (fit.fudan.edu.cn) links the IMU Lab site as the 课题组主页. That lab site was read: it lists led by 他得安; she is one of the listed mentors, so it is a group the person belongs to, not one they lead. No own homepage was found (card read, one web search). Nothing eligible found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for LI Ying (biomedical engineering). Tried faculty.fudan.edu.cn ids liying, yingli: not published or not found. Web search \"Ying Li\" Fudan University SIST homepage: the IMU tutor profile and DBLP Ying Li 0047 entry; no own site.",
    "audited_at": "2026-12-23T01:41:59+00:00",
    "checks": [
     {
@@ -21898,19 +22309,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://fit.fudan.edu.cn/Data/View/7008",
-     "at": "2026-12-23T21:41:28+00:00",
+     "url": "https://fit.fudan.edu.cn/En/Data/View/3835",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "50fa8390cd8d0dde78d7a25459ab83e4751073f1ab72358e585cd7f228d1faf6",
-     "quote": "课题组主页：https://imu.fudan.edu.cn/"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://imu.fudan.edu.cn/dsjs/IMUds.htm",
-     "at": "2026-12-23T21:41:28+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "578439de52fc998177c7df0f25f7b61a956bedb8397191039187b2fbc0aab000",
-     "quote": "李颖 副研究员"
+     "sha256": "353e93d32636dfa2fbf0d3baee4d694a30877f1fd57fda6b8d097fa06bd53e13",
+     "quote": "LI Ying"
     }
    ],
    "places_checked": [
@@ -21926,26 +22329,21 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://fit.fudan.edu.cn/En/Data/View/3835",
-   "rejected_reason": "The official card (fit.fudan.edu.cn) links the IMU Lab site as the 课题组主页. That lab site was read: it lists led by 他得安; she is one of the listed mentors, so it is a group the person belongs to, not one they lead. No own homepage was found (card read, one web search). Nothing eligible found.",
+   "rejected_reason": "Read the SIST card for LI Ying (biomedical engineering). Tried faculty.fudan.edu.cn ids liying, yingli: not published or not found. Web search \"Ying Li\" Fudan University SIST homepage: the IMU tutor profile and DBLP Ying Li 0047 entry; no own site.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://fit.fudan.edu.cn/Data/View/7008",
-     "sha256": "50fa8390cd8d0dde78d7a25459ab83e4751073f1ab72358e585cd7f228d1faf6",
-     "quote": "课题组主页：https://imu.fudan.edu.cn/"
-    },
-    {
-     "url": "https://imu.fudan.edu.cn/dsjs/IMUds.htm",
-     "sha256": "578439de52fc998177c7df0f25f7b61a956bedb8397191039187b2fbc0aab000",
-     "quote": "李颖 副研究员"
+     "url": "https://fit.fudan.edu.cn/En/Data/View/3835",
+     "sha256": "353e93d32636dfa2fbf0d3baee4d694a30877f1fd57fda6b8d097fa06bd53e13",
+     "quote": "LI Ying"
     }
    ]
   },
   {
    "pi": "Yu Zhu",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://en-fit.fudan.edu.cn/faculty/faculty-1060: ok; dblp_person_url https://dblp.org/pid/38/5267-2: listed; candidate_site http://homepage.fudan.edu.cn/zhuyu/: robots_unknown; candidate_site http://www.it.fudan.edu.cn/En/Data/View/2007: robots_unknown; 1 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the en-fit faculty card for Yu Zhu (communication science; Home Page field blank). The older homepage.fudan.edu.cn address recorded for him is on a robots-refused host and was not asked. Tried faculty.fudan.edu.cn ids zhuyu, yuzhu: not published or not found. Web search \"Yu Zhu\" Fudan University SIST homepage: the same card and DBLP Yu Zhu 0002; siyuzhu-fudan.github.io belongs to Siyu Zhu, rejected.",
    "audited_at": "2026-12-23T01:54:30+00:00",
    "checks": [
     {
@@ -21992,6 +22390,14 @@
      "url": "https://orcid.org/0000-0003-2303-5567/person.json",
      "at": "2026-12-23T01:54:30+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://en-fit.fudan.edu.cn/faculty/faculty-1060",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "fd8c204a81ae7cd302b9d5cfc74d165217d1627542e6a21f61059a9fe01dc8a8",
+     "quote": "朱宇"
     }
    ],
    "places_checked": [
@@ -22005,15 +22411,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the en-fit faculty card for Yu Zhu (communication science; Home Page field blank). The older homepage.fudan.edu.cn address recorded for him is on a robots-refused host and was not asked. Tried faculty.fudan.edu.cn ids zhuyu, yuzhu: not published or not found. Web search \"Yu Zhu\" Fudan University SIST homepage: the same card and DBLP Yu Zhu 0002; siyuzhu-fudan.github.io belongs to Siyu Zhu, rejected.",
+   "review_sources": [
+    {
+     "url": "https://en-fit.fudan.edu.cn/faculty/faculty-1060",
+     "sha256": "fd8c204a81ae7cd302b9d5cfc74d165217d1627542e6a21f61059a9fe01dc8a8",
+     "quote": "朱宇"
+    }
+   ]
   },
   {
    "pi": "Yufeng Xie",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Yufeng Xie\" Fudan University 解玉凤 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 解玉凤. Tried faculty.fudan.edu.cn ids xieyufeng, yufengxie: not published or not found. Web search \"Yufeng Xie\" Fudan University microelectronics homepage: csauthors listing and other Xies (Yuan Xie HKUST); no site.",
    "audited_at": "2026-12-23T01:55:49+00:00",
    "checks": [
     {
@@ -22063,10 +22476,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://sme.fudan.edu.cn/60/4c/c31133a352332/page.htm",
-     "at": "2026-12-23T21:41:28+00:00",
+     "at": "2026-12-24T02:30:33+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "b11b1c28ef693ea7e5bd86d0e2497aec98e1343f44a6ba7ba83c99e6c4280ffd",
-     "quote": "解玉凤 教授 博士生导师"
+     "quote": "解玉凤"
     }
    ],
    "places_checked": [
@@ -22082,13 +22495,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://sme.fudan.edu.cn/60/4c/c31133a352332/page.htm",
-   "rejected_reason": "Read the official card(s) with outbound links: the Home Page / 课题组主页 field is empty or points only to a group that is not theirs. Searched the web once: \"Yufeng Xie\" Fudan University 解玉凤 homepage OR lab. Results gave only university listing pages and third-party aggregators, no personal or group site of theirs.",
+   "rejected_reason": "Read the Microelectronics card for 解玉凤. Tried faculty.fudan.edu.cn ids xieyufeng, yufengxie: not published or not found. Web search \"Yufeng Xie\" Fudan University microelectronics homepage: csauthors listing and other Xies (Yuan Xie HKUST); no site.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://sme.fudan.edu.cn/60/4c/c31133a352332/page.htm",
      "sha256": "b11b1c28ef693ea7e5bd86d0e2497aec98e1343f44a6ba7ba83c99e6c4280ffd",
-     "quote": "解玉凤 教授 博士生导师"
+     "quote": "解玉凤"
     }
    ]
   },
@@ -22178,8 +22591,8 @@
   {
    "pi": "Xiaoyang Zeng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/73/1612: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 曾晓洋 (chip design, IEEE service posts; no site printed). Tried faculty.fudan.edu.cn ids zengxiaoyang, xiaoyangzeng: not published or not found. Web search \"Xiaoyang Zeng\" Fudan University homepage: Fudan pages of Xian Zeng and Xiahui Zeng, other people; nothing for him.",
    "audited_at": "2026-12-23T02:39:36+00:00",
    "checks": [
     {
@@ -22199,6 +22612,14 @@
      "url": "https://openalex.org/A5100656792",
      "at": "2026-12-23T02:39:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/76/c31158a352374/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "dd34ed7ba85757e874a67561445530282b8ed5ec7bc630b7c790b7fd1da528d8",
+     "quote": "曾晓洋"
     }
    ],
    "places_checked": [
@@ -22211,13 +22632,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 曾晓洋 (chip design, IEEE service posts; no site printed). Tried faculty.fudan.edu.cn ids zengxiaoyang, xiaoyangzeng: not published or not found. Web search \"Xiaoyang Zeng\" Fudan University homepage: Fudan pages of Xian Zeng and Xiahui Zeng, other people; nothing for him.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/76/c31158a352374/page.htm",
+     "sha256": "dd34ed7ba85757e874a67561445530282b8ed5ec7bc630b7c790b7fd1da528d8",
+     "quote": "曾晓洋"
+    }
+   ]
   },
   {
    "pi": "Yibo Fan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/15/6772: no_homepage_url.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-23T01:47:40+00:00",
    "checks": [
     {
@@ -22237,6 +22665,18 @@
      "url": "https://openalex.org/A5085004179",
      "at": "2026-12-23T01:47:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://viplab.fudan.edu.cn/about.html",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "6e60e5b90541145fdc5b0a1ea2018530fdc68ed090909447d8094001e511e28f",
+     "name_quote": "Yibo Fan Associate Professor",
+     "tie_quote": "college of microelectronics of Fudan University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search Fudan VIP Lab OpenASIC Yibo Fan found viplab.fudan.edu.cn; About page read: \"VIP Lab lead by Prof. Yibo Fan\", Fudan microelectronics; his SME card also says he heads the VIP Lab."
     }
    ],
    "places_checked": [
@@ -22245,17 +22685,64 @@
    "checked_at": "2026-12-23T01:47:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://viplab.fudan.edu.cn/about.html",
+   "kind": "lab_site",
+   "sha256": "6e60e5b90541145fdc5b0a1ea2018530fdc68ed090909447d8094001e511e28f",
+   "evidence": {
+    "url": "https://viplab.fudan.edu.cn/about.html",
+    "sha256": "6e60e5b90541145fdc5b0a1ea2018530fdc68ed090909447d8094001e511e28f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://viplab.fudan.edu.cn/about.html",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "6e60e5b90541145fdc5b0a1ea2018530fdc68ed090909447d8094001e511e28f",
+     "name_quote": "Yibo Fan Associate Professor",
+     "tie_quote": "college of microelectronics of Fudan University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search Fudan VIP Lab OpenASIC Yibo Fan found viplab.fudan.edu.cn; About page read: \"VIP Lab lead by Prof. Yibo Fan\", Fudan microelectronics; his SME card also says he heads the VIP Lab."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search Fudan VIP Lab OpenASIC Yibo Fan found viplab.fudan.edu.cn; About page read: \"VIP Lab lead by Prof. Yibo Fan\", Fudan microelectronics; his SME card also says he heads the VIP Lab.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yibo Fan Associate Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Yibo Fan Associate Professor') the full-name verifier cannot match; official source https://sme.fudan.edu.cn/5f/d2/c31143a352210/page.htm binds it to the registered person ('视频图像处理器实验室（Video & Image Processor Lab, VIP Lab）负责人'). Search Fudan VIP Lab OpenASIC Yibo Fan found viplab.fudan.edu.cn; About page read: \"VIP Lab lead by Prof. Yibo Fan\", Fudan microelectronics; his SME card also says he heads the VIP Lab.",
+    "selected_url": "https://viplab.fudan.edu.cn/about.html",
+    "selected_sha256": "6e60e5b90541145fdc5b0a1ea2018530fdc68ed090909447d8094001e511e28f",
+    "name_quote": "Yibo Fan Associate Professor",
+    "tie_quote": "college of microelectronics of Fudan University",
+    "binding_source": {
+     "url": "https://sme.fudan.edu.cn/5f/d2/c31143a352210/page.htm",
+     "sha256": "34cdf6931887e7bbd8b14e3089ac701889898d1920933b0dd7d671fe870215ec",
+     "quote": "视频图像处理器实验室（Video & Image Processor Lab, VIP Lab）负责人"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zhuo Zou",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/39/3602: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8546-1329/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:41:30+00:00",
    "checks": [
     {
@@ -22275,6 +22762,18 @@
      "url": "https://orcid.org/0000-0002-8546-1329/person.json",
      "at": "2026-12-23T01:41:30+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/zouzhuo/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "4a6b6fd6a4dfccfbf7cb103f1b2de15b2d3d71ea64ca527e7f0a098f4afe0c85",
+     "name_quote": "邹卓 ( 教授 博士生导师 )",
+     "tie_quote": "所在单位：未来信息创新学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Zhuo Zou\" Fudan University homepage; faculty.fudan.edu.cn/zouzhuo probed from the pinyin id: page exists with a short bio (AIoT chips, KTH graduate), names him in the College of Future Information Innovation."
     }
    ],
    "places_checked": [
@@ -22284,17 +22783,64 @@
    "checked_at": "2026-12-23T01:41:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.fudan.edu.cn/zouzhuo/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "4a6b6fd6a4dfccfbf7cb103f1b2de15b2d3d71ea64ca527e7f0a098f4afe0c85",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/zouzhuo/zh_CN/index.htm",
+    "sha256": "4a6b6fd6a4dfccfbf7cb103f1b2de15b2d3d71ea64ca527e7f0a098f4afe0c85",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/zouzhuo/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "4a6b6fd6a4dfccfbf7cb103f1b2de15b2d3d71ea64ca527e7f0a098f4afe0c85",
+     "name_quote": "邹卓 ( 教授 博士生导师 )",
+     "tie_quote": "所在单位：未来信息创新学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Zhuo Zou\" Fudan University homepage; faculty.fudan.edu.cn/zouzhuo probed from the pinyin id: page exists with a short bio (AIoT chips, KTH graduate), names him in the College of Future Information Innovation."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Zhuo Zou\" Fudan University homepage; faculty.fudan.edu.cn/zouzhuo probed from the pinyin id: page exists with a short bio (AIoT chips, KTH graduate), names him in the College of Future Information Innovation.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('邹卓 ( 教授 博士生导师 )') the full-name verifier cannot match; official source https://faculty.fudan.edu.cn/zouzhuo/zh_CN/index.htm binds it to the registered person ('所在单位：未来信息创新学院'). Search \"Zhuo Zou\" Fudan University homepage; faculty.fudan.edu.cn/zouzhuo probed from the pinyin id: page exists with a short bio (AIoT chips, KTH graduate), names him in the College of Future Information Innovation.",
+    "selected_url": "https://faculty.fudan.edu.cn/zouzhuo/zh_CN/index.htm",
+    "selected_sha256": "4a6b6fd6a4dfccfbf7cb103f1b2de15b2d3d71ea64ca527e7f0a098f4afe0c85",
+    "name_quote": "邹卓 ( 教授 博士生导师 )",
+    "tie_quote": "所在单位：未来信息创新学院",
+    "binding_source": {
+     "url": "https://faculty.fudan.edu.cn/zouzhuo/zh_CN/index.htm",
+     "sha256": "4a6b6fd6a4dfccfbf7cb103f1b2de15b2d3d71ea64ca527e7f0a098f4afe0c85",
+     "quote": "所在单位：未来信息创新学院"
+    }
+   },
+   "verification_quote": "邹卓 ( 教授 博士生导师 )",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zhongyu Wei",
    "status": "none_found",
    "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://nlp.fudan.edu.cn/nlpen/29058/list.htm: ok; department_listing_link https://nlp.fudan.edu.cn/_redirect?siteId=714&columnId=29064&articleId=306422: listed; dblp_person_url https://dblp.org/pid/31/10489: no_homepage_url; candidate_site https://nlp.fudan.edu.cn/_redirect?siteId=714&columnId=29064&articleId=306422: unreachable.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): the Fudan SDS professor list, which links 魏忠钰 to http://www.fudan-disc.com/people/zywei (the DISC lab he directs, also stated on his IICS page), and the IICS page. Live fetches of www.fudan-disc.com/people/zywei, fudan-disc.com and the lab site root timed out at 110 s each (host not asked again). Wayback copies exist for http://www.fudan-disc.com/people/zywei (2026-11-06) and http://www.fudan-disc.com/ (2026-08-09) but both stored with no readable text (script-rendered page), so nothing could be quoted. Web search \"Zhongyu Wei\" Fudan University homepage and a second query on the DISC lab returned only profile mirrors and student pages. faculty.fudan.edu.cn ids weizhongyu, zhongyuwei: not published.",
    "audited_at": "2026-12-23T01:51:31+00:00",
    "checks": [
     {
@@ -22339,6 +22885,14 @@
      "at": "2026-12-23T01:51:31+00:00",
      "result": "unreachable",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sds.fudan.edu.cn/_t2392/17428/list.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "cb430cbdded1ce9446aacd22e3d1c9b35654c7a6017918e9cb85e29fb82d8f06",
+     "quote": "魏忠钰"
     }
    ],
    "places_checked": [
@@ -22352,15 +22906,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "access_blocked",
+   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "the Fudan SDS professor list, which links 魏忠钰 to http://www.fudan-disc.com/people/zywei (the DISC lab he directs, also stated on his IICS page), and the IICS page. Live fetches of www.fudan-disc.com/people/zywei, fudan-disc.com and the lab site root timed out at 110 s each (host not asked again). Wayback copies exist for http://www.fudan-disc.com/people/zywei (2026-11-06) and http://www.fudan-disc.com/ (2026-08-09) but both stored with no readable text (script-rendered page), so nothing could be quoted. Web search \"Zhongyu Wei\" Fudan University homepage and a second query on the DISC lab returned only profile mirrors and student pages. faculty.fudan.edu.cn ids weizhongyu, zhongyuwei: not published.",
+   "review_sources": [
+    {
+     "url": "https://sds.fudan.edu.cn/_t2392/17428/list.htm",
+     "sha256": "cb430cbdded1ce9446aacd22e3d1c9b35654c7a6017918e9cb85e29fb82d8f06",
+     "quote": "魏忠钰"
+    }
+   ]
   },
   {
    "pi": "Nan Chi",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/32/6459: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-4966-3844/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for CHI Nan (Home Page field blank). Tried faculty.fudan.edu.cn ids chinan, nanchi: not published or not found. Web search \"Nan Chi\" Fudan University optical communication homepage: csauthors/ORCID listing and sibling cards; no own site.",
    "audited_at": "2026-12-23T02:40:42+00:00",
    "checks": [
     {
@@ -22380,6 +22941,14 @@
      "url": "https://orcid.org/0000-0003-4966-3844/person.json",
      "at": "2026-12-23T02:40:42+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1784",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2b443fcf8fe1574b4b18bd8cc74d630e9a910615244106c8bc11f2b0c19f035d",
+     "quote": "CHI Nan"
     }
    ],
    "places_checked": [
@@ -22393,13 +22962,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the SIST card for CHI Nan (Home Page field blank). Tried faculty.fudan.edu.cn ids chinan, nanchi: not published or not found. Web search \"Nan Chi\" Fudan University optical communication homepage: csauthors/ORCID listing and sibling cards; no own site.",
+   "review_sources": [
+    {
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1784",
+     "sha256": "2b443fcf8fe1574b4b18bd8cc74d630e9a910615244106c8bc11f2b0c19f035d",
+     "quote": "CHI Nan"
+    }
+   ]
   },
   {
    "pi": "Junyan Ren",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/04/6189: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-7799-6251/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 任俊彦. Tried faculty.fudan.edu.cn ids renjunyan, junyanren: not published or not found. Web search \"Junyan Ren\" Fudan University homepage: pages of Yuxuan Ren and Rufei Ren (different people); nothing for him.",
    "audited_at": "2026-12-23T01:43:11+00:00",
    "checks": [
     {
@@ -22419,6 +22995,14 @@
      "url": "https://orcid.org/0000-0002-7799-6251/person.json",
      "at": "2026-12-23T01:43:11+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/19/c31152a352281/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "25209447215c300e1a73455f05949ee393c30fb6dbc9dc6685d999345614af93",
+     "quote": "任俊彦"
     }
    ],
    "places_checked": [
@@ -22432,13 +23016,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 任俊彦. Tried faculty.fudan.edu.cn ids renjunyan, junyanren: not published or not found. Web search \"Junyan Ren\" Fudan University homepage: pages of Yuxuan Ren and Rufei Ren (different people); nothing for him.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/19/c31152a352281/page.htm",
+     "sha256": "25209447215c300e1a73455f05949ee393c30fb6dbc9dc6685d999345614af93",
+     "quote": "任俊彦"
+    }
+   ]
   },
   {
    "pi": "Lingli Wang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/18/6336: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 王伶俐 (FPGA/EDA). Tried faculty.fudan.edu.cn ids wanglingli, lingliwang: not published or not found. Web search \"Lingli Wang\" Fudan University homepage: only the SME publications page and other Wangs; no personal site.",
    "audited_at": "2026-12-23T01:42:36+00:00",
    "checks": [
     {
@@ -22458,6 +23049,14 @@
      "url": "https://openalex.org/A5002732486",
      "at": "2026-12-23T01:42:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/3c/c31155a352316/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ddfd5abe7986742fb0332039bf75efb24f38356d8d40208a41412ceea7b7c689",
+     "quote": "王伶俐"
     }
    ],
    "places_checked": [
@@ -22470,13 +23069,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 王伶俐 (FPGA/EDA). Tried faculty.fudan.edu.cn ids wanglingli, lingliwang: not published or not found. Web search \"Lingli Wang\" Fudan University homepage: only the SME publications page and other Wangs; no personal site.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/3c/c31155a352316/page.htm",
+     "sha256": "ddfd5abe7986742fb0332039bf75efb24f38356d8d40208a41412ceea7b7c689",
+     "quote": "王伶俐"
+    }
+   ]
   },
   {
    "pi": "Xiahai Zhuang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/69/1049: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-4351-4979/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:56:58+00:00",
    "checks": [
     {
@@ -22496,6 +23102,18 @@
      "url": "https://orcid.org/0000-0003-4351-4979/person.json",
      "at": "2026-12-23T01:56:58+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zmiclab.github.io/zxh/",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "cd3af0987447bf32d8596e229eaafc20c4766810c02f045dab63c83a900e26cd",
+     "name_quote": "ZHUANG, Xiahai (PhD)",
+     "tie_quote": "Professor School of Data Science Fudan University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Xiahai Zhuang\" Fudan University homepage returned zmiclab.github.io/zxh; page read, names him and the Fudan School of Data Science post and links the ZMIC Lab; Fudan SDS professor list also names 庄吓海."
     }
    ],
    "places_checked": [
@@ -22505,11 +23123,58 @@
    "checked_at": "2026-12-23T01:56:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://zmiclab.github.io/zxh/",
+   "kind": "pi_homepage",
+   "sha256": "cd3af0987447bf32d8596e229eaafc20c4766810c02f045dab63c83a900e26cd",
+   "evidence": {
+    "url": "https://zmiclab.github.io/zxh/",
+    "sha256": "cd3af0987447bf32d8596e229eaafc20c4766810c02f045dab63c83a900e26cd",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zmiclab.github.io/zxh/",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "cd3af0987447bf32d8596e229eaafc20c4766810c02f045dab63c83a900e26cd",
+     "name_quote": "ZHUANG, Xiahai (PhD)",
+     "tie_quote": "Professor School of Data Science Fudan University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Xiahai Zhuang\" Fudan University homepage returned zmiclab.github.io/zxh; page read, names him and the Fudan School of Data Science post and links the ZMIC Lab; Fudan SDS professor list also names 庄吓海."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Xiahai Zhuang\" Fudan University homepage returned zmiclab.github.io/zxh; page read, names him and the Fudan School of Data Science post and links the ZMIC Lab; Fudan SDS professor list also names 庄吓海.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "ZHUANG, Xiahai (PhD)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('ZHUANG, Xiahai (PhD)') the full-name verifier cannot match; official source https://sds.fudan.edu.cn/_t2392/17428/list.htm binds it to the registered person ('庄吓海'). Search \"Xiahai Zhuang\" Fudan University homepage returned zmiclab.github.io/zxh; page read, names him and the Fudan School of Data Science post and links the ZMIC Lab; Fudan SDS professor list also names 庄吓海.",
+    "selected_url": "https://zmiclab.github.io/zxh/",
+    "selected_sha256": "cd3af0987447bf32d8596e229eaafc20c4766810c02f045dab63c83a900e26cd",
+    "name_quote": "ZHUANG, Xiahai (PhD)",
+    "tie_quote": "Professor School of Data Science Fudan University",
+    "binding_source": {
+     "url": "https://sds.fudan.edu.cn/_t2392/17428/list.htm",
+     "sha256": "cb430cbdded1ce9446aacd22e3d1c9b35654c7a6017918e9cb85e29fb82d8f06",
+     "quote": "庄吓海"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jianjun Yu",
@@ -22611,8 +23276,8 @@
   {
    "pi": "Jiaqing Liang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/177/7508: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-0670-5602/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:52:41+00:00",
    "checks": [
     {
@@ -22632,6 +23297,18 @@
      "url": "https://orcid.org/0000-0003-0670-5602/person.json",
      "at": "2026-12-23T01:52:41+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lsdefine.github.io/",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "4b42e6f068944d35b991af71087178473d7546b15f156dab84e2d284baffa47f",
+     "name_quote": "Jiaqing Liang 梁家卿",
+     "tie_quote": "Assistant Professor School of Data Science Fudan University, Shanghai, China",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Jiaqing Liang\" Fudan University homepage did not show a site, but the Fudan School of Data Science associate-professor list links lsdefine.github.io for 梁家卿; page fetched and read, names him and the SDS post."
     }
    ],
    "places_checked": [
@@ -22641,17 +23318,64 @@
    "checked_at": "2026-12-23T01:52:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://lsdefine.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "4b42e6f068944d35b991af71087178473d7546b15f156dab84e2d284baffa47f",
+   "evidence": {
+    "url": "https://lsdefine.github.io/",
+    "sha256": "4b42e6f068944d35b991af71087178473d7546b15f156dab84e2d284baffa47f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lsdefine.github.io/",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "4b42e6f068944d35b991af71087178473d7546b15f156dab84e2d284baffa47f",
+     "name_quote": "Jiaqing Liang 梁家卿",
+     "tie_quote": "Assistant Professor School of Data Science Fudan University, Shanghai, China",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Jiaqing Liang\" Fudan University homepage did not show a site, but the Fudan School of Data Science associate-professor list links lsdefine.github.io for 梁家卿; page fetched and read, names him and the SDS post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Jiaqing Liang\" Fudan University homepage did not show a site, but the Fudan School of Data Science associate-professor list links lsdefine.github.io for 梁家卿; page fetched and read, names him and the SDS post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Jiaqing Liang 梁家卿",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Jiaqing Liang 梁家卿') the full-name verifier cannot match; official source https://sds.fudan.edu.cn/_t2392/17429/list.htm binds it to the registered person ('梁家卿'). Search \"Jiaqing Liang\" Fudan University homepage did not show a site, but the Fudan School of Data Science associate-professor list links lsdefine.github.io for 梁家卿; page fetched and read, names him and the SDS post.",
+    "selected_url": "https://lsdefine.github.io/",
+    "selected_sha256": "4b42e6f068944d35b991af71087178473d7546b15f156dab84e2d284baffa47f",
+    "name_quote": "Jiaqing Liang 梁家卿",
+    "tie_quote": "Assistant Professor School of Data Science Fudan University, Shanghai, China",
+    "binding_source": {
+     "url": "https://sds.fudan.edu.cn/_t2392/17429/list.htm",
+     "sha256": "19dd3897564a881d86b503d654f17c005577fcd4e17d9b5089a0a51ec57eca29",
+     "quote": "梁家卿"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hongming Shan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/184/8229: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-0604-3197/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:43:45+00:00",
    "checks": [
     {
@@ -22671,6 +23395,18 @@
      "url": "https://orcid.org/0000-0002-0604-3197/person.json",
      "at": "2026-12-23T01:43:45+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hmshan.io",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "d7a5129e37441057e6aa283cc89c819c6a170388f95acf359e6633aa13b2a4c6",
+     "name_quote": "Hongming Shan, PhD",
+     "tie_quote": "I am a Professor at the Institute of Science and Technology for Brain-inspired Intelligence, Fudan University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Hongming Shan\" Fudan University homepage returned faculty.fudan.edu.cn/hmshan (links hmshan.io) and the site itself; hmshan.io read, states his professorship at Fudan ISTBI and a lab (MIAH Lab)."
     }
    ],
    "places_checked": [
@@ -22680,17 +23416,64 @@
    "checked_at": "2026-12-23T01:43:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://hmshan.io",
+   "kind": "pi_homepage",
+   "sha256": "d7a5129e37441057e6aa283cc89c819c6a170388f95acf359e6633aa13b2a4c6",
+   "evidence": {
+    "url": "https://hmshan.io",
+    "sha256": "d7a5129e37441057e6aa283cc89c819c6a170388f95acf359e6633aa13b2a4c6",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hmshan.io",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "d7a5129e37441057e6aa283cc89c819c6a170388f95acf359e6633aa13b2a4c6",
+     "name_quote": "Hongming Shan, PhD",
+     "tie_quote": "I am a Professor at the Institute of Science and Technology for Brain-inspired Intelligence, Fudan University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Hongming Shan\" Fudan University homepage returned faculty.fudan.edu.cn/hmshan (links hmshan.io) and the site itself; hmshan.io read, states his professorship at Fudan ISTBI and a lab (MIAH Lab)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Hongming Shan\" Fudan University homepage returned faculty.fudan.edu.cn/hmshan (links hmshan.io) and the site itself; hmshan.io read, states his professorship at Fudan ISTBI and a lab (MIAH Lab).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Hongming Shan, PhD",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Hongming Shan, PhD') the full-name verifier cannot match; official source https://hmshan.io binds it to the registered person ('I am a Professor at the Institute of Science and Technology for Brain-inspired Intelligence, Fudan University.'). Search \"Hongming Shan\" Fudan University homepage returned faculty.fudan.edu.cn/hmshan (links hmshan.io) and the site itself; hmshan.io read, states his professorship at Fudan ISTBI and a lab (MIAH Lab).",
+    "selected_url": "https://hmshan.io",
+    "selected_sha256": "d7a5129e37441057e6aa283cc89c819c6a170388f95acf359e6633aa13b2a4c6",
+    "name_quote": "Hongming Shan, PhD",
+    "tie_quote": "I am a Professor at the Institute of Science and Technology for Brain-inspired Intelligence, Fudan University.",
+    "binding_source": {
+     "url": "https://hmshan.io",
+     "sha256": "d7a5129e37441057e6aa283cc89c819c6a170388f95acf359e6633aa13b2a4c6",
+     "quote": "I am a Professor at the Institute of Science and Technology for Brain-inspired Intelligence, Fudan University."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ya-Qiu Jin",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/76/5628: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for JIN Yaqiu (Home Page field blank, CV mentioned without link). Tried faculty.fudan.edu.cn ids jinya-qiu, ya-qiujin: not published or not found. Web search \"Yaqiu Jin\" Fudan University homepage: the card, topscinet listing and other Jins; no site.",
    "audited_at": "2026-12-23T02:10:31+00:00",
    "checks": [
     {
@@ -22710,6 +23493,14 @@
      "url": "https://openalex.org/A5111836474",
      "at": "2026-12-23T02:10:31+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1782",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "290cc99af4949dffd1835d6c67ab75a1c1ba5f7483f29e495db0d3c7d2c794b3",
+     "quote": "JIN Yaqiu"
     }
    ],
    "places_checked": [
@@ -22722,7 +23513,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the SIST card for JIN Yaqiu (Home Page field blank, CV mentioned without link). Tried faculty.fudan.edu.cn ids jinya-qiu, ya-qiujin: not published or not found. Web search \"Yaqiu Jin\" Fudan University homepage: the card, topscinet listing and other Jins; no site.",
+   "review_sources": [
+    {
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1782",
+     "sha256": "290cc99af4949dffd1835d6c67ab75a1c1ba5f7483f29e495db0d3c7d2c794b3",
+     "quote": "JIN Yaqiu"
+    }
+   ]
   },
   {
    "pi": "Changhao Yan",
@@ -22947,8 +23745,8 @@
   {
    "pi": "Wenlian Lu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://am.fudan.edu.cn/kyry/list.htm: ok; dblp_person_url https://dblp.org/pid/41/2305: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T01:44:23+00:00",
    "checks": [
     {
@@ -22977,6 +23775,18 @@
      "url": "https://openalex.org/A5030103251",
      "at": "2026-12-23T01:44:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/luwenlian/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "a522a3e1e2365277c11ea66fb97bef86b54f788e4edfddffd5a4f363cf94bad9",
+     "name_quote": "卢文联 ( 教授 博士生导师 )",
+     "tie_quote": "所在单位：应用数学中心（筹）",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Wenlian Lu\" Fudan University homepage found his Center for Applied Mathematics card; faculty.fudan.edu.cn/luwenlian probed from the pinyin id: page exists, names 卢文联 professor at the Center for Applied Mathematics."
     }
    ],
    "places_checked": [
@@ -22986,17 +23796,64 @@
    "checked_at": "2026-12-23T01:44:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.fudan.edu.cn/luwenlian/zh_CN/index.htm",
+   "kind": "pi_homepage",
+   "sha256": "a522a3e1e2365277c11ea66fb97bef86b54f788e4edfddffd5a4f363cf94bad9",
+   "evidence": {
+    "url": "https://faculty.fudan.edu.cn/luwenlian/zh_CN/index.htm",
+    "sha256": "a522a3e1e2365277c11ea66fb97bef86b54f788e4edfddffd5a4f363cf94bad9",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.fudan.edu.cn/luwenlian/zh_CN/index.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "a522a3e1e2365277c11ea66fb97bef86b54f788e4edfddffd5a4f363cf94bad9",
+     "name_quote": "卢文联 ( 教授 博士生导师 )",
+     "tie_quote": "所在单位：应用数学中心（筹）",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Wenlian Lu\" Fudan University homepage found his Center for Applied Mathematics card; faculty.fudan.edu.cn/luwenlian probed from the pinyin id: page exists, names 卢文联 professor at the Center for Applied Mathematics."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Wenlian Lu\" Fudan University homepage found his Center for Applied Mathematics card; faculty.fudan.edu.cn/luwenlian probed from the pinyin id: page exists, names 卢文联 professor at the Center for Applied Mathematics.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "卢文联 ( 教授 博士生导师 )",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('卢文联 ( 教授 博士生导师 )') the full-name verifier cannot match; official source https://faculty.fudan.edu.cn/luwenlian/zh_CN/index.htm binds it to the registered person ('所在单位：应用数学中心（筹）'). Search \"Wenlian Lu\" Fudan University homepage found his Center for Applied Mathematics card; faculty.fudan.edu.cn/luwenlian probed from the pinyin id: page exists, names 卢文联 professor at the Center for Applied Mathematics.",
+    "selected_url": "https://faculty.fudan.edu.cn/luwenlian/zh_CN/index.htm",
+    "selected_sha256": "a522a3e1e2365277c11ea66fb97bef86b54f788e4edfddffd5a4f363cf94bad9",
+    "name_quote": "卢文联 ( 教授 博士生导师 )",
+    "tie_quote": "所在单位：应用数学中心（筹）",
+    "binding_source": {
+     "url": "https://faculty.fudan.edu.cn/luwenlian/zh_CN/index.htm",
+     "sha256": "a522a3e1e2365277c11ea66fb97bef86b54f788e4edfddffd5a4f363cf94bad9",
+     "quote": "所在单位：应用数学中心（筹）"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jianli Chen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://am.fudan.edu.cn/kyry/list.htm: ok; dblp_person_url https://dblp.org/pid/68/9945: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 陈建利, which is the address the SIGDA profile calls his personal webpage; it is a school staff card, not a homepage. Tried faculty.fudan.edu.cn ids chenjianli, jianlichen: not published or not found. Web search \"Jianli Chen\" Fudan University microelectronics homepage: SIGDA and IEEE CEDA profiles that point to the same SME card; no own site.",
    "audited_at": "2026-12-23T01:59:28+00:00",
    "checks": [
     {
@@ -23025,6 +23882,14 @@
      "url": "https://openalex.org/A5101854580",
      "at": "2026-12-23T01:59:28+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/5f/c6/c31141a352198/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e647ccff59edac3b3ef924cb61f621a30ba5f812c0804f371b38db13931a3a84",
+     "quote": "陈建利"
     }
    ],
    "places_checked": [
@@ -23038,13 +23903,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 陈建利, which is the address the SIGDA profile calls his personal webpage; it is a school staff card, not a homepage. Tried faculty.fudan.edu.cn ids chenjianli, jianlichen: not published or not found. Web search \"Jianli Chen\" Fudan University microelectronics homepage: SIGDA and IEEE CEDA profiles that point to the same SME card; no own site.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/5f/c6/c31141a352198/page.htm",
+     "sha256": "e647ccff59edac3b3ef924cb61f621a30ba5f812c0804f371b38db13931a3a84",
+     "quote": "陈建利"
+    }
+   ]
   },
   {
    "pi": "Hongtao Xu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/99/1394: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 徐鸿涛 and the SpaceNet researcher card, which says he directs the Fudan WiCAS group; the SpaceNet page is a member card on another lab site, and no WiCAS site was found. Tried faculty.fudan.edu.cn ids xuhongtao, hongtaoxu: not published or not found. Web search Fudan WiCAS Wireless IC and System research group Hongtao Xu: only the SME and SpaceNet cards, HKUST/MTT profiles and publication lists; a CUHK ~hxu page answered 301 and could not be followed to a page naming him.",
    "audited_at": "2026-12-23T02:43:00+00:00",
    "checks": [
     {
@@ -23064,6 +23936,14 @@
      "url": "https://openalex.org/A5030822792",
      "at": "2026-12-23T02:43:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/50/c31133a352336/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a96a3eecb034fb5f7f61ffe381f2169bfffebe83615cc70ccc9125e795a17a4c",
+     "quote": "徐鸿涛"
     }
    ],
    "places_checked": [
@@ -23076,13 +23956,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 徐鸿涛 and the SpaceNet researcher card, which says he directs the Fudan WiCAS group; the SpaceNet page is a member card on another lab site, and no WiCAS site was found. Tried faculty.fudan.edu.cn ids xuhongtao, hongtaoxu: not published or not found. Web search Fudan WiCAS Wireless IC and System research group Hongtao Xu: only the SME and SpaceNet cards, HKUST/MTT profiles and publication lists; a CUHK ~hxu page answered 301 and could not be followed to a page naming him.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/50/c31133a352336/page.htm",
+     "sha256": "a96a3eecb034fb5f7f61ffe381f2169bfffebe83615cc70ccc9125e795a17a4c",
+     "quote": "徐鸿涛"
+    }
+   ]
   },
   {
    "pi": "Zengfeng Huang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/97/9726: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-2671-7483/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T02:00:40+00:00",
    "checks": [
     {
@@ -23102,6 +23989,18 @@
      "url": "https://orcid.org/0000-0003-2671-7483/person.json",
      "at": "2026-12-23T02:00:40+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zengfenghuang.github.io",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "41ea2b1accc36e15bbc2c1caa2fcc6895907b0d5844e4375c3252a162d7b861f",
+     "name_quote": "Zengfeng Huang Professor",
+     "tie_quote": "I am currently a Professor in the School of Data Science, Fudan University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Zengfeng Huang\" Fudan University homepage returned zengfenghuang.github.io; page read and states the Fudan professorship; the Fudan SDS professor list links this exact address for 黄增峰."
     }
    ],
    "places_checked": [
@@ -23111,17 +24010,64 @@
    "checked_at": "2026-12-23T02:00:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://zengfenghuang.github.io",
+   "kind": "pi_homepage",
+   "sha256": "41ea2b1accc36e15bbc2c1caa2fcc6895907b0d5844e4375c3252a162d7b861f",
+   "evidence": {
+    "url": "https://zengfenghuang.github.io",
+    "sha256": "41ea2b1accc36e15bbc2c1caa2fcc6895907b0d5844e4375c3252a162d7b861f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zengfenghuang.github.io",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "41ea2b1accc36e15bbc2c1caa2fcc6895907b0d5844e4375c3252a162d7b861f",
+     "name_quote": "Zengfeng Huang Professor",
+     "tie_quote": "I am currently a Professor in the School of Data Science, Fudan University.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Zengfeng Huang\" Fudan University homepage returned zengfenghuang.github.io; page read and states the Fudan professorship; the Fudan SDS professor list links this exact address for 黄增峰."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Zengfeng Huang\" Fudan University homepage returned zengfenghuang.github.io; page read and states the Fudan professorship; the Fudan SDS professor list links this exact address for 黄增峰.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Zengfeng Huang Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Zengfeng Huang Professor') the full-name verifier cannot match; official source https://sds.fudan.edu.cn/_t2392/17428/list.htm binds it to the registered person ('黄增峰'). Search \"Zengfeng Huang\" Fudan University homepage returned zengfenghuang.github.io; page read and states the Fudan professorship; the Fudan SDS professor list links this exact address for 黄增峰.",
+    "selected_url": "https://zengfenghuang.github.io",
+    "selected_sha256": "41ea2b1accc36e15bbc2c1caa2fcc6895907b0d5844e4375c3252a162d7b861f",
+    "name_quote": "Zengfeng Huang Professor",
+    "tie_quote": "I am currently a Professor in the School of Data Science, Fudan University.",
+    "binding_source": {
+     "url": "https://sds.fudan.edu.cn/_t2392/17428/list.htm",
+     "sha256": "cb430cbdded1ce9446aacd22e3d1c9b35654c7a6017918e9cb85e29fb82d8f06",
+     "quote": "黄增峰"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Weiguo Zheng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/10/5927: no_homepage_url.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T02:44:06+00:00",
    "checks": [
     {
@@ -23141,6 +24087,18 @@
      "url": "https://openalex.org/A5101658368",
      "at": "2026-12-23T02:44:06+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://weiguozheng.github.io/",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "016bad8fbee8b513b2bbcf2dfbef711ef1cbac54419805a9a676bee9d59eee05",
+     "name_quote": "郑卫国，青年研究员",
+     "tie_quote": "复旦大学大数据学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Weiguo Zheng\" Fudan University homepage returned weiguozheng.github.io; page read (Chinese version) names him as young researcher of the Fudan School of Data Science; the SDS associate-professor list links this address for 郑卫国."
     }
    ],
    "places_checked": [
@@ -23149,17 +24107,64 @@
    "checked_at": "2026-12-23T02:44:06+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://weiguozheng.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "016bad8fbee8b513b2bbcf2dfbef711ef1cbac54419805a9a676bee9d59eee05",
+   "evidence": {
+    "url": "https://weiguozheng.github.io/",
+    "sha256": "016bad8fbee8b513b2bbcf2dfbef711ef1cbac54419805a9a676bee9d59eee05",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://weiguozheng.github.io/",
+     "at": "2026-12-24T02:30:33+00:00",
+     "sha256": "016bad8fbee8b513b2bbcf2dfbef711ef1cbac54419805a9a676bee9d59eee05",
+     "name_quote": "郑卫国，青年研究员",
+     "tie_quote": "复旦大学大数据学院",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Search \"Weiguo Zheng\" Fudan University homepage returned weiguozheng.github.io; page read (Chinese version) names him as young researcher of the Fudan School of Data Science; the SDS associate-professor list links this address for 郑卫国."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Search \"Weiguo Zheng\" Fudan University homepage returned weiguozheng.github.io; page read (Chinese version) names him as young researcher of the Fudan School of Data Science; the SDS associate-professor list links this address for 郑卫国.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "郑卫国，青年研究员",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('郑卫国，青年研究员') the full-name verifier cannot match; official source https://sds.fudan.edu.cn/_t2392/17429/list.htm binds it to the registered person ('郑卫国'). Search \"Weiguo Zheng\" Fudan University homepage returned weiguozheng.github.io; page read (Chinese version) names him as young researcher of the Fudan School of Data Science; the SDS associate-professor list links this address for 郑卫国.",
+    "selected_url": "https://weiguozheng.github.io/",
+    "selected_sha256": "016bad8fbee8b513b2bbcf2dfbef711ef1cbac54419805a9a676bee9d59eee05",
+    "name_quote": "郑卫国，青年研究员",
+    "tie_quote": "复旦大学大数据学院",
+    "binding_source": {
+     "url": "https://sds.fudan.edu.cn/_t2392/17429/list.htm",
+     "sha256": "19dd3897564a881d86b503d654f17c005577fcd4e17d9b5089a0a51ec57eca29",
+     "quote": "郑卫国"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jianfeng Feng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/19/6212: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9328-5732/person.json: never_contact_host.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Fudan SDS professor list (links 冯建峰 to https://www.dcs.warwick.ac.uk/~feng/) and fetched that page: it is his Warwick Department of Computer Science homepage (group, CV, publications) and its stored text names no Fudan post. Tried faculty.fudan.edu.cn ids fengjianfeng, jianfengfeng: not published or not found. Web search \"Jianfeng Feng\" Fudan University homepage: ISTBI and WEF profiles; no Fudan-hosted personal site.",
    "audited_at": "2026-12-23T01:48:54+00:00",
    "checks": [
     {
@@ -23179,6 +24184,14 @@
      "url": "https://orcid.org/0000-0002-9328-5732/person.json",
      "at": "2026-12-23T01:48:54+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sds.fudan.edu.cn/_t2392/17428/list.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "cb430cbdded1ce9446aacd22e3d1c9b35654c7a6017918e9cb85e29fb82d8f06",
+     "quote": "冯建峰"
     }
    ],
    "places_checked": [
@@ -23190,9 +24203,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Fudan SDS professor list (links 冯建峰 to https://www.dcs.warwick.ac.uk/~feng/) and fetched that page: it is his Warwick Department of Computer Science homepage (group, CV, publications) and its stored text names no Fudan post. Tried faculty.fudan.edu.cn ids fengjianfeng, jianfengfeng: not published or not found. Web search \"Jianfeng Feng\" Fudan University homepage: ISTBI and WEF profiles; no Fudan-hosted personal site.",
+   "review_sources": [
+    {
+     "url": "https://sds.fudan.edu.cn/_t2392/17428/list.htm",
+     "sha256": "cb430cbdded1ce9446aacd22e3d1c9b35654c7a6017918e9cb85e29fb82d8f06",
+     "quote": "冯建峰"
+    }
+   ]
   },
   {
    "pi": "Xing-Ming Zhao",
@@ -23235,8 +24255,8 @@
   {
    "pi": "Hao Min",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/93/2039: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 闵昊 (RFID chips; joined the department 1991). Tried faculty.fudan.edu.cn ids minhao, haomin: not published or not found. Web search \"Hao Min\" Fudan University microelectronics homepage: SciSpace author page and RFIC group pages only; no site.",
    "audited_at": "2026-12-23T01:44:53+00:00",
    "checks": [
     {
@@ -23256,6 +24276,14 @@
      "url": "https://openalex.org/A5055362528",
      "at": "2026-12-23T01:44:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/12/c31148a352274/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "cd977e70e848fd1b7236b0bbeb357045917da63fcb7d97fff1fce9c48bf10a63",
+     "quote": "闵 昊"
     }
    ],
    "places_checked": [
@@ -23268,13 +24296,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 闵昊 (RFID chips; joined the department 1991). Tried faculty.fudan.edu.cn ids minhao, haomin: not published or not found. Web search \"Hao Min\" Fudan University microelectronics homepage: SciSpace author page and RFIC group pages only; no site.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/12/c31148a352274/page.htm",
+     "sha256": "cd977e70e848fd1b7236b0bbeb357045917da63fcb7d97fff1fce9c48bf10a63",
+     "quote": "闵 昊"
+    }
+   ]
   },
   {
    "pi": "Xiaoyong Xue",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/32/8975: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 薛晓勇 (memory design; company chief scientist). Tried faculty.fudan.edu.cn ids xuexiaoyong, xiaoyongxue: not published or not found. Web search \"Xiaoyong Xue\" Fudan University homepage: only Xiangyang Xue (a different person, faculty.fudan.edu.cn/xyxue) came back; nothing for him.",
    "audited_at": "2026-12-23T01:46:04+00:00",
    "checks": [
     {
@@ -23294,6 +24329,14 @@
      "url": "https://openalex.org/A5034197769",
      "at": "2026-12-23T01:46:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/46/c31156a352326/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c916865eaa26ea6e3ec455a336b03be524022c6156e2c9a9bfffe30882f0d616",
+     "quote": "薛晓勇"
     }
    ],
    "places_checked": [
@@ -23306,7 +24349,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 薛晓勇 (memory design; company chief scientist). Tried faculty.fudan.edu.cn ids xuexiaoyong, xiaoyongxue: not published or not found. Web search \"Xiaoyong Xue\" Fudan University homepage: only Xiangyang Xue (a different person, faculty.fudan.edu.cn/xyxue) came back; nothing for him.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/46/c31156a352326/page.htm",
+     "sha256": "c916865eaa26ea6e3ec455a336b03be524022c6156e2c9a9bfffe30882f0d616",
+     "quote": "薛晓勇"
+    }
+   ]
   },
   {
    "pi": "Zhijian Song",
@@ -23349,8 +24399,8 @@
   {
    "pi": "Shunli Ma",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/125/2617: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 马顺利 (RF/mm-wave and MoS2 chips). Tried faculty.fudan.edu.cn ids mashunli, shunlima: not published or not found. Web search \"Shunli Ma\" Fudan University homepage: only other Mas (Shengming, Shaojie); no page for him.",
    "audited_at": "2026-12-23T02:12:43+00:00",
    "checks": [
     {
@@ -23370,6 +24420,14 @@
      "url": "https://openalex.org/A5063433812",
      "at": "2026-12-23T02:12:43+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/13/c31148a352275/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0be41473fdb2cb17b33f756e3e12703a3ddd909e15e65d40559fb131ff10b974",
+     "quote": "马顺利"
     }
    ],
    "places_checked": [
@@ -23382,7 +24440,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 马顺利 (RF/mm-wave and MoS2 chips). Tried faculty.fudan.edu.cn ids mashunli, shunlima: not published or not found. Web search \"Shunli Ma\" Fudan University homepage: only other Mas (Shengming, Shaojie); no page for him.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/13/c31148a352275/page.htm",
+     "sha256": "0be41473fdb2cb17b33f756e3e12703a3ddd909e15e65d40559fb131ff10b974",
+     "quote": "马顺利"
+    }
+   ]
   },
   {
    "pi": "Yajie Qin",
@@ -23551,8 +24616,8 @@
   {
    "pi": "Cuiwei Yang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://fit.fudan.edu.cn/En/Data/View/1938: ok; dblp_person_url https://dblp.org/pid/29/4170: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-3338-5835/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SIST card for YANG Cuiwei (biomedical engineering; Home Page field blank). Tried faculty.fudan.edu.cn ids yangcuiwei, cuiweiyang: not published or not found. Web search \"Cuiwei Yang\" Fudan University homepage: the same card, the IICS listing and yanggroup.fudan.edu.cn, which is another Yang's group; no own site.",
    "audited_at": "2026-12-23T01:46:54+00:00",
    "checks": [
     {
@@ -23581,6 +24646,14 @@
      "url": "https://orcid.org/0000-0003-3338-5835/person.json",
      "at": "2026-12-23T01:46:54+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1938",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "cb226aaa891269c1b706857258ef0eaadf936df9fe96f97e96d63118ae2b808f",
+     "quote": "Cuiwei Yang"
     }
    ],
    "places_checked": [
@@ -23595,13 +24668,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the SIST card for YANG Cuiwei (biomedical engineering; Home Page field blank). Tried faculty.fudan.edu.cn ids yangcuiwei, cuiweiyang: not published or not found. Web search \"Cuiwei Yang\" Fudan University homepage: the same card, the IICS listing and yanggroup.fudan.edu.cn, which is another Yang's group; no own site.",
+   "review_sources": [
+    {
+     "url": "https://fit.fudan.edu.cn/En/Data/View/1938",
+     "sha256": "cb226aaa891269c1b706857258ef0eaadf936df9fe96f97e96d63118ae2b808f",
+     "quote": "Cuiwei Yang"
+    }
+   ]
   },
   {
    "pi": "Qingyuan Gong",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/146/0648: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the IICS page for Gong Qingyuan (associate principal investigator, no site printed). Tried faculty.fudan.edu.cn ids gongqingyuan, qingyuangong: not published or not found. Web search \"Qingyuan Gong\" Fudan University homepage: the IICS page and a Scholar mirror whose homepage link did not show in the result; no site read.",
    "audited_at": "2026-12-23T01:23:03+00:00",
    "checks": [
     {
@@ -23621,6 +24701,14 @@
      "url": "https://openalex.org/A5068627204",
      "at": "2026-12-23T01:23:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://iics.fudan.edu.cn/c8/8b/c43565a641163/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "20fa383d339ea260528b8a2fc76c391da7ead9cf45891986de04e1bc05bebdc2",
+     "quote": "Gong Qingyuan"
     }
    ],
    "places_checked": [
@@ -23633,13 +24721,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the IICS page for Gong Qingyuan (associate principal investigator, no site printed). Tried faculty.fudan.edu.cn ids gongqingyuan, qingyuangong: not published or not found. Web search \"Qingyuan Gong\" Fudan University homepage: the IICS page and a Scholar mirror whose homepage link did not show in the result; no site read.",
+   "review_sources": [
+    {
+     "url": "https://iics.fudan.edu.cn/c8/8b/c43565a641163/page.htm",
+     "sha256": "20fa383d339ea260528b8a2fc76c391da7ead9cf45891986de04e1bc05bebdc2",
+     "quote": "Gong Qingyuan"
+    }
+   ]
   },
   {
    "pi": "Yun Yin",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/120/2553: no_homepage_url.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Microelectronics card for 殷韵 (RF/mm-wave transceivers, joined Fudan 2023). Tried faculty.fudan.edu.cn ids yinyun, yunyin: not published or not found. Web search \"Yun Yin\" Fudan University microelectronics homepage: pages for Yin Rui and a Macau Jun Yin only; nothing for him.",
    "audited_at": "2026-12-23T01:50:15+00:00",
    "checks": [
     {
@@ -23659,6 +24754,14 @@
      "url": "https://openalex.org/A5037491264",
      "at": "2026-12-23T01:50:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sme.fudan.edu.cn/60/5a/c31157a352346/page.htm",
+     "at": "2026-12-24T02:30:33+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "d329c9e1769d1f2977496a50f00563a4bc05ce222331abb4b6bc620fcb22dc7a",
+     "quote": "殷 韵"
     }
    ],
    "places_checked": [
@@ -23671,7 +24774,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the Microelectronics card for 殷韵 (RF/mm-wave transceivers, joined Fudan 2023). Tried faculty.fudan.edu.cn ids yinyun, yunyin: not published or not found. Web search \"Yun Yin\" Fudan University microelectronics homepage: pages for Yin Rui and a Macau Jun Yin only; nothing for him.",
+   "review_sources": [
+    {
+     "url": "https://sme.fudan.edu.cn/60/5a/c31157a352346/page.htm",
+     "sha256": "d329c9e1769d1f2977496a50f00563a4bc05ce222331abb4b6bc620fcb22dc7a",
+     "quote": "殷 韵"
+    }
+   ]
   },
   {
    "pi": "Xiaofeng Yang",
