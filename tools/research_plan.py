@@ -144,7 +144,10 @@ def member_navigation(raw, base):
     """
     if b'<a' not in raw.lower():
         return []
-    origin = urlsplit(base)
+    try:
+        origin = urlsplit(base)
+    except ValueError:
+        return []
     parts = [part for part in origin.path.split('/') if part]
     if parts and parts[0].lower() in ('jiaoshiml', 'faculty-directory', 'directory'):
         return []
@@ -159,8 +162,11 @@ def member_navigation(raw, base):
     prefix = '/' + '/'.join(scope) + '/' if scope else '/'
     result = []
     for anchor in BeautifulSoup(raw, 'html.parser').find_all('a', href=True):
-        target = urldefrag(urljoin(base, anchor['href']))[0]
-        dest = urlsplit(target)
+        try:
+            target = urldefrag(urljoin(base, anchor['href']))[0]
+            dest = urlsplit(target)
+        except ValueError:
+            continue
         if dest.scheme not in ('http', 'https') or dest.netloc != origin.netloc:
             continue
         if not dest.path.startswith(prefix) or target == urldefrag(base)[0]:
@@ -584,14 +590,21 @@ def plan(school, pis, students, leads, versions, blocked, policy, contexts, inpu
         context = digest(dict(native=pi_context(p), reviewed=contexts.get(pi, [])))
         for url in sorted(leads.get(pi) or []) or [None]:
             source = copy.deepcopy(versions.get(url, {}))
-            host = (urlsplit(url).hostname or '').lower().removeprefix('www.') if url else ''
+            url_error = None
+            try:
+                host = (urlsplit(url).hostname or '').lower().removeprefix('www.') if url else ''
+            except ValueError:
+                host, url_error = '', 'malformed_url'
             refusal = blocked.get(host)
             binding = dict(school=school, pi=pi, context_sha256=context, url=url,
                            source=source, access_refusal=refusal, policy_sha256=policy)
+            if url_error:
+                binding['url_error'] = url_error
             case_id = 'source-' + digest(binding)
             case = dict(id=case_id, binding=binding, status='pending',
                         native_members=len(students.get(pi, [])),
-                        next_action='inspect_saved_source' if has_source_bytes(source) else 'respect_recorded_refusal' if refusal else
+                        next_action='correct_malformed_source_url' if url_error else
+                                    'inspect_saved_source' if has_source_bytes(source) else 'respect_recorded_refusal' if refusal else
                                     'correct_non_document_source_pointer' if source.get('kind') == 'archive_navigation' else
                                     'recover_exact_source_or_research_lead' if url else 'find_owned_roster',
                         coverage='', outcome='', reviewer='', date='', why='', receipt={})

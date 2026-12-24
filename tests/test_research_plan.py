@@ -786,6 +786,33 @@ def test_cached_member_navigation_finds_full_owned_chain_without_acquisition(tmp
     assert all(case['status'] == 'pending' for case in board['cases'])
 
 
+@pytest.mark.parametrize('malformed', ['https://[broken/people', 'https://example.com\uff0fpeople'])
+def test_malformed_source_pointer_remains_pending_without_losing_other_sources(research, malformed):
+    args, _, _ = research
+    original = Q.plan(**args)
+    args['leads']['Ada Alpha'].add(malformed)
+    source = dict(status=200, sha256='b' * 64, capture_year='2026')
+    args['versions'][malformed] = source
+
+    board = Q.plan(**args)
+    held = next(c for c in board['cases'] if c['binding']['url'] == malformed)
+    assert held['binding']['source'] == source
+    assert held['binding']['url_error'] == 'malformed_url'
+    assert held['status'] == 'pending'
+    assert held['next_action'] == 'correct_malformed_source_url'
+    assert held['receipt'] == {}
+    assert [c for c in board['cases'] if c['binding']['url'] != malformed] == original['cases']
+    assert board['summary']['source_cases'] == 3
+    assert board['summary']['reusable_reviews'] == 0
+
+
+def test_malformed_member_navigation_preserves_valid_owned_links():
+    base = 'https://ada.example/people/'
+    raw = b'<a href="https://[broken/team">Team</a><a href="students.html">Students</a>'
+    assert Q.member_navigation(raw, base) == [(base + 'students.html', 'Students')]
+    assert Q.member_navigation(raw, 'https://[broken/people') == []
+
+
 
 def test_cached_portal_index_is_discovered_from_detail_without_other_pi(tmp_path):
     detail = 'https://faculty.example.edu/hupan/zh_CN/xsxx/585307/content/281840.htm'
