@@ -676,6 +676,24 @@ def test_recall_source_text_excludes_hidden_html_comments(html):
         assert 'ryo hidden' not in text
 
 
+@pytest.mark.parametrize('ending', ['-->', '--!>'])
+def test_comment_ending_preserves_roster_without_exposing_hidden_names(ending):
+    html = (
+        '<!-- <p>Comment Hidden, PhD Student</p>' + ending
+        + '<h2>Current PhD Students</h2><p>Ada Visible, PhD Student</p>'
+        + '<script type="application/json">{"name":"Script Hidden"}</script>'
+        + '<style>.person::after { content: "Style Hidden"; }</style>'
+        + '<noscript>Noscript Hidden, PhD Student</noscript>'
+        + '<!-- <p>Later Hidden, PhD Student</p> -->'
+    ).encode()
+    for text in (R.page_text(html), R.page_text_lines(html).casefold()):
+        assert 'ada visible' in text
+        assert 'current phd students' in text
+        for hidden in ['comment hidden', 'script hidden', 'style hidden',
+                       'noscript hidden', 'later hidden']:
+            assert hidden not in text
+
+
 def scoped_entry(name, role='phd', section='current', years=()):
     entry = dict(name=name, role=role, section=section, years=list(years), scope_hold=dict(
         reason='school_unproven', note='The source spans institutions and does not resolve this named member\'s JHU hosting.',

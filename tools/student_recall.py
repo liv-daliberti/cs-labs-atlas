@@ -684,8 +684,10 @@ def without_hidden_html(source):
     SVG permits self-closing script elements. Treating one as an HTML script
     opener can consume the following roster through a later footer script.
     Ordinary HTML script openers, including ``<script/>``, still need an end tag.
+    Browsers accept ``--!>`` as a comment ending, so visible text after that
+    ending must survive just as it does after an ordinary ``-->``.
     """
-    source = re.sub(r'<!--.*?(?:-->|$)', ' ', source, flags=re.S)
+    source = re.sub(r'<!--.*?(?:--!?>|$)', ' ', source, flags=re.S)
     source = re.sub(
         r'(?is)<svg\b[^>]*>.*?</svg\s*>',
         lambda svg: re.sub(r'''(?is)<script\b(?:[^"'<>]|"[^"]*"|'[^']*')*/>''', ' ', svg.group()),
