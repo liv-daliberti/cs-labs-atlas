@@ -1055,8 +1055,33 @@
    }
   ],
   "why_home_department": "R-HOME-01 class screen (stage-3 homes): the current listing row was an honorary/visiting/adjunct line; the CS staff listing captured 2016-04-01 lists the person as Associate Professor (under the Associate Professors header) in the Department of Computer Science (ladder years), so the home stays Computer Science with a ladder-year quote. The unit is named by the same page footer (second evidence item).",
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Listed in HKU CS 2016-2026 ('Dr. K.H. Pun', Associate Professor in April 2016, then Honorary Associate Professor). DBLP's only 'K. H. Pun' (33/4525) has 4 records, 1986-2004 (with Geneva G. Belford, and with Y. S. Moon of CUHK), none naming HKU and none from 2016 on; no 'Ka-Hing Pun' or other full-name DBLP person exists, and the HKU OpenAlex sweep holds no work by K. H. Pun. No identity can be bound from stored evidence."
+  "aliases": [
+   "K. H. Pun",
+   "KH Pun",
+   "Kevin K. H. Pun"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): His HKU CS page https://i.cs.hku.hk/~pun/ (stored 2026-12-24 in schools/hku/raw/school-captures.sqlite live, sha256 031e8bb87b5a50b4ac71f11a45681128da4284b077dd5fccff32e0037f4fa468) reads 'Dr K H Pun BSc(HK); DipCS(Cambridge); MS, PhD(Illinois, Urbana-Champaign); LLB, LLM(Intellectual Property)(London); PCLL (HK); Barrister-at-Law HONORARY ASSOCIATE PROFESSOR'.",
+  "openalex": [
+   "https://openalex.org/A5009021497",
+   "https://openalex.org/A5100810802"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): Found by the independent identity audit (2026-12-24), which failed the earlier hold. A5009021497 'K. H. Pun' holds the Illinois-era two-phase-locking papers with G. G. Belford, the 1987 one bylined Centre of Computer Studies, University of Hong Kong (the PhD his HKU page https://i.cs.hku.hk/~pun/ (stored 2026-12-24 in schools/hku/raw/school-captures.sqlite live, sha256 031e8bb87b5a50b4ac71f11a45681128da4284b077dd5fccff32e0037f4fa468) names); A5100810802 'KH Pun' holds his software-copyright papers bylined The University of Hong Kong, Faculty of Law (2001), matching the page's LLM in Intellectual Property. A5110201541 is a mixed profile and is not bound; DBLP 33/4525 pools his two Belford records with a CUHK namesake's ear-biometrics papers and is not bound.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2132007926",
+    "sha256": "0e1d487c63404024c491fbb69a9b30e547226d5d6ab1c2473e6286b55406df69",
+    "quote": "K.H. Pun | Centre of Computer Studies, University of Hong Kong, Hong Kong, China",
+    "observed": "1987-12-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/hku/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W2234618786",
+    "sha256": "d05b22325cab468270b86dfe9f2d52070513e49e8b8b2e3b7e2111bdab47b32a",
+    "quote": "KH Pun | The University of Hong Kong, Faculty of Law",
+    "observed": "2001-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/hku/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Kam Pui Chow": {
   "source_role_corrections": {
