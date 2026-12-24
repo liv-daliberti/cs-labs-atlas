@@ -288,6 +288,24 @@
     "reviewed_by": "codex-following5-uic-repair-author-1213",
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
+   },
+   {
+    "id": "reviewed_s5_uic_kamran_avanaki_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bme.uic.edu/profiles/avanaki-kamran/",
+      "sha256": "aea7ae301bc40cc162a7a89ba2c202e690911ec72337f82e35ee408c6a4587af",
+      "quote": "I am a Professor of Biomedical Engineering, with a secondary appointment in Dermatology, and additional affiliations with Electrical & Computer Engineering (ECE), Pediatrics, Neurosurgery and University of Illinois Cancer Center.",
+      "observed": "2026-12-13",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the current UIC profile captured 2026-12-13 (the source of the existing point period) states a current faculty appointment. No earlier dated appointment source was stored, so this period starts at 2026 and earlier papers are not admitted (fail closed); the point period is kept and no later continuation is inferred."
    }
   ],
   "openalex": [
@@ -332,7 +350,59 @@
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
    }
-  ]
+  ],
+  "dblp": [
+   "https://dblp.org/pid/253/2789"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/253/2789",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/253/2789)",
+    "sha256": "67453cea8dd6f8eeff8267fe25515f027d8d9bc8df6316dd536aeb3e4d887ec6",
+    "quote": "Sabri Cetin | 2 records"
+   }
+  ],
+  "why_dblp": "253/2789 shares 'Real-Time Hybrid Multi-Sensor Fusion Framework for Perception in Autonomous Vehicles' (2019) with OpenAlex A5091564585, bylined Mechanical and Industrial Engineering, University of Illinois, Chicago.",
+  "dblp_identity_review": {
+   "pi": "Sabri Cetin",
+   "school": "uic",
+   "dblp_pids": [
+    "253/2789"
+   ],
+   "dblp_names": [
+    "Sabri Cetin"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "253/2789",
+     "verdict": "this PI",
+     "records": 2
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Sabri Cetin')"
+  },
+  "openalex": [
+   "https://openalex.org/A5091564585"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5091564585 (ORCID 0000-0003-1812-9366) holds 20 works 2017-2024 bylined UIC Mechanical and Industrial Engineering.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2979810270",
+    "sha256": "0397854afb3b27a38bb2d93d784009b36f6f42675a6a16c72816485e0316e290",
+    "quote": "Sabri Cetin | Mechanical and Industrial Engineering, University of Illinois, Chicago, IL 60607, USA",
+    "observed": "2019-10-09",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-1812-9366"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5091564585."
  },
  "Jida Huang": {
   "periods": [
@@ -448,7 +518,42 @@
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
    }
-  ]
+  ],
+  "dblp": [
+   "https://dblp.org/pid/23/2824"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/23/2824",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/23/2824)",
+    "sha256": "b22b93f05f77e8737c5728efb99af6cd580c2c74356884596828849a84c55cc8",
+    "quote": "Michael J. Scott | 9 records"
+   }
+  ],
+  "why_dblp": "23/2824 lists 'Dynamic energy scheduling and routing of a large fleet of electric vehicles...' (2022), a UIC-bylined work under the raw name 'Michael J. Scott' in the sweep (OpenAlex W4225398024).",
+  "dblp_identity_review": {
+   "pi": "Michael J. Scott",
+   "school": "uic",
+   "dblp_pids": [
+    "23/2824"
+   ],
+   "dblp_names": [
+    "Michael J. Scott"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "23/2824",
+     "verdict": "this PI",
+     "records": 9
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Michael J. Scott')"
+  }
  },
  "Ahmed A. Shabana": {
   "periods": [
@@ -521,7 +626,42 @@
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
    }
-  ]
+  ],
+  "dblp": [
+   "https://dblp.org/pid/245/5635"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/245/5635",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/245/5635)",
+    "sha256": "35582cf5b1fb813119c88b5b7a8678f3d529af4141057b19a8885874e3800776",
+    "quote": "Abriana Stewart-Height | 5 records"
+   }
+  ],
+  "why_dblp": "245/5635 is the only DBLP person of the name: 5 legged-robot records 2019-2026, the field of the UIC MIE listing.",
+  "dblp_identity_review": {
+   "pi": "Abriana Stewart-Height",
+   "school": "uic",
+   "dblp_pids": [
+    "245/5635"
+   ],
+   "dblp_names": [
+    "Abriana Stewart-Height"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "245/5635",
+     "verdict": "this PI",
+     "records": 5
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Abriana Stewart-Height')"
+  }
  },
  "Youngjoon Suh": {
   "periods": [
@@ -679,6 +819,24 @@
     "reviewed_by": "codex-following5-uic-repair-author-1213",
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
+   },
+   {
+    "id": "reviewed_s5_uic_theja_tulabandhula_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://business.uic.edu/profiles/theja-tulabandhula/",
+      "sha256": "eee8e4c199facc4f36aba47ddda2da086f3f0b73d00a1160f3d91fabc39e0847",
+      "quote": "Theja is an Associate Professor of Artificial Intelligence and Machine Learning (with tenure) at the University of Illinois Chicago.",
+      "observed": "2026-12-13",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the current UIC profile captured 2026-12-13 (the source of the existing point period) states a current faculty appointment. No earlier dated appointment source was stored, so this period starts at 2026 and earlier papers are not admitted (fail closed); the point period is kept and no later continuation is inferred."
    }
   ],
   "openalex": [
@@ -808,6 +966,58 @@
     "reviewed_by": "codex-following5-uic-repair-author-1213",
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
+   },
+   {
+    "id": "reviewed_s5_uic_thomas_lee_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://business.uic.edu/profiles/lee-thomas/",
+      "sha256": "cc5dbc0af9ad537af76a002d8ce85409e234d878146d749eb75fcc10b9113cd2",
+      "quote": "Thomas  Lee Associate Professor Department of Information and Decision Sciences",
+      "observed": "2026-12-13",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the current UIC profile captured 2026-12-13 (the source of the existing point period) states a current faculty appointment. No earlier dated appointment source was stored, so this period starts at 2026 and earlier papers are not admitted (fail closed); the point period is kept and no later continuation is inferred."
+   }
+  ],
+  "aliases": [
+   "Thomas Y.S. Lee",
+   "Thomas (Yew Sing) Lee"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Thomas Y.S. Lee' / 'Thomas (Yew Sing) Lee'.",
+  "openalex": [
+   "https://openalex.org/A5027746280",
+   "https://openalex.org/A5100774743",
+   "https://openalex.org/A5126502188"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5027746280 'Thomas Y.S. Lee' (2017), A5100774743 'Thomas Lee' (ORCID 0000-0001-9819-5309, 2024) and A5126502188 'Thomas (Yew Sing) Lee' (2026) each hold an operations or cyber-security-risk work bylined Department of Information and Decision Sciences, University of Illinois Chicago, the unit of the listing.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2767963769",
+    "sha256": "570d9fa04661b0a59a433a6faaddd086828eb68249b35076fea763b0d31eb374",
+    "quote": "Thomas Y.S. Lee | Department of Information and Decision Sciences, University of Illinois, Chicago, IL, US",
+    "observed": "2017-11-09",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4395690564",
+    "sha256": "cebd2c7bfd891136a546ab6346a620556d2bd3b49c61be63afdf65b1f4a4e559",
+    "quote": "Thomas ( | ",
+    "observed": "2024-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7130655371",
+    "sha256": "b701ff67e72ed98532f21f8e4db8c201d5698c0c978aecc822b9ab5f843b0f6c",
+    "quote": "Thomas (Yew Sing) Lee | Department of Information and Decision Sciences , University of Illinois , Chicago , IL , USA",
+    "observed": "2026-02-19",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
    }
   ]
  },
@@ -869,7 +1079,64 @@
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
    }
-  ]
+  ],
+  "aliases": [
+   "Stanley L. Sclove",
+   "Stanley Louis Sclove"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Stanley L. Sclove'.",
+  "openalex": [
+   "https://openalex.org/A5006757016"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5006757016 'Stanley Louis Sclove' (ORCID 0000-0002-5867-015X) holds 5 UIC-bylined statistics works 2018-2022, e.g. one dated 2022-08-25.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4280614818",
+    "sha256": "5bcd14e98c3dee7996e8f3f9a3b2e01612e9cd27d9f2f49d3f8b8934e3263614",
+    "quote": "Stanley L. Sclove | University of Illinois at Chicago, Chicago, Illinois, USA",
+    "observed": "2022-08-25",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-5867-015X"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5006757016.",
+  "dblp": [
+   "https://dblp.org/pid/33/4513"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/33/4513",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/33/4513)",
+    "sha256": "5d46435b2d25b39c927f80adeca584d85b6cb8edbfb47b16412ad7a23329e30d",
+    "quote": "Stanley L. Sclove | 7 records"
+   }
+  ],
+  "why_dblp": "33/4513 'Stanley L. Sclove' shares 'Note: t for Two (Clusters)' (2019) with OpenAlex A5006757016, bylined UIC.",
+  "dblp_identity_review": {
+   "pi": "Stanley Sclove",
+   "school": "uic",
+   "dblp_pids": [
+    "33/4513"
+   ],
+   "dblp_names": [
+    "Stanley L. Sclove"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "33/4513",
+     "verdict": "this PI",
+     "records": 7
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Stanley Sclove')"
+  }
  },
  "Bradley Sturt": {
   "periods": [
@@ -899,7 +1166,59 @@
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
    }
-  ]
+  ],
+  "dblp": [
+   "https://dblp.org/pid/135/6750"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/135/6750",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/135/6750)",
+    "sha256": "8ae3f6f23636577469bde4c8c4fcc8992e6efba47ba52d35bd616d5435e07aee",
+    "quote": "Bradley Sturt | 14 records"
+   }
+  ],
+  "why_dblp": "135/6750 shares 11 titles with UIC-affiliated works of OpenAlex A5034590630 (ORCID 0000-0002-1053-0780), e.g. 'Group fairness in dynamic refugee assignment' (2023).",
+  "dblp_identity_review": {
+   "pi": "Bradley Sturt",
+   "school": "uic",
+   "dblp_pids": [
+    "135/6750"
+   ],
+   "dblp_names": [
+    "Bradley Sturt"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "135/6750",
+     "verdict": "this PI",
+     "records": 14
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Bradley Sturt')"
+  },
+  "openalex": [
+   "https://openalex.org/A5034590630"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5034590630 (ORCID 0000-0002-1053-0780) holds 14 UIC-bylined works 2019-2025.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4383533433",
+    "sha256": "3f6110ad246edebd0868fe18f21b0aa966116288c78d7bbd60259b3a75964cfb",
+    "quote": "Bradley Sturt | University of Illinois at Chicago, Chicago, USA",
+    "observed": "2023-07-07",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-1053-0780"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5034590630."
  },
  "Wenxin Zhou": {
   "periods": [
@@ -928,8 +1247,43 @@
     "reviewed_by": "codex-following5-uic-repair-author-1213",
     "reviewed_on": "2026-12-13",
     "note": "Actual named institutional profile observed2026-12-13 only. No employment start, continuous interval, earlier appointment or rank is inferred. Preserve all explicit secondary/adjunct roles separately."
+   },
+   {
+    "id": "reviewed_s5_uic_wenxin_zhou_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://business.uic.edu/profiles/zhou-wenxin/",
+      "sha256": "e33a19b68144df15db1880afb2605a3703b52339dbd5936eabc8fbef50bf00f7",
+      "quote": "Wenxin  Zhou Associate Professor Department of Information and Decision Sciences",
+      "observed": "2026-12-13",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the current UIC profile captured 2026-12-13 (the source of the existing point period) states a current faculty appointment. No earlier dated appointment source was stored, so this period starts at 2026 and earlier papers are not admitted (fail closed); the point period is kept and no later continuation is inferred."
    }
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5122773182"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5122773182 'Wenxin Zhou' (ORCID 0000-0002-2761-485X) holds 2 works (2026) bylined Department of Information and Decision Sciences, University of Illinois at Chicago, the unit of the listing.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7122785870",
+    "sha256": "daa58f68e24b9685d792e8b0c65ad2b7e5ffbef605fbeb736f82dee58c5c0e8a",
+    "quote": "Wenxin Zhou | University of Illinois at Chicago - Department of Information and Decision Sciences, University Hall, Room 2404, M/C 294, Chicago, IL 60607-7124, United States",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-2761-485X"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5122773182."
  },
  "Yingda Lu": {
   "periods": [
@@ -1551,6 +1905,24 @@
     "reviewed_by": "codex-uic-repair-1213b",
     "reviewed_on": "2026-12-13",
     "note": "Exact current institutional role observation only; no continuous earlier appointment or employment start inferred from capture, publication, footer, or old open-ended CV."
+   },
+   {
+    "id": "reviewed_s5_uic_c_ranganathan_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://business.uic.edu/profiles/chandrasekaran-ranganathan/",
+      "sha256": "133c068051f1802057ab4760901b586fb8be4b6092793ef817a83ef948f7f138",
+      "quote": "Professor, Department of Information and Decision Sciences, College of Business Administration at University of Illinois at Chicago.",
+      "observed": "2026-12-13",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the current UIC profile captured 2026-12-13 (the source of the existing point period) states a current faculty appointment. No earlier dated appointment source was stored, so this period starts at 2026 and earlier papers are not admitted (fail closed); the point period is kept and no later continuation is inferred."
    }
   ],
   "openalex": [
@@ -1594,6 +1966,24 @@
     "reviewed_by": "codex-uic-repair-1213b",
     "reviewed_on": "2026-12-13",
     "note": "Exact current institutional role observation only; no continuous earlier appointment or employment start inferred from capture, publication, footer, or old open-ended CV."
+   },
+   {
+    "id": "reviewed_s5_uic_lin_li_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://smsrl.uic.edu/",
+      "sha256": "056b5b9e8c2dd3f86053ecddd5c1a6ed2b6a5f2a3921ae03d8d7ed5e6a383468",
+      "quote": "Currently, he is a Professor and Director of Industrial Engineering Program in the Department of Mechanical and Industrial Engineering in UIC.",
+      "observed": "2026-12-13",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the current UIC profile captured 2026-12-13 (the source of the existing point period) states a current faculty appointment. No earlier dated appointment source was stored, so this period starts at 2026 and earlier papers are not admitted (fail closed); the point period is kept and no later continuation is inferred."
    }
   ],
   "openalex": [
@@ -1681,7 +2071,24 @@
     "reviewed_on": "2026-12-13",
     "note": "Exact current institutional role observation only; no continuous earlier appointment or employment start inferred from capture, publication, footer, or old open-ended CV."
    }
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5103084835"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5103084835 'Yue Yin' (ORCID 0000-0001-8041-6089) holds 19 UIC-bylined education works 2017-2025, e.g. 'Using Cultural Responsiveness to Elicit Computational Thinking in Maker Environments' (2018).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2789035980",
+    "sha256": "6089e2b73dc11f1bdb1619efd42c59986286b2b9c9a08a9e862348d89c401e3d",
+    "quote": "Yue Yin | University of Illinois at Chicago, Chicago, IL, USA",
+    "observed": "2018-02-21",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-8041-6089"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5103084835."
  },
  "J. Christopher Westland": {
   "periods": [
@@ -1783,6 +2190,24 @@
     "reviewed_by": "codex-uic-repair-1213b",
     "reviewed_on": "2026-12-13",
     "note": "Exact current institutional role observation only; no continuous earlier appointment or employment start inferred from capture, publication, footer, or old open-ended CV."
+   },
+   {
+    "id": "reviewed_s5_uic_steve_jones_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://comm.uic.edu/profiles/steve-jones/",
+      "sha256": "e71f04936c45039dca83a48ecd12832b871be2018d2cc29fe41deb2bd898fe86",
+      "quote": "UIC Distinguished Professor of Communication",
+      "observed": "2026-12-13",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the current UIC profile captured 2026-12-13 (the source of the existing point period) states a current faculty appointment. No earlier dated appointment source was stored, so this period starts at 2026 and earlier papers are not admitted (fail closed); the point period is kept and no later continuation is inferred."
    }
   ],
   "openalex": [
@@ -2148,19 +2573,66 @@
   ]
  },
  "Brent Stephens": {
-  "openalex": [
+  "not_openalex": [
    "https://openalex.org/A5057935956"
   ],
-  "why_openalex": "2026-10-30 (reviewed): unique name match under family name and first given name among the school's OpenAlex authors: 4 school works 2025-2026, raw names ['Brent Stephens'], ORCID ['0000-0002-0177-6703'], venues ['Trials', 'The Science of The Total Environment', 'American Journal of Respiratory and Critical Care Medicine', 'Building and Environment']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)",
-  "openalex_evidence": [
+  "superseded_binding": {
+   "openalex": [
+    "https://openalex.org/A5057935956"
+   ],
+   "why_openalex": "2026-10-30 (reviewed): unique name match under family name and first given name among the school's OpenAlex authors: 4 school works 2025-2026, raw names ['Brent Stephens'], ORCID ['0000-0002-0177-6703'], venues ['Trials', 'The Science of The Total Environment', 'American Journal of Respiratory and Critical Care Medicine', 'Building and Environment']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)",
+   "openalex_evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7160493458",
+     "sha256": "cb9bfeec7fc25247cd6049124cb97e6136711d8fde455057fd2d241a190d3527",
+     "quote": "Brent Stephens | Department of Civil, Architectural, and Environmental Engineering, Illinois Institute of Technology , Chicago, IL,",
+     "observed": "2026-05-05",
+     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uic/openalex-sweep.sqlite)"
+    }
+   ],
+   "superseded_by": "claude-s5-1222",
+   "superseded_on": "2026-12-24",
+   "why": "A5057935956 is a namesake: its own evidence work is bylined 'Department of Civil, Architectural, and Environmental Engineering, Illinois Institute of Technology', and its works (indoor air quality, respiratory health) are not the UIC CS networking assistant professor's."
+  },
+  "aliases": [
+   "Brent E. Stephens"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Brent E. Stephens'.",
+  "dblp": [
+   "https://dblp.org/pid/38/4497"
+  ],
+  "dblp_evidence": [
    {
-    "url": "https://api.openalex.org/works/W7160493458",
-    "sha256": "cb9bfeec7fc25247cd6049124cb97e6136711d8fde455057fd2d241a190d3527",
-    "quote": "Brent Stephens | Department of Civil, Architectural, and Environmental Engineering, Illinois Institute of Technology , Chicago, IL,",
-    "observed": "2026-05-05",
-    "source": "OpenAlex sweep 2026-10-29 (hierarchy/uic/openalex-sweep.sqlite)"
+    "url": "https://dblp.org/pid/38/4497",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/38/4497)",
+    "sha256": "43484d556273ad40629ff6a2523a38ccdc2fe7cdbbfbf7e51ffd2d43f59eb732",
+    "quote": "Brent E. Stephens | 36 records"
    }
-  ]
+  ],
+  "why_dblp": "38/4497 'Brent E. Stephens' is the DBLP person of the networking field of the UIC CS listing (programmable NICs and packet scheduling, e.g. 'Your Programmable NIC Should be a Programmable Switch', 2018; 'Loom: Flexible and Efficient NIC Packet Scheduling', 2019). The UIC-bylined 2018-2020 works under the raw names 'Brent E. Stephens' / 'Brent Stephens' in the sweep are in that field (e.g. 'PANIC: A High-Performance Programmable NIC for Multi-tenant Networks', 2020, bylined University of Illinois at Chicago).",
+  "dblp_identity_review": {
+   "pi": "Brent Stephens",
+   "school": "uic",
+   "dblp_pids": [
+    "38/4497"
+   ],
+   "dblp_names": [
+    "Brent E. Stephens"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "38/4497",
+     "verdict": "this PI",
+     "records": 36
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Brent Stephens')"
+  }
  },
  "Daniela Tuninetti": {
   "openalex": [
@@ -3643,5 +4115,550 @@
    "2024": "closed by department_page_same_year: https://web.archive.org/web/20240222010747id_/https://ece.uic.edu/faculty-and-staff/faculty/",
    "2025": "closed by department_page_same_year: https://web.archive.org/web/20250113034155id_/https://ece.uic.edu/faculty-and-staff/faculty/"
   }
+ },
+ "John Lillis": {
+  "dblp": [
+   "https://dblp.org/pid/94/1334"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/94/1334",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/94/1334)",
+    "sha256": "795134da5eb26f51cfae04a9aec43797e83046115c8b44b0a04b6e8c5406b3eb",
+    "quote": "John Lillis | 38 records"
+   }
+  ],
+  "why_dblp": "94/1334 lists 'Floorplanning Automation for Partial-Reconfigurable FPGAs...', which OpenAlex A5056188563 holds bylined The University of Illinois at Chicago (2016).",
+  "dblp_identity_review": {
+   "pi": "John Lillis",
+   "school": "uic",
+   "dblp_pids": [
+    "94/1334"
+   ],
+   "dblp_names": [
+    "John Lillis"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "94/1334",
+     "verdict": "this PI",
+     "records": 38
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'John Lillis')"
+  },
+  "openalex": [
+   "https://openalex.org/A5056188563"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5056188563 'John Lillis' holds the 2016 UIC-bylined FPGA floorplanning work that DBLP 94/1334 also lists.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2399857432",
+    "sha256": "d181c3162dd891cb22d66d4a03a4a9630d2973d0fd8bb9323738b4673d295254",
+    "quote": "John Lillis | The University of Illinois at Chicago, Chicago, IL, USA",
+    "observed": "2016-05-25",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Bing Liu": {
+  "dblp": [
+   "https://dblp.org/pid/l/BingLiu1"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/l/BingLiu1",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/l/BingLiu1)",
+    "sha256": "836addaf4753245d85c94b553021a9505e3059807591573b745d390c13d2e4bf",
+    "quote": "Bing Liu 0001 | 435 records"
+   }
+  ],
+  "why_dblp": "l/BingLiu1 ('Bing Liu 0001', 435 records) shares 95 titles with UIC-affiliated works of OpenAlex A5100339927 (ORCID 0000-0002-4096-6980), e.g. 'Sentiment Analysis and Opinion Mining'.",
+  "dblp_identity_review": {
+   "pi": "Bing Liu",
+   "school": "uic",
+   "dblp_pids": [
+    "l/BingLiu1"
+   ],
+   "dblp_names": [
+    "Bing Liu 0001"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "l/BingLiu1",
+     "verdict": "this PI",
+     "records": 435
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Bing Liu')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100339927"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100339927 (ORCID 0000-0002-4096-6980) holds 112 UIC-bylined works 2016-2026 on opinion mining and continual learning, 95 of whose titles DBLP l/BingLiu1 lists.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4385414156",
+    "sha256": "9dc68f8bca824e1b87b0604b474faf1157b2f834194f134d18f41aa7d208f850",
+    "quote": "Bing Liu | University of Illinois at Chicago, Chicago, IL, USA",
+    "observed": "2023-08-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-4096-6980"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5100339927."
+ },
+ "Peter Nelson": {
+  "aliases": [
+   "Peter C. Nelson",
+   "Peter C Nelson"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Peter C. Nelson'.",
+  "dblp": [
+   "https://dblp.org/pid/47/6454"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/47/6454",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/47/6454)",
+    "sha256": "182d22dfd70d646a063a3bea4bba63a584c611a21657a5f03defbafba50cbf94",
+    "quote": "Peter C. Nelson | 50 records"
+   }
+  ],
+  "why_dblp": "47/6454 'Peter C. Nelson' shares 'The role of crossover operator in bayesian network structure learning performance' (2017) with OpenAlex A5103838151 and a 2020 BiAffect study with A5078276372, both bylined UIC.",
+  "dblp_identity_review": {
+   "pi": "Peter Nelson",
+   "school": "uic",
+   "dblp_pids": [
+    "47/6454"
+   ],
+   "dblp_names": [
+    "Peter C. Nelson"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "47/6454",
+     "verdict": "this PI",
+     "records": 50
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Peter Nelson')"
+  },
+  "openalex": [
+   "https://openalex.org/A5078276372",
+   "https://openalex.org/A5103838151"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5078276372 (ORCID 0000-0002-8738-4849) and A5103838151 'Peter C. Nelson' hold 18 UIC-bylined works 2017-2026, e.g. one bylined Department of Computer Science, University of Illinois at Chicago (2020).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3030102532",
+    "sha256": "5c63e30a725dd5b324b0e8d63d4378087e25e630052ec96d2439e432684cd0d3",
+    "quote": "Peter C Nelson | Department of Computer Science, University of Illinois at Chicago, Chicago, Illinois, USA",
+    "observed": "2020-05-28",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W2733005821",
+    "sha256": "541a6ff978492772c51cc8466a9443983d5dd35831874072f191b22dccd345fc",
+    "quote": "Peter C. Nelson | University of Illinois at Chicago",
+    "observed": "2017-07-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "William Mansky": {
+  "dblp": [
+   "https://dblp.org/pid/29/8321"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/29/8321",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/29/8321)",
+    "sha256": "82d0480538c4f4338fdfa627e0776c981eb5296e0708fe4f9ccf7352f14e29f6",
+    "quote": "William Mansky | 28 records"
+   }
+  ],
+  "why_dblp": "29/8321 shares 12 titles with UIC-affiliated works of OpenAlex A5013427753 (ORCID 0000-0002-5351-895X), e.g. 'Connecting Higher-Order Separation Logic to a First-Order Outside World' (2020).",
+  "dblp_identity_review": {
+   "pi": "William Mansky",
+   "school": "uic",
+   "dblp_pids": [
+    "29/8321"
+   ],
+   "dblp_names": [
+    "William Mansky"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "29/8321",
+     "verdict": "this PI",
+     "records": 28
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'William Mansky')"
+  },
+  "openalex": [
+   "https://openalex.org/A5013427753"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5013427753 (ORCID 0000-0002-5351-895X) holds 18 UIC-bylined works 2019-2026.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3016373772",
+    "sha256": "cc4af06a762884b87619349e70e496ed3d30927a9c89f3b47ecba8c0f970fa53",
+    "quote": "William Mansky | University of Illinois at Chicago, Chicago, IL, USA",
+    "observed": "2020-04-18",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-5351-895X"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5013427753."
+ },
+ "Xiaorui Sun": {
+  "dblp": [
+   "https://dblp.org/pid/70/7506"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/70/7506",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/70/7506)",
+    "sha256": "62b664c7a37ea5f82bbbe9a81f30a2f104ce0f5f6f5890d3de689a6b90238b16",
+    "quote": "Xiaorui Sun | 74 records"
+   }
+  ],
+  "why_dblp": "70/7506 shares 21 titles with UIC-affiliated works of OpenAlex A5101033892 and 5 with A5100566999, e.g. 'Massively Parallel Approximation Algorithms for Edit Distance and Longest Common Subsequence' (2019).",
+  "dblp_identity_review": {
+   "pi": "Xiaorui Sun",
+   "school": "uic",
+   "dblp_pids": [
+    "70/7506"
+   ],
+   "dblp_names": [
+    "Xiaorui Sun"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "70/7506",
+     "verdict": "this PI",
+     "records": 74
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Xiaorui Sun')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101033892",
+   "https://openalex.org/A5100566999"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101033892 (ORCID 0009-0003-8914-2514) and A5100566999 'Xiaorui Sun' hold 21 UIC-bylined algorithms works 2019-2025 whose titles DBLP 70/7506 lists.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3209350301",
+    "sha256": "6df45282c3c9e512107cf4f3c3c2b55791d4267885ccbc8817823ec8624bd51b",
+    "quote": "Xiaorui Sun | ",
+    "observed": "2022-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4240117647",
+    "sha256": "38fc64792b6f8d4ec554c45e20b43868cc43379c510ecd64913e9ddb287ef971",
+    "quote": "Xiaorui Sun | University of Illinois at Chicago",
+    "observed": "2019-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Andruid Kerne": {
+  "dblp": [
+   "https://dblp.org/pid/11/4372"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/11/4372",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/11/4372)",
+    "sha256": "66828ab0bad50a33a8342b1434a24b24cb10c208217f00bb90912905cb0cb8fd",
+    "quote": "Andruid Kerne | 99 records"
+   }
+  ],
+  "why_dblp": "11/4372 shares 'Reframing Diversity in Computing on the Basis of Genders' (2025) with OpenAlex A5078871533, bylined Department of Computer Science, University of Illinois Chicago.",
+  "dblp_identity_review": {
+   "pi": "Andruid Kerne",
+   "school": "uic",
+   "dblp_pids": [
+    "11/4372"
+   ],
+   "dblp_names": [
+    "Andruid Kerne"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "11/4372",
+     "verdict": "this PI",
+     "records": 99
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Andruid Kerne')"
+  },
+  "openalex": [
+   "https://openalex.org/A5078871533"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5078871533 holds 2 works (2025, 2026) bylined Department of Computer Science / Interface Ecology Lab, University of Illinois Chicago.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4411210935",
+    "sha256": "e7dbe6849567c879111b2450924a9fbeb7fdf12d57188fe90881aa6cb0b8fd66",
+    "quote": "Andruid Kerne | Department of Computer Science, University of Illinois Chicago, Chicago, IL, USA",
+    "observed": "2025-06-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Wenhao Luo": {
+  "dblp": [
+   "https://dblp.org/pid/143/0404"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/143/0404",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/143/0404)",
+    "sha256": "268ba57ad94bf610e577abfb0fc3e088d8400332c0770096bad6959b1a8324eb",
+    "quote": "Wenhao Luo | 118 records"
+   }
+  ],
+  "why_dblp": "143/0404 shares 5 titles with UIC-affiliated works of OpenAlex A5036126020 and 3 with A5133858973, e.g. 'Distributed Multi-Robot Source Seeking in Unknown Environments with Unknown Number of Sources' (2025).",
+  "dblp_identity_review": {
+   "pi": "Wenhao Luo",
+   "school": "uic",
+   "dblp_pids": [
+    "143/0404"
+   ],
+   "dblp_names": [
+    "Wenhao Luo"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "143/0404",
+     "verdict": "this PI",
+     "records": 118
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Wenhao Luo')"
+  },
+  "openalex": [
+   "https://openalex.org/A5036126020",
+   "https://openalex.org/A5133858973"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5036126020 (ORCID 0000-0002-0442-6338) and A5133858973 'Wenhao Luo' hold 6 multi-robot works 2025-2026 bylined University of Illinois Chicago, Department of Computer Science.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4413925760",
+    "sha256": "64d274aa651e14cc0bfaa97a8631ed89f343884af9939b466c118c2ccd35753f",
+    "quote": "Wenhao Luo | University of Illinois Chicago,Department of Computer Science",
+    "observed": "2025-05-19",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7163041594",
+    "sha256": "2940142d26859fa87865da2f0048f7ee3f0414a72ac91363d5f8e5f3e544e378",
+    "quote": "Wenhao Luo | University of Illinois Chicago, Chicago, IL, USA",
+    "observed": "2026-06-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Austin Mordahl": {
+  "dblp": [
+   "https://dblp.org/pid/242/3943"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/242/3943",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/242/3943)",
+    "sha256": "d6b136e4bfd4d7aba9510c07c8fdb1c8341a4a7c8b4a2fc3bde94f40c14f510d",
+    "quote": "Austin Mordahl | 11 records"
+   }
+  ],
+  "why_dblp": "242/3943 is the only DBLP person of the name: 11 software-engineering and static-analysis records 2019-2025, the field of the UIC CS listing.",
+  "dblp_identity_review": {
+   "pi": "Austin Mordahl",
+   "school": "uic",
+   "dblp_pids": [
+    "242/3943"
+   ],
+   "dblp_names": [
+    "Austin Mordahl"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "242/3943",
+     "verdict": "this PI",
+     "records": 11
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Austin Mordahl')"
+  },
+  "openalex": [
+   "https://openalex.org/A5019029870"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5019029870 'Austin Mordahl' (ORCID 0000-0003-3031-8848) holds 2 works (2026) bylined University of Illinois Chicago.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7221325830",
+    "sha256": "c3b12b1590b2707fa2c09e51e952bd2d94093202341264c9e80f2b6d67195c4c",
+    "quote": "Mordahl, Austin | University of Illinois Chicago",
+    "observed": "2026-10-10",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Aadirupa Saha": {
+  "dblp": [
+   "https://dblp.org/pid/14/10003"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/14/10003",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/14/10003)",
+    "sha256": "46c5f5f9724ae341268dbf1c8574d1b8fef7738c13829d38aeb6e2c3a0064f02",
+    "quote": "Aadirupa Saha | 86 records"
+   }
+  ],
+  "why_dblp": "14/10003 shares 'Finally Rank-Breaking Conquers MNL Bandits...' (2025) with OpenAlex A5068523166, bylined UIC Department of Computer Science.",
+  "dblp_identity_review": {
+   "pi": "Aadirupa Saha",
+   "school": "uic",
+   "dblp_pids": [
+    "14/10003"
+   ],
+   "dblp_names": [
+    "Aadirupa Saha"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "14/10003",
+     "verdict": "this PI",
+     "records": 86
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Aadirupa Saha')"
+  },
+  "openalex": [
+   "https://openalex.org/A5068523166"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5068523166 'Aadirupa Saha' holds 3 works 2025-2026 bylined UIC CS, 2 of whose titles DBLP 14/10003 lists.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7124230123",
+    "sha256": "3b114ecb1e8f6cac13365a321d7d0bcf2b8ba2278ce55eaa2fe2d9d3bf9f867a",
+    "quote": "Saha, Aadirupa | UIC CS - Departement of Computer Science [UIC] (Department of Computer Science 851 S. Morgan (M/C 152) Room 1120 SEO Chicago, IL 60607-7053 - United States)",
+    "observed": "2025-04-24",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Baoxin Li": {
+  "dblp": [
+   "https://dblp.org/pid/36/395"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/36/395",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/36/395)",
+    "sha256": "5f196dfa46e93d1dec77414ee1f099458abcd1b01dae0575847ce8b6a4645638",
+    "quote": "Baoxin Li | 265 records"
+   }
+  ],
+  "why_dblp": "36/395 lists 'Structuring the Unstructured: A Zero-Shot Approach to Video...' (2026), which OpenAlex A5144182469 holds bylined University of Illinois, Chicago.",
+  "dblp_identity_review": {
+   "pi": "Baoxin Li",
+   "school": "uic",
+   "dblp_pids": [
+    "36/395"
+   ],
+   "dblp_names": [
+    "Baoxin Li"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "36/395",
+     "verdict": "this PI",
+     "records": 265
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Baoxin Li')"
+  },
+  "openalex": [
+   "https://openalex.org/A5144182469",
+   "https://openalex.org/A5139916662"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5144182469 and A5139916662 'Baoxin Li' hold 2026 works bylined University of Illinois Chicago / Department of Computer Science, University of Illinois Chicago.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7172109659",
+    "sha256": "288fc20278b44b1b4b29302992861982e42bb451150c81e398e8d4b85f602eb5",
+    "quote": "Baoxin Li | University of Illinois, Chicago, IL, USA",
+    "observed": "2026-08-03",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7167044141",
+    "sha256": "55cc6a1119070a18c1d27d89229828ea625407bfdd36aba886fdd0ac2a2d952e",
+    "quote": "Baoxin Li | Department of Computer Science, University of Illinois Chicago, Chicago, IL 60607, USA",
+    "observed": "2026-07-02",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/uic/raw/school-captures.sqlite live"
+   }
+  ]
  }
 }
