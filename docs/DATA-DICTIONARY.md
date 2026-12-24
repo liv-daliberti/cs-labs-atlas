@@ -2786,7 +2786,7 @@ Literal retained original evidence; runtime checks the URL, original SHA256, exa
 
 Constraints:
 
-- `(each record)`: PI attribution additionally requires same-original proofs, a literal shared-roster heading and local faculty titles, and rejects explicit individual advising or sole-PI context anywhere in the visible original. Existing school/window hosting guards remain unchanged.
+- `(each record)`: PI attribution additionally requires same-original proofs, a literal shared-roster heading and local faculty titles. It rejects explicit local clauses assigning this named person an adviser (including other/third advisers), not neighboring-student or coauthor cues, plus sole-PI context. Such refusal asserts no exclusive advising or exclusion. Existing school/window hosting guards remain unchanged.
 
 ## `hierarchy/census-overrides.json`
 

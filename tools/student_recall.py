@@ -934,37 +934,59 @@ def _pi_identity_key(name):
     return (tokens[0], tokens[-1]) if len(tokens) > 1 else tuple(tokens)
 
 
-def _pi_binding_in_source(raw, student, faculty_names):
-    """Conservatively refuse a PI hold when visible source binds this student.
+def _pi_binding_in_source(raw, student, faculty_names, sampled_names=None):
+    """Refuse this ambiguity reason for a literal named-person adviser clause.
 
-    Scan the original, not just filler-selected proof snippets. Nearby explicit
-    adviser/supervisor/group-membership statements can only reject a hold; this
-    helper never admits a student or establishes an advising relation itself.
-    The reviewer still reads the full roster and individual entry context.
+    Scan complete visible originals, but never connect a faculty heading or
+    neighboring student's adviser to this person by proximity. Refusal records
+    no exclusive adviser, exclusion, membership admission, or identity alias.
+    Independent source review remains necessary for other natural-language forms.
     """
-    text = norm_text(page_text_lines(raw))
+    text = ' '.join(page_text_lines(raw).split())
+    if SMALLCAPS.search(text):
+        text += ' ' + SMALLCAPS.sub(r'\1\2', text)
     name = re.escape(norm_text(student))
     if not name:
         return True
-    cue = (r'(?:co[ -]?)?(?:advis(?:er|or|ed|ing|es)|supervis(?:or|ed|es|ing|ion))s?'
-           r'|mentored by|students? of|members? of|(?:lab|group) of')
-    for faculty in faculty_names:
-        pi = re.escape(norm_text(faculty))
-        # All visible orders of the three local facts; arbitrary paragraph or
-        # line wrapping cannot hide an explicit student/adviser/PI statement.
-        parts = [name, pi, rf'\b(?:{cue})\b']
-        for order in ((0, 2, 1), (1, 2, 0), (2, 1, 0), (0, 1, 2), (1, 0, 2), (2, 0, 1)):
-            if re.search('.{0,160}?'.join(parts[i] for i in order), text):
+    word = r"[^\W\d_][\w'’.-]*"
+    target = rf'(?:(?:professor|prof\.?|dr\.?)\s+)?{word}(?:\s+{word}){{0,4}}'
+    # Only role/function words can separate THIS name from its adviser clause.
+    # Another person's proper name, coauthor sentence or paragraph cannot be
+    # traversed, even if the sampled PI appears in a nearby faculty heading.
+    role_word = (r'is|was|a|an|the|current|currently|former|ph\.?\s*d\.?|doctoral|graduate|masters?|'
+                 r'undergraduate|students?|researchers?|research|candidates?|members?|visiting|\d{4}')
+    gap = rf'(?:\s*[,;:|()–—-]*\s*(?:{role_word})\b){{0,14}}\s*[,;:|()–—-]*\s*'
+    by = (r'(?:(?:co[ -]?)?(?:advised|supervised|mentored)\s+by|'
+          r'under\s+(?:the\s+)?supervision\s+of|'
+          r'(?:co[ -]?)?(?:advis[eo]rs?|supervisors?)\s*[:|])')
+    adviser_label = r'(?:co[ -]?)?(?:advis[eo]rs?|supervisors?)'
+    possessive = r"['’]s\s+(?:(?:ph\.?d\.?|doctoral|graduate)\s+)?(?:student|advisee|mentee)"
+    patterns = [
+        rf'\b{name}\b{gap}{by}\s*(?P<adviser>{target})',
+        rf'\b{name}\b{gap}(?P<adviser>{target})\s*[,;|]\s*{adviser_label}\b',
+        rf'\b{name}\b{gap}(?P<adviser>{target}){possessive}\b',
+        rf'(?P<adviser>{target})\s+(?:currently\s+)?(?:advises|supervises|mentors)\s+\b{name}\b',
+        rf'{adviser_label}\s*:\s*(?P<adviser>{target}){gap}\b{name}\b',
+    ]
+    known = {norm_text(n) for n in faculty_names if isinstance(n, str) and n.strip()}
+    for pattern in patterns:
+        # Overlapping starts avoid letting an earlier, invalid prose fragment
+        # consume the actual later named adviser clause.
+        for match in re.finditer(rf'(?={pattern})', text, re.I):
+            actual = match['adviser'].strip()
+            titled = re.match(r'^(?:professor|prof\.?|dr\.?)\s+', actual, re.I)
+            words = re.findall(word, actual)
+            # Untitled third advisers must be actual capitalized personal-name
+            # tokens, not "the committee", pronouns or an arbitrary role cue.
+            if norm_text(actual) in known or titled or (len(words) >= 2 and all(w[0].isupper() for w in words)):
                 return True
-        possessive = rf"{pi}['’]s\s+(?:(?:ph\.?d\.?|doctoral|graduate)\s+)?(?:student|advisee|mentee)"
-        if re.search(rf'{name}.{{0,160}}{possessive}|{possessive}.{{0,160}}{name}', text):
-            return True
-        # An explicit source-wide sole-PI/student-supervision declaration is
-        # incompatible with using other faculty mentions to claim ambiguity.
+    folded = norm_text(text)
+    for faculty in sampled_names if sampled_names is not None else faculty_names:
+        pi = re.escape(norm_text(faculty))
         sole = r'(?:sole|only|single)[ -](?:pi|principal investigator|faculty member)|single[ -]pi (?:lab|group)'
-        if re.search(rf'(?:{sole}).{{0,100}}{pi}|{pi}.{{0,100}}(?:{sole})', text):
+        if re.search(rf'(?:{sole}).{{0,100}}{pi}|{pi}.{{0,100}}(?:{sole})', folded):
             return True
-        if re.search(rf'students?\s+(?:advised|supervised)\s+by\s+(?:professor\s+|prof\.\s+|dr\.?\s+)?{pi}', text):
+        if re.search(rf'students?\s+(?:advised|supervised)\s+by\s+(?:professor\s+|prof\.\s+|dr\.?\s+)?{pi}', folded):
             return True
     return False
 
@@ -1027,7 +1049,7 @@ def pi_attribution_findings(e, h, conn, sampled_pi, pages):
                 extra = stored_page(conn, url)
                 if extra and extra['sha256'] == page.get('sha256'):
                     originals.append(extra['raw'])
-        if any(_pi_binding_in_source(raw, e.get('name') or '', sampled_names + [sampled_pi or '']) for raw in originals):
+        if any(_pi_binding_in_source(raw, e.get('name') or '', names, sampled_names + [sampled_pi or '']) for raw in originals):
             bad.append('scope_hold PI attribution contradicts explicit individual advising or sole-PI source context')
     return bad
 

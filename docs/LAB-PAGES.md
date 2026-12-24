@@ -461,8 +461,13 @@ The sampled PI's source name must match the actual parent name exactly, with
 only omission of canonical middle initials allowed. Student nickname/fuzzy
 matching is not used. Two middle-initial variants cannot manufacture a second
 faculty member. The validator also reads the complete visible original, beyond
-the filler-selected quotes, and refuses explicit individual adviser/supervisor
-bindings and explicit sole-PI context. The independent reviewer must still
+the filler-selected quotes, and refuses an explicit local clause assigning this
+person an adviser/supervisor, including another faculty member or a third named
+adviser outside the selected faculty proofs. Such a refusal asserts neither
+sole/exclusive advising nor an exclusion: preserve those positive source facts
+for separate normal disposition. A neighboring student's adviser or a coauthor
+reference is not this person's advising clause. Explicit sole-PI context also
+refuses the shared-roster hold. The independent reviewer must still
 verify that the faculty are actual roster members and no individual advising
 assignment was omitted; automatic text checks do not establish a new relation.
 A clear sole-PI roster or row naming the sampled adviser must be assessed under

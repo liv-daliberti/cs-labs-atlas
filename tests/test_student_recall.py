@@ -984,6 +984,7 @@ def shared_pi_roster(tree, extra='', people=None, faculty=None):
     rec = R.draw('u', drawn_by='drawer')
     pi = rec['sample'][-1]['pi']
     people = people or [(tree['st'][pi][0]['name'], 'Doctoral Researcher')]
+    extra = extra.replace('{pi}', pi)
     faculty = faculty or [(pi, f'Professor {pi} Head of Centre'),
                           ('Ada Other', 'Ada Other Associate Professor')]
     context = 'Centre People ' + ' '.join(q for _, q in faculty)
@@ -1152,6 +1153,32 @@ def test_admitted_same_host_student_profile_cannot_hide_an_explicit_PI_binding(t
                  digest, 'text/html', zlib.compress(raw), None))
     parent['extra_pages'] = [dict(url=url, sha256=digest)]
     assert any('contradicts explicit individual advising' in f for f in R.evaluate_record('u', rec, conn=conn)['findings'])
+
+
+@pytest.mark.parametrize('clause', [
+    'Real Student is supervised by Professor Ada Other.',
+    'Real Student Doctoral Student Supervisor: Ada Other.',
+    'Professor Ada Other supervises Real Student.',
+    'Real Student is supervised by Professor Jordan Third.',
+    'Real Student is supervised by Jordan Third.',
+])
+def test_explicit_other_or_third_adviser_is_not_shared_roster_uncertainty_even_far_from_header(tree, clause):
+    rec, _, conn = shared_pi_roster(tree, people=[('Real Student', 'Doctoral Student')],
+                                   extra=('A distant unrelated research description. ' * 30) + clause)
+    assert any('contradicts explicit individual advising' in f for f in R.evaluate_record('u', rec, conn=conn)['findings'])
+
+
+@pytest.mark.parametrize('extra', [
+    'Other Student is supervised by Professor {pi}.',
+    'Other Student is supervised by Professor Ada Other.',
+    'Other Student is supervised by Professor Jordan Third.',
+    'Real Student Doctoral Student; Other Student is supervised by Professor {pi}.',
+    'Real Student coauthored a paper with Professor {pi}. Other Student has an adviser.',
+    'Real Student coauthored a paper with Professor Ada Other.',
+])
+def test_neighbor_student_adviser_and_coauthor_reference_do_not_attribute_this_student(tree, extra):
+    rec, _, conn = shared_pi_roster(tree, people=[('Real Student', 'Doctoral Student')], extra=extra)
+    assert R.evaluate_record('u', rec, conn=conn)['findings'] == []
 
 
 @pytest.mark.parametrize('literal,want', [('Doctoral Researcher', 1), ('Graduate Student', 1),
