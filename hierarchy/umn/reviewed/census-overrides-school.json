@@ -640,8 +640,23 @@
    }
   ],
   "why_home_department": "R-HOME-01 class screen (stage-3 homes): the listing is the Duluth Computer Science Department faculty directory (Swenson College of Science and Engineering, University of Minnesota Duluth); the person quote and the page text naming the Computer Science Department are the two evidence items. Charter department: Department of Computer Science (Duluth).",
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Listed 2023-2026 as Assistant Professor, Computer Science, Duluth. The only DBLP person of the name (185/7679) holds a 2000 cardiology record and a 2015 classics text-reuse record, neither tied to the listed person; the sweep holds no University of Minnesota work under the name, and no stored homepage or CV names a record. No record can be tied to the listed person; no papers are attributed."
+  "aliases": [
+   "Thomas L. Buck"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Thomas L. Buck'.",
+  "openalex": [
+   "https://openalex.org/A5053789465"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): The stage-5 identity audit (r1, independent reviewer, 2026-12-24) failed the earlier hold: the person's own site http://www.tbuck.us/ (a @d.umn.edu address; working through the UMD Computer Science department) links a scholarly-works list (http://www.tbuck.us/TBuck_Scholarly_Works2021.pdf) whose 2004 Walden University dissertation is OpenAlex W2765811037, 'An investigation of field dependence-independence and cognitive abilities...', held by A5053789465 'Thomas L. Buck'. DBLP 185/7679 (a cardiology and a classics record) is a namesake and is not bound.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2765811037",
+    "sha256": "04a7e2c1489b1c55db134c36e3be82508fe3283eb53719c815ce271d2d808fc9",
+    "quote": "Thomas L. Buck | Walden University",
+    "observed": "2004-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/umn/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Md Momen Bhuiyan": {
   "home_department": "Computer Science (Duluth)",
@@ -713,8 +728,19 @@
    }
   ],
   "why_home_department": "R-HOME-01 class screen (stage-3 homes): the listing is the Duluth Computer Science Department faculty directory (Swenson College of Science and Engineering, University of Minnesota Duluth); the person quote and the page text naming the Computer Science Department are the two evidence items. Charter department: Department of Computer Science (Duluth).",
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Listed 2024-2026 as Assistant Professor, Computer Science, Duluth. There is no DBLP person of the name, the sweep holds no University of Minnesota work under it, and no stored homepage or CV names a record. No record can be tied to the listed person; no papers are attributed."
+  "orcid": [
+   "0009-0000-4321-5368"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): The stage-5 identity audit (r1, independent reviewer, 2026-12-24) failed the earlier hold: OpenAlex work W7221189281 (https://api.openalex.org/works/W7221189281, sha256 6abcd280a7d29d4b3d92804dc081f4309d9dc0936d614bc5d1955682b6532fa6), 'A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment' (JMIR Cancer, 2026-11-06), credits 'Temitope Olorunfemi' with ORCID 0009-0000-4321-5368 and the affiliation 'Computer Science Department, Swenson College of Science and Engineering, University of Minnesota, Duluth'; the UMD faculty page (https://scse.d.umn.edu/faculty-staff/temitope-olorunfemi) describes the same cervical-cancer dialogue-system project. The OpenAlex author record A5081751560 also holds 2023 Sightsavers Nigeria public-health works not shown to be this person's, so the author id is not bound; the ORCID on the UMD-bylined authorship is.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7221189281",
+    "sha256": "6abcd280a7d29d4b3d92804dc081f4309d9dc0936d614bc5d1955682b6532fa6",
+    "quote": "Temitope Olorunfemi | Computer Science Department, Swenson College of Science and Engineering, University of Minnesota, Duluth, MN, United States",
+    "observed": "2026-11-06",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/umn/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Mingyi Hong": {
   "home_department": "Electrical and Computer Engineering",
