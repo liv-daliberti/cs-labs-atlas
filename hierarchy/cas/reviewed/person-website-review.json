@@ -36,28 +36,6 @@
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-10",
    "at": "2026-12-10T06:25:43+00:00",
-   "person": "安竹林 [UCAS profile 578aa11b0779]",
-   "decision": "absence",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Their own site (anzhulin.com) has a robots.txt that bars ClaudeBot, so it is not read, live or archived.",
-   "url": "https://anzhulin.com/",
-   "sources": [
-    {
-     "url": "https://anzhulin.com/robots.txt",
-     "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
-     "quote": "User-agent: ClaudeBot Disallow: /"
-    },
-    {
-     "url": "https://people.ucas.ac.cn/~anzhulin",
-     "sha256": "413098774508d0501b296125d9ae9332bd50be853763732ec74d643a20b6be26",
-     "quote": "安竹林 男 博导 中国科学院计算技术研究所 电子邮件："
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-10",
-   "at": "2026-12-10T06:25:43+00:00",
    "person": "Qun Liu",
    "decision": "absence",
    "reason_code": "pi_left_school_site_moved",
@@ -68,23 +46,6 @@
      "url": "https://liuquncn.github.io/",
      "sha256": "93a5bdda90f10fe729e7ba605742aa9bf0ef2ff92cf8d8690d97c2ea0b3de9dd",
      "quote": "1992/07-2018/06: Institute of Computing Technology (ICT) at Chinese Academy of Sciences (CAS)"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-10",
-   "at": "2026-12-10T06:25:43+00:00",
-   "person": "Yang Gao",
-   "decision": "absence",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "Their own site (sites.google.com/site/yanggaoalex) is their current one at Microsoft AI; it dates their CAS assistant professorship 2015-2017, and no CAS-era site of theirs was found.",
-   "url": "https://sites.google.com/site/yanggaoalex/home",
-   "sources": [
-    {
-     "url": "https://sites.google.com/site/yanggaoalex/home",
-     "sha256": "081af1c74602fb6150a6f903b2c4315edfc6925fbc7e64e78bbbb2b875e6d558",
-     "quote": "an Assistant Professorship at Chinese Academy of Sciences (2015-2017)"
     }
    ]
   },
@@ -206,28 +167,6 @@
      "quote": "贺思敏 男 博导 中国科学院计算技术研究所 电子邮件："
     }
    ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-10",
-   "at": "2026-12-10T06:25:43+00:00",
-   "person": "金蓓弘 [UCAS profile 0a345d9c1564]",
-   "decision": "superseded",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Their official UCAS profile links no personal or lab website of theirs. A personal page on an ISCAS server (work.iscas.ac.cn/index.php/Jinbeihong/...) turned up in search, but it is empty, even when rendered in a browser, so it shows nothing of theirs.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://people.ucas.ac.cn/~0002576",
-     "sha256": "92ee76a3e2a278078bc4ea023f49b6539319d4e079522ecc8a9f927becc7d42f",
-     "quote": "金蓓弘 女 博导 中国科学院软件研究所 电子邮件："
-    }
-   ],
-   "superseded_decision": "absence",
-   "superseded_by": {
-    "reviewer": "codex-table-stage3-20261213",
-    "reviewed_on": "2026-12-13"
-   }
   },
   {
    "reviewer": "claude-cohort-stage3-1204",
@@ -6593,39 +6532,6 @@
    ]
   },
   {
-   "person": "金蓓弘 [UCAS profile 0a345d9c1564]",
-   "url": "https://work.iscas.ac.cn/index.php/Jinbeihong/index/beihong.html",
-   "decision": "absence",
-   "reason_code": "host_access_blocked",
-   "reason": "The retained ISCAS response and rendered DOM show an explicit login wall (您尚未登录！正在跳转登录页面), not an empty personal page. This is a recorded authentication/access limitation; no login was attempted, and it does not establish that no homepage or archival version exists.",
-   "reviewer": "codex-table-stage3-20261213",
-   "reviewed_on": "2026-12-13",
-   "sources": [
-    {
-     "url": "https://work.iscas.ac.cn/index.php/Jinbeihong/index/beihong.html",
-     "fetched_at": "2026-12-09T21:26:41",
-     "status": "ok",
-     "raw_http": 200,
-     "raw_sha256": "fe0b22c62213eb8156b017a1d7dd56206b48e9492ad60feb22d3e0ecf1ce3c40",
-     "source_database": "/n/fs/resemble/homogenizing-science/schools/cas/raw/school-captures.sqlite",
-     "source_table": "js_render",
-     "source_rowid": 3,
-     "sha256": "24bca77a1fbfb2e6aacdd8313616e6b7ebd18e4d02a2085acfd60ef0975a50e3",
-     "role": "explicit_login_wall",
-     "quote": "跳转提示 所务平台提示信息: :( 您尚未登录！正在跳转登录页面 如果你的浏览器没有自动跳转，请点击这里... 等待时间： 1",
-     "material": "rendered_dom",
-     "original_file": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/candidate/cas-v2/source-originals/24bca77a1fbfb2e6aacdd8313616e6b7ebd18e4d02a2085acfd60ef0975a50e3.html",
-     "links": [
-      {
-       "anchor": "如果你的浏览器没有自动跳转，请点击这里...",
-       "href": "/iscassp/index.php/Home/Login/login2.html"
-      }
-     ],
-     "embedded_urls": []
-    }
-   ]
-  },
-  {
    "person": "Chenxi Wang",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-21",
@@ -7650,346 +7556,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Homepage printed on his CASIA profile; archived copy (live address timed out) states his CASIA post."
   },
   {
-   "person": "Hao Li",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The ISCAS professor list (is.cas.cn/rcdw/yjy/, pages read) names 李昊 on a card with no profile or homepage link. One web search (\"Hao Li\" professor Institute of Software Chinese Academy of Sciences 2025 homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://is.cas.cn/rcdw/yjy/index_1.html",
-     "sha256": "e8dbfebcb2368879aa084ff41655026de97316be01f18366b063a1f59a4d7814",
-     "quote": "刘芳芳 李昊 李会元"
-    }
-   ]
-  },
-  {
-   "person": "Heng Wu",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The ISCAS professor list (is.cas.cn/rcdw/yjy/index_2.html) names 吴恒 on a card with no profile or homepage link. One web search (\"Heng Wu\" Institute of Software Chinese Academy of Sciences homepage 吴恒 软件所 个人主页) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://is.cas.cn/rcdw/yjy/index_2.html",
-     "sha256": "3d9c87f65de77a9b431c193893aaa8471686c734885ac60bdabdc30811ad30cd",
-     "quote": "吴恒"
-    }
-   ]
-  },
-  {
-   "person": "min zhang",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The ISCAS professor list (is.cas.cn/rcdw/yjy/index_4.html) names 张敏 on a card with no profile or homepage link. One web search (\"Min Zhang\" 张敏 Institute of Software Chinese Academy of Sciences professor homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://is.cas.cn/rcdw/yjy/index_4.html",
-     "sha256": "298f29d5048e6f50d7a187848a6db7000205318fbbc3afd0442c7234defe9c33",
-     "quote": "张敏"
-    }
-   ]
-  },
-  {
-   "person": "Qing Xia",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the UCAS computer-science supervisor list and the ISCAS staff lists; the supervisor list links only a UCAS profile card (people.ucas.ac.cn/~xiaqing), which the fetch tool refused and which would not count as a site. One web search (\"Qing Xia\" 夏清 Institute of Software Chinese Academy of Sciences homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/szdw/graduateteacher",
-     "sha256": "bb9208f645b1277cb0b11c4a7409d1fca4cf4e312527899abd74079d6245041c",
-     "quote": "夏清 夏玉立"
-    }
-   ]
-  },
-  {
-   "person": "Gang Xiong",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read his CASIA profile; the only address printed is a UCAS (gucas) profile page, which the fetch tool refused and which would not count as a site. One web search (\"Gang Xiong\" 熊刚 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131971.html",
-     "sha256": "f3b398f3226d06482378465669bcf0dbb85e0842b665d2c8bc3f874a09464ebe",
-     "quote": "个人主页 http://people.gucas.ac.cn/~gxiong"
-    }
-   ]
-  },
-  {
-   "person": "Xiaolong Zheng",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile (title, address only; no homepage link). One web search (\"Xiaolong Zheng\" 郑晓龙 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131818.html",
-     "sha256": "e1ba88717b96843173937a0b9763f667e638f4b08f79ff146dbd50c0c79a7622",
-     "quote": "郑晓龙 / 职 称: 正高级"
-    }
-   ]
-  },
-  {
-   "person": "Zhen Shen",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile (title, address only; no homepage link). The search showed only a UCAS profile card, which does not count. One web search (\"Zhen Shen\" 沈震 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131968.html",
-     "sha256": "a2f0d48b8fb3efecbb345493072eba7b5c884c7d1e1d50f622a8b35e0a58c71b",
-     "quote": "沈震 / 职 称: 正高级"
-    }
-   ]
-  },
-  {
-   "person": "Zhaoxiang Zhang",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile (biography, no homepage link). Also tried http://www.zhaoxiangzhang.net/, which the fetch tool refused (not read). One web search (\"Zhaoxiang Zhang\" 张兆翔 Institute of Automation homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240422_7129877.html",
-     "sha256": "ed5a1580ccedc4df8259b691fb465cbdcf27a620af80dc40f90a6a2d9d711605",
-     "quote": "张兆翔，博士，中国科学院自动化研究所智能感知与计算研究中心常务副主任"
-    }
-   ]
-  },
-  {
-   "person": "Hui Hui",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile (no homepage link). The search showed only a UCAS profile card, which does not count. One web search (\"Hui Hui\" 惠辉 Institute of Automation molecular imaging magnetic particle imaging homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/202404/t20240422_7129852.html",
-     "sha256": "78eceedbbf92a5962556f4f3fb3d3466edaef5c24f0e7948f401c9af8f28cc7d",
-     "quote": "2022-04~现在, 中国科学院自动化研究所, 研究员"
-    }
-   ]
-  },
-  {
-   "person": "Shuangyi Wang",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile; its only homepage link is a UCAS profile card, which does not count as a site. One web search (\"Shuangyi Wang\" 王双翌 Institute of Automation medical robotics homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131826.html",
-     "sha256": "6887f340373d3363a0925c03b25f1e96b11480d62fd73c40ccfe14ed042461b2",
-     "quote": "个人主页：https://people.ucas.edu.cn/~shuangyiwang"
-    }
-   ]
-  },
-  {
-   "person": "Chuang Wang",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile; it prints only a member page on the PAL group site (the fetch tool refused it; a member page would not count). The search showed UCAS profile cards only. One web search (\"Chuang Wang\" 王闯 Institute of Automation homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240425_7131964.html",
-     "sha256": "4f89e9ca47a590f87964a8727ba95c9a920e53eac1602b1346b75e2ce23f2175",
-     "quote": "http://www.nlpr.ia.ac.cn/pal/People/WangChuang.html"
-    }
-   ]
-  },
-  {
-   "person": "Wenji Mao",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile (no homepage link). The search showed UCAS profile cards and institute pages only. One web search (\"Wenji Mao\" 毛文吉 Institute of Automation homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131823.html",
-     "sha256": "f07a1ce284a11f16eaa5fbbfdd694e1efdf253714524713e83b40e151eb6dce9",
-     "quote": "2012年至今任研究员、博士生导师"
-    }
-   ]
-  },
-  {
-   "person": "Qingyi Gu",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile (no homepage link). The search showed a UCAS profile card only. One web search (\"Qingyi Gu\" 顾庆毅 Institute of Automation high-speed vision lab homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/yjy/202406/t20240618_7191316.html",
-     "sha256": "3c9d4dcc9184b2ad8d9a30d4d8690a61e7f7b3e26594a469f2e8179149dd21ee",
-     "quote": "顾庆毅 男，博士，中国科学院自动化研究所研究员、博士生导师"
-    }
-   ]
-  },
-  {
-   "person": "Junnan Zhu",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile (no homepage link). One web search (\"Junnan Zhu\" 朱军楠 Institute of Automation homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129924.html",
-     "sha256": "87442beaa4ba36515d717bc147bf39d71b5cc240cb3cc31e6a2eef751ca733e9",
-     "quote": "自2020年7月起留在自动化所工作至今"
-    }
-   ]
-  },
-  {
-   "person": "张启超",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the CASIA profile (no homepage link). One web search (张启超 中国科学院自动化研究所 个人主页 Qichao Zhang CASIA reinforcement learning) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129928.html",
-     "sha256": "cf997726573438ba1c9690ea6a347f34a0817877dc0d58d0910e79df14a245cb",
-     "quote": "2019-09~至今, 中国科学院自动化研究所, 副研究员"
-    }
-   ]
-  },
-  {
-   "person": "唐帆",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the ICT profile; its personal-page link is only a Google Scholar profile. One web search (\"Fan Tang\" 唐帆 Institute of Computing Technology homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://www.ict.ac.cn/sourcedb/cn/jssrck/202403/t20240328_7058793.html",
-     "sha256": "3d0a00220a6692edc685d0f16983ceed7bb3152e85b0e56e95631caa5bb05573",
-     "quote": "个人网页：https://scholar.google.com/citations?user=PdKElfwAAAAJ"
-    }
-   ]
-  },
-  {
-   "person": "Sheng Sun",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the ICT profile; its personal-page field is empty. One web search (\"Sheng Sun\" 孙胜 Institute of Computing Technology federated learning homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "http://ict.cas.cn/sourcedb/cn/jssrck/202504/t20250429_7635508.html",
-     "sha256": "6f7300825101ce9a2962ed569be85a66f5c18127e8c15b17f13e3284873f2fe5",
-     "quote": "2023.09—至今 中国科学院计算技术研究所 副研究员"
-    }
-   ]
-  },
-  {
-   "person": "Yujun Zhang",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the UCAS profile card (does not count as a site, prints no homepage) and the ICT faculty-list entry; the fetch tool refused the ICT profile page on www.ict.cas.cn. One web search (\"Yujun Zhang\" 张玉军 中国科学院计算技术研究所 个人主页 OR 课题组) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://people.ucas.ac.cn/~yujun",
-     "sha256": "249af38617fb86e3ed13e50202e5a6668ed02d5b4c95e580d59ea6af0df98a9f",
-     "quote": "张玉军 中国科学院计算技术研究所 网络技术研究中心主任"
-    }
-   ]
-  },
-  {
-   "person": "Yong Liu",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the archived CASIA profile (2020); it points only to a UCAS profile card, which does not count as a site. One web search (\"Yong Liu\" 刘勇 National Laboratory of Pattern Recognition Institute of Automation brain homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20200519210150id_/http://www.ia.cas.cn:80/sourcedb_ia_cas/cn/iaexpert/201210/t20121002_3655034.html",
-     "sha256": "4a0172268b26e79b66ce2400d162ecd6618f7ef5fa0eb256ded785104e4274d6",
-     "quote": "更多详细介绍请参见：http://people.ucas.edu.cn/~yongliu"
-    }
-   ]
-  },
-  {
-   "person": "Junliang Xing",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "He moved to Tsinghua in 2022. Read his Tsinghua profile; it links only a lab people page on pi.cs.tsinghua.edu.cn, and the fetch tool refused that host (his page there, /lab/people/jlxing/en/, not read). One web search (\"Junliang Xing\" homepage Institute of Automation) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://www.cs.tsinghua.edu.cn/csen/info/1306/4423.htm",
-     "sha256": "ed2415b7d218fc7484b727e84953701c806059b6334d0b2eb72b473676d69b21",
-     "quote": "Homepage：https://pi.cs.tsinghua.edu.cn/people/#faculty"
-    }
-   ]
-  },
-  {
    "person": "Jiabei Zeng",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-24",
@@ -8000,108 +7566,6 @@
    "name_quote": "Jiabei Zeng",
    "tie_quote": "Associate Professor Institute of Computing Technology, Chinese Academy of Sciences",
    "reason": "Coordinator ownership review, not independent (retain): Own homepage, linked from her VIPL (ICT) people page."
-  },
-  {
-   "person": "Rui Han",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "site_at_other_institution",
-   "reason": "Own site https://sites.google.com/site/hanruisystem read live: a Beijing Institute of Technology homepage that does not name the Institute of Computing Technology or CAS. Wayback had no capture of that address for 2014-2018. One web search (\"Rui Han\" Institute of Computing Technology Chinese Academy of Sciences homepage) showed no other own or group site. No ICT official page was found.",
-   "sources": [
-    {
-     "url": "https://sites.google.com/site/hanruisystem",
-     "sha256": "b9a2837b2394195553faf0ff4e3f6da4555a773858fa08f095c620f8a3eeae67",
-     "quote": "Dr. Rui Han is a full professor and PhD supervisor at the School of Computer Science & Technology, Beijing Institute of Technology (BIT)."
-    }
-   ]
-  },
-  {
-   "person": "Jiaming Xu",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the archived CASIA profile (2021); it points only to a UCAS profile card (people.ucas.edu.cn/~xujiaming), which does not count as a site. One web search (\"Jiaming Xu\" 许家铭 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20211205135736id_/http://www.ia.cas.cn/sourcedb_ia_cas/cn/iaexpert/202005/t20200528_5599787.html",
-     "sha256": "f71afd44fecee3a57b56ef3ceacc42fd65323d6b9daed14a9d850e2018eac1d2",
-     "quote": "简 历： http://people.ucas.edu.cn/~xujiaming"
-    }
-   ]
-  },
-  {
-   "person": "Linjing Li",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the archived CASIA profile (2022): contact fields only, no homepage. One web search (\"Linjing Li\" 李林静 Institute of Automation homepage) showed only a UCAS profile card (people.ucas.ac.cn/~ljli; refused by the fetch tool, and a card does not count).",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20220816070634id_/http://www.ia.cas.cn/sourcedb_ia_cas/cn/iaexpert/201603/t20160316_4551080.html",
-     "sha256": "27cbc4ef7c238165dfce863a40c58b06d4f19a39e0276a0e0dfcd862d22d4e79",
-     "quote": "姓名： 李林静 性别： 男 职称： 正高级"
-    }
-   ]
-  },
-  {
-   "person": "Rui Wang",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the archived CASIA associate-researcher list (2022), which names 王睿; the profile it links (iaexpert/202104/t20210425_5996693) has no Wayback capture in 2016-2026 at its plain address, and the live ia.cas.cn staff lists read do not show the name. One web search (\"Rui Wang\" 王睿 Institute of Automation Chinese Academy of Sciences assistant professor homepage) showed no own or group site for this person.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20220816073548id_/http://www.ia.cas.cn/rcjy/fgjgwry/index_9.html",
-     "sha256": "1041cd5b72353266f4ab25fa3b69aab7150cc5b1d3b3e6952aeb698a7421ab94",
-     "quote": "王睿 王晓"
-    }
-   ]
-  },
-  {
-   "person": "Bo Gao",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Coordinator check 2026-12-24. Admitted from his own ORCID record (stored copy; employment entry 'Assistant Professor' at the Institute of Computing Technology, Chinese Academy of Sciences, ending 2017-03-30); no ICT or CAS profile page names him (z1 worker found none to quote). One web search, query: \"Bo Gao\" \"Institute of Computing Technology\" assistant professor homepage; it returned only other people (namesakes at SIMIT and Beijing Jiaotong University with no stated ICT tie) and no own site or lab site tied to his ICT post.",
-   "sources": [
-    {
-     "url": "https://orcid.org/0000-0002-4377-2970/affiliationGroups.json",
-     "sha256": "b7a159fab78e03969d519bc86dd4c4f71e6ff1715b46c35be214840e17d9d9be",
-     "quote": "Assistant Professor"
-    }
-   ]
-  },
-  {
-   "person": "Alexis Pengfei Zhao",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T18:38:20+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "Coordinator check 2026-12-24. His own ORCID biography (stored copy) says he was an Associate Professor with the Institute of Automation, CAS, from 2021 to 2024. One web search, query: \"Alexis Pengfei Zhao\" homepage; it found no own homepage or lab site, only a Stanford Benson Lab member profile (postdoctoral scholar, a profile card of a lab he does not lead) and a bibliography aggregator (csauthors.net).",
-   "sources": [
-    {
-     "url": "https://orcid.org/0000-0001-8751-9750/public-record.json",
-     "sha256": "67314b8008e1c0ee4b92893e986f35c40d497d3ed7875d2b92d27110d71f1612",
-     "quote": "From 2021 to 2024, he was an Associate Professor with the Institute of Automation, Chinese Academy of Sciences, Beijing."
-    }
-   ]
   },
   {
    "person": "操晓春 [IIE roster b7a9f04df6dc]",
@@ -11168,6 +10632,979 @@
      "quote": "杨婧 女 中国科学院信息工程研究所"
     }
    ]
+  },
+  {
+   "person": "LIU Yugui [UCAS roster 71a9f85b0eef]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2286-liu-yugui): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"刘玉贵\" OR \"LIU Yugui\" 中国科学院大学 计算机 个人主页 多媒体 分布式 (run by the auditor, not repeated); it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2286-liu-yugui",
+     "sha256": "66fc07dcc579df838006c07379ed5920f43c33c8ba524acc5f7a9be2ab541005",
+     "quote": "Name: LIU Yugui Post: Associate Professors"
+    }
+   ]
+  },
+  {
+   "person": "Libo Zhang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read his UCAS profile card (people.ucas.ac.cn/~zhanglibo, stored 200; the host does not bar us); it links no external homepage. One web search (\"张立波\" 中国科学院软件研究所 个人主页 OR 课题组) showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://people.ucas.ac.cn/~zhanglibo",
+     "sha256": "7d85362a8af412f01f454374edd2a0853de58f993fb2d778519a7466ba3e3bca",
+     "quote": "张立波 研究员 博士生导师"
+    }
+   ]
+  },
+  {
+   "person": "Yang Gao",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "https://sites.google.com/site/yanggaoalex/home",
+   "sha256": "081af1c74602fb6150a6f903b2c4315edfc6925fbc7e64e78bbbb2b875e6d558",
+   "name_quote": "Yang Gao (高扬)",
+   "tie_quote": "an Assistant Professorship at Chinese Academy of Sciences (2015-2017)",
+   "reason": "Coordinator ownership review, not independent (retain): His own site, read from the stored copy, names the CAS post."
+  },
+  {
+   "person": "Zhongzhi Shi",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20200808201429id_/http://www.intsci.ac.cn/shizz/",
+   "sha256": "7d909833d1e2479cb27d47429bcdb8600acf67d903816d97ac502a6aaf0953d6",
+   "name_quote": "史忠植研究员 研究员",
+   "tie_quote": "智能科学实验室 中国科学院计算技术研究所",
+   "reason": "Coordinator ownership review, not independent (retain): His lab pages on intsci.ac.cn (the site his ORCID record names), archived copy."
+  },
+  {
+   "person": "张华 [IIE roster 4e7668e32dae]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "https://visionhzhang.github.io/zh-cn/",
+   "sha256": "2f05236a8d7d38adcb0b45a1076704b012f314be2b091a96fbaec21222a4d0f9",
+   "name_quote": "张华，副研究员，硕士研究生导师",
+   "tie_quote": "2018年至今在中国科学院信息工程研究所任副研究员",
+   "reason": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; matches the IIE supervisor listing."
+  },
+  {
+   "person": "赵险峰 [IIE roster b904f8d7ca2d]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the IIE supervisor listings (archived 2017 and 2021): no homepage link. One web search (\"赵险峰\" 中国科学院信息工程研究所 个人主页 OR 课题组) showed a UCAS profile card (people.ucas.edu.cn/~xianfeng, a card, refused by the fetch tool at people.ucas.ac.cn) and an aggregator page; no own or group site.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "赵险峰 研究员 博导"
+    }
+   ]
+  },
+  {
+   "person": "董迪 [CAS source ef61b778de65]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the archived CASIA associate-researcher list (2018), which names 董迪. His ORCID record names only an institute sourcedb card (sourcedb.ia.cas.cn), refused by the fetch tool and not a site in any case. One web search (\"董迪\" 中国科学院自动化研究所 个人主页 OR 课题组) showed only UCAS profile cards for him (refused by the fetch tool), no own or group site.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20180316140410id_/http://www.ia.cas.cn:80/rcjy/fgjgwry/",
+     "sha256": "efdf8c8405461640531aacc896571145fd9ae7c5567d477f1f4fe344d181e637",
+     "quote": "丁光新 董迪 董晶"
+    }
+   ]
+  },
+  {
+   "person": "Bo Gao",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Admitted from his ORCID record (Assistant Professor at ICT, ending 2017). No ICT or CAS profile names him. Search: \"Bo Gao\" \"Institute of Computing Technology\" homepage OR lab; only publication indexes and namesakes.",
+   "sources": [
+    {
+     "url": "https://orcid.org/0000-0002-4377-2970/affiliationGroups.json",
+     "sha256": "b7a159fab78e03969d519bc86dd4c4f71e6ff1715b46c35be214840e17d9d9be",
+     "quote": "Assistant Professor"
+    }
+   ]
+  },
+  {
+   "person": "Hao Li",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the ISCAS professor list: a card with no profile or homepage link. Search: \"李昊\" 中国科学院软件研究所 个人主页 OR 课题组; only namesakes elsewhere.",
+   "sources": [
+    {
+     "url": "https://is.cas.cn/rcdw/yjy/index_1.html",
+     "sha256": "e8dbfebcb2368879aa084ff41655026de97316be01f18366b063a1f59a4d7814",
+     "quote": "刘芳芳 李昊 李会元"
+    }
+   ]
+  },
+  {
+   "person": "Cheng Liu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "https://liu-cheng.github.io/",
+   "sha256": "78d52e4dbbc99a5fb93e3c23f2028edc530a5d365e1c3a9688d610c266a50fce",
+   "name_quote": "Cheng Liu I study code generation for chips and systems",
+   "tie_quote": "I was an Associate Professor at the State Key Laboratory of Processors (SKLP), Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS) from 2018 to 2026.",
+   "reason": "Coordinator ownership review, not independent (retain): Own site named by his ORCID record; states the ICT post."
+  },
+  {
+   "person": "Gang Xiong",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read his CASIA profile: the only address printed is a UCAS profile page, a card. Search: \"熊刚\" 中国科学院自动化研究所 个人主页 OR 课题组; only cards, one of a namesake at another institute.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131971.html",
+     "sha256": "f3b398f3226d06482378465669bcf0dbb85e0842b665d2c8bc3f874a09464ebe",
+     "quote": "个人主页 http://people.gucas.ac.cn/~gxiong"
+    }
+   ]
+  },
+  {
+   "person": "Heng Wu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the ISCAS professor list: a card with no profile or homepage link. Search: \"吴恒\" 中国科学院软件研究所 个人主页 OR 课题组; only namesakes.",
+   "sources": [
+    {
+     "url": "https://is.cas.cn/rcdw/yjy/index_2.html",
+     "sha256": "3d9c87f65de77a9b431c193893aaa8471686c734885ac60bdabdc30811ad30cd",
+     "quote": "吴恒"
+    }
+   ]
+  },
+  {
+   "person": "Jiaming Xu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the archived CASIA profile: it points only to a UCAS profile card, the same address his ORCID record names (the other is Google Scholar). Search: \"许家铭\" 中国科学院自动化研究所 个人主页 OR 课题组; nothing of his.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20211205135736id_/http://www.ia.cas.cn/sourcedb_ia_cas/cn/iaexpert/202005/t20200528_5599787.html",
+     "sha256": "f71afd44fecee3a57b56ef3ceacc42fd65323d6b9daed14a9d850e2018eac1d2",
+     "quote": "简 历： http://people.ucas.edu.cn/~xujiaming"
+    }
+   ]
+  },
+  {
+   "person": "min zhang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the ISCAS professor list: a card with no profile or homepage link. Search: \"张敏\" 中国科学院软件研究所 可信计算 个人主页 OR 课题组; no own or group site.",
+   "sources": [
+    {
+     "url": "https://is.cas.cn/rcdw/yjy/index_4.html",
+     "sha256": "298f29d5048e6f50d7a187848a6db7000205318fbbc3afd0442c7234defe9c33",
+     "quote": "张敏"
+    }
+   ]
+  },
+  {
+   "person": "Rui Han",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "site_at_other_institution",
+   "reason": "Own site https://sites.google.com/site/hanruisystem (stored live copy) is a Beijing Institute of Technology homepage and does not name ICT or CAS. Earlier Wayback look-up found no capture for 2014-2018. Search: \"Rui Han\" Institute of Computing Technology Chinese Academy of Sciences homepage (run by the earlier sweep, not repeated); no other own or group site.",
+   "sources": [
+    {
+     "url": "https://sites.google.com/site/hanruisystem",
+     "sha256": "b9a2837b2394195553faf0ff4e3f6da4555a773858fa08f095c620f8a3eeae67",
+     "quote": "Dr. Rui Han is a full professor and PhD supervisor at the School of Computer Science & Technology, Beijing Institute of Technology (BIT)."
+    }
+   ]
+  },
+  {
+   "person": "Rui Wang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the archived CASIA associate-researcher list (2022) naming 王睿; its profile link has no archived copy. His ORCID record names only Google Scholar. Search: \"Rui Wang\" Institute of Automation Chinese Academy of Sciences homepage OR lab; only bibliography aggregators and namesakes.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20220816073548id_/http://www.ia.cas.cn/rcjy/fgjgwry/index_9.html",
+     "sha256": "1041cd5b72353266f4ab25fa3b69aab7150cc5b1d3b3e6952aeb698a7421ab94",
+     "quote": "王睿 王晓"
+    }
+   ]
+  },
+  {
+   "person": "Xiaolong Zheng",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: no homepage link. Search: \"郑晓龙\" 中国科学院自动化研究所 个人主页 OR 课题组; only UCAS and CASIA cards.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131818.html",
+     "sha256": "e1ba88717b96843173937a0b9763f667e638f4b08f79ff146dbd50c0c79a7622",
+     "quote": "郑晓龙 / 职 称: 正高级"
+    }
+   ]
+  },
+  {
+   "person": "Qing Xia",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS supervisor list and ISCAS staff lists: only a UCAS profile card (the address in the ORCID record). Search: \"夏清\" 中国科学院软件研究所 个人主页 OR 课题组; only the UCAS card.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/szdw/graduateteacher",
+     "sha256": "bb9208f645b1277cb0b11c4a7409d1fca4cf4e312527899abd74079d6245041c",
+     "quote": "夏清 夏玉立"
+    }
+   ]
+  },
+  {
+   "person": "Ning Yang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "His ORCID record names http://marl.ia.ac.cn/yangning.html, the front page of the CASIA Collective Decision Intelligence Lab. The lab member page (archived 2026-07-01) names Zhang Haifeng as the lab head and does not list 杨宁, so it is not a group he leads. One web search (\"Ning Yang\" 杨宁 中国科学院自动化研究所 群体决策智能) showed no own site.",
+   "sources": [
+    {
+     "url": "http://marl.ia.ac.cn/yangning.html",
+     "sha256": "8c98e932909f90ab4cad9310f43ac3c40c3f7901badd7f173dd6e95901d3ef18",
+     "quote": "隶属于中国科学院自动化研究所（CASIA）复杂系统认知与决策实验室"
+    },
+    {
+     "url": "https://web.archive.org/web/20260701110503id_/http://marl.ia.ac.cn/people.html",
+     "sha256": "8d95ccbfb8213e9ecdc14dec3c54ed1630444c04bd8791520336301d33b3e094",
+     "quote": "实验室负责人 张海峰 副研究员"
+    }
+   ]
+  },
+  {
+   "person": "Yong Liu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "http://www.brainnetome.org/people/faculty/YongLiu/",
+   "sha256": "a492cdad6ffbfdad2943c14e7ca357ed4d05f4df2601299e2380c6c0aee6c5fa",
+   "name_quote": "Home >> People >> Faculty >> Yong Liu",
+   "tie_quote": "Professor, Institute of Automation, Chinese Academy of Sciences Oct. 2016 --- now",
+   "reason": "Coordinator ownership review, not independent (retain): Personal page with his CV and publications on the Brainnetome group host, named by his ORCID record. Judgment call: a member page under a lab host."
+  },
+  {
+   "person": "Yujun Zhang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS profile card (prints no homepage) and the ICT faculty-list entry. Search: \"张玉军\" 中国科学院计算技术研究所 个人主页 OR 课题组; nothing of this person.",
+   "sources": [
+    {
+     "url": "https://people.ucas.ac.cn/~yujun",
+     "sha256": "249af38617fb86e3ed13e50202e5a6668ed02d5b4c95e580d59ea6af0df98a9f",
+     "quote": "张玉军 中国科学院计算技术研究所 网络技术研究中心主任"
+    }
+   ]
+  },
+  {
+   "person": "Zhaoxiang Zhang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20261120124406id_/https://zhaoxiangzhang.net/",
+   "sha256": "cfc7e211f64ee39a7602bbbe3d049d3d9f7dcd582deec05f7acfad12bbb5aae8",
+   "name_quote": "Zhaoxiang Zhang (张兆翔)",
+   "tie_quote": "In July 2015, he returned to the Institute of Automation, Chinese Academy of Sciences.",
+   "reason": "Coordinator ownership review, not independent (retain): Own domain named by his ORCID record; live request refused by the tool, archived copy read."
+  },
+  {
+   "person": "Zhen Shen",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: no homepage link. The ORCID record names only a UCAS profile card. Search: \"沈震\" 中国科学院自动化研究所 个人主页 OR 课题组; nothing of his.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131968.html",
+     "sha256": "a2f0d48b8fb3efecbb345493072eba7b5c884c7d1e1d50f622a8b35e0a58c71b",
+     "quote": "沈震 / 职 称: 正高级"
+    }
+   ]
+  },
+  {
+   "person": "Junliang Xing",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "He moved to Tsinghua. Read his Tsinghua profile; it links a lab member page (pi.cs.tsinghua.edu.cn, refused by the fetch tool). The Google Site his ORCID record names (sites.google.com/site/junliangxing/) redirects to an empty template at /view/junliangxing and has no archived copy at the old address or its /home page; junliangxing.github.io is an unfilled template. Search: \"Junliang Xing\" homepage OR lab; only Tsinghua pages and aggregators.",
+   "sources": [
+    {
+     "url": "https://www.cs.tsinghua.edu.cn/csen/info/1306/4423.htm",
+     "sha256": "ed2415b7d218fc7484b727e84953701c806059b6334d0b2eb72b473676d69b21",
+     "quote": "Homepage：https://pi.cs.tsinghua.edu.cn/people/#faculty"
+    }
+   ]
+  },
+  {
+   "person": "Qingyi Gu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: no homepage link. Search: \"顾庆毅\" 中国科学院自动化研究所 个人主页 OR 课题组; only CASIA and UCAS cards and a conference speaker page.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202406/t20240618_7191316.html",
+     "sha256": "3c9d4dcc9184b2ad8d9a30d4d8690a61e7f7b3e26594a469f2e8179149dd21ee",
+     "quote": "顾庆毅 男，博士，中国科学院自动化研究所研究员、博士生导师"
+    }
+   ]
+  },
+  {
+   "person": "Linjing Li",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the archived CASIA profile: contact fields only. Search: \"李林静\" 中国科学院自动化研究所 个人主页 OR 课题组; only UCAS and CASIA cards.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20220816070634id_/http://www.ia.cas.cn/sourcedb_ia_cas/cn/iaexpert/201603/t20160316_4551080.html",
+     "sha256": "27cbc4ef7c238165dfce863a40c58b06d4f19a39e0276a0e0dfcd862d22d4e79",
+     "quote": "姓名： 李林静 性别： 男 职称： 正高级"
+    }
+   ]
+  },
+  {
+   "person": "Hui Hui",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: no homepage link. The ORCID record names only a UCAS profile card. Search: \"惠辉\" 中国科学院自动化研究所 个人主页 OR 课题组; only UCAS cards.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/202404/t20240422_7129852.html",
+     "sha256": "78eceedbbf92a5962556f4f3fb3d3466edaef5c24f0e7948f401c9af8f28cc7d",
+     "quote": "2022-04~现在, 中国科学院自动化研究所, 研究员"
+    }
+   ]
+  },
+  {
+   "person": "Junnan Zhu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: no homepage link. https://junnanzhu.github.io/ answers 404. Search: \"朱军楠\" 中国科学院自动化研究所 个人主页 OR 课题组; nothing of this person.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129924.html",
+     "sha256": "87442beaa4ba36515d717bc147bf39d71b5cc240cb3cc31e6a2eef751ca733e9",
+     "quote": "自2020年7月起留在自动化所工作至今"
+    }
+   ]
+  },
+  {
+   "person": "Wenji Mao",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: no homepage link. The ORCID record names only a UCAS profile card. Search: \"毛文吉\" 中国科学院自动化研究所 个人主页 OR 课题组; only cards.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131823.html",
+     "sha256": "f07a1ce284a11f16eaa5fbbfdd694e1efdf253714524713e83b40e151eb6dce9",
+     "quote": "2012年至今任研究员、博士生导师"
+    }
+   ]
+  },
+  {
+   "person": "Huiguang He",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "http://nica.net.cn",
+   "sha256": "114db07198e8a911ce0f6db02b3159ddd3a7649028c2cd0df92add4835e35381",
+   "name_quote": "Leaded by Dr. Huiguang He CASIA",
+   "tie_quote": "Leaded by Dr. Huiguang He CASIA",
+   "reason": "Coordinator ownership review, not independent (retain): Site of the group he leads at CASIA, named by his ORCID record."
+  },
+  {
+   "person": "张启超",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: no homepage link. Search: \"张启超\" 中国科学院自动化研究所 个人主页 OR 课题组; nothing of his (only a mention on a colleague card).",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129928.html",
+     "sha256": "cf997726573438ba1c9690ea6a347f34a0817877dc0d58d0910e79df14a245cb",
+     "quote": "2019-09~至今, 中国科学院自动化研究所, 副研究员"
+    }
+   ]
+  },
+  {
+   "person": "唐帆",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the ICT profile: its personal-page field is only Google Scholar. https://tangfan.github.io/ answers 404. Search: \"唐帆\" 中国科学院计算技术研究所 个人主页 OR 课题组; only the ICT profile.",
+   "sources": [
+    {
+     "url": "https://www.ict.ac.cn/sourcedb/cn/jssrck/202403/t20240328_7058793.html",
+     "sha256": "3d0a00220a6692edc685d0f16983ceed7bb3152e85b0e56e95631caa5bb05573",
+     "quote": "个人网页：https://scholar.google.com/citations?user=PdKElfwAAAAJ"
+    }
+   ]
+  },
+  {
+   "person": "Sheng Sun",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the ICT profile (personal-page field empty) and the ICT Mobile Computing Team site (sprinter1999.github.io/ICT-MobileComputingTeam/), where he is one of the faculty; the site says the team is led by Min Liu, so it is not a group he leads, and its link for him goes back to the ICT card. Search: \"孙胜\" 中国科学院计算技术研究所 个人主页 OR 课题组.",
+   "sources": [
+    {
+     "url": "http://ict.cas.cn/sourcedb/cn/jssrck/202504/t20250429_7635508.html",
+     "sha256": "6f7300825101ce9a2962ed569be85a66f5c18127e8c15b17f13e3284873f2fe5",
+     "quote": "2023.09—至今 中国科学院计算技术研究所 副研究员"
+    },
+    {
+     "url": "https://sprinter1999.github.io/ICT-MobileComputingTeam/",
+     "sha256": "73353700e447938eba679aadb4753c7232245376cf4791b9e939411fecdd92cf",
+     "quote": "中国科学院计算技术研究所移动互联课题组由刘敏老师领导"
+    }
+   ]
+  },
+  {
+   "person": "Guangli Li",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the stored ORCID record: it names no website, and no ICT profile page is recorded. https://guangli-li.github.io/ and https://liguangli.github.io/ answer 404. One web search (\"Guangli Li\" Chinese Academy of Sciences homepage OR lab) showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://orcid.org/0000-0002-9738-261X/public-record.json",
+     "sha256": "511d97f6cadb58ed05087974a913dfb066e9dd25249ff684041a6bc7ec9de71f",
+     "quote": "Guangli Li"
+    }
+   ]
+  },
+  {
+   "person": "Chunjie Luo",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the stored ORCID record: it names no website, and no ICT profile page is recorded. A guessed BenchCouncil page address was refused by the fetch tool. One web search (\"Chunjie Luo\" Chinese Academy of Sciences homepage OR lab) showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://orcid.org/0000-0002-6977-929X/public-record.json",
+     "sha256": "4be295452a4a2e90a1960aef648014bd66a2a492f90a23ea91126bd3f1f0f851",
+     "quote": "Chunjie Luo"
+    }
+   ]
+  },
+  {
+   "person": "Alexis Pengfei Zhao",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "His ORCID biography says he was an Associate Professor at the Institute of Automation, CAS, 2021-2024. Search: \"Alexis Pengfei Zhao\" homepage OR lab; only a Stanford Benson Lab member profile (the address now answers 404) and unrelated labs.",
+   "sources": [
+    {
+     "url": "https://orcid.org/0000-0001-8751-9750/public-record.json",
+     "sha256": "67314b8008e1c0ee4b92893e986f35c40d497d3ed7875d2b92d27110d71f1612",
+     "quote": "From 2021 to 2024, he was an Associate Professor with the Institute of Automation, Chinese Academy of Sciences, Beijing."
+    }
+   ]
+  },
+  {
+   "person": "Chuang Wang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: it prints only a member page on the PAL group site, which is not his site. Search: \"王闯\" 中国科学院自动化研究所 个人主页 OR 课题组; only UCAS cards and an encyclopedia entry.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240425_7131964.html",
+     "sha256": "4f89e9ca47a590f87964a8727ba95c9a920e53eac1602b1346b75e2ce23f2175",
+     "quote": "http://www.nlpr.ia.ac.cn/pal/People/WangChuang.html"
+    }
+   ]
+  },
+  {
+   "person": "Shuangyi Wang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the CASIA profile: its homepage link is a UCAS profile card. The ORCID record names that card, ResearchGate and a King's College directory card. Search: \"王双翌\" 中国科学院自动化研究所 个人主页 OR 课题组; only cards.",
+   "sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131826.html",
+     "sha256": "6887f340373d3363a0925c03b25f1e96b11480d62fd73c40ccfe14ed042461b2",
+     "quote": "个人主页：https://people.ucas.edu.cn/~shuangyiwang"
+    }
+   ]
+  },
+  {
+   "person": "SU Guiping [UCAS roster 7574deb53c92]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2293-su-guiping): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"苏桂平\" 国科大 个人主页 OR 课题组; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2293-su-guiping",
+     "sha256": "ec3ddb1f27642d805b081b7c759888e0a92ff242d737869c09f27c1745ec2f73",
+     "quote": "Name: SU Guiping Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "SU Li [UCAS roster 52437a175329]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2295-su-li): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"苏荔\" 国科大 个人主页 OR 课题组; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2295-su-li",
+     "sha256": "d0a4b308f0e340a560c4f8c6cc3b7078b45dc438b5820ca27b865a22546acfab",
+     "quote": "Name: SU Li Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "LI Baobin [UCAS roster 0711753fc738]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2298-li-baobin): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"李保滨\" 国科大 个人主页 OR 课题组; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2298-li-baobin",
+     "sha256": "b4896ab23d9a51d73daf8de4f1a66b4277d8a6fa917c4325bd4a2b1901de3f36",
+     "quote": "Name: LI Baobin Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "QING Laiyun [UCAS roster 796a5b9c3169]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2291-qing-laiyun): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"卿来云\" 国科大 个人主页 OR 课题组; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2291-qing-laiyun",
+     "sha256": "47cecdbc92b70ceeaae95a4a7d1c02a0fc6b953d4db7ec162e6591379b069d5b",
+     "quote": "Name: QING Laiyun Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "QI Honggang [UCAS roster 10aef348f72b]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2290-qi-honggang): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"齐洪钢\" 国科大 个人主页 OR 课题组; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2290-qi-honggang",
+     "sha256": "f910b93a295cad3c1dacd75b9db2e0d1b0064a3e09a1c4854bd249e5e1d10741",
+     "quote": "Name: QI Honggang Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "HE Ben [UCAS roster 6fcc9b3fdccc]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2288-he-ben): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"何苯\" 国科大 个人主页 OR 课题组; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2288-he-ben",
+     "sha256": "468223a775a1c6cb7470651d18e155f5506c8d1494c124c8722b1671941bfc66",
+     "quote": "Name: HE Ben Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "YANG Lixiang [UCAS roster 04e3d4cab8d0]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2287-yang-lixiang): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"杨力祥\" 国科大 个人主页 OR 课题组; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2287-yang-lixiang",
+     "sha256": "58f0ca02dbe21ad08ea0f170df3c231c6c6790a96e9eb33560a02ce62ada6e03",
+     "quote": "Name: YANG Lixiang Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "SUN Yi [UCAS roster dc620378a18a]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2285-sun-yi): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"孙毅\" 国科大 计算机学院 个人主页 多媒体通信; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2285-sun-yi",
+     "sha256": "06b1f8c726603b6f5d7c3393232bcdfe939679f903d8abf0260c6a4e69a61361",
+     "quote": "Name: SUN Yi Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "WANG Wenjie [UCAS roster 8ea5b1b37ac0]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the UCAS SCCE profile card (https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2284-wang-wenjie1): name, post, research area; no own homepage or group site. Its only personal link, where present, is a UCAS people page or old school list, which is a profile card and does not count. Search: \"王文杰\" 国科大 计算机学院 个人主页 智能信息处理; it showed no own or group site.",
+   "sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors/2284-wang-wenjie1",
+     "sha256": "74ee228745b287f24648f707d963ffea7762341a9a5e7bb74d8c7fe040116c70",
+     "quote": "Name: WANG Wenjie Post: Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "王晗 [CAS single source 6aa74ec01d4d]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the IIE supervisor listing (archived 2025-09-12), which prints the name only, with no profile or homepage link. One web search (\"王晗\" 中国科学院信息工程研究所 个人主页) showed no own or group site and no profile for this person.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250912171211id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "fe85b74a1fdceb335c5ae8655a333e5125ee2fe101ae157d38981f7f480659b8",
+     "quote": "田松、王晗"
+    }
+   ]
+  },
+  {
+   "person": "袁方方 [CAS single source 1e2a2d0e86e6]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the IIE supervisor listing (archived 2025-09-12), which prints the name only, with no profile or homepage link. One web search (\"袁方方\" 中国科学院信息工程研究所 个人主页) showed no own or group site and no profile for this person.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250912171211id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "fe85b74a1fdceb335c5ae8655a333e5125ee2fe101ae157d38981f7f480659b8",
+     "quote": "王学宾、杨嵘、袁方方"
+    }
+   ]
+  },
+  {
+   "person": "石海超 [CAS single source cc295ad80024]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the IIE supervisor listing (archived 2025-09-12), which prints the name only, with no profile or homepage link. One web search (\"石海超\" 中国科学院信息工程研究所 个人主页) showed no own or group site and no profile for this person.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250912171211id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "fe85b74a1fdceb335c5ae8655a333e5125ee2fe101ae157d38981f7f480659b8",
+     "quote": "弭伟、木伟民、石海超"
+    }
+   ]
+  },
+  {
+   "person": "冯云 [CAS single source b4c197a1ec3f]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the IIE supervisor listing (archived 2025-09-12), which prints the name only, with no profile or homepage link. One web search (\"冯云\" 中国科学院信息工程研究所 个人主页) showed no own or group site and no profile for this person.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250912171211id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "fe85b74a1fdceb335c5ae8655a333e5125ee2fe101ae157d38981f7f480659b8",
+     "quote": "陈华山、冯云"
+    }
+   ]
+  },
+  {
+   "person": "费海强 [CAS single source 8bfccc65d707]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the IIE supervisor listing (archived 2025-09-12), which prints the name only, with no profile or homepage link. One web search (\"费海强\" 中国科学院信息工程研究所 个人主页) showed no own or group site and no profile for this person.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250912171211id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "fe85b74a1fdceb335c5ae8655a333e5125ee2fe101ae157d38981f7f480659b8",
+     "quote": "硕导：费海强"
+    }
+   ]
+  },
+  {
+   "person": "郭青丽 [CAS single source 7ca0f8d1ab0c]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the IIE supervisor listing (archived 2025-09-12), which prints the name only, with no profile or homepage link. One web search (\"郭青丽\" 中国科学院信息工程研究所 个人主页) showed no own or group site and no profile for this person.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250912171211id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "fe85b74a1fdceb335c5ae8655a333e5125ee2fe101ae157d38981f7f480659b8",
+     "quote": "费海强、郭青丽"
+    }
+   ]
+  },
+  {
+   "person": "周建华 [CAS single source dcc3879f7a7f]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "no_web_presence_found",
+   "reason": "Read the IIE supervisor listing (archived 2025-09-12), which prints the name only, with no profile or homepage link. One web search (\"周建华\" 中国科学院信息工程研究所 个人主页) showed no own or group site and no profile for this person.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250912171211id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "fe85b74a1fdceb335c5ae8655a333e5125ee2fe101ae157d38981f7f480659b8",
+     "quote": "于磊、周建华"
+    }
+   ]
+  },
+  {
+   "person": "周启航 [CAS single source 804dcead23b0]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the IIE supervisor listing (name only) and his UCAS profile card (people.ucas.ac.cn/~zhouqihang), which links no own site; a card does not count. One web search (\"周启航\" 中国科学院信息工程研究所 个人主页) showed only that card.",
+   "sources": [
+    {
+     "url": "https://people.ucas.ac.cn/~zhouqihang",
+     "sha256": "2eec4f3ebd94b1508749b0b08d71097554aaceb0099913bb618f04d13d2cd485",
+     "quote": "周启航 中国科学院信息工程研究所"
+    },
+    {
+     "url": "https://web.archive.org/web/20250912171211id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "fe85b74a1fdceb335c5ae8655a333e5125ee2fe101ae157d38981f7f480659b8",
+     "quote": "周建华、周启航"
+    }
+   ]
+  },
+  {
+   "person": "Yang Liu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "https://ponderly.github.io/",
+   "sha256": "d89b47909c9f189d0cc1b76926b18da68f4c2c6311433477d1f6f93622230231",
+   "name_quote": "Yang Liu (柳阳) ICT, CAS",
+   "tie_quote": "Assistant Professor in Institute of Computing Technology, Chinese Academy of Sciences",
+   "reason": "Coordinator ownership review, not independent (retain): Own page naming the ICT post."
+  },
+  {
+   "person": "Yaojie Lu",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "https://yaojie.lu",
+   "sha256": "6c337004a1515bb0a6649c26b919544499786623a970691fc3cb32e02e08d1e0",
+   "name_quote": "Yaojie Lu 陆垚杰",
+   "tie_quote": "Yaojie Lu is an Associate Professor at the Chinese Information Processing Laboratory, Institute of Software, Chinese Academy of Sciences.",
+   "reason": "Coordinator ownership review, not independent (retain): Own domain naming the ISCAS post."
+  },
+  {
+   "person": "安竹林 [UCAS profile 578aa11b0779]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Their own site (anzhulin.com) has a robots.txt that bars ClaudeBot, so it is not read, live or archived. The UCAS profile card links no other site and does not count.",
+   "sources": [
+    {
+     "url": "https://anzhulin.com/robots.txt",
+     "sha256": null,
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~anzhulin",
+     "sha256": "413098774508d0501b296125d9ae9332bd50be853763732ec74d643a20b6be26",
+     "quote": "个人主页"
+    }
+   ]
+  },
+  {
+   "person": "金蓓弘 [UCAS profile 0a345d9c1564]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:54:45+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20240423015627id_/https://work.iscas.ac.cn/index.php/Jinbeihong/index/beihong.html",
+   "sha256": "284b68adc18b6c1cec6d98219b6ca9b6c0fb9d4d47697eed59e534f95c9f1a06",
+   "name_quote": "金蓓弘博士",
+   "tie_quote": "现为中国科学院软件研究所研究员，博士生导师。",
+   "reason": "Coordinator ownership review, not independent (retain): Own pages on work.iscas.ac.cn; the live address now shows a sign-in wall, so the public 2024 archived copy is used (owner 2026-12-06)."
   }
  ]
 }
