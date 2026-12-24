@@ -243,8 +243,8 @@
   {
    "pi": "Nong Xiao",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored SYSU news item naming 计算机学院肖侬教授 among AI experts. His school card (cse.sysu.edu.cn) and faculty.sysu.edu.cn are robots-refused for our crawler, so neither could be read. Searches: English \"Nong Xiao\" Sun Yat-sen University homepage (nothing), then Chinese 肖侬 中山大学 计算机学院 个人主页 (found only the cse.sysu.edu.cn card and an old paper.edu.cn scholar page, no own site). No github.io, Google Site or own domain turned up.",
    "audited_at": "2026-12-20T01:49:47+00:00",
    "checks": [
     {
@@ -264,17 +264,30 @@
      "url": null,
      "at": "2026-12-20T01:49:47+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.sysu.edu.cn/news/info/2161/1295951.htm",
+     "at": "2026-12-24T03:32:10+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6c8fd132df5bde2f4b7e1e9e79c9b1031471bfef5909fb50f2de574bf0afa200",
+     "quote": "计算机学院肖侬教授"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the stored SYSU news item naming 计算机学院肖侬教授 among AI experts. His school card (cse.sysu.edu.cn) and faculty.sysu.edu.cn are robots-refused for our crawler, so neither could be read. Searches: English \"Nong Xiao\" Sun Yat-sen University homepage (nothing), then Chinese 肖侬 中山大学 计算机学院 个人主页 (found only the cse.sysu.edu.cn card and an old paper.edu.cn scholar page, no own site). No github.io, Google Site or own domain turned up.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://www.sysu.edu.cn/news/info/2161/1295951.htm",
+     "sha256": "6c8fd132df5bde2f4b7e1e9e79c9b1031471bfef5909fb50f2de574bf0afa200",
+     "quote": "计算机学院肖侬教授"
+    }
    ]
   },
   {
@@ -485,8 +498,8 @@
   {
    "pi": "Bo Gu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read his alphaXiv researcher profile (Professor, Sun Yat-Sen University; it lists only a Google Scholar link, no own site). SYSU school hosts and faculty.sysu.edu.cn are robots-refused. Search: \"Bo Gu\" Sun Yat-sen University homepage returned OpenReview, alphaXiv, a UCAS namesake (different person) and Humboldt pages; no github.io, Google Site or own domain.",
    "audited_at": "2026-12-20T01:49:09+00:00",
    "checks": [
     {
@@ -506,17 +519,30 @@
      "url": null,
      "at": "2026-12-20T01:49:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.alphaxiv.org/zh/@bo-gu",
+     "at": "2026-12-24T03:32:10+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "896f712d2053c03756a06c7a4839fefe9ab251be87cfbfc59a04cf367a2fed59",
+     "quote": "Professor, Sun Yat-Sen University"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read his alphaXiv researcher profile (Professor, Sun Yat-Sen University; it lists only a Google Scholar link, no own site). SYSU school hosts and faculty.sysu.edu.cn are robots-refused. Search: \"Bo Gu\" Sun Yat-sen University homepage returned OpenReview, alphaXiv, a UCAS namesake (different person) and Humboldt pages; no github.io, Google Site or own domain.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://www.alphaxiv.org/zh/@bo-gu",
+     "sha256": "896f712d2053c03756a06c7a4839fefe9ab251be87cfbfc59a04cf367a2fed59",
+     "quote": "Professor, Sun Yat-Sen University"
+    }
    ]
   },
   {
@@ -653,8 +679,8 @@
   {
    "pi": "Haotian Lin",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ZOC journal editor biography (President of Zhongshan Ophthalmic Center, SYSU); no personal site printed. Search: \"Haotian Lin\" Zhongshan Ophthalmic Center Sun Yat-sen University homepage found only ZOC journal pages, a BMJ forum page, Springer Nature community profile (ResearchGate link) and PubMed; no own domain, github.io or Google Site. ZOC pages on gzzoc.com are institutional pages, not a personal homepage.",
    "audited_at": "2026-12-20T01:49:08+00:00",
    "checks": [
     {
@@ -674,17 +700,30 @@
      "url": null,
      "at": "2026-12-20T01:49:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://journal.gzzoc.com/Es/AboutUs/ArticleShow.aspx?AID=581",
+     "at": "2026-12-24T03:32:10+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0a392d81eb066443d55616c538a189277f7f686a7c85dfe58849223bd6e6605d",
+     "quote": "Prof. Haotian Lin is the President, Professor, Primary Investigator, PhD mentor of Zhongshan Ophthalmic Center, Sun Yat-Sen University"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the ZOC journal editor biography (President of Zhongshan Ophthalmic Center, SYSU); no personal site printed. Search: \"Haotian Lin\" Zhongshan Ophthalmic Center Sun Yat-sen University homepage found only ZOC journal pages, a BMJ forum page, Springer Nature community profile (ResearchGate link) and PubMed; no own domain, github.io or Google Site. ZOC pages on gzzoc.com are institutional pages, not a personal homepage.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://journal.gzzoc.com/Es/AboutUs/ArticleShow.aspx?AID=581",
+     "sha256": "0a392d81eb066443d55616c538a189277f7f686a7c85dfe58849223bd6e6605d",
+     "quote": "Prof. Haotian Lin is the President, Professor, Primary Investigator, PhD mentor of Zhongshan Ophthalmic Center, Sun Yat-Sen University"
+    }
    ]
   },
   {
@@ -727,8 +766,8 @@
   {
    "pi": "Liang Chen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:09+00:00",
    "checks": [
     {
@@ -748,24 +787,86 @@
      "url": null,
      "at": "2026-12-20T01:49:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chenliang.tech/",
+     "at": "2026-12-24T03:32:10+00:00",
+     "sha256": "15958dacdfc642b9efdbf386c4291dd4d872c13faa19e540ba51db0fd61758f1",
+     "name_quote": "Liang Chen陈亮 Associate Professor",
+     "tie_quote": "AI RESEARCH / SUN YAT-SEN UNIVERSITY",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own site chenliang.tech (linked as Website from his alphaxiv profile); the site names the SYSU post. Search: \"Liang Chen\" Sun Yat-sen University computer science homepage."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://chenliang.tech/",
+   "kind": "pi_homepage",
+   "sha256": "15958dacdfc642b9efdbf386c4291dd4d872c13faa19e540ba51db0fd61758f1",
+   "evidence": {
+    "url": "https://chenliang.tech/",
+    "sha256": "15958dacdfc642b9efdbf386c4291dd4d872c13faa19e540ba51db0fd61758f1",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chenliang.tech/",
+     "at": "2026-12-24T03:32:10+00:00",
+     "sha256": "15958dacdfc642b9efdbf386c4291dd4d872c13faa19e540ba51db0fd61758f1",
+     "name_quote": "Liang Chen陈亮 Associate Professor",
+     "tie_quote": "AI RESEARCH / SUN YAT-SEN UNIVERSITY",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own site chenliang.tech (linked as Website from his alphaxiv profile); the site names the SYSU post. Search: \"Liang Chen\" Sun Yat-sen University computer science homepage."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own site chenliang.tech (linked as Website from his alphaxiv profile); the site names the SYSU post. Search: \"Liang Chen\" Sun Yat-sen University computer science homepage.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://chenliang.tech/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://chenliang.tech/",
+     "sha256": "15958dacdfc642b9efdbf386c4291dd4d872c13faa19e540ba51db0fd61758f1",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Liang Chen陈亮 Associate Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Liang Chen陈亮 Associate Professor') the full-name verifier cannot match; official source https://chenliang.tech/ binds it to the registered person ('AI RESEARCH / SUN YAT-SEN UNIVERSITY'). Own site chenliang.tech (linked as Website from his alphaxiv profile); the site names the SYSU post. Search: \"Liang Chen\" Sun Yat-sen University computer science homepage.",
+    "selected_url": "https://chenliang.tech/",
+    "selected_sha256": "15958dacdfc642b9efdbf386c4291dd4d872c13faa19e540ba51db0fd61758f1",
+    "name_quote": "Liang Chen陈亮 Associate Professor",
+    "tie_quote": "AI RESEARCH / SUN YAT-SEN UNIVERSITY",
+    "binding_source": {
+     "url": "https://chenliang.tech/",
+     "sha256": "15958dacdfc642b9efdbf386c4291dd4d872c13faa19e540ba51db0fd61758f1",
+     "quote": "AI RESEARCH / SUN YAT-SEN UNIVERSITY"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Liang Lin",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): His own site linliang.net is refused by robots for our crawler (page.py not fetched), and the HCP lab site he leads is on cse.sysu.edu.cn, also robots-refused; no other host found. Read the IEEE CAS contact page naming him with SYSU affiliation. Search: \"Liang Lin\" Sun Yat-sen University homepage HCP lab returned the cse.sysu.edu.cn/hcp lab pages, IEEE CAS, Frontiers Loop and a Scholar mirror only.",
    "audited_at": "2026-12-20T01:49:12+00:00",
    "checks": [
     {
@@ -785,17 +886,30 @@
      "url": null,
      "at": "2026-12-20T01:49:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ieee-cas.org/contact/liang-lin",
+     "at": "2026-12-24T03:32:10+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "268b6b37272541075426a04a0b3364cdcabc90a11112e1d5ac859693ba0f570d",
+     "quote": "Liang Lin China Liang Lin Personal Gender Pronouns (He/Him) Affiliation Sun Yat-sen University"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "His own site linliang.net is refused by robots for our crawler (page.py not fetched), and the HCP lab site he leads is on cse.sysu.edu.cn, also robots-refused; no other host found. Read the IEEE CAS contact page naming him with SYSU affiliation. Search: \"Liang Lin\" Sun Yat-sen University homepage HCP lab returned the cse.sysu.edu.cn/hcp lab pages, IEEE CAS, Frontiers Loop and a Scholar mirror only.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://ieee-cas.org/contact/liang-lin",
+     "sha256": "268b6b37272541075426a04a0b3364cdcabc90a11112e1d5ac859693ba0f570d",
+     "quote": "Liang Lin China Liang Lin Personal Gender Pronouns (He/Him) Affiliation Sun Yat-sen University"
+    }
    ]
   },
   {
@@ -1170,8 +1284,8 @@
   {
    "pi": "Yang Yu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:09+00:00",
    "checks": [
     {
@@ -1191,24 +1305,86 @@
      "url": null,
      "at": "2026-12-20T01:49:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.scholat.com/yuyang.en",
+     "at": "2026-12-24T03:32:10+00:00",
+     "sha256": "96e5c6e79cb1aea86c7ad4f8f7558db922df95cc2f880db6c98219414452168e",
+     "name_quote": "Yang Yu, professor, School of Software Engineering, Sun Yat-sen University",
+     "tie_quote": "Yang Yu, professor, School of Software Engineering, Sun Yat-sen University, Guangzhou, China",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): His own SCHOLAT personal homepage (same platform accepted for other SYSU PIs) states the SYSU post. Search: \"Yang Yu\" Sun Yat-sen University professor homepage."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://www.scholat.com/yuyang.en",
+   "kind": "pi_homepage",
+   "sha256": "96e5c6e79cb1aea86c7ad4f8f7558db922df95cc2f880db6c98219414452168e",
+   "evidence": {
+    "url": "https://www.scholat.com/yuyang.en",
+    "sha256": "96e5c6e79cb1aea86c7ad4f8f7558db922df95cc2f880db6c98219414452168e",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.scholat.com/yuyang.en",
+     "at": "2026-12-24T03:32:10+00:00",
+     "sha256": "96e5c6e79cb1aea86c7ad4f8f7558db922df95cc2f880db6c98219414452168e",
+     "name_quote": "Yang Yu, professor, School of Software Engineering, Sun Yat-sen University",
+     "tie_quote": "Yang Yu, professor, School of Software Engineering, Sun Yat-sen University, Guangzhou, China",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): His own SCHOLAT personal homepage (same platform accepted for other SYSU PIs) states the SYSU post. Search: \"Yang Yu\" Sun Yat-sen University professor homepage."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): His own SCHOLAT personal homepage (same platform accepted for other SYSU PIs) states the SYSU post. Search: \"Yang Yu\" Sun Yat-sen University professor homepage.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.scholat.com/yuyang.en",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://www.scholat.com/yuyang.en",
+     "sha256": "96e5c6e79cb1aea86c7ad4f8f7558db922df95cc2f880db6c98219414452168e",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Yang Yu, professor, School of Software Engineering, Sun Yat-sen University",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Yang Yu, professor, School of Software Engineering, Sun Yat-sen University') the full-name verifier cannot match; official source https://www.scholat.com/yuyang.en binds it to the registered person ('Yang Yu, professor, School of Software Engineering, Sun Yat-sen University, Guangzhou, China'). His own SCHOLAT personal homepage (same platform accepted for other SYSU PIs) states the SYSU post. Search: \"Yang Yu\" Sun Yat-sen University professor homepage.",
+    "selected_url": "https://www.scholat.com/yuyang.en",
+    "selected_sha256": "96e5c6e79cb1aea86c7ad4f8f7558db922df95cc2f880db6c98219414452168e",
+    "name_quote": "Yang Yu, professor, School of Software Engineering, Sun Yat-sen University",
+    "tie_quote": "Yang Yu, professor, School of Software Engineering, Sun Yat-sen University, Guangzhou, China",
+    "binding_source": {
+     "url": "https://www.scholat.com/yuyang.en",
+     "sha256": "96e5c6e79cb1aea86c7ad4f8f7558db922df95cc2f880db6c98219414452168e",
+     "quote": "Yang Yu, professor, School of Software Engineering, Sun Yat-sen University, Guangzhou, China"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Dan Huang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:10+00:00",
    "checks": [
     {
@@ -1228,18 +1404,80 @@
      "url": null,
      "at": "2026-12-20T01:49:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dhuang2019.github.io/",
+     "at": "2026-12-24T03:32:10+00:00",
+     "sha256": "3dcae50c63cfab9490e75f5abed80760ae5af1e8dc39c5dd99075ea7cbf36f59",
+     "name_quote": "Dan Huang (黄聃) Professor Sun Yat-sen University",
+     "tie_quote": "currently is a professor in School of Computer Science and Engineering, Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page names the SYSU post. Search: \"Dan Huang\" Sun Yat-sen University github.io homepage; the older dhuang2012.github.io address returns 404, dhuang2019.github.io is the live page."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://dhuang2019.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "3dcae50c63cfab9490e75f5abed80760ae5af1e8dc39c5dd99075ea7cbf36f59",
+   "evidence": {
+    "url": "https://dhuang2019.github.io/",
+    "sha256": "3dcae50c63cfab9490e75f5abed80760ae5af1e8dc39c5dd99075ea7cbf36f59",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dhuang2019.github.io/",
+     "at": "2026-12-24T03:32:10+00:00",
+     "sha256": "3dcae50c63cfab9490e75f5abed80760ae5af1e8dc39c5dd99075ea7cbf36f59",
+     "name_quote": "Dan Huang (黄聃) Professor Sun Yat-sen University",
+     "tie_quote": "currently is a professor in School of Computer Science and Engineering, Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page names the SYSU post. Search: \"Dan Huang\" Sun Yat-sen University github.io homepage; the older dhuang2012.github.io address returns 404, dhuang2019.github.io is the live page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page names the SYSU post. Search: \"Dan Huang\" Sun Yat-sen University github.io homepage; the older dhuang2012.github.io address returns 404, dhuang2019.github.io is the live page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://dhuang2019.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://dhuang2019.github.io/",
+     "sha256": "3dcae50c63cfab9490e75f5abed80760ae5af1e8dc39c5dd99075ea7cbf36f59",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Dan Huang (黄聃) Professor Sun Yat-sen University",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Dan Huang (黄聃) Professor Sun Yat-sen University') the full-name verifier cannot match; official source https://dhuang2019.github.io/ binds it to the registered person ('currently is a professor in School of Computer Science and Engineering, Sun Yat-sen University'). Own github.io page names the SYSU post. Search: \"Dan Huang\" Sun Yat-sen University github.io homepage; the older dhuang2012.github.io address returns 404, dhuang2019.github.io is the live page.",
+    "selected_url": "https://dhuang2019.github.io/",
+    "selected_sha256": "3dcae50c63cfab9490e75f5abed80760ae5af1e8dc39c5dd99075ea7cbf36f59",
+    "name_quote": "Dan Huang (黄聃) Professor Sun Yat-sen University",
+    "tie_quote": "currently is a professor in School of Computer Science and Engineering, Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://dhuang2019.github.io/",
+     "sha256": "3dcae50c63cfab9490e75f5abed80760ae5af1e8dc39c5dd99075ea7cbf36f59",
+     "quote": "currently is a professor in School of Computer Science and Engineering, Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Di Tang",
@@ -1338,8 +1576,8 @@
   {
    "pi": "Di Wu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read his alphaXiv profile (Associate Dean, Sun Yat-sen University), whose only own link is a bio page at netlabsysu.org/bio.html. That address 301-redirects (http) and then returns 404 at https://netlabsysu.org/bio.html and at the site root; the www host refuses our crawler. A Wayback look-up of the bio address found no 200 capture. Search: \"Di Wu\" Sun Yat-sen University professor homepage returned the alphaXiv, AMiner, csauthors pages and namesakes at other universities (wudi1989.github.io is a different Di Wu, not used).",
    "audited_at": "2026-12-20T01:49:11+00:00",
    "checks": [
     {
@@ -1359,17 +1597,30 @@
      "url": null,
      "at": "2026-12-20T01:49:11+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.alphaxiv.org/zh/@di-wu",
+     "at": "2026-12-24T03:32:10+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "6e504ea9b773e86b9c6740fba18a091d0be4f8950dc3101658e07ae79eddfb5c",
+     "quote": "Associate Dean，Sun Yat-sen University"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read his alphaXiv profile (Associate Dean, Sun Yat-sen University), whose only own link is a bio page at netlabsysu.org/bio.html. That address 301-redirects (http) and then returns 404 at https://netlabsysu.org/bio.html and at the site root; the www host refuses our crawler. A Wayback look-up of the bio address found no 200 capture. Search: \"Di Wu\" Sun Yat-sen University professor homepage returned the alphaXiv, AMiner, csauthors pages and namesakes at other universities (wudi1989.github.io is a different Di Wu, not used).",
+   "reason_type": "site_unavailable",
+   "review_sources": [
+    {
+     "url": "https://www.alphaxiv.org/zh/@di-wu",
+     "sha256": "6e504ea9b773e86b9c6740fba18a091d0be4f8950dc3101658e07ae79eddfb5c",
+     "quote": "Associate Dean，Sun Yat-sen University"
+    }
    ]
   },
   {
@@ -3411,8 +3662,8 @@
   {
    "pi": "Zibin Zheng",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2026; no school lab site yet",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-20T01:49:12+00:00",
    "checks": [
     {
@@ -3432,18 +3683,59 @@
      "url": null,
      "at": "2026-12-20T01:49:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://inpluslab.com/",
+     "at": "2026-12-24T03:32:10+00:00",
+     "sha256": "fb74ad3ea51f8be15b81e5bf5a525cd41dcc1be1e0f492e4c854b23211424619",
+     "name_quote": "实验室负责人 郑子彬 教授，博导",
+     "tie_quote": "中山大学郑子彬教授拟招收1-2名软件工程方向博士",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): InPlusLab (区块链与智能金融研究中心) site, led by him (实验室负责人 郑子彬), whose own news item names 中山大学郑子彬教授; address found from the y1 note (http://inpluslab.com 301 to https://inpluslab.com/, same site). Bound by the SSE professor list naming him."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): InPlusLab (区块链与智能金融研究中心) site, led by him (实验室负责人 郑子彬), whose own news item names 中山大学郑子彬教授; address found from the y1 note (http://inpluslab.com 301 to https://inpluslab.com/, same site). Bound by the SSE professor list naming him.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://inpluslab.com/"
+   },
+   "url": "https://inpluslab.com/",
+   "sha256": "fb74ad3ea51f8be15b81e5bf5a525cd41dcc1be1e0f492e4c854b23211424619",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://web.archive.org/web/20261119203556id_/https://sse.sysu.edu.cn/teacher/professor",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('实验室负责人 郑子彬 教授，博导') the full-name verifier cannot match; official source https://web.archive.org/web/20261119203556id_/https://sse.sysu.edu.cn/teacher/professor binds it to the registered person ('郑子彬 教授'). InPlusLab (区块链与智能金融研究中心) site, led by him (实验室负责人 郑子彬), whose own news item names 中山大学郑子彬教授; address found from the y1 note (http://inpluslab.com 301 to https://inpluslab.com/, same site). Bound by the SSE professor list naming him.",
+    "selected_url": "https://inpluslab.com/",
+    "selected_sha256": "fb74ad3ea51f8be15b81e5bf5a525cd41dcc1be1e0f492e4c854b23211424619",
+    "name_quote": "实验室负责人 郑子彬 教授，博导",
+    "tie_quote": "中山大学郑子彬教授拟招收1-2名软件工程方向博士",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20261119203556id_/https://sse.sysu.edu.cn/teacher/professor",
+     "sha256": "11c55ef7e8749256c067ec12b89236685122e9a0ab8e2c3ec318fe0bc170f208",
+     "quote": "郑子彬 教授"
+    }
+   },
+   "verified": true,
+   "verification_quote": "实验室负责人 郑子彬 教授，博导",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Peijia Zheng",
