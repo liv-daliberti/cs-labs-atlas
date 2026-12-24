@@ -2157,6 +2157,26 @@
     "observed": "2023-12-21",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/ucdavis/raw/school-captures.sqlite live"
    }
+  ],
+  "periods": [
+   {
+    "id": "reviewed_s5_ucdavis_alexander_wein_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-12",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.alex-wein.com/",
+      "sha256": "5ae36701f974911a2b6cc73b3b6fb505e5d2789e4c46623544b16f11098033b3",
+      "quote": "I am an Associate Professor of Mathematics at UC Davis.",
+      "observed": "2026-12-12",
+      "kind": "owned_current_faculty_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the PI's own page, captured 2026-12-12 (the census-addition source), states a current Associate Professor appointment at UC Davis. No earlier dated appointment source was stored, so the period starts at 2026 and papers before 2026 are not admitted (fail closed). No end: no departure statement found."
+   }
   ]
  }
 }
