@@ -199587,7 +199587,7 @@
     "pi": "Fernando De La Torre Frade",
     "student": "cmu_person_ri_142512",
     "action": "replace_relations",
-    "expected_member_sha256": "d82f3c856b26f0c36d6cda4f04fe6a43721168b0febc9dcf6790ddda6bedd268",
+    "expected_member_sha256": "16663d16f0c10fec066962a8de4797913bd5c6ea62882200be68d39dcf9f328f",
     "relations": [
       {
         "type": "direct_lab_membership",
@@ -199640,11 +199640,28 @@
           }
         ],
         "qualification": "Prior attribution is retained only as explicitly nonaffirmative source-local context. This source does not independently verify the target-PI relationship, the emitted role, current/former status or any student year. No absence, departure, negative identity or person exclusion is inferred. Full original relation/source objects remain in the proposal journal. Exact original RI lab/owned roster SHA is unavailable; old current/staff/past2026 role/year cannot be affirmatively verified."
+      },
+      {
+        "type": "researched_advising",
+        "years": [
+          2026,
+          2026
+        ],
+        "role": "masters",
+        "sources": [
+          {
+            "url": "https://www.ri.cmu.edu/wp-json/people/v1/get_programs",
+            "sha256": "64bf67da93a18fa20b760c0f708e55976fc77ecd85e124c15c391a9eebcbc16d",
+            "quote": "\"name\":\"Felipe San Mart\\u00edn Vasquez\" … \"category\":\"graduate-students\" … \"title\":\"Research Associate I\" … \"legacy_id\":142512 … \"legacy_url\":\"https:\\/\\/www.ri.cmu.edu\\/ri-people\\/felipe-san-martin\\/\" … \"ri_program\":\"msr\",\"ri_matriculation_date\":\"08\\/24\\/2026\",\"ri_completion\":false,\"ri_completion_date\":null … \"ri_advisors\":[ … \"ri_advisor\":{ … \"ID\":1199 … \"post_title\":\"Fernando De la Torre Frade\" … \"ri_external_advisor\":false"
+          }
+        ],
+        "auto": true
       }
     ],
     "roles": [
       "member",
-      "staff"
+      "staff",
+      "masters"
     ],
     "reason": "Finite final-precision source-family repair: retain independently supported episodes; qualify missing lab originals and unsupported aggregate context dates as nonaffirmative provenance, with literal RI endpoint/own doctoral-card facts where corroborated. No person drop, inferred absence or new identity join.",
     "evidence": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/proposed-final-precision-proof-gap-repairs.v5.json"
@@ -447350,5 +447367,493 @@
     "reviewed_by": "codex-epfl-v2-recall-review-20261220",
     "reviewed_on": "2026-12-20T19:52:54.079159+00:00",
     "case_id": "Emmanuel Abbé|ext:epfl:rapha-l-jean-berthier|R12-consolidated-correction"
+  },
+  {
+    "school": "jhu",
+    "pi": "Michael D. Shields",
+    "student": "ext:jhu:aakash-bangalore-satish",
+    "action": "replace_relations",
+    "expected_member_sha256": "17729f8a68dca42ad986bb8f1189a2ebd3aa7fa193b4571c7436d144c6405d7a",
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [],
+        "role": "member",
+        "sources": [
+          {
+            "url": "https://sites.google.com/site/jhusurg/people",
+            "sha256": "8b11ab0be4ae04d1ded5ac38b64c27a98bf75199a4ffbe9630730228aa41a09e",
+            "quote": "Aakash Bangalore Satish (4th year) M.S. Indian Institute of Science, Bangalore"
+          }
+        ],
+        "student_period_unproven": true,
+        "unverified_legacy_context": true,
+        "retained_unallocated_source_role": "phd",
+        "retained_prior_native_observation_claim": {
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        },
+        "qualification": "Explicitly nonaffirmative old-roster source context only. The actual2026-11-24 capture repeats this undated current phd entry on the SURG page whose newest dated alumni are2018; existingR-LAB-02 eight-year stale-list limit does not establish a2026 role/time observation. The positive original phd wording, actual original source object and separately supported2020/2023 pointrelations are retained. This generic holder is not a finding that a student became a nonstudent, nor an assertion of a2026 membership/programme, graduation, absence or continuous2020–2023/2026 interval."
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2020
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20201024065916id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "8f5abeaddadf4f8ce665eea1091b2ea90192c7812e0c47402a5e5ca381299055",
+            "quote": "Aakash Bangalore Satish (4th year) M.S. Indian Institute of Science, Bangalore Project: National Science Foundation: Experimental and computational investigations of variabi"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2023
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20231201161616id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "38d2f425920c274351eb5407c4cd9419b306755037ec06988ccd4532ee5c1d4b",
+            "quote": "Aakash Bangalore Satish (4th year) M.S. Indian Institute of Science, Bangalore Project: National Science Foundation: Experimental and computational investigations of variabi"
+          }
+        ]
+      }
+    ],
+    "reason": "Qualify only the unproven2026 current-role point from the whole staleSURG source family; preserve exact separate2020 and2023 own-source observations, all historical role facts, all person/alias fields and all independent relations. No inferred programme interval or nonstudent relabel.",
+    "evidence": "{\"actual_full_preimages\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/all-fourteen-full-native-preimages.v1.json\", \"sha256\": \"0315d77f1f3de9dae4bcef31561e819a3e8b1b6fa2f213798143132d9fad99ba\"}, \"actual_whole_source_inventory\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/whole-retained-SURG-native-and-original-inventory.v1.json\", \"sha256\": \"4134a9966faf1a9db0d678f05c62605b919e68017fdc6cb9f64636f2debe1316\"}, \"applied_rule\": \"ExistingR-LAB-02; source-scoped data qualification only, no parser or threshold change.\"}"
+  },
+  {
+    "school": "jhu",
+    "pi": "Michael D. Shields",
+    "student": "ext:jhu:anindya-bhaduri",
+    "action": "replace_relations",
+    "expected_member_sha256": "6d471356740e7fcba5756e25fac33e32b28412f52009f1f439d3efe8683ad168",
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [],
+        "role": "member",
+        "sources": [
+          {
+            "url": "https://sites.google.com/site/jhusurg/people",
+            "sha256": "8b11ab0be4ae04d1ded5ac38b64c27a98bf75199a4ffbe9630730228aa41a09e",
+            "quote": "Anindya Bhaduri Ph.D. Candidate, Department of Civil Engineering Primary Adviser: Prof. Lori Graham-Brady Project: Army Research Lab: Stochastic sampling and numerical methods for uncertainty quantification in materials systems."
+          }
+        ],
+        "student_period_unproven": true,
+        "unverified_legacy_context": true,
+        "retained_unallocated_source_role": "phd",
+        "retained_prior_native_observation_claim": {
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        },
+        "qualification": "Explicitly nonaffirmative old-roster source context only. The actual2026-11-24 capture repeats this undated current phd entry on the SURG page whose newest dated alumni are2018; existingR-LAB-02 eight-year stale-list limit does not establish a2026 role/time observation. The positive original phd wording, actual original source object and separately supported2020/2023 pointrelations are retained. This generic holder is not a finding that a student became a nonstudent, nor an assertion of a2026 membership/programme, graduation, absence or continuous2020–2023/2026 interval."
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2020
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20201024065916id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "8f5abeaddadf4f8ce665eea1091b2ea90192c7812e0c47402a5e5ca381299055",
+            "quote": "Anindya Bhaduri Ph.D. Candidate, Department of Civil Engineering Primary Adviser: Prof. Lori Graham-Brady Project: Army Research Lab: Stochastic sampling and numeric"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2023
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20231201161616id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "38d2f425920c274351eb5407c4cd9419b306755037ec06988ccd4532ee5c1d4b",
+            "quote": "Anindya Bhaduri Ph.D. Candidate, Department of Civil Engineering Primary Adviser: Prof. Lori Graham-Brady Project: Army Research Lab: Stochastic sampling and numeric"
+          }
+        ]
+      }
+    ],
+    "reason": "Qualify only the unproven2026 current-role point from the whole staleSURG source family; preserve exact separate2020 and2023 own-source observations, all historical role facts, all person/alias fields and all independent relations. No inferred programme interval or nonstudent relabel.",
+    "evidence": "{\"actual_full_preimages\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/all-fourteen-full-native-preimages.v1.json\", \"sha256\": \"0315d77f1f3de9dae4bcef31561e819a3e8b1b6fa2f213798143132d9fad99ba\"}, \"actual_whole_source_inventory\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/whole-retained-SURG-native-and-original-inventory.v1.json\", \"sha256\": \"4134a9966faf1a9db0d678f05c62605b919e68017fdc6cb9f64636f2debe1316\"}, \"applied_rule\": \"ExistingR-LAB-02; source-scoped data qualification only, no parser or threshold change.\"}"
+  },
+  {
+    "school": "jhu",
+    "pi": "Michael D. Shields",
+    "student": "ext:jhu:audrey-olivier",
+    "action": "replace_relations",
+    "expected_member_sha256": "3f1c96f0d8ba596fd28e91a26e5ca354c55f155700eed5a379f40fff72448b7e",
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [],
+        "role": "member",
+        "sources": [
+          {
+            "url": "https://sites.google.com/site/jhusurg/people",
+            "sha256": "8b11ab0be4ae04d1ded5ac38b64c27a98bf75199a4ffbe9630730228aa41a09e",
+            "quote": "Dr. Audrey Olivier Ph.D., Columbia University - 2017 Google Scholar ResearchGate Project: (Co-advised by Dr. Lori-Graham Brady) Army Research Lab: Developing and applying novel machine learning methods for stochastic analysis of material systems with limited experimental and/or simulation data."
+          }
+        ],
+        "student_period_unproven": true,
+        "unverified_legacy_context": true,
+        "retained_unallocated_source_role": "postdoc",
+        "retained_prior_native_observation_claim": {
+          "role": "postdoc",
+          "years": [
+            2026
+          ]
+        },
+        "qualification": "Explicitly nonaffirmative old-roster source context only. The actual2026-11-24 capture repeats this undated current postdoc entry on the SURG page whose newest dated alumni are2018; existingR-LAB-02 eight-year stale-list limit does not establish a2026 role/time observation. The positive original postdoc wording, actual original source object and separately supported2020/2023 pointrelations are retained. This generic holder is not a finding that a student became a nonstudent, nor an assertion of a2026 membership/programme, graduation, absence or continuous2020–2023/2026 interval."
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2020
+        ],
+        "role": "postdoc",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20201024065916id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "8f5abeaddadf4f8ce665eea1091b2ea90192c7812e0c47402a5e5ca381299055",
+            "quote": "Audrey Olivier Ph.D., Columbia University - 2017 Google Scholar ResearchGate Project: (Co-advised by Dr. Lori-Graham Brady) Army Research Lab: Developing and applyi"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2023
+        ],
+        "role": "postdoc",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20231201161616id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "38d2f425920c274351eb5407c4cd9419b306755037ec06988ccd4532ee5c1d4b",
+            "quote": "Audrey Olivier Ph.D., Columbia University - 2017 Google Scholar ResearchGate Project: (Co-advised by Dr. Lori-Graham Brady) Army Research Lab: Developing and applyi"
+          }
+        ]
+      }
+    ],
+    "reason": "Qualify only the unproven2026 current-role point from the whole staleSURG source family; preserve exact separate2020 and2023 own-source observations, all historical role facts, all person/alias fields and all independent relations. No inferred programme interval or nonstudent relabel.",
+    "evidence": "{\"actual_full_preimages\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/all-fourteen-full-native-preimages.v1.json\", \"sha256\": \"0315d77f1f3de9dae4bcef31561e819a3e8b1b6fa2f213798143132d9fad99ba\"}, \"actual_whole_source_inventory\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/whole-retained-SURG-native-and-original-inventory.v1.json\", \"sha256\": \"4134a9966faf1a9db0d678f05c62605b919e68017fdc6cb9f64636f2debe1316\"}, \"applied_rule\": \"ExistingR-LAB-02; source-scoped data qualification only, no parser or threshold change.\"}"
+  },
+  {
+    "school": "jhu",
+    "pi": "Michael D. Shields",
+    "student": "ext:jhu:darius-alix-williams",
+    "action": "replace_relations",
+    "expected_member_sha256": "1237f1ef35e35b2f22203636e755f987f93a1d596f48d95fd23e7c38b8b7d2c4",
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [],
+        "role": "member",
+        "sources": [
+          {
+            "url": "https://sites.google.com/site/jhusurg/people",
+            "sha256": "8b11ab0be4ae04d1ded5ac38b64c27a98bf75199a4ffbe9630730228aa41a09e",
+            "quote": "Darius Alix-Williams Ph.D. Candidate, Department of Materials Science and Engineering Primary Adviser: Prof. Michael Falk Project: National Science Foundation: Coarse-graining atomistic simulations to automate and optimize calibration of continuum shear transformation zone models."
+          }
+        ],
+        "student_period_unproven": true,
+        "unverified_legacy_context": true,
+        "retained_unallocated_source_role": "phd",
+        "retained_prior_native_observation_claim": {
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        },
+        "qualification": "Explicitly nonaffirmative old-roster source context only. The actual2026-11-24 capture repeats this undated current phd entry on the SURG page whose newest dated alumni are2018; existingR-LAB-02 eight-year stale-list limit does not establish a2026 role/time observation. The positive original phd wording, actual original source object and separately supported2020/2023 pointrelations are retained. This generic holder is not a finding that a student became a nonstudent, nor an assertion of a2026 membership/programme, graduation, absence or continuous2020–2023/2026 interval."
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2020
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20201024065916id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "8f5abeaddadf4f8ce665eea1091b2ea90192c7812e0c47402a5e5ca381299055",
+            "quote": "Darius Alix-Williams Ph.D. Candidate, Department of Materials Science and Engineering Primary Adviser: Prof. Michael Falk Project: National Science Foundation: Coarse-gra"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2023
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20231201161616id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "38d2f425920c274351eb5407c4cd9419b306755037ec06988ccd4532ee5c1d4b",
+            "quote": "Darius Alix-Williams Ph.D. Candidate, Department of Materials Science and Engineering Primary Adviser: Prof. Michael Falk Project: National Science Foundation: Coarse-gra"
+          }
+        ]
+      }
+    ],
+    "reason": "Qualify only the unproven2026 current-role point from the whole staleSURG source family; preserve exact separate2020 and2023 own-source observations, all historical role facts, all person/alias fields and all independent relations. No inferred programme interval or nonstudent relabel.",
+    "evidence": "{\"actual_full_preimages\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/all-fourteen-full-native-preimages.v1.json\", \"sha256\": \"0315d77f1f3de9dae4bcef31561e819a3e8b1b6fa2f213798143132d9fad99ba\"}, \"actual_whole_source_inventory\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/whole-retained-SURG-native-and-original-inventory.v1.json\", \"sha256\": \"4134a9966faf1a9db0d678f05c62605b919e68017fdc6cb9f64636f2debe1316\"}, \"applied_rule\": \"ExistingR-LAB-02; source-scoped data qualification only, no parser or threshold change.\"}"
+  },
+  {
+    "school": "jhu",
+    "pi": "Michael D. Shields",
+    "student": "ext:jhu:dimitris-giovanis",
+    "action": "replace_relations",
+    "expected_member_sha256": "875c8eb8b3ba66253f489e637cb9654174f908814a7a5d37f1d6f5c3443f65eb",
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [],
+        "role": "member",
+        "sources": [
+          {
+            "url": "https://sites.google.com/site/jhusurg/people",
+            "sha256": "8b11ab0be4ae04d1ded5ac38b64c27a98bf75199a4ffbe9630730228aa41a09e",
+            "quote": "Dr. Dimitris Giovanis Ph.D., National Technical University of Athens - 2014"
+          }
+        ],
+        "student_period_unproven": true,
+        "unverified_legacy_context": true,
+        "retained_unallocated_source_role": "postdoc",
+        "retained_prior_native_observation_claim": {
+          "role": "postdoc",
+          "years": [
+            2026
+          ]
+        },
+        "qualification": "Explicitly nonaffirmative old-roster source context only. The actual2026-11-24 capture repeats this undated current postdoc entry on the SURG page whose newest dated alumni are2018; existingR-LAB-02 eight-year stale-list limit does not establish a2026 role/time observation. The positive original postdoc wording, actual original source object and separately supported2020/2023 pointrelations are retained. This generic holder is not a finding that a student became a nonstudent, nor an assertion of a2026 membership/programme, graduation, absence or continuous2020–2023/2026 interval."
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2020
+        ],
+        "role": "postdoc",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20201024065916id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "8f5abeaddadf4f8ce665eea1091b2ea90192c7812e0c47402a5e5ca381299055",
+            "quote": "Dimitris Giovanis Ph.D., National Technical University of Athens - 2014 Google Scholar ResearchGate Projects: Office of Naval Research: Developing novel surrogate mode"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2023
+        ],
+        "role": "postdoc",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20231201161616id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "38d2f425920c274351eb5407c4cd9419b306755037ec06988ccd4532ee5c1d4b",
+            "quote": "Dimitris Giovanis Ph.D., National Technical University of Athens - 2014 Google Scholar ResearchGate Projects: Office of Naval Research: Developing novel surrogate mode"
+          }
+        ]
+      }
+    ],
+    "reason": "Qualify only the unproven2026 current-role point from the whole staleSURG source family; preserve exact separate2020 and2023 own-source observations, all historical role facts, all person/alias fields and all independent relations. No inferred programme interval or nonstudent relabel.",
+    "evidence": "{\"actual_full_preimages\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/all-fourteen-full-native-preimages.v1.json\", \"sha256\": \"0315d77f1f3de9dae4bcef31561e819a3e8b1b6fa2f213798143132d9fad99ba\"}, \"actual_whole_source_inventory\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/whole-retained-SURG-native-and-original-inventory.v1.json\", \"sha256\": \"4134a9966faf1a9db0d678f05c62605b919e68017fdc6cb9f64636f2debe1316\"}, \"applied_rule\": \"ExistingR-LAB-02; source-scoped data qualification only, no parser or threshold change.\"}"
+  },
+  {
+    "school": "jhu",
+    "pi": "Michael D. Shields",
+    "student": "ext:jhu:lohit-vandanapu",
+    "action": "replace_relations",
+    "expected_member_sha256": "d497a8747c77297acfa9ecfbe8e06058acad65c1f4ca2d6f70bf5261d32aac74",
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [],
+        "role": "member",
+        "sources": [
+          {
+            "url": "https://sites.google.com/site/jhusurg/people",
+            "sha256": "8b11ab0be4ae04d1ded5ac38b64c27a98bf75199a4ffbe9630730228aa41a09e",
+            "quote": "Lohit Vandanapu (2nd year) B.S. Indian Institute of Technology, Roorkee"
+          }
+        ],
+        "student_period_unproven": true,
+        "unverified_legacy_context": true,
+        "retained_unallocated_source_role": "phd",
+        "retained_prior_native_observation_claim": {
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        },
+        "qualification": "Explicitly nonaffirmative old-roster source context only. The actual2026-11-24 capture repeats this undated current phd entry on the SURG page whose newest dated alumni are2018; existingR-LAB-02 eight-year stale-list limit does not establish a2026 role/time observation. The positive original phd wording, actual original source object and separately supported2020/2023 pointrelations are retained. This generic holder is not a finding that a student became a nonstudent, nor an assertion of a2026 membership/programme, graduation, absence or continuous2020–2023/2026 interval."
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2020
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20201024065916id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "8f5abeaddadf4f8ce665eea1091b2ea90192c7812e0c47402a5e5ca381299055",
+            "quote": "Lohit Vandanapu (2nd year) B.S. Indian Institute of Technology, Roorkee Project: National Science Foundation: Develop higher-order methods for generation of stochast"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2023
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20231201161616id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "38d2f425920c274351eb5407c4cd9419b306755037ec06988ccd4532ee5c1d4b",
+            "quote": "Lohit Vandanapu (2nd year) B.S. Indian Institute of Technology, Roorkee Project: National Science Foundation: Develop higher-order methods for generation of stochast"
+          }
+        ]
+      }
+    ],
+    "reason": "Qualify only the unproven2026 current-role point from the whole staleSURG source family; preserve exact separate2020 and2023 own-source observations, all historical role facts, all person/alias fields and all independent relations. No inferred programme interval or nonstudent relabel.",
+    "evidence": "{\"actual_full_preimages\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/all-fourteen-full-native-preimages.v1.json\", \"sha256\": \"0315d77f1f3de9dae4bcef31561e819a3e8b1b6fa2f213798143132d9fad99ba\"}, \"actual_whole_source_inventory\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/whole-retained-SURG-native-and-original-inventory.v1.json\", \"sha256\": \"4134a9966faf1a9db0d678f05c62605b919e68017fdc6cb9f64636f2debe1316\"}, \"applied_rule\": \"ExistingR-LAB-02; source-scoped data qualification only, no parser or threshold change.\"}"
+  },
+  {
+    "school": "jhu",
+    "pi": "Michael D. Shields",
+    "student": "ext:jhu:mohit-chauhan",
+    "action": "replace_relations",
+    "expected_member_sha256": "bbd801f2de409f72ea8438aedb172bea14d12ef1c3094709ba779937a7544acd",
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [],
+        "role": "member",
+        "sources": [
+          {
+            "url": "https://sites.google.com/site/jhusurg/people",
+            "sha256": "8b11ab0be4ae04d1ded5ac38b64c27a98bf75199a4ffbe9630730228aa41a09e",
+            "quote": "Mohit Chauhan (2nd year) M.S. Indian Institute of Technology, Kanpur"
+          }
+        ],
+        "student_period_unproven": true,
+        "unverified_legacy_context": true,
+        "retained_unallocated_source_role": "phd",
+        "retained_prior_native_observation_claim": {
+          "role": "phd",
+          "years": [
+            2026
+          ]
+        },
+        "qualification": "Explicitly nonaffirmative old-roster source context only. The actual2026-11-24 capture repeats this undated current phd entry on the SURG page whose newest dated alumni are2018; existingR-LAB-02 eight-year stale-list limit does not establish a2026 role/time observation. The positive original phd wording, actual original source object and separately supported2020/2023 pointrelations are retained. This generic holder is not a finding that a student became a nonstudent, nor an assertion of a2026 membership/programme, graduation, absence or continuous2020–2023/2026 interval."
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2020
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20201024065916id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "8f5abeaddadf4f8ce665eea1091b2ea90192c7812e0c47402a5e5ca381299055",
+            "quote": "Mohit Chauhan (2nd year) M.S. Indian Institute of Technology, Kanpur Project: Office of Naval Research: Develop novel adaptive stochastic sampling methods for deve"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2023
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20231201161616id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "38d2f425920c274351eb5407c4cd9419b306755037ec06988ccd4532ee5c1d4b",
+            "quote": "Mohit Chauhan (2nd year) M.S. Indian Institute of Technology, Kanpur Project: Office of Naval Research: Develop novel adaptive stochastic sampling methods for deve"
+          }
+        ]
+      }
+    ],
+    "reason": "Qualify only the unproven2026 current-role point from the whole staleSURG source family; preserve exact separate2020 and2023 own-source observations, all historical role facts, all person/alias fields and all independent relations. No inferred programme interval or nonstudent relabel.",
+    "evidence": "{\"actual_full_preimages\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/all-fourteen-full-native-preimages.v1.json\", \"sha256\": \"0315d77f1f3de9dae4bcef31561e819a3e8b1b6fa2f213798143132d9fad99ba\"}, \"actual_whole_source_inventory\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/whole-retained-SURG-native-and-original-inventory.v1.json\", \"sha256\": \"4134a9966faf1a9db0d678f05c62605b919e68017fdc6cb9f64636f2debe1316\"}, \"applied_rule\": \"ExistingR-LAB-02; source-scoped data qualification only, no parser or threshold change.\"}"
+  },
+  {
+    "school": "jhu",
+    "pi": "Michael D. Shields",
+    "student": "ext:jhu:susmita-naskar",
+    "action": "replace_relations",
+    "expected_member_sha256": "36537312731cd65ecbae1957b2cffeece1d762abd1c1c94b353a86bfc76a9b88",
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [],
+        "role": "member",
+        "sources": [
+          {
+            "url": "https://sites.google.com/site/jhusurg/people",
+            "sha256": "8b11ab0be4ae04d1ded5ac38b64c27a98bf75199a4ffbe9630730228aa41a09e",
+            "quote": "Dr. Susmita Naskar Ph.D., University of Aberdeen - 2018"
+          }
+        ],
+        "student_period_unproven": true,
+        "unverified_legacy_context": true,
+        "retained_unallocated_source_role": "postdoc",
+        "retained_prior_native_observation_claim": {
+          "role": "postdoc",
+          "years": [
+            2026
+          ]
+        },
+        "qualification": "Explicitly nonaffirmative old-roster source context only. The actual2026-11-24 capture repeats this undated current postdoc entry on the SURG page whose newest dated alumni are2018; existingR-LAB-02 eight-year stale-list limit does not establish a2026 role/time observation. The positive original postdoc wording, actual original source object and separately supported2020/2023 pointrelations are retained. This generic holder is not a finding that a student became a nonstudent, nor an assertion of a2026 membership/programme, graduation, absence or continuous2020–2023/2026 interval."
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2020
+        ],
+        "role": "postdoc",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20201024065916id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "8f5abeaddadf4f8ce665eea1091b2ea90192c7812e0c47402a5e5ca381299055",
+            "quote": "Susmita Naskar Ph.D., University of Aberdeen - 2018 Google Scholar ResearchGate Website Project: Army Research Lab: Developing novel stochastic simulation-based sur"
+          }
+        ]
+      },
+      {
+        "type": "researched_membership",
+        "years": [
+          2023
+        ],
+        "role": "postdoc",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20231201161616id_/https://sites.google.com/site/jhusurg/people",
+            "sha256": "38d2f425920c274351eb5407c4cd9419b306755037ec06988ccd4532ee5c1d4b",
+            "quote": "Susmita Naskar Ph.D., University of Aberdeen - 2018 Google Scholar ResearchGate Website Project: Army Research Lab: Developing novel stochastic simulation-based sur"
+          }
+        ]
+      }
+    ],
+    "reason": "Qualify only the unproven2026 current-role point from the whole staleSURG source family; preserve exact separate2020 and2023 own-source observations, all historical role facts, all person/alias fields and all independent relations. No inferred programme interval or nonstudent relabel.",
+    "evidence": "{\"actual_full_preimages\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/all-fourteen-full-native-preimages.v1.json\", \"sha256\": \"0315d77f1f3de9dae4bcef31561e819a3e8b1b6fa2f213798143132d9fad99ba\"}, \"actual_whole_source_inventory\": {\"path\": \"/n/fs/resemble/homogenizing-science/scratch/jhu-stage06-resume-20261223/native03/shields-whole-stale-source-repair-proposal-v1/whole-retained-SURG-native-and-original-inventory.v1.json\", \"sha256\": \"4134a9966faf1a9db0d678f05c62605b919e68017fdc6cb9f64636f2debe1316\"}, \"applied_rule\": \"ExistingR-LAB-02; source-scoped data qualification only, no parser or threshold change.\"}"
   }
 ]
