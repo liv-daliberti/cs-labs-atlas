@@ -2742,7 +2742,7 @@ Admitted original page. The primary readable page needs a quote at runtime; extr
 | `name` | string | yes |  | non-empty |  |
 | `role` | string \| null | no |  |  |  |
 | `section` | any | yes |  | one of `current`, `alumni`, `other` |  |
-| `years` | array of integer | no |  |  |  |
+| `years` | array of integer \| null | no |  |  |  |
 | `scope_hold` | `scope_hold` (shape below) | no |  |  |  |
 
 ### student-recall-check: shape `scope_hold`

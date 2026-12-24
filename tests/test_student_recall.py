@@ -1182,6 +1182,26 @@ def test_recall_canonical_schema_accepts_draw_and_bound_PI_hold_but_refuses_inco
     assert schema_check.validate(skeleton, schema) == []
 
 
+@pytest.mark.parametrize('reason', [None, 'school_unproven', 'pi_school_window_unproven', 'pi_attribution_unproven'])
+def test_canonical_recall_schema_preserves_valid_null_years_for_legacy_and_held_entries(tree, reason):
+    import schema_check
+    rec, parent, conn = shared_pi_roster(tree)
+    e = parent['listed'][0]
+    e['years'] = None
+    if reason is None:
+        e.pop('scope_hold')
+    else:
+        e['scope_hold']['reason'] = reason
+    schema = json.loads((Path(__file__).resolve().parents[1] / 'schemas' / 'student-recall-check.schema.json').read_text())
+    assert R.evaluate_record('u', rec, conn=conn)['findings'] == []
+    assert schema_check.validate(rec, schema) == []
+    counts = R.entry_counts(parent, tree['st'][parent['pi']])
+    if reason is None:
+        assert counts['K'] == counts['Kc'] == 1
+    else:
+        assert counts['K'] == counts['Kc'] == 0 and counts['Lc_unproven'] == 1
+
+
 def _redirect_store(entries):
     c = sqlite3.connect(':memory:')
     c.execute('create table live (url text primary key, fetched_at text, status int, sha256 text, content_type text, raw_zlib blob, text text)')
