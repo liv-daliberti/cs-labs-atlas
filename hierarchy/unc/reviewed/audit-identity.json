@@ -1,0 +1,29 @@
+{
+ "school": "unc",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-24T19:58:16Z",
+ "seed": "7b27feb3fd28",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "Bo Dai": "25fb04974435d57b"
+ },
+ "sample": [
+  "Bo Dai"
+ ],
+ "sample_hash": "825764e428f476b6",
+ "reviewer": "sonnet-independent-s5-1224-unc-tum",
+ "verdicts": [
+  {
+   "name": "Bo Dai",
+   "verdict": "pass",
+   "evidence": "Read OpenAlex author search https://api.openalex.org/authors?search=Bo%20Dai (257 profiles, both pages): none has a Chapel Hill affiliation or last-known institution. An OpenAlex works query for raw author 'Bo Dai' with UNC institution lineage, 2017-2023, returned 0. https://bo-dai.github.io/ lists 'Mar 2023 – now Assistant Professor, School of Computational Science & Engineering, Georgia Tech', 'Sep 2018 – now ... Google Brain' and no UNC post. https://cse.gatech.edu/people/bo-dai: 'Bo Dai is a tenure-track assistant professor at Georgia Tech'; no UNC mention seen. https://cs.unc.edu/person/bo-dai/ returned 404. Web searches for Bo Dai with UNC Chapel Hill found no source tying a Bo Dai to a UNC faculty post. OpenReview profile API was blocked (403), and orcid.org/dblp.org were not contacted; I did not re-read the 2019/2020 catalog editions (the archive URLs I guessed returned 404). No source read disproves the hold.",
+   "fixed": false,
+   "reviewed_by": "sonnet-independent-s5-1224-unc-tum",
+   "seed": "7b27feb3fd28",
+   "sample_hash": "825764e428f476b6"
+  }
+ ],
+ "reviewed_at": "2026-12-24T20:03:21Z"
+}
