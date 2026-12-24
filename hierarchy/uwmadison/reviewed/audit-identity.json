@@ -1,0 +1,139 @@
+{
+ "school": "uwmadison",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-24T04:30:29Z",
+ "seed": "e83fbd4da133",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "Mark P. Finster": "c81ea8f52690ad6d",
+  "Leon McCaughan": "7d00c6422322bf26",
+  "Sinan Tas": "89af9ffbb84e3aa5",
+  "Hao Huang": "a03708a610789d99",
+  "Greg Downey": "2cea6ae8e7c9a284",
+  "Xin Wang": "b3532954a1b0cab5",
+  "Christos T. Maravelias": "47328af9aa3ccc54",
+  "Jing Li": "849ee42607d984ce",
+  "Adithya Murali": "68cf65de3a6ad74f",
+  "Misha Khodak": "1331ba80154517be",
+  "Eric Hoyt": "28b9da37b4ea6c49"
+ },
+ "sample": [
+  "Adithya Murali",
+  "Christos T. Maravelias",
+  "Eric Hoyt",
+  "Greg Downey",
+  "Hao Huang",
+  "Jing Li",
+  "Leon McCaughan",
+  "Mark P. Finster",
+  "Misha Khodak",
+  "Sinan Tas",
+  "Xin Wang"
+ ],
+ "sample_hash": "0a01a05911e9b563",
+ "reviewer": "uwmadison-identity-r1-reviewer",
+ "verdicts": [
+  {
+   "name": "Adithya Murali",
+   "verdict": "pass",
+   "evidence": "Read https://muraliadithya.github.io/ : \"I'm Adithya Murali, an Assistant Professor at the University of Wisconsin-Madison working on Formal Methods and Programming Languages\"; https://muraliadithya.github.io/publications.html : \"FO-Complete Program Verification for Heap Logics Adithya Murali, Hrishikesh Balakrishnan, Aaron Councilman, P. Madhusudan To appear at OOPSLA 2025\". Owner page is the UW person; credited title matches. Pass.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Christos T. Maravelias",
+   "verdict": "pass",
+   "evidence": "Read the Princeton CBE CV capture (sha 1150a326...) only as a header ('Christos T. Maravelias Department of Chemical and Biological Engineering ... Princeton University'); read OpenAlex title search 'Mixed-integer optimization methods for online scheduling in large-scale HVAC systems' -> exists as work. Could not verify the UW-Madison tie from text I read; no source shows the CV belongs to a namesake. Pass of recorded evidence.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Eric Hoyt",
+   "verdict": "pass",
+   "evidence": "Read https://commarts.wisc.edu/staff/hoyt-eric/ : \"Eric Hoyt Media and Cultural Studies; Film Professor ... ehoyt@wisc.edu\" and \"Ink-Stained Hollywood: The Triumph of American Cinema's Trade Press, was published in March 2022 by the University of California Press\". Title and person match UW page. Pass.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Greg Downey",
+   "verdict": "pass",
+   "evidence": "https://ischool.wisc.edu/staff/downey-greg/ returned status 202 / empty on my fetch, so I could not re-read the profile. OpenAlex title search for 'Studying the history of social science data archives as knowledge infrastructure' returns the work (also with UW-Madison institution filter), consistent with a UW-affiliated author. Nothing contradicts the row. Pass of recorded evidence.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Hao Huang",
+   "verdict": "pass",
+   "evidence": "swagg.py uwmadison found two UW-bylined 'Hao Huang' authors: A5100732392 (Pediatrics/Medical Physics, UW SMPH, ORCID 0000-0001-5174-0920; the one OpenAlex work I opened lists Hao Huang at Children's Hospital of Philadelphia / Penn) and A5038128617 (Civil & Environmental Engineering, 'On the Temporal-spatial Analysis of Estimating Urban Traffic'). Neither is ECE, and no source ties either to the ECE adjunct; the page lists no ORCID/DBLP. No proof of a clear tie; hold stands.; OpenAlex api.openalex.org became unreachable (robots/host-block message) partway through; I did not work around it.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Jing Li",
+   "verdict": "pass",
+   "evidence": "Fetched https://li.seas.upenn.edu/files/CV_JingLi.pdf (sha 9960a3595c...), but the capture is raw PDF bytes, so I could not read its text or the UW-Madison service line. OpenAlex title search found 'Degree-aware Hybrid Graph Traversal on FPGA-HMC Platform' as a work. Nothing read contradicts the row. Pass of recorded evidence only.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Leon McCaughan",
+   "verdict": "pass",
+   "evidence": "Read https://leonmccaughan.engr.wisc.edu/ : \"UW-Madison College of Engineering Department of Electrical & Computer Engineering ... Leon McCaughan Integrated Photonics Research Group\" (page created 2011, no ORCID or publication-profile id). swagg.py uwmadison for McCaughan: no hit. OpenAlex author name search 'McCaughan' returned other first names (Geoffrey, Brian, Adam N., etc.) with no Leon. My attempt to filter by institution was blocked by the host, so UW-affiliated 'L. McCaughan' older works are unchecked. No proof; hold stands.; OpenAlex api.openalex.org became unreachable (robots/host-block message) partway through; I did not work around it.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Mark P. Finster",
+   "verdict": "pass",
+   "evidence": "swagg.py uwmadison for Finster: no hit. OpenAlex works text search 'Mark Finster' returned unrelated topics (shop-drawing review, Martian methane, ecotoxicology), nothing tying to UW ISyE/Business; author-affiliation filter blocked by host. No proof of identity or papers; hold stands.; OpenAlex api.openalex.org became unreachable (robots/host-block message) partway through; I did not work around it.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Misha Khodak",
+   "verdict": "pass",
+   "evidence": "Read https://pages.cs.wisc.edu/~khodak/ : \"I am an assistant professor of computer sciences at the University of Wisconsin-Madison ... Previously ... a PhD in CS at CMU\"; the page lists \"One-Shot Acceleration of Transient PDE Solvers via Online-Learned Preconditioners. CPC 2026\". Person and title match. Pass.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Sinan Tas",
+   "verdict": "pass",
+   "evidence": "swagg.py uwmadison for 'Sinan Ta[sş]': no hit. OpenAlex author search returned several 'Sinan Taş/Tas' with no UW affiliation I could see; text search returned a CMS-TOTEM physics paper and Magma (not UW-linked evidence). No proof; hold stands.; OpenAlex api.openalex.org became unreachable (robots/host-block message) partway through; I did not work around it.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  },
+  {
+   "name": "Xin Wang",
+   "verdict": "pass",
+   "evidence": "Read https://sites.google.com/view/xwang (current capture): \"Xin Wang ... Assistant Professor at University of Wisconsin-Madison ... Department of Industrial and Systems Engineering ... electric vehicle sharing\". OpenAlex title searches find 'Joint infrastructure planning and fleet management for one-way electric car sharing under time-varying uncertain demand' and 'Charging an Electric Vehicle-Sharing Fleet' (the latter with UW institution filter). Titles were not visible in the current page text (publication tab 404), but the topic matches the UW person. Pass.",
+   "fixed": false,
+   "reviewed_by": "uwmadison-identity-r1-reviewer",
+   "seed": "e83fbd4da133",
+   "sample_hash": "0a01a05911e9b563"
+  }
+ ],
+ "reviewed_at": "2026-12-24T04:39:18Z"
+}
