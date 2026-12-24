@@ -5134,8 +5134,32 @@
   "why_no_identity": "2026-12-24 (claude-s5-1222): Teaching-track EECS faculty listed 2016-2026. The local DBLP dump has no person 'Susan Quick', and the PSU OpenAlex sweep has no authorship under the name, so no identifier exists to bind."
  },
  "Jie Zhang": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): 2026 PSU EECS Assistant Professor listing only. DBLP holds dozens of 'Jie Zhang' persons and the PSU sweep's only 'Jie Zhang' work (A5100436779, 2017) belongs to a KAIST lab; the listing gives no field or co-author that singles out one record."
+  "openalex": [
+   "https://openalex.org/A5010292967"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222, after the independent identity audit psu-identity-r1): the PSU EECS directory entry (q=jkz5660) links the research website sites.psu.edu/jiezhang/, whose About page names an EECS Assistant Professor at Penn State from August 2026, previously a University of Michigan research fellow on ScAlN/GaN; its publications page lists ACS Nano 2026 DOI 10.1021/acsnano.6c12212, whose first author in OpenAlex is A5010292967 (ORCID 0000-0001-6712-433X), bylined Penn State and Michigan.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7241627515",
+    "sha256": "6b3d9065e0b0783050641714b3529af981cc099630a503124bb1fdf0dc80d524",
+    "quote": "Jie Zhang | The Pennsylvania State University, University Park, Pennsylvania, United States, 16802",
+    "observed": "2026-11-30",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/psu/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-6712-433X"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222, after the independent identity audit psu-identity-r1): the PSU EECS directory entry (q=jkz5660) links the research website sites.psu.edu/jiezhang/, whose About page names an EECS Assistant Professor at Penn State from August 2026, previously a University of Michigan research fellow on ScAlN/GaN; its publications page lists ACS Nano 2026 DOI 10.1021/acsnano.6c12212, whose first author in OpenAlex is A5010292967 (ORCID 0000-0001-6712-433X), bylined Penn State and Michigan.",
+  "orcid_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7241627515",
+    "sha256": "6b3d9065e0b0783050641714b3529af981cc099630a503124bb1fdf0dc80d524",
+    "quote": "Jie Zhang | The Pennsylvania State University, University Park, Pennsylvania, United States, 16802",
+    "observed": "2026-11-30",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/psu/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Hosna Jabbari": {
   "no_identity": true,

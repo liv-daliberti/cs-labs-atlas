@@ -1,0 +1,52 @@
+{
+ "school": "psu",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-24T01:53:58Z",
+ "seed": "7d26fdbc156c",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "Susan Quick": "14f58b9a0b206ad5",
+  "Jie Zhang": "becdfe528d08eabc",
+  "Hosna Jabbari": "dd8afe37ebb82e0e"
+ },
+ "sample": [
+  "Hosna Jabbari",
+  "Jie Zhang",
+  "Susan Quick"
+ ],
+ "sample_hash": "005b8916289676c6",
+ "reviewer": "psu-identity-r1-reviewer",
+ "verdicts": [
+  {
+   "name": "Hosna Jabbari",
+   "verdict": "pass",
+   "evidence": "PSU directory page ?q=hxj5236 returns 302 (no profile). OpenAlex A5005818804 'Hosna Jabbari' (ORCID 0000-0002-7155-2297) has affiliations Victoria 2020-2025, Alberta 2023-2026, none at Penn State; 2022-2026 works bylined University of Alberta/Victoria. No source ties that identity to PSU, so the hold stands.",
+   "fixed": false,
+   "reviewed_by": "psu-identity-r1-reviewer",
+   "seed": "7d26fdbc156c",
+   "sample_hash": "005b8916289676c6"
+  },
+  {
+   "name": "Jie Zhang",
+   "verdict": "fail",
+   "evidence": "PSU directory https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=jkz5660 lists 'Jie Zhang Assistant Professor ... jkz5660@psu.edu' with Research Website https://sites.psu.edu/jiezhang/. That site's 'About' page (sample-page/): 'Assistant Professor in the School of EECS at Penn State ... beginning in August 2026 ... Research Fellow at University of Michigan ... ScAlN/GaN' and links Google Scholar user=vHsTo9MAAAAJ; publications page lists ACS Nano 2026 DOI 10.1021/acsnano.6c12212 (Zetian Mi co-author). OpenAlex work for that DOI has first author A5010292967 'Jie Zhang', ORCID 0000-0001-6712-433X, institutions Pennsylvania State University + University of Michigan. Identity exists.",
+   "fixed": true,
+   "fix_note": "Fixed 2026-12-24 (claude-s5-1222): no_identity removed; OpenAlex A5010292967 + ORCID 0000-0001-6712-433X bound with the W7241627515 byline as evidence; papers reason records that the one PSU work postdates the sweep.",
+   "reviewed_by": "psu-identity-r1-reviewer",
+   "seed": "7d26fdbc156c",
+   "sample_hash": "005b8916289676c6"
+  },
+  {
+   "name": "Susan Quick",
+   "verdict": "pass",
+   "evidence": "PSU directory ?q=SLH9 returns 302 (no profile). OpenAlex search 'Susan Quick' gives only Susan Elizabeth Quick (Birmingham, ORCID 0000-0003-4239-5285), S Quick (Sandoz), Susan Quick Phelps (UNC Greensboro), Susan J. Quick (Iowa Hospitals), none affiliated with Penn State or EECS. No source proves a publication identity for this teaching-track person; hold stands.",
+   "fixed": false,
+   "reviewed_by": "psu-identity-r1-reviewer",
+   "seed": "7d26fdbc156c",
+   "sample_hash": "005b8916289676c6"
+  }
+ ],
+ "reviewed_at": "2026-12-24T01:55:54Z"
+}
