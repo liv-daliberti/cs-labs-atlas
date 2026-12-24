@@ -3807,7 +3807,66 @@
   "dblp_drop": [
    "https://dblp.org/pid/31/4501-1"
   ],
-  "why_dblp_drop": "Automated identifier assignment deferred pending primary co-reference of distinct source-reviewed census entries. All census/addition rows were examined with the production loader; no no_identity/no_papers declaration is made."
+  "why_dblp_drop": "Automated identifier assignment deferred pending primary co-reference of distinct source-reviewed census entries. All census/addition rows were examined with the production loader; no no_identity/no_papers declaration is made.",
+  "openalex": [
+   "https://openalex.org/A5100430766",
+   "https://openalex.org/A5100430767",
+   "https://openalex.org/A5156413354"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7166829896",
+    "sha256": "92b256f6cc339437f5169be0d6c142171ce231ddacf658c21c69935ed02fd239",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Li, Shi | School of Computer Science, Nanjing University, China",
+    "observed": "2026-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 49
+   },
+   {
+    "url": "https://api.openalex.org/works/W4416019961",
+    "sha256": "41f7b0d9dcd813fe691dd4bd959d93a399cf2022faa90cad49daa3e589601553",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Shi Li | Nanjing University, Nanjing City, China",
+    "observed": "2026-06-09",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 0
+   },
+   {
+    "url": "https://api.openalex.org/works/W7133322417",
+    "sha256": "fa1042377a39ea0a54fa739dcc4b42df27df11dcc482d6389fd742d1db70482c",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Li, Shi | Nanjing University",
+    "observed": "2024-07-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2024,
+    "source_page": 79
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100430766 'Li, Shi', 11 Nanjing University works 2023-2026 in the sweep, e.g. 'On Tight FPT Time Approximation Algorithms for k-Clustering Problems' (2026) bylined School of Computer Science, Nanjing University, China; A5100430767 'Shi Li', 3 Nanjing University works 2025-2026 in the sweep, e.g. 'Randomized Rounding over Dynamic Programs' (2026) bylined Nanjing University, Nanjing City, China; A5156413354 'Li, Shi', 1 Nanjing University works 2024-2024 in the sweep, e.g. 'Polylogarithmic Approximations for Robust s-t Path' (2024) bylined Nanjing University. The three ids carry theory-of-computing works (approximation algorithms, clustering) bylined Nanjing University from 2023, the first listing year.",
+  "aliases": [
+   "Shi Li"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Shi Li",
+   "why": "The census lists the person only as '栗师'; the bound OpenAlex author(s) A5100430766, A5100430767, A5156413354 publish as 'Shi Li', the standard romanization of the listed name, and without it the build's name matching finds none of the bound works.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7166829896",
+     "sha256": "92b256f6cc339437f5169be0d6c142171ce231ddacf658c21c69935ed02fd239",
+     "quote": "Li, Shi | School of Computer Science, Nanjing University, China"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4416019961",
+     "sha256": "41f7b0d9dcd813fe691dd4bd959d93a399cf2022faa90cad49daa3e589601553",
+     "quote": "Shi Li | Nanjing University, Nanjing City, China"
+    }
+   ]
+  }
  },
  "骆斌": {
   "periods": [
@@ -4747,7 +4806,78 @@
    "rounds": 4,
    "decision": "D-0191",
    "note": "no dated source names this PI with a title in 2021/2023: the SE faculty list has no archived capture that year (rounds 1-3), grawww supervisor lists are login-gated and empty, per-person slugs have no capture, and the homepage news round (round 4) names no title for this PI"
-  }
+  },
+  "openalex": [
+   "https://openalex.org/A5009959004"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7126057569",
+    "sha256": "4747edc30c80dd8846395de5e4a14d1d5d181cba9ad2e13dec820aac71f9a746",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jia Liu | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-01-29",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 8
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5009959004 'Jia Liu', 15 Nanjing University works 2023-2026 in the sweep, e.g. 'Human Cognitive Pattern Simulation for Crowdsourced Test Report Consistency Detection' (2026) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China. DBLP 49/1245-15 'Jia Liu 0015' (Nanjing University, Software Institute) shares 9 titles with this id; the CS 'Jia Liu 0008' (RFID, OpenAlex A5100409648) is the 刘佳 row.",
+  "aliases": [
+   "Jia Liu"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Jia Liu",
+   "why": "The census lists the person only as '刘嘉'; the bound OpenAlex author(s) A5009959004 publish as 'Jia Liu', the standard romanization of the listed name, and without it the build's name matching finds none of the bound works.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7126057569",
+     "sha256": "4747edc30c80dd8846395de5e4a14d1d5d181cba9ad2e13dec820aac71f9a746",
+     "quote": "Jia Liu | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China"
+    }
+   ]
+  },
+  "dblp": [
+   "https://dblp.org/pid/49/1245-15"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/49/1245-15",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/49/1245-15)",
+    "sha256": "277a8b38c8bba21cf67bbc1b4385f869ca860fcdc2d0e0885133af66d9398d24",
+    "quote": "Jia Liu 0015 | 40 records"
+   }
+  ],
+  "why_dblp": "49/1245-15 'Jia Liu 0015' (notes: Nanjing University, Software Institute, Nanjing, China; ORCID 0000-0001-8368-4898): its DBLP affiliation note names Nanjing University. It shares 9 titles with the Nanjing University works of OpenAlex A5009959004 (bound on this row); 'Jia Liu 0008' (49/1245-8, the RFID/CS person) is the 刘佳 row.",
+  "dblp_identity_review": {
+   "pi": "刘嘉",
+   "school": "nju",
+   "dblp_pids": [
+    "49/1245-15"
+   ],
+   "dblp_names": [
+    "Jia Liu 0015"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "49/1245-15",
+     "verdict": "this PI",
+     "records": 40
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '刘嘉')"
+  },
+  "orcid": [
+   "0000-0001-8368-4898"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 49/1245-15."
  },
  "葛季栋": {
   "periods": [
@@ -9891,12 +10021,186 @@
    "reviewed_by": "claude-s5-1222",
    "reviewed_on": "2026-12-24",
    "alias": "Hongjin Liang",
-   "why": "The census row carries the DBLP id 85/10809 and the alias 'hongjing Liang' (a misspelling); the DBLP person is 'Hongjin Liang 0001' (notes: Nanjing University, China), and 'Hongjin Liang' is the standard pinyin of 梁红瑾 (瑾 = jin). The build saw a name conflict between 'hongjing' and 'Hongjin' and dropped the DBLP id.",
+   "why": "The census row carries the DBLP id 85/10809 and the alias 'hongjing Liang' (a misspelling); the DBLP person is 'Hongjin Liang 0001' (notes: Nanjing University, China), and 'Hongjin Liang' is the standard pinyin of 梁红瑾 (瑾 = jin). The build saw a name conflict between 'hongjing' and 'Hongjin' and dropped the DBLP id. The DBLP record carries ORCID 0000-0002-4337-6548, the ORCID already on this census row.",
    "evidence": [
     {
      "url": "https://dblp.org/pid/85/10809",
-     "quote": "Hongjin Liang 0001 | Nanjing University, China",
-     "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/85/10809)"
+     "quote": "Hongjin Liang 0001 | Nanjing University, China | ORCID 0000-0002-4337-6548",
+     "sha256": "6e5a59fc9855733637463582787bc10f101747b47dd9575fb0d4dfa15527c999"
+    }
+   ]
+  }
+ },
+ "聂长海": {
+  "openalex": [
+   "https://openalex.org/A5075573151"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7125413213",
+    "sha256": "698a9b0e8dccd16bb8b6cef0bfa7c871c88682119d97c6c85a6cc3740a4de365",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Nie, Changhai | Nanjing University",
+    "observed": "2026-01-16",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 6
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5075573151 'Nie, Changhai', 47 Nanjing University works 2016-2026 in the sweep, e.g. 'Supplementary for \"How Composite Metamorphic Relations Enhance Test Effectiveness of DNN T' (2026) bylined Nanjing University. Earlier readings of 聂长海 as 'Zhanghai Nie' found nothing; 长 is read chang in this name.",
+  "aliases": [
+   "Changhai Nie"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Changhai Nie",
+   "why": "The census lists the person only as '聂长海'; the bound OpenAlex author(s) A5075573151 publish as 'Changhai Nie', the standard romanization of the listed name, and without it the build's name matching finds none of the bound works.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7125413213",
+     "sha256": "698a9b0e8dccd16bb8b6cef0bfa7c871c88682119d97c6c85a6cc3740a4de365",
+     "quote": "Nie, Changhai | Nanjing University"
+    }
+   ]
+  }
+ },
+ "卜磊": {
+  "openalex": [
+   "https://openalex.org/A5029676029",
+   "https://openalex.org/A5068130706",
+   "https://openalex.org/A5098421662",
+   "https://openalex.org/A5100030063"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7148533903",
+    "sha256": "ae19fe9c7c9cd649fd49e5603d59fa63f44296f5b77af737e77e66c176da6ff1",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Bu, Lei | Nanjing University Nanjing , Jiangsu , China",
+    "observed": "2026-04-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 26
+   },
+   {
+    "url": "https://api.openalex.org/works/W7125797182",
+    "sha256": "4d8ef7655ad73d6d9e415b5daf44bf1960c6d207477171cdd6125e02377d147d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Lei Bu | State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-01-27",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 7
+   },
+   {
+    "url": "https://api.openalex.org/works/W2600553900",
+    "sha256": "4f062f4bed5e7bb7509cb208dd8dad56e36b43d2c042b8d1c61eb440903fcc14",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Lei BU | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China;",
+    "observed": "2016-09-14",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2016,
+    "source_page": 34
+   },
+   {
+    "url": "https://api.openalex.org/works/W4400375915",
+    "sha256": "97d33d620a1bffe6374976e577b13e006db975bf0aa4d1e15a0e84bcd3a97ee4",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Bu, Lei | Nanjing University",
+    "observed": "2024-07-03",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2024,
+    "source_page": 36
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5029676029 'Bu, Lei', 59 Nanjing University works 2016-2026 in the sweep, e.g. 'Shapley-Guided Neural Repair Approach via Derivative-Free Optimization' (2026) bylined Nanjing University Nanjing , Jiangsu , China; A5068130706 'Lei Bu', 7 Nanjing University works 2018-2026 in the sweep, e.g. 'When Voice Meets Touch: Conflict Analysis in Mobile Applications' (2026) bylined State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China; A5098421662 'Lei BU', 1 Nanjing University works 2016-2016 in the sweep, e.g. 'Composed IIS path locating based optimization for bounded \\\\reachability analysis of compo' (2016) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China;; A5100030063 'Bu, Lei', 1 Nanjing University works 2024-2024 in the sweep, e.g. 'Model-Enhanced LLM-Driven VUI Testing of VPA Apps' (2024) bylined Nanjing University. The surname 卜 is read Bu (not Bo).",
+  "aliases": [
+   "Lei Bu"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Lei Bu",
+   "why": "The census lists the person only as '卜磊'; the bound OpenAlex author(s) A5029676029, A5068130706, A5098421662, A5100030063 publish as 'Lei Bu', the standard romanization of the listed name, and without it the build's name matching finds none of the bound works.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7148533903",
+     "sha256": "ae19fe9c7c9cd649fd49e5603d59fa63f44296f5b77af737e77e66c176da6ff1",
+     "quote": "Bu, Lei | Nanjing University Nanjing , Jiangsu , China"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7125797182",
+     "sha256": "4d8ef7655ad73d6d9e415b5daf44bf1960c6d207477171cdd6125e02377d147d",
+     "quote": "Lei Bu | State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China"
+    }
+   ]
+  }
+ },
+ "黄棱潇": {
+  "openalex": [
+   "https://openalex.org/A5101420651"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7133483502",
+    "sha256": "467fc3750fce85be90f18b39a13b6c8013f73a9c9736c9e8cc498a286379967b",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Huang, Lingxiao | Nanjing University",
+    "observed": "2026-03-03",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 16
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101420651 'Huang, Lingxiao', 21 Nanjing University works 2020-2026 in the sweep, e.g. 'Path Dependence under Adaptive AI Delegation' (2026) bylined Nanjing University. 棱 is read ling in this name (the works carry 'Lingxiao Huang').",
+  "aliases": [
+   "Lingxiao Huang"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Lingxiao Huang",
+   "why": "The census lists the person only as '黄棱潇'; the bound OpenAlex author(s) A5101420651 publish as 'Lingxiao Huang', the standard romanization of the listed name, and without it the build's name matching finds none of the bound works.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7133483502",
+     "sha256": "467fc3750fce85be90f18b39a13b6c8013f73a9c9736c9e8cc498a286379967b",
+     "quote": "Huang, Lingxiao | Nanjing University"
+    }
+   ]
+  }
+ },
+ "Henry W.J. Reeve": {
+  "openalex": [
+   "https://openalex.org/A5064091476"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7125918160",
+    "sha256": "4ab15b300a6cecd7148db9c1e9d9f43a1026a8d2d0e185d95fd41fa9db2e19b7",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Reeve, Henry W J | School of Artificial Intelligence Nanjing University",
+    "observed": "2026-01-27",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 7
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5064091476 'Reeve, Henry W J', 4 Nanjing University works 2025-2026 in the sweep, e.g. 'Direct Doubly Robust Estimation of Conditional Quantile Contrasts' (2026) bylined School of Artificial Intelligence Nanjing University. The raw affiliation of the example work states the appointment: 'Henry W. J. Reeve is an Associate Professor in the School of Artificial Intelligence, Nanjing University'.",
+  "aliases": [
+   "Henry W. J. Reeve"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Henry W. J. Reeve",
+   "why": "The census row spells 'Henry W.J. Reeve'; the bound OpenAlex author's works carry 'Henry W. J. Reeve' / 'Reeve, Henry W J'.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7125918160",
+     "sha256": "4ab15b300a6cecd7148db9c1e9d9f43a1026a8d2d0e185d95fd41fa9db2e19b7",
+     "quote": "Reeve, Henry W J | School of Artificial Intelligence Nanjing University"
     }
    ]
   }
