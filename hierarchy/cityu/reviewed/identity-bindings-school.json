@@ -622,22 +622,39 @@
  },
  "Edward 陳明達 CHAN": {
   "openalex": [
-   "https://openalex.org/A5014344571"
+   "https://openalex.org/A5111607859"
   ],
-  "why_openalex": "2026-10-30 (reviewed): unique name match under family name and first given name among the school's OpenAlex authors: 17 school works 2019-2026, raw names ['Edward Wai-Chi Chan', 'Edward Wai Chi Chan', 'Edward Wai chi Chan'], ORCID ['0000-0002-7570-5289'], venues ['Microbiology Spectrum', 'International Journal of Antimicrobial Agents', 'Communications Biology', 'Frontiers in Microbiology']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)",
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5111607859 'Edward Chan' holds 'Efficient data dissemination in cooperative multi-RSU Vehicular Ad Hoc Networks' (2016-04-10) bylined Department of Computer Science, City University of Hong Kong, inside the 2016-2017 CS listings ('Dr CHAN, Edward 陳明達 ... Associate Professor').",
   "openalex_evidence": [
    {
-    "url": "https://api.openalex.org/works/W7140180455",
-    "sha256": "82b82574d32f38f1834e72c213ffff7f4624de199b3210c0ddc8e562b241ab8c",
-    "quote": "Edward Wai-Chi Chan | Department of Infectious Diseases and Public Health, Jockey Club College of Veterinary Medicine and Life Sciences, City University of Hong Kong",
-    "observed": "2026-03-24",
-    "source": "OpenAlex sweep 2026-10-29 (hierarchy/cityu/openalex-sweep.sqlite)"
+    "url": "https://api.openalex.org/works/W2324227385",
+    "sha256": "950f52308f0aa83bd35fe98f1bb6935c47d493f632482fbea16d48f94079786d",
+    "quote": "Edward Chan | Department of Computer Science, City University of Hong Kong, Kowloon, Hong Kong",
+    "observed": "2016-04-10",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
    }
   ],
+  "not_openalex": [
+   "https://openalex.org/A5014344571"
+  ],
+  "superseded_binding": {
+   "openalex": [
+    "https://openalex.org/A5014344571"
+   ],
+   "why_openalex": "2026-10-30 (reviewed): unique name match under family name and first given name among the school's OpenAlex authors: 17 school works 2019-2026, raw names ['Edward Wai-Chi Chan', 'Edward Wai Chi Chan', 'Edward Wai chi Chan'], ORCID ['0000-0002-7570-5289'], venues ['Microbiology Spectrum', 'International Journal of Antimicrobial Agents', 'Communications Biology', 'Frontiers in Microbiology']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)",
+   "identity_binding_review": {
+    "reviewed_by": "codex-cityu-papers-20261217",
+    "reviewed_on": "2026-12-17",
+    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+   },
+   "superseded_by": "claude-s5-1222",
+   "superseded_on": "2026-12-24",
+   "why": "A5014344571 is Edward Wai-Chi Chan (ORCID 0000-0002-7570-5289) of the Department of Infectious Diseases and Public Health, Jockey Club College of Veterinary Medicine and Life Sciences (microbiology venues, works 2019-2026). The census row is the CS associate professor listed only in 2016-2017; the auto name match took a namesake."
+  },
   "identity_binding_review": {
-   "reviewed_by": "codex-cityu-papers-20261217",
-   "reviewed_on": "2026-12-17",
-   "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "basis": "Department and dates of the bound record checked against the CS listings; namesake replaced."
   }
  },
  "Ehsan Nekouei": {

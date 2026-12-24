@@ -21,6 +21,26 @@
     "observed": "2026-01-01",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
    }
+  ],
+  "periods": [
+   {
+    "id": "reviewed_s5_cityu_tao_li_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://taoli-nyu.github.io/",
+      "sha256": "1ce37e3279fd4e68245b7250fff8ded7b0da92e806e7d1268527942d9e751129",
+      "quote": "I am an assistant professor in the Department of Systems Engineering at City University of Hong Kong.",
+      "observed": "2026-12-14",
+      "kind": "owned_current_faculty_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the PI's own faculty page, captured 2026-12-14 (the census-addition source), states a current professor-rank appointment at City University of Hong Kong. No earlier dated appointment source was found, so the period starts at 2026 and papers before 2026 are not admitted (fail closed). No end: no departure statement found."
+   }
   ]
  },
  "Yi Yang": {
@@ -44,6 +64,26 @@
     "quote": "Yi Yang | Department of Biostatistics, City University of Hong Kong, Kowloon, Hong Kong. yi.yang@cityu.edu.hk",
     "observed": "2026-09-24",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ],
+  "periods": [
+   {
+    "id": "reviewed_s5_cityu_yi_yang_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://yiyangphd.github.io/",
+      "sha256": "8c63239edd9640f6d565ac3b17b863233021eb26445f413c5f60811631230954",
+      "quote": "I am an Assistant Professor in the Department of Biostatistics at City University of Hong Kong.",
+      "observed": "2026-12-14",
+      "kind": "owned_current_faculty_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the PI's own faculty page, captured 2026-12-14 (the census-addition source), states a current professor-rank appointment at City University of Hong Kong. No earlier dated appointment source was found, so the period starts at 2026 and papers before 2026 are not admitted (fail closed). No end: no departure statement found."
    }
   ]
  },
@@ -530,7 +570,12 @@
     "observed": "2026-02-04",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
    }
-  ]
+  ],
+  "aliases": [
+   "Chi-Sing Leung",
+   "Andrew Chi-Sing Leung"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): the EE professor publishes as 'Chi-Sing Leung' (DBLP l/AndrewChiSingLeung; OpenAlex A5056482307 carries the bound ORCID 0000-0003-0962-6723)."
  },
  "Yu Yang": {
   "openalex": [
@@ -544,6 +589,26 @@
     "quote": "Yu Yang | City University of Hong Kong (CityU)",
     "observed": "2026-01-01",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ],
+  "periods": [
+   {
+    "id": "reviewed_s5_cityu_yu_yang_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://yuyangcs.github.io/",
+      "sha256": "e33efc1a438b2432be02300bf8f8c4e92d94aef300d6f15b6ac94fbc5f3fc7bb",
+      "quote": "I am an Associate Professor (with tenure) with the Department of Data Science at City University of Hong Kong.",
+      "observed": "2026-12-14",
+      "kind": "owned_current_faculty_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the PI's own faculty page, captured 2026-12-14 (the census-addition source), states a current professor-rank appointment at City University of Hong Kong. No earlier dated appointment source was found, so the period starts at 2026 and papers before 2026 are not admitted (fail closed). No end: no departure statement found."
    }
   ]
  }
