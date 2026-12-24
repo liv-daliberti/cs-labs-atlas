@@ -133,28 +133,6 @@
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-10",
    "at": "2026-12-10T06:25:43+00:00",
-   "person": "贺思敏 [UCAS profile 8e09ffeb09c2]",
-   "decision": "absence",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "Their homepage on the ICT pFind group site (pfind.net/people/hesimin/, titled \"Homepage of Simin HE\") cannot be read live: the host does not answer over HTTPS (certificate failure, 2026-12-09). The Wayback Machine holds only the page's frameset shell (Chinese and English, 2016-2025), whose text is a no-frames notice; its content frames (Contact Information.htm, TOCFrame.htm) and the folder page have no copy from 2016 on, and the archived pFind front pages do not name them. So no readable copy shows the site with their name and a CAS tie.",
-   "url": "http://pfind.net/people/hesimin/",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20250125230114id_/http://pfind.net/people/hesimin/English/default.htm",
-     "sha256": "97dde6b7165e0bf0323b755675c462b47490872d19b24df7032316892e4c110c",
-     "quote": "Homepage of Simin HE"
-    },
-    {
-     "url": "https://people.ucas.ac.cn/~smhe",
-     "sha256": "2c9052d6d21b178aec814ec7758c52b2e3541aca4a90aeb68476b9e3f82d4bb8",
-     "quote": "贺思敏 男 博导 中国科学院计算技术研究所 电子邮件："
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-10",
-   "at": "2026-12-10T06:25:43+00:00",
    "person": "陶鼎文 [UCAS profile b9fb05252ca9]",
    "decision": "absence",
    "reason_code": "profile_only_no_homepage",
@@ -11616,6 +11594,28 @@
    "name_quote": "I’m Zhiyong Yang(杨智勇)",
    "tie_quote": "an Associate Professor (Tenure-track Assistant Professor) with the School of Computer Science and Technology, Universi",
    "reason": "Coordinator ownership review, not independent (retain): His own site joshuaas.github.io (2024 archived copy), recorded already in another reviewed file; it names his UCAS School of Computer Science and Technology post (coordinator recorded-URL cross-check 2026-12-24)."
+  },
+  {
+   "person": "贺思敏 [UCAS profile 8e09ffeb09c2]",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T21:23:37+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "His homepage is on the ICT pFind group site at pfind.net/people/hesimin/ (linked from his UCAS card, titled \"Homepage of Simin HE\"). The host cannot be read live: HTTPS fails on its certificate (2026-12-09; robots.txt could not be fetched either, 2026-12-24), so the fetch tool refuses it. The Wayback Machine holds only the page's frameset shell (Chinese and English, 2016-2025), whose text is a no-frames notice; its content frames have no copy from 2016 on. A copy of the same path is served on another host of the group (pfind.ict.ac.cn); under the never-swap-hostnames rule it was not used as his site (websites audit r7, 2026-12-24; left for the owner).",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250125230114id_/http://pfind.net/people/hesimin/English/default.htm",
+     "sha256": "97dde6b7165e0bf0323b755675c462b47490872d19b24df7032316892e4c110c",
+     "quote": "Homepage of Simin HE"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~smhe",
+     "sha256": "2c9052d6d21b178aec814ec7758c52b2e3541aca4a90aeb68476b9e3f82d4bb8",
+     "quote": "贺思敏 男 博导 中国科学院计算技术研究所"
+    }
+   ]
   }
  ]
 }

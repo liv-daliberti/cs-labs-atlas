@@ -36829,8 +36829,8 @@
   {
    "pi": "贺思敏 [UCAS profile 8e09ffeb09c2]",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-10): Their homepage on the ICT pFind group site (pfind.net/people/hesimin/, titled \"Homepage of Simin HE\") cannot be read live: the host does not answer over HTTPS (certificate failure, 2026-12-09). The Wayback Machine holds only the page's frameset shell (Chinese and English, 2016-2025), whose text is a no-frames notice; its content frames (Contact Information.htm, TOCFrame.htm) and the folder page have no copy from 2016 on, and the archived pFind front pages do not name them. So no readable copy shows the site with their name and a CAS tie.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): His homepage is on the ICT pFind group site at pfind.net/people/hesimin/ (linked from his UCAS card, titled \"Homepage of Simin HE\"). The host cannot be read live: HTTPS fails on its certificate (2026-12-09; robots.txt could not be fetched either, 2026-12-24), so the fetch tool refuses it. The Wayback Machine holds only the page's frameset shell (Chinese and English, 2016-2025), whose text is a no-frames notice; its content frames have no copy from 2016 on. A copy of the same path is served on another host of the group (pfind.ict.ac.cn); under the never-swap-hostnames rule it was not used as his site (websites audit r7, 2026-12-24; left for the owner).",
    "audited_at": "2026-12-04T20:57:03+00:00",
    "checks": [
     {
@@ -36860,18 +36860,18 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20250125230114id_/http://pfind.net/people/hesimin/English/default.htm",
-     "at": "2026-12-10T06:25:43+00:00",
-     "result": "reviewed_site_dead_no_wayback",
+     "at": "2026-12-24T21:23:37+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "97dde6b7165e0bf0323b755675c462b47490872d19b24df7032316892e4c110c",
      "quote": "Homepage of Simin HE"
     },
     {
      "source": "reviewed_absence_source",
      "url": "https://people.ucas.ac.cn/~smhe",
-     "at": "2026-12-10T06:25:43+00:00",
-     "result": "reviewed_site_dead_no_wayback",
+     "at": "2026-12-24T21:23:37+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "2c9052d6d21b178aec814ec7758c52b2e3541aca4a90aeb68476b9e3f82d4bb8",
-     "quote": "贺思敏 男 博导 中国科学院计算技术研究所 电子邮件："
+     "quote": "贺思敏 男 博导 中国科学院计算技术研究所"
     }
    ],
    "places_checked": [
@@ -36882,9 +36882,9 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "site_unavailable",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their homepage on the ICT pFind group site (pfind.net/people/hesimin/, titled \"Homepage of Simin HE\") cannot be read live: the host does not answer over HTTPS (certificate failure, 2026-12-09). The Wayback Machine holds only the page's frameset shell (Chinese and English, 2016-2025), whose text is a no-frames notice; its content frames (Contact Information.htm, TOCFrame.htm) and the folder page have no copy from 2016 on, and the archived pFind front pages do not name them. So no readable copy shows the site with their name and a CAS tie.",
+   "rejected_reason": "His homepage is on the ICT pFind group site at pfind.net/people/hesimin/ (linked from his UCAS card, titled \"Homepage of Simin HE\"). The host cannot be read live: HTTPS fails on its certificate (2026-12-09; robots.txt could not be fetched either, 2026-12-24), so the fetch tool refuses it. The Wayback Machine holds only the page's frameset shell (Chinese and English, 2016-2025), whose text is a no-frames notice; its content frames have no copy from 2016 on. A copy of the same path is served on another host of the group (pfind.ict.ac.cn); under the never-swap-hostnames rule it was not used as his site (websites audit r7, 2026-12-24; left for the owner).",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20250125230114id_/http://pfind.net/people/hesimin/English/default.htm",
@@ -36894,7 +36894,7 @@
     {
      "url": "https://people.ucas.ac.cn/~smhe",
      "sha256": "2c9052d6d21b178aec814ec7758c52b2e3541aca4a90aeb68476b9e3f82d4bb8",
-     "quote": "贺思敏 男 博导 中国科学院计算技术研究所 电子邮件："
+     "quote": "贺思敏 男 博导 中国科学院计算技术研究所"
     }
    ]
   },
