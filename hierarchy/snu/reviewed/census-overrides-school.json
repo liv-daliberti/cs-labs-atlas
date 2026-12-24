@@ -917,7 +917,66 @@
     "quote": "고길곤 / 교수 계량분석 및 연구방법론 행정대학원 행정학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 행정대학원 행정학과 (Graduate School of Public Administration), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 행정대학원 행정학과 (Graduate School of Public Administration), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5086373790",
+   "https://openalex.org/A5083623943",
+   "https://openalex.org/A5122295328"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7171628620",
+    "sha256": "6f275f68942f9548ea87ad76cad1d3d7875731b7f67e1afdea9dc2f0d47de16e",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kilkon Ko | Kilkon Ko is a Professor at Seoul National University – Graduate School of Public Administration, 1 Gwanak-ro, Gwanak-gu, Seoul 08826, Republic of Korea;",
+    "observed": "2026-07-29",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 53
+   },
+   {
+    "url": "https://api.openalex.org/works/W4311214850",
+    "sha256": "2fb9a967d47fa52dcad749684d61a074154c0762fee85884464b2279ddacbc47",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "KilKon Ko | Seoul National University",
+    "observed": "2022-12-12",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2022,
+    "source_page": 59
+   },
+   {
+    "url": "https://api.openalex.org/works/W7118564568",
+    "sha256": "565ee1fc2f06e9993bd84d7322b985de950314a4cfea81f7e561e90d2ee4d91d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kilkon Ko | Kilkon Ko es profesor de la Escuela de Posgrado en Administración Pública de la Universidad Nacional de Seúl y director del Centro de Transformación Digital. Su investigación se centra en la evaluación de políticas , la reforma institucional ,",
+    "observed": "2025-10-17",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 82
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5086373790 'Kilkon Ko', 13 Seoul National University works 2017-2026 in the sweep, e.g. 'Why do ineffective institutions persist without change? Divergent paths of public investme' (2026) bylined Kilkon Ko is a Professor at Seoul National University – Graduate School of Public Administration, 1 Gwanak-ro,; A5083623943 'KilKon Ko', 1 Seoul National University works 2022-2022 in the sweep, e.g. 'Poverty Dynamics and the Role of Antipoverty Policy: Panel Evidence from Korea' (2022) bylined Seoul National University; A5122295328 'Kilkon Ko', 1 Seoul National University works 2025-2025 in the sweep, e.g. 'Lecciones de Corea del Sur: Sistemas electrónicos de declaración para la integridad públic' (2025) bylined Kilkon Ko es profesor de la Escuela de Posgrado en Administración Pública de la Universidad Nacional de Seúl y. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '고길곤 Professor 고길곤 사이트로 이동 Kilkon Ko 계량분석 및 연구방법론 행정대학원 행정학과 kilkon@snu.ac.kr More 권태경 Professor'; the list gives 행정대학원 행정학과 (Graduate School of Public Administration); all three ids are 'Kilkon Ko' at SNU (one byline names that school), policy and public-administration works.",
+  "aliases": [
+   "Kilkon Ko"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Kilkon Ko",
+   "why": "The census lists the person in Hangul only (고길곤); the stored faculty list gives the Latin name 'Kilkon Ko', and the bound works are bylined 'Kilkon Ko', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "고길곤 Professor 고길곤 사이트로 이동 Kilkon Ko 계량분석 및 연구방법론 행정대학원 행정학과 kilkon@snu.ac.kr More 권태경 Professor"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7171628620",
+     "sha256": "6f275f68942f9548ea87ad76cad1d3d7875731b7f67e1afdea9dc2f0d47de16e",
+     "quote": "Kilkon Ko | Kilkon Ko is a Professor at Seoul National University – Graduate School of Public Administration, 1 Gwanak-ro, Gwanak-gu, Seoul 08826, Republic of Korea;"
+    }
+   ]
+  }
  },
  "김동규": {
   "home_department": "Department of Civil and Environmental Engineering",
@@ -931,7 +990,44 @@
     "quote": "김동규 / 부교수 교통계획, 교통물류 공과대학 건설환경공학부"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 공과대학 건설환경공학부 (Department of Civil and Environmental Engineering), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 공과대학 건설환경공학부 (Department of Civil and Environmental Engineering), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5100377978"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4416157221",
+    "sha256": "987222a455310c263a5c777979f8469520f3c2eb68c40ed667a1499d475b1e64",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Dong-Kyu Kim | Department of Civil, Urban and Environmental Engineering and Institute of Construction and Environmental Engineering, Seoul National University, Seoul, 08826, the Republic of Korea",
+    "observed": "2026-09-09",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 1
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100377978 'Dong-Kyu Kim', 112 Seoul National University works 2016-2026 in the sweep, e.g. 'Deep reinforcement learning for dynamic origin-destination matrix estimation in microscopi' (2026) bylined Department of Civil, Urban and Environmental Engineering and Institute of Construction and Environmental Engin. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '김동규 Associate Professor 김동규 사이트로 이동 Dong-Kyu Kim 교통계획, 교통물류 공과대학 건설환경공학부 dongkyukim@snu.ac.kr More 김선 Profes'; the list gives 교통계획, 교통물류 / 공과대학 건설환경공학부 (Civil and Environmental Engineering); the id is bylined Department of Civil and Environmental Engineering, SNU (transport works).",
+  "aliases": [
+   "Dong-Kyu Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Dong-Kyu Kim",
+   "why": "The census lists the person in Hangul only (김동규); the stored faculty list gives the Latin name 'Dong-Kyu Kim', and the bound works are bylined 'Dong-Kyu Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "김동규 Associate Professor 김동규 사이트로 이동 Dong-Kyu Kim 교통계획, 교통물류 공과대학 건설환경공학부 dongkyukim@snu.ac.kr More 김선 Profes"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4416157221",
+     "sha256": "987222a455310c263a5c777979f8469520f3c2eb68c40ed667a1499d475b1e64",
+     "quote": "Dong-Kyu Kim | Department of Civil, Urban and Environmental Engineering and Institute of Construction and Environmental Engineering, Seoul National University, Seoul, 08826, the Republic of Korea"
+    }
+   ]
+  }
  },
  "김주한": {
   "home_department": "Department of Biomedical Sciences",
@@ -945,7 +1041,55 @@
     "quote": "김주한 / 교수 Bioinformatics, Medical Informatics 의학대학 의과학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 의학대학 의과학과 (Department of Biomedical Sciences), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 의학대학 의과학과 (Department of Biomedical Sciences), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5101730979",
+   "https://openalex.org/A5048695610"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7126097817",
+    "sha256": "17da315310976f0f3b87d5f73d067237a198d678ca1c269c75ad025c7bc0dfeb",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Ju Han Kim | Seoul National University Biomedical Informatics (SNUBI), Department of Biomedical Sciences, Seoul National University College of Medicine, Seoul, Republic of Korea. juhan@snu.ac.kr",
+    "observed": "2026-01-29",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 7
+   },
+   {
+    "url": "https://api.openalex.org/works/W4413022835",
+    "sha256": "42ff2f5378ad6f57df34f5000730b3c9c9ea4f1c1060b60609d7e83cc6a9be4d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Ju Han Kim | Seoul National University Biomedical Informatics (SNUBI), Department of Biomedical Sciences, Seoul National University College of Medicine, Seoul, 03080, Republic of Korea. juhan@snu.ac.kr",
+    "observed": "2025-08-06",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 42
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101730979 'Ju Han Kim', 159 Seoul National University works 2016-2026 in the sweep, e.g. 'Mutation-informed gene pairs to predict melanoma metastasis' (2026) bylined Seoul National University Biomedical Informatics (SNUBI), Department of Biomedical Sciences, Seoul National Un; A5048695610 'Ju Han Kim', 7 Seoul National University works 2016-2025 in the sweep, e.g. 'Genetically proxied glucagon-like peptide-1 receptor perturbation and risk of mood disorde' (2025) bylined Seoul National University Biomedical Informatics (SNUBI), Department of Biomedical Sciences, Seoul National Un. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '김주한 Professor 김주한 사이트로 이동 Ju Han Kim Bioinformatics, Medical Informatics 의학대학 의과학과 juhan@snu.ac.'; the list gives Bioinformatics, Medical Informatics / 의학대학; both ids are bylined Division of Biomedical Informatics, SNU College of Medicine.",
+  "aliases": [
+   "Ju Han Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Ju Han Kim",
+   "why": "The census lists the person in Hangul only (김주한); the stored faculty list gives the Latin name 'Ju Han Kim', and the bound works are bylined 'Ju Han Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "김주한 Professor 김주한 사이트로 이동 Ju Han Kim Bioinformatics, Medical Informatics 의학대학 의과학과 juhan@snu.ac."
+    },
+    {
+     "url": "https://api.openalex.org/works/W7126097817",
+     "sha256": "17da315310976f0f3b87d5f73d067237a198d678ca1c269c75ad025c7bc0dfeb",
+     "quote": "Ju Han Kim | Seoul National University Biomedical Informatics (SNUBI), Department of Biomedical Sciences, Seoul National University College of Medicine, Seoul, Republic of Korea. juhan@snu.ac.kr"
+    }
+   ]
+  }
  },
  "김청택": {
   "home_department": "Department of Psychology",
@@ -959,7 +1103,55 @@
     "quote": "김청택 / 교수 Methodological issues in Psychology 사회과학대학 심리학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 사회과학대학 심리학과 (Department of Psychology), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 사회과학대학 심리학과 (Department of Psychology), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5089015627",
+   "https://openalex.org/A5113813218"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4280567391",
+    "sha256": "73c8c518fa2043810ae7280157f47f541340164c4d80526b7852e09403f6d03f",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kim, Cheongtag | Department of Psychology , Seoul National University Seoul , Republic of Korea",
+    "observed": "2022-05-11",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2022,
+    "source_page": 23
+   },
+   {
+    "url": "https://api.openalex.org/works/W6987335838",
+    "sha256": "5677ab4bf7b54bec95e0fe0fb05016bcde69e992b1123e832cfedfacdcf210dc",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kim, Cheongtag | Department of Psychology Seoul National University , Republic of Korea; Interdisciplinary Program in Cognitive Science ,",
+    "observed": "2023-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2023,
+    "source_page": 76
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5089015627 'Kim, Cheongtag', 6 Seoul National University works 2016-2022 in the sweep, e.g. 'User Guide for KOTE: Korean Online Comments Emotions Dataset' (2022) bylined Department of Psychology , Seoul National University Seoul , Republic of Korea; A5113813218 'Kim, Cheongtag', 1 Seoul National University works 2023-2023 in the sweep, e.g. 'A Structure of basic emotions: A review of basic emotion theories using an emotionally fin' (2023) bylined Department of Psychology Seoul National University , Republic of Korea; Interdisciplinary Program in Cognitive. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '김청택 Professor 김청택 사이트로 이동 Cheongtag Kim Methodological issues in Psychology 사회과학대학 심리학과 ctkim@snu.a'; the list gives 사회과학대학 심리학과 (Psychology); both ids are bylined Department of Psychology, SNU.",
+  "aliases": [
+   "Cheongtag Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Cheongtag Kim",
+   "why": "The census lists the person in Hangul only (김청택); the stored faculty list gives the Latin name 'Cheongtag Kim', and the bound works are bylined 'Cheongtag Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "김청택 Professor 김청택 사이트로 이동 Cheongtag Kim Methodological issues in Psychology 사회과학대학 심리학과 ctkim@snu.a"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4280567391",
+     "sha256": "73c8c518fa2043810ae7280157f47f541340164c4d80526b7852e09403f6d03f",
+     "quote": "Kim, Cheongtag | Department of Psychology , Seoul National University Seoul , Republic of Korea"
+    }
+   ]
+  }
  },
  "김호영": {
   "home_department": "Department of Mechanical Engineering",
@@ -973,7 +1165,44 @@
     "quote": "김호영 / 교수 마이크로/나노/바이오 유체역학 공과대학 기계공학부"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 공과대학 기계공학부 (Department of Mechanical Engineering), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 공과대학 기계공학부 (Department of Mechanical Engineering), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5100670375"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7119963368",
+    "sha256": "259e16744b100653998640fce54d1474056c2ad1e584d1aaef26ff9c150966b5",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Ho-Young Kim | Departmant of Mechanical Engineering, Seoul National University, Seoul, Republic of Korea. hyk@snu.ac.kr; Institute of Advanced Machines and Design, Seoul National University, Seoul, Republic of Korea. hyk@snu.ac.kr",
+    "observed": "2026-01-10",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 3
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100670375 'Ho-Young Kim', 122 Seoul National University works 2016-2026 in the sweep, e.g. 'Elasto-magnetic instabilities for amplified actuation and mechanical memory' (2026) bylined Departmant of Mechanical Engineering, Seoul National University, Seoul, Republic of Korea. hyk@snu.ac.kr; Inst. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '김호영 Professor 김호영 사이트로 이동 Ho-Young Kim 마이크로/나노/바이오 유체역학 공과대학 기계공학부 hyk@snu.ac.kr More 김희발 Professo'; the list gives 마이크로/나노/바이오 유체역학 / 공과대학 기계공학부 (Mechanical Engineering); the id is bylined Department of Mechanical Engineering, SNU (fluid-mechanics works).",
+  "aliases": [
+   "Ho-Young Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Ho-Young Kim",
+   "why": "The census lists the person in Hangul only (김호영); the stored faculty list gives the Latin name 'Ho-Young Kim', and the bound works are bylined 'Ho-Young Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "김호영 Professor 김호영 사이트로 이동 Ho-Young Kim 마이크로/나노/바이오 유체역학 공과대학 기계공학부 hyk@snu.ac.kr More 김희발 Professo"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7119963368",
+     "sha256": "259e16744b100653998640fce54d1474056c2ad1e584d1aaef26ff9c150966b5",
+     "quote": "Ho-Young Kim | Departmant of Mechanical Engineering, Seoul National University, Seoul, Republic of Korea. hyk@snu.ac.kr; Institute of Advanced Machines and Design, Seoul National University, Seoul, Republic of Korea. hyk@snu.ac.kr"
+    }
+   ]
+  }
  },
  "김희발": {
   "home_department": "Department of Agricultural Biotechnology",
@@ -1052,7 +1281,55 @@
     "quote": "류근관 / 교수 계량경제학 사회과학대학 경제학부"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 사회과학대학 경제학부 (Department of Economics), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 사회과학대학 경제학부 (Department of Economics), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5110010008",
+   "https://openalex.org/A5028805980"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4404644839",
+    "sha256": "036113e1c30b80670bcfd8573de3a2ef30586feb26146bc48ec9697e9bcd73fb",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Keunkwan Ryu | Department of Economics, Seoul National University, 1 Gwanak-ro, Gwanak-gu, Seoul, 08826, Republic of Korea",
+    "observed": "2024-11-22",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2024,
+    "source_page": 64
+   },
+   {
+    "url": "https://api.openalex.org/works/W7167667099",
+    "sha256": "e2156177f50ffbf73aa60529a07a07cc5e465e522aa73bc88c7ea2045ee84eb2",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Keunkwan Ryu | Seoul National University",
+    "observed": "2026-07-08",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 48
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5110010008 'Keunkwan Ryu', 3 Seoul National University works 2017-2024 in the sweep, e.g. 'Density Estimation-Based Stein Variational Gradient Descent' (2024) bylined Department of Economics, Seoul National University, 1 Gwanak-ro, Gwanak-gu, Seoul, 08826, Republic of Korea; A5028805980 'Keunkwan Ryu', 2 Seoul National University works 2018-2026 in the sweep, e.g. 'Treating Outliers in Corporate Innovation Research: Reassessing the Effect of CEO Incentiv' (2026) bylined Seoul National University. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '류근관 Professor 류근관 사이트로 이동 Keunkwan Ryu 계량경제학 사회과학대학 경제학부 ryu@snu.ac.kr More 박상민 Professor 박상민 사이트로'; the list gives 계량경제학 / 사회과학대학 경제학부 (Economics); both ids are bylined Department of Economics, SNU.",
+  "aliases": [
+   "Keunkwan Ryu"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Keunkwan Ryu",
+   "why": "The census lists the person in Hangul only (류근관); the stored faculty list gives the Latin name 'Keunkwan Ryu', and the bound works are bylined 'Keunkwan Ryu', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "류근관 Professor 류근관 사이트로 이동 Keunkwan Ryu 계량경제학 사회과학대학 경제학부 ryu@snu.ac.kr More 박상민 Professor 박상민 사이트로"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4404644839",
+     "sha256": "036113e1c30b80670bcfd8573de3a2ef30586feb26146bc48ec9697e9bcd73fb",
+     "quote": "Keunkwan Ryu | Department of Economics, Seoul National University, 1 Gwanak-ro, Gwanak-gu, Seoul, 08826, Republic of Korea"
+    }
+   ]
+  }
  },
  "Ernest Ryu": {
   "home_department": "Department of Mathematical Sciences",
@@ -1151,6 +1428,66 @@
    "rounds": 2,
    "decision": "D-0191",
    "note": "GSDS and AIP 2023 lists omit him, his profile is archived for 2022 only, and the own pages carry no career span; the SNU main host is barred by robots."
+  },
+  "openalex": [
+   "https://openalex.org/A5100671424",
+   "https://openalex.org/A5055535909",
+   "https://openalex.org/A5101918567"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7118091568",
+    "sha256": "c2520a623bba615ebc5560d48aeca04889b2bb26d7ba9d2cf1b23eca27f616a2",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sang Min Park | Department of Biomedical Sciences, College of Medicine, Seoul National University, Seoul, Republic of Korea. smpark.snuh@gmail.com; Department of Family Medicine, College of Medicine, Seoul National University, Seoul, Republic of Korea. smpark.snuh@gmail.com; Department of Family Medicine, Seoul National University Hospital, Seoul, Republic of Korea. smpark.snuh@gmail.com",
+    "observed": "2026-01-02",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 1
+   },
+   {
+    "url": "https://api.openalex.org/works/W7213456378",
+    "sha256": "7e70dc07f16f8cf17b2dd51abecccdf34c843bfdfb1519c4c9818af701e85b69",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sang Min Park | Department of Biomedical Sciences, Seoul National University Graduate School, Seoul, Korea; Department of Family Medicine, Seoul National University Hospital, Seoul, Korea",
+    "observed": "2026-09-17",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 66
+   },
+   {
+    "url": "https://api.openalex.org/works/W4408174601",
+    "sha256": "846167d7b7816a8775a300248b1ea69f9ad731f4c95d522d1353e0315d301b15",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sang Min Park | Department of Biomedical Sciences, Seoul National University Graduate School, Seoul, Republic of Korea; Department of Biomedical Sciences, Seoul National University Graduate School, Seoul, Republic of Korea. smpark.snuh@gmail.com; Department of Family Medicine, Seoul National University Hospital, 101, Daehak-ro, Jongno-gu, Seoul, Republic of Korea. smpark.snuh@gmail.com",
+    "observed": "2025-03-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 11
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100671424 'Sang Min Park', 364 Seoul National University works 2016-2026 in the sweep, e.g. 'Family structure, adolescent mental health, and the role of advisors in the cultural and s' (2026) bylined Department of Biomedical Sciences, College of Medicine, Seoul National University, Seoul, Republic of Korea. s; A5055535909 'Sang Min Park', 11 Seoul National University works 2025-2026 in the sweep, e.g. 'Impact of Changes in Physical Activity on Dementia Risk Among Cancer Survivors: A Nationwi' (2026) bylined Department of Biomedical Sciences, Seoul National University Graduate School, Seoul, Korea; Department of Fami; A5101918567 'Sang Min Park', 10 Seoul National University works 2018-2025 in the sweep, e.g. 'Risk of hematologic malignancies in psoriasis and rheumatoid arthritis patients using long' (2025) bylined Department of Biomedical Sciences, Seoul National University Graduate School, Seoul, Republic of Korea; Depart. The stored faculty list https://web.archive.org/web/20220816045308id_/https://gsds.snu.ac.kr/snu__professor/sang-min-park/ (sha256 530ed977b6dd…) gives '박상민 Professor 박상민 사이트로 이동 Sangmin Park 건강증진 및 일차의료 의과대학 의과학과 smpark.snuh@gmail.com 목록보기 개인정보처리방침 오'; the list gives 건강증진 및 일차의료 / 의과대학 의과학과 (Biomedical Sciences); all three ids are bylined Department of Biomedical Sciences, SNU Graduate School (health-promotion and pharmaco-epidemiology works). A5100671418 (orthopaedic surgery) is another person and is left out.",
+  "aliases": [
+   "Sang Min Park",
+   "Sangmin Park"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Sang Min Park",
+   "why": "The census lists the person in Hangul only (박상민); the stored faculty list gives the Latin name 'Sangmin Park', and the bound works are bylined 'Sang Min Park', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220816045308id_/https://gsds.snu.ac.kr/snu__professor/sang-min-park/",
+     "sha256": "530ed977b6dd0ef7949d22fa31159b7d15790b00b052e206eb5dc1569dbbeb27",
+     "quote": "박상민 Professor 박상민 사이트로 이동 Sangmin Park 건강증진 및 일차의료 의과대학 의과학과 smpark.snuh@gmail.com 목록보기 개인정보처리방침 오"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7118091568",
+     "sha256": "c2520a623bba615ebc5560d48aeca04889b2bb26d7ba9d2cf1b23eca27f616a2",
+     "quote": "Sang Min Park | Department of Biomedical Sciences, College of Medicine, Seoul National University, Seoul, Republic of Korea. smpark.snuh@gmail.com; Department of Family Medicine, College of Medicine, Seoul National University, Seoul, Republic of Korea. smpark.snuh@gmail.com; Department of Family Medicine, Seoul National University Hospital, Seoul, Republic of Korea. smpark.snuh@gmail.com"
+    }
+   ]
   }
  },
  "박소정": {
@@ -1165,7 +1502,44 @@
     "quote": "박소정 / 부교수 Auto Insurance Rist 경영전문대학원 경영학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 경영전문대학원 경영학과 (Graduate School of Business), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 경영전문대학원 경영학과 (Graduate School of Business), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5101619967"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4383568150",
+    "sha256": "99b0d8d96dec59a741155c243ad7edaed75b75671f51f00242a3c8635a8c75a3",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sojung Park | Seoul National University; Seoul National University, Kwanak-gu, Seoul, 151-742, Korea, Republic of (South Korea)",
+    "observed": "2023-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2023,
+    "source_page": 34
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101619967 'Sojung Park', 2 Seoul National University works 2021-2023 in the sweep, e.g. 'One Size Does Not Fit All: The Value of Information and Entry Strategies of Rating Agencie' (2023) bylined Seoul National University; Seoul National University, Kwanak-gu, Seoul, 151-742, Korea, Republic of (South Kor. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '박소정 Professor 박소정 사이트로 이동 Sojung Park Auto Insurance Rist 경영전문대학원 경영학과 sojungpark@snu.ac.kr More'; the list gives Auto Insurance / 경영전문대학원 (Business School); the id is the SNU 'Sojung Park' with actuarial-statistics works (generalized linear mixed models for dependent claims); the other SNU ids of similar names are pharmacy, communication and orthopaedics authors.",
+  "aliases": [
+   "Sojung Park"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Sojung Park",
+   "why": "The census lists the person in Hangul only (박소정); the stored faculty list gives the Latin name 'Sojung Park', and the bound works are bylined 'Sojung Park', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "박소정 Professor 박소정 사이트로 이동 Sojung Park Auto Insurance Rist 경영전문대학원 경영학과 sojungpark@snu.ac.kr More"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4383568150",
+     "sha256": "99b0d8d96dec59a741155c243ad7edaed75b75671f51f00242a3c8635a8c75a3",
+     "quote": "Sojung Park | Seoul National University; Seoul National University, Kwanak-gu, Seoul, 151-742, Korea, Republic of (South Korea)"
+    }
+   ]
+  }
  },
  "박순애": {
   "home_department": "Graduate School of Public Administration",
@@ -1179,7 +1553,55 @@
     "quote": "박순애 / 교수 성과관리, 위험관리 행정대학원 행정학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 행정대학원 행정학과 (Graduate School of Public Administration), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 행정대학원 행정학과 (Graduate School of Public Administration), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5005294039",
+   "https://openalex.org/A5084558129"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7166127076",
+    "sha256": "aa608fe035ef04fe0ade922b19f922f595219704807ada180c3856ced7697225",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Soonae Park | Seoul National University, Republic of Korea",
+    "observed": "2026-06-26",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 44
+   },
+   {
+    "url": "https://api.openalex.org/works/W6977620127",
+    "sha256": "98684732be49ecab08cde080b25a8679781239213e4d520294fd141a1a8d1c44",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Park, Soonae | Seoul National University",
+    "observed": "2024-10-22",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2024,
+    "source_page": 90
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5005294039 'Soonae Park', 40 Seoul National University works 2018-2026 in the sweep, e.g. 'Civil Servants’ Awareness of Government Performance on the SDGs: The Role of Public Servic' (2026) bylined Seoul National University, Republic of Korea; A5084558129 'Park, Soonae', 2 Seoul National University works 2024-2024 in the sweep, e.g. 'Replication Data for \"How Do Policy Environments Shape Public Service Motivation during th' (2024) bylined Seoul National University. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '박순애 Professor 박순애 사이트로 이동 Soonae Park 성과관리, 위험관리 행정대학원 행정학과 psoonae@snu.ac.kr More 박영석 Professor'; the list gives 성과관리, 위험관리 / 행정대학원 행정학과; both ids are 'Soonae Park' (one bylined Graduate School of Public Administration, SNU).",
+  "aliases": [
+   "Soonae Park"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Soonae Park",
+   "why": "The census lists the person in Hangul only (박순애); the stored faculty list gives the Latin name 'Soonae Park', and the bound works are bylined 'Soonae Park', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "박순애 Professor 박순애 사이트로 이동 Soonae Park 성과관리, 위험관리 행정대학원 행정학과 psoonae@snu.ac.kr More 박영석 Professor"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7166127076",
+     "sha256": "aa608fe035ef04fe0ade922b19f922f595219704807ada180c3856ced7697225",
+     "quote": "Soonae Park | Seoul National University, Republic of Korea"
+    }
+   ]
+  }
  },
  "박영석": {
   "home_department": "Department of Dentistry",
@@ -1193,7 +1615,77 @@
     "quote": "박영석 / 교수 구강해부학 치과대학 치의학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 치과대학 치의학과 (Department of Dentistry), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 치과대학 치의학과 (Department of Dentistry), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5048396851",
+   "https://openalex.org/A5031570811",
+   "https://openalex.org/A5129643223",
+   "https://openalex.org/A5024565666"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7164946676",
+    "sha256": "a61ccf665c9658b4c5a14180b0b210973972d415d967fe626b6e6bb5ff85b111",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Young-Seok Park | Dean, Professor, and Chair, Department of Integrated Dentistry, School of Dentistry, Seoul National University, Seoul, Republic of Korea. Electronic address: ayoayo7@snu.ac.kr",
+    "observed": "2026-06-16",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 42
+   },
+   {
+    "url": "https://api.openalex.org/works/W7134906974",
+    "sha256": "d1578fe573efc838a5cca309ac18dd790da1378f27ba47ba234bf98c1ed3d66d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Young-Seok Park | Department of Oral Anatomy and Dental Research Institute, School of Dentistry, Seoul National University, Seoul, Republic of Korea; Department of Integrated Dentistry, School of Dentistry, Seoul National University, Seoul, Republic of Korea. Electronic address: ayoayo7@snu.ac.kr",
+    "observed": "2026-03-10",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 16
+   },
+   {
+    "url": "https://api.openalex.org/works/W7138326719",
+    "sha256": "d4e8227a6ed9d1fc37dc4b8a52502fbea48dfbbb6156b2998ba1813ce1a0e6b2",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Young-seok Park | Department of Oral and Maxillofacial Anatomy, Seoul National University",
+    "observed": "2026-03-17",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 18
+   },
+   {
+    "url": "https://api.openalex.org/works/W2617125557",
+    "sha256": "2030c3e0e3bb89f7ceeda82b08fa0435823a46c6b67bd452ebd3eed4091fd9e6",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Young Seok Park | Department of Oral Anatomy, Dental Research Institute and School of Dentistry, Seoul National University, Seoul, Korea",
+    "observed": "2017-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2017,
+    "source_page": 20
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5048396851 'Young-Seok Park', 59 Seoul National University works 2016-2026 in the sweep, e.g. 'Evaluation of the mechanical properties of 3D printed interim resins polymerized with diff' (2026) bylined Dean, Professor, and Chair, Department of Integrated Dentistry, School of Dentistry, Seoul National University; A5031570811 'Young-Seok Park', 4 Seoul National University works 2018-2026 in the sweep, e.g. 'Real-Time Assessment of Dentinal Fluid Flow Reduction by Desensitising Agents Using Subnan' (2026) bylined Department of Oral Anatomy and Dental Research Institute, School of Dentistry, Seoul National University, Seou; A5129643223 'Young-seok Park', 2 Seoul National University works 2026-2026 in the sweep, e.g. 'The nucleus tractus solitarii across vertebrates: developmental origins, comparative organ' (2026) bylined Department of Oral and Maxillofacial Anatomy, Seoul National University; A5024565666 'Young Seok Park', 1 Seoul National University works 2017-2017 in the sweep, e.g. 'Comparison of mechanical and biological properties of zirconia and titanium alloy orthodon' (2017) bylined Department of Oral Anatomy, Dental Research Institute and School of Dentistry, Seoul National University, Seou. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '박영석 Professor 박영석 사이트로 이동 Young-Seok Park 구강해부학 치과대학 치의학과 ayoayo7@snu.ac.kr More 박종우 Professor 박종우 사이'; the list gives 구강해부학 / 치과대학 (Oral Anatomy); all four ids are bylined Department of Oral (and Maxillofacial) Anatomy, SNU School of Dentistry.",
+  "aliases": [
+   "Young-Seok Park"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Young-Seok Park",
+   "why": "The census lists the person in Hangul only (박영석); the stored faculty list gives the Latin name 'Young-Seok Park', and the bound works are bylined 'Young-Seok Park', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "박영석 Professor 박영석 사이트로 이동 Young-Seok Park 구강해부학 치과대학 치의학과 ayoayo7@snu.ac.kr More 박종우 Professor 박종우 사이"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7164946676",
+     "sha256": "a61ccf665c9658b4c5a14180b0b210973972d415d967fe626b6e6bb5ff85b111",
+     "quote": "Young-Seok Park | Dean, Professor, and Chair, Department of Integrated Dentistry, School of Dentistry, Seoul National University, Seoul, Republic of Korea. Electronic address: ayoayo7@snu.ac.kr"
+    }
+   ]
+  }
  },
  "박종우 [AIP+GSDS source bebf552d4b79]": {
   "home_department": "Mechanical Engineering",
@@ -1213,7 +1705,67 @@
     "quote": "박종우 Park, Frank C. 기계공학부"
    }
   ],
-  "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('1995-현재 서울대학교 기계항공공학부 교수'); the snu robotics institute member list agrees ('박종우 Park, Frank C. 기계공학부'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home)."
+  "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('1995-현재 서울대학교 기계항공공학부 교수'); the snu robotics institute member list agrees ('박종우 Park, Frank C. 기계공학부'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
+  "openalex": [
+   "https://openalex.org/A5009036246",
+   "https://openalex.org/A5013263379",
+   "https://openalex.org/A5007316427"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7152974437",
+    "sha256": "51af3db49a19563460e252b731846b0c8ce4e91e4f6f4166558d185a292f5b1d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Park, Frank C. | the Robotics Laboratory , Seoul National University , 1 Gwanak-ro , Gwanak-gu , Seoul 08826 , Korea",
+    "observed": "2026-04-09",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 25
+   },
+   {
+    "url": "https://api.openalex.org/works/W7167725956",
+    "sha256": "aee7455556fafbc92619eef7ea93373df0b5d539226e46b53f3944c0707134db",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Frank C. Park | Seoul National University",
+    "observed": "2026-07-08",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 48
+   },
+   {
+    "url": "https://api.openalex.org/works/W4237422482",
+    "sha256": "a83b431f1b2e999565f5b1ac1e099c304141270e5517634ac0ab1678dfbfe031",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "F. C. Park | Seoul National University, Seoul, Korea",
+    "observed": "2018-06-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2018,
+    "source_page": 60
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5009036246 'Park, Frank C.', 69 Seoul National University works 2016-2026 in the sweep, e.g. 'Bird-Inspired Spatial Flapping Wing Mechanism via Coupled Linkages with Single Actuator' (2026) bylined the Robotics Laboratory , Seoul National University , 1 Gwanak-ro , Gwanak-gu , Seoul 08826 , Korea; A5013263379 'Frank C. Park', 5 Seoul National University works 2021-2026 in the sweep, e.g. 'Guided Latent-Context Online Adaptation for Learned Vehicle Dynamics' (2026) bylined Seoul National University; A5007316427 'F. C. Park', 2 Seoul National University works 2016-2018 in the sweep, e.g. 'Farewell Editorial' (2018) bylined Seoul National University, Seoul, Korea. The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '박종우 교수 박종우 사이트로 이동 Frank Chongwoo Park 전공로보틱스, 머신러닝 연락처02-880-7133 이메일 fcp@snu.ac.kr 상세보기 백대현 부교수'; the list gives 로보틱스, 머신러닝 (fcp@snu.ac.kr); the ids are 'Frank C. Park' / 'Frank Chongwoo Park' / 'F. C. Park' bylined Department of Mechanical Engineering or Robotics Laboratory, SNU.",
+  "aliases": [
+   "Frank C. Park",
+   "Frank Chongwoo Park"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Frank C. Park",
+   "why": "The census lists the person in Hangul only (박종우); the stored faculty list gives the Latin name 'Frank Chongwoo Park', and the bound works are bylined 'Frank C. Park', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "박종우 교수 박종우 사이트로 이동 Frank Chongwoo Park 전공로보틱스, 머신러닝 연락처02-880-7133 이메일 fcp@snu.ac.kr 상세보기 백대현 부교수"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7152974437",
+     "sha256": "51af3db49a19563460e252b731846b0c8ce4e91e4f6f4166558d185a292f5b1d",
+     "quote": "Park, Frank C. | the Robotics Laboratory , Seoul National University , 1 Gwanak-ro , Gwanak-gu , Seoul 08826 , Korea"
+    }
+   ]
+  }
  },
  "박종화": {
   "home_department": "Department of Instrumental Music",
@@ -1227,7 +1779,55 @@
     "quote": "박종화 / 부교수 피아노 음악대학 기악과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 음악대학 기악과 (Department of Instrumental Music), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 음악대학 기악과 (Department of Instrumental Music), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5133572144",
+   "https://openalex.org/A5144089687"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7162420198",
+    "sha256": "404fd0a3049b5869aa1209abaee3ce71c82e7a81fe3d382685c8009f5962c65a",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Park, Jonghwa | Seoul National University , Seoul , South Korea",
+    "observed": "2026-05-14",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 36
+   },
+   {
+    "url": "https://api.openalex.org/works/W7171959576",
+    "sha256": "0228ee75f7828c3ab7782d2f28cf03d055081c2d678e863fe7257f771a038e7a",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Park, Jonghwa | Seoul National University",
+    "observed": "2026-07-29",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 54
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5133572144 'Park, Jonghwa', 1 Seoul National University works 2026-2026 in the sweep, e.g. 'PiAnnotate: A Web Annotation Tool for Piano Fingering, with a Diagnostic Probe' (2026) bylined Seoul National University , Seoul , South Korea; A5144089687 'Park, Jonghwa', 1 Seoul National University works 2026-2026 in the sweep, e.g. 'SKY-Piano: A Multimodal Piano Performance Dataset' (2026) bylined Seoul National University. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '박종화 Professor 박종화 사이트로 이동 Jonghwa Park 피아노 음악대학 기악과 pjh@snu.ac.kr More 박진수 Professor 박진수 사이트로 이동 J'; the list gives 피아노 / 음악대학 기악과 (piano); both ids are SNU 'Jonghwa Park' with piano-performance dataset works (2026). A5073331937 (plant science) is another person.",
+  "aliases": [
+   "Jonghwa Park"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Jonghwa Park",
+   "why": "The census lists the person in Hangul only (박종화); the stored faculty list gives the Latin name 'Jonghwa Park', and the bound works are bylined 'Jonghwa Park', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "박종화 Professor 박종화 사이트로 이동 Jonghwa Park 피아노 음악대학 기악과 pjh@snu.ac.kr More 박진수 Professor 박진수 사이트로 이동 J"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7162420198",
+     "sha256": "404fd0a3049b5869aa1209abaee3ce71c82e7a81fe3d382685c8009f5962c65a",
+     "quote": "Park, Jonghwa | Seoul National University , Seoul , South Korea"
+    }
+   ]
+  }
  },
  "박진수": {
   "home_department": "Department of Business Administration",
@@ -1310,7 +1910,55 @@
     "quote": "박현애 / 교수 간호정보 표준화 간호대학 간호학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 간호대학 간호학과 (Department of Nursing), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 간호대학 간호학과 (Department of Nursing), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5014541443",
+   "https://openalex.org/A5113564237"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4413040237",
+    "sha256": "bf4e3a2c2cdc1221a158c827dbb8c267aba517b53b232665955de2f4a2b5c527",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyeoun-Ae Park | Seoul National University, Seoul, Republic of Korea",
+    "observed": "2025-08-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 42
+   },
+   {
+    "url": "https://api.openalex.org/works/W7128364279",
+    "sha256": "5ed2cb8249739ad4f5966c2f60df8c7e8397d83ec0e49cb3a35ee259f845a0a3",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyeoun-Ae Park | College of Nursing, Seoul National University, Seoul, Korea",
+    "observed": "2026-01-31",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 9
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5014541443 'Hyeoun-Ae Park', 72 Seoul National University works 2016-2025 in the sweep, e.g. 'Data Harmonization for Multiple Follow-up Studies of Community-Based Korean Genome Epidemi' (2025) bylined Seoul National University, Seoul, Republic of Korea; A5113564237 'Hyeoun-Ae Park', 1 Seoul National University works 2026-2026 in the sweep, e.g. 'Educational Needs and Level of Knowledge in Standard Healthcare Terminology Use in Korea: ' (2026) bylined College of Nursing, Seoul National University, Seoul, Korea. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '박현애 Professor 박현애 사이트로 이동 Hyeoun-Ae Park 간호정보 표준화 간호대학 간호학과 hapark@snu.ac.kr More 서봉원 Professor 서봉원'; the list gives 간호정보 표준화 / 간호대학; both ids are bylined College of Nursing, SNU.",
+  "aliases": [
+   "Hyeoun-Ae Park"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Hyeoun-Ae Park",
+   "why": "The census lists the person in Hangul only (박현애); the stored faculty list gives the Latin name 'Hyeoun-Ae Park', and the bound works are bylined 'Hyeoun-Ae Park', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "박현애 Professor 박현애 사이트로 이동 Hyeoun-Ae Park 간호정보 표준화 간호대학 간호학과 hapark@snu.ac.kr More 서봉원 Professor 서봉원"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4413040237",
+     "sha256": "bf4e3a2c2cdc1221a158c827dbb8c267aba517b53b232665955de2f4a2b5c527",
+     "quote": "Hyeoun-Ae Park | Seoul National University, Seoul, Republic of Korea"
+    }
+   ]
+  }
  },
  "서봉원 [AIP+GSDS source fbabdadd2124]": {
   "home_department": "Graduate School of Convergence Science and Technology",
@@ -1394,7 +2042,66 @@
     "quote": "성제경 / 교수 발생유전학 수의과대학 수의학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 수의과대학 수의학과 (Department of Veterinary Medicine), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 수의과대학 수의학과 (Department of Veterinary Medicine), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5057807816",
+   "https://openalex.org/A5067205978",
+   "https://openalex.org/A5016687190"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7127734363",
+    "sha256": "2cb7ac4866a3a245ce3c9ca67dfcd4b694b91f6fa3a1b07dd6102c73ba06ab4f",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Je Kyung Seong | Korea Model Animal Priority Center, Seoul National University, Seoul 08826, Republic of Korea; Laboratory of Developmental Biology and Genomics, Research Institute for Veterinary Science, and BK21 PLUS Program for Creative Veterinary Science Research, College of Veterinary Medicine, Seoul National University, Seoul 08826, Republic of Korea; Interdisciplinary Program in Bioinformat",
+    "observed": "2026-02-04",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 9
+   },
+   {
+    "url": "https://api.openalex.org/works/W7221468314",
+    "sha256": "189c3eb61c8b971e1f6ed0a0010c9c9c4d75f847f2e180653c7bbb0cd21cbb1d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Je Kyung Seong | BIO-MAX Institute, Seoul National University, Seoul, Republic of Korea; Interdisciplinary Program for Bioinformatics, Seoul National University, Seoul, Republic of Korea; Korea Model Animal Priority Center (KMPC), Seoul National University, Seoul, Republic of Korea; Laboratory of Developmental Biology and Genomics, Research Institute for Veterinary Science, and BK 21 PLUS Program ",
+    "observed": "2026-10-11",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 72
+   },
+   {
+    "url": "https://api.openalex.org/works/W7123371125",
+    "sha256": "7a080740aea80cfa12e7fc5af47c539a364eb2f889a2711fa646afa39d899c9b",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Je-Kyung Seong | Seoul National University",
+    "observed": "2026-01-12",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 3
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5057807816 'Je Kyung Seong', 261 Seoul National University works 2016-2026 in the sweep, e.g. 'Protocol for non-invasive delivery of CRISPR RNPs via virus-like particles for mouse model' (2026) bylined Korea Model Animal Priority Center, Seoul National University, Seoul 08826, Republic of Korea; Laboratory of D; A5067205978 'Je Kyung Seong', 4 Seoul National University works 2024-2026 in the sweep, e.g. 'Lymphocyte-predominant inflammation refines lung histopathology scoring in preclinical res' (2026) bylined BIO-MAX Institute, Seoul National University, Seoul, Republic of Korea; Interdisciplinary Program for Bioinfor; A5016687190 'Je-Kyung Seong', 1 Seoul National University works 2026-2026 in the sweep, e.g. 'Pharmacological intervention targeting neuroimmune axis in the aging hypothalamus prevents' (2026) bylined Seoul National University. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '성제경 Professor 성제경 사이트로 이동 Je Kyung Seong 발생유전학 수의과대학 수의학과 snumouse@snu.ac.kr More 송인성 Professor 송인성'; the list gives 발생유전학 / 수의과대학 (Veterinary Medicine); the ids are SNU 'Je Kyung Seong' (main id bylined the veterinary developmental-biology laboratory).",
+  "aliases": [
+   "Je Kyung Seong"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Je Kyung Seong",
+   "why": "The census lists the person in Hangul only (성제경); the stored faculty list gives the Latin name 'Je Kyung Seong', and the bound works are bylined 'Je Kyung Seong', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "성제경 Professor 성제경 사이트로 이동 Je Kyung Seong 발생유전학 수의과대학 수의학과 snumouse@snu.ac.kr More 송인성 Professor 송인성"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7127734363",
+     "sha256": "2cb7ac4866a3a245ce3c9ca67dfcd4b694b91f6fa3a1b07dd6102c73ba06ab4f",
+     "quote": "Je Kyung Seong | Korea Model Animal Priority Center, Seoul National University, Seoul 08826, Republic of Korea; Laboratory of Developmental Biology and Genomics, Research Institute for Veterinary Science, and BK21 PLUS Program for Creative Veterinary Science Research, College of Veterinary Medicine, Seoul National University, Seoul 08826, Republic of Korea; Interdisciplinary Program in Bioinformat"
+    }
+   ]
+  }
  },
  "송인성": {
   "home_department": "Graduate School of Business",
@@ -1408,7 +2115,44 @@
     "quote": "송인성 / 교수 Consumer Purchase Behaviors 경영전문대학원 경영학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 경영전문대학원 경영학과 (Graduate School of Business), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 경영전문대학원 경영학과 (Graduate School of Business), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5049975188"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3174700694",
+    "sha256": "b82d24bbc88e794ac6f1b98199032d22704705fa480c7c0ee3e8b474a18fdc14",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Inseong Song | Graduate School of Business, Seoul National University, Seoul, Republic of Korea",
+    "observed": "2021-06-28",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2021,
+    "source_page": 32
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5049975188 'Inseong Song', 2 Seoul National University works 2020-2021 in the sweep, e.g. 'From intuition to intelligence: a text mining–based approach for movies' green-lighting pr' (2021) bylined Graduate School of Business, Seoul National University, Seoul, Republic of Korea. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '송인성 Professor 송인성 사이트로 이동 Inseong Song Consumer Purchase Behaviors 경영전문대학원 경영학과 isong@snu.ac.kr Mo'; the list gives Consumer Purchase Behaviors / 경영전문대학원; the id is the SNU 'Inseong Song' with a consumer-verification and deceptive-advertising work. A5002839275 ('Insung Song', public health) is another person.",
+  "aliases": [
+   "Inseong Song"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Inseong Song",
+   "why": "The census lists the person in Hangul only (송인성); the stored faculty list gives the Latin name 'Inseong Song', and the bound works are bylined 'Inseong Song', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "송인성 Professor 송인성 사이트로 이동 Inseong Song Consumer Purchase Behaviors 경영전문대학원 경영학과 isong@snu.ac.kr Mo"
+    },
+    {
+     "url": "https://api.openalex.org/works/W3174700694",
+     "sha256": "b82d24bbc88e794ac6f1b98199032d22704705fa480c7c0ee3e8b474a18fdc14",
+     "quote": "Inseong Song | Graduate School of Business, Seoul National University, Seoul, Republic of Korea"
+    }
+   ]
+  }
  },
  "송준호": {
   "home_department": "Department of Civil and Environmental Engineering",
@@ -1487,7 +2231,55 @@
     "quote": "오정석 / 교수 Business Analytics 경영대학 경영학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names 경영대학 경영학과 (Business Analytics); the ECE 오정석 roster row is a different person matched only through the shared Korean spelling."
+  "why_home_department": "The GSDS collaborating-faculty card names 경영대학 경영학과 (Business Analytics); the ECE 오정석 roster row is a different person matched only through the shared Korean spelling.",
+  "openalex": [
+   "https://openalex.org/A5021468100",
+   "https://openalex.org/A5058130698"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3015489657",
+    "sha256": "bf27bdebad023bbe6430c8c171f34f924332157cb611b0b92c80ceb58570f625",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jungsuk Oh | Operations Management Seoul National University  Seoul South Korea; Operations Management, Seoul National University, Seoul, South Korea",
+    "observed": "2020-04-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2020,
+    "source_page": 15
+   },
+   {
+    "url": "https://api.openalex.org/works/W4245475043",
+    "sha256": "ffd8e089db945891eacfa3e989bcc957903afd06b0b42ec2c9ddcbfa2443ebb0",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jungsuk Oh | Seoul National University, South Korea",
+    "observed": "2019-10-10",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2019,
+    "source_page": 65
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5021468100 'Jungsuk Oh', 4 Seoul National University works 2016-2020 in the sweep, e.g. 'Digital transformation of business ecosystems: Evidence from the Korean pop industry' (2020) bylined Operations Management Seoul National University  Seoul South Korea; Operations Management, Seoul National Univ; A5058130698 'Jungsuk Oh', 2 Seoul National University works 2016-2019 in the sweep, e.g. 'A Novel Approach to Managing the Dynamic Nature of Semantic Relatedness' (2019) bylined Seoul National University, South Korea. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '오정석 Professor 오정석 사이트로 이동 Jungsuk Oh Business Analytics 경영대학 경영학과 joh@snu.ac.kr More 윤성로 Profess'; the list gives Business Analytics / 경영대학; both ids are bylined Business School, SNU.",
+  "aliases": [
+   "Jungsuk Oh"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Jungsuk Oh",
+   "why": "The census lists the person in Hangul only (오정석); the stored faculty list gives the Latin name 'Jungsuk Oh', and the bound works are bylined 'Jungsuk Oh', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "오정석 Professor 오정석 사이트로 이동 Jungsuk Oh Business Analytics 경영대학 경영학과 joh@snu.ac.kr More 윤성로 Profess"
+    },
+    {
+     "url": "https://api.openalex.org/works/W3015489657",
+     "sha256": "bf27bdebad023bbe6430c8c171f34f924332157cb611b0b92c80ceb58570f625",
+     "quote": "Jungsuk Oh | Operations Management Seoul National University  Seoul South Korea; Operations Management, Seoul National University, Seoul, South Korea"
+    }
+   ]
+  }
  },
  "이종호": {
   "home_department": "Department of Electrical and Computer Engineering",
@@ -1581,7 +2373,44 @@
     "quote": "장대익 / 교수 진화학 및 과학철학 자유전공학부"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 자유전공학부 (College of Liberal Studies), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 자유전공학부 (College of Liberal Studies), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5023186615"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4294917576",
+    "sha256": "6e647b886d706d21913615f1f386d841446978f1ef4c2f58e82019df05e519a5",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Dayk Jang | Seoul National University, Seoul, South Korea",
+    "observed": "2022-09-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2022,
+    "source_page": 43
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5023186615 'Dayk Jang', 6 Seoul National University works 2017-2022 in the sweep, e.g. 'Experimental and cross-cultural evidence that parenthood and parental care motives increas' (2022) bylined Seoul National University, Seoul, South Korea. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '장대익 Professor 장대익 사이트로 이동 Dayk Jang 진화학 및 과학철학 자유전공학부 djang@snu.ac.kr More 정교민 Associate Profes'; the list gives 진화학 및 과학철학 / 자유전공학부 (College of Liberal Studies); the id is bylined College of Liberal Studies, SNU.",
+  "aliases": [
+   "Dayk Jang"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Dayk Jang",
+   "why": "The census lists the person in Hangul only (장대익); the stored faculty list gives the Latin name 'Dayk Jang', and the bound works are bylined 'Dayk Jang', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "장대익 Professor 장대익 사이트로 이동 Dayk Jang 진화학 및 과학철학 자유전공학부 djang@snu.ac.kr More 정교민 Associate Profes"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4294917576",
+     "sha256": "6e647b886d706d21913615f1f386d841446978f1ef4c2f58e82019df05e519a5",
+     "quote": "Dayk Jang | Seoul National University, Seoul, South Korea"
+    }
+   ]
+  }
  },
  "조성준 [AIP+GSDS source 033b2877affd]": {
   "home_department": "Industrial Engineering",
@@ -1661,7 +2490,44 @@
     "quote": "차석원 / 교수 연료전지, 마이크로/나노 전기화학 시스템 공과대학 기계공학부"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 공과대학 기계공학부 (Department of Mechanical Engineering), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 공과대학 기계공학부 (Department of Mechanical Engineering), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5025353011"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7127303874",
+    "sha256": "d262c9130300a1f8a8587ef7d3e0af98fbb49aa1d9d37ab4046a37522f8db9df",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Suk Won Cha | Department of Mechanical Engineering Seoul National University  Seoul Republic of Korea; Institute of Advance Machines and Design Seoul National University  Seoul South Korea",
+    "observed": "2026-02-03",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 8
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5025353011 'Suk Won Cha', 164 Seoul National University works 2016-2026 in the sweep, e.g. 'Enhancing Active Surface Area and Gas Diffusion Properties of Low‐Temperature Solid Oxide ' (2026) bylined Department of Mechanical Engineering Seoul National University  Seoul Republic of Korea; Institute of Advance . The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '차석원 Professor 차석원 사이트로 이동 Suk Won Cha 연료전지, 마이크로/나노 전기화학 시스템 공과대학 기계공학부 swcha@snu.ac.kr More Javi'; the list gives 연료전지, 마이크로/나노 전기화학 시스템 / 공과대학 기계공학부; the id is SNU 'Suk Won Cha' with fuel-cell works.",
+  "aliases": [
+   "Suk Won Cha"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Suk Won Cha",
+   "why": "The census lists the person in Hangul only (차석원); the stored faculty list gives the Latin name 'Suk Won Cha', and the bound works are bylined 'Suk Won Cha', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "차석원 Professor 차석원 사이트로 이동 Suk Won Cha 연료전지, 마이크로/나노 전기화학 시스템 공과대학 기계공학부 swcha@snu.ac.kr More Javi"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7127303874",
+     "sha256": "d262c9130300a1f8a8587ef7d3e0af98fbb49aa1d9d37ab4046a37522f8db9df",
+     "quote": "Suk Won Cha | Department of Mechanical Engineering Seoul National University  Seoul Republic of Korea; Institute of Advance Machines and Design Seoul National University  Seoul South Korea"
+    }
+   ]
+  }
  },
  "Javier Cha": {
   "home_department": "College of Liberal Studies",
@@ -1855,7 +2721,9 @@
     "quote": "한경구 / 교수 인류학 및 일본 연구 자유전공학부"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 자유전공학부 (College of Liberal Studies), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 자유전공학부 (College of Liberal Studies), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "no_identity": true,
+  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Gyong-Gu Han' / 'Kyung-Koo Han' / 'Kyunggu Han' and other romanizations. The stored GSDS faculty list gives 'Gyong-Gu Han, 자유전공학부, 인류학 및 일본 연구' (anthropology and Japan studies, College of Liberal Studies); the sweep has no SNU author of the name. No paper is attributed."
  },
  "한규섭": {
   "home_department": "Department of Communication",
@@ -1869,7 +2737,45 @@
     "quote": "한규섭 / 부교수 정치커뮤니케이션 사회과학대학 언론정보학과"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 사회과학대학 언론정보학과 (Department of Communication), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit)."
+  "why_home_department": "The GSDS collaborating-faculty card names the academic unit 사회과학대학 언론정보학과 (Department of Communication), not GSDS; GSDS is the collaborating program (homes audit fail 2026-12-04: the accepted row substituted GSDS for the stated unit).",
+  "openalex": [
+   "https://openalex.org/A5113454191"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4392697297",
+    "sha256": "7ea279dcb26b64e1271296b13ecc4792e6a8b5e6f84c293f6ba75b64ba040ded",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kyu Sup Hahn | SNU, Republic of Korea",
+    "observed": "2024-03-12",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2024,
+    "source_page": 12
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5113454191 'Kyu Sup Hahn', 13 Seoul National University works 2017-2024 in the sweep, e.g. 'North Korean refugees’ implicit bias against South Korea predicts market earnings' (2024) bylined SNU, Republic of Korea. The stored faculty list https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/ (sha256 c8565e456b01…) gives '한규섭 Professor 한규섭 사이트로 이동 Kyusup Hahn 정치커뮤니케이션 사회과학대학 언론정보학과 kyuhahn@snu.ac.kr More 개인정보처리방침 오시는'; the list gives 정치커뮤니케이션 / 언론정보학과; the id is SNU 'Kyu S. Hahn' / 'Kyu Sup Hahn' with Korean political-communication works.",
+  "aliases": [
+   "Kyu S. Hahn",
+   "Kyu Sup Hahn"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Kyu S. Hahn",
+   "why": "The census lists the person in Hangul only (한규섭); the stored faculty list gives the Latin name 'Kyusup Hahn', and the bound works are bylined 'Kyu S. Hahn', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+     "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+     "quote": "한규섭 Professor 한규섭 사이트로 이동 Kyusup Hahn 정치커뮤니케이션 사회과학대학 언론정보학과 kyuhahn@snu.ac.kr More 개인정보처리방침 오시는"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4392697297",
+     "sha256": "7ea279dcb26b64e1271296b13ecc4792e6a8b5e6f84c293f6ba75b64ba040ded",
+     "quote": "Kyu Sup Hahn | SNU, Republic of Korea"
+    }
+   ]
+  }
  },
  "Gyuweon Jung": {
   "home_department": "Department of Electrical and Computer Engineering",
@@ -2226,7 +3132,55 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('현재 서울대학교 공과대학 건축학과 정교수'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5102020773",
+   "https://openalex.org/A5146920469"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7123575249",
+    "sha256": "046263449be5c0a8a2da0b501c486813bd4a775f095b390f5f4a07617b4f61bb",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Thomas H.-K. Kang | Department of Architecture and Architectural Engineering, Seoul National University, Seoul, 08826, Republic of Korea 2 Department of Architectural Engineering, Gyeongsang National University, Jinju, 52828, Republic of Korea",
+    "observed": "2026-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 4
+   },
+   {
+    "url": "https://api.openalex.org/works/W7161632785",
+    "sha256": "f9c53066b3ffeeb69fa6488b6c0a71b7d7a0d728f9cf5c805a2c50520b945b1c",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Thomas H.-K. Kang | Department of Architecture & Architectural Engineering, College of Engineering, Seoul National University, Seoul, 08826, Korea",
+    "observed": "2026-05-19",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 34
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5102020773 'Thomas H.-K. Kang', 82 Seoul National University works 2016-2026 in the sweep, e.g. 'Effect of Sheath Modeling on Unbonded Post-Tensioned Concrete under Blast Loads' (2026) bylined Department of Architecture and Architectural Engineering, Seoul National University, Seoul, 08826, Republic of; A5146920469 'Thomas H.-K. Kang', 1 Seoul National University works 2026-2026 in the sweep, e.g. 'Quantum-enabled construction (QEC): A framework of quantum technology in construction and ' (2026) bylined Department of Architecture & Architectural Engineering, College of Engineering, Seoul National University, Seo. The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '강현구 교수 강현구 사이트로 이동 Thomas Kang 전공스마트 공법 및 구조, 머신러닝 응용 연락처02-880-1573 이메일tkang@snu.ac.kr 상세'; the list gives 스마트 공법 및 구조 (tkang@snu.ac.kr); both ids are 'Thomas H.-K. Kang' bylined Department of Architecture and Architectural Engineering, SNU (structural-engineering works).",
+  "aliases": [
+   "Thomas H.-K. Kang"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Thomas H.-K. Kang",
+   "why": "The census lists the person in Hangul only (강현구); the stored faculty list gives the Latin name 'Thomas Kang', and the bound works are bylined 'Thomas H.-K. Kang', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "강현구 교수 강현구 사이트로 이동 Thomas Kang 전공스마트 공법 및 구조, 머신러닝 응용 연락처02-880-1573 이메일tkang@snu.ac.kr 상세"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7123575249",
+     "sha256": "046263449be5c0a8a2da0b501c486813bd4a775f095b390f5f4a07617b4f61bb",
+     "quote": "Thomas H.-K. Kang | Department of Architecture and Architectural Engineering, Seoul National University, Seoul, 08826, Republic of Korea 2 Department of Architectural Engineering, Gyeongsang National University, Jinju, 52828, Republic of Korea"
+    }
+   ]
+  }
  },
  "고학수": {
   "home_department": "School of Law",
@@ -2843,7 +3797,55 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('서울대 심리학과 부교수'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5044795146",
+   "https://openalex.org/A5110898732"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4415823290",
+    "sha256": "a941c22147b11505570888d24cd296a14590aed2376f623697d19104426037ff",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Woo-Young Ahn | AI Institute, Seoul National University , Seoul ,; Department of Brain and Cognitive Sciences, Seoul National University , Seoul ,; Department of Psychology, Seoul National University , Seoul 08826 ,",
+    "observed": "2026-04-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 0
+   },
+   {
+    "url": "https://api.openalex.org/works/W4310951378",
+    "sha256": "63c34488cfc7bd7f5a8f931170fe5b6828a50844cc27d068224abe6fa09791d2",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Woo Young Ahn | Department of Psychology Seoul National University  Seoul Korea; Department of Psychology, Seoul National University, Seoul, Korea",
+    "observed": "2022-12-08",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2022,
+    "source_page": 59
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5044795146 'Woo-Young Ahn', 74 Seoul National University works 2017-2026 in the sweep, e.g. 'Decomposing the neurocomputational mechanisms of deontological moral preferences' (2026) bylined AI Institute, Seoul National University , Seoul ,; Department of Brain and Cognitive Sciences, Seoul National ; A5110898732 'Woo Young Ahn', 1 Seoul National University works 2022-2022 in the sweep, e.g. 'Coordinated anatomical and functional variability in the human brain during adolescence' (2022) bylined Department of Psychology Seoul National University  Seoul Korea; Department of Psychology, Seoul National Univ. The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '안우영 부교수 안우영 사이트로 이동 Woo-Young Ahn 전공의사결정, 기계학습, 계산뇌과학, 중독 연락처02-880-2538 이메일wahn55@snu.ac.kr'; the list gives 의사결정, 기계학습, 계산뇌과학; both ids are SNU 'Woo-Young Ahn' (one bylined Department of Psychology).",
+  "aliases": [
+   "Woo-Young Ahn"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Woo-Young Ahn",
+   "why": "The census lists the person in Hangul only (안우영); the stored faculty list gives the Latin name 'Woo-Young Ahn', and the bound works are bylined 'Woo-Young Ahn', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "안우영 부교수 안우영 사이트로 이동 Woo-Young Ahn 전공의사결정, 기계학습, 계산뇌과학, 중독 연락처02-880-2538 이메일wahn55@snu.ac.kr"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4415823290",
+     "sha256": "a941c22147b11505570888d24cd296a14590aed2376f623697d19104426037ff",
+     "quote": "Woo-Young Ahn | AI Institute, Seoul National University , Seoul ,; Department of Brain and Cognitive Sciences, Seoul National University , Seoul ,; Department of Psychology, Seoul National University , Seoul 08826 ,"
+    }
+   ]
+  }
  },
  "원중호": {
   "home_department": "Statistics",
@@ -3018,7 +4020,44 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2005-현재 Assistant/Associate/Full Professor, Seoul National University College of Medicine'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5100411630"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7126263712",
+    "sha256": "787390c5f64d53220cc8878301a2ca32ec1d410036af3f785645f4f4823212db",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jae Sung Lee | Interdisciplinary Program in Bioengineering, Seoul National University Graduate School, Seoul, South Korea; Integrated Major in Innovative Medical Science, Seoul National Graduate School, Seoul, South Korea; Department of Nuclear Medicine, Seoul National University College of Medicine, Seoul, South Korea; Brightonix Imaging Inc., Seoul, South Korea. Electronic address: jaes@snu.ac.k",
+    "observed": "2026-01-30",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 8
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100411630 'Jae Sung Lee', 180 Seoul National University works 2016-2026 in the sweep, e.g. 'Evaluating AI-aided approaches for 18F-FDG PET quantification: Indirect synthetic MR-based' (2026) bylined Interdisciplinary Program in Bioengineering, Seoul National University Graduate School, Seoul, South Korea; In. The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '이재성 교수 이재성 사이트로 이동 Jae Sung Lee 전공의료영상, 의료 인공지능 연락처02-2072-2938 이메일jaes@snu.ac.kr 상세보기 이재욱'; the list gives 의료영상, 의료 인공지능 (medical imaging); the id is SNU 'Jae Sung Lee' with PET and medical-imaging works.",
+  "aliases": [
+   "Jae Sung Lee"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Jae Sung Lee",
+   "why": "The census lists the person in Hangul only (이재성); the stored faculty list gives the Latin name 'Jae Sung Lee', and the bound works are bylined 'Jae Sung Lee', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "이재성 교수 이재성 사이트로 이동 Jae Sung Lee 전공의료영상, 의료 인공지능 연락처02-2072-2938 이메일jaes@snu.ac.kr 상세보기 이재욱"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7126263712",
+     "sha256": "787390c5f64d53220cc8878301a2ca32ec1d410036af3f785645f4f4823212db",
+     "quote": "Jae Sung Lee | Interdisciplinary Program in Bioengineering, Seoul National University Graduate School, Seoul, South Korea; Integrated Major in Innovative Medical Science, Seoul National Graduate School, Seoul, South Korea; Department of Nuclear Medicine, Seoul National University College of Medicine, Seoul, South Korea; Brightonix Imaging Inc., Seoul, South Korea. Electronic address: jaes@snu.ac.k"
+    }
+   ]
+  }
  },
  "JAEWOOK LEE [AIP finance]": {
   "home_department": "Industrial Engineering",
@@ -3351,7 +4390,44 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('현재 서울대학교 철학과 부교수'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5076296705"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7123824163",
+    "sha256": "4615bde55d9a9823fd64625a3bb99bcbe0a01e532001a0a39119890e8960fc3a",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyunseop Kim | Independent; Seoul National University; Seoul National University, Kwanak-gu, Seoul, 151-742, Korea, Republic of (South Korea)",
+    "observed": "2026-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 4
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5076296705 'Hyunseop Kim', 5 Seoul National University works 2016-2026 in the sweep, e.g. 'Honesty in Relating to those who Overly Anthropomorphize Large Language Models' (2026) bylined Independent; Seoul National University; Seoul National University, Kwanak-gu, Seoul, 151-742, Korea, Republic . The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '김현섭 부교수 김현섭 사이트로 이동 Hyunseop Kim 전공윤리학, 정치철학, 법철학 주소72-617 연락처880-6222 이메일h.kim@snu.ac.kr 상세'; the list gives 윤리학, 정치철학, 법철학 (ethics); the id is SNU 'Hyunseop Kim' with ethics works ('The Non-Identity Problem and the Ethics of Future People').",
+  "aliases": [
+   "Hyunseop Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Hyunseop Kim",
+   "why": "The census lists the person in Hangul only (김현섭); the stored faculty list gives the Latin name 'Hyunseop Kim', and the bound works are bylined 'Hyunseop Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "김현섭 부교수 김현섭 사이트로 이동 Hyunseop Kim 전공윤리학, 정치철학, 법철학 주소72-617 연락처880-6222 이메일h.kim@snu.ac.kr 상세"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7123824163",
+     "sha256": "4615bde55d9a9823fd64625a3bb99bcbe0a01e532001a0a39119890e8960fc3a",
+     "quote": "Hyunseop Kim | Independent; Seoul National University; Seoul National University, Kwanak-gu, Seoul, 151-742, Korea, Republic of (South Korea)"
+    }
+   ]
+  }
  },
  "김현제": {
   "home_department": "Biomedical Sciences",
@@ -3365,7 +4441,66 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2023 서울대학교 대학원 의과학과 조교수'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5090549426",
+   "https://openalex.org/A5102019016",
+   "https://openalex.org/A5143762115"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4417076491",
+    "sha256": "009c132399aaa0aef0283bd32f2da1290a7e0c90519b6adb619734556d153986",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyun Je Kim | Department of Biomedical Sciences, Seoul National University Graduate School, Seoul, Korea; Department of Dermatology, Seoul National University Hospital, Seoul, Korea; Department of Microbiology and Immunology, Seoul National University College of Medicine, Seoul, Korea",
+    "observed": "2026-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 1
+   },
+   {
+    "url": "https://api.openalex.org/works/W7133545372",
+    "sha256": "850ee633e61195bc19ec252d2e6a92209ab2f78d9470d4f935ecfc9560ced105",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyun Je Kim | Department of Biomedical Sciences, Seoul National University College of Medicine, Seoul, South Korea; Department of Microbiology and Immunology, Seoul National University College of Medicine, Seoul, South Korea",
+    "observed": "2026-03-04",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 15
+   },
+   {
+    "url": "https://api.openalex.org/works/W7171501248",
+    "sha256": "a5c21ef9a42abf2fcfe102e828609c9383be436999b5527ecca8fc08749cae5e",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyun Je Kim | Seoul National University",
+    "observed": "2026-07-28",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 53
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5090549426 'Hyun Je Kim', 47 Seoul National University works 2022-2026 in the sweep, e.g. 'High-Dimensional Profiling of Circulating Dendritic Cells and Monocytes in Atopic Dermatit' (2026) bylined Department of Biomedical Sciences, Seoul National University Graduate School, Seoul, Korea; Department of Derm; A5102019016 'Hyun Je Kim', 60 Seoul National University works 2016-2026 in the sweep, e.g. 'Systemic Proteome Profiling to Differentiate Primary Glomerular Diseases' (2026) bylined Department of Biomedical Sciences, Seoul National University College of Medicine, Seoul, South Korea; Departme; A5143762115 'Hyun Je Kim', 3 Seoul National University works 2026-2026 in the sweep, e.g. 'Mapping immune landscapes and immunopathomechanisms of inflammatory skin diseases through ' (2026) bylined Seoul National University. The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '김현제 조교수 김현제 사이트로 이동 Hyun Je Kim 전공면역학, 피부과학, 오믹스 연락처740-8307 이메일tte9801@snu.ac.kr 상세보기 김현진'; the list gives 면역학, 피부과학, 오믹스 (immunology, dermatology); the ids are SNU College of Medicine / Biomedical Sciences 'Hyun Je Kim' with immunology and inflammatory-skin works.",
+  "aliases": [
+   "Hyun Je Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Hyun Je Kim",
+   "why": "The census lists the person in Hangul only (김현제); the stored faculty list gives the Latin name 'Hyun Je Kim', and the bound works are bylined 'Hyun Je Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "김현제 조교수 김현제 사이트로 이동 Hyun Je Kim 전공면역학, 피부과학, 오믹스 연락처740-8307 이메일tte9801@snu.ac.kr 상세보기 김현진"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4417076491",
+     "sha256": "009c132399aaa0aef0283bd32f2da1290a7e0c90519b6adb619734556d153986",
+     "quote": "Hyun Je Kim | Department of Biomedical Sciences, Seoul National University Graduate School, Seoul, Korea; Department of Dermatology, Seoul National University Hospital, Seoul, Korea; Department of Microbiology and Immunology, Seoul National University College of Medicine, Seoul, Korea"
+    }
+   ]
+  }
  },
  "박상철": {
   "home_department": "School of Law",
@@ -3379,7 +4514,55 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2020-현재 Assistant Professor, Seoul National University School of Law'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5101990096",
+   "https://openalex.org/A5012293398"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3084345047",
+    "sha256": "d08c8213033bfd386beef784d7053aca29f468e51c89b55146e9bd77c288d222",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sangchul Park | Seoul National University, Seoul, the Republic of Korea; Seoul National University, Seoul, The Republic of Korea",
+    "observed": "2020-09-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2020,
+    "source_page": 43
+   },
+   {
+    "url": "https://api.openalex.org/works/W4415899585",
+    "sha256": "d0679d732e9bc4e2c56d3d2dfc85d87ff8bcc86307253e22a407a4c1fed69509",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sangchul Park | School of Law, Seoul National University, 1 Gwanak-ro, Gwanak-gu, Seoul, 08826, Republic of Korea",
+    "observed": "2025-11-05",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 60
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101990096 'Sangchul Park', 2 Seoul National University works 2020-2020 in the sweep, e.g. 'Machine Learning and Law and Economics: A Preliminary Overview' (2020) bylined Seoul National University, Seoul, the Republic of Korea; Seoul National University, Seoul, The Republic of Kor; A5012293398 'Sangchul Park', 2 Seoul National University works 2021-2025 in the sweep, e.g. 'Privacy disclosure to large language models: A large-scale study on awareness, benefits, a' (2025) bylined School of Law, Seoul National University, 1 Gwanak-ro, Gwanak-gu, Seoul, 08826, Republic of Korea. The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '박상철 조교수 박상철 사이트로 이동 SANGCHUL PARK 전공정보통신법 주소17-306 연락처880-4137 이메일parks@snu.ac.kr 상세보기 박재식 학생'; the list gives 정보통신법 (information and communications law); both ids are SNU 'Sangchul Park' with law-and-technology works (machine learning and law and economics; privacy and contact tracing).",
+  "aliases": [
+   "Sangchul Park"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Sangchul Park",
+   "why": "The census lists the person in Hangul only (박상철); the stored faculty list gives the Latin name 'SANGCHUL PARK', and the bound works are bylined 'Sangchul Park', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "박상철 조교수 박상철 사이트로 이동 SANGCHUL PARK 전공정보통신법 주소17-306 연락처880-4137 이메일parks@snu.ac.kr 상세보기 박재식 학생"
+    },
+    {
+     "url": "https://api.openalex.org/works/W3084345047",
+     "sha256": "d08c8213033bfd386beef784d7053aca29f468e51c89b55146e9bd77c288d222",
+     "quote": "Sangchul Park | Seoul National University, Seoul, the Republic of Korea; Seoul National University, Seoul, The Republic of Korea"
+    }
+   ]
+  }
  },
  "이은주": {
   "home_department": "Communication",
@@ -3541,7 +4724,44 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2023 – Present Assistant Professor, Department of Statistics, Seoul National University'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5100451466"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7211888011",
+    "sha256": "625f68fdd9f3a3ad96cfad581ac2a5f029f747c0038ae71aa05f1561ab0b7b4c",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kim, Jisu | Department of Statistics , Seoul National University",
+    "observed": "2026-09-04",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 63
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100451466 'Kim, Jisu', 3 Seoul National University works 2023-2026 in the sweep, e.g. 'Minimax Lower Bound for Estimating Diffusion-based Local Intrinsic Dimension' (2026) bylined Department of Statistics , Seoul National University. The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '김지수 조교수 김지수 사이트로 이동 Jisu KIM 전공위상자료분석, 기계학습이론 연락처02-880-6551 이메일jkim82133@snu.ac.kr 상세보기'; the list gives 위상자료분석, 기계학습이론 (topological data analysis); the id is SNU 'Jisu Kim' with 'On the estimation of persistence intensity functions…' (topological data analysis).",
+  "aliases": [
+   "Jisu Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Jisu Kim",
+   "why": "The census lists the person in Hangul only (김지수); the stored faculty list gives the Latin name 'Jisu KIM', and the bound works are bylined 'Jisu Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "김지수 조교수 김지수 사이트로 이동 Jisu KIM 전공위상자료분석, 기계학습이론 연락처02-880-6551 이메일jkim82133@snu.ac.kr 상세보기"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7211888011",
+     "sha256": "625f68fdd9f3a3ad96cfad581ac2a5f029f747c0038ae71aa05f1561ab0b7b4c",
+     "quote": "Kim, Jisu | Department of Statistics , Seoul National University"
+    }
+   ]
+  }
  },
  "임종우": {
   "home_department": "Mechanical Engineering",
@@ -3620,7 +4840,44 @@
   "why_home_department": "The School of Biological Sciences lab page states the current SNU appointment ('2019-현재 교수, 서울대학교 생명과학부'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5027374744"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7134126703",
+    "sha256": "3bc814917034daf1f0423bd98ab569a0a6663e7ea6a2340212c0dc35a5663bff",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Daehee Hwang | School of Biological Sciences Seoul National University  Seoul 08826 Korea",
+    "observed": "2026-03-06",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 16
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5027374744 'Daehee Hwang', 124 Seoul National University works 2019-2026 in the sweep, e.g. 'Chaperonin‐mediated winter cold response via circadian clock components in Arabidopsis' (2026) bylined School of Biological Sciences Seoul National University  Seoul 08826 Korea. The stored faculty list https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 a3ff907b9137…) gives '황대희 교수 황대희 사이트로 이동 Daehee Hwang 전공시스템생물학 연락처02-880-7522 이메일daehee@snu.ac.kr 상세보기 황승원 교수 황승원'; the list gives 시스템생물학 (systems biology); the id is SNU 'Daehee Hwang', the only SNU author of the name.",
+  "aliases": [
+   "Daehee Hwang"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Daehee Hwang",
+   "why": "The census lists the person in Hangul only (황대희); the stored faculty list gives the Latin name 'Daehee Hwang', and the bound works are bylined 'Daehee Hwang', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241006153307id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "a3ff907b91371fb126b9e88348cfe326b15eae7b8b49464d05817c953031e67b",
+     "quote": "황대희 교수 황대희 사이트로 이동 Daehee Hwang 전공시스템생물학 연락처02-880-7522 이메일daehee@snu.ac.kr 상세보기 황승원 교수 황승원"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7134126703",
+     "sha256": "3bc814917034daf1f0423bd98ab569a0a6663e7ea6a2340212c0dc35a5663bff",
+     "quote": "Daehee Hwang | School of Biological Sciences Seoul National University  Seoul 08826 Korea"
+    }
+   ]
+  }
  },
  "강필성": {
   "home_department": "Industrial Engineering",
@@ -3769,7 +5026,44 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2021 – 현재 서울대학교 융합과학기술대학원, 부교수'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5083063825"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7127350480",
+    "sha256": "944625517f4d620efff89cc3d2aa3fe20f5815fd80e5497228dd1e6ed3c8dd7d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kyuhan Lee | Department of Applied Bioengineering, Graduate School of Convergence Science and Technology, Seoul National University, Seoul, 08826, Republic of Korea",
+    "observed": "2026-02-03",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 8
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5083063825 'Kyuhan Lee', 17 Seoul National University works 2023-2026 in the sweep, e.g. 'Water microdroplet platforms for sustainable, reagent-free viral disinfection' (2026) bylined Department of Applied Bioengineering, Graduate School of Convergence Science and Technology, Seoul National Un. The stored 2026 GSAI faculty list https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 781d7845a719…) gives '이재규 부교수 이재규 사이트로 이동 Jae Kyoo Lee 전공바이오공학, 생물물리, 인공지능 이용 질환 예측 및 진단 연락처031-888-9136 이메일jaekle'; the id is bylined Department of Applied Bioengineering, SNU Graduate School of Convergence Science and Technology (bioengineering works), the only SNU author of the name.",
+  "aliases": [
+   "Jae Kyoo Lee"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Jae Kyoo Lee",
+   "why": "The census lists the person in Hangul only (이재규); the stored GSAI faculty list gives the Latin name 'Jae Kyoo Lee', and the bound works are bylined 'Jae Kyoo Lee', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "781d7845a7195676c9da6865317a3e2c56e7b6565b26ecb79b79357e8b83359e",
+     "quote": "이재규 부교수 이재규 사이트로 이동 Jae Kyoo Lee 전공바이오공학, 생물물리, 인공지능 이용 질환 예측 및 진단 연락처031-888-9136 이메일jaekle"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7127350480",
+     "sha256": "944625517f4d620efff89cc3d2aa3fe20f5815fd80e5497228dd1e6ed3c8dd7d",
+     "quote": "Kyuhan Lee | Department of Applied Bioengineering, Graduate School of Convergence Science and Technology, Seoul National University, Seoul, 08826, Republic of Korea"
+    }
+   ]
+  }
  },
  "이형철": {
   "home_department": "Medicine",
@@ -3783,7 +5077,77 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2019 ~ 현재 서울대학교 의과대학 마취통증의학교실 부교수'); the named 교실 is a division of the College of Medicine's Department of Medicine, reported as Medicine. The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5015785293",
+   "https://openalex.org/A5015438629",
+   "https://openalex.org/A5147023726",
+   "https://openalex.org/A5026474928"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7161801665",
+    "sha256": "4e371cb426bf2049f8ebf2a103b6b81ba8793b46d3305787d8fe6f01acb85b3a",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyung-Chul Lee | Department of Anesthesiology and Pain Medicine, Seoul National University Hospital, Seoul National University College of Medicine, Seoul, Republic of Korea",
+    "observed": "2026-05-20",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 34
+   },
+   {
+    "url": "https://api.openalex.org/works/W7127318706",
+    "sha256": "46cccec72a2dd4ff2dcb163d38ad79ee112fd2c035f23966bc296fa80245675d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyung-Chul Lee | Department of Anesthesiology and Pain Medicine, Seoul National University Hospital, Seoul National University College of Medicine, Seoul, Korea; Department of Medicine, Seoul National University College of Medicine, Seoul, Korea. hhoon@snu.ac.kr; Department of Transdisciplinary Medicine, Seoul National University Hospital, Seoul, Korea. hhoon@snu.ac.kr; Healthcare AI Research Inst",
+    "observed": "2026-02-03",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 8
+   },
+   {
+    "url": "https://api.openalex.org/works/W7139035941",
+    "sha256": "bbec4bb60c181b0b62fc50d97c4b0fffa2534451823c9dcb18413fb641ba5b8a",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyung-Chul Lee | Department of Anesthesiology and Pain Medicine, Anesthesia and Pain Research Institute, Yonsei University College of Medicine, Seoul, Republic of Korea. vital@snu.ac.kr; Department of Anesthesiology and Pain Medicine, Seoul National University College of Medicine, Seoul National University Hospital, Seoul, Republic of Korea; Department of Anesthesiology and Pain Medicine, Seoul Na",
+    "observed": "2026-03-20",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 19
+   },
+   {
+    "url": "https://api.openalex.org/works/W7127318706",
+    "sha256": "46cccec72a2dd4ff2dcb163d38ad79ee112fd2c035f23966bc296fa80245675d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyeonhoon Lee | Department of Anesthesiology and Pain Medicine, Seoul National University Hospital, Seoul National University College of Medicine, Seoul, Korea; Department of Medicine, Seoul National University College of Medicine, Seoul, Korea. hhoon@snu.ac.kr; Department of Transdisciplinary Medicine, Seoul National University Hospital, Seoul, Korea. hhoon@snu.ac.kr; Healthcare AI Research Insti",
+    "observed": "2026-02-03",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 8
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5015785293 'Hyung-Chul Lee', 151 Seoul National University works 2016-2026 in the sweep, e.g. 'One-minute oscillometric vs. continuous arterial pressure monitoring for hypotension durin' (2026) bylined Department of Anesthesiology and Pain Medicine, Seoul National University Hospital, Seoul National University ; A5015438629 'Hyung-Chul Lee', 15 Seoul National University works 2020-2026 in the sweep, e.g. 'Comparison of large language models and conventional machine learning in postoperative out' (2026) bylined Department of Anesthesiology and Pain Medicine, Seoul National University Hospital, Seoul National University ; A5147023726 'Hyung-Chul Lee', 5 Seoul National University works 2026-2026 in the sweep, e.g. 'VitalDB Arrhythmia Database: An Anesthesiologist-Validated Large-scale Intraoperative Arrh' (2026) bylined Department of Anesthesiology and Pain Medicine, Anesthesia and Pain Research Institute, Yonsei University Coll; A5026474928 'Hyeonhoon Lee', 46 Seoul National University works 2022-2026 in the sweep, e.g. 'Comparison of large language models and conventional machine learning in postoperative out' (2026) bylined Department of Anesthesiology and Pain Medicine, Seoul National University Hospital, Seoul National University . The stored 2026 GSAI faculty list https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 781d7845a719…) gives '이형철 부교수 이형철 사이트로 이동 Hyung-Chul Lee 전공마취통증의학, 의공학, 의료 인공지능 연락처02-2072-0723 이메일vital@snu.ac.kr 상'; the list gives 마취통증의학, 의공학, 의료 인공지능 (vital@snu.ac.kr); all four ids are bylined Department of Anesthesiology and Pain Medicine, SNU College of Medicine / Hospital (VitalDB and clinical machine-learning works). A5101505487 (agricultural biotechnology) is another person.",
+  "aliases": [
+   "Hyung-Chul Lee"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Hyung-Chul Lee",
+   "why": "The census lists the person in Hangul only (이형철); the stored GSAI faculty list gives the Latin name 'Hyung-Chul Lee', and the bound works are bylined 'Hyung-Chul Lee', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "781d7845a7195676c9da6865317a3e2c56e7b6565b26ecb79b79357e8b83359e",
+     "quote": "이형철 부교수 이형철 사이트로 이동 Hyung-Chul Lee 전공마취통증의학, 의공학, 의료 인공지능 연락처02-2072-0723 이메일vital@snu.ac.kr 상"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7161801665",
+     "sha256": "4e371cb426bf2049f8ebf2a103b6b81ba8793b46d3305787d8fe6f01acb85b3a",
+     "quote": "Hyung-Chul Lee | Department of Anesthesiology and Pain Medicine, Seoul National University Hospital, Seoul National University College of Medicine, Seoul, Republic of Korea"
+    }
+   ]
+  }
  },
  "백민경": {
   "home_department": "Biological Sciences",
@@ -3862,7 +5226,77 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2020.03 – 서울대학교 환경대학원 환경계획학과 부교수'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5031511814",
+   "https://openalex.org/A5119000391",
+   "https://openalex.org/A5135444167",
+   "https://openalex.org/A5158628359"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4415566096",
+    "sha256": "a37ee5e9b140ec45a101333d54a716ef85c79a3648b284a459e1e3f953949c63",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sujong Jeong | Seoul National University (Seoul, Korea, Republic of)",
+    "observed": "2026-05-06",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 0
+   },
+   {
+    "url": "https://api.openalex.org/works/W7123367030",
+    "sha256": "4f55af1ad78889ea9fea2219c06efc62204e9fa4b7b2d6deded3cc827cb853e1",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jeong, Sujong | Department of Environmental Planning, Seoul National University, Seoul, Republic of Korea",
+    "observed": "2026-01-13",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 3
+   },
+   {
+    "url": "https://api.openalex.org/works/W7140081708",
+    "sha256": "a307be3ad448287c4dfea43851ee72d88d2bf70ed877eed916bec93c5350866a",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jeong, Sujong | Department of Environmental Management, Graduate School of Environmental Studies, Seoul National University, Seoul, 08826, Republic of Korea",
+    "observed": "2026-03-23",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 20
+   },
+   {
+    "url": "https://api.openalex.org/works/W7221536017",
+    "sha256": "f2027767657082e1b422caa645102edf24a5eaa6faf4b910bffa5923d0d4decb",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jeong, Sujong | Environmental Planning Institute, Seoul National University, Seoul, 08826, South Korea; Graduate School of Environmental Studies, Seoul National University, Seoul, 08826, South Korea; Interdisciplinary Program in Agricultural and Forest Meteorology, Seoul National University, Seoul, 08826, South Korea",
+    "observed": "2026-10-12",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 73
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5031511814 'Sujong Jeong', 125 Seoul National University works 2018-2026 in the sweep, e.g. 'Methane quantification of LNG gas-fired power plant in Seoul, South Korea' (2026) bylined Seoul National University (Seoul, Korea, Republic of); A5119000391 'Jeong, Sujong', 17 Seoul National University works 2025-2026 in the sweep, e.g. 'Comment on egusphere-2025-5805' (2026) bylined Department of Environmental Planning, Seoul National University, Seoul, Republic of Korea; A5135444167 'Jeong, Sujong', 5 Seoul National University works 2025-2026 in the sweep, e.g. 'Comment on egusphere-2026-371' (2026) bylined Department of Environmental Management, Graduate School of Environmental Studies, Seoul National University, S; A5158628359 'Jeong, Sujong', 2 Seoul National University works 2026-2026 in the sweep, e.g. 'Comment on egusphere-2026-3755' (2026) bylined Environmental Planning Institute, Seoul National University, Seoul, 08826, South Korea; Graduate School of Env. The stored 2026 GSAI faculty list https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 781d7845a719…) gives '정수종 교수 정수종 사이트로 이동 Jeong Sujong 전공기후과학 연락처02-880-5664 이메일sujong@snu.ac.kr 상세보기 정유성 교수 정유성 사'; the list gives 기후과학 (sujong@snu.ac.kr); all four ids are SNU 'Sujong Jeong' bylined the Graduate School of Environmental Studies / Climate Tech Center / Environmental Planning Institute (climate-science works).",
+  "aliases": [
+   "Sujong Jeong"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Sujong Jeong",
+   "why": "The census lists the person in Hangul only (정수종); the stored GSAI faculty list gives the Latin name 'Jeong Sujong', and the bound works are bylined 'Sujong Jeong', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "781d7845a7195676c9da6865317a3e2c56e7b6565b26ecb79b79357e8b83359e",
+     "quote": "정수종 교수 정수종 사이트로 이동 Jeong Sujong 전공기후과학 연락처02-880-5664 이메일sujong@snu.ac.kr 상세보기 정유성 교수 정유성 사"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4415566096",
+     "sha256": "a37ee5e9b140ec45a101333d54a716ef85c79a3648b284a459e1e3f953949c63",
+     "quote": "Sujong Jeong | Seoul National University (Seoul, Korea, Republic of)"
+    }
+   ]
+  }
  },
  "조규진": {
   "home_department": "Mechanical Engineering",
@@ -4083,7 +5517,9 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2023.3 – 현재 서울대학교 바이오시스템공학과 조교수'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "no_identity": true,
+  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Taehyeong Kim' / 'Tae-Hyung Kim' / 'Taehyung Kim'. The stored 2026 GSAI list (https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/) gives 'Taehyeong Kim, 인공지능 및 농업 빅데이터'. The only matching SNU id, A5100707036, mixes Department of Biosystems Engineering works (machine vision for agriculture, this person's field) with a Mathematical Sciences Diophantine-approximation work and an ECE motor-control work, so it is not this person's own; no clean id exists. No paper is attributed."
  },
  "이경분": {
   "home_department": "Medicine",
@@ -4097,7 +5533,79 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2022.3 – 현재 서울대학교 의과대학 병리학교실 부교수'); the named 교실 is a division of the College of Medicine's Department of Medicine, reported as Medicine. The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5066138603",
+   "https://openalex.org/A5035168521",
+   "https://openalex.org/A5112938028",
+   "https://openalex.org/A5110990686"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4395034045",
+    "sha256": "3ee04b154510727ead7aee66692c08f5ec046f1927beb81dcf2d2ea4794c51c9",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "K. L. Lee | Seoul National University Boramae Medical Center, Seoul, Republic of Korea",
+    "observed": "2024-04-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2024,
+    "source_page": 21
+   },
+   {
+    "url": "https://api.openalex.org/works/W4400426384",
+    "sha256": "7768230db9117e331a9e194259858171302abd8cbcd2cc42562d8f03683768bc",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kyoungbun Lee | Department of Pathology, Seoul National University Hospital, Seoul National University College of Medicine, Seoul, Korea",
+    "observed": "2024-07-08",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2024,
+    "source_page": 37
+   },
+   {
+    "url": "https://api.openalex.org/works/W7133538018",
+    "sha256": "04bdf13e44eff1b762b56ca86de3bd13918267d9b02e59d615675ef0f9f67827",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kyung Bun Lee | Seoul National University Hospital",
+    "observed": "2026-03-04",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 15
+   },
+   {
+    "url": "https://api.openalex.org/works/W4380481444",
+    "sha256": "e5c527388d2f8d28fa46127e825258541e2de271993c0374c44b83d16bd09057",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kyungbun LEE | Department of Pathology, Seoul National University College of Medicine, Korea",
+    "observed": "2023-06-08",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2023,
+    "source_page": 29
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5066138603 'K. L. Lee', 6 Seoul National University works 2016-2024 in the sweep, e.g. 'Association of visceral adiposity and sarcopenia with the risk of colorectal adenoma' (2024) bylined Seoul National University Boramae Medical Center, Seoul, Republic of Korea; A5035168521 'Kyoungbun Lee', 36 Seoul National University works 2016-2024 in the sweep, e.g. 'Liquid-based cytology features of pancreatic acinar cell carcinoma: comparison with other ' (2024) bylined Department of Pathology, Seoul National University Hospital, Seoul National University College of Medicine, Se; A5112938028 'Kyung Bun Lee', 3 Seoul National University works 2023-2026 in the sweep, e.g. 'Prediction of tumor regression grade and identification of prognostic factors using CT and' (2026) bylined Seoul National University Hospital; A5110990686 'Kyungbun LEE', 1 Seoul National University works 2023-2023 in the sweep, e.g. 'Optimal timing of surgery after neoadjuvant treatment in borderline resectable pancreatic ' (2023) bylined Department of Pathology, Seoul National University College of Medicine, Korea. The stored 2026 GSAI faculty list https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 781d7845a719…) gives '이경분 부교수 이경분 사이트로 이동 Kyoungbun Lee 전공해부병리학 연락처02-740-8368 이메일azi1003@snu.ac.kr 상세보기 이교구 교수 이교구'; the list gives 해부병리학 (anatomic pathology); all four ids are bylined Department of Pathology, SNU College of Medicine / Hospital. A5078806212 (radiology byline) is left out.",
+  "aliases": [
+   "Kyung Bun Lee",
+   "Kyung-Bun Lee",
+   "Kyoungbun Lee"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Kyung Bun Lee",
+   "why": "The census lists the person in Hangul only (이경분); the stored GSAI faculty list gives the Latin name 'Kyoungbun Lee', and the bound works are bylined 'Kyung Bun Lee', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "781d7845a7195676c9da6865317a3e2c56e7b6565b26ecb79b79357e8b83359e",
+     "quote": "이경분 부교수 이경분 사이트로 이동 Kyoungbun Lee 전공해부병리학 연락처02-740-8368 이메일azi1003@snu.ac.kr 상세보기 이교구 교수 이교구"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4395034045",
+     "sha256": "3ee04b154510727ead7aee66692c08f5ec046f1927beb81dcf2d2ea4794c51c9",
+     "quote": "K. L. Lee | Seoul National University Boramae Medical Center, Seoul, Republic of Korea"
+    }
+   ]
+  }
  },
  "이다빈": {
   "home_department": "Mathematical Sciences",
@@ -4125,7 +5633,44 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2025. 3. ~ 현재 서울대학교 의과대학 영상의학교실, 조교수'); the named 교실 is a division of the College of Medicine's Department of Medicine, reported as Medicine. The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5100436257"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7119523873",
+    "sha256": "4bf4a84001b701cb283336b1f2ee9a351f36b8ae04a3e56dc07f56b230c59f89",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Dongheon Lee | Department of Radiology, Seoul National University College of Medicine, Seoul National University Hospital, Seoul, Republic of Korea; Institute of Medical and Biological Engineering, Seoul National University Medical Research Center, Seoul, Republic of Korea",
+    "observed": "2026-01-08",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 3
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100436257 'Dongheon Lee', 32 Seoul National University works 2018-2026 in the sweep, e.g. 'Hypoxemia prediction in pediatric patients under general anesthesia using machine learning' (2026) bylined Department of Radiology, Seoul National University College of Medicine, Seoul National University Hospital, Se. The stored faculty list https://web.archive.org/web/20260812030257id_/http://bilab.snu.ac.kr/members/director (sha256 00b6f643dad9…) gives '이동헌 Dongheon Lee, Ph.D Assistant Professor Department of Radiology, Seoul Na'; the person's lab page gives Assistant Professor, Department of Radiology, SNU College of Medicine; the id is bylined Department of Radiology, SNU College of Medicine.",
+  "aliases": [
+   "Dongheon Lee"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Dongheon Lee",
+   "why": "The census lists the person in Hangul only (이동헌); the stored faculty list gives the Latin name 'Dongheon Lee', and the bound works are bylined 'Dongheon Lee', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260812030257id_/http://bilab.snu.ac.kr/members/director",
+     "sha256": "00b6f643dad96429f658a568c8fe56abbbfdc31fa2ee91a1bc3ea5e6eb956a80",
+     "quote": "이동헌 Dongheon Lee, Ph.D Assistant Professor Department of Radiology, Seoul Na"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7119523873",
+     "sha256": "4bf4a84001b701cb283336b1f2ee9a351f36b8ae04a3e56dc07f56b230c59f89",
+     "quote": "Dongheon Lee | Department of Radiology, Seoul National University College of Medicine, Seoul National University Hospital, Seoul, Republic of Korea; Institute of Medical and Biological Engineering, Seoul National University Medical Research Center, Seoul, Republic of Korea"
+    }
+   ]
+  }
  },
  "장혜식": {
   "home_department": "Biological Sciences",
@@ -4139,7 +5684,44 @@
   "why_home_department": "The AI program's own profile page (gsai.snu.ac.kr) states the current SNU appointment ('2019 – 현재 서울대학교 생명과학부 조교수'). The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5073947704"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7152133609",
+    "sha256": "6f548145a19c4bb92bff21adee8212254551c661d74e780b6606b220aec53e0a",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyeshik Chang | Center for RNA Research, Institute for Basic Science, Seoul National University, Seoul, Republic of Korea. hyeshik@snu.ac.kr; Interdisciplinary Program in Bioinformatics, Seoul National University, Seoul, Republic of Korea. hyeshik@snu.ac.kr; School of Biological Sciences, Seoul National University, Seoul, Republic of Korea. hyeshik@snu.ac.kr",
+    "observed": "2026-04-08",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 24
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5073947704 'Hyeshik Chang', 21 Seoul National University works 2016-2026 in the sweep, e.g. 'VaxLab: integrated platform for rapid multistrategy mRNA vaccine design' (2026) bylined Center for RNA Research, Institute for Basic Science, Seoul National University, Seoul, Republic of Korea. hye. The stored 2026 GSAI faculty list https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/ (sha256 781d7845a719…) gives '장혜식 조교수 장혜식 사이트로 이동 Hyeshik Chang 전공생물정보학 주소203동 525호 연락처02-880-6707 이메일hyeshik@snu.ac.kr 상세보'; the list gives 생물정보학 (bioinformatics); the id is SNU 'Hyeshik Chang' bylined School of Biological Sciences / Center for RNA Research, the only SNU author of the name.",
+  "aliases": [
+   "Hyeshik Chang"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Hyeshik Chang",
+   "why": "The census lists the person in Hangul only (장혜식); the stored GSAI faculty list gives the Latin name 'Hyeshik Chang', and the bound works are bylined 'Hyeshik Chang', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+     "sha256": "781d7845a7195676c9da6865317a3e2c56e7b6565b26ecb79b79357e8b83359e",
+     "quote": "장혜식 조교수 장혜식 사이트로 이동 Hyeshik Chang 전공생물정보학 주소203동 525호 연락처02-880-6707 이메일hyeshik@snu.ac.kr 상세보"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7152133609",
+     "sha256": "6f548145a19c4bb92bff21adee8212254551c661d74e780b6606b220aec53e0a",
+     "quote": "Hyeshik Chang | Center for RNA Research, Institute for Basic Science, Seoul National University, Seoul, Republic of Korea. hyeshik@snu.ac.kr; Interdisciplinary Program in Bioinformatics, Seoul National University, Seoul, Republic of Korea. hyeshik@snu.ac.kr; School of Biological Sciences, Seoul National University, Seoul, Republic of Korea. hyeshik@snu.ac.kr"
+    }
+   ]
+  }
  },
  "김희수": {
   "home_department": "Medicine",
@@ -4153,7 +5735,44 @@
   "why_home_department": "The AI program's archived profile page (gsai.snu.ac.kr, 2025-09-12 copy) states the current SNU appointment ('2007-현재 서울대학교 의과대학 교수'; earlier posts in the College of Medicine's 마취통증의학교실), reported as Medicine. The Interdisciplinary Program in Artificial Intelligence lists the PI as participating faculty and is kept as a secondary unit (reviewed claude-cohort-stage3-1204, 2026-12-09, after homes audit r3; replaces the inferred AIP home).",
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
-  ]
+  ],
+  "openalex": [
+   "https://openalex.org/A5100774089"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7148985916",
+    "sha256": "b97590c10f59a4ab3cb961e21bce09fdb7ff84a38627d8a0bd6abcfb78517393",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hee‐Soo Kim | Department of Anesthesiology and Pain Medicine Seoul National University Hospital, Seoul National University College of Medicine  Seoul Republic of Korea",
+    "observed": "2026-04-03",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 23
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100774089 'Hee‐Soo Kim', 178 Seoul National University works 2016-2026 in the sweep, e.g. 'Comparison of Dexmedetomidine Administration Strategy for Propofol‐Based Pediatric Sedatio' (2026) bylined Department of Anesthesiology and Pain Medicine Seoul National University Hospital, Seoul National University C. The stored faculty list https://web.archive.org/web/20250912201647id_/https://gsai.snu.ac.kr/snu__professor/%ea%b9%80%ed%9d%ac%ec%88%98/ (sha256 649d9bd482c6…) gives '김희수 교수 김희수 사이트로 이동 Hee-Soo Kim 전공마취통증의학, 생체신호 활용 예측모델, 공통데이터모델 연락처02-2072-3659 이메일dami0605'; the profile gives 마취통증의학 and 서울대학교병원 마취통증의학과장; the id is bylined Department of Anesthesiology and Pain Medicine, SNU Hospital.",
+  "aliases": [
+   "Hee-Soo Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Hee-Soo Kim",
+   "why": "The census lists the person in Hangul only (김희수); the stored faculty list gives the Latin name 'Hee-Soo Kim', and the bound works are bylined 'Hee-Soo Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20250912201647id_/https://gsai.snu.ac.kr/snu__professor/%ea%b9%80%ed%9d%ac%ec%88%98/",
+     "sha256": "649d9bd482c6e183462767adf5126b5307492497c3e596110c574559c92fa361",
+     "quote": "김희수 교수 김희수 사이트로 이동 Hee-Soo Kim 전공마취통증의학, 생체신호 활용 예측모델, 공통데이터모델 연락처02-2072-3659 이메일dami0605"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7148985916",
+     "sha256": "b97590c10f59a4ab3cb961e21bce09fdb7ff84a38627d8a0bd6abcfb78517393",
+     "quote": "Hee‐Soo Kim | Department of Anesthesiology and Pain Medicine Seoul National University Hospital, Seoul National University College of Medicine  Seoul Republic of Korea"
+    }
+   ]
+  }
  },
  "이경수": {
   "home_department": "Mechanical and Aerospace Engineering",
@@ -9420,45 +11039,8 @@
   "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 138/3462 and OpenAlex A5090223842."
  },
  "Jinsoo Kim": {
-  "dblp": [
-   "https://dblp.org/pid/45/1315-1"
-  ],
-  "dblp_evidence": [
-   {
-    "url": "https://dblp.org/pid/45/1315-1",
-    "dump": "dblp-2026-09-01.xml.gz",
-    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/45/1315-1)",
-    "sha256": "e93aad83c5f50909a49a79e967c125b684918515283b9fd5b2e50f1ea72db597",
-    "quote": "Jin-Soo Kim 0001 | 16 records"
-   }
-  ],
-  "why_dblp": "45/1315-1 'Jin-Soo Kim 0001' (notes: Sungkyunkwan University, College of Information and Communication Engineering, Suwon, South Korea; Korea Advanced Institute of Science and Technology (KAIST), S; ORCID 0000-0003-1065-9362): its DBLP affiliation note names Seoul National University.",
-  "dblp_identity_review": {
-   "pi": "Jinsoo Kim",
-   "school": "snu",
-   "dblp_pids": [
-    "45/1315-1"
-   ],
-   "dblp_names": [
-    "Jin-Soo Kim 0001"
-   ],
-   "route": "affiliation_note_match",
-   "evidence": [
-    {
-     "pid": "45/1315-1",
-     "verdict": "this PI",
-     "records": 16
-    }
-   ],
-   "confidence": "high",
-   "reviewed_by": "claude-s5-1222",
-   "reviewed_on": "2026-12-24",
-   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Jinsoo Kim')"
-  },
-  "orcid": [
-   "0000-0003-1065-9362"
-  ],
-  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 45/1315-1."
+  "no_identity": true,
+  "why_no_identity": "2026-12-24 (claude-s5-1222): the stored ECE faculty list (https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime, sha256 eb1fef2b1aaf…) gives 'Kim, Jinsoo Assistant Professor Wearable Robotics' (jinskim@snu.ac.kr), and the 2026 GSAI list gives '로보틱스, 웨어러블 로봇, 생체역학, 제어, 머신러닝'. An earlier binding of this row to DBLP 45/1315-1 'Jin-Soo Kim 0001' (made in this review on an affiliation-note match) is withdrawn: that record is the CSE systems-software professor (SSD and file-system works since 2003), another person. Searched the SNU OpenAlex sweep (snapshot 2026-10-14) for 'Jinsoo Kim' / 'Jin-Soo Kim' / 'Jin Soo Kim': its SNU ids are genome-engineering, medical, materials and systems-software authors; none has robotics or ECE bylines. No id is tied; no paper is attributed."
  },
  "Jaeyoung Do": {
   "dblp": [
@@ -11156,5 +12738,150 @@
  "In-Joong Ha": {
   "no_identity": true,
   "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'In-Joong Ha' / 'In Joong Ha' / 'Injoong Ha'. It has no SNU author of the name; the census tenure ends 2016-08. No paper is attributed."
+ },
+ "김성준 [ECE source 49b4b9b5145d]": {
+  "openalex": [
+   "https://openalex.org/A5050937274",
+   "https://openalex.org/A5112581845"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4410939051",
+    "sha256": "62b5f2e6440d314b60b0afb3a23ba4d7a947e480244bbdefea5327860eca07f5",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sung June Kim | Department of Electrical and Computer Engineering Seoul National University  Seoul 08826 Republic of Korea; Department of Mechanical Engineering Seoul National University  Seoul 08826 Republic of Korea; Department of Electrical and Computer Engineering, Seoul National University, Seoul, 08826 Republic of Korea",
+    "observed": "2025-05-31",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 29
+   },
+   {
+    "url": "https://api.openalex.org/works/W3009431756",
+    "sha256": "8f1de4ac6db99eb8929df1c8f37907cead618f03261be1a4a6058b5864ac4f02",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sung June Kim | Author to whom any correspondence should be addressed; Department of Electrical and Computer Engineering, Seoul National University, Seoul, Republic of Korea; Institute of Aging, Seoul National University, Seoul 08826, Republic of Korea; Inter-university Semiconductor Research Center, Seoul National University, Seoul, Republic of Korea",
+    "observed": "2020-03-06",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2020,
+    "source_page": 10
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5050937274 'Sung June Kim', 38 Seoul National University works 2016-2025 in the sweep, e.g. 'Targeted Local Delivery via Fiber‐Embedded Flexible Microchannels Integrated with Film‐Bas' (2025) bylined Department of Electrical and Computer Engineering Seoul National University  Seoul 08826 Republic of Korea; De; A5112581845 'Sung June Kim', 3 Seoul National University works 2016-2020 in the sweep, e.g. 'Palatal implant system can provide effective treatment for obstructive sleep apnea by reco' (2020) bylined Author to whom any correspondence should be addressed; Department of Electrical and Computer Engineering, Seou. The stored faculty list https://web.archive.org/web/20160605024224id_/http://ee.snu.ac.kr:80/faculty/professor (sha256 3853c46c44b6…) gives '김성준 / 교수 880-1812, 6896 kimsj@snu.ac.kr http://helios.snu.ac.kr 나노생체전자시스템공학 김성철 / 교수 880-1822 sckim@maxwell.snu.ac.kr http:'; the list names the person's lab (helios.snu.ac.kr, 나노생체전자시스템공학 nano-bio electronic systems); both ids are 'Sung June Kim' bylined Department of Electrical and Computer Engineering, SNU (neural-interface and implant-electrode works), the only SNU ECE author of a romanization of the name.",
+  "aliases": [
+   "Sung June Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Sung June Kim",
+   "why": "The census lists the person in Hangul only (김성준); the stored faculty list gives the Latin name 'helios.snu.ac.kr', and the bound works are bylined 'Sung June Kim', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160605024224id_/http://ee.snu.ac.kr:80/faculty/professor",
+     "sha256": "3853c46c44b61b5072cbdcc34127c74a3693919a66749916772ba7511fecf579",
+     "quote": "김성준 / 교수 880-1812, 6896 kimsj@snu.ac.kr http://helios.snu.ac.kr 나노생체전자시스템공학 김성철 / 교수 880-1822 sckim@maxwell.snu.ac.kr http:"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4410939051",
+     "sha256": "62b5f2e6440d314b60b0afb3a23ba4d7a947e480244bbdefea5327860eca07f5",
+     "quote": "Sung June Kim | Department of Electrical and Computer Engineering Seoul National University  Seoul 08826 Republic of Korea; Department of Mechanical Engineering Seoul National University  Seoul 08826 Republic of Korea; Department of Electrical and Computer Engineering, Seoul National University, Seoul, 08826 Republic of Korea"
+    }
+   ]
+  }
+ },
+ "차상균 [ECE+GSDS source b3e89bbd2bcc]": {
+  "openalex": [
+   "https://openalex.org/A5002637865",
+   "https://openalex.org/A5017529489"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4286728263",
+    "sha256": "fe49dcec3be367f28bf2edc0b7ac4f66feccf41ec7271761e1db4745fc73915c",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sang Kyun Cha | Seoul National University, South Korea",
+    "observed": "2022-07-22",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2022,
+    "source_page": 36
+   },
+   {
+    "url": "https://api.openalex.org/works/W4311187400",
+    "sha256": "893444fd00d76335b9a6e54b0bfd8ddf6ac7bada5ac75e76e515ffb2f7c1382c",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sang-Kyun Cha | Graduate School of Data Science Seoul National University Seoul , Korea 08826; Graduate School of Data Science Seoul National University Seoul, Korea 08826",
+    "observed": "2022-12-12",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2022,
+    "source_page": 59
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5002637865 'Sang Kyun Cha', 6 Seoul National University works 2017-2022 in the sweep, e.g. 'Index Key Compression and On-the-Fly Reconstruction of In-Memory Indexes' (2022) bylined Seoul National University, South Korea; A5017529489 'Sang-Kyun Cha', 3 Seoul National University works 2020-2022 in the sweep, e.g. 'Spatiotemporal Graph Convolutional Recurrent Neural Network Model for Citywide Air Polluti' (2022) bylined Graduate School of Data Science Seoul National University Seoul , Korea 08826; Graduate School of Data Science. The stored faculty list https://web.archive.org/web/20230605070342id_/https://gsds.snu.ac.kr/people/principle/ (sha256 3b25cbe4a290…) gives '차상균 Sang Kyun Cha Professor Ambient AI, AI Life Cycle Management Ph.D. Databa'; both ids are 'Sang Kyun Cha' / 'Sang-Kyun Cha' bylined SNU / School of Electrical and Computer Engineering (in-memory database and spatiotemporal deep-learning works), matching the list's 'Database and AI'.",
+  "aliases": [
+   "Sang Kyun Cha",
+   "Sang-Kyun Cha"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Sang Kyun Cha",
+   "why": "The census lists the person in Hangul only (차상균); the stored faculty list gives the Latin name 'Sang Kyun Cha', and the bound works are bylined 'Sang Kyun Cha', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20230605070342id_/https://gsds.snu.ac.kr/people/principle/",
+     "sha256": "3b25cbe4a290f1370ba936d1acc9a71c05104c2ab24964d766fdb481ecfd12bc",
+     "quote": "차상균 Sang Kyun Cha Professor Ambient AI, AI Life Cycle Management Ph.D. Databa"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4286728263",
+     "sha256": "fe49dcec3be367f28bf2edc0b7ac4f66feccf41ec7271761e1db4745fc73915c",
+     "quote": "Sang Kyun Cha | Seoul National University, South Korea"
+    }
+   ]
+  }
+ },
+ "최병선 [GSDS source 941d435016ef]": {
+  "openalex": [
+   "https://openalex.org/A5110079883"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7133337737",
+    "sha256": "5c4ffa5aa290e8739f6bb1cb5e66f25a4bf6f53e7c843b624cb7194930ad279c",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Choi, ByoungSeon | Department of Economics , Seoul National University , Seoul 08826 , Republic of Korea; Graduate School of Data Science and",
+    "observed": "2026-02-12",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 15
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5110079883 'Choi, ByoungSeon', 7 Seoul National University works 2016-2026 in the sweep, e.g. 'A Separation Method for Quartic Positivity and the Valid Region of Gram-Charlier densities' (2026) bylined Department of Economics , Seoul National University , Seoul 08826 , Republic of Korea; Graduate School of Data. The stored faculty list https://web.archive.org/web/20230605070342id_/https://gsds.snu.ac.kr/people/principle/ (sha256 3b25cbe4a290…) gives '최병선 Byoung Seon Choi Professor Financial Engineering, Applied mathematics Ph.D.'; the id is the only SNU author of the name in the sweep ('ByoungSeon Choi' / 'Byoung Seon Choi', statistical and heavy-tailed-distribution works, some bylined the Department of Physics' theory center).",
+  "aliases": [
+   "ByoungSeon Choi",
+   "Byoung Seon Choi"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "ByoungSeon Choi",
+   "why": "The census lists the person in Hangul only (최병선); the stored faculty list gives the Latin name 'Byoung Seon Choi', and the bound works are bylined 'ByoungSeon Choi', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20230605070342id_/https://gsds.snu.ac.kr/people/principle/",
+     "sha256": "3b25cbe4a290f1370ba936d1acc9a71c05104c2ab24964d766fdb481ecfd12bc",
+     "quote": "최병선 Byoung Seon Choi Professor Financial Engineering, Applied mathematics Ph.D."
+    },
+    {
+     "url": "https://api.openalex.org/works/W7133337737",
+     "sha256": "5c4ffa5aa290e8739f6bb1cb5e66f25a4bf6f53e7c843b624cb7194930ad279c",
+     "quote": "Choi, ByoungSeon | Department of Economics , Seoul National University , Seoul 08826 , Republic of Korea; Graduate School of Data Science and"
+    }
+   ]
+  }
+ },
+ "김형일": {
+  "no_identity": true,
+  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Hyung Il Kim' and its romanizations. The stored 2019 ECE list (https://web.archive.org/web/20190406194936id_/http://ee.snu.ac.kr:80/faculty/professor) gives kimchris@snu.ac.kr, https://chriskimvlsi.wordpress.com/ and 'VLSI design and integrated circuits'; the sweep's SNU 'Hyung-Il Kim' ids are a mechanical-aerospace author and a periodontics author, and no SNU work is bylined to a VLSI 'Chris Kim'. No id is tied (listed 2019 only); no paper is attributed."
  }
 }
