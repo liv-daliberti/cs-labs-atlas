@@ -189,7 +189,6 @@
   "周启航 [CAS single source 804dcead23b0]",
   "周宇 [IIE roster 8163adf8dd91]",
   "周展飞 [IIE roster 227f5e8ea6ff]",
-  "周川 [IIE roster 0a0620b0b9c1]",
   "周建华 [CAS single source dcc3879f7a7f]",
   "周晓飞 [UCAS profile 57d30016f703]",
   "周永彬 [IIE roster 3bbb08f96134]",
@@ -6542,52 +6541,145 @@
    ]
   },
   {
-   "pi": "周川 [IIE roster 0a0620b0b9c1]",
+   "pi": "Chuan Zhou",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/yjsjy_101173/dsyd/201707/t20170712_4832169.html: ok_wayback.",
-   "audited_at": "2026-12-20T01:47:34+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-20T02:25:09+00:00",
    "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://www.iie.cas.cn/yjsjy_101173/dsyd/201707/t20170712_4832169.html",
-     "at": "2026-12-20T01:45:52+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20180323182403id_/http://www.iie.cas.cn:80/yjsjy_101173/dsyd/201707/t20170712_4832169.html",
-     "sha256": "b4291fb10f05fe3993c0942fb4904ab57a0c59b98754aeae3ac3a16ba6e66229",
-     "retained_source": "listings-captures.sqlite:captures",
-     "source_url": "https://web.archive.org/web/20180323182403id_/http://www.iie.cas.cn:80/yjsjy_101173/dsyd/201707/t20170712_4832169.html"
-    },
     {
      "source": "dblp_person_url",
      "url": null,
-     "at": "2026-12-20T01:47:34+00:00",
+     "at": "2026-12-20T02:25:01+00:00",
      "result": "no_dblp_person"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-12-20T01:47:34+00:00",
+     "at": "2026-12-20T02:25:01+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": null,
-     "at": "2026-12-20T01:47:34+00:00",
+     "at": "2026-12-20T02:25:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "http://www.chuanzhou.online/",
+     "at": "2026-12-20T02:25:01+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "http://www.chuanzhou.online/",
+     "at": "2026-12-20T02:25:01+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "pi_evidence_url",
+     "url": "http://www.chuanzhou.online/",
+     "at": "2026-12-20T02:25:01+00:00",
+     "result": "listed"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://www.chuanzhou.online/",
+     "at": "2026-12-20T02:25:05+00:00",
+     "result": "ok",
+     "via": "pi_evidence_url",
+     "sha256": "578af571278607afa2f4f3f9f7f689452b6512d3d8597ac4b703b18b75942517"
+    },
+    {
+     "source": "pubs_link",
+     "url": "http://www.chuanzhou.online/#Publications",
+     "at": "2026-12-20T02:25:09+00:00",
+     "result": "ok",
+     "on": "http://www.chuanzhou.online/",
+     "sha256": "578af571278607afa2f4f3f9f7f689452b6512d3d8597ac4b703b18b75942517"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.chuanzhou.online/",
+     "at": "2026-12-21T00:32:20+00:00",
+     "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
+     "name_quote": "Chuan Zhou",
+     "tie_quote": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school."
     }
    ],
    "places_checked": [
-    "department_listing:ok_wayback"
+    "candidate_site:ok",
+    "pi_evidence_url:listed",
+    "pubs_link:ok"
    ],
-   "checked_at": "2026-12-20T01:45:52+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "checked_at": "2026-12-20T02:25:09+00:00",
+   "students_page_status": "no_people_section",
+   "papers_page_status": "audited",
+   "url": "http://www.chuanzhou.online/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "http://www.chuanzhou.online/#Publications",
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
+   "evidence": {
+    "url": "http://www.chuanzhou.online/",
+    "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
+    "source": "web_search_reviewed"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.chuanzhou.online/",
+     "at": "2026-12-21T00:32:20+00:00",
+     "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
+     "name_quote": "Chuan Zhou",
+     "tie_quote": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-21",
+     "note": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.chuanzhou.online/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "http://www.chuanzhou.online/",
+     "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Chuan Zhou",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-21",
+    "why": "Owned page names the PI by a short form ('Chuan Zhou') the full-name verifier cannot match; official source http://www.chuanzhou.online/ binds it to the registered person ('Academy of Mathematics and Systems Science, Chinese Academy of Sciences'). Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school.",
+    "selected_url": "http://www.chuanzhou.online/",
+    "selected_sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
+    "name_quote": "Chuan Zhou",
+    "tie_quote": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "http://www.chuanzhou.online/",
+     "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
+     "quote": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "周晓飞 [UCAS profile 57d30016f703]",
@@ -40605,147 +40697,6 @@
      "url": "https://xiangyuzhu-open.github.io/homepage/",
      "sha256": "f264e5872d040b293af5bc18c31a621fd311a17e6a00fce24e9acac7323372a1",
      "quote": "Associate Professor Follow Beijing, China NLPR, CASIA Email Google Scholar ORCID Short Bio I"
-    }
-   },
-   "preserved_review_on_refresh": true
-  },
-  {
-   "pi": "Chuan Zhou",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-12-20T02:25:09+00:00",
-   "checks": [
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-20T02:25:01+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-20T02:25:01+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-20T02:25:01+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "pi_evidence_url",
-     "url": "http://www.chuanzhou.online/",
-     "at": "2026-12-20T02:25:01+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "pi_evidence_url",
-     "url": "http://www.chuanzhou.online/",
-     "at": "2026-12-20T02:25:01+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "pi_evidence_url",
-     "url": "http://www.chuanzhou.online/",
-     "at": "2026-12-20T02:25:01+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://www.chuanzhou.online/",
-     "at": "2026-12-20T02:25:05+00:00",
-     "result": "ok",
-     "via": "pi_evidence_url",
-     "sha256": "578af571278607afa2f4f3f9f7f689452b6512d3d8597ac4b703b18b75942517"
-    },
-    {
-     "source": "pubs_link",
-     "url": "http://www.chuanzhou.online/#Publications",
-     "at": "2026-12-20T02:25:09+00:00",
-     "result": "ok",
-     "on": "http://www.chuanzhou.online/",
-     "sha256": "578af571278607afa2f4f3f9f7f689452b6512d3d8597ac4b703b18b75942517"
-    },
-    {
-     "source": "web_search_reviewed",
-     "url": "http://www.chuanzhou.online/",
-     "at": "2026-12-21T00:32:20+00:00",
-     "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
-     "name_quote": "Chuan Zhou",
-     "tie_quote": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-21",
-     "note": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school."
-    }
-   ],
-   "places_checked": [
-    "candidate_site:ok",
-    "pi_evidence_url:listed",
-    "pubs_link:ok"
-   ],
-   "checked_at": "2026-12-20T02:25:09+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "audited",
-   "url": "http://www.chuanzhou.online/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": "http://www.chuanzhou.online/#Publications",
-   "found_via": "web_search_reviewed",
-   "listed_on": null,
-   "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
-   "evidence": {
-    "url": "http://www.chuanzhou.online/",
-    "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
-    "source": "web_search_reviewed"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "http://www.chuanzhou.online/",
-     "at": "2026-12-21T00:32:20+00:00",
-     "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
-     "name_quote": "Chuan Zhou",
-     "tie_quote": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-21",
-     "note": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school."
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "http://www.chuanzhou.online/",
-    "rejected_url": null,
-    "evidence": {
-     "url": "http://www.chuanzhou.online/",
-     "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
-     "source": "web_search_reviewed"
-    }
-   },
-   "verification_quote": "Chuan Zhou",
-   "retained_review": {
-    "reviewer": "claude-s3-all-1219-apply",
-    "reviewed_on": "2026-12-21",
-    "why": "Owned page names the PI by a short form ('Chuan Zhou') the full-name verifier cannot match; official source http://www.chuanzhou.online/ binds it to the registered person ('Academy of Mathematics and Systems Science, Chinese Academy of Sciences'). Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school.",
-    "selected_url": "http://www.chuanzhou.online/",
-    "selected_sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
-    "name_quote": "Chuan Zhou",
-    "tie_quote": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
-    "binding_source": {
-     "url": "http://www.chuanzhou.online/",
-     "sha256": "bd075e275cd2f67f3b250b1ee0eb3cb943e1dcf277a1084e41ed61767f6aa497",
-     "quote": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences"
     }
    },
    "preserved_review_on_refresh": true

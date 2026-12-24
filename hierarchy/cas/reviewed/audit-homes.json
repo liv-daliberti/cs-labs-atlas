@@ -673,6 +673,458 @@
   "马建峰 [IIE roster 81c0b0aba8ed]"
  ],
  "sample_hash": "47cd2a9205a0f42e",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-all-1219-auditor-r5",
+ "verdicts": [
+  {
+   "name": "Di Yao",
+   "verdict": "pass",
+   "evidence": "https://github.com/yaodi833: \"Associate Professor @ Institute of Computing Technology, Chinese Academy of Sciences\". OpenAlex sweep strings under his ORCID print ICT for 2023-2026; the stored ORCID record says only \"Chinese Academy of Sciences\". ICT agrees.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "HUANG Qingming [CAS source 4381bccf5683]",
+   "verdict": "pass",
+   "evidence": "https://scce.ucas.ac.cn/index.php/zh-CN/people/professors: \"HUANG Qingming Post: Executive Dean, Professor\" (same text in later captures to 20250804). He also appears on the IIE list t20170712_4832169 (sha b4291fb1) only as 黄庆明 教授 客座博导, so the UCAS school is the appointing unit.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "Hao Li",
+   "verdict": "pass",
+   "evidence": "Stored ORCID record 0009-0006-3815-6221: employment \"Institute of Software, Chinese Academy of Sciences\", Senior Engineer 2014-2025 then Professor 2025-. OpenAlex W4405181420 raw string for Hao Li: \"Institute of Software, Chinese Academy of Sciences, Beijing, China\".",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "Jiwei Yan",
+   "verdict": "pass",
+   "evidence": "https://hanada31.github.io/: \"Jiwei Yan 燕季薇 Associate Professor at Technology Center of Software Engineering, Institute of Software, CAS.\" OpenAlex strings under her ORCID for 2024 and 2026 also print the Institute of Software.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "LIU Yugui [UCAS roster 71a9f85b0eef]",
+   "verdict": "pass",
+   "evidence": "https://scce.ucas.ac.cn/index.php/zh-CN/people/associate-professors lists \"LIU Yugui\" under Associate Professors, as do later captures to 20260121. No profile page of this person is in the stores, so the school list is the only source I read; nothing contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "Rui Wang",
+   "verdict": "pass",
+   "evidence": "Stored ORCID record 0000-0003-3172-3167: Assistant Professor 2018-, \"Institute of Automation Chinese Academy of Sciences\" (PhD there 2013-2018). OpenAlex W4285138842 prints the same institute; this is a different person from IIE 王蕊.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "WANG Weiqiang [CAS source 614b14a33b3b]",
+   "verdict": "pass",
+   "evidence": "scce.ucas.ac.cn professors page: \"WANG Weiqiang Post: Professor Research Area: Multimedia Processing, Computer Vision\"; his stored scce profile (sha 39fe3372) says \"Name: WANG Weiqiang Post: Professor\" under the UCAS computer school.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "Zheng Lian",
+   "verdict": "pass",
+   "evidence": "Stored ORCID record 0000-0001-9477-0599: PhD 2016-2021, Assistant then Associate Professor 2021-2025 at Institute of Automation, Chinese Academy of Sciences; Tongji from 2026. W7092484699 prints the institute, so CASIA is right for the CAS years.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "于伟 [IIE roster d70b09d363b4]",
+   "verdict": "pass",
+   "evidence": "IIE list xsjy2020/dsjs2020 capture 20240523162101: 硕导 list of 密码 lab includes \"于伟\". https://people.ucas.ac.cn/~yuwei: \"于伟 中国科学院信息工程研究所\", IIE posts from 2014-04 to now.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "云晓春 [IIE roster 8eae6068a406]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"云晓春 研究员 客座博导 网络体系结构与安全防护\"; repeated on the 2019, 2020 and 2021 IIE lists. A guest supervisor post, and no other in-scope unit seen appointing him, so IIE stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "付鹏 [UCAS profile ec74982292fc]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~fupeng: \"付鹏 硕士生导师 中国科学院信息工程研究所\", IIE posts 2018-07 to now. IIE list xsjy2020/dsjs2020 capture 20240523162101 has 付鹏 among 智能认知安全 硕导.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "刘丽敏 [UCAS profile d263ce9a1ddd]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"刘丽敏 高级工程师 硕导\". https://people.ucas.ac.cn/~liulimin: \"2012-07~2016-01\" assistant researcher and \"2016-01~现在\" senior engineer, both at IIE.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "刘庆云 [UCAS profile 6f31ddec2699]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"刘庆云 高级工程师 博导\". https://people.ucas.ac.cn/~liuqingyun: IIE from 2012 (正高级工程师 2017-10~现在); ICT before 2012, outside the window.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "刘畅 [UCAS profile 0a172cc921de]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~iie-liuchang: \"刘畅 女 硕导 中国科学院信息工程研究所\", IIE engineer from 2020-09, senior engineer from 2024-11. IIE list capture 20251118025705 names 刘畅 among 信息对抗 硕导.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "周宇 [IIE roster 8163adf8dd91]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"周宇 副研究员 硕导 多媒体信息智能化处理；模式识别\"; UCAS supervisor list capture 20200807 and IIE list xsjy2020/dsjs2020 capture 20240523162101 (博导) also carry 周宇. A stored intimelab.github.io page shows a Nankai 周宇; I did not establish whether that is the same person, and IIE holds for the CAS years either way.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "周川 [IIE roster 0a0620b0b9c1]",
+   "verdict": "fail",
+   "evidence": "Duplicate person. IIE list t20170712_4832169 (sha b4291fb1) has \"周川 副研究员 硕导\" (IIE). http://www.chuanzhou.online/ is headed \"Chuan Zhou (周川)\" and lists IIE posts July 2013 - June 2019, then \"June 2019 - Now, Associate Professor, Academy of Mathematics and Systems Science\". The register also has a separate row \"Chuan Zhou\" (home AMSS) built from that page, so rows \"周川 [IIE roster 0a0620b0b9c1]\" and \"Chuan Zhou\" are one person. Fix: merge the two, keeping one home (latest institute AMSS, unless the owner rules IIE) with the IIE period kept.",
+   "fixed": true,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "姜磊 [UCAS profile 110ad7141304]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~jianglei_iie: \"姜磊 男 博导 中国科学院信息工程研究所\", IIE posts from 2014-07 to now. IIE list xsjy2020/dsjs2020 capture 20240523162101 lists 姜磊 in 信息内容分析.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "孙利民 [UCAS profile 59ab79c57bcb]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"孙利民 研究员 博导 物联网安全\". https://people.ucas.ac.cn/~sunlimin: \"孙利民 男 博导 中国科学院信息工程研究所\" (no dated work history on the page).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "安竹林 [UCAS profile 578aa11b0779]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~anzhulin: posts at 中国科学院计算技术研究所 from 2010-09 to now (副研究员 since 2023-09). ICT associate-researcher list captures of 2016 (ict.cas.cn/rcjy/fgjgwry) include 安竹林.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "山世光 [UCAS profile 5255e5df82dc]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~sgshan: \"山世光 男 博导 中国科学院计算技术研究所\", ICT 研究员 from 2010-10. https://vipl.ict.ac.cn/people/sgshan/ gives him as 研究员 at ICT.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "崔明鑫 [IIE roster 30fe79dc2518]",
+   "verdict": "pass",
+   "evidence": "IIE list xsjy2020/dsjs2020 capture 20241005100339 (sha b4c7ee19): 硕导 list includes \"崔明鑫\". https://people.ucas.ac.cn/~cuimingxin: IIE engineer 2019-07, senior engineer from 2023-11.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "常虹 [UCAS profile 4c85f5d86938]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~0012225: \"2008年3月 — 今 ：中国科学院计算技术研究所，副研究员，研究员\". http://vipl.ict.ac.cn/people/hchang/ and the ICT list www.ict.ac.cn/yjdw/yjy2020/ also carry 常虹.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "常鹏 [IIE roster 4cdea290275a]",
+   "verdict": "pass",
+   "evidence": "IIE list xsjy2020/dsjs2020 capture 20210419004626: \"常鹏 高级工程师 硕导 威胁检测与信息对抗，安全态势感知技术\"; the same entry is on the 2019, 2020 and 2021-10 IIE lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "张立军 [UCAS profile f163a5abc662]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~zhanglj: \"张立军 男 博导 中国科学院软件研究所\"; the dated history shown ends at DTU in 2013-05. https://is.cas.cn/rcdw/yjy/index_3.html lists 张立军 among ISCAS researchers.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "张金超 [UCAS profile bed6ff78de78]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~zhangjc: 中国科学院信息工程研究所 助理研究员 2016-07, 高级工程师 from 2019-11. IIE list capture 20251118025705 names 张金超 among 数据安全 硕导.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "徐震 [CAS contact b06b14692e07]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"徐震 正高级工程师 博导\". https://people.ucas.ac.cn/~xuzhen2011: IIE since 2012-01 (ISCAS 2007-2011), \"2024年5月至今，中国科学院信息工程研究所正高级工程师\".",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "扶佩佩 [IIE roster 4e459371a13b]",
+   "verdict": "pass",
+   "evidence": "IIE list xsjy2020/dsjs2020 capture 20241005100339 (sha b4c7ee19): 硕导 list includes \"扶佩佩\". https://people.ucas.ac.cn/~fpp88: IIE posts from 2013-04, senior engineer from 2022-11.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "方金云 [UCAS profile f293b6ccf05c]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~fangjinyun: \"方金云 男 博导 中国科学院计算技术研究所\". The ICT list www.ict.ac.cn/yjdw/yjy2020/ (live and 2024/2025 captures) includes 方金云.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "朱文涛 [IIE roster fc047ba60853]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"朱文涛 研究员 博导 网络体系结构与安全防护，信息保护技术\". I found no profile of his own in the stores; the only other hit is a patent list naming him.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "李伦 [UCAS profile 6c30986a2132]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~lilun: \"李伦 女 博导 中国科学院信息工程研究所\", IIE posts 2011-07 to now. IIE list xsjy2020/dsjs2020 capture 20240523162101 lists 李伦 in 网络空间安全评测.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "李佟 [UCAS profile de122e9e4b31]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"李佟 高级工程师 硕导\". https://people.ucas.ac.cn/~litong: CNIC 2005-07 to 2016-02, IIE senior engineer \"2015-03~现在\"; IIE is the latest institute.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "李子孚 [UCAS profile 0f819bcc5dc8]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~lizifu: \"中国科学院信息工程研究所（第二研究室）\", IIE posts from 2020-10. IIE list xsjy2020/dsjs2020 capture 20240523162101 lists 李子孚 in 体系结构安全.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "杨健 [IIE roster 56e7bf743fcf]",
+   "verdict": "pass",
+   "evidence": "IIE list capture 20211024182840 (sha 5b42dc85): \"杨健 教授 客座博导 计算机应用技术，物联网安全，模式识别技术\"; same guest entry on the 2019, 2020 and 2021-04 lists. No other in-scope unit seen, so IIE stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "杨秋松 [UCAS profile f9f89bb5bac0]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~yqs: \"杨秋松 中国科学院软件研究所 研究员 博导\", ISCAS posts from 2008 (also a CAS chip/software center 2014-2024). is.cas.cn/rcdw/yjy/index_3.html lists him.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "柳厅文 [UCAS profile ccd835590297]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"柳厅文 副研究员 硕导\". https://people.ucas.ac.cn/~liutingwen: IIE from 2013-04, 研究员 from 2021-10.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "王元卓 [UCAS profile 4f13f0df8c16]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~0017125: \"王元卓 男 博导 中国科学院计算技术研究所\". ICT list capture 20241007 (ict.cas.cn/yjdw/yjy2020/index_2.html) includes 王元卓.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "王川 [CAS single source 257510538ea4]",
+   "verdict": "pass",
+   "evidence": "IIE list capture 20211024182840: \"王川 青年预聘副研究员 硕导 多媒体内容理解与安全\"; IIE list xsjy2020/dsjs2020 capture 20240523162101 still lists 王川 in 信息内容分析.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "王晟 [IIE roster d17a525ef08e]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"王晟 教授 客座博导 网络体系结构与安全防护\". Guest supervisor; this list is the only source I found naming this person, and it shows no other appointing unit.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "王蕊 [UCAS profile 54f9676f2c7a]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"王蕊 研究员 硕导\". https://people.ucas.ac.cn/~wr: ISCAS 2011, then IIE 研究员 and earlier ranks from 2012-01 to now.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "路献辉 [UCAS profile 6eeeb5c4c3ed]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"路献辉 副研究员 硕导\". https://people.ucas.ac.cn/~LuXianhui: \"路献辉 男 博导 中国科学院信息工程研究所\" (no dated work history).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "郭世泽 [IIE roster cf19ed828261]",
+   "verdict": "pass",
+   "evidence": "IIE list xsjy2020/dsjs2020 capture 20210419004626: \"郭世泽 正高级工程师 客座博导 网络空间安全\"; guest entry also on the 2019, 2020 and 2021-10 lists. No other in-scope unit seen.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "郭云川 [CAS contact 5a31e4d63f0a]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"郭云川 副研究员 硕导\". https://people.ucas.ac.cn/~guoyunchuan: IIE posts from 2013-07, 正高级工程师 from 2019-11.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "金蓓弘 [UCAS profile 0a345d9c1564]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~0002576: \"2007-04--今 中国科学院软件研究所 研究员\". https://is.cas.cn/rcdw/yjy/index_1.html and tcse.iscas.ac.cn/people.html list 金蓓弘.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "闫伟齐 [IIE roster d0e7d0a91175]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"闫伟齐 教授 客座博导 密码理论与技术，多媒体理论与技术\"; IIE list t20180712_5041742 (capture 20190716061221) repeats it. Guest supervisor with no other in-scope unit seen.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "陈晓 [IIE roster 64e66aab5b6a]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"陈晓 研究员 客座博导 密码理论与技术\". Other stored hits for the string are 陈晓明/陈晓旭 or students; I saw no second appointment for this guest supervisor.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "陈海明 [UCAS profile 937ec1cf54e7]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~chm: \"2004-07~现在, 中国科学院软件研究所, 研究员\". https://www.iscas.ac.cn/rcdw/yjy/ lists 陈海明.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "陈训逊 [IIE roster e2494df38fa5]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"陈训逊 正高级工程师 客座博导 大数据存储与管理，移动互联网安全\"; same guest entry on 2019, 2020 and 2021 IIE lists.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "韩先培 [UCAS profile 43ce0594cc39]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~xphan: ISCAS 助理研究员 from 2010-07, 研究员 2018-10~现在. is.cas.cn/rcdw/yjy/index_1.html lists 韩先培.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "韩言妮 [UCAS profile bb0a72d0cb93]",
+   "verdict": "pass",
+   "evidence": "https://people.ucas.ac.cn/~0037602: IIE posts 2015-02 to now (副研究员 2016-11), CAS Institute of Acoustics before. IIE list xsjy2020/dsjs2020 capture 20240523162101 lists 韩言妮 in 数据安全.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  },
+  {
+   "name": "马建峰 [IIE roster 81c0b0aba8ed]",
+   "verdict": "pass",
+   "evidence": "IIE list t20170712_4832169 (sha b4291fb1): \"马建峰 教授 客座博导 云计算安全理论与技术\". https://people.ucas.ac.cn/~lifenghua66 names him as Xidian computer school dean, consistent with a guest post; no other CAS unit appointing him was seen, so IIE stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-all-1219-auditor-r5",
+   "seed": "80a8c96701bc",
+   "sample_hash": "47cd2a9205a0f42e"
+  }
+ ],
+ "reviewed_at": "2026-12-24T19:20:01Z"
 }
