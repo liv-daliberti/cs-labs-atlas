@@ -1398,23 +1398,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Own site at NUS; names his earlier NTU post."
   },
   {
-   "person": "Luo Siqiang",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-21",
-   "at": "2026-12-21T00:24:58+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Read the archived NTU staff listings (2016 to 2026); none links a personal or group site for this person. Web search run: \"Siqiang Luo\" NTU homepage OR lab, then a second variant adding github.io; it returned no personal or lab site of theirs. Addresses tried earlier: its NTU personal folder by user name (earlier probe: not found). Only directory-type profiles found.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
-     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
-     "quote": "Luo Siqiang College of Computing and Data Science"
-    }
-   ]
-  },
-  {
    "person": "Lin Shang-Wei",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-21",
@@ -5567,6 +5550,40 @@
      "url": "https://web.archive.org/web/20190719123909id_/https://www3.ntu.edu.sg/SCSE/moss_staffac.asp",
      "sha256": "5b244f02dbf760c3711736bc4711c1980f81d568b5589a825378959c5d3b7f57",
      "quote": "Deng Ruilong"
+    }
+   ]
+  },
+  {
+   "person": "Luo Siqiang",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T02:42:31+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "His own site siqiangluo.com was fetched live on 2026-12-23: it answers HTTP 200 but the stored text is empty (a JavaScript-rendered page), so no name or NTU tie can be quoted from it. His old NTU personal page personal.ntu.edu.sg/siqiang.luo/home.html now answers 404. The NTU CCDS faculty listing names him but links no site. Search run: \"Luo Siqiang\" NTU homepage. Recorded as unreadable rather than absent; a rendered (JavaScript) fetch would be needed to read it.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+     "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
+     "quote": "Luo Siqiang College of Computing and Data Science"
+    }
+   ]
+  },
+  {
+   "person": "DUMKE, Rainer",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T02:42:31+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The NTU Physics faculty listing (read live 2026-12-23) names him as Associate Professor and links a Google Site, 'Dumke Research Group' (sites.google.com/view/quantumschmantum). That site was read live on 2026-12-23: it describes the group's quantum computing and atomic sensing work but no stored page of it names NTU, his post, or him beyond the group title, so it cannot be tied to his NTU post under the retain rule. Only the listing profile ties him to NTU.",
+   "sources": [
+    {
+     "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
+     "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+     "quote": "DUMKE, Rainer Associate Professor"
     }
    ]
   }
