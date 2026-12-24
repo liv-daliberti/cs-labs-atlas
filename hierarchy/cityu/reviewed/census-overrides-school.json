@@ -8,7 +8,20 @@
     "quote": "I am an assistant professor in the Department of Systems Engineering at City University of Hong Kong."
    }
   ],
-  "why_home_department": "Held row: the faculty member's own page (observed 2026-12-14) says he is an assistant professor in the Department of Systems Engineering at City University of Hong Kong, the ladder unit; new home_units key Systems Engineering."
+  "why_home_department": "Held row: the faculty member's own page (observed 2026-12-14) says he is an assistant professor in the Department of Systems Engineering at City University of Hong Kong, the ladder unit; new home_units key Systems Engineering.",
+  "openalex": [
+   "https://openalex.org/A5100455256"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100455256 'Tao Li' carries ORCID 0000-0001-8966-7239, the ORCID already bound to this row, and holds 'A Unified Variational Design of Predictive Mirror Descent in Convex Games' (2026) bylined Department of Systems Engineering, City University of Hong Kong.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7167723636",
+    "sha256": "5af66f198bacb6a6ff7f37aa71f8ed17cc5ad6ae4d185e1736af0c730cec2194",
+    "quote": "Tao Li | Department of Systems Engineering, City University of Hong Kong, Hong Kong, SAR, China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Yi Yang": {
   "home_department": "Biostatistics",
@@ -19,7 +32,20 @@
     "quote": "I am an Assistant Professor in the Department of Biostatistics at City University of Hong Kong."
    }
   ],
-  "why_home_department": "Held row: the faculty member's own page (observed 2026-12-14) says he is an Assistant Professor in the Department of Biostatistics at City University of Hong Kong (the page header repeats \"Assistant Professor, Department of Biostatistics, City University of Hong Kong\"); new home_units key Biostatistics."
+  "why_home_department": "Held row: the faculty member's own page (observed 2026-12-14) says he is an Assistant Professor in the Department of Biostatistics at City University of Hong Kong (the page header repeats \"Assistant Professor, Department of Biostatistics, City University of Hong Kong\"); new home_units key Biostatistics.",
+  "openalex": [
+   "https://openalex.org/A5062321525"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5062321525 'Yi Yang' carries ORCID 0000-0002-1471-4026, the ORCID already bound to this row, and holds 'KNOT: a knockoff-augmented neural network for identifying risk variants' (2026-09-24) bylined Department of Biostatistics, City University of Hong Kong, yi.yang@cityu.edu.hk.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7169500699",
+    "sha256": "4b8349ed8b346f83f57f0764db9e2d54d1d440ee74ddd67f87536a383dd1a9a5",
+    "quote": "Yi Yang | Department of Biostatistics, City University of Hong Kong, Kowloon, Hong Kong. yi.yang@cityu.edu.hk",
+    "observed": "2026-09-24",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "Zhi Chen": {
   "home_department": "Management Sciences",
@@ -92,5 +118,433 @@
   "reason_code": "researcher_not_group_leader",
   "why": "Admitted at stage 2 on her CV line 'Open-vocabulary 3D Perception Project lead @ CityUHK'; her CityU post is Post-doctoral Researcher. A project lead in another PI's group is not a group leader. Not a PI. Reversible.",
   "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI; same shape as PSU Don Welch (D-0159) and TU Darmstadt (D-0183). Reversible if a source shows a ladder appointment or an own group at this school."
+ },
+ "Tak Wu Sam 鄺得互 KWONG": {
+  "aliases": [
+   "Sam Kwong",
+   "Sam Tak-Wu Kwong"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): The CS chair professor publishes as 'Sam Kwong' (DBLP 18/30 lists 'Sam Kwong' and 'Sam Tak-Wu Kwong').",
+  "dblp": [
+   "https://dblp.org/pid/18/30"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/18/30",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/18/30)",
+    "sha256": "cfe0f1a653de88e3cfc25070b2e5c195f6e5d799503955ec4424a7891bb292f5",
+    "quote": "Sam Kwong | note 鄺得互; City University of Hong Kong, Department of Computer Science, Hong Kong"
+   }
+  ],
+  "why_dblp": "18/30 'Sam Kwong' carries the Chinese name 鄺得互 and a City University of Hong Kong CS note, links the CityU scholars profile and ORCID 0000-0001-7484-7261; 354 of its titles are school-affiliated works of OpenAlex A5008386708 in the sweep.",
+  "dblp_identity_review": {
+   "pi": "Tak Wu Sam 鄺得互 KWONG",
+   "school": "cityu",
+   "dblp_pids": [
+    "18/30"
+   ],
+   "dblp_names": [
+    "Sam Kwong"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "18/30",
+     "verdict": "this PI",
+     "records": 830
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Tak Wu Sam 鄺得互 KWONG')"
+  },
+  "orcid": [
+   "0000-0001-7484-7261"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID linked from DBLP 18/30 and carried by OpenAlex A5008386708 (324 CityU-affiliated works 2016-2025)."
+ },
+ "Ho Shing Horace 葉豪盛 IP": {
+  "aliases": [
+   "Horace H. S. Ip",
+   "Horace Ho-Shing Ip"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): DBLP 13/4719 lists the PI as 'Horace Ho-Shing Ip' and 'Horace H. S. Ip'.",
+  "dblp": [
+   "https://dblp.org/pid/13/4719"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/13/4719",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/13/4719)",
+    "sha256": "ebe0d613ca9d0b6dd91235531f3eea71e824a5f63002bd55ad5d2365902bebd0",
+    "quote": "Horace Ho-Shing Ip | note City University of Hong Kong"
+   }
+  ],
+  "why_dblp": "13/4719 notes City University of Hong Kong, links www.cs.cityu.edu.hk/profile/cship.html and ORCID 0000-0002-1509-9002; 22 titles are shared with CityU-affiliated works of OpenAlex A5020304898.",
+  "dblp_identity_review": {
+   "pi": "Ho Shing Horace 葉豪盛 IP",
+   "school": "cityu",
+   "dblp_pids": [
+    "13/4719"
+   ],
+   "dblp_names": [
+    "Horace Ho-Shing Ip"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "13/4719",
+     "verdict": "this PI",
+     "records": 245
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Ho Shing Horace 葉豪盛 IP')"
+  },
+  "orcid": [
+   "0000-0002-1509-9002"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID linked from DBLP 13/4719 and carried by OpenAlex A5020304898 (38 CityU-affiliated works 2016-2026)."
+ },
+ "Wai Jacky 姜煒 KEUNG": {
+  "aliases": [
+   "Jacky Keung",
+   "Jacky W. Keung",
+   "Jacky Wai Keung"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): DBLP 86/7853 lists 'Jacky W. Keung', 'Jacky Keung' and 'Jacky Wai Keung'.",
+  "dblp": [
+   "https://dblp.org/pid/86/7853"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/86/7853",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/86/7853)",
+    "sha256": "deba4b79ff1f455f4ff0e6e744210c9fdb592c8768d4348f6813e69f46d5eb1a",
+    "quote": "Jacky W. Keung | orcid 0000-0002-3803-9600"
+   }
+  ],
+  "why_dblp": "86/7853 links ORCID 0000-0002-3803-9600, the ORCID of OpenAlex A5051403641 (206 CityU-affiliated works 2016-2026, Department of Computer Science bylines); 134 titles are shared.",
+  "dblp_identity_review": {
+   "pi": "Wai Jacky 姜煒 KEUNG",
+   "school": "cityu",
+   "dblp_pids": [
+    "86/7853"
+   ],
+   "dblp_names": [
+    "Jacky W. Keung"
+   ],
+   "route": "orcid_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "86/7853",
+     "verdict": "this PI",
+     "records": 205
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Wai Jacky 姜煒 KEUNG')"
+  },
+  "orcid": [
+   "0000-0002-3803-9600"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID linked from DBLP 86/7853 and carried by OpenAlex A5051403641."
+ },
+ "Chung Sing Victor 李仲誠 LEE": {
+  "aliases": [
+   "Victor C. S. Lee",
+   "Victor Chung Sing Lee"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): DBLP l/VictorCSLee lists 'Victor C. S. Lee' and 'Victor Chung Sing Lee'.",
+  "dblp": [
+   "https://dblp.org/pid/l/VictorCSLee"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/l/VictorCSLee",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/l/VictorCSLee)",
+    "sha256": "f4e5e411d340b74d05196882e7381d8b159086c1a45d148d22bfb011ca6040e1",
+    "quote": "Victor C. S. Lee | note City University of Hong Kong"
+   }
+  ],
+  "why_dblp": "l/VictorCSLee notes City University of Hong Kong, links www.cs.cityu.edu.hk/~vlee/ and ORCID 0000-0003-2596-1257; 42 titles are shared with CityU-affiliated works of OpenAlex A5069245903 (2016-2020).",
+  "dblp_identity_review": {
+   "pi": "Chung Sing Victor 李仲誠 LEE",
+   "school": "cityu",
+   "dblp_pids": [
+    "l/VictorCSLee"
+   ],
+   "dblp_names": [
+    "Victor C. S. Lee"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "l/VictorCSLee",
+     "verdict": "this PI",
+     "records": 173
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chung Sing Victor 李仲誠 LEE')"
+  },
+  "orcid": [
+   "0000-0003-2596-1257"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID linked from DBLP l/VictorCSLee and carried by OpenAlex A5069245903."
+ },
+ "Chenyuan 吴晨源 WU": {
+  "aliases": [
+   "Chenyuan Wu"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Chenyuan Wu'.",
+  "dblp": [
+   "https://dblp.org/pid/261/2045"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/261/2045",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/261/2045)",
+    "sha256": "449af71205ebf4b7dcf70a0e3d275c99b14aa0763c52b8818e74e2168ac82f86",
+    "quote": "Chenyuan Wu | 23 records 2020-2026"
+   }
+  ],
+  "why_dblp": "261/2045 'Chenyuan Wu' shares 'AutoPilot: Learning to Steer High Speed Robust BFT' (2026) with OpenAlex A5110962804, bylined City University of Hong Kong.",
+  "dblp_identity_review": {
+   "pi": "Chenyuan 吴晨源 WU",
+   "school": "cityu",
+   "dblp_pids": [
+    "261/2045"
+   ],
+   "dblp_names": [
+    "Chenyuan Wu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "261/2045",
+     "verdict": "this PI",
+     "records": 23
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chenyuan 吴晨源 WU')"
+  },
+  "openalex": [
+   "https://openalex.org/A5110962804"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5110962804 'Chenyuan Wu' holds 2 CityU-bylined 2026 works on BFT consensus, e.g. 'AutoPilot: Learning to Steer High Speed Robust BFT', within the 2025-2026 listings.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7164048084",
+    "sha256": "86e2ba3b4a8e1bb6fb8fd9f8d74d9e2929502999bbcd8e4d64e5a1226fc904cc",
+    "quote": "Wu, Chenyuan | City University of Hong Kong",
+    "observed": "2026-06-08",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Jianyuan 郭健元 GUO": {
+  "aliases": [
+   "Jianyuan Guo"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Jianyuan Guo'.",
+  "dblp": [
+   "https://dblp.org/pid/190/0258"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/190/0258",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/190/0258)",
+    "sha256": "c7b3e68055a9900a3666b7586d664ce335a2f0d9d26674c7c07b85ce87869798",
+    "quote": "Jianyuan Guo | 99 records 2013-2026"
+   }
+  ],
+  "why_dblp": "190/0258 'Jianyuan Guo' shares titles with four OpenAlex records bylined CityU Department of Computer Science, e.g. 'ADEM-VL: Adaptive and Embedded Fusion for Efficient Vision-Language Tuning' (2025) and 'LightMoE' (2026).",
+  "dblp_identity_review": {
+   "pi": "Jianyuan 郭健元 GUO",
+   "school": "cityu",
+   "dblp_pids": [
+    "190/0258"
+   ],
+   "dblp_names": [
+    "Jianyuan Guo"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "190/0258",
+     "verdict": "this PI",
+     "records": 99
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Jianyuan 郭健元 GUO')"
+  },
+  "openalex": [
+   "https://openalex.org/A5044243403",
+   "https://openalex.org/A5016185815",
+   "https://openalex.org/A5124508795",
+   "https://openalex.org/A5124998167"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): OpenAlex splits the PI over four records, each holding CityU CS-bylined 2025-2026 vision/LLM-efficiency works whose titles DBLP 190/0258 also lists (A5044243403: 6 shared, A5016185815: 4, A5124508795: 6, A5124998167: 4).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4410020690",
+    "sha256": "1f9ec87d817d61fb3882bcb62607e1caf542903de9144804f25721a667d283ec",
+    "quote": "Jianyuan Guo | Department of Computer Science, City University of Hong Kong, Hong Kong, China",
+    "observed": "2025-05-03",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4414084161",
+    "sha256": "28bcac8e277e9ac760cbde017db53603c3ca544f035fe65cc508ff4730396205",
+    "quote": "Jianyuan Guo | Department of Computer Science, City University of Hong Kong, Hong Kong, SAR, China",
+    "observed": "2025-09-09",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7137282234",
+    "sha256": "161d615721471cf9d097c895ffb97367cdaaef10e961c2415f1ed27ec217e280",
+    "quote": "Guo, Jianyuan | Department of Computer Science , City University of Hong Kong , Hong Kong , China",
+    "observed": "2026-03-13",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7127623234",
+    "sha256": "961f4a69aba6b12ecbb7c4596831fa6a020cea7f61fa4d39faaa77b0775ee332",
+    "quote": "Jianyuan Guo | City University of Hong Kong",
+    "observed": "2026-03-14",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Nelson Sze-Chun Chan": {
+  "aliases": [
+   "Sze-Chun Chan"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): The EE professor publishes as 'Sze-Chun Chan' (listing 'CHAN, Nelson S C', site ~scchan).",
+  "openalex": [
+   "https://openalex.org/A5077831134"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5077831134 'Sze-Chun Chan' (ORCID 0000-0001-8322-7443) holds 32 CityU-affiliated semiconductor-laser works 2016-2026 bylined Department of Electrical Engineering, matching the listed research interests (semiconductor laser dynamics).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7147027379",
+    "sha256": "9c23c813eb84c873e5e39f4d50a03f820118d7a1b28c099f80632c2932ac8d9f",
+    "quote": "Sze-Chun Chan | Department of Electrical Engineering and the State Key Laboratory of Terahertz and Millimeter Waves, City University of Hong Kong, Hong Kong, China",
+    "observed": "2026-03-31",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-8322-7443"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5077831134."
+ },
+ "Katie K H Chan": {
+  "aliases": [
+   "Kei Hang Katie Chan",
+   "Katie K.H. Chan"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Kei Hang Katie Chan'.",
+  "openalex": [
+   "https://openalex.org/A5005474229"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5005474229 'Kei Hang Katie Chan' (ORCID 0000-0001-9070-5394) holds 53 CityU-affiliated bioinformatics and genomics works 2018-2026, matching the listed research interests (bioinformatics, computational biology).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7134972352",
+    "sha256": "430b00088dfd905dc628d3b3a21ba04123b7e0674d08896c714c76e5bd32a948",
+    "quote": "Kei Hang Katie Chan | Department of BMS, City University of HK , HK SAR, China",
+    "observed": "2026-03-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-9070-5394"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by OpenAlex A5005474229."
+ },
+ "Edward 陳明達 CHAN": {
+  "not_openalex": [
+   "A5014344571"
+  ],
+  "why_not_openalex": "2026-12-24 (claude-s5-1222): A5014344571 holds CityU veterinary and biomedical works 2019-2026 (e.g. 'Cytokine-driven PANoptosis of alveolar macrophages...'), another person of the name; the CS associate professor was listed 2016-2017.",
+  "openalex": [
+   "https://openalex.org/A5111607859"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5111607859 'Edward Chan' holds 'Efficient data dissemination in cooperative multi-RSU Vehicular Ad Hoc Networks' (2016-04-10) bylined Department of Computer Science, City University of Hong Kong, inside the 2016-2017 listings.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2324227385",
+    "sha256": "950f52308f0aa83bd35fe98f1bb6935c47d493f632482fbea16d48f94079786d",
+    "quote": "Edward Chan | Department of Computer Science, City University of Hong Kong, Kowloon, Hong Kong",
+    "observed": "2016-04-10",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Wei-Ying 馬維英 MA": {
+  "openalex": [
+   "https://openalex.org/A5109739095"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5109739095 'Wei-Ying Ma' holds 2 works bylined Department of Computer Science, City University of Hong Kong in 2026 (e.g. 'Physics-informed weakly supervised learning for in-situ photoluminescence dynamics'), fitting the 2025-2026 listing as Chair Professor of Artificial Intelligence for Science.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7131223773",
+    "sha256": "a1fcb6f584203fcf792c720524c83053d10e86d32aa13331bb4a7b0e2d2a5f36",
+    "quote": "Wei-Ying Ma | Department of Computer Science, City University of Hong Kong, Hong Kong SAR, China",
+    "observed": "2026-02-24",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Andrew C S Leung": {
+  "openalex": [
+   "https://openalex.org/A5056482307"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5056482307 'Chi-Sing Leung' carries ORCID 0000-0003-0962-6723, the ORCID already bound to this row, and holds 124 CityU EE-bylined works 2016-2026, e.g. 'A High-Accuracy Probabilistic-Based Sigmoid Approximator...' (2026-02-04).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7127604934",
+    "sha256": "bc2bd3390ed4fdfe23e7661694e829bf1f4a2b2512fc06381be1d7dfa1ac9ae0",
+    "quote": "Chi-Sing Leung | Department of Electrical Engineering, City University of Hong Kong, Kowloon Tong, Hong Kong",
+    "observed": "2026-02-04",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Yu Yang": {
+  "openalex": [
+   "https://openalex.org/A5100458530"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100458530 'Yu Yang' carries ORCID 0000-0002-8209-2898, the ORCID already bound to this row, and holds 29 CityU-affiliated works 2019-2026, e.g. 'Dynamic Personalized Assortment Planning under Differential Privacy...' (2026).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7171632752",
+    "sha256": "3540a5429c327f5237b3ad860799c4435531305879e5ae57f696526187eecd41",
+    "quote": "Yu Yang | City University of Hong Kong (CityU)",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/cityu/raw/school-captures.sqlite live"
+   }
+  ]
  }
 }
