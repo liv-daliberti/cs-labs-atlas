@@ -147,7 +147,7 @@ def main():
             results[key] = prior
         else:
             pending.append((key, old.get(key, {}).get('label') or S.get(key)['name'], str(folder), commit))
-    with concurrent.futures.ProcessPoolExecutor(max_workers=3, mp_context=multiprocessing.get_context('spawn')) as pool:
+    with concurrent.futures.ProcessPoolExecutor(max_workers=int(os.environ.get('ATLAS_REFRESH_WORKERS', '3')), mp_context=multiprocessing.get_context('spawn')) as pool:
         for row in pool.map(measure, pending):
             results[row['school']] = row
     # Check all native packages and source receipts again after the complete run.

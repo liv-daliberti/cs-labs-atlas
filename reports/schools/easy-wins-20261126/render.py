@@ -8,12 +8,14 @@ D=Path(os.environ.get('ATLAS_PROGRESS_OUT_DIR', str(Path(__file__).parent)))
 x=json.loads((D/'snapshot.json').read_text())
 rows=x['rows']
 assert len(rows)==40
+visible_schools=set()
 website_path=Path(__file__).with_name('website-publication.json')
 if website_path.exists():
  website=json.loads(website_path.read_text())
  assert set(website['schools'])=={r['school'] for r in rows}
+ visible_schools=set(website.get('visible_schools',website['schools']))
  x['website_publication']=website
- for r in rows:r['published']=r['school'] in website['schools']
+ for r in rows:r['published']=r['school'] in visible_schools
  (D/'snapshot.json').write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
 onboarding_path=D/'onboarding-snapshot.json'
 onboarding=json.loads(onboarding_path.read_text()) if onboarding_path.exists() else None
@@ -52,7 +54,7 @@ if onboarding:
      path=Path(native['sources'][name])
      now=[path.stat().st_mtime_ns,path.stat().st_size] if path.is_file() else None
      assert now==signature,(r['school'],'stale native measurement',name)
-   rows.append(dict(native,school=r['school'],label=r['label'],gates=r['gates'],published=False,formal_release_included=False,
+   rows.append(dict(native,school=r['school'],label=r['label'],gates=r['gates'],published=r['school'] in visible_schools,formal_release_included=False,
                     source_co_reference_unresolved=bool(r.get('scientific_denominator_note'))))
 weights={'students':30,'papers':20,'homes_websites':20,'gates':20,'copies':10}
 
@@ -118,7 +120,7 @@ if onboarding:
   r['score_provisional']=True
   r['unmeasured_components']=['students','papers','homes_websites','copies']
   r['score_components']=dict(students=None,papers=None,homes_websites=None,gates=gate_share,copies=None)
-  table.append({'#':'—','School':r['label'],'Score':f"{r['completion_score']:.1f}*",'PIs':'—','PIs w/ students':'—','PIs w/ papers':'—','Lab homes & websites (PIs done)':'—','Copies':'—','Live':'—','Gates passed':passed,'Gates failing (open items)':'; '.join(value for value in [failed,unrun] if value) or '—'})
+  table.append({'#':'—','School':r['label'],'Score':f"{r['completion_score']:.1f}*",'PIs':'—','PIs w/ students':'—','PIs w/ papers':'—','Lab homes & websites (PIs done)':'—','Copies':'—','Live':'✅' if r['school'] in visible_schools else '—','Gates passed':passed,'Gates failing (open items)':'; '.join(value for value in [failed,unrun] if value) or '—'})
   r['paper_code']=code_progress(r['school'])
   table[-1].update(PC.cells(r['paper_code']))
  x['onboarding']=onboarding
@@ -181,6 +183,7 @@ if x.get('stage01_summary'):
             f"stage 1 {all_summary['stage1_pass']}/{all_summary['schools']}; {all_summary['incomplete_department_years']:,} incomplete department-years**. "
             "Historical totals include both open and partial years.",'']
 intro+=['Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).','']
+intro += ['## Stage 12 — AI disclosure review (required; backfill in progress)', '', "For every unique paper for which we hold full text, record the paper's AI disclosure statement or an explicit **no AI disclosure statement found in the reviewed full text**. This includes statements declaring no AI use. A missing statement does not establish that AI was not used. This step is required for existing copies and every newly acquired full paper; the full-corpus backfill is **in progress**. [Per-paper results and coverage](../../../../reports/papers/ai-disclosure-20261213/INDEX.md) retain measured counts and unresolved reviews.", '', '- [ ] **Backfill every existing full paper.** Review the entire paper, including acknowledgments, declarations, footnotes and appendices. Search for AI-use wording (for example, generative AI, ChatGPT, GPT, LLM, artificial intelligence, writing assistance and named tools), then inspect the surrounding text and declaration sections. Mentions of AI as the research subject or in references do not by themselves constitute disclosure.', '- [ ] **Save one result per paper and reviewed full-text version.** Record the stable paper ID, source URL/local file, file hash/version, review date and reviewer. Use `statement_found` with the complete verbatim statement(s) and page/section location; use `no_statement_found` only after reviewing readable, complete full text. Keep explicit non-use declarations verbatim. Preserve separate results when held versions differ.', '- [ ] **Keep unresolved papers open.** Use `pending` for unchecked papers and `blocked` with a reason for unreadable, incomplete or ambiguous material. OCR or inspect the original pages when extraction is inadequate; a failed keyword search or abstract-only record cannot establish absence.', '- [ ] **Reconcile coverage for every school and lab.** Report reviewed / unique papers with full text, plus statement-found, no-statement-found, pending and blocked counts. Count a paper as reviewed only when every held full-text version has a supported terminal result. Completion requires 100% reviewed and zero pending/blocked papers; deduplicate shared papers by stable ID while retaining their lab associations.', '- [ ] **Continue on every full-text update.** Check new papers and new/replaced versions as part of full-text ingestion, retain earlier version-specific evidence, and refresh disclosure coverage whenever this table is refreshed. Missing or stale evidence reopens the affected review. Implement the per-paper record and coverage reporting before marking this step done.', '']
 copy_note=('Copy observations retain their recorded inventories and dates; a stale inventory earns no current-copy score credit. ' if partial_native else
            'Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else
            'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')
