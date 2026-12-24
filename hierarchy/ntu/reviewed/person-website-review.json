@@ -33,25 +33,6 @@
    ]
   },
   {
-   "person": "Prashant Kumar",
-   "role": "pi",
-   "kind": "pi_home",
-   "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Official NTU listing read 2026-12-02 (source below) gives the PI and no link to an own website. An own-domain candidate site (https://prashantksk.wixsite.com/kumar-atomic-lab) was found but is not linked from any official page that could be captured, so it is not recorded as the PI website. Lab site Kumar ATOMIC Lab (Wix), captured 2026-12-02, names MSE and 'Prof. PK'. Official MSE listing (sha256 aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e) shows Asst Prof Prashant Kumar, prashant.kumar@ntu.edu.sg, with only a dr.ntu.edu.sg link (off-limits); a web search reported Recorded outcome of this review, not proof no website exists.",
-   "reviewer": "claude-s3-ntu-1201",
-   "reviewed_on": "2026-12-02",
-   "at": "2026-12-02T00:00:00+00:00",
-   "sources": [
-    {
-     "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-     "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
-     "quote": "Asst Prof Prashant Kumar School of Materials Science and Engineering prashant.kumar@ntu.edu.sg"
-    }
-   ]
-  },
-  {
    "person": "Will Cong",
    "role": "pi",
    "reviewer": "claude-s3-ownership-reviewer-1215b",
@@ -1909,23 +1890,6 @@
      "url": "https://web.archive.org/web/20250713195627id_/https://www.ntu.edu.sg/wkwsci/about-us/our-people",
      "sha256": "55cf7e5796ec46f79461f55753772752fd5a1f1970ba866c64a3b92c61b984f1",
      "quote": "Joanna Sin Sei Ching"
-    }
-   ]
-  },
-  {
-   "person": "Saifuddin Ahmed",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-23",
-   "at": "2026-12-23T22:53:33+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Read the 2025 WKWSCI people page naming Saifuddin Ahmed. One web search, query: \"Saifuddin Ahmed\" NTU Wee Kim Wee homepage OR lab; results were NTU profile and news pages that mention the SMAPE Lab inside IN-Cube, but no lab or personal site address was found.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20250713195627id_/https://www.ntu.edu.sg/wkwsci/about-us/our-people",
-     "sha256": "55cf7e5796ec46f79461f55753772752fd5a1f1970ba866c64a3b92c61b984f1",
-     "quote": "Saifuddin Ahmed"
     }
    ]
   },
@@ -5333,23 +5297,6 @@
    ]
   },
   {
-   "person": "Xu Hong",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T02:34:28+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "site_dead_no_wayback",
-   "reason": "Read her NTU Multi-Net Lab blog page (blogs.ntu.edu.sg/multi-net-lab/xu-hong/), a profile on a lab she does not lead. Web search, query: \"Hong Xu\" psychology Nanyang Technological University lab homepage, surfaced personal.ntu.edu.sg/xuhong (positions/people pages) and an older www3.ntu.edu.sg/home/xuhong page (robots-excluded, not fetched). Live, personal.ntu.edu.sg/xuhong/ and /positions.htm answer 404; a Wayback look-up of /xuhong/people.htm found no capture.",
-   "sources": [
-    {
-     "url": "https://blogs.ntu.edu.sg/multi-net-lab/xu-hong/",
-     "sha256": "d049849e7ba9554cdc482725f2ecb1e72f88fd150f4c18861ffb247cf28efdd2",
-     "quote": "Xu Hong"
-    }
-   ]
-  },
-  {
    "person": "Changyun Wen",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-24",
@@ -5551,6 +5498,47 @@
      "quote": "Assoc Prof Jayne Thompson College of Computing and Data Science"
     }
    ]
+  },
+  {
+   "person": "Prashant Kumar",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T03:57:35+00:00",
+   "decision": "website_found",
+   "url": "https://prashantksk.wixsite.com/kumar-atomic-lab/about-1",
+   "sha256": "c962ffd02279974efc7e424509f9d3f85115e18c5e5b649a163472ff269df0dc",
+   "name_quote": "Prof. Prashant Kumar Assistant Professor School of MSE Nanyang Technological University",
+   "tie_quote": "Prof. Prashant Kumar Assistant Professor School of MSE Nanyang Technological University",
+   "reason": "Coordinator ownership review, not independent (retain): Own lab site (The Kumar Lab, ATOMIC, footer 2024 by Prashant Kumar) on Wix; its Prof. PK page names him as Assistant Professor, School of MSE, Nanyang Technological University. Stored NTU MSE profile does not link it, so the site itself is the binding source. Search found the site via his NTU Pure profile."
+  },
+  {
+   "person": "Xu Hong",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T03:57:35+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Read her NTU Multi-Net Lab blog page (blogs.ntu.edu.sg/multi-net-lab/xu-hong/), a profile on a lab she does not lead. Web search, query: \"Hong Xu\" Nanyang Technological University psychology (homepage OR lab OR group), surfaced her own older pages: www3.ntu.edu.sg/home/xuhong/index.htm (refused by the fetch tool under robots, not read) and personal.ntu.edu.sg/xuhong/ (positions.htm, people.htm). Live, personal.ntu.edu.sg/xuhong/, /positions.htm and /people.htm answer 404 and Wayback has no capture of /positions.htm or /people.htm. Her own homepage exists on a robots-excluded NTU host, so it could not be read.",
+   "sources": [
+    {
+     "url": "https://blogs.ntu.edu.sg/multi-net-lab/xu-hong/",
+     "sha256": "d049849e7ba9554cdc482725f2ecb1e72f88fd150f4c18861ffb247cf28efdd2",
+     "quote": "Xu Hong"
+    }
+   ]
+  },
+  {
+   "person": "Saifuddin Ahmed",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T03:57:35+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20240526185554id_/https://ecstatic-swirles-512012.netlify.app",
+   "sha256": "fc644cdd9889fcf4944871b05ddabd80256836207266c210dcc34017b73aa427",
+   "name_quote": "Saifuddin Ahmed Assistant Professor of Computer-mediated Communication Nanyang Technological University",
+   "tie_quote": "Saifuddin (Saif) Ahmed is an assistant professor at Wee Kim Wee School of Communication and Information at Nanyang Technological University in Singapore.",
+   "reason": "Coordinator ownership review, not independent (retain): His own academic homepage (Netlify, Hugo academic template; live address now 404, archived 2024-05-26 copy read): names Saifuddin Ahmed and states his post at the Wee Kim Wee School, NTU, with Google Scholar link and research on deepfakes/political communication matching the NTU profile. Found via the search result for his name; the NTU profile does not link it so the site itself is the binding source."
   }
  ]
 }
