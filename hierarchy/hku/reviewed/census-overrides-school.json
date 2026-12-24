@@ -3522,7 +3522,28 @@
     "quote": "Copyright © Dept of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong"
    }
   ],
-  "why_home_department": "R-HOME-01 class screen: the row rested on a stored ORCID capture (not an official page). The HKU Department of Mechanical Engineering staff profile (live 2026-12-16) lists Lu, Peng as Assistant Professor; the unit is named by the same page footer (second item)."
+  "why_home_department": "R-HOME-01 class screen: the row rested on a stored ORCID capture (not an official page). The HKU Department of Mechanical Engineering staff profile (live 2026-12-16) lists Lu, Peng as Assistant Professor; the unit is named by the same page footer (second item).",
+  "periods": [
+   {
+    "id": "reviewed_s5_hku_peng_lu_20261224",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-5611-4902/affiliationGroups.json",
+      "sha256": "0662c064e2c47efa6adbbf05fadbcdedfe0ce72dad9844b9bfa21efe2c4b270e",
+      "quote": "University of Hong Kong | Assistant Professor | Mechanical Engineering | 2020-09 - (no end)",
+      "observed": "2026-12-14",
+      "kind": "orcid_employment_record",
+      "source": "stored copy in schools/hku/raw/school-captures.sqlite live (captured 2026-12-14; not refetched)"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "His ORCID employment record (the census-addition source, stored 2026-12-14) lists 'University of Hong Kong, Assistant Professor, Mechanical Engineering' from 2020-09 with no end, after PolyU AAE 2018-04 to 2020. Period 2020, open."
+   }
+  ]
  },
  "Michael NG": {
   "home_department": "Mathematics",
@@ -3533,7 +3554,28 @@
     "quote": "Professor Michael Kwok Po Ng Director of Research Division of Mathematical & Statistical Science and Chair Professor of Department of Mathematics"
    }
   ],
-  "why_home_department": "R-HOME-01 class screen: the row rested on a stored ORCID capture. The HKU Faculty of Science newsletter spotlight (live 2026-12-16, written on his return to HKU) names him Chair Professor of the Department of Mathematics, the ladder appointment at HKU."
+  "why_home_department": "R-HOME-01 class screen: the row rested on a stored ORCID capture. The HKU Faculty of Science newsletter spotlight (live 2026-12-16, written on his return to HKU) names him Chair Professor of the Department of Mathematics, the ladder appointment at HKU.",
+  "periods": [
+   {
+    "id": "reviewed_s5_hku_michael_ng_20261224",
+    "start": "2019",
+    "end": "2023",
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-6833-5227/affiliationGroups.json",
+      "sha256": "62f45f425d2f501f1ca2bfba3c95237ece8eb27461fc726fd72c588a19618706",
+      "quote": "The University of Hong Kong | Chair Professor | Mathematics | 2019-08 - 2023",
+      "observed": "2026-12-14",
+      "kind": "orcid_employment_record",
+      "source": "stored copy in schools/hku/raw/school-captures.sqlite live (captured 2026-12-14; not refetched)"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "His ORCID employment record (the census-addition source, stored 2026-12-14) lists 'The University of Hong Kong, Chair Professor, Mathematics' 2019-08 to 2023, then Hong Kong Baptist University from 2023-08. Period 2019-2023."
+   }
+  ]
  },
  "Weifeng Li": {
   "home_department": "Urban Planning and Design",
@@ -5072,5 +5114,27 @@
    "0000-0001-9265-1908"
   ],
   "why_orcid": "2026-12-24 (claude-s5-1222): ORCID carried by DBLP 67/5716 and OpenAlex A5036855560."
+ },
+ "Hongyang Du": {
+  "periods": [
+   {
+    "id": "reviewed_s5_hku_hongyang_du_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://hongyangdu.github.io/",
+      "sha256": "92089bfbffdf5cccd45339c23ba97131c4b311afa1725dc1345d4b335b80e321",
+      "quote": "I am an Assistant Professor in the Department of Electrical and Computer Engineering (ECE) at The University of Hong Kong (HKU).",
+      "observed": "2026-12-14",
+      "kind": "owned_current_faculty_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the census-addition source is his own homepage, which gives the build no listing year. It states a current HKU appointment; no earlier dated appointment source was stored, so the period starts at 2026 and earlier papers are not admitted (fail closed)."
+   }
+  ]
  }
 }
