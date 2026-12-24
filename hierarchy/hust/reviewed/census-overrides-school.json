@@ -5211,7 +5211,28 @@
     "observed": "2022-06-10",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/hust/raw/school-captures.sqlite live"
    }
-  ]
+  ],
+  "aliases": [
+   "Xinqiao Lv"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Xinqiao Lv",
+   "why": "The census lists the person only in Chinese (吕新桥). The bound DBLP person 162/0874 and OpenAlex author A5036230193 publish as 'Xinqiao Lv' (吕 written 'Lv' for Lü), which the build's reading of 吕新桥 does not produce, so it dropped the DBLP id and matched none of the bound works.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W4281721601",
+     "sha256": "c8e0d1b3b28533c5a1c889a05ef902cb451d98d6ee16e7c1c0a80bad743d8d1b",
+     "quote": "Xinqiao Lv | Huazhong University of Science and Technology, Wuhan, China"
+    },
+    {
+     "url": "https://dblp.org/pid/162/0874",
+     "sha256": "b219c3d35d7b1f588dca993ad04e9a20742ebf1df9d9283730d1e7f909d7d61f",
+     "quote": "Xinqiao Lv | 7 records"
+    }
+   ]
+  }
  },
  "李国宽": {
   "dblp": [
@@ -5715,20 +5736,7 @@
    "reviewed_by": "claude-s5-1222",
    "reviewed_on": "2026-12-24",
    "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '吴俊军')"
-  },
-  "openalex": [
-   "https://openalex.org/A5100460435"
-  ],
-  "why_openalex": "2026-12-24 (claude-s5-1222): A5100460435 'Junjun Wu' (ORCID 0000-0002-9140-2990), 16 HUST works 2021-2025, e.g. 'WINK:A Semi-Honest Secure Multi-Party Computation Framework with Efficient Comparison Prot' (2025) bylined School of Cyber Science and Engineering, Huazhong University of Science and Technology,Wuhan,China.",
-  "openalex_evidence": [
-   {
-    "url": "https://api.openalex.org/works/W7126028117",
-    "sha256": "0b6b81fb846ccbc7eef11be5a869a2ca98c4d8d69cc2959bb4a4f489cc2d7f65",
-    "quote": "Junjun Wu | School of Cyber Science and Engineering, Huazhong University of Science and Technology,Wuhan,China",
-    "observed": "2025-09-29",
-    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/hust/raw/school-captures.sqlite live"
-   }
-  ]
+  }
  },
  "王桦": {
   "dblp": [
@@ -6932,7 +6940,28 @@
     "observed": "2025-09-29",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/hust/raw/school-captures.sqlite live"
    }
-  ]
+  ],
+  "aliases": [
+   "Junjun Wu"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Junjun Wu",
+   "why": "The census row's name carries a source label, so the build could not read the Chinese name 吴俊军 against the bound DBLP person 42/4303 'Junjun Wu' and OpenAlex author A5100460435 'Junjun Wu'; 'Junjun Wu' is the standard pinyin of 吴俊军 and the name on the bound HUST works (School of Cyber Science and Engineering bylines).",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7126028117",
+     "sha256": "0b6b81fb846ccbc7eef11be5a869a2ca98c4d8d69cc2959bb4a4f489cc2d7f65",
+     "quote": "Junjun Wu | School of Cyber Science and Engineering, Huazhong University of Science and Technology,Wuhan,China"
+    },
+    {
+     "url": "https://dblp.org/pid/42/4303",
+     "sha256": "f96504424daf1b5aa70b9c5e1d6e3d57c163485b785192ca11f6503022dd1e4c",
+     "quote": "Junjun Wu | 78 records"
+    }
+   ]
+  }
  },
  "余林琛 [HUST source e89daa9b6392]": {
   "dblp": [
@@ -6982,7 +7011,28 @@
     "observed": "2025-06-10",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/hust/raw/school-captures.sqlite live"
    }
-  ]
+  ],
+  "aliases": [
+   "Linchen Yu"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Linchen Yu",
+   "why": "The census row's name carries a source label, so the build could not read the Chinese name 余林琛 against the bound DBLP person 04/7638 'Linchen Yu' and OpenAlex author A5052456682 'Linchen Yu'; 'Linchen Yu' is the standard pinyin of 余林琛 and the name on the bound HUST works.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W4413147592",
+     "sha256": "12460073f01705e6ae28eb9d69dd348bbd135151a094369d02d1cc4894d4ff20",
+     "quote": "Linchen Yu | Huazhong University of Science and Technology"
+    },
+    {
+     "url": "https://dblp.org/pid/04/7638",
+     "sha256": "a3cf00529b7225b7c984c38f46e2f0386b385db4e9adc9b218024a08ea9c47ea",
+     "quote": "Linchen Yu | 31 records"
+    }
+   ]
+  }
  },
  "万琳": {
   "dblp": [

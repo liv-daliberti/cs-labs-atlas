@@ -1,0 +1,15 @@
+{
+ "吴俊军": {
+  "papers": {
+   "code": "duplicate_census_row",
+   "why": "This census row (School of Computer Science listings 2016-2019, 副教授) and the '吴俊军 [CYBER context d7ba859c1bce]' row (School of Cyber Science and Engineering listings 2023, 2024, 2026, 副教授/副研究员) are one person: both bind DBLP 42/4303 'Junjun Wu', whose HUST-bylined works in the snapshot (OpenAlex A5100460435, 16 works) date 2021-2025 and carry School of Cyber Science and Engineering bylines. Those works fall in the CYBER row's listed years, so the OpenAlex binding stays on that row and the works are attributed there; this row's listed years 2016-2019 hold none of them. A reviewed census merge is the full fix; it waits on the owner.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "census listing years (built pis.json, overlay s5y-1224): this row 2016-2019, CYBER row 2023-2026",
+    "OpenAlex sweep schools/hust/raw/openalex-sweep.sqlite (snapshot 2026-10-14): A5100460435 HUST works 2021:1 2022:2 2023:3 2024:8 2025:2",
+    "DBLP dump dblp-2026-09-01, homepages/42/4303"
+   ]
+  }
+ }
+}
