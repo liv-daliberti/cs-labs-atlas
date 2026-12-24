@@ -101,7 +101,7 @@ BOOTSTRAP_REPS, BOOTSTRAP_SEED = 1000, 20261111
 MIN_SOURCES_FOR_REASON = 2           # a researched reason names at least this many sources checked (the onboarding trap's rule)
 SCHEMA = 1
 SCOPE_HOLD_SCHEMA = 1
-SCOPE_HOLD_REASONS = ('school_unproven', 'pi_school_window_unproven')
+SCOPE_HOLD_REASONS = ('school_unproven', 'pi_school_window_unproven', 'pi_attribution_unproven')
 
 UNVERIFIABLE_REASONS = {
     'no_member_list_page': 'the PI has no lab or homepage page that lists members (a real search was done)',
@@ -893,7 +893,146 @@ def scope_time_findings(e, proof, conn):
     return []
 
 
-def scope_hold_findings(e, pages, conn, key):
+def _pi_literal_name_matches(source_name, sampled_pi):
+    """Exact source spelling, allowing only omitted canonical middle initials.
+
+    This is deliberately narrower than student name matching: no nickname,
+    first-name initial, fuzzy spelling, reordering, or inferred identity alias.
+    """
+    if not isinstance(source_name, str) or not isinstance(sampled_pi, str):
+        return False
+    if norm_text(source_name) == norm_text(sampled_pi):
+        return bool(norm_text(sampled_pi))
+    source = re.findall(r'[^\W_]+', norm_text(source_name))
+    canonical = re.findall(r'[^\W_]+', norm_text(sampled_pi))
+    if len(source) < 2 or len(canonical) < 2:
+        return False
+    position = 0
+    for i, token in enumerate(canonical):
+        if position < len(source) and source[position] == token:
+            position += 1
+        elif i in (0, len(canonical) - 1) or len(token) != 1:
+            return False
+    return position == len(source)
+
+
+def _faculty_quote_names(name, quote):
+    """A local named faculty title, never a neighboring student's/staff role."""
+    if not isinstance(name, str) or not isinstance(quote, str) or not norm_text(name):
+        return False
+    n, q = re.escape(norm_text(name)), norm_text(quote)
+    # Prefix Professor/Prof is itself a faculty title; Dr alone is not.
+    prefix = rf'^(?:professor|prof\.?)\s+{n}(?:\b|$)'
+    title = r'(?:(?:assistant|associate|research|full|university)\s+)*(?:professor|reader|lecturer)\b'
+    suffix = rf'^(?:dr\.?\s+)?{n}\s*[,:(–—-]*\s*{title}'
+    return bool(re.search(prefix, q) or re.search(suffix, q))
+
+
+def _pi_identity_key(name):
+    """Do not use middle-initial variants as proof of two distinct faculty."""
+    tokens = re.findall(r'[^\W_]+', norm_text(name))
+    return (tokens[0], tokens[-1]) if len(tokens) > 1 else tuple(tokens)
+
+
+def _pi_binding_in_source(raw, student, faculty_names):
+    """Conservatively refuse a PI hold when visible source binds this student.
+
+    Scan the original, not just filler-selected proof snippets. Nearby explicit
+    adviser/supervisor/group-membership statements can only reject a hold; this
+    helper never admits a student or establishes an advising relation itself.
+    The reviewer still reads the full roster and individual entry context.
+    """
+    text = norm_text(page_text_lines(raw))
+    name = re.escape(norm_text(student))
+    if not name:
+        return True
+    cue = (r'(?:co[ -]?)?(?:advis(?:er|or|ed|ing|es)|supervis(?:or|ed|es|ing|ion))s?'
+           r'|mentored by|students? of|members? of|(?:lab|group) of')
+    for faculty in faculty_names:
+        pi = re.escape(norm_text(faculty))
+        # All visible orders of the three local facts; arbitrary paragraph or
+        # line wrapping cannot hide an explicit student/adviser/PI statement.
+        parts = [name, pi, rf'\b(?:{cue})\b']
+        for order in ((0, 2, 1), (1, 2, 0), (2, 1, 0), (0, 1, 2), (1, 0, 2), (2, 0, 1)):
+            if re.search('.{0,160}?'.join(parts[i] for i in order), text):
+                return True
+        possessive = rf"{pi}['’]s\s+(?:(?:ph\.?d\.?|doctoral|graduate)\s+)?(?:student|advisee|mentee)"
+        if re.search(rf'{name}.{{0,160}}{possessive}|{possessive}.{{0,160}}{name}', text):
+            return True
+        # An explicit source-wide sole-PI/student-supervision declaration is
+        # incompatible with using other faculty mentions to claim ambiguity.
+        sole = r'(?:sole|only|single)[ -](?:pi|principal investigator|faculty member)|single[ -]pi (?:lab|group)'
+        if re.search(rf'(?:{sole}).{{0,100}}{pi}|{pi}.{{0,100}}(?:{sole})', text):
+            return True
+        if re.search(rf'students?\s+(?:advised|supervised)\s+by\s+(?:professor\s+|prof\.\s+|dr\.?\s+)?{pi}', text):
+            return True
+    return False
+
+
+def pi_attribution_findings(e, h, conn, sampled_pi, pages):
+    """Extra closed validation for a real shared-roster, PI-only uncertainty."""
+    bad = []
+    if not isinstance(sampled_pi, str) or not sampled_pi or h.get('pi') != sampled_pi:
+        bad.append('scope_hold PI attribution must bind the actual sampled parent PI')
+    role, context = h.get('role_source'), h.get('context_source')
+    if not isinstance(role, dict) or not isinstance(context, dict):
+        return bad + ['scope_hold PI attribution needs same-original role and shared-roster context']
+    student = norm_text(re.sub(r'\([^)]*\)', ' ', e.get('name') or ''))
+    if not student or not isinstance(role.get('quote'), str) or student not in norm_text(role['quote']):
+        bad.append('scope_hold PI attribution role proof must name this student, not a neighboring role')
+    for field in ('source', 'context_source', 'time_source'):
+        proof = h.get(field)
+        if not isinstance(proof, dict) or any(proof.get(k) != role.get(k) for k in ('url', 'sha256')):
+            bad.append('scope_hold PI attribution proofs must use the same original document as the student role')
+    faculty = h.get('faculty')
+    if not isinstance(faculty, list) or len(faculty) < 2:
+        return bad + ['scope_hold PI attribution needs the sampled PI and another named faculty member']
+    context_quote = context.get('quote')
+    context_quote = norm_text(context_quote) if isinstance(context_quote, str) else ''
+    if not re.search(r'\b(?:people|team|members|faculty|academic staff)\b', context_quote):
+        bad.append('scope_hold PI attribution context needs the literal shared-roster heading')
+    names, sampled_names = [], []
+    for proof in faculty:
+        if not isinstance(proof, dict) or set(proof) != {'name', 'quote'}:
+            bad.append('scope_hold PI attribution faculty proof needs only a literal name and local faculty quote')
+            continue
+        name, quote = proof.get('name'), proof.get('quote')
+        if not _faculty_quote_names(name, quote):
+            bad.append('scope_hold PI attribution faculty quote must locally name an actual professor, reader or lecturer')
+            continue
+        if norm_text(quote) not in context_quote:
+            bad.append('scope_hold PI attribution faculty quote must occur inside the same shared-roster context')
+        if _pi_literal_name_matches(name, sampled_pi):
+            sampled_names.append(name)
+        names.append(name)
+    # Middle-initial omission cannot manufacture a second PI from the first.
+    others = [n for n in names if not _pi_literal_name_matches(n, sampled_pi)]
+    if not sampled_names or not others or any(
+            _pi_identity_key(a) == _pi_identity_key(b)
+            for i, a in enumerate(names) for b in names[i + 1:]):
+        bad.append('scope_hold PI attribution needs distinct faculty including the actual sampled PI')
+    role_url = role.get('url')
+    stored = stored_page(conn, role_url) if conn is not None and isinstance(role_url, str) else None
+    if not stored or stored['sha256'] != role.get('sha256'):
+        bad.append('scope_hold PI attribution needs the retained role original')
+    else:
+        originals = [stored['raw']]
+        # R-STU-28 still admits same-host individual profiles as extra pages.
+        # Their explicit attribution cannot be hidden by selecting only the
+        # shared roster as the uncertainty proof. They cannot supply faculty
+        # evidence for the hold itself (same-original requirement above).
+        for page in pages:
+            url = page.get('url')
+            if isinstance(url, str) and url != role_url:
+                extra = stored_page(conn, url)
+                if extra and extra['sha256'] == page.get('sha256'):
+                    originals.append(extra['raw'])
+        if any(_pi_binding_in_source(raw, e.get('name') or '', sampled_names + [sampled_pi or '']) for raw in originals):
+            bad.append('scope_hold PI attribution contradicts explicit individual advising or sole-PI source context')
+    return bad
+
+
+def scope_hold_findings(e, pages, conn, key, sampled_pi=None):
     """Validate explicit, future-worksheet uncertainty without declaring a person outside the school.
 
     source names the entry; role_source supplies its actual role context;
@@ -908,7 +1047,7 @@ def scope_hold_findings(e, pages, conn, key):
     if not str(e.get('name') or '').strip():
         bad.append('scope_hold needs a named source entry')
     if h.get('reason') not in SCOPE_HOLD_REASONS or not isinstance(h.get('note'), str) or not h['note'].strip():
-        bad.append('scope_hold needs a closed reason and individual school/window explanation')
+        bad.append('scope_hold needs a closed reason and individual scope explanation')
     if e.get('exclude') or 'outside_school_evidence' in e:
         bad.append('scope_hold cannot also exclude a person or claim an outside-school exemption')
     try:
@@ -935,9 +1074,11 @@ def scope_hold_findings(e, pages, conn, key):
             bad.append(f'scope_hold.{field} quote/hash is not in the original capture')
         if field == 'source' and not all(t in norm_text(quote) for t in norm_text(re.sub(r'\([^)]*\)', ' ', e.get('name') or '')).split()):
             bad.append('scope_hold.source quote must name this person')
-        if field in ('source', 'role_source') and re.search(direct_hosting, norm_text(quote), re.I):
+        if h.get('reason') != 'pi_attribution_unproven' and field in ('source', 'role_source') and re.search(direct_hosting, norm_text(quote), re.I):
             bad.append('scope_hold source explicitly supports current target-school membership; foreign degree or non-advising status is not a hold')
     bad += scope_time_findings(e, h.get('time_source'), conn)
+    if h.get('reason') == 'pi_attribution_unproven':
+        bad += pi_attribution_findings(e, h, conn, sampled_pi, pages)
     return bad
 
 
@@ -1139,7 +1280,7 @@ def evaluate_record(key, rec, st=None, binds_now=None, conn=None, pis=None):
             if 'scope_hold' in e:
                 if rec.get('scope_hold_schema') != SCOPE_HOLD_SCHEMA:
                     fnd.append(f'{r["pi"]}: scope_hold requires a new worksheet with scope_hold_schema {SCOPE_HOLD_SCHEMA}')
-                fnd.extend(f'{r["pi"]}: {e.get("name")!r}: {finding}' for finding in scope_hold_findings(e, pgs, conn, key))
+                fnd.extend(f'{r["pi"]}: {e.get("name")!r}: {finding}' for finding in scope_hold_findings(e, pgs, conn, key, sampled_pi=r['pi']))
             if 'outside_school_evidence' in e:
                 if not verified_external_school(e, pgs, conn, key):
                     fnd.append(f'{r["pi"]}: {e.get("name")!r}: outside-school proof needs a captured, hash-matched line naming both the student and the other institution')

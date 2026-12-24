@@ -44,6 +44,7 @@ Paths: `a.b` a key inside an object, `[]` an array item, `<key>` any key of a ma
 - [`hierarchy/<school>/paper-title-review.json`](#hierarchyschoolpaper-title-reviewjson)
 - [`hierarchy/<school>/relation-evidence.json`](#hierarchyschoolrelation-evidencejson)
 - [`hierarchy/<school>/student-authorship-review.json`](#hierarchyschoolstudent-authorship-reviewjson)
+- [`hierarchy/<school>/student-recall-check.json`](#hierarchyschoolstudent-recall-checkjson)
 - [`hierarchy/census-overrides.json`](#hierarchycensus-overridesjson)
 - [`hierarchy/chain-reasons.json`](#hierarchychain-reasonsjson)
 - [`hierarchy/home-departments.json`](#hierarchyhome-departmentsjson)
@@ -2684,6 +2685,108 @@ Optional Cambridge exact-work student authorship decisions replayed against orig
 | `reviews[].proof.affiliation_groups[].authors` | array of integer | yes |  | at least 1 item(s); items: at least 0 |  |
 | `reviews[].proof.affiliation_groups[].affiliations` | array of string | yes |  | at least 1 item(s) |  |
 | `reviews[].proof.affiliation_groups[].quote` | string | yes |  | non-empty |  |
+
+## `hierarchy/<school>/student-recall-check.json`
+
+Seeded, build-bound Stage6 recall worksheet. Draw, source fill and independent signoff are separate roles; runtime checker validates retained source semantics and computes every metric.
+
+- schema: `schemas/student-recall-check.schema.json`
+- kind: reviewed (a decision file, tracked in git)
+- format: JSON
+- writer: tools/student_recall.py draw; actual source filler; independent reviewer
+- readers: tools/student_recall.py, tools/stage_gate.py
+- rules: R-STU-28, R-STU-31, R-STU-33
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `schema` | any | yes |  | always `1` |  |
+| `scope_hold_schema` | any | no | Backward-compatible explicit source-scope hold shape; absence does not activate a hold. | always `1` |  |
+| `school` | string | yes |  |  |  |
+| `seed` | integer | yes |  |  |  |
+| `drawn_by` | string | no |  |  |  |
+| `drawn_at` | string | no |  |  |  |
+| `binds` | object | yes | Exact native students.json and pis.json hashes; rule/build changes require normal fresh-draw review. |  |  |
+| `filled_by` | string \| null | no |  |  |  |
+| `signoff` | object \| null | no | Fresh independent reviewer; runtime rejects drawer/filler self-signoff except existing explicit owner waivers. |  |  |
+| `sample` | array of `sample` | yes |  |  |  |
+
+### student-recall-check: shape `sample`
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `pi` | string | yes |  | non-empty |  |
+| `stratum` | any | yes |  | one of `0`, `1-2`, `3+` |  |
+| `candidate_urls` | array | no |  |  |  |
+| `verdict` | any | no | Null is an unfinished draw; source-held names require readable actual body, with effective U classification derived by runtime. | one of `readable`, `unverifiable`, `null` |  |
+| `unverifiable_reason` | string \| null | no |  |  |  |
+| `page` | null \| `captured_page` (shape below) \| array of `captured_page` | no |  |  |  |
+| `page[]` | `captured_page` (shape below) | — |  |  |  |
+| `extra_pages` | array of `captured_page` | no |  |  |  |
+| `listed` | array of `listed` | yes |  |  |  |
+| `notes` | string | no |  |  |  |
+
+### student-recall-check: shape `captured_page`
+
+Admitted original page. The primary readable page needs a quote at runtime; extra same-host pages need URL and hash.
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `url` | string | yes | Admitted captured page URL. | pattern `^https?://` |  |
+| `sha256` | string | yes | SHA256 of original source bytes. | pattern `^[a-f0-9]{64}$` |  |
+| `quote` | string | no | Exact visible source fragment, never a paraphrase. | non-empty |  |
+
+### student-recall-check: shape `listed`
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `name` | string | yes |  | non-empty |  |
+| `role` | string \| null | no |  |  |  |
+| `section` | any | yes |  | one of `current`, `alumni`, `other` |  |
+| `years` | array of integer | no |  |  |  |
+| `scope_hold` | `scope_hold` (shape below) | no |  |  |  |
+
+### student-recall-check: shape `scope_hold`
+
+Visible uncertainty with zero membership/recall credit; current doctoral potential remains in R2, counts against X, and all-held sources count against U. Runtime validation remains authoritative.
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `reason` | string | yes | Closed reason; PI-only attribution must not invent school/window uncertainty. | one of `school_unproven`, `pi_school_window_unproven`, `pi_attribution_unproven` |  |
+| `note` | string | yes | Individual unresolved scope and actual source context. | non-empty |  |
+| `source` | `proof` (shape below) | yes |  |  |  |
+| `role_source` | `proof` (shape below) | yes |  |  |  |
+| `context_source` | `proof` (shape below) | yes |  |  |  |
+| `time_source` | `time_proof` (shape below) | yes |  |  |  |
+| `pi` | string | no | For PI attribution, exact actual sampled parent PI; runtime binds to sample[].pi, never filler assertion alone. | non-empty |  |
+| `faculty` | array of `faculty` | no | PI attribution only: sampled PI plus distinct other actual faculty. All local faculty quotes must occur in the same literal roster-context proof, on the student-role original. | at least 2 item(s) |  |
+
+### student-recall-check: shape `proof`
+
+Literal retained original evidence; runtime checks the URL, original SHA256, exact visible quote and admitted same-host page.
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `url` | string | yes | Admitted captured page URL. | pattern `^https?://` |  |
+| `sha256` | string | yes | SHA256 of original source bytes. | pattern `^[a-f0-9]{64}$` |  |
+| `quote` | string | yes | Exact visible source fragment, never a paraphrase. | non-empty |  |
+
+### student-recall-check: shape `time_proof`
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `kind` | string | yes | Closed source-time basis; capture observation retains possible current doctoral potential regardless of its year. | one of `current_section`, `historical_episode`, `authored_snapshot`, `capture_observation` |  |
+| `year` | integer | yes | Original capture/as-of/episode year, checked against retained metadata and source. All time kinds bind the role original. |  |  |
+
+### student-recall-check: shape `faculty`
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `name` | string | yes | Literal source name. Sampled PI permits only exact spelling or omission of canonical middle initials; no fuzzy alias. | non-empty |  |
+| `quote` | string | yes | Local professor, reader or lecturer title beside this name, included in context_source.quote. A neighboring role, Dr alone or separate document is insufficient. | non-empty |  |
+
+Constraints:
+
+- `(each record)`: PI attribution additionally requires same-original proofs, a literal shared-roster heading and local faculty titles, and rejects explicit individual advising or sole-PI context anywhere in the visible original. Existing school/window hosting guards remain unchanged.
 
 ## `hierarchy/census-overrides.json`
 

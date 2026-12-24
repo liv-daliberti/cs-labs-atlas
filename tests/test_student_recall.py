@@ -979,6 +979,209 @@ def test_generic_student_cue_precedes_staff_reduction_except_local_professional_
     assert R.entry_counts(dict(listed=[e]), [])['Lc_unproven'] == want
 
 
+def shared_pi_roster(tree, extra='', people=None, faculty=None):
+    """Synthetic multi-faculty centre, not a copy of any private school source."""
+    rec = R.draw('u', drawn_by='drawer')
+    pi = rec['sample'][-1]['pi']
+    people = people or [(tree['st'][pi][0]['name'], 'Doctoral Researcher')]
+    faculty = faculty or [(pi, f'Professor {pi} Head of Centre'),
+                          ('Ada Other', 'Ada Other Associate Professor')]
+    context = 'Centre People ' + ' '.join(q for _, q in faculty)
+    entries = [dict(name=n, role='phd', section='current', years=[2026]) for n, _ in people]
+    pages = {}
+    fill(rec, pages, {pi: entries})
+    parent = next(r for r in rec['sample'] if r['pi'] == pi)
+    raw = ('<html><body><h1>Centre People</h1>' +
+           ''.join('<p>' + q + '</p>' for _, q in faculty) +
+           ''.join('<p>' + n + ' ' + role + '</p>' for n, role in people) +
+           '<p>' + extra + '</p></body></html>').encode()
+    parent['page']['sha256'] = hashlib.sha256(raw).hexdigest()
+    parent['page']['quote'] = 'Centre People'
+    pages[parent['page']['url']] = raw
+    def proof(quote):
+        return dict(url=parent['page']['url'], sha256=parent['page']['sha256'], quote=quote)
+    for e, (name, role) in zip(entries, people):
+        e['scope_hold'] = dict(
+            reason='pi_attribution_unproven', pi=pi,
+            note='The shared centre names several faculty, but does not assign this doctoral person to the sampled PI.',
+            faculty=[dict(name=n, quote=q) for n, q in faculty],
+            source=proof(name), role_source=proof(name + ' ' + role), context_source=proof(context),
+            time_source=dict(proof(name + ' ' + role), kind='capture_observation', year=2026))
+    return rec, parent, make_store(tree, pages)
+
+
+def test_shared_centre_six_doctoral_names_remain_visible_without_any_PI_credit(tree):
+    people = [('Student One', 'Doctoral Researcher'), ('Student Two', 'Doctoral Researcher'),
+              ('Student Three', 'Doctoral Researcher'), ('Student Four', 'Doctoral Student'),
+              ('Student Five', 'Doctoral Student'), ('Student Six', 'Doctoral Student')]
+    rec, parent, conn = shared_pi_roster(tree, people=people)
+    ev = R.evaluate_record('u', rec, conn=conn)
+    assert ev['findings'] == []
+    n = ev['numbers']
+    assert n['names_listed'] == n['scope_unproven_names'] == n['scope_potential_current_phd'] == 6
+    assert n['eligible_names'] == n['recorded_names'] == 0
+    assert n['names_excluded'] == n['x_counted_exclusions'] == 6
+    assert n['proven_external_school'] == 0
+    assert n['unverifiable_reasons']['source_scope_unverifiable'] == 1
+    assert n['r2_est_current_phd_recall'] == 0
+    assert len(parent['listed']) == 6
+
+
+def test_PI_hold_retains_known_target_school_hosting_without_weakening_school_hold(tree):
+    rec, parent, conn = shared_pi_roster(tree, people=[('Known Person', 'is a PhD student at u.')])
+    assert R.evaluate_record('u', rec, conn=conn)['findings'] == []
+    for old_reason in ('school_unproven', 'pi_school_window_unproven'):
+        parent['listed'][0]['scope_hold']['reason'] = old_reason
+        assert any('explicitly supports current target-school membership' in f
+                   for f in R.evaluate_record('u', rec, conn=conn)['findings'])
+
+
+@pytest.mark.parametrize('problem', ['missing_parent', 'wrong_parent', 'missing_faculty', 'one_faculty',
+                                    'duplicate_PI', 'fake_role', 'neighbor_role', 'foreign_quote',
+                                    'different_document', 'cross_host', 'fake_hash', 'no_roster_heading',
+                                    'extra_faculty_url', 'wrong_student_role'])
+def test_PI_attribution_hold_fails_closed_on_unbound_or_fake_shared_faculty(tree, problem):
+    rec, parent, conn = shared_pi_roster(tree)
+    h = parent['listed'][0]['scope_hold']
+    if problem == 'missing_parent':
+        h.pop('pi')
+    elif problem == 'wrong_parent':
+        h['pi'] = 'Other Parent'
+    elif problem == 'missing_faculty':
+        h.pop('faculty')
+    elif problem == 'one_faculty':
+        h['faculty'] = h['faculty'][:1]
+    elif problem == 'duplicate_PI':
+        h['faculty'][1] = h['faculty'][0].copy()
+    elif problem == 'fake_role':
+        h['faculty'][1]['quote'] = 'Ada Other Research Associate'
+    elif problem == 'neighbor_role':
+        h['faculty'][1]['quote'] = 'Ada Other Doctoral Student; Professor Someone Else'
+    elif problem == 'foreign_quote':
+        h['faculty'][1]['quote'] = 'Professor Ada Other'
+    elif problem in ('different_document', 'cross_host'):
+        url = 'https://lab.example/faculty' if problem == 'different_document' else 'https://other.example/faculty'
+        raw = ('<html><body>' + h['context_source']['quote'] + '</body></html>').encode()
+        digest = hashlib.sha256(raw).hexdigest()
+        conn.execute('insert into live values (?,?,?,?,?,?,?)', (url, '2026-11-11T00:00:00', 200,
+                     digest, 'text/html', zlib.compress(raw), None))
+        h['context_source'].update(url=url, sha256=digest)
+        parent['extra_pages'] = [dict(url=url, sha256=digest)]
+    elif problem == 'fake_hash':
+        h['context_source']['sha256'] = '0' * 64
+    elif problem == 'no_roster_heading':
+        h['context_source']['quote'] = ' '.join(p['quote'] for p in h['faculty'])
+    elif problem == 'extra_faculty_url':
+        h['faculty'][1]['url'] = parent['page']['url']
+    else:
+        h['role_source']['quote'] = 'Ada Other Associate Professor'
+    assert any('scope_hold PI attribution' in f for f in R.evaluate_record('u', rec, conn=conn)['findings'])
+
+
+@pytest.mark.parametrize('binding', [
+    '{student}, Doctoral Student, supervised by Professor {pi}',
+    'Professor {pi} supervises {student}',
+    'Professor {pi} advises {student}',
+    "{student} is Professor {pi}'s doctoral student",
+    'Supervisor: Professor {pi}; student: {student}',
+    '{student} | Professor {pi} | Advisor',
+    '{student}<br>Doctoral Student<br>Adviser: Professor {pi}',
+    'Students supervised by Professor {pi}',
+    'Professor {pi} is the sole principal investigator',
+    'Only PI: Professor {pi}',
+])
+def test_full_original_explicit_adviser_or_sole_PI_cannot_be_hidden_by_selected_quotes(tree, binding):
+    first, _, _ = shared_pi_roster(tree)
+    pi = first['sample'][-1]['pi']
+    name = tree['st'][pi][0]['name']
+    # draw() deliberately refuses a second draw in the same fixture directory.
+    (tree['dir'] / 'student-recall-check.json').unlink()
+    rec, parent, conn = shared_pi_roster(tree, extra=binding.format(student=name, pi=pi))
+    assert any('contradicts explicit individual advising or sole-PI' in f
+               for f in R.evaluate_record('u', rec, conn=conn)['findings'])
+
+
+def test_PI_hold_actual_parent_is_passed_by_evaluator_not_trusted_from_filler(tree, monkeypatch):
+    rec, parent, conn = shared_pi_roster(tree)
+    real = R.pi_attribution_findings
+    seen = []
+    def inspect(e, h, c, sampled_pi, pages):
+        seen.append(sampled_pi)
+        return real(e, h, c, sampled_pi, pages)
+    monkeypatch.setattr(R, 'pi_attribution_findings', inspect)
+    assert R.evaluate_record('u', rec, conn=conn)['findings'] == []
+    assert seen == [parent['pi']]
+    assert any('actual sampled parent PI' in f for f in R.scope_hold_findings(
+        parent['listed'][0], R.record_pages(parent), conn, 'u'))
+
+
+@pytest.mark.parametrize('source,canonical,want', [
+    ('Duncan McFarlane', 'Duncan C. McFarlane', True),
+    ('Duncan C. McFarlane', 'Duncan C. McFarlane', True),
+    ('Gehan A. Amaratunga', 'Gehan A. J. Amaratunga', True),
+    ('D. McFarlane', 'Duncan C. McFarlane', False),
+    ('Dan McFarlane', 'Duncan C. McFarlane', False),
+    ('Duncan D. McFarlane', 'Duncan C. McFarlane', False),
+    ('McFarlane Duncan', 'Duncan C. McFarlane', False),
+])
+def test_PI_source_identity_only_allows_literal_name_or_omitted_middle_initial(source, canonical, want):
+    assert R._pi_literal_name_matches(source, canonical) is want
+
+
+def test_PI_hold_has_same_conservative_counts_despite_native_match_or_label_changes(tree):
+    rec, parent, conn = shared_pi_roster(tree)
+    e = parent['listed'][0]
+    n = R.evaluate_record('u', rec, conn=conn)['numbers']
+    assert n['scope_potential_current_phd'] == 1 and n['recorded_names'] == 0
+    for label in ('member', 'postdoc', 'other', 'student', None):
+        e.update(role=label, section='alumni', years=[2010])
+        counts = R.entry_counts(parent, tree['st'][parent['pi']])
+        assert counts['Lc_unproven'] == 1
+        assert counts['L'] == counts['K'] == counts['Kc'] == 0
+    rec['filled_by'] = rec['signoff']['reviewer']
+    assert any('fresh reviewer' in f for f in R.evaluate_record('u', rec, conn=conn)['findings'])
+
+
+def test_admitted_same_host_student_profile_cannot_hide_an_explicit_PI_binding(tree):
+    rec, parent, conn = shared_pi_roster(tree)
+    e = parent['listed'][0]
+    url = parent['page']['url'] + '/student'
+    raw = f'<html><body>{e["name"]} Doctoral Student; Supervisor: Professor {parent["pi"]}</body></html>'.encode()
+    digest = hashlib.sha256(raw).hexdigest()
+    conn.execute('insert into live values (?,?,?,?,?,?,?)', (url, '2026-11-11T00:00:00', 200,
+                 digest, 'text/html', zlib.compress(raw), None))
+    parent['extra_pages'] = [dict(url=url, sha256=digest)]
+    assert any('contradicts explicit individual advising' in f for f in R.evaluate_record('u', rec, conn=conn)['findings'])
+
+
+@pytest.mark.parametrize('literal,want', [('Doctoral Researcher', 1), ('Graduate Student', 1),
+                                        ('Current group member', 1), ('Postdoctoral Researcher', 0)])
+def test_PI_hold_keeps_source_doctoral_and_unknown_student_potential(tree, literal, want):
+    rec, parent, conn = shared_pi_roster(tree, people=[('Source Person', literal)])
+    parent['listed'][0]['role'] = 'member'  # independently exercise the literal source role
+    ev = R.evaluate_record('u', rec, conn=conn)
+    assert ev['findings'] == []
+    assert ev['numbers']['scope_potential_current_phd'] == want
+    assert ev['numbers']['recorded_names'] == ev['numbers']['eligible_names'] == 0
+
+
+def test_recall_canonical_schema_accepts_draw_and_bound_PI_hold_but_refuses_incomplete_hold(tree):
+    import copy
+    import schema_check
+    schema = json.loads((Path(__file__).resolve().parents[1] / 'schemas' / 'student-recall-check.schema.json').read_text())
+    rec, parent, _ = shared_pi_roster(tree)
+    assert schema_check.validate(rec, schema) == []
+    for missing in ('pi', 'faculty'):
+        bad = copy.deepcopy(rec)
+        next(r for r in bad['sample'] if r['pi'] == parent['pi'])['listed'][0]['scope_hold'].pop(missing)
+        assert schema_check.validate(bad, schema)
+    # Unfinished skeletons and legacy records without any new hold stay valid.
+    skeleton = copy.deepcopy(rec)
+    for r in skeleton['sample']:
+        r.update(verdict=None, page=None, listed=[])
+    assert schema_check.validate(skeleton, schema) == []
+
+
 def _redirect_store(entries):
     c = sqlite3.connect(':memory:')
     c.execute('create table live (url text primary key, fetched_at text, status int, sha256 text, content_type text, raw_zlib blob, text text)')

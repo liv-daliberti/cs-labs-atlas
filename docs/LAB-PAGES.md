@@ -393,7 +393,7 @@ later network requests to that host, including from a new process. Existing
 captured bytes remain usable where the source policy permits. A prior-pass URL
 without a stored capture is checked instead of being silently skipped.
 
-### Recall lists with unresolved school membership
+### Recall lists with unresolved school membership or individual PI attribution
 
 A visible international lab roster is not automatically a list of the PI's
 members at the target school. Preserve individual uncertainty when the actual
@@ -407,7 +407,8 @@ grounds for a hold. Sparse faculty listings alone do not establish a departure.
 New `student_recall.py draw` worksheets carry `scope_hold_schema: 1`. An entry
 may carry a `scope_hold` object with:
 
-- `reason`: `school_unproven` or `pi_school_window_unproven`;
+- `reason`: `school_unproven`, `pi_school_window_unproven`, or
+  `pi_attribution_unproven`;
 - `note`: the individual unresolved membership or appointment context;
 - `source`: `{url, sha256, quote}` naming the person on an admitted captured page;
 - `role_source`: the same evidence fields for the actual current role context;
@@ -440,6 +441,41 @@ All four fragments must match retained original bytes and the PI's admitted capt
 pages. The independent reviewer reads the complete relevant sections, checks the
 role and time context, and verifies that explicit school hosting was not held.
 An uncertainty hold cannot also claim a positive outside-school exclusion.
+
+`pi_attribution_unproven` represents a different unresolved fact: a readable
+shared roster establishes the person's school membership, but does not name
+the sampled PI as their individual adviser or co-adviser (R-STU-33). Known
+school hosting is preserved; it is not relabelled as unknown school or time.
+This reason additionally requires:
+
+- `pi`: the exact actual parent `sample[].pi`, checked by the evaluator;
+- `faculty`: at least two `{name, quote}` objects, naming that sampled PI and
+  another distinct faculty member with a local professor, reader or lecturer
+  title. A bare `Dr`, neighboring role or free-form assertion is insufficient;
+- all four source proofs on the **same URL and original hash** as the student's
+  role; the context quote must include the literal shared-roster heading
+  (`People`, `Team`, `Members`, `Faculty` or `Academic Staff`) and both local
+  faculty quotes. Other-document and cross-host faculty proofs are refused.
+
+The sampled PI's source name must match the actual parent name exactly, with
+only omission of canonical middle initials allowed. Student nickname/fuzzy
+matching is not used. Two middle-initial variants cannot manufacture a second
+faculty member. The validator also reads the complete visible original, beyond
+the filler-selected quotes, and refuses explicit individual adviser/supervisor
+bindings and explicit sole-PI context. The independent reviewer must still
+verify that the faculty are actual roster members and no individual advising
+assignment was omitted; automatic text checks do not establish a new relation.
+A clear sole-PI roster or row naming the sampled adviser must be assessed under
+normal membership rules, not moved into this hold. Existing school/window holds
+still reject explicit current target-school hosting.
+
+The canonical worksheet shape is
+`schemas/student-recall-check.schema.json`; retained-byte, parent-PI, shared
+context and source-time semantics are checked by `student_recall.py`. This is
+an optional representation within `scope_hold_schema: 1`; legacy records without
+the new reason keep their existing validation and measurement. It does not
+activate a new hold on a previously certified worksheet or replace the normal
+fresh draw, source fill and independent review after a rule/build change.
 
 Held names remain visible and count once against the **existing 20% X cap**,
 with no outside-school exemption. They do not become confirmed school omissions or
