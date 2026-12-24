@@ -10980,16 +10980,124 @@
   "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the Nanjing University OpenAlex sweep (every NJU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Ling Liu'. Its Nanjing University ids of the name are a theoretical-chemistry author (A5101448191) and Jinling Hospital neurology authors; none carries a computer-science byline. No paper is attributed."
  },
  "张洁": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the Nanjing University OpenAlex sweep (every NJU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Jie Zhang'. The person's stored CS page (https://cs.nju.edu.cn/5a/a3/c2640a744099/page.htm, sha256 0f150a673a57…) gives only the title 高级讲师 and an email (zhangj@nju.edu.cn); the sweep's many NJU 'Jie Zhang' ids cannot be told apart from that. No id is tied; no paper is attributed."
+  "openalex": [
+   "https://openalex.org/A5100640665"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4376608068",
+    "sha256": "a23afa4ba9b654ffb1b9990e9a670e96f2bc979f174be6c58a89f8bd2f5b657e",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jie Zhang | Department of Computer Science and Technology, Nanjing University, Nanjing, China",
+    "observed": "2023-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2023,
+    "source_page": 22
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100640665 'Jie Zhang', 5 Nanjing University works 2019-2023 in the sweep, e.g. 'Design and Implementation of a Cloud-Native Platform for Financial Big Data Processing Cou' (2023) bylined Department of Computer Science and Technology, Nanjing University, Nanjing, China. The identity audit of 2026-12-24 (reviewer sonnet-reviewer-nju-1224) failed this row's earlier no_identity hold and pointed to these works. All 5 of the id's works (2019-2023, computing-education and course-platform papers) are bylined Department of Computer Science and Technology, Nanjing University; the Department of Computer Science and Technology teaching-research group whose works these are (co-authors Jin Ying, Tao Ye, Huang Daming, and 张莉/张洁) is the one the CS staff list (https://cs.nju.edu.cn/1651/list.htm) names, with 张洁 listed as 高级讲师.",
+  "aliases": [
+   "Jie Zhang",
+   "Zhang Jie"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Jie Zhang",
+   "why": "The census lists the person only as 张洁; the bound works are bylined 'Zhang Jie' / 'Jie Zhang', the pinyin of the listed name, which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W4376608068",
+     "sha256": "a23afa4ba9b654ffb1b9990e9a670e96f2bc979f174be6c58a89f8bd2f5b657e",
+     "quote": "Jie Zhang | Department of Computer Science and Technology, Nanjing University, Nanjing, China"
+    }
+   ]
+  }
  },
  "张莉": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the Nanjing University OpenAlex sweep (every NJU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Li Zhang'. The person's stored CS page (https://cs.nju.edu.cn/5a/a2/c2639a744098/page.htm, sha256 0ab9b015429d…) gives only an email (zhl@nju.edu.cn); the sweep's NJU 'Li Zhang' ids are hospital, environment and chemistry authors. No id is tied; no paper is attributed."
+  "openalex": [
+   "https://openalex.org/A5100418973"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3088235312",
+    "sha256": "f36ce36d20b04465b9e8adafb0a62e7061fb90b686ff9d85147ef310418c4082",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Zhang Li | dept. of Computer Science and Technology, Nanjing University, Nanjing, China",
+    "observed": "2020-08-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2020,
+    "source_page": 33
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100418973 'Zhang Li', 2 Nanjing University works 2020-2020 in the sweep, e.g. 'How to Promote the Development of Youth Information Technology Education in China through ' (2020) bylined dept. of Computer Science and Technology, Nanjing University, Nanjing, China. The identity audit of 2026-12-24 (reviewer sonnet-reviewer-nju-1224) failed this row's earlier no_identity hold and pointed to these works. Both of the id's works (2020, computing-education papers) are bylined Department of Computer Science and Technology, Nanjing University; the Department of Computer Science and Technology teaching-research group whose works these are (co-authors Jin Ying, Tao Ye, Huang Daming, and 张莉/张洁) is the one the CS staff list (https://cs.nju.edu.cn/1651/list.htm) names.",
+  "aliases": [
+   "Li Zhang",
+   "Zhang Li"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Li Zhang",
+   "why": "The census lists the person only as 张莉; the bound works are bylined 'Zhang Li', the pinyin of the listed name, which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W3088235312",
+     "sha256": "f36ce36d20b04465b9e8adafb0a62e7061fb90b686ff9d85147ef310418c4082",
+     "quote": "Zhang Li | dept. of Computer Science and Technology, Nanjing University, Nanjing, China"
+    }
+   ]
+  }
  },
  "张杰": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the Nanjing University OpenAlex sweep (every NJU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Jie Zhang'. The person's stored page https://ai.nju.edu.cn/zhangjie/ (sha256 3e6e7d7ad755…) names the School of Artificial Intelligence and the National Key Laboratory for Novel Software Technology but lists no publication, homepage or profile id; the sweep has many NJU 'Jie Zhang' ids (one bylined that laboratory, A5100436670, whose works mix tourism and software topics), and none can be tied to this person. No paper is attributed."
+  "openalex": [
+   "https://openalex.org/A5100436834",
+   "https://openalex.org/A5107932600"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4410575395",
+    "sha256": "c90be9f46572f3fffc0d2979bab65691ce091fcef4e35e8e5af0ad4a4a2e496f",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jie Zhang | National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, China. zhangj_ai@nju.edu.cn; School of Artificial Intelligence, Nanjing University, Nanjing, Jiangsu, China. zhangj_ai@nju.edu.cn",
+    "observed": "2025-05-21",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 30
+   },
+   {
+    "url": "https://api.openalex.org/works/W4407162187",
+    "sha256": "31486556d99edf3c1ad907b16f2a5cdb045b7634607eec5c13d93bbc0a126dcf",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jie Zhang | National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China; tingkm@nju.edu.cn zhangj_ai@nju.edu.cn; School of Artificial Intelligence, Nanjing University, Nanjing 210023, China; 1National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China; 2School of Artificial Intelligence, Nanjing University, Nanjing 210023, C",
+    "observed": "2025-02-05",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 7
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100436834 'Jie Zhang', 6 Nanjing University works 2019-2025 in the sweep, e.g. 'SMOPCA: spatially aware dimension reduction integrating multi-omics improves the efficienc' (2025) bylined National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, China. zhangj_ai@; A5107932600 'Jie Zhang', 2 Nanjing University works 2018-2025 in the sweep, e.g. 'Kernel-bounded clustering for spatial transcriptomics enables scalable discovery of comple' (2025) bylined National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China; tingkm@nju.e. The identity audit of 2026-12-24 (reviewer sonnet-reviewer-nju-1224) failed this row's earlier no_identity hold and pointed to these works. The person's page https://ai.nju.edu.cn/zhangjie/ (stored, sha256 3e6e7d7ad755…) names the School of Artificial Intelligence and the National Key Laboratory for Novel Software Technology and invites bioinformatics research; the in-window (2022-2026) works of both ids are bylined that laboratory and are spatial-omics / computational-biology papers (e.g. SMOPCA 2025; kernel-bounded clustering for spatial transcriptomics 2025, with Kai Ming Ting). Each id also holds one hospital-bylined work from before the listing (A5100436834: Jinling Hospital 2019; A5107932600: Drum Tower Hospital 2018) that is another person's; both fall outside the listed years 2022-2026 and are not attributed.",
+  "aliases": [
+   "Jie Zhang"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Jie Zhang",
+   "why": "The census lists the person only as 张杰; the bound works are bylined 'Jie Zhang', the pinyin of the listed name, which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W4410575395",
+     "sha256": "c90be9f46572f3fffc0d2979bab65691ce091fcef4e35e8e5af0ad4a4a2e496f",
+     "quote": "Jie Zhang | National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, China. zhangj_ai@nju.edu.cn; School of Artificial Intelligence, Nanjing University, Nanjing, Jiangsu, China. zhangj_ai@nju.edu.cn"
+    },
+    {
+     "url": "https://api.openalex.org/works/W4407162187",
+     "sha256": "31486556d99edf3c1ad907b16f2a5cdb045b7634607eec5c13d93bbc0a126dcf",
+     "quote": "Jie Zhang | National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China; tingkm@nju.edu.cn zhangj_ai@nju.edu.cn; School of Artificial Intelligence, Nanjing University, Nanjing 210023, China; 1National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China; 2School of Artificial Intelligence, Nanjing University, Nanjing 210023, C"
+    }
+   ]
+  }
  },
  "欧阳帮森": {
   "no_identity": true,
