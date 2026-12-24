@@ -25042,17 +25042,53 @@
   {
    "pi": "Wim J. C. Verhagen",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2019 Wayback Air Transport and Operations people page (lists him as assistant professor, no personal link). Web search \"Wim Verhagen\" TU Delft homepage OR lab returned only research-portal and repository listings (and an unrelated H.J. Verhagen); no personal site, github.io or group site of his own found. The tudelft.nl staff profile is a card, not a homepage.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2019 Wayback Air Transport and Operations people page (lists him as assistant professor, no personal link). Web search \"Wim Verhagen\" TU Delft homepage OR lab returned only research-portal and repository listings (and an unrelated H.J. Verhagen); no personal site, github.io or group site of his own found. The tudelft.nl staff profile is a card, not a homepage.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190817103151id_/https://www.tudelft.nl/en/ae/organisation/departments/control-and-operations/air-transport-and-operations/people/",
+     "sha256": "9b40dbb63f43f02bda2ff2ae457639608afa8ffeb6b27ed4a71cb30bb55361cb",
+     "quote": "Dr.ir. W.J.C. (Wim) Verhagen Assistant Professor"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190817103151id_/https://www.tudelft.nl/en/ae/organisation/departments/control-and-operations/air-transport-and-operations/people/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "9b40dbb63f43f02bda2ff2ae457639608afa8ffeb6b27ed4a71cb30bb55361cb",
+     "quote": "Dr.ir. W.J.C. (Wim) Verhagen Assistant Professor"
+    }
    ]
   },
   {
    "pi": "Wolter Pieters",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2019 Wayback Multi-Actor Systems people page (department directory entry only). Web search \"Wolter Pieters\" TU Delft homepage OR lab found only profile pages (Radboud University, 4TU Ethics member page) and no own homepage or lab site; the Radboud profile says he left TU Delft (full time there 2015-2020) for Radboud in 2021.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2019 Wayback Multi-Actor Systems people page (department directory entry only). Web search \"Wolter Pieters\" TU Delft homepage OR lab found only profile pages (Radboud University, 4TU Ethics member page) and no own homepage or lab site; the Radboud profile says he left TU Delft (full time there 2015-2020) for Radboud in 2021.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190722190958id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people/",
+     "sha256": "4ff9b2da8f81277a490cac7166023c1a6ef7b2fa927f70d820b65de8b39c344c",
+     "quote": "Dr.ir. Wolter Pieters"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190722190958id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4ff9b2da8f81277a490cac7166023c1a6ef7b2fa927f70d820b65de8b39c344c",
+     "quote": "Dr.ir. Wolter Pieters"
+    }
    ]
   },
   {
@@ -25632,8 +25668,8 @@
   {
    "pi": "Said Hamdioui",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Said Hamdioui (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft staff profile (and its 2024 Wayback copy): it names him Chair Professor and Head of the Computer Engineering Laboratory (CE-Lab), with no outbound homepage link. Web search \"Said Hamdioui\" TU Delft homepage OR lab returned the TU Delft profiles, IEEE CEDA, TU Dresden and LinkedIn pages, no personal site or separate CE-Lab site; live CE-lab host guesses timed out and were not pursued.",
    "audited_at": "2026-12-23T06:41:57+00:00",
    "checks": [
     {
@@ -25714,6 +25750,14 @@
      "result": "ok",
      "on": "https://nae.nl/en/",
      "sha256": "486b72dd6df27bbafbea5800a0ed3ba1c95f883f095df9453284c1d0a222bc35"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/sections/computer-engineering/staff/said-hamdioui",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6d941f1220aad8a7567fb64afe3f4372f0778c24b0abc9c97bfc04b88d655dd7",
+     "quote": "Said Hamdioui is Chair Professor of Dependable and Emerging Computer Technologies and Head of the Computer Engineering Laboratory (CE-Lab)"
     }
    ],
    "places_checked": [
@@ -25730,13 +25774,18 @@
    "checked_at": "2026-12-23T06:41:57+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ],
    "rejected_url": "https://nae.nl/en/",
-   "rejected_reason": "stored page does not name Said Hamdioui (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "rejected_reason": "Read the stored TU Delft staff profile (and its 2024 Wayback copy): it names him Chair Professor and Head of the Computer Engineering Laboratory (CE-Lab), with no outbound homepage link. Web search \"Said Hamdioui\" TU Delft homepage OR lab returned the TU Delft profiles, IEEE CEDA, TU Dresden and LinkedIn pages, no personal site or separate CE-Lab site; live CE-lab host guesses timed out and were not pursued.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/sections/computer-engineering/staff/said-hamdioui",
+     "sha256": "6d941f1220aad8a7567fb64afe3f4372f0778c24b0abc9c97bfc04b88d655dd7",
+     "quote": "Said Hamdioui is Chair Professor of Dependable and Emerging Computer Technologies and Head of the Computer Engineering Laboratory (CE-Lab)"
+    }
+   ]
   },
   {
    "pi": "Geert Leus",
@@ -25865,18 +25914,142 @@
   {
    "pi": "Javier Alonso-Mora",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://autonomousrobots.nl/people/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "59a0297af183f1985f77107338c5c31f018a85f2e827ea526103dd6a0e275377",
+   "evidence": {
+    "url": "https://autonomousrobots.nl/people/",
+    "sha256": "59a0297af183f1985f77107338c5c31f018a85f2e827ea526103dd6a0e275377",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://autonomousrobots.nl/people/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "59a0297af183f1985f77107338c5c31f018a85f2e827ea526103dd6a0e275377",
+     "name_quote": "Prof. Javier Alonso-Mora",
+     "tie_quote": "where he leads the Autonomous Multi-robots Laboratory",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Site of the Autonomous Multi-Robots Lab (autonomousrobots.nl), found through web search for his name; read live. Its People page states he is full professor at TU Delft Cognitive Robotics and leads the lab, so it is a led-group site. His own alonsomora.com is robots-refused and not needed."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the Autonomous Multi-Robots Lab (autonomousrobots.nl), found through web search for his name; read live. Its People page states he is full professor at TU Delft Cognitive Robotics and leads the lab, so it is a led-group site. His own alonsomora.com is robots-refused and not needed.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://autonomousrobots.nl/people/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "59a0297af183f1985f77107338c5c31f018a85f2e827ea526103dd6a0e275377",
+     "name_quote": "Prof. Javier Alonso-Mora",
+     "tie_quote": "where he leads the Autonomous Multi-robots Laboratory",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Site of the Autonomous Multi-Robots Lab (autonomousrobots.nl), found through web search for his name; read live. Its People page states he is full professor at TU Delft Cognitive Robotics and leads the lab, so it is a led-group site. His own alonsomora.com is robots-refused and not needed."
+    }
+   ],
+   "verification_quote": "Prof. Javier Alonso-Mora",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Prof. Javier Alonso-Mora') the full-name verifier cannot match; official source https://autonomousrobots.nl/people/ binds it to the registered person ('Prof. Javier Alonso-Mora is the director of the TU Delft Robotics Institute and a Full Professor at the Cognitive Robotics of the Delft University of Technology, where he leads the Autonomous Multi-robots Laboratory.'). Site of the Autonomous Multi-Robots Lab (autonomousrobots.nl), found through web search for his name; read live. Its People page states he is full professor at TU Delft Cognitive Robotics and leads the lab, so it is a led-group site. His own alonsomora.com is robots-refused and not needed.",
+    "selected_url": "https://autonomousrobots.nl/people/",
+    "selected_sha256": "59a0297af183f1985f77107338c5c31f018a85f2e827ea526103dd6a0e275377",
+    "name_quote": "Prof. Javier Alonso-Mora",
+    "tie_quote": "where he leads the Autonomous Multi-robots Laboratory",
+    "binding_source": {
+     "url": "https://autonomousrobots.nl/people/",
+     "sha256": "59a0297af183f1985f77107338c5c31f018a85f2e827ea526103dd6a0e275377",
+     "quote": "Prof. Javier Alonso-Mora is the director of the TU Delft Robotics Institute and a Full Professor at the Cognitive Robotics of the Delft University of Technology, where he leads the Autonomous Multi-robots Laboratory."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Peter Palensky",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20250829000344id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/electrical-sustainable-energy/intelligent-electrical-power-grids-iepg-group/staff",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "201c14fb6b5f9bcb62f01673bb2cf2e2235d2d5e763222c455df111447b20e5e",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250829000344id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/electrical-sustainable-energy/intelligent-electrical-power-grids-iepg-group/staff",
+    "sha256": "201c14fb6b5f9bcb62f01673bb2cf2e2235d2d5e763222c455df111447b20e5e",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250829000344id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/electrical-sustainable-energy/intelligent-electrical-power-grids-iepg-group/staff",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "201c14fb6b5f9bcb62f01673bb2cf2e2235d2d5e763222c455df111447b20e5e",
+     "name_quote": "Prof.dr. Peter Palensky",
+     "tie_quote": "Professor (Chair) Prof.dr. Peter Palensky",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Staff page of the Intelligent Electrical Power Grids (IEPG) group site (Wayback, Aug 2025), which lists him as Professor (Chair); the stored TU Delft staff profile says he is chair of the IEPG section and head of the department. Group-site judgment call: no separate own homepage found by web search (query: \"Peter Palensky\" TU Delft homepage OR lab)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Staff page of the Intelligent Electrical Power Grids (IEPG) group site (Wayback, Aug 2025), which lists him as Professor (Chair); the stored TU Delft staff profile says he is chair of the IEPG section and head of the department. Group-site judgment call: no separate own homepage found by web search (query: \"Peter Palensky\" TU Delft homepage OR lab).",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250829000344id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/electrical-sustainable-energy/intelligent-electrical-power-grids-iepg-group/staff",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "201c14fb6b5f9bcb62f01673bb2cf2e2235d2d5e763222c455df111447b20e5e",
+     "name_quote": "Prof.dr. Peter Palensky",
+     "tie_quote": "Professor (Chair) Prof.dr. Peter Palensky",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Staff page of the Intelligent Electrical Power Grids (IEPG) group site (Wayback, Aug 2025), which lists him as Professor (Chair); the stored TU Delft staff profile says he is chair of the IEPG section and head of the department. Group-site judgment call: no separate own homepage found by web search (query: \"Peter Palensky\" TU Delft homepage OR lab)."
+    }
+   ],
+   "verification_quote": "Prof.dr. Peter Palensky",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Prof.dr. Peter Palensky') the full-name verifier cannot match; official source https://www.tudelft.nl/staff/p.palensky/ binds it to the registered person ('Peter Palensky is head of Electric Sustainable Energy department'). Staff page of the Intelligent Electrical Power Grids (IEPG) group site (Wayback, Aug 2025), which lists him as Professor (Chair); the stored TU Delft staff profile says he is chair of the IEPG section and head of the department. Group-site judgment call: no separate own homepage found by web search (query: \"Peter Palensky\" TU Delft homepage OR lab).",
+    "selected_url": "https://web.archive.org/web/20250829000344id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/electrical-sustainable-energy/intelligent-electrical-power-grids-iepg-group/staff",
+    "selected_sha256": "201c14fb6b5f9bcb62f01673bb2cf2e2235d2d5e763222c455df111447b20e5e",
+    "name_quote": "Prof.dr. Peter Palensky",
+    "tie_quote": "Professor (Chair) Prof.dr. Peter Palensky",
+    "binding_source": {
+     "url": "https://www.tudelft.nl/staff/p.palensky/",
+     "sha256": "e7efdbce75dc112481700d2dfd09aadc11264b8c18eb114558cfa3e67d6e858b",
+     "quote": "Peter Palensky is head of Electric Sustainable Energy department"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Cosimo Della Santina",
@@ -26305,17 +26478,53 @@
   {
    "pi": "Simone Baldi",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "host_blocked_by_robots",
+   "rejected_reason": "The stored 2016 Wayback DCSC people page lists him as assistant professor with Homepage http://www.dcsc.tudelft.nl/~sbaldi/; the dcsc.tudelft.nl host refuses our crawler (robots), so that page cannot be read and has no Wayback fallback. Web search \"Simone Baldi\" TU Delft homepage OR lab found only LinkedIn and a Chinese profile saying he was at TU Delft 2014-2019 and is now a professor in China; no other site.",
+   "reason_type": "access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The stored 2016 Wayback DCSC people page lists him as assistant professor with Homepage http://www.dcsc.tudelft.nl/~sbaldi/; the dcsc.tudelft.nl host refuses our crawler (robots), so that page cannot be read and has no Wayback fallback. Web search \"Simone Baldi\" TU Delft homepage OR lab found only LinkedIn and a Chinese profile saying he was at TU Delft 2014-2019 and is now a professor in China; no other site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20160203183232id_/http://www.dcsc.tudelft.nl:80/people.html",
+     "sha256": "0f635fadef958043c12e44f24d93ce7d061e4df83c0f09d3ce83eba3d1883985",
+     "quote": "dr.ir. S. Baldi (Simone)Open or Close Category: Assistant professors"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20160203183232id_/http://www.dcsc.tudelft.nl:80/people.html",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "0f635fadef958043c12e44f24d93ce7d061e4df83c0f09d3ce83eba3d1883985",
+     "quote": "dr.ir. S. Baldi (Simone)Open or Close Category: Assistant professors"
+    }
    ]
   },
   {
    "pi": "Masoud Babaie",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2026 Wayback Microelectronics People page (entry links only to the bio card). Web search \"Masoud Babaie\" TU Delft homepage OR lab found the QuTech staff page, the microelectronics bio card and a research-portal \"QCD/Babaie lab\" page (research.tudelft.nl is barred), but no lab or personal homepage of his own.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2026 Wayback Microelectronics People page (entry links only to the bio card). Web search \"Masoud Babaie\" TU Delft homepage OR lab found the QuTech staff page, the microelectronics bio card and a research-portal \"QCD/Babaie lab\" page (research.tudelft.nl is barred), but no lab or personal homepage of his own.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260119230345id_/http://www.microelectronics.tudelft.nl/People/",
+     "sha256": "6f9337108eb5aea3f1900cdca061211ee2bc99a89ff97f3999de45be54baf1c4",
+     "quote": "dr. Masoud Babaie Associate Professor"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260119230345id_/http://www.microelectronics.tudelft.nl/People/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6f9337108eb5aea3f1900cdca061211ee2bc99a89ff97f3999de45be54baf1c4",
+     "quote": "dr. Masoud Babaie Associate Professor"
+    }
    ]
   },
   {
@@ -26555,18 +26764,98 @@
   {
    "pi": "Ramon F. Hanssen",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "host_blocked_by_robots",
+   "rejected_reason": "Web search \"Ramon Hanssen\" TU Delft homepage OR lab surfaced his tudelft.nl/hanssen/ personal page; live www.tudelft.nl is robots-refused for us, and a Wayback look-up found no capture of that exact address. The stored 2026 Wayback Geoscience and Remote Sensing staff page lists him and links only the staff profile card.",
+   "reason_type": "access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Web search \"Ramon Hanssen\" TU Delft homepage OR lab surfaced his tudelft.nl/hanssen/ personal page; live www.tudelft.nl is robots-refused for us, and a Wayback look-up found no capture of that exact address. The stored 2026 Wayback Geoscience and Remote Sensing staff page lists him and links only the staff profile card.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260513194505id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-remote-sensing/staff/",
+     "sha256": "b7bef7afa22fd394e1d19bcd1b41f7bd8ca6f26aa2ddf397a064bc87e3b5255e",
+     "quote": "Prof.dr.ir. Ramon Hanssen Research themes: Remote Sensing and Geodesy"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260513194505id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-remote-sensing/staff/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "b7bef7afa22fd394e1d19bcd1b41f7bd8ca6f26aa2ddf397a064bc87e3b5255e",
+     "quote": "Prof.dr.ir. Ramon Hanssen Research themes: Remote Sensing and Geodesy"
+    }
    ]
   },
   {
    "pi": "Peyman Mohajerin Esfahani",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://mohajerinesfahani.github.io/bio.html",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "fde105b2a0054a9cb153fb52ca5ec207ebcb068f1378bf90e15f200b9f6b1649",
+   "evidence": {
+    "url": "https://mohajerinesfahani.github.io/bio.html",
+    "sha256": "fde105b2a0054a9cb153fb52ca5ec207ebcb068f1378bf90e15f200b9f6b1649",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mohajerinesfahani.github.io/bio.html",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "fde105b2a0054a9cb153fb52ca5ec207ebcb068f1378bf90e15f200b9f6b1649",
+     "name_quote": "Peyman Mohajerin Esfahani is an Associate Professor at the University of Toronto",
+     "tie_quote": "Prior to that, he was a faculty member at Delft University of Technology, having joined in 2016",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own GitHub Pages site (mohajerinesfahani.github.io), found by web search; its Biography page names his earlier TU Delft faculty post (from 2016). He has moved to the University of Toronto in 2025, so this is a site at another institution naming his past TU Delft post. Left TU Delft."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own GitHub Pages site (mohajerinesfahani.github.io), found by web search; its Biography page names his earlier TU Delft faculty post (from 2016). He has moved to the University of Toronto in 2025, so this is a site at another institution naming his past TU Delft post. Left TU Delft.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mohajerinesfahani.github.io/bio.html",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "fde105b2a0054a9cb153fb52ca5ec207ebcb068f1378bf90e15f200b9f6b1649",
+     "name_quote": "Peyman Mohajerin Esfahani is an Associate Professor at the University of Toronto",
+     "tie_quote": "Prior to that, he was a faculty member at Delft University of Technology, having joined in 2016",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own GitHub Pages site (mohajerinesfahani.github.io), found by web search; its Biography page names his earlier TU Delft faculty post (from 2016). He has moved to the University of Toronto in 2025, so this is a site at another institution naming his past TU Delft post. Left TU Delft."
+    }
+   ],
+   "verification_quote": "Peyman Mohajerin Esfahani is an Associate Professor at the University of Toronto",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Peyman Mohajerin Esfahani is an Associate Professor at the University of Toronto') the full-name verifier cannot match; official source https://mohajerinesfahani.github.io/bio.html binds it to the registered person ('Prior to that, he was a faculty member at Delft University of Technology, having joined in 2016'). Own GitHub Pages site (mohajerinesfahani.github.io), found by web search; its Biography page names his earlier TU Delft faculty post (from 2016). He has moved to the University of Toronto in 2025, so this is a site at another institution naming his past TU Delft post. Left TU Delft.",
+    "selected_url": "https://mohajerinesfahani.github.io/bio.html",
+    "selected_sha256": "fde105b2a0054a9cb153fb52ca5ec207ebcb068f1378bf90e15f200b9f6b1649",
+    "name_quote": "Peyman Mohajerin Esfahani is an Associate Professor at the University of Toronto",
+    "tie_quote": "Prior to that, he was a faculty member at Delft University of Technology, having joined in 2016",
+    "binding_source": {
+     "url": "https://mohajerinesfahani.github.io/bio.html",
+     "sha256": "fde105b2a0054a9cb153fb52ca5ec207ebcb068f1378bf90e15f200b9f6b1649",
+     "quote": "Prior to that, he was a faculty member at Delft University of Technology, having joined in 2016"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wouter A. Serdijn",
@@ -26695,9 +26984,27 @@
   {
    "pi": "Jan-Willem van Wingerden",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "host_blocked_by_robots",
+   "rejected_reason": "The stored 2022 Wayback DCSC professors page links his own site https://www.janwillemvanwingerden.nl/ (and the 2019 copy his dcsc.tudelft.nl/~jwvanwingerden page); page.py refused janwillemvanwingerden.nl (robots/opt-out) and the dcsc host refuses our crawler, so neither could be read. Web search \"Jan-Willem van Wingerden\" TU Delft homepage OR lab showed the staff profile, the dcsc homepage and news items only.",
+   "reason_type": "access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The stored 2022 Wayback DCSC professors page links his own site https://www.janwillemvanwingerden.nl/ (and the 2019 copy his dcsc.tudelft.nl/~jwvanwingerden page); page.py refused janwillemvanwingerden.nl (robots/opt-out) and the dcsc host refuses our crawler, so neither could be read. Web search \"Jan-Willem van Wingerden\" TU Delft homepage OR lab showed the staff profile, the dcsc homepage and news items only.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220121120939id_/https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/professors/drir-t-keviczky-tamas",
+     "sha256": "44365a5d492e593d9d7ad012c965983a48bc436769f782b49675fdbbb6ac7ce7",
+     "quote": "prof.dr.ir. J.W. van Wingerden (Jan-Willem)"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220121120939id_/https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/professors/drir-t-keviczky-tamas",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "44365a5d492e593d9d7ad012c965983a48bc436769f782b49675fdbbb6ac7ce7",
+     "quote": "prof.dr.ir. J.W. van Wingerden (Jan-Willem)"
+    }
    ]
   },
   {
@@ -26812,17 +27119,53 @@
   {
    "pi": "Mark de Reuver",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2025 Wayback Engineering Systems and Services people page (lists him among full professors; directory only, no personal link). Web search \"Mark de Reuver\" TU Delft homepage OR lab found staff profile, OCW/online-learning bios and a news item on his promotion; no own site or lab site.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2025 Wayback Engineering Systems and Services people page (lists him among full professors; directory only, no personal link). Web search \"Mark de Reuver\" TU Delft homepage OR lab found staff profile, OCW/online-learning bios and a news item on his promotion; no own site or lab site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250223134400id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/",
+     "sha256": "724a11fc86f47791b78429b4f6714b0a7fd713239ffee60fcb35c0a47122e9c5",
+     "quote": "Dr.ir. G.A. (Mark) de Reuver"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250223134400id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "724a11fc86f47791b78429b4f6714b0a7fd713239ffee60fcb35c0a47122e9c5",
+     "quote": "Dr.ir. G.A. (Mark) de Reuver"
+    }
    ]
   },
   {
    "pi": "Riccardo M.G. Ferrari",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "host_blocked_by_robots",
+   "rejected_reason": "Web search \"Riccardo Ferrari\" TU Delft Delft Center for Systems and Control homepage OR lab surfaced his own page dcsc.tudelft.nl/~riccardoferrar/ (describing him as associate professor in Fault Tolerant Control at TU Delft); dcsc.tudelft.nl refuses our crawler and there is no Wayback fallback for a robots host. The stored 2022 Wayback DCSC page lists him and links only an old Trieste page (control.units.it/ferrari/), which timed out.",
+   "reason_type": "access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Web search \"Riccardo Ferrari\" TU Delft Delft Center for Systems and Control homepage OR lab surfaced his own page dcsc.tudelft.nl/~riccardoferrar/ (describing him as associate professor in Fault Tolerant Control at TU Delft); dcsc.tudelft.nl refuses our crawler and there is no Wayback fallback for a robots host. The stored 2022 Wayback DCSC page lists him and links only an old Trieste page (control.units.it/ferrari/), which timed out.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220121120939id_/https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/professors/drir-t-keviczky-tamas",
+     "sha256": "44365a5d492e593d9d7ad012c965983a48bc436769f782b49675fdbbb6ac7ce7",
+     "quote": "dr. R. Ferrari (Riccardo)"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220121120939id_/https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/professors/drir-t-keviczky-tamas",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "44365a5d492e593d9d7ad012c965983a48bc436769f782b49675fdbbb6ac7ce7",
+     "quote": "dr. R. Ferrari (Riccardo)"
+    }
    ]
   },
   {
@@ -26944,33 +27287,105 @@
   {
    "pi": "Rob M.P. Goverde",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2022 Wayback Transport and Planning staff page (directory; the Labs menu and his personal-pages link are staff cards). Web search \"Rob Goverde\" TU Delft homepage OR lab returned his staff profile (says he directs the Digital Rail Traffic Lab) and news/research-portal items; the lab page on www.tudelft.nl is robots-refused and a Wayback look-up of /drtlab/about found no capture, so no readable site.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2022 Wayback Transport and Planning staff page (directory; the Labs menu and his personal-pages link are staff cards). Web search \"Rob Goverde\" TU Delft homepage OR lab returned his staff profile (says he directs the Digital Rail Traffic Lab) and news/research-portal items; the lab page on www.tudelft.nl is robots-refused and a Wayback look-up of /drtlab/about found no capture, so no readable site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220117103249id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/staff/",
+     "sha256": "9994624f8960ff3415db18c3ef9a2f345a27ad661623715d2e642fcae8ff244e",
+     "quote": "Prof.dr. Rob Goverde"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220117103249id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/staff/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "9994624f8960ff3415db18c3ef9a2f345a27ad661623715d2e642fcae8ff244e",
+     "quote": "Prof.dr. Rob Goverde"
+    }
    ]
   },
   {
    "pi": "Luka Peternel",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2022 Wayback Cognitive Robotics people page (directory entry only). Web search \"Luka Peternel\" TU Delft homepage OR lab returned the TU Delft staff profile, research portal and repository pages and no personal or group site (his Human-Robot Collaboration group has no site found).",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2022 Wayback Cognitive Robotics people page (directory entry only). Web search \"Luka Peternel\" TU Delft homepage OR lab returned the TU Delft staff profile, research portal and repository pages and no personal or group site (his Human-Robot Collaboration group has no site found).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220126204925id_/https://www.tudelft.nl/en/3me/about/departments/cognitive-robotics-cor/people",
+     "sha256": "8be77c0030a2e6e846fc3d9008e7efd508bd0296d2ee7e635051a85cacdffa76",
+     "quote": "Dr. L. (Luka) Peternel Human-Robot Interaction"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220126204925id_/https://www.tudelft.nl/en/3me/about/departments/cognitive-robotics-cor/people",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "8be77c0030a2e6e846fc3d9008e7efd508bd0296d2ee7e635051a85cacdffa76",
+     "quote": "Dr. L. (Luka) Peternel Human-Robot Interaction"
+    }
    ]
   },
   {
    "pi": "Rajendra Bishnoi",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2025 Wayback Quantum and Computer Engineering staff page (directory; links only his staff card). Web search \"Rajendra Bishnoi\" TU Delft homepage OR lab found the staff profile, research portal, repository and KIT bio; no own site or lab site.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2025 Wayback Quantum and Computer Engineering staff page (directory; links only his staff card). Web search \"Rajendra Bishnoi\" TU Delft homepage OR lab found the staff profile, research portal, repository and KIT bio; no own site or lab site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250925162214id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/staff/",
+     "sha256": "4f2925e47ac29419e92b1d4a7ff28b4acfc24c85ab8ab08e2472739a8bf152ec",
+     "quote": "Rajendra Bishnoi Assistant Professor"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250925162214id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/staff/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4f2925e47ac29419e92b1d4a7ff28b4acfc24c85ab8ab08e2472739a8bf152ec",
+     "quote": "Rajendra Bishnoi Assistant Professor"
+    }
    ]
   },
   {
    "pi": "Christophe De Wagter",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the live MAVLab people page (mavlab.tudelft.nl/people/): it lists him as assistant professor / staff member, while the lab is headed by Guido de Croon; no sentence says he leads it. Web search \"Christophe De Wagter\" TU Delft homepage OR lab gave the staff profile, MAVLab, GitHub and LinkedIn but no own homepage.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the live MAVLab people page (mavlab.tudelft.nl/people/): it lists him as assistant professor / staff member, while the lab is headed by Guido de Croon; no sentence says he leads it. Web search \"Christophe De Wagter\" TU Delft homepage OR lab gave the staff profile, MAVLab, GitHub and LinkedIn but no own homepage.",
+   "review_sources": [
+    {
+     "url": "https://mavlab.tudelft.nl/people/",
+     "sha256": "587cf19a037bd801f57b3bb9f0b38270981e6ce408279bd9d0ae17382be47d2b",
+     "quote": "Christophe De Wagter Assistant Professor"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mavlab.tudelft.nl/people/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "587cf19a037bd801f57b3bb9f0b38270981e6ce408279bd9d0ae17382be47d2b",
+     "quote": "Christophe De Wagter Assistant Professor"
+    }
    ]
   },
   {
@@ -27034,16 +27449,34 @@
   {
    "pi": "Koen V. Hindriks",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the Wayback (July 2024) copy of his Interactive Intelligence group profile on tudelft.nl (a card with About, Research, PhD Students and Publications tabs; its links are only conference and project pages, no personal homepage). Web search \"Koen Hindriks\" TU Delft homepage OR lab returned that card plus VU Amsterdam profiles saying he is now professor of Social AI and head of the Social AI Lab at VU; no own homepage naming his TU Delft post was found.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the Wayback (July 2024) copy of his Interactive Intelligence group profile on tudelft.nl (a card with About, Research, PhD Students and Publications tabs; its links are only conference and project pages, no personal homepage). Web search \"Koen Hindriks\" TU Delft homepage OR lab returned that card plus VU Amsterdam profiles saying he is now professor of Social AI and head of the Social AI Lab at VU; no own homepage naming his TU Delft post was found.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240721111219id_/https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/people/current-group-members/koen-v-hindriks",
+     "sha256": "d85b8b04150dda76454d2d0e537ad973439aa878165f5671909b51da639c2317",
+     "quote": "Koen V. Hindriks (1971) holds a PhD degree from Utrecht University and a MSc degree from the University of Groningen in Computing Science."
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240721111219id_/https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/people/current-group-members/koen-v-hindriks",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "d85b8b04150dda76454d2d0e537ad973439aa878165f5671909b51da639c2317",
+     "quote": "Koen V. Hindriks (1971) holds a PhD degree from Utrecht University and a MSc degree from the University of Groningen in Computing Science."
+    }
    ]
   },
   {
    "pi": "Liangliang Nan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T06:27:15+00:00",
    "checks": [
     {
@@ -27063,33 +27496,126 @@
      "url": null,
      "at": "2026-12-23T06:27:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260504130604id_/https://3d.bk.tudelft.nl/liangliang/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "a0f2cade82b5fb860a1878525a9f158980e6d730f9be1ce00cdac7f256687a31",
+     "name_quote": "Liangliang Nan (南亮亮)",
+     "tie_quote": "Associate professor 3D Geoinformation Group, Faculty of Architecture and the Built Environment Delft University of Technology (TU Delft)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page 3d.bk.tudelft.nl/liangliang/ (found by web search; live fetch timed out, so the Wayback copy of May 2026 is used). It names his TU Delft associate professorship in the 3D Geoinformation Group. Replaces the earlier no_web_presence_found row."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://web.archive.org/web/20260504130604id_/https://3d.bk.tudelft.nl/liangliang/",
+   "kind": "pi_homepage",
+   "sha256": "a0f2cade82b5fb860a1878525a9f158980e6d730f9be1ce00cdac7f256687a31",
+   "evidence": {
+    "url": "https://web.archive.org/web/20260504130604id_/https://3d.bk.tudelft.nl/liangliang/",
+    "sha256": "a0f2cade82b5fb860a1878525a9f158980e6d730f9be1ce00cdac7f256687a31",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260504130604id_/https://3d.bk.tudelft.nl/liangliang/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "a0f2cade82b5fb860a1878525a9f158980e6d730f9be1ce00cdac7f256687a31",
+     "name_quote": "Liangliang Nan (南亮亮)",
+     "tie_quote": "Associate professor 3D Geoinformation Group, Faculty of Architecture and the Built Environment Delft University of Technology (TU Delft)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page 3d.bk.tudelft.nl/liangliang/ (found by web search; live fetch timed out, so the Wayback copy of May 2026 is used). It names his TU Delft associate professorship in the 3D Geoinformation Group. Replaces the earlier no_web_presence_found row."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page 3d.bk.tudelft.nl/liangliang/ (found by web search; live fetch timed out, so the Wayback copy of May 2026 is used). It names his TU Delft associate professorship in the 3D Geoinformation Group. Replaces the earlier no_web_presence_found row.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Liangliang Nan (南亮亮)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Liangliang Nan (南亮亮)') the full-name verifier cannot match; official source https://web.archive.org/web/20260504130604id_/https://3d.bk.tudelft.nl/liangliang/ binds it to the registered person ('Associate professor 3D Geoinformation Group, Faculty of Architecture and the Built Environment Delft University of Technology (TU Delft)'). Own page 3d.bk.tudelft.nl/liangliang/ (found by web search; live fetch timed out, so the Wayback copy of May 2026 is used). It names his TU Delft associate professorship in the 3D Geoinformation Group. Replaces the earlier no_web_presence_found row.",
+    "selected_url": "https://web.archive.org/web/20260504130604id_/https://3d.bk.tudelft.nl/liangliang/",
+    "selected_sha256": "a0f2cade82b5fb860a1878525a9f158980e6d730f9be1ce00cdac7f256687a31",
+    "name_quote": "Liangliang Nan (南亮亮)",
+    "tie_quote": "Associate professor 3D Geoinformation Group, Faculty of Architecture and the Built Environment Delft University of Technology (TU Delft)",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260504130604id_/https://3d.bk.tudelft.nl/liangliang/",
+     "sha256": "a0f2cade82b5fb860a1878525a9f158980e6d730f9be1ce00cdac7f256687a31",
+     "quote": "Associate professor 3D Geoinformation Group, Faculty of Architecture and the Built Environment Delft University of Technology (TU Delft)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Riender Happee",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2022 Wayback Cognitive Robotics people page (directory entry, Intelligent Vehicles section). Web search \"Riender Happee\" TU Delft homepage OR lab gave staff and personal-pages cards, a Safety and Security Institute card and the Intelligent Vehicles group site (intelligent-vehicles.org, read live), which does not name him as lead.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2022 Wayback Cognitive Robotics people page (directory entry, Intelligent Vehicles section). Web search \"Riender Happee\" TU Delft homepage OR lab gave staff and personal-pages cards, a Safety and Security Institute card and the Intelligent Vehicles group site (intelligent-vehicles.org, read live), which does not name him as lead.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220126204925id_/https://www.tudelft.nl/en/3me/about/departments/cognitive-robotics-cor/people",
+     "sha256": "8be77c0030a2e6e846fc3d9008e7efd508bd0296d2ee7e635051a85cacdffa76",
+     "quote": "Dr. ir. R. (Riender) Happee Intelligent Vehicles"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220126204925id_/https://www.tudelft.nl/en/3me/about/departments/cognitive-robotics-cor/people",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "8be77c0030a2e6e846fc3d9008e7efd508bd0296d2ee7e635051a85cacdffa76",
+     "quote": "Dr. ir. R. (Riender) Happee Intelligent Vehicles"
+    }
    ]
   },
   {
    "pi": "Alfredo Núñez",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2023 Wayback TU Delft staff profile (card, no homepage link). Web search \"Alfredo Núñez\" TU Delft railway homepage OR lab gave staff and research-portal cards, IEEE and edX bios and the DRT lab pages (not tied to him); no own site.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2023 Wayback TU Delft staff profile (card, no homepage link). Web search \"Alfredo Núñez\" TU Delft railway homepage OR lab gave staff and research-portal cards, IEEE and edX bios and the DRT lab pages (not tied to him); no own site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20230205102200id_/https://www.tudelft.nl/staff/a.a.nunezvicencio/",
+     "sha256": "ef63dbaf58f00958f13fc22543d43cce5b1c993102ed551d9ade023c221b6578",
+     "quote": "Dr. Alfredo Núñez is an Associate Professor in the field of Intelligent Railway Infrastructures at the Section of Railway Engineering"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20230205102200id_/https://www.tudelft.nl/staff/a.a.nunezvicencio/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ef63dbaf58f00958f13fc22543d43cce5b1c993102ed551d9ade023c221b6578",
+     "quote": "Dr. Alfredo Núñez is an Associate Professor in the field of Intelligent Railway Infrastructures at the Section of Railway Engineering"
+    }
    ]
   },
   {
@@ -27143,9 +27669,27 @@
   {
    "pi": "Francesco Fioranelli",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2026 Wayback Microelectronics People page (bio-card link only). Web search \"Francesco Fioranelli\" TU Delft homepage OR lab found the microelectronics bio card, research portal, IEEE AESS and LinkedIn; the MS3 group is led by Alexander Yarovoy, and no own site found.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2026 Wayback Microelectronics People page (bio-card link only). Web search \"Francesco Fioranelli\" TU Delft homepage OR lab found the microelectronics bio card, research portal, IEEE AESS and LinkedIn; the MS3 group is led by Alexander Yarovoy, and no own site found.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260119230345id_/http://www.microelectronics.tudelft.nl/People/",
+     "sha256": "6f9337108eb5aea3f1900cdca061211ee2bc99a89ff97f3999de45be54baf1c4",
+     "quote": "dr. Francesco Fioranelli Associate Professor"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260119230345id_/http://www.microelectronics.tudelft.nl/People/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6f9337108eb5aea3f1900cdca061211ee2bc99a89ff97f3999de45be54baf1c4",
+     "quote": "dr. Francesco Fioranelli Associate Professor"
+    }
    ]
   },
   {
@@ -27354,8 +27898,8 @@
   {
    "pi": "Edoardo Charbon",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored EPFL people profile (a directory card, which the old row had used as the homepage): it says he was full professor and chair at TU Delft 2008-2016 and now leads EPFL AQUA. Read the live EPFL AQUA lab page (epfl.ch/labs/aqua/): it does not mention TU Delft. Web search \"Edoardo Charbon\" Delft University of Technology homepage OR lab found only EPFL/TUM/ALARI profile pages.",
    "audited_at": "2026-12-23T06:29:33+00:00",
    "checks": [
     {
@@ -27407,6 +27951,14 @@
      "url": "https://orcid.org/0000-0002-0620-3365/person.json",
      "at": "2026-12-23T06:29:33+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "f41cf19ab8b15646060f21099b05d550de62e88e717a61f79596f3dd876a8146",
+     "quote": "From 2008 to 2016 he was full professor and chair at the Delft University of Technology"
     }
    ],
    "places_checked": [
@@ -27418,66 +27970,192 @@
    "checked_at": "2026-12-23T06:29:33+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
-   "kind": "pi_homepage",
-   "people_page": "https://people.epfl.ch/edoardo.charbon?lang=en",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "pi_evidence_url",
-   "listed_on": null,
-   "sha256": "f41cf19ab8b15646060f21099b05d550de62e88e717a61f79596f3dd876a8146",
-   "evidence": {
-    "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
-    "sha256": "f41cf19ab8b15646060f21099b05d550de62e88e717a61f79596f3dd876a8146",
-    "quote": "EPFL - Edoardo Charbon Online People Directory Show / hide the search form Search"
-   },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "epfl edoardo charbon online people directory show hide the search form search for person hide the se"
+   "rejected_url": "https://people.epfl.ch/edoardo.charbon?lang=en",
+   "rejected_reason": "Read the stored EPFL people profile (a directory card, which the old row had used as the homepage): it says he was full professor and chair at TU Delft 2008-2016 and now leads EPFL AQUA. Read the live EPFL AQUA lab page (epfl.ch/labs/aqua/): it does not mention TU Delft. Web search \"Edoardo Charbon\" Delft University of Technology homepage OR lab found only EPFL/TUM/ALARI profile pages.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
+     "sha256": "f41cf19ab8b15646060f21099b05d550de62e88e717a61f79596f3dd876a8146",
+     "quote": "From 2008 to 2016 he was full professor and chair at the Delft University of Technology"
+    }
+   ]
   },
   {
    "pi": "Leo C. N. de Vreede",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2026 Wayback Microelectronics People page (bio-card link) and the stored TU Delft staff profile. Web search \"Leo de Vreede\" TU Delft homepage OR lab found only the research-portal profile and unrelated pages; no own or group site.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2026 Wayback Microelectronics People page (bio-card link) and the stored TU Delft staff profile. Web search \"Leo de Vreede\" TU Delft homepage OR lab found only the research-portal profile and unrelated pages; no own or group site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260119230345id_/http://www.microelectronics.tudelft.nl/People/",
+     "sha256": "6f9337108eb5aea3f1900cdca061211ee2bc99a89ff97f3999de45be54baf1c4",
+     "quote": "prof.dr. Leo de Vreede Professor, Chairman"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260119230345id_/http://www.microelectronics.tudelft.nl/People/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6f9337108eb5aea3f1900cdca061211ee2bc99a89ff97f3999de45be54baf1c4",
+     "quote": "prof.dr. Leo de Vreede Professor, Chairman"
+    }
    ]
   },
   {
    "pi": "Martin D. Verweij",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2019 Wayback Imaging Physics people page (bio card). Web search \"Martin Verweij\" TU Delft homepage OR lab found the staff profile, research portal and unrelated pages; no own site or Laboratory of Acoustical Wavefield Imaging site found.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2019 Wayback Imaging Physics people page (bio card). Web search \"Martin Verweij\" TU Delft homepage OR lab found the staff profile, research portal and unrelated pages; no own site or Laboratory of Acoustical Wavefield Imaging site found.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190722010548id_/https://www.tudelft.nl/tnw/over-faculteit/afdelingen/imphys/people/martin-verweij/",
+     "sha256": "fef003f8cf3b8744a35c03edfce4a1ead02744c892226a879f8ac2a1f77b48ec",
+     "quote": "In 2011 he switched to the Laboratory of Acoustical Wavefield Imaging at the same university."
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190722010548id_/https://www.tudelft.nl/tnw/over-faculteit/afdelingen/imphys/people/martin-verweij/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "fef003f8cf3b8744a35c03edfce4a1ead02744c892226a879f8ac2a1f77b48ec",
+     "quote": "In 2011 he switched to the Laboratory of Acoustical Wavefield Imaging at the same university."
+    }
    ]
   },
   {
    "pi": "Marco C. Rozendaal",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2022 Wayback IDE research people page (directory entry). Web search \"Marco Rozendaal\" TU Delft homepage OR lab returned his tudelft.nl IO profile (says he directs the Expressive Intelligence Lab), repository and studiolab pages, but no URL for the lab or a personal site; the tudelft.nl/io host is robots-refused.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2022 Wayback IDE research people page (directory entry). Web search \"Marco Rozendaal\" TU Delft homepage OR lab returned his tudelft.nl IO profile (says he directs the Expressive Intelligence Lab), repository and studiolab pages, but no URL for the lab or a personal site; the tudelft.nl/io host is robots-refused.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
+     "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
+     "quote": "Dr. ing. Rozendaal, M.C. Associate Professor"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
+     "quote": "Dr. ing. Rozendaal, M.C. Associate Professor"
+    }
    ]
   },
   {
    "pi": "Nitesh Bharosa",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Read the stored 2024 Wayback ESS full-professors page (directory, photo list). Web search \"Nitesh Bharosa\" TU Delft homepage OR lab found the staff profile, TPM portrait, edX and LinkedIn; he is academic director of Digicampus, whose host digicampus.tudelft.nl is robots-refused for us and no stored page states his role there, so no readable site.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2024 Wayback ESS full-professors page (directory, photo list). Web search \"Nitesh Bharosa\" TU Delft homepage OR lab found the staff profile, TPM portrait, edX and LinkedIn; he is academic director of Digicampus, whose host digicampus.tudelft.nl is robots-refused for us and no stored page states his role there, so no readable site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240202113946id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/full-professors",
+     "sha256": "fe6b5e124841e0f8c08fdda49ab74cc3defeb3faba6de614d78d3bc23746d47f",
+     "quote": "Prof.dr.ir. N. (Nitesh) Bharosa"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240202113946id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/full-professors",
+     "at": "2026-12-24T02:48:04+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "fe6b5e124841e0f8c08fdda49ab74cc3defeb3faba6de614d78d3bc23746d47f",
+     "quote": "Prof.dr.ir. N. (Nitesh) Bharosa"
+    }
    ]
   },
   {
    "pi": "Matthias Möller",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://diamhomes.ewi.tudelft.nl/~mmoller/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "8337bef33a3a9f6d2ce7973bb04ff2445702143f0e2d2b279b93512c0c9d1683",
+   "evidence": {
+    "url": "https://diamhomes.ewi.tudelft.nl/~mmoller/",
+    "sha256": "8337bef33a3a9f6d2ce7973bb04ff2445702143f0e2d2b279b93512c0c9d1683",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://diamhomes.ewi.tudelft.nl/~mmoller/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "8337bef33a3a9f6d2ce7973bb04ff2445702143f0e2d2b279b93512c0c9d1683",
+     "name_quote": "Matthias Möller",
+     "tie_quote": "I am an associate professor in the Numerical Analysis section of the Department of Applied Mathematics at TU Delft",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page on diamhomes.ewi.tudelft.nl/~mmoller, found by web search and read live. It states his associate professorship at TU Delft, his scientific directorship of DCSE and lists his QCFD and QAIMS Lab projects."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page on diamhomes.ewi.tudelft.nl/~mmoller, found by web search and read live. It states his associate professorship at TU Delft, his scientific directorship of DCSE and lists his QCFD and QAIMS Lab projects.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://diamhomes.ewi.tudelft.nl/~mmoller/",
+     "at": "2026-12-24T02:48:04+00:00",
+     "sha256": "8337bef33a3a9f6d2ce7973bb04ff2445702143f0e2d2b279b93512c0c9d1683",
+     "name_quote": "Matthias Möller",
+     "tie_quote": "I am an associate professor in the Numerical Analysis section of the Department of Applied Mathematics at TU Delft",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page on diamhomes.ewi.tudelft.nl/~mmoller, found by web search and read live. It states his associate professorship at TU Delft, his scientific directorship of DCSE and lists his QCFD and QAIMS Lab projects."
+    }
+   ],
+   "verification_quote": "Matthias Möller",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Matthias Möller') the full-name verifier cannot match; official source https://diamhomes.ewi.tudelft.nl/~mmoller/ binds it to the registered person ('I am an associate professor in the Numerical Analysis section of the Department of Applied Mathematics at TU Delft'). Own page on diamhomes.ewi.tudelft.nl/~mmoller, found by web search and read live. It states his associate professorship at TU Delft, his scientific directorship of DCSE and lists his QCFD and QAIMS Lab projects.",
+    "selected_url": "https://diamhomes.ewi.tudelft.nl/~mmoller/",
+    "selected_sha256": "8337bef33a3a9f6d2ce7973bb04ff2445702143f0e2d2b279b93512c0c9d1683",
+    "name_quote": "Matthias Möller",
+    "tie_quote": "I am an associate professor in the Numerical Analysis section of the Department of Applied Mathematics at TU Delft",
+    "binding_source": {
+     "url": "https://diamhomes.ewi.tudelft.nl/~mmoller/",
+     "sha256": "8337bef33a3a9f6d2ce7973bb04ff2445702143f0e2d2b279b93512c0c9d1683",
+     "quote": "I am an associate professor in the Numerical Analysis section of the Department of Applied Mathematics at TU Delft"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Qinwen Fan",
