@@ -1,0 +1,40 @@
+{
+ "school": "uci",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-24T05:22:12Z",
+ "seed": "8e87f979ab39",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "Henry P. Lee": "3abe05038d64433f",
+  "John L. Crawford": "c6104f68e4b58b9d"
+ },
+ "sample": [
+  "Henry P. Lee",
+  "John L. Crawford"
+ ],
+ "sample_hash": "3929b7c06f85a63b",
+ "reviewer": "uci-identity-r1-reviewer",
+ "verdicts": [
+  {
+   "name": "Henry P. Lee",
+   "verdict": "pass",
+   "evidence": "Read via page kit: https://api.openalex.org/authors?search=Henry%20P.%20Lee (author display names only: 'Henry P. Lee', 'H. Lee', 'Po-Henry lee'; no UCI affiliation shown). https://api.openalex.org/works?filter=raw_author_name.search:Henry%20P.%20Lee,institutions.id:I204250578 returns works with raw author 'Henry P. Lee, University of California, Irvine' that look like this person's: fiber acousto-optic mode coupling, long-period fiber gratings, fiber optical trapping, MBE sensors. Adding to_publication_date:2008-12-31 returns the same fiber set (all dated 2008 or earlier), and from_publication_date:2012-01-01 with title.search:fiber returns 0 results. The only 2016+ UCI hits for the name (from_publication_date:2016-01-01) are large-consortium or namesake works (CANDELS, ENIGMA, COVID/spine surgery, 'Batteries Annual Progress Report FY2019/2021'). In the Batteries report author list I found no 'Henry P. Lee' string (fuzzy match only). So no record clearly belonging to this person with papers dated 2016 or later. Note for the owner: an OpenAlex works cluster under raw name 'Henry P. Lee' at UCI exists, all 2008 or earlier, outside the 2016-2023 listing; it was not bound to an author id here.",
+   "fixed": false,
+   "reviewed_by": "uci-identity-r1-reviewer",
+   "seed": "8e87f979ab39",
+   "sample_hash": "3929b7c06f85a63b"
+  },
+  {
+   "name": "John L. Crawford",
+   "verdict": "pass",
+   "evidence": "Read via page kit: https://api.openalex.org/authors?search=John%20L.%20Crawford (author names only: 'John L. Crawford' with USDOE Environmental Management, 'John L. Crawford, MD, FACS' etc.; none with UCI dance/informatics). https://api.openalex.org/works?filter=raw_author_name.search:John%20Crawford,institutions.id:I204250578 returns UCI works 'Active space: embodied media in performance' and 'NightDriving: videodance in performance', which fit a dance and informatics professor, plus medical namesake works (Rady Children's, pediatric neuro-oncology, head-and-neck pathology). The same query with from_publication_date:2016-01-01 returns only the medical/pediatric works; title searches for NightDriving and 'Active space embodied' with from_publication_date:2016-01-01 return 0 results, and the 'embodied' work appears with to_publication_date:2015-12-31, so those dance works are pre-2016. No 2016+ record clearly belonging to this person. Note for the owner: the two performance works are plausible this-person records under raw name 'John Crawford' at UCI, but are dated before 2016 and carry no author id.",
+   "fixed": false,
+   "reviewed_by": "uci-identity-r1-reviewer",
+   "seed": "8e87f979ab39",
+   "sample_hash": "3929b7c06f85a63b"
+  }
+ ],
+ "reviewed_at": "2026-12-24T05:25:10Z"
+}
