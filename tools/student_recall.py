@@ -976,9 +976,16 @@ def _pi_binding_in_source(raw, student, faculty_names, sampled_names=None):
             actual = match['adviser'].strip()
             titled = re.match(r'^(?:professor|prof\.?|dr\.?)\s+', actual, re.I)
             words = re.findall(word, actual)
+            named_prefix = []
+            for token in words:
+                if not token[0].isupper():
+                    break
+                named_prefix.append(token)
+            known_prefix = any(re.match(re.escape(n) + r'(?:\b|$)', norm_text(actual)) for n in known)
             # Untitled third advisers must be actual capitalized personal-name
-            # tokens, not "the committee", pronouns or an arbitrary role cue.
-            if norm_text(actual) in known or titled or (len(words) >= 2 and all(w[0].isupper() for w in words)):
+            # tokens, not "the committee" or pronouns. Following lowercase
+            # prose does not erase a literal named adviser at the clause start.
+            if known_prefix or titled or len(named_prefix) >= 2:
                 return True
     folded = norm_text(text)
     for faculty in sampled_names if sampled_names is not None else faculty_names:

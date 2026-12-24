@@ -1161,6 +1161,10 @@ def test_admitted_same_host_student_profile_cannot_hide_an_explicit_PI_binding(t
     'Professor Ada Other supervises Real Student.',
     'Real Student is supervised by Professor Jordan Third.',
     'Real Student is supervised by Jordan Third.',
+    'Real Student is supervised by Jordan Third at the University.',
+    'Real Student is supervised by Jordan Third. Other students work elsewhere.',
+    'Real Student is supervised by Jordan Third and Professor Ada Other.',
+    'Real Student is supervised by Ada Other at the University.',
 ])
 def test_explicit_other_or_third_adviser_is_not_shared_roster_uncertainty_even_far_from_header(tree, clause):
     rec, _, conn = shared_pi_roster(tree, people=[('Real Student', 'Doctoral Student')],
