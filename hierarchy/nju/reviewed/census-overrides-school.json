@@ -1046,7 +1046,55 @@
      "scope": "Literal same-person faculty name alias only. Grants no DBLP/OpenAlex ownership, appointment years or cross-person merge."
     }
    ]
-  }
+  },
+  "dblp": [
+   "https://dblp.org/pid/57/5595"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/57/5595",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/57/5595)",
+    "sha256": "18cde4b0010beab9c204e67edca358f48ea01b08cff77689b6e52dc7586738b5",
+    "quote": "Wan-Chun Dou | 413 records"
+   }
+  ],
+  "why_dblp": "57/5595 'Wan-Chun Dou' shares 311 titles with the Nanjing University works of OpenAlex A5038791483, e.g. 'Game theory based privacy preserving analysis in correlated data publication.' (2017).",
+  "dblp_identity_review": {
+   "pi": "窦万春",
+   "school": "nju",
+   "dblp_pids": [
+    "57/5595"
+   ],
+   "dblp_names": [
+    "Wan-Chun Dou"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "57/5595",
+     "verdict": "this PI",
+     "records": 413
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '窦万春')"
+  },
+  "openalex": [
+   "https://openalex.org/A5038791483"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5038791483 'Dou, Wanchun' (ORCID 0000-0003-4833-2023), 342 Nanjing University works 2016-2026, e.g. 'When Parallel Drafter Meets Parallel Speculative Decoding' (2026) bylined State Key Laboratory of Novel Software Technology , Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214199103",
+    "sha256": "052ba561ac1a843c696f9993d67678ca9ac9ce1346955099f980fbd1ce65ffb5",
+    "quote": "Dou, Wanchun | State Key Laboratory of Novel Software Technology , Nanjing University",
+    "observed": "2026-09-23",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "高阳": {
   "aliases": [
@@ -2423,7 +2471,59 @@
      "scope": "Literal same-person faculty name alias only. Grants no DBLP/OpenAlex ownership, appointment years or cross-person merge."
     }
    ]
-  }
+  },
+  "dblp": [
+   "https://dblp.org/pid/30/7184"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/30/7184",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/30/7184)",
+    "sha256": "ca2d82beacd2472ca5954e01c6dbe178f229bb947d0f29c3ab45d29bbda8250e",
+    "quote": "Yinghuan Shi | 254 records"
+   }
+  ],
+  "why_dblp": "30/7184 'Yinghuan Shi' (ORCID 0000-0003-4534-7318) shares 193 titles with the Nanjing University works of OpenAlex A5055917015, e.g. 'Text and Image Are Mutually Beneficial: Enhancing Training-Free Few-Shot Classification with CLIP.' (2025).",
+  "dblp_identity_review": {
+   "pi": "史颖欢",
+   "school": "nju",
+   "dblp_pids": [
+    "30/7184"
+   ],
+   "dblp_names": [
+    "Yinghuan Shi"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "30/7184",
+     "verdict": "this PI",
+     "records": 254
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '史颖欢')"
+  },
+  "openalex": [
+   "https://openalex.org/A5055917015"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5055917015 'Yinghuan Shi' (ORCID 0000-0003-4534-7318), 152 Nanjing University works 2016-2026, e.g. 'CORE: Suppressing Spurious Similarity via Confidence-Aware Prototypes for Few-Shot Medical' (2026) bylined Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7212165820",
+    "sha256": "16258af30a84d64237b44ff4781f3883c3918d20e63e4ed3ffe0537b744dbd24",
+    "quote": "Yinghuan Shi | Nanjing University",
+    "observed": "2026-09-10",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-4534-7318"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 30/7184 and OpenAlex A5055917015."
  },
  "Shi Li": {
   "periods": [
@@ -3617,7 +3717,71 @@
   "dblp_drop": [
    "https://dblp.org/pid/78/1123"
   ],
-  "why_dblp_drop": "Automated identifier assignment deferred pending primary co-reference of distinct source-reviewed census entries. All census/addition rows were examined with the production loader; no no_identity/no_papers declaration is made."
+  "why_dblp_drop": "Automated identifier assignment deferred pending primary co-reference of distinct source-reviewed census entries. All census/addition rows were examined with the production loader; no no_identity/no_papers declaration is made.",
+  "dblp": [
+   "https://dblp.org/pid/78/1123"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/78/1123",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/78/1123)",
+    "sha256": "e3d91b5e3182b41c4a08c857e83c359e7ffc1a38bb535430a3a56e3897f2a960",
+    "quote": "Gangshan Wu | 292 records"
+   }
+  ],
+  "why_dblp": "78/1123 'Gangshan Wu' shares 191 titles with the Nanjing University works of OpenAlex A5101546753, e.g. 'Personalized Recommendation of Photography Based on Deep Learning.' (2019).",
+  "dblp_identity_review": {
+   "pi": "武港山",
+   "school": "nju",
+   "dblp_pids": [
+    "78/1123"
+   ],
+   "dblp_names": [
+    "Gangshan Wu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "78/1123",
+     "verdict": "this PI",
+     "records": 292
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '武港山')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101546753",
+   "https://openalex.org/A5119271775",
+   "https://openalex.org/A5128637693"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101546753 'Gangshan Wu' (ORCID 0000-0003-1391-1762), 142 Nanjing University works 2016-2026, e.g. 'VL-UniTrack: A Unified Framework with Visual-Language Prompts for UAV-Ground Visual Tracki' (2026) bylined Nanjing University, Nanjing, China; A5119271775 'Gangshan Wu', 3 Nanjing University works 2025-2025, e.g. 'KAN-SAM: Kolmogorov-Arnold Network Guided Segment Anything Model for RGB-T Salient Object ' (2025) bylined Nanjing University, Nanjing, China; A5128637693 'Gangshan Wu', 2 Nanjing University works 2026-2026, e.g. 'RASR: Retrieval-Augmented Super Resolution for Practical Reference-based Image Restoration' (2026) bylined Nanjing University,State Key Laboratory for Novel Software Technology.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7160495633",
+    "sha256": "b4d792a9f0ae63a4f35209e33c50ac287fadf225c91d2474eee90753a495df12",
+    "quote": "Gangshan Wu | Nanjing University, Nanjing, China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4415708725",
+    "sha256": "f365dcece2649a4bed3fb0172abd4d4bf2f65bd4a2a1d04c8d0b9d4ba827a886",
+    "quote": "Gangshan Wu | Nanjing University, Nanjing, China",
+    "observed": "2025-06-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7165119545",
+    "sha256": "f3697d52a2727f9414d4d91e60175c871c7d1900e59f29cc0c74507e0aba5180",
+    "quote": "Gangshan Wu | Nanjing University,State Key Laboratory for Novel Software Technology",
+    "observed": "2026-05-24",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "栗师": {
   "dblp_drop": [
@@ -4193,7 +4357,55 @@
    "rounds": 4,
    "decision": "D-0191",
    "note": "no dated source names this PI with a title in 2017: the SE faculty list has no archived capture that year (rounds 1-3), grawww supervisor lists are login-gated and empty, per-person slugs have no capture, and the homepage news round (round 4) names no title for this PI"
-  }
+  },
+  "dblp": [
+   "https://dblp.org/pid/28/3021"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/28/3021",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/28/3021)",
+    "sha256": "679a45d3ba304ed5c1c4718359af21a25fda8e911542bba90b92f470ccfb1069",
+    "quote": "Haoran Wang | 335 records"
+   }
+  ],
+  "why_dblp": "28/3021 'Haoran Wang' shares 2 titles with the Nanjing University works of OpenAlex A5100324821, e.g. 'Correspondence as Video: Test-Time Adaption on SAM2 for Reference Segmentation in the Wild.' (2025).",
+  "dblp_identity_review": {
+   "pi": "王浩然",
+   "school": "nju",
+   "dblp_pids": [
+    "28/3021"
+   ],
+   "dblp_names": [
+    "Haoran Wang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "28/3021",
+     "verdict": "this PI",
+     "records": 335
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '王浩然')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100324821"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100324821 'Haoran Wang' (ORCID 0000-0002-1630-4813), 23 Nanjing University works 2017-2026, e.g. 'CORE: Suppressing Spurious Similarity via Confidence-Aware Prototypes for Few-Shot Medical' (2026) bylined Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7212165820",
+    "sha256": "16258af30a84d64237b44ff4781f3883c3918d20e63e4ed3ffe0537b744dbd24",
+    "quote": "Haoran Wang | Nanjing University",
+    "observed": "2026-09-10",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "贝佳": {
   "periods": [
@@ -4283,7 +4495,63 @@
    "rounds": 4,
    "decision": "D-0191",
    "note": "no dated source names this PI with a title in 2017/2021/2023: the SE faculty list has no archived capture that year (rounds 1-3), grawww supervisor lists are login-gated and empty, per-person slugs have no capture, and the homepage news round (round 4) names no title for this PI"
-  }
+  },
+  "dblp": [
+   "https://dblp.org/pid/04/3383"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/04/3383",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/04/3383)",
+    "sha256": "d26f9dd6692203572bb4861a28ab80bdd0467d83fb7662e6142591a5672fb2d0",
+    "quote": "Jia Bei | 29 records"
+   }
+  ],
+  "why_dblp": "04/3383 'Jia Bei' shares 9 titles with the Nanjing University works of OpenAlex A5004613974, e.g. 'Easy Travelogue: A Travelogue Editor with Automatic Image Recommendation and Insertion.' (2023).",
+  "dblp_identity_review": {
+   "pi": "贝佳",
+   "school": "nju",
+   "dblp_pids": [
+    "04/3383"
+   ],
+   "dblp_names": [
+    "Jia Bei"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "04/3383",
+     "verdict": "this PI",
+     "records": 29
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '贝佳')"
+  },
+  "openalex": [
+   "https://openalex.org/A5004613974",
+   "https://openalex.org/A5100554094"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5004613974 'Jia Bei' (ORCID 0009-0008-3731-7294), 8 Nanjing University works 2023-2024, e.g. 'CAGNet: a context-aware graph neural network for detecting social relationships in videos' (2024) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China; A5100554094 'Jia Bei', 11 Nanjing University works 2016-2026, e.g. 'Panoptic Scene Graph Grounded Training‐Free Image Editing With Mutually Exclusive Attentio' (2026) bylined State Key Laboratory for Novel Software Technology Nanjing University  Nanjing China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4400925567",
+    "sha256": "542122221ab7279b3f7db5c97757746192e44cad993073c572345f115300b418",
+    "quote": "Jia Bei | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2024-07-23",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7161752451",
+    "sha256": "3bcbfa7b7a888cf5eff111450066282f9a9dd5bb610416207f8b5dd35bf46356",
+    "quote": "Jia Bei | State Key Laboratory for Novel Software Technology Nanjing University  Nanjing China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
  },
  "黄卫华": {
   "periods": [
@@ -4833,6 +5101,41 @@
   "gap_ladder": {
    "2021": "step 5: https://software.nju.edu.cn/eytang/ captured 2021-05-09",
    "2023": "step 5: https://software.nju.edu.cn/eytang/ captured 2023-12-06"
+  },
+  "dblp": [
+   "https://dblp.org/pid/81/5695"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/81/5695",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/81/5695)",
+    "sha256": "a42ccfe598f2311c6869d78bbd88543a2cb74994f479c5d43d76a82eacfd14f7",
+    "quote": "Enyi Tang | 23 records"
+   }
+  ],
+  "why_dblp": "81/5695 'Enyi Tang' is the only DBLP person of the name (23 records).",
+  "dblp_identity_review": {
+   "pi": "汤恩义",
+   "school": "nju",
+   "dblp_pids": [
+    "81/5695"
+   ],
+   "dblp_names": [
+    "Enyi Tang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "81/5695",
+     "verdict": "this PI",
+     "records": 23
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '汤恩义')"
   }
  },
  "刘钦": {
@@ -5084,5 +5387,4070 @@
     "interpretation_limit": "Exact dated original personal faculty profile proves this calendar year only under the existing Stage4 same-year rule. No appointment interval or continuity inferred; historical departure/rank-only rows excluded."
    }
   ]
+ },
+ "谢俊元": {
+  "dblp": [
+   "https://dblp.org/pid/62/1418"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/62/1418",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/62/1418)",
+    "sha256": "e9feee04c81dfe452c3e765ebfb771b02b7e59481fe90e43424a9cef888c557b",
+    "quote": "Junyuan Xie | 98 records"
+   }
+  ],
+  "why_dblp": "62/1418 'Junyuan Xie' shares 31 titles with the Nanjing University works of OpenAlex A5112250453, e.g. 'Multi-Entity Aspect-Based Sentiment Analysis With Context, Entity and Aspect Memory.' (2018).",
+  "dblp_identity_review": {
+   "pi": "谢俊元",
+   "school": "nju",
+   "dblp_pids": [
+    "62/1418"
+   ],
+   "dblp_names": [
+    "Junyuan Xie"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "62/1418",
+     "verdict": "this PI",
+     "records": 98
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '谢俊元')"
+  },
+  "openalex": [
+   "https://openalex.org/A5112250453"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5112250453 'Junyuan Xie', 30 Nanjing University works 2016-2025, e.g. 'TGSL: Trade-off graph structure learning via multifaceted graph information bottleneck' (2025) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China; Department of Computer S.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4414564123",
+    "sha256": "591fa81789064742623ca5ac21187c57ffc0c5049b9a370382e2075941bda13c",
+    "quote": "Junyuan Xie | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China; Department of Computer Science and Technology, Nanjing University, Nanjing, 210023, China",
+    "observed": "2025-09-22",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "孙正兴": {
+  "dblp": [
+   "https://dblp.org/pid/21/2848"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/21/2848",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/21/2848)",
+    "sha256": "4552a6f417a4acd66b2720c6997628bfeb659497dad290096601b927b2f32ee3",
+    "quote": "Zhengxing Sun | 136 records"
+   }
+  ],
+  "why_dblp": "21/2848 'Zhengxing Sun' shares 72 titles with the Nanjing University works of OpenAlex A5073588743, e.g. 'Single View Depth Estimation via Dense Convolution Network with Self-supervision.' (2020).",
+  "dblp_identity_review": {
+   "pi": "孙正兴",
+   "school": "nju",
+   "dblp_pids": [
+    "21/2848"
+   ],
+   "dblp_names": [
+    "Zhengxing Sun"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "21/2848",
+     "verdict": "this PI",
+     "records": 136
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '孙正兴')"
+  },
+  "openalex": [
+   "https://openalex.org/A5073588743"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5073588743 'Zhengxing Sun' (ORCID 0000-0001-7137-6169), 72 Nanjing University works 2016-2025, e.g. 'Weakly Supervised Object Detection Framework based on Classification-Localization Consiste' (2025) bylined Nanjing University,State Key Laboratory for Novel Software Technology,Nanjing,China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4415707987",
+    "sha256": "24a68eb2816be66ec25c962b3fa005a002440e770aca735b8bf5125b3bde7f87",
+    "quote": "Zhengxing Sun | Nanjing University,State Key Laboratory for Novel Software Technology,Nanjing,China",
+    "observed": "2025-06-30",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "陆桑璐": {
+  "dblp": [
+   "https://dblp.org/pid/24/3318"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/24/3318",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/24/3318)",
+    "sha256": "95a47aa9bfd8dc7daad47b2f0aafb70e1527b746ff9f8bb60bcbd79c92d7ccca",
+    "quote": "Sanglu Lu | 461 records"
+   }
+  ],
+  "why_dblp": "24/3318 'Sanglu Lu' (ORCID 0000-0003-1467-4519) shares 240 titles with the Nanjing University works of OpenAlex A5043533769, e.g. 'Rateless802.11: Architecture Design and Performance Optimization.' (2019).",
+  "dblp_identity_review": {
+   "pi": "陆桑璐",
+   "school": "nju",
+   "dblp_pids": [
+    "24/3318"
+   ],
+   "dblp_names": [
+    "Sanglu Lu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "24/3318",
+     "verdict": "this PI",
+     "records": 461
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '陆桑璐')"
+  },
+  "openalex": [
+   "https://openalex.org/A5043533769"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5043533769 'Sanglu Lu' (ORCID 0000-0003-1467-4519), 265 Nanjing University works 2016-2026, e.g. 'CacheABit: Cache-enhanced neural bitrate adaptation for video streaming on the edge' (2026) bylined School of Computer Science, Nanjing University, Nanjing, 210008, Jiangsu, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7213393569",
+    "sha256": "9a62220cc960379923745be493b0df4e5fb92a507b65e95353448d32647c1246",
+    "quote": "Sanglu Lu | School of Computer Science, Nanjing University, Nanjing, 210008, Jiangsu, China",
+    "observed": "2026-09-16",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-1467-4519"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 24/3318 and OpenAlex A5043533769."
+ },
+ "赵建华": {
+  "dblp": [
+   "https://dblp.org/pid/31/5664"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/31/5664",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/31/5664)",
+    "sha256": "878e5bdcf2f5d1db1f23e8019005fd6ad4e755e916716d3335c656df609242ee",
+    "quote": "Jianhua Zhao | 193 records"
+   }
+  ],
+  "why_dblp": "31/5664 'Jianhua Zhao' shares 23 titles with the Nanjing University works of OpenAlex A5103295231, e.g. 'BRICK: Path Enumeration Based Bounded Reachability Checking of C Program (Competition Contribution).' (2022).",
+  "dblp_identity_review": {
+   "pi": "赵建华",
+   "school": "nju",
+   "dblp_pids": [
+    "31/5664"
+   ],
+   "dblp_names": [
+    "Jianhua Zhao"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "31/5664",
+     "verdict": "this PI",
+     "records": 193
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '赵建华')"
+  },
+  "openalex": [
+   "https://openalex.org/A5103295231"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5103295231 'Jianhua Zhao' (ORCID 0009-0007-7011-7027), 24 Nanjing University works 2016-2026, e.g. 'BackSmith: A Systematic Approach to Testing Compiler Backends' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7215064188",
+    "sha256": "6d2702ef3f6275889fa72a86a99263cb8f5676d5852de6674c7f46ebe4526726",
+    "quote": "Jianhua Zhao | Nanjing University, Nanjing, China",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "徐宝文": {
+  "dblp": [
+   "https://dblp.org/pid/46/5742"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/46/5742",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/46/5742)",
+    "sha256": "f3cce07c774c112706389ff29ad51db2f6586f026ba5305c5b83c783447f6b59",
+    "quote": "Baowen Xu | 414 records"
+   }
+  ],
+  "why_dblp": "46/5742 'Baowen Xu' (ORCID 0000-0001-7743-1296) shares 126 titles with the Nanjing University works of OpenAlex A5100331400, e.g. 'Benchmarking Robustness of AI-enabled Multi-sensor Fusion Systems: Challenges and Opportunities.' (2023).",
+  "dblp_identity_review": {
+   "pi": "徐宝文",
+   "school": "nju",
+   "dblp_pids": [
+    "46/5742"
+   ],
+   "dblp_names": [
+    "Baowen Xu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "46/5742",
+     "verdict": "this PI",
+     "records": 414
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '徐宝文')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100331400",
+   "https://openalex.org/A5141227917",
+   "https://openalex.org/A5124139733"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100331400 'Baowen Xu' (ORCID 0000-0001-7743-1296), 138 Nanjing University works 2016-2026, e.g. 'Fuzzing the Boundary between Models and Code in Hybrid AI-Enabled Systems' (2026) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China; A5141227917 'Baowen Xu' (ORCID 0000-0001-7743-1296), 4 Nanjing University works 2026-2026, e.g. 'Breaking Customized LLMs for Coding: Automated Red Teaming for Instruction Backdoor Attack' (2026) bylined Nanjing University, Nanjing, China; A5124139733 'Baowen Xu' (ORCID 0000-0001-7743-1296), 4 Nanjing University works 2025-2026, e.g. 'A Lightweight Defense Against Code Poisoning Attacks Based on Code Naturalness' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7215115643",
+    "sha256": "4b335ca9ad69e22f5bbccecebc1928f8fb00eb491083a68e226c80257463aca4",
+    "quote": "Baowen Xu | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7201838211",
+    "sha256": "7a5b35d56ce4885d096878bba87407fbb545b5e650add3fe17793c52e6d09533",
+    "quote": "Baowen Xu | Nanjing University, Nanjing, China",
+    "observed": "2026-10-07",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7165173702",
+    "sha256": "fdd034aadd8f267f2316a4f21e222113e38a8ecf4258cab083db307741e99fd7",
+    "quote": "Baowen Xu | Nanjing University, Nanjing, China",
+    "observed": "2026-06-18",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-7743-1296"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 46/5742 and OpenAlex A5100331400, A5141227917, A5124139733."
+ },
+ "叶保留": {
+  "dblp": [
+   "https://dblp.org/pid/69/5116"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/69/5116",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/69/5116)",
+    "sha256": "f1aa1474fa06019914a3dcb2020c9853d519ff81613348f0429b10bf4beb856e",
+    "quote": "Baoliu Ye | 202 records"
+   }
+  ],
+  "why_dblp": "69/5116 'Baoliu Ye' shares 126 titles with the Nanjing University works of OpenAlex A5087746903, e.g. 'Rateless802.11: Architecture Design and Performance Optimization.' (2019).",
+  "dblp_identity_review": {
+   "pi": "叶保留",
+   "school": "nju",
+   "dblp_pids": [
+    "69/5116"
+   ],
+   "dblp_names": [
+    "Baoliu Ye"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "69/5116",
+     "verdict": "this PI",
+     "records": 202
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '叶保留')"
+  },
+  "openalex": [
+   "https://openalex.org/A5087746903"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5087746903 'Baoliu Ye' (ORCID 0000-0003-1065-449X), 126 Nanjing University works 2016-2026, e.g. 'Time-Efficient Target Tag Information Collection in Commodity RFID Systems' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7204831369",
+    "sha256": "08c8e478833a61e699bfde47dc0a388e690676e9ad135de263ce7da3a8b83cd6",
+    "quote": "Baoliu Ye | Nanjing University, Nanjing, China",
+    "observed": "2026-08-31",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "袁春风": {
+  "dblp": [
+   "https://dblp.org/pid/47/2506"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/47/2506",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/47/2506)",
+    "sha256": "b5f6880bb32996e272b2aa5aee12bfe1d31ebde52aa531a5b892d63340c497e7",
+    "quote": "Chunfeng Yuan | 210 records"
+   }
+  ],
+  "why_dblp": "47/2506 'Chunfeng Yuan' shares 56 titles with the Nanjing University works of OpenAlex A5115598059, e.g. 'LLM-enhanced Cascaded Multi-level Learning on Temporal Heterogeneous Graphs.' (2024).",
+  "dblp_identity_review": {
+   "pi": "袁春风",
+   "school": "nju",
+   "dblp_pids": [
+    "47/2506"
+   ],
+   "dblp_names": [
+    "Chunfeng Yuan"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "47/2506",
+     "verdict": "this PI",
+     "records": 210
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '袁春风')"
+  },
+  "openalex": [
+   "https://openalex.org/A5115598059"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5115598059 'Chunfeng Yuan' (ORCID 0000-0002-8746-8137), 52 Nanjing University works 2016-2026, e.g. 'FHCF: Fully-Hyperbolic Symmetric Graph Learning for Collaborative Filtering' (2026) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7117975282",
+    "sha256": "8c5a88e11cc1e2553cc4cb63a6c3ea8dcf55b35b44b0f0d0d2b28abaaccabcbd",
+    "quote": "Chunfeng Yuan | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-01-03",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "周毓明": {
+  "dblp": [
+   "https://dblp.org/pid/06/3406"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/06/3406",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/06/3406)",
+    "sha256": "698ecbe21bb129dedd02f8b5bb8f6b0f2364e701112df43e3c220fa13e5debf9",
+    "quote": "Yuming Zhou | 198 records"
+   }
+  ],
+  "why_dblp": "06/3406 'Yuming Zhou' shares 112 titles with the Nanjing University works of OpenAlex A5031391841, e.g. 'Towards Better Dependency Scope Settings in Maven Projects.' (2023).",
+  "dblp_identity_review": {
+   "pi": "周毓明",
+   "school": "nju",
+   "dblp_pids": [
+    "06/3406"
+   ],
+   "dblp_names": [
+    "Yuming Zhou"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "06/3406",
+     "verdict": "this PI",
+     "records": 198
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '周毓明')"
+  },
+  "openalex": [
+   "https://openalex.org/A5031391841",
+   "https://openalex.org/A5128418136",
+   "https://openalex.org/A5113547899"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5031391841 'Yuming Zhou' (ORCID 0000-0002-4645-2526), 113 Nanjing University works 2016-2026, e.g. 'Validating Optimizing SMT Solvers via Cross-Theory Approximation' (2026) bylined Nanjing University, State Key Laboratory for Novel Software Technology, Nanjing, China; A5128418136 'Yuming Zhou', 2 Nanjing University works 2026-2026, e.g. 'MutDBD: Mutation-based training set diagnosis for backdoor defense in deep neural networks' (2026) bylined Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China; A5113547899 'Yuming Zhou' (ORCID 0000-0002-4645-2526), 2 Nanjing University works 2025-2026, e.g. 'Isolating Compiler Faults via Multiple Pairs of Adversarial Compilation Configurations' (2026) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7215102448",
+    "sha256": "2dfa7dfc7a835e5cb5401d7a7baa476cf98847e7aac13f1eafbec94b11d3ba01",
+    "quote": "Yuming Zhou | Nanjing University, State Key Laboratory for Novel Software Technology, Nanjing, China",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7140312611",
+    "sha256": "a4d875f7c57132490a1ef1c4745cb6407b7ebef8b588e90e7ccd193c80d69561",
+    "quote": "Yuming Zhou | Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China",
+    "observed": "2026-03-25",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7118176218",
+    "sha256": "a4f23890b3d88c8b12f7baa68a27e3a2d9824b23a1ef9648892fa32d703663e1",
+    "quote": "Yuming Zhou | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-08-21",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "瞿裕忠": {
+  "dblp": [
+   "https://dblp.org/pid/05/1694"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/05/1694",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/05/1694)",
+    "sha256": "4ddff7846910dcb2b900bb974d9f33b00c89c0f8d3fd49de1215730ddafaf9f9",
+    "quote": "Yuzhong Qu | 183 records"
+   }
+  ],
+  "why_dblp": "05/1694 'Yuzhong Qu' shares 98 titles with the Nanjing University works of OpenAlex A5089586983, e.g. 'Automated Comparative Table Generation for Facilitating Human Intervention in Multi-Entity Resolution.' (2018).",
+  "dblp_identity_review": {
+   "pi": "瞿裕忠",
+   "school": "nju",
+   "dblp_pids": [
+    "05/1694"
+   ],
+   "dblp_names": [
+    "Yuzhong Qu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "05/1694",
+     "verdict": "this PI",
+     "records": 183
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '瞿裕忠')"
+  },
+  "openalex": [
+   "https://openalex.org/A5089586983"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5089586983 'Yuzhong Qu' (ORCID 0000-0003-2777-8149), 72 Nanjing University works 2016-2026, e.g. 'CR-TKGQA: A Temporal Knowledge Graph Question Answering Dataset Involving Complex Reasonin' (2026) bylined State Key Lab for Novel Software Technology, Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7160522250",
+    "sha256": "c484dbc9e03d39da8f025ee1ac19a2616d3f1cc70fa76073e4fce00677a510ec",
+    "quote": "Yuzhong Qu | State Key Lab for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-05-08",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "王崇骏": {
+  "dblp": [
+   "https://dblp.org/pid/07/146"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/07/146",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/07/146)",
+    "sha256": "c0986c52c9094b419f35c14ff85104b6b6c3d1d4dc28ab56a2d23038fff2040c",
+    "quote": "Chong-Jun Wang | 237 records"
+   }
+  ],
+  "why_dblp": "07/146 'Chong-Jun Wang' (ORCID 0000-0002-2628-7033) shares 165 titles with the Nanjing University works of OpenAlex A5044733681, e.g. 'Don't Forget the Quantifiable Relationship between Words: Using Recurrent Neural Network for Short Text Topic Discovery.' (2017).",
+  "dblp_identity_review": {
+   "pi": "王崇骏",
+   "school": "nju",
+   "dblp_pids": [
+    "07/146"
+   ],
+   "dblp_names": [
+    "Chong-Jun Wang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "07/146",
+     "verdict": "this PI",
+     "records": 237
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '王崇骏')"
+  },
+  "openalex": [
+   "https://openalex.org/A5044733681",
+   "https://openalex.org/A5119196413"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5044733681 'Chongjun Wang' (ORCID 0000-0002-2628-7033), 164 Nanjing University works 2016-2026, e.g. 'RePD: Reliable Pseudo-label Construction and Dynamic Inference for Transductive Zero-shot ' (2026) bylined Nanjing University, Nanjing, China; A5119196413 'Chongjun Wang', 8 Nanjing University works 2017-2026, e.g. 'RISC: Black-Box Risk-Bounded Score Calibration for Multilingual LLM-as-a-Judge' (2026) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214227580",
+    "sha256": "a75feace31af144e5de8209b0b50ed9fc7bc8360ea960555bfa22bee4b45faf0",
+    "quote": "Chongjun Wang | Nanjing University, Nanjing, China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7169762661",
+    "sha256": "54b1599ba05afa034edc9bdefdf1f61779e0dfff71dc6b50b5d93c1843432a2e",
+    "quote": "Chongjun Wang | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China",
+    "observed": "2026-07-21",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-2628-7033"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 07/146 and OpenAlex A5044733681, A5119196413."
+ },
+ "王林章": {
+  "dblp": [
+   "https://dblp.org/pid/63/829"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/63/829",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/63/829)",
+    "sha256": "6b010167e243376fa2743d28d65e2cb36e479eb551ed19e3be228ef0ce2c761a",
+    "quote": "Linzhang Wang | 126 records"
+   }
+  ],
+  "why_dblp": "63/829 'Linzhang Wang' (ORCID 0000-0003-4794-1652) shares 50 titles with the Nanjing University works of OpenAlex A5090305216, e.g. 'Accelerating Accuracy Improvement for Floating Point Programs via Memory Based Pruning.' (2020).",
+  "dblp_identity_review": {
+   "pi": "王林章",
+   "school": "nju",
+   "dblp_pids": [
+    "63/829"
+   ],
+   "dblp_names": [
+    "Linzhang Wang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "63/829",
+     "verdict": "this PI",
+     "records": 126
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '王林章')"
+  },
+  "openalex": [
+   "https://openalex.org/A5090305216",
+   "https://openalex.org/A5033604626"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5090305216 'Linzhang Wang' (ORCID 0000-0003-4794-1652), 57 Nanjing University works 2016-2026, e.g. 'Seeking Evidence of Further Optimization: Detecting Missed Optimizations through Compiler’' (2026) bylined Nanjing University, Nanjing, China; A5033604626 'Lin-Zhang Wang', 3 Nanjing University works 2019-2021, e.g. 'Vulnerable Region-Aware Greybox Fuzzing' (2021) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7215073239",
+    "sha256": "5f47f923f722a876fd521674353215b596e1d0a14aef49578e705445a0a70d29",
+    "quote": "Linzhang Wang | Nanjing University, Nanjing, China",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W3208005267",
+    "sha256": "51753ec0086bbc71ad6e4f5600af9fdb852c0a6910f4fad7f8aed8002568ff97",
+    "quote": "Lin-Zhang Wang | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China",
+    "observed": "2021-09-30",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-4794-1652"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 63/829 and OpenAlex A5090305216, A5033604626."
+ },
+ "杨育彬": {
+  "dblp": [
+   "https://dblp.org/pid/80/6518"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/80/6518",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/80/6518)",
+    "sha256": "9c77919116b955334bbfa2197f30975ed51bcef1ef21d860311793a89009f607",
+    "quote": "Yu-Bin Yang | 170 records"
+   }
+  ],
+  "why_dblp": "80/6518 'Yu-Bin Yang' shares 65 titles with the Nanjing University works of OpenAlex A5111673780, e.g. 'SCOD: Dynamical Spatial Constraints for Object Detection.' (2019).",
+  "dblp_identity_review": {
+   "pi": "杨育彬",
+   "school": "nju",
+   "dblp_pids": [
+    "80/6518"
+   ],
+   "dblp_names": [
+    "Yu-Bin Yang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "80/6518",
+     "verdict": "this PI",
+     "records": 170
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '杨育彬')"
+  },
+  "openalex": [
+   "https://openalex.org/A5111673780"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5111673780 'Yu-Bin Yang' (ORCID 0000-0002-3764-1114), 61 Nanjing University works 2016-2026, e.g. 'DDGA: Domain Distance Guided Active Domain Adaptation for Unpaired Super-Resolution' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7164585411",
+    "sha256": "7ac5512b52d451acbeba119f9bb8def922f5d3a73fdf4fb1c696f897ed30e0b2",
+    "quote": "Yu-Bin Yang | Nanjing University, Nanjing, China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "尹一通": {
+  "dblp": [
+   "https://dblp.org/pid/30/328"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/30/328",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/30/328)",
+    "sha256": "85589070a389821d33814e17bd9a358432e7889eafd4aa86e93ed366ca319261",
+    "quote": "Yitong Yin | 118 records"
+   }
+  ],
+  "why_dblp": "30/328 'Yitong Yin' shares 67 titles with the Nanjing University works of OpenAlex A5101513638, e.g. 'Approximating the Partition Function of Two-Spin Systems.' (2016).",
+  "dblp_identity_review": {
+   "pi": "尹一通",
+   "school": "nju",
+   "dblp_pids": [
+    "30/328"
+   ],
+   "dblp_names": [
+    "Yitong Yin"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "30/328",
+     "verdict": "this PI",
+     "records": 118
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '尹一通')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101513638"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101513638 'Yitong Yin' (ORCID 0000-0001-9204-7794), 39 Nanjing University works 2016-2026, e.g. 'Near-Optimal Parallel Approximate Counting via Sampling' (2026) bylined School of Computer Science, State Key Laboratory for Novel Software Technology, New Cornerstone Science Laboratory, Nanj.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7167686129",
+    "sha256": "a0254d14d11aa9ba5795fc1b5e5494201274c70c007cc20158fa87273ee8a3e2",
+    "quote": "Yitong Yin | School of Computer Science, State Key Laboratory for Novel Software Technology, New Cornerstone Science Laboratory, Nanjing University, Nanjing, China",
+    "observed": "2026-07-06",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "吴楠": {
+  "dblp": [
+   "https://dblp.org/pid/58/2484-7"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/58/2484-7",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/58/2484-7)",
+    "sha256": "4c3415e2de87017724b19be83381daacba2ca35eea97093c8b13b4d266a9944b",
+    "quote": "Nan Wu 0007 | 4 records"
+   }
+  ],
+  "why_dblp": "58/2484-7 'Nan Wu 0007' (notes: Nanjing University, China; ORCID 0009-0006-9829-5266): its DBLP affiliation note names Nanjing University.",
+  "dblp_identity_review": {
+   "pi": "吴楠",
+   "school": "nju",
+   "dblp_pids": [
+    "58/2484-7"
+   ],
+   "dblp_names": [
+    "Nan Wu 0007"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "58/2484-7",
+     "verdict": "this PI",
+     "records": 4
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '吴楠')"
+  },
+  "orcid": [
+   "0009-0006-9829-5266"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 58/2484-7."
+ },
+ "吴小兵": {
+  "dblp": [
+   "https://dblp.org/pid/68/2855"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/68/2855",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/68/2855)",
+    "sha256": "113b7ad2a97434d0b2141a03065a01b71e308080a565dbe9064e09c8a2a9b7be",
+    "quote": "Xiaobing Wu | 77 records"
+   }
+  ],
+  "why_dblp": "68/2855 'Xiaobing Wu' shares 3 titles with the Nanjing University works of OpenAlex A5101844286, e.g. 'Robustly Safe Charging for Wireless Power Transfer.' (2018).",
+  "dblp_identity_review": {
+   "pi": "吴小兵",
+   "school": "nju",
+   "dblp_pids": [
+    "68/2855"
+   ],
+   "dblp_names": [
+    "Xiaobing Wu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "68/2855",
+     "verdict": "this PI",
+     "records": 77
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '吴小兵')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101844286"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101844286 'Xiaobing Wu' (ORCID 0000-0002-0118-3908), 4 Nanjing University works 2016-2018, e.g. 'Robustly Safe Charging for Wireless Power Transfer' (2018) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, CHINA.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2792717301",
+    "sha256": "5a5233559f4affb560ac630ef450c57bec8faf57360dc3da67e9f521158e6bd0",
+    "quote": "Xiaobing Wu | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, CHINA",
+    "observed": "2018-04-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "李文中": {
+  "dblp": [
+   "https://dblp.org/pid/98/3150"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/98/3150",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/98/3150)",
+    "sha256": "080a2045efe2ca5f747fe417b9dd193673698ccce4267e39b28ff5f03efb136e",
+    "quote": "Wenzhong Li | 196 records"
+   }
+  ],
+  "why_dblp": "98/3150 'Wenzhong Li' shares 99 titles with the Nanjing University works of OpenAlex A5004218295, e.g. 'Content Synchronization with Feedback in Smart City Device-to-Device Communication.' (2017).",
+  "dblp_identity_review": {
+   "pi": "李文中",
+   "school": "nju",
+   "dblp_pids": [
+    "98/3150"
+   ],
+   "dblp_names": [
+    "Wenzhong Li"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "98/3150",
+     "verdict": "this PI",
+     "records": 196
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '李文中')"
+  },
+  "openalex": [
+   "https://openalex.org/A5004218295"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5004218295 'Wenzhong Li' (ORCID 0000-0002-9199-3655), 111 Nanjing University works 2016-2026, e.g. 'CacheABit: Cache-enhanced neural bitrate adaptation for video streaming on the edge' (2026) bylined School of Computer Science, Nanjing University, Nanjing, 210008, Jiangsu, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7213393569",
+    "sha256": "9a62220cc960379923745be493b0df4e5fb92a507b65e95353448d32647c1246",
+    "quote": "Wenzhong Li | School of Computer Science, Nanjing University, Nanjing, 210008, Jiangsu, China",
+    "observed": "2026-09-16",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "曹春": {
+  "dblp": [
+   "https://dblp.org/pid/16/1889"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/16/1889",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/16/1889)",
+    "sha256": "9c1245c567065946d749e7844e837f7afe23c4816567783f96b46d5be50d9dd5",
+    "quote": "Chun Cao | 99 records"
+   }
+  ],
+  "why_dblp": "16/1889 'Chun Cao' shares 35 titles with the Nanjing University works of OpenAlex A5039338981, e.g. 'Pointer Analysis for Database-Backed Applications (Artifact).' (2025).",
+  "dblp_identity_review": {
+   "pi": "曹春",
+   "school": "nju",
+   "dblp_pids": [
+    "16/1889"
+   ],
+   "dblp_names": [
+    "Chun Cao"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "16/1889",
+     "verdict": "this PI",
+     "records": 99
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '曹春')"
+  },
+  "openalex": [
+   "https://openalex.org/A5039338981"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5039338981 'Chun Cao' (ORCID 0009-0009-3207-4059), 37 Nanjing University works 2016-2025, e.g. 'Optimizing Type Duplication in WebAssembly Module Splitting' (2025) bylined Nanjing University,State Key Laboratory for Novel Software Technology.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7131318617",
+    "sha256": "19f8462bcd76178fb11beb8421ef518bb74704467df066b6624942b1af7fe4dd",
+    "quote": "Chun Cao | Nanjing University,State Key Laboratory for Novel Software Technology",
+    "observed": "2025-12-02",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "李武军": {
+  "dblp": [
+   "https://dblp.org/pid/26/988"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/26/988",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/26/988)",
+    "sha256": "8cd17a6f7cd73568d2925d7abee4f9596d8bb0c4bb8c56e8ea76d277a5b94127",
+    "quote": "Wu-Jun Li | 148 records"
+   }
+  ],
+  "why_dblp": "26/988 'Wu-Jun Li' shares 88 titles with the Nanjing University works of OpenAlex A5101402002, e.g. 'Lock-Free Optimization for Non-Convex Problems.' (2017).",
+  "dblp_identity_review": {
+   "pi": "李武军",
+   "school": "nju",
+   "dblp_pids": [
+    "26/988"
+   ],
+   "dblp_names": [
+    "Wu-Jun Li"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "26/988",
+     "verdict": "this PI",
+     "records": 148
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '李武军')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101402002"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101402002 'Wu-Jun Li' (ORCID 0000-0003-2499-4006), 84 Nanjing University works 2016-2026, e.g. 'The Forgetting-Learning Trade-off: Making Reinforcement Learning Work for Protein Language' (2026) bylined State Key Laboratory for Novel Software Technology at Nanjing University, School of Computer Science, Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7197042582",
+    "sha256": "4454fdaba6986f09f2a358008a75fd50481e0023de8907c1afb3f3285e600471",
+    "quote": "Wu-Jun Li | State Key Laboratory for Novel Software Technology at Nanjing University, School of Computer Science, Nanjing University, Nanjing, China",
+    "observed": "2026-08-08",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "钱柱中": {
+  "dblp": [
+   "https://dblp.org/pid/96/2572"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/96/2572",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/96/2572)",
+    "sha256": "abb149cce917f6c1d26241686ee1c82cb9741c89c870df8a597ab23745a8a7de",
+    "quote": "Zhuzhong Qian | 198 records"
+   }
+  ],
+  "why_dblp": "96/2572 'Zhuzhong Qian' (ORCID 0000-0003-1625-7575) shares 133 titles with the Nanjing University works of OpenAlex A5015547394, e.g. 'Auto scaling virtual machines for web applications with queueing theory.' (2016).",
+  "dblp_identity_review": {
+   "pi": "钱柱中",
+   "school": "nju",
+   "dblp_pids": [
+    "96/2572"
+   ],
+   "dblp_names": [
+    "Zhuzhong Qian"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "96/2572",
+     "verdict": "this PI",
+     "records": 198
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '钱柱中')"
+  },
+  "openalex": [
+   "https://openalex.org/A5015547394"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5015547394 'Qian, Zhuzhong' (ORCID 0000-0003-1625-7575), 145 Nanjing University works 2016-2026, e.g. 'Failure-Guided Co-Evolution of Prompts and Training Data' (2026) bylined Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7213300397",
+    "sha256": "d51f1400e06b3144995c714d6c5ec306a446dc56cd77591d490d3b1d2c669743",
+    "quote": "Qian, Zhuzhong | Nanjing University",
+    "observed": "2026-09-14",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-1625-7575"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 96/2572 and OpenAlex A5015547394."
+ },
+ "华景煜": {
+  "dblp": [
+   "https://dblp.org/pid/18/3537"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/18/3537",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/18/3537)",
+    "sha256": "32a9409fd6e0fb37e7a8481af8eca280aa48004612e274b6e47d8cf8900712ef",
+    "quote": "Jingyu Hua | 163 records"
+   }
+  ],
+  "why_dblp": "18/3537 'Jingyu Hua' shares 34 titles with the Nanjing University works of OpenAlex A5101950654, e.g. 'Secure Keyboards Against Motion Based Keystroke Inference Attack.' (2016).",
+  "dblp_identity_review": {
+   "pi": "华景煜",
+   "school": "nju",
+   "dblp_pids": [
+    "18/3537"
+   ],
+   "dblp_names": [
+    "Jingyu Hua"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "18/3537",
+     "verdict": "this PI",
+     "records": 163
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '华景煜')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101950654"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101950654 'Jingyu Hua' (ORCID 0000-0002-6709-4801), 39 Nanjing University works 2016-2026, e.g. 'ImgSan: Utility-Based Image Privacy Sanitizer for Online Visual Question Answering' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7204905567",
+    "sha256": "e0e890412d3e0b0c14669d6dfd06922e32a441196c9de379f0dabed52cfc1477",
+    "quote": "Jingyu Hua | Nanjing University, Nanjing, China",
+    "observed": "2026-09-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "黄书剑": {
+  "dblp": [
+   "https://dblp.org/pid/57/8451"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/57/8451",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/57/8451)",
+    "sha256": "4bfaa51fd4869edf95d6b6bd9e4f2721873221e686d9e7fb58a3d52496099050",
+    "quote": "Shujian Huang | 303 records"
+   }
+  ],
+  "why_dblp": "57/8451 'Shujian Huang' shares 196 titles with the Nanjing University works of OpenAlex A5102865824, e.g. 'Acquiring Knowledge from Pre-Trained Model to Neural Machine Translation.' (2020).",
+  "dblp_identity_review": {
+   "pi": "黄书剑",
+   "school": "nju",
+   "dblp_pids": [
+    "57/8451"
+   ],
+   "dblp_names": [
+    "Shujian Huang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "57/8451",
+     "verdict": "this PI",
+     "records": 303
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '黄书剑')"
+  },
+  "openalex": [
+   "https://openalex.org/A5102865824",
+   "https://openalex.org/A5139735411"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5102865824 'Shujian Huang' (ORCID 0000-0003-4869-0832), 134 Nanjing University works 2016-2026, e.g. 'Why not transform chat large language models to non-English?' (2026) bylined National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China; A5139735411 'Shujian Huang', 4 Nanjing University works 2026-2026, e.g. 'PEGRL: Improving Machine Translation by Post-Editing Guided Reinforcement Learning' (2026) bylined National Key Laboratory for Novel Software Technology , Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7126415217",
+    "sha256": "c4accc3d935a02eb8e631501bb5eb7329547a317f3a35f2fc41182267483b458",
+    "quote": "Shujian Huang | National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China",
+    "observed": "2026-01-31",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7166880276",
+    "sha256": "6fc4e180642c87ecc91c2c149e77ec0fb814272fe4b803af9bbc31b1b107e4ab",
+    "quote": "Shujian Huang | National Key Laboratory for Novel Software Technology , Nanjing University",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "张建兵": {
+  "dblp": [
+   "https://dblp.org/pid/11/6084"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/11/6084",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/11/6084)",
+    "sha256": "bf453c40a5620ad39247a41fdf29e2aef9854b7d7fef5292fa72eb79185f6030",
+    "quote": "Jianbing Zhang | 83 records"
+   }
+  ],
+  "why_dblp": "11/6084 'Jianbing Zhang' shares 28 titles with the Nanjing University works of OpenAlex A5049207163, e.g. 'Learning Representation Mapping for Relation Detection in Knowledge Base Question Answering.' (2019).",
+  "dblp_identity_review": {
+   "pi": "张建兵",
+   "school": "nju",
+   "dblp_pids": [
+    "11/6084"
+   ],
+   "dblp_names": [
+    "Jianbing Zhang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "11/6084",
+     "verdict": "this PI",
+     "records": 83
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '张建兵')"
+  },
+  "openalex": [
+   "https://openalex.org/A5049207163",
+   "https://openalex.org/A5126275126",
+   "https://openalex.org/A5128688886"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5049207163 'Jianbing Zhang' (ORCID 0000-0003-0642-3939), 25 Nanjing University works 2017-2026, e.g. 'Strict OOD Antigen-to-Antibody Retrieval with CDR-Aware Slot Late Interaction' (2026) bylined National Key Laboratory for Novel Software Technology Nanjing University, Nanjing, Jiangsu, China; A5126275126 'Jianbing Zhang', 2 Nanjing University works 2026-2026, e.g. 'Improving Long-Context Translation via Self-Supervised Dual Learning' (2026) bylined National Key Laboratory for Novel Software Technology , Nanjing University; A5128688886 'Jianbing Zhang', 5 Nanjing University works 2026-2026, e.g. 'MultiModal Code-Switching: Interleaving Visual Objects into Language for Explicit Object-L' (2026) bylined National Key Laboratory for Novel Software Technology , Nanjing University , China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7167340484",
+    "sha256": "11d9f5a0a7eed1da8fa4187e1a979bf61a77843acbb8806896eb070d2d20fe52",
+    "quote": "Jianbing Zhang | National Key Laboratory for Novel Software Technology Nanjing University, Nanjing, Jiangsu, China",
+    "observed": "2026-07-03",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7166865471",
+    "sha256": "598f497998de7a8775d125796bd68b4b7199c021f693c0a2b06a429152e91f35",
+    "quote": "Jianbing Zhang | National Key Laboratory for Novel Software Technology , Nanjing University",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7202278165",
+    "sha256": "4bbf917f648079258a7bb97d7e2563593415e8b3b09f7603593728911034532b",
+    "quote": "Jianbing Zhang | National Key Laboratory for Novel Software Technology , Nanjing University , China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "许封元": {
+  "dblp": [
+   "https://dblp.org/pid/54/6929"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/54/6929",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/54/6929)",
+    "sha256": "987a51623a3a78f09bb4fe805f13567956703b1a4e80107b158ac7d097ca7c60",
+    "quote": "Fengyuan Xu | 119 records"
+   }
+  ],
+  "why_dblp": "54/6929 'Fengyuan Xu' (ORCID 0000-0003-3388-7544) shares 68 titles with the Nanjing University works of OpenAlex A5114549816, e.g. 'Dataset Preparation for Arbitrary Object Detection: An Automatic Approach based on Web Information in English.' (2023).",
+  "dblp_identity_review": {
+   "pi": "许封元",
+   "school": "nju",
+   "dblp_pids": [
+    "54/6929"
+   ],
+   "dblp_names": [
+    "Fengyuan Xu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "54/6929",
+     "verdict": "this PI",
+     "records": 119
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '许封元')"
+  },
+  "openalex": [
+   "https://openalex.org/A5114549816",
+   "https://openalex.org/A5109516996",
+   "https://openalex.org/A5129716834",
+   "https://openalex.org/A5140907265"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5114549816 'Fengyuan Xu' (ORCID 0000-0003-3388-7544), 70 Nanjing University works 2016-2026, e.g. 'Trace-Driven Automated PoC Synthesis for On-Chain Attacks' (2026) bylined Nanjing University, State Key Laboratory of Novel Software Technology, Nanjing, China; A5109516996 'Fengyuan Xu' (ORCID 0000-0003-3388-7544), 2 Nanjing University works 2025-2026, e.g. 'Attention Is All You Need for LLM-Based Code Vulnerability Localization' (2026) bylined Nanjing University, Nanjing, China; A5129716834 'Fengyuan Xu' (ORCID 0000-0003-3388-7544), 2 Nanjing University works 2026-2026, e.g. 'WAMO: Toward Secure Browser Inference via Web Model Obfuscation in WebAssembly' (2026) bylined Nanjing University, Nanjing, China; A5140907265 'Fengyuan Xu' (ORCID 0000-0003-3388-7544), 1 Nanjing University works 2026-2026, e.g. 'Seeing the Whole Through the Parts: Discovering Objects through Semantic Part Mining in We' (2026) bylined National Key Lab for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7221031950",
+    "sha256": "fcae9480d960c4d630c1e3fac7bc96b786b00bd4ad1197d831f3c713c5dafb4c",
+    "quote": "Fengyuan Xu | Nanjing University, State Key Laboratory of Novel Software Technology, Nanjing, China",
+    "observed": "2026-10-07",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4404088495",
+    "sha256": "2d82a9533bda3a2194c13da8411749ef6550cfa4007acff7df16bbdab52aa36c",
+    "quote": "Fengyuan Xu | Nanjing University, Nanjing, China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7152703842",
+    "sha256": "f75f0040681939f9dcda5005aeec665038a508a65d78748392feeb2756f79b66",
+    "quote": "Fengyuan Xu | Nanjing University, Nanjing, China",
+    "observed": "2026-04-12",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7168365364",
+    "sha256": "9b94931996005657a30bf1ae05c1a563988d0fbc538511530472693839576fe4",
+    "quote": "Fengyuan Xu | National Key Lab for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, China",
+    "observed": "2026-07-19",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-3388-7544"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 54/6929 and OpenAlex A5114549816, A5109516996, A5129716834, A5140907265."
+ },
+ "吴化尧": {
+  "dblp": [
+   "https://dblp.org/pid/127/0799"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/127/0799",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/127/0799)",
+    "sha256": "093dcb9cf48b64b93dd6080a7f36639951613354c1e8f3993cd358d82f17fb68",
+    "quote": "Huayao Wu | 30 records"
+   }
+  ],
+  "why_dblp": "127/0799 'Huayao Wu' (ORCID 0000-0003-1383-5421) shares 23 titles with the Nanjing University works of OpenAlex A5024345043, e.g. 'Cluster-Based Multi-Objective Metamorphic Test Case Pair Selection for Deep Neural Networks.' (2025).",
+  "dblp_identity_review": {
+   "pi": "吴化尧",
+   "school": "nju",
+   "dblp_pids": [
+    "127/0799"
+   ],
+   "dblp_names": [
+    "Huayao Wu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "127/0799",
+     "verdict": "this PI",
+     "records": 30
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '吴化尧')"
+  },
+  "openalex": [
+   "https://openalex.org/A5024345043"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5024345043 'Huayao Wu' (ORCID 0000-0003-1383-5421), 26 Nanjing University works 2016-2026, e.g. 'Towards Quality Assurance for Human-Machine-Thing Integrated Intelligent Software: A Softw' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7203838913",
+    "sha256": "394b773def4f032937969e3c8a14873a8d5eedfa97503ddf51ae2e4ca96e63f2",
+    "quote": "Huayao Wu | Nanjing University, Nanjing, China",
+    "observed": "2026-07-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-1383-5421"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 127/0799 and OpenAlex A5024345043."
+ },
+ "匡宏宇": {
+  "dblp": [
+   "https://dblp.org/pid/124/2236"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/124/2236",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/124/2236)",
+    "sha256": "d48885151ac67a846444dcf92ef731fadd2bd515c903192a22298e7899ac6c8c",
+    "quote": "Hongyu Kuang | 51 records"
+   }
+  ],
+  "why_dblp": "124/2236 'Hongyu Kuang' shares 29 titles with the Nanjing University works of OpenAlex A5043601793, e.g. 'Artifact for TRIAD ICSE'2024.' (2023).",
+  "dblp_identity_review": {
+   "pi": "匡宏宇",
+   "school": "nju",
+   "dblp_pids": [
+    "124/2236"
+   ],
+   "dblp_names": [
+    "Hongyu Kuang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "124/2236",
+     "verdict": "this PI",
+     "records": 51
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '匡宏宇')"
+  },
+  "openalex": [
+   "https://openalex.org/A5043601793"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5043601793 'Hongyu Kuang' (ORCID 0009-0003-8702-2826), 24 Nanjing University works 2016-2026, e.g. 'UntCC: Untangling Composite Commits Using Structural and Semantic Information' (2026) bylined Software Institute, Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7160870927",
+    "sha256": "16cd6f8f785dacdd4524433ca8a51a7b9163304346bf206c0d4179df800cb23b",
+    "quote": "Hongyu Kuang | Software Institute, Nanjing University, Nanjing, China",
+    "observed": "2026-05-11",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "林冰凯": {
+  "dblp": [
+   "https://dblp.org/pid/07/9670"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/07/9670",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/07/9670)",
+    "sha256": "d216251f16d445d5e7f13bfaf429f23a5e9c10f64fdbe22cb987a5c7629bc424",
+    "quote": "Bingkai Lin | 45 records"
+   }
+  ],
+  "why_dblp": "07/9670 'Bingkai Lin' (ORCID 0000-0002-3444-6380) shares 30 titles with the Nanjing University works of OpenAlex A5101847362, e.g. 'Constant Approximating Parameterized k-SETCOVER is W[2]-hard.' (2023).",
+  "dblp_identity_review": {
+   "pi": "林冰凯",
+   "school": "nju",
+   "dblp_pids": [
+    "07/9670"
+   ],
+   "dblp_names": [
+    "Bingkai Lin"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "07/9670",
+     "verdict": "this PI",
+     "records": 45
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '林冰凯')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101847362"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101847362 'Lin, Bingkai' (ORCID 0000-0002-3444-6380), 17 Nanjing University works 2019-2026, e.g. 'Near-Logarithmic Inapproximability of Parameterized Set Cover' (2026) bylined Nanjing University , Nanjing , China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7213605774",
+    "sha256": "abee42370519174dc7ef0ffcafc8a102f69257f822236987ad3d042d17a91d4a",
+    "quote": "Lin, Bingkai | Nanjing University , Nanjing , China",
+    "observed": "2026-09-17",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-3444-6380"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 07/9670 and OpenAlex A5101847362."
+ },
+ "葛存菁": {
+  "dblp": [
+   "https://dblp.org/pid/140/7241"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/140/7241",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/140/7241)",
+    "sha256": "9bc397dae3204bb04835bbf0daa33eb789d9fbf3356c61b838ba19aebb265436",
+    "quote": "Cunjing Ge | 26 records"
+   }
+  ],
+  "why_dblp": "140/7241 'Cunjing Ge' shares 5 titles with the Nanjing University works of OpenAlex A5066997484, e.g. 'Approximate Integer Solution Counts over Linear Arithmetic Constraints.' (2024).",
+  "dblp_identity_review": {
+   "pi": "葛存菁",
+   "school": "nju",
+   "dblp_pids": [
+    "140/7241"
+   ],
+   "dblp_names": [
+    "Cunjing Ge"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "140/7241",
+     "verdict": "this PI",
+     "records": 26
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '葛存菁')"
+  },
+  "openalex": [
+   "https://openalex.org/A5066997484"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5066997484 'Cunjing Ge' (ORCID 0000-0002-8249-1397), 4 Nanjing University works 2024-2025, e.g. 'Discovering Symbolic Partial Differential Equation by Abductive Learning' (2025) bylined nanjing university.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7196926004",
+    "sha256": "ba39f1f030b112bc02a1974912f66316549ddf52ea50efbdc0f15b613b131830",
+    "quote": "Cunjing Ge | nanjing university",
+    "observed": "2025-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "谭铁牛": {
+  "dblp": [
+   "https://dblp.org/pid/t/TieniuTan"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/t/TieniuTan",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/t/TieniuTan)",
+    "sha256": "32b388077833a22c5a270b6393017223faa37150b1e506cf473bebd3f952ef66",
+    "quote": "Tieniu Tan | 765 records"
+   }
+  ],
+  "why_dblp": "t/TieniuTan 'Tieniu Tan' is the only DBLP person of the name (765 records).",
+  "dblp_identity_review": {
+   "pi": "谭铁牛",
+   "school": "nju",
+   "dblp_pids": [
+    "t/TieniuTan"
+   ],
+   "dblp_names": [
+    "Tieniu Tan"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "t/TieniuTan",
+     "verdict": "this PI",
+     "records": 765
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '谭铁牛')"
+  }
+ },
+ "王天佐": {
+  "dblp": [
+   "https://dblp.org/pid/249/9504"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/249/9504",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/249/9504)",
+    "sha256": "382ddcf54d315f485de0555152a43d2cae9f5ea64f33de3adf8a6971f48e4903",
+    "quote": "Tian-Zuo Wang | 24 records"
+   }
+  ],
+  "why_dblp": "249/9504 'Tian-Zuo Wang' shares 12 titles with the Nanjing University works of OpenAlex A5101592639, e.g. 'Gradient-Based Nonlinear Rehearsal Learning with Multivariate Alterations.' (2025).",
+  "dblp_identity_review": {
+   "pi": "王天佐",
+   "school": "nju",
+   "dblp_pids": [
+    "249/9504"
+   ],
+   "dblp_names": [
+    "Tian-Zuo Wang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "249/9504",
+     "verdict": "this PI",
+     "records": 24
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '王天佐')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101592639",
+   "https://openalex.org/A5135608963"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101592639 'Wang, Tian-Zuo' (ORCID 0000-0001-8508-4167), 11 Nanjing University works 2020-2026, e.g. 'Non-Parametric Rehearsal Learning via Conditional Mean Embeddings' (2026) bylined National Key Laboratory for Novel Software Technology , Nanjing University , China; A5135608963 'Wang, Tian-Zuo', 3 Nanjing University works 2026-2026, e.g. 'CausalArena: Benchmarking Causal Discovery in the Foundation Model Era' (2026) bylined School of Artificial Intelligence , Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7160921413",
+    "sha256": "9bdcfe4f462c0f08429838559e22ff7d0ebc726eaca5b0b152e72f464079ed05",
+    "quote": "Wang, Tian-Zuo | National Key Laboratory for Novel Software Technology , Nanjing University , China",
+    "observed": "2026-05-09",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7212321639",
+    "sha256": "24cd0181d633237d74ba969f74f31a59de820ef06cbf48b28116cba6b4aff7ce",
+    "quote": "Wang, Tian-Zuo | School of Artificial Intelligence , Nanjing University",
+    "observed": "2026-09-10",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "陆一飞": {
+  "dblp": [
+   "https://dblp.org/pid/79/3426-1"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/79/3426-1",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/79/3426-1)",
+    "sha256": "15046d5c7546ba1886ced5018bc85a9d5f3b906fe75bdb52295fbd1a73f76dbe",
+    "quote": "Yifei Lu 0001 | 34 records"
+   }
+  ],
+  "why_dblp": "79/3426-1 'Yifei Lu 0001' (notes: Nanjing University of Science and Technology, School of Computer Science and Engineering, Nanjing, China; ORCID 0000-0002-1352-5418): its DBLP affiliation note names Nanjing University.",
+  "dblp_identity_review": {
+   "pi": "陆一飞",
+   "school": "nju",
+   "dblp_pids": [
+    "79/3426-1"
+   ],
+   "dblp_names": [
+    "Yifei Lu 0001"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "79/3426-1",
+     "verdict": "this PI",
+     "records": 34
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '陆一飞')"
+  },
+  "orcid": [
+   "0000-0002-1352-5418"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 79/3426-1."
+ },
+ "金莹": {
+  "dblp": [
+   "https://dblp.org/pid/46/176"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/46/176",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/46/176)",
+    "sha256": "8725f9cb64fbcf08c554f1ca20291070e976e43dea3addda6fade05caab8846e",
+    "quote": "Ying Jin | 168 records"
+   }
+  ],
+  "why_dblp": "46/176 'Ying Jin' shares 1 title with the Nanjing University works of OpenAlex A5086463798, e.g. 'Design and Implementation of a Cloud-Native Platform for Financial Big Data Processing Course.' (2022).",
+  "dblp_identity_review": {
+   "pi": "金莹",
+   "school": "nju",
+   "dblp_pids": [
+    "46/176"
+   ],
+   "dblp_names": [
+    "Ying Jin"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "46/176",
+     "verdict": "this PI",
+     "records": 168
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '金莹')"
+  },
+  "openalex": [
+   "https://openalex.org/A5086463798"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5086463798 'Ying Jin' (ORCID 0000-0002-4087-842X), 2 Nanjing University works 2022-2023, e.g. 'Design and Implementation of a Cloud-Native Platform for Financial Big Data Processing Cou' (2023) bylined Department of Computer Science and Technology, Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4376608068",
+    "sha256": "2c76d0497bb22b3ad9073dda7e236f5d7f0896d4d313ed498eceb3054430e0b9",
+    "quote": "Ying Jin | Department of Computer Science and Technology, Nanjing University, Nanjing, China",
+    "observed": "2023-05-16",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "符天凡": {
+  "dblp": [
+   "https://dblp.org/pid/149/0066"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/149/0066",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/149/0066)",
+    "sha256": "d12201753ab07fcad598a5c70de14f2b929b737aae9b95795215b039ea6950a6",
+    "quote": "Tianfan Fu | 118 records"
+   }
+  ],
+  "why_dblp": "149/0066 'Tianfan Fu' shares 9 titles with the Nanjing University works of OpenAlex A5003226543, e.g. 'QCBench: Evaluating Large Language Models on Domain-Specific Quantitative Chemistry.' (2025).",
+  "dblp_identity_review": {
+   "pi": "符天凡",
+   "school": "nju",
+   "dblp_pids": [
+    "149/0066"
+   ],
+   "dblp_names": [
+    "Tianfan Fu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "149/0066",
+     "verdict": "this PI",
+     "records": 118
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '符天凡')"
+  },
+  "openalex": [
+   "https://openalex.org/A5003226543",
+   "https://openalex.org/A5114063871",
+   "https://openalex.org/A5125692475"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5003226543 'Fu, Tianfan' (ORCID 0000-0002-5574-2541), 16 Nanjing University works 2024-2026, e.g. 'Reachability Is Not Realization: Tracing the Sources of LLM Benchmark Gains' (2026) bylined Nanjing University; A5114063871 'Fu, Tianfan', 7 Nanjing University works 2026-2026, e.g. 'Equivariant Neural Primal-Dual Assignment for Maximum Common Edge Subgraphs' (2026) bylined Nanjing University; A5125692475 'Fu, Tianfan', 3 Nanjing University works 2026-2026, e.g. 'RNA Design via Conditioned Flow Matching and Finite-Policy Reinforcement Learning' (2026) bylined State Key Laboratory for Novel Software Technology at Nanjing University , School of Computer Science ,.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7197053196",
+    "sha256": "13bb0761a237dd282a092acb24ee17aeafff841da137447110bc8716640571fd",
+    "quote": "Fu, Tianfan | Nanjing University",
+    "observed": "2026-08-04",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7214716625",
+    "sha256": "4ec5f53cc19a59640d6a593ee0ba22a364d04b09ba801deef84d0e39efababf1",
+    "quote": "Fu, Tianfan | Nanjing University",
+    "observed": "2026-09-26",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7214988730",
+    "sha256": "09dd94f2f90df8e67cc6949cbd94de2fab61d8238655b158ed44366bafd70b7b",
+    "quote": "Fu, Tianfan | State Key Laboratory for Novel Software Technology at Nanjing University , School of Computer Science ,",
+    "observed": "2026-09-29",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "陶烨": {
+  "dblp": [
+   "https://dblp.org/pid/84/4248-12"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/84/4248-12",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/84/4248-12)",
+    "sha256": "e5972adf25e0f7e7dc91b29f7fd290f557a80760ab901e1b1b2f607fbfdd55ab",
+    "quote": "Ye Tao 0012 | 5 records"
+   }
+  ],
+  "why_dblp": "84/4248-12 'Ye Tao 0012' (notes: Nanjing University of Science and Technology, Nanjing, China) shares 1 title with the Nanjing University works of OpenAlex A5074918980, e.g. 'Hierarchical and Diverse Cultivation of Data Thinking Capability in College Based on New High School Curriculum Standards.' (2022).",
+  "dblp_identity_review": {
+   "pi": "陶烨",
+   "school": "nju",
+   "dblp_pids": [
+    "84/4248-12"
+   ],
+   "dblp_names": [
+    "Ye Tao 0012"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "84/4248-12",
+     "verdict": "this PI",
+     "records": 5
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '陶烨')"
+  },
+  "openalex": [
+   "https://openalex.org/A5074918980"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5074918980 'Ye Tao' (ORCID 0000-0001-5470-9451), 3 Nanjing University works 2019-2023, e.g. 'Hierarchical and Diverse Cultivation of Data Thinking Capability in College Based on New H' (2023) bylined Department of Computer Science, Technology of Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4376608090",
+    "sha256": "8ae321147944ca7eed08df7a29ece9ae68c40b648853547d9d678f6d03e50871",
+    "quote": "Ye Tao | Department of Computer Science, Technology of Nanjing University, Nanjing, China",
+    "observed": "2023-05-16",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "宋宇航": {
+  "dblp": [
+   "https://dblp.org/pid/292/0786"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/292/0786",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/292/0786)",
+    "sha256": "5ed121019d4169d871641e959de920bc902a24fbf91a06112c593eed29404052",
+    "quote": "Yuhang Song 0006 | 1 records"
+   }
+  ],
+  "why_dblp": "292/0786 'Yuhang Song 0006' (notes: Nanjing University of Science and Technology, School of Electronic and Optical Engineering, China): its DBLP affiliation note names Nanjing University.",
+  "dblp_identity_review": {
+   "pi": "宋宇航",
+   "school": "nju",
+   "dblp_pids": [
+    "292/0786"
+   ],
+   "dblp_names": [
+    "Yuhang Song 0006"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "292/0786",
+     "verdict": "this PI",
+     "records": 1
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '宋宇航')"
+  }
+ },
+ "汪庆": {
+  "dblp": [
+   "https://dblp.org/pid/97/6505-31"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/97/6505-31",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/97/6505-31)",
+    "sha256": "d6e0b1fb47ed4c52730f2c4512fc900bc9edf6c10d81e91df5821ef82fbc2d14",
+    "quote": "Qing Wang 0031 | 41 records"
+   }
+  ],
+  "why_dblp": "97/6505-31 'Qing Wang 0031' (notes: Tsinghua University, Department of Computer Science, Beijing National Research Center for Information Science and Technology (BNRist), Beijing, China; ORCID 0000-0002-5526-7154) shares 2 titles with the Nanjing University works of OpenAlex A5133004109, e.g. 'Breaking Barriers in Atomic Scaling: A Hardware-Software-Collaborated Framework to Deconstruct RDMA Atomic.' (2026).",
+  "dblp_identity_review": {
+   "pi": "汪庆",
+   "school": "nju",
+   "dblp_pids": [
+    "97/6505-31"
+   ],
+   "dblp_names": [
+    "Qing Wang 0031"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "97/6505-31",
+     "verdict": "this PI",
+     "records": 41
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '汪庆')"
+  },
+  "openalex": [
+   "https://openalex.org/A5133004109",
+   "https://openalex.org/A5100434842"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5133004109 'Qing Wang', 1 Nanjing University works 2026-2026, e.g. 'Breaking Barriers in Atomic Scaling: A Hardware-Software-Collaborated Framework to Deconst' (2026) bylined School of Computer Science Nanjing University; A5100434842 'Qing Wang' (ORCID 0000-0002-5526-7154), 2 Nanjing University works 2026-2026, e.g. 'Pegasus: A Data Center Network for Bare-Metal AI Cloud' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7172418882",
+    "sha256": "5727019b159985d2debc35d0c1d1063e64a2a2c836c55a1a8ad7e702e4bd1840",
+    "quote": "Qing Wang | School of Computer Science Nanjing University",
+    "observed": "2026-06-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7202186292",
+    "sha256": "394be0ce5afe3a70e7040fc925ae39d46b1c70d2c2d54b302bc7d94429fda4ad",
+    "quote": "Qing Wang | Nanjing University, Nanjing, China",
+    "observed": "2026-08-11",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-5526-7154"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 97/6505-31 and OpenAlex A5133004109, A5100434842."
+ },
+ "于开强": {
+  "dblp": [
+   "https://dblp.org/pid/242/8477"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/242/8477",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/242/8477)",
+    "sha256": "350dbb20f8d1022adbe307ceb52c052fe9e41bcdc9843fe2332b642a26de810e",
+    "quote": "Kaiqiang Yu | 48 records"
+   }
+  ],
+  "why_dblp": "242/8477 'Kaiqiang Yu' shares 10 titles with the Nanjing University works of OpenAlex A5101870536, e.g. 'Reproducibility Report for ACM SIGMOD 2025 Paper: 'Auto-Test: Learning Semantic-Domain Constraints for Unsupervised Error Detection in Tables'.' (2025).",
+  "dblp_identity_review": {
+   "pi": "于开强",
+   "school": "nju",
+   "dblp_pids": [
+    "242/8477"
+   ],
+   "dblp_names": [
+    "Kaiqiang Yu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "242/8477",
+     "verdict": "this PI",
+     "records": 48
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '于开强')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101870536"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101870536 'Kaiqiang Yu' (ORCID 0000-0003-1153-2902), 10 Nanjing University works 2025-2026, e.g. 'Efficient Querying of Maximum Connectivity-Based Quasi-Cliques in Large Graphs' (2026) bylined State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214707890",
+    "sha256": "8bf654271327aac48f1a40cbe56e73d1cf7c35f7c88f67c4a423e58b5a638c1d",
+    "quote": "Kaiqiang Yu | State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-09-24",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "刘尚清": {
+  "dblp": [
+   "https://dblp.org/pid/207/8653"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/207/8653",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/207/8653)",
+    "sha256": "15a68f78e9f01faa62e26c985d7c7bbd421b0a9088b14df8aea55b14c79952f4",
+    "quote": "Shangqing Liu | 84 records"
+   }
+  ],
+  "why_dblp": "207/8653 'Shangqing Liu' shares 15 titles with the Nanjing University works of OpenAlex A5045943684, e.g. 'EPSO: A Caching-Based Efficient Superoptimizer for BPF Bytecode.' (2025).",
+  "dblp_identity_review": {
+   "pi": "刘尚清",
+   "school": "nju",
+   "dblp_pids": [
+    "207/8653"
+   ],
+   "dblp_names": [
+    "Shangqing Liu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "207/8653",
+     "verdict": "this PI",
+     "records": 84
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '刘尚清')"
+  },
+  "openalex": [
+   "https://openalex.org/A5045943684"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5045943684 'Shangqing Liu' (ORCID 0000-0002-5598-4006), 12 Nanjing University works 2025-2026, e.g. 'From Vibe to Spec: An Empirical Study to Demystify Specifications in Code Generation' (2026) bylined Nanjing University, State Key Laboratory of Novel Software Technology, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7221047246",
+    "sha256": "e08333dc1f6d5c14cfa46b9f8b94fece569eb72810a82ff85b817522844ab37d",
+    "quote": "Shangqing Liu | Nanjing University, State Key Laboratory of Novel Software Technology, Nanjing, China",
+    "observed": "2026-10-07",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "袁晓彤": {
+  "dblp": [
+   "https://dblp.org/pid/64/5926"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/64/5926",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/64/5926)",
+    "sha256": "91460dcbb9ca0c740c2df51732688750b4e4917cfc1f121ff5380c24d5b7c8ee",
+    "quote": "Xiao-Tong Yuan | 154 records"
+   }
+  ],
+  "why_dblp": "64/5926 'Xiao-Tong Yuan' (notes: Nanjing University of Information Science and Technology, China; Department of Statistics and Biostatistics, Rutgers University; ORCID 0000-0002-7151-8806) shares 6 titles with the Nanjing University works of OpenAlex A5100776794, e.g. 'Iterative Regularization with k-support Norm: An Important Complement to Sparse Recovery.' (2024).",
+  "dblp_identity_review": {
+   "pi": "袁晓彤",
+   "school": "nju",
+   "dblp_pids": [
+    "64/5926"
+   ],
+   "dblp_names": [
+    "Xiao-Tong Yuan"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "64/5926",
+     "verdict": "this PI",
+     "records": 154
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '袁晓彤')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100776794",
+   "https://openalex.org/A5128167190"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100776794 'Xiao-Tong Yuan' (ORCID 0000-0002-7151-8806), 6 Nanjing University works 2024-2026, e.g. 'ArtSociety: Multi-Agent Multimodal Collaboration for Art Emotion Understanding' (2026) bylined Nanjing University, Suzhou, China; A5128167190 'Yuan, Xiaotong', 2 Nanjing University works 2026-2026, e.g. 'Improving Search Agent with One Line of Code' (2026) bylined Nanjing University ,.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7213352855",
+    "sha256": "5d99b1a8b7cce199e2d3fcf0a3b54e7fd61c6ef7493b543718e1d20860e0caac",
+    "quote": "Xiao-Tong Yuan | Nanjing University, Suzhou, China",
+    "observed": "2026-11-09",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7135056660",
+    "sha256": "a1eedbcafff9e0e5fd95a09ed16c8e577b70175cb53a37c518f05abc5f01ca33",
+    "quote": "Yuan, Xiaotong | Nanjing University ,",
+    "observed": "2026-03-10",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-7151-8806"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 64/5926 and OpenAlex A5100776794, A5128167190."
+ },
+ "谢晋": {
+  "dblp": [
+   "https://dblp.org/pid/80/1949-1"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/80/1949-1",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/80/1949-1)",
+    "sha256": "46ad9de785072ed1331503b261d5d40841c9108b2c63ef089628b56b3891f2fa",
+    "quote": "Jin Xie 0001 | 170 records"
+   }
+  ],
+  "why_dblp": "80/1949-1 'Jin Xie 0001' (notes: Nanjing University of Science and Technology, Nanjing, China; New York University Abu Dhabi, Department of Electrical and Computer Engineering, NYU Multimedia a; ORCID 0000-0002-4933-5229): its DBLP affiliation note names Nanjing University.",
+  "dblp_identity_review": {
+   "pi": "谢晋",
+   "school": "nju",
+   "dblp_pids": [
+    "80/1949-1"
+   ],
+   "dblp_names": [
+    "Jin Xie 0001"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "80/1949-1",
+     "verdict": "this PI",
+     "records": 170
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '谢晋')"
+  },
+  "orcid": [
+   "0000-0002-4933-5229"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 80/1949-1."
+ },
+ "夏睿": {
+  "dblp": [
+   "https://dblp.org/pid/50/3262"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/50/3262",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/50/3262)",
+    "sha256": "2875f3c9203da17a894f6409d54cde409fd9670bfd4c1fcbe4d18185fb26cf45",
+    "quote": "Rui Xia | 251 records"
+   }
+  ],
+  "why_dblp": "50/3262 'Rui Xia' shares 10 titles with the Nanjing University works of OpenAlex A5101640514, e.g. 'Mining Robust Frequent Items in Data Streams.' (2020).",
+  "dblp_identity_review": {
+   "pi": "夏睿",
+   "school": "nju",
+   "dblp_pids": [
+    "50/3262"
+   ],
+   "dblp_names": [
+    "Rui Xia"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "50/3262",
+     "verdict": "this PI",
+     "records": 251
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '夏睿')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101640514",
+   "https://openalex.org/A5141034984",
+   "https://openalex.org/A5132749036"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101640514 'Rui Xia' (ORCID 0000-0002-1893-0359), 9 Nanjing University works 2019-2024, e.g. 'A Generic Framework for Finding Special Quadratic Elements in Data Streams' (2024) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China; A5141034984 'Xia, Rui' (ORCID 0000-0002-0621-1058), 5 Nanjing University works 2025-2026, e.g. 'FARCA: Fact-Aligned Reliability-Aware Credit Assignment for Reinforcement Learning with Fa' (2026) bylined School of Intelligence Science and Technology , Nanjing University , China; A5132749036 'Rui Xia', 2 Nanjing University works 2026-2026, e.g. 'Interactive Semantic Parsing with Reinforcement Learning for Knowledge Graph Reasoning' (2026) bylined School of Intelligence Science and Technology , Nanjing University , China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4395056637",
+    "sha256": "407cc6dbd2fcaab19d21cf97a803c6752f5641d50cf6cadc9233a16c1c99e519",
+    "quote": "Rui Xia | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2024-04-23",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7204258642",
+    "sha256": "46fa34145216dabd450f2e67c8c42304b8ae29e4f365e6cd27901f19a1a71968",
+    "quote": "Xia, Rui | School of Intelligence Science and Technology , Nanjing University , China",
+    "observed": "2026-08-25",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7166871326",
+    "sha256": "08ec71cf50e3c46dbd6538dda101179e1ff581461524f1c9bc98ff2d98a0f4d5",
+    "quote": "Rui Xia | School of Intelligence Science and Technology , Nanjing University , China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "张振宇": {
+  "dblp": [
+   "https://dblp.org/pid/01/1844-5"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/01/1844-5",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/01/1844-5)",
+    "sha256": "ecca9d970816c4430f6a9dfdf53403aed22ab65c735d3de34e166c9b2d7fc9b6",
+    "quote": "Zhenyu Zhang 0005 | 100 records"
+   }
+  ],
+  "why_dblp": "01/1844-5 'Zhenyu Zhang 0005' (notes: Nanjing University of Science and Technology, School of Computer Science and Engineering, China; ORCID 0000-0001-5727-9450) shares 9 titles with the Nanjing University works of OpenAlex A5100389499, e.g. 'ConsistentAvatar: Learning to Diffuse Fully Consistent Talking Head Avatar with Temporal Guidance.' (2024).",
+  "dblp_identity_review": {
+   "pi": "张振宇",
+   "school": "nju",
+   "dblp_pids": [
+    "01/1844-5"
+   ],
+   "dblp_names": [
+    "Zhenyu Zhang 0005"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "01/1844-5",
+     "verdict": "this PI",
+     "records": 100
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '张振宇')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100389499",
+   "https://openalex.org/A5122119926"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100389499 'Zhenyu Zhang' (ORCID 0000-0001-5727-9450), 5 Nanjing University works 2024-2026, e.g. 'Deepfake Generation and Detection: A Benchmark and Survey' (2026) bylined Nanjing University, suzhou, China; A5122119926 'Zhenyu Zhang' (ORCID 0000-0001-5727-9450), 6 Nanjing University works 2026-2026, e.g. 'TCPort: Text-Guided Creative Portrait Animation' (2026) bylined Nanjing University, Suzhou, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7136958704",
+    "sha256": "08082ea7fb7bfeadc1151e0b353dde04f11d3729d99ef3fa99a67877d64e906a",
+    "quote": "Zhenyu Zhang | Nanjing University, suzhou, China",
+    "observed": "2026-04-17",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7196944780",
+    "sha256": "82e3258ac8b09cf1bc151eecd73b59feff6aa2a243a11ef45997b33b9acf1db5",
+    "quote": "Zhenyu Zhang | Nanjing University, Suzhou, China",
+    "observed": "2026-08-06",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-5727-9450"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 01/1844-5 and OpenAlex A5100389499, A5122119926."
+ },
+ "易子立": {
+  "dblp": [
+   "https://dblp.org/pid/191/1594"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/191/1594",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/191/1594)",
+    "sha256": "6050834c58f66fa062884950d8ab31d35fd02190bee01d568e1ae027e517d15f",
+    "quote": "Zili Yi | 61 records"
+   }
+  ],
+  "why_dblp": "191/1594 'Zili Yi' shares 14 titles with the Nanjing University works of OpenAlex A5007023601, e.g. 'Anywhere: A Multi-Agent Framework for User-Guided, Reliable, and Diverse Foreground-Conditioned Image Generation.' (2025).",
+  "dblp_identity_review": {
+   "pi": "易子立",
+   "school": "nju",
+   "dblp_pids": [
+    "191/1594"
+   ],
+   "dblp_names": [
+    "Zili Yi"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "191/1594",
+     "verdict": "this PI",
+     "records": 61
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '易子立')"
+  },
+  "openalex": [
+   "https://openalex.org/A5007023601",
+   "https://openalex.org/A5125504998"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5007023601 'Zili Yi' (ORCID 0000-0003-4854-2725), 9 Nanjing University works 2024-2026, e.g. 'Learning to Stylize by Learning to Destylize: A Scalable Paradigm for Supervised Style Tra' (2026) bylined Nanjing University, Nanjing, China; A5125504998 'Zili Yi', 3 Nanjing University works 2026-2026, e.g. 'Listen and Count: Expanding the Frontier of Zero-shot Object Counting to Sound-centric Cou' (2026) bylined School of Intelligence Science and Technology, Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7215130780",
+    "sha256": "0a4ee0c1c657ee4fcadb5dab5ad0fbf331e3222fcf61c618f9537d70ba1924ea",
+    "quote": "Zili Yi | Nanjing University, Nanjing, China",
+    "observed": "2026-10-02",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7213429163",
+    "sha256": "47206685c104f9c9a44856f0c658747a5b608afcb1054799aaaa25e2211850a0",
+    "quote": "Zili Yi | School of Intelligence Science and Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-09-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "陈硕": {
+  "dblp": [
+   "https://dblp.org/pid/00/6472-3"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/00/6472-3",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/00/6472-3)",
+    "sha256": "8dde35742edb22691c382f32e4c18d9c9a378bcdb7076b6fa5e625b4fad48b80",
+    "quote": "Shuo Chen 0003 | 97 records"
+   }
+  ],
+  "why_dblp": "00/6472-3 'Shuo Chen 0003' (notes: RIKEN, Center for Advanced Intelligence Project (AIP), Tokyo, Japan; Nanjing University of Science and Technology, School of Computer Science and Engineering, D; ORCID 0000-0003-3848-3397, 0000-0003-2020-6172) shares 2 titles with the Nanjing University works of OpenAlex A5100366889, e.g. 'Empowering Large Language Models for Time Series Forecasting with Patterns and Semantics.' (2025).",
+  "dblp_identity_review": {
+   "pi": "陈硕",
+   "school": "nju",
+   "dblp_pids": [
+    "00/6472-3"
+   ],
+   "dblp_names": [
+    "Shuo Chen 0003"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "00/6472-3",
+     "verdict": "this PI",
+     "records": 97
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '陈硕')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100366889"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100366889 'Shuo Chen' (ORCID 0000-0003-3848-3397), 2 Nanjing University works 2025-2025, e.g. 'Empowering Large Language Models for Time Series Forecasting with Patterns and Semantics' (2025) bylined Center for Advanced Intelligence Project, RIKEN, Tokyo, Japan.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7131430525",
+    "sha256": "9c265343a998a7afeb969595e1568d7f72112f49356a445cc5c2b4c21b0351d4",
+    "quote": "Shuo Chen | Center for Advanced Intelligence Project, RIKEN, Tokyo, Japan",
+    "observed": "2025-11-12",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-3848-3397",
+   "0000-0003-2020-6172"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 00/6472-3 and OpenAlex A5100366889."
+ },
+ "赵放": {
+  "dblp": [
+   "https://dblp.org/pid/72/4898-6"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/72/4898-6",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/72/4898-6)",
+    "sha256": "421bbc72db2a65db43e11400018a975b62e339d2ba36ddf81a939143c7b9d18e",
+    "quote": "Fang Zhao 0006 | 72 records"
+   }
+  ],
+  "why_dblp": "72/4898-6 'Fang Zhao 0006' (notes: National University of Singapore, Department of Electrical and Computer Engineering, National Singapore; Chinese Academy of Sciences, Pattern Recognition and In; ORCID 0000-0002-6772-8042) shares 22 titles with the Nanjing University works of OpenAlex A5100329780, e.g. 'AnomalyControl: Highly-Aligned Anomalous Image Generation with Controlled Diffusion Model.' (2025).",
+  "dblp_identity_review": {
+   "pi": "赵放",
+   "school": "nju",
+   "dblp_pids": [
+    "72/4898-6"
+   ],
+   "dblp_names": [
+    "Fang Zhao 0006"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "72/4898-6",
+     "verdict": "this PI",
+     "records": 72
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '赵放')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100329780"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100329780 'Fang Zhao' (ORCID 0000-0002-6772-8042), 25 Nanjing University works 2023-2026, e.g. 'QST-SAM: Leveraging Cross-Modal Instructions for Few-Shot Referring Video Object Segmentat' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214954666",
+    "sha256": "6f9925ec063b8e4a2656597a95e18ff9d8f3a6e476ac9c65bec2312f0d45b5df",
+    "quote": "Fang Zhao | Nanjing University, Nanjing, China",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-6772-8042"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 72/4898-6 and OpenAlex A5100329780."
+ },
+ "范琦": {
+  "dblp": [
+   "https://dblp.org/pid/43/4386"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/43/4386",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/43/4386)",
+    "sha256": "9202c60df4f10605a16df53597987f92a3a4129d86ba52c0332ec9852ed371c8",
+    "quote": "Qi Fan | 150 records"
+   }
+  ],
+  "why_dblp": "43/4386 'Qi Fan' shares 19 titles with the Nanjing University works of OpenAlex A5101543918, e.g. 'Domain-Rectifying Adapter for Cross-Domain Few-Shot Segmentation.' (2024).",
+  "dblp_identity_review": {
+   "pi": "范琦",
+   "school": "nju",
+   "dblp_pids": [
+    "43/4386"
+   ],
+   "dblp_names": [
+    "Qi Fan"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "43/4386",
+     "verdict": "this PI",
+     "records": 150
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '范琦')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101543918"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101543918 'Qi Fan' (ORCID 0000-0002-2644-4457), 21 Nanjing University works 2024-2026, e.g. 'BIP: Bi-Level Information Transfer and Completion Prompting for Visual Recognition with Mi' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214154016",
+    "sha256": "3caf16a6d8dcd3150b655702b59624de544bfaddb79f4cef476b3d8712952b6e",
+    "quote": "Qi Fan | Nanjing University, Nanjing, China",
+    "observed": "2026-09-25",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "徐科": {
+  "dblp": [
+   "https://dblp.org/pid/181/2626-7"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/181/2626-7",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/181/2626-7)",
+    "sha256": "914bff507fb3085531508639799959c34a4423eb0e96e73ff57c39e589d9934c",
+    "quote": "Ke Xu 0007 | 7 records"
+   }
+  ],
+  "why_dblp": "181/2626-7 'Ke Xu 0007' (notes: Nanjing University of Aeronautics and Astronautics, National Key Laboratory of Science and Technology on Helicopter Transmission, China; Hong Kong University of; ORCID 0000-0003-4934-1837): its DBLP affiliation note names Nanjing University.",
+  "dblp_identity_review": {
+   "pi": "徐科",
+   "school": "nju",
+   "dblp_pids": [
+    "181/2626-7"
+   ],
+   "dblp_names": [
+    "Ke Xu 0007"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "181/2626-7",
+     "verdict": "this PI",
+     "records": 7
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '徐科')"
+  },
+  "orcid": [
+   "0000-0003-4934-1837"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 181/2626-7."
+ },
+ "王宇宣": {
+  "dblp": [
+   "https://dblp.org/pid/94/3940"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/94/3940",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/94/3940)",
+    "sha256": "ba0ddd1b20dd3ac3e108264dd504198191d9b3da13ff3e77828ae7f1ee741a66",
+    "quote": "Yuxuan Wang | 352 records"
+   }
+  ],
+  "why_dblp": "94/3940 'Yuxuan Wang' shares 14 titles with the Nanjing University works of OpenAlex A5031435494, e.g. 'MBS: A High-Precision Approximation Method for Softmax and Efficient Hardware Implementation.' (2025).",
+  "dblp_identity_review": {
+   "pi": "王宇宣",
+   "school": "nju",
+   "dblp_pids": [
+    "94/3940"
+   ],
+   "dblp_names": [
+    "Yuxuan Wang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "94/3940",
+     "verdict": "this PI",
+     "records": 352
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '王宇宣')"
+  },
+  "openalex": [
+   "https://openalex.org/A5031435494"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5031435494 'Yuxuan Wang' (ORCID 0000-0001-9981-0588), 18 Nanjing University works 2018-2026, e.g. 'P-PLAC: Probability-based Piecewise Linear Approximation Framework with Hardware Co-Design' (2026) bylined Nanjing University and National Key Laboratory of Transient Impact, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7167898966",
+    "sha256": "f0f69e9118c1f1d3dc635f785919d3cb6c8b3f982baed5c3f75e9e73774b1533",
+    "quote": "Yuxuan Wang | Nanjing University and National Key Laboratory of Transient Impact, Nanjing, China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "邴振山": {
+  "dblp": [
+   "https://dblp.org/pid/203/4777"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/203/4777",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/203/4777)",
+    "sha256": "2bdc106c0d2895a034c947fa1dde5f3bfffb14e89c81828e429226758f602585",
+    "quote": "Zhenshan Bing | 166 records"
+   }
+  ],
+  "why_dblp": "203/4777 'Zhenshan Bing' (notes: Technical University of Munich, Department of Computer Science, Germany; Harbin Institute of Technology, State Key Lab of Robot Technology and System, China; ORCID 0000-0002-0896-2517) shares 15 titles with the Nanjing University works of OpenAlex A5060444894, e.g. 'CIT: Context-Based Biased Batch-Sampling for Almost-Surely Asymptotically Optimal Motion Planning.' (2025).",
+  "dblp_identity_review": {
+   "pi": "邴振山",
+   "school": "nju",
+   "dblp_pids": [
+    "203/4777"
+   ],
+   "dblp_names": [
+    "Zhenshan Bing"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "203/4777",
+     "verdict": "this PI",
+     "records": 166
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '邴振山')"
+  },
+  "openalex": [
+   "https://openalex.org/A5060444894"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5060444894 'Bing, Zhenshan' (ORCID 0000-0002-0896-2517), 19 Nanjing University works 2025-2026, e.g. 'LiteNWM: Efficient Latent World Models for Onboard Visual Navigation in the Wild' (2026) bylined Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7221102694",
+    "sha256": "02ee8e98208474c517d938524a451878cbde7d745a5b953d23b83bff5f32135c",
+    "quote": "Bing, Zhenshan | Nanjing University",
+    "observed": "2026-10-08",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-0896-2517"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 203/4777 and OpenAlex A5060444894."
+ },
+ "樊艳波": {
+  "dblp": [
+   "https://dblp.org/pid/181/4574"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/181/4574",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/181/4574)",
+    "sha256": "aa0cff708036f82c7b1c2337c858a22c2184ed955edbeaa39293487907525f44",
+    "quote": "Yanbo Fan | 103 records"
+   }
+  ],
+  "why_dblp": "181/4574 'Yanbo Fan' (ORCID 0000-0002-8530-485X) shares 5 titles with the Nanjing University works of OpenAlex A5064391513, e.g. 'DGTalker: Disentangled Generative Latent Space Learning for Audio-Driven Gaussian Talking Heads.' (2025).",
+  "dblp_identity_review": {
+   "pi": "樊艳波",
+   "school": "nju",
+   "dblp_pids": [
+    "181/4574"
+   ],
+   "dblp_names": [
+    "Yanbo Fan"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "181/4574",
+     "verdict": "this PI",
+     "records": 103
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '樊艳波')"
+  },
+  "openalex": [
+   "https://openalex.org/A5064391513"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5064391513 'Yanbo Fan' (ORCID 0000-0002-8530-485X), 4 Nanjing University works 2022-2026, e.g. 'Boosting backdoor attack with a learnable poisoning sample selection strategy' (2026) bylined Nanjing University, No. 1520 Taihu Avenue, Suzhou, 215163, Jiangsu, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4384615821",
+    "sha256": "25d27658b8b89f05a4750595ef92f91b7da50ad67d1474aea0a1f5a1c9f187d1",
+    "quote": "Yanbo Fan | Nanjing University, No. 1520 Taihu Avenue, Suzhou, 215163, Jiangsu, China",
+    "observed": "2026-05-19",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-8530-485X"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 181/4574 and OpenAlex A5064391513."
+ },
+ "房钰棋": {
+  "dblp": [
+   "https://dblp.org/pid/229/0200"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/229/0200",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/229/0200)",
+    "sha256": "60707802f054e6f67306d2d469848b5f7e723d2ebcaf33ee4a28f4c70ccac5a0",
+    "quote": "Yuqi Fang | 51 records"
+   }
+  ],
+  "why_dblp": "229/0200 'Yuqi Fang' (ORCID 0000-0002-8769-496X) shares 1 title with the Nanjing University works of OpenAlex A5031467394, e.g. 'A Misalignments Correction Method for SDGSAT-1 Glimmer Imagery Based on Object Detection and Cross Correlation.' (2025).",
+  "dblp_identity_review": {
+   "pi": "房钰棋",
+   "school": "nju",
+   "dblp_pids": [
+    "229/0200"
+   ],
+   "dblp_names": [
+    "Yuqi Fang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "229/0200",
+     "verdict": "this PI",
+     "records": 51
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '房钰棋')"
+  },
+  "openalex": [
+   "https://openalex.org/A5031467394",
+   "https://openalex.org/A5126867196"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5031467394 'Yuqi Fang' (ORCID 0000-0002-8769-496X), 1 Nanjing University works 2025-2025, e.g. 'A Misalignments Correction Method for SDGSAT-1 Glimmer Imagery Based on Object Detection a' (2025) bylined School of Intelligence Science and Technology, Nanjing University, Suzhou, China; A5126867196 'Yuqi Fang' (ORCID 0000-0002-8769-496X), 1 Nanjing University works 2026-2026, e.g. 'Beyond visual prompt: Unlocking parameter-efficient online adapter for continual test-time' (2026) bylined School of Intelligent Science and Technology, Nanjing University, Suzhou, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4411799354",
+    "sha256": "3d0fa3c43c0ba059aebe0c8e8346f8bb3a1e0ba5762c235502d873b9c915fff6",
+    "quote": "Yuqi Fang | School of Intelligence Science and Technology, Nanjing University, Suzhou, China",
+    "observed": "2025-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7131726895",
+    "sha256": "4d357a3bce36f360e31fa2161808e23c7fb06e16e4cd9dd52e9738fb9d98ea0a",
+    "quote": "Yuqi Fang | School of Intelligent Science and Technology, Nanjing University, Suzhou, China",
+    "observed": "2026-02-26",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-8769-496X"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 229/0200 and OpenAlex A5031467394, A5126867196."
+ },
+ "史桀绮": {
+  "dblp": [
+   "https://dblp.org/pid/207/1761"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/207/1761",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/207/1761)",
+    "sha256": "8f0b0167c288357f4a7a19b7c845984c44ef8703b80b5cd25646cb72e769aa92",
+    "quote": "Jieqi Shi | 45 records"
+   }
+  ],
+  "why_dblp": "207/1761 'Jieqi Shi' shares 14 titles with the Nanjing University works of OpenAlex A5061924094, e.g. 'ManiLong-Shot: Interaction-Aware One-Shot Imitation Learning for Long-Horizon Manipulation.' (2026).",
+  "dblp_identity_review": {
+   "pi": "史桀绮",
+   "school": "nju",
+   "dblp_pids": [
+    "207/1761"
+   ],
+   "dblp_names": [
+    "Jieqi Shi"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "207/1761",
+     "verdict": "this PI",
+     "records": 45
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '史桀绮')"
+  },
+  "openalex": [
+   "https://openalex.org/A5061924094"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5061924094 'Shi, Jieqi' (ORCID 0000-0002-1223-191X), 11 Nanjing University works 2025-2026, e.g. 'AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control' (2026) bylined Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214340734",
+    "sha256": "7c6245f3c927ba112a5040479064296669e3fddaac57ed1990bff69f1075733c",
+    "quote": "Shi, Jieqi | Nanjing University",
+    "observed": "2026-09-24",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "杨天培": {
+  "dblp": [
+   "https://dblp.org/pid/184/8221"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/184/8221",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/184/8221)",
+    "sha256": "bd856c1e989177e66bb94589e63248bd1648a8466c02b82d63986b8385e4c7d3",
+    "quote": "Tianpei Yang | 77 records"
+   }
+  ],
+  "why_dblp": "184/8221 'Tianpei Yang' (ORCID 0000-0002-5497-7146) shares 7 titles with the Nanjing University works of OpenAlex A5101619771, e.g. 'The Evolving Landscape of LLM- and VLM-Integrated Reinforcement Learning.' (2025).",
+  "dblp_identity_review": {
+   "pi": "杨天培",
+   "school": "nju",
+   "dblp_pids": [
+    "184/8221"
+   ],
+   "dblp_names": [
+    "Tianpei Yang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "184/8221",
+     "verdict": "this PI",
+     "records": 77
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '杨天培')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101619771",
+   "https://openalex.org/A5129714064",
+   "https://openalex.org/A5122597332",
+   "https://openalex.org/A5139799776"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101619771 'Tianpei Yang' (ORCID 0000-0002-5497-7146), 4 Nanjing University works 2024-2025, e.g. 'Empowering Generalization for Deep Reinforcement Learning via Symbolic Planning' (2025) bylined Nanjing University, Suzhou, China; A5129714064 'Yang, Tianpei', 3 Nanjing University works 2025-2026, e.g. 'Faster Game Solving via Asymmetry of Step Sizes' (2026) bylined State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China; A5122597332 'Yang, Tianpei', 1 Nanjing University works 2026-2026, e.g. 'Thinking-Based Non-Thinking: Solving the Reward Hacking Problem in Training Hybrid Reasoni' (2026) bylined State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China; A5139799776 'Tianpei Yang', 1 Nanjing University works 2026-2026, e.g. 'Thinking-Based Non-Thinking: Solving the Reward Hacking Problem in Training Hybrid Reasoni' (2026) bylined State Key Laboratory of Novel Software Technology , Nanjing University , Nanjing , China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7124326325",
+    "sha256": "d7f4d9e842a852d96bb7b5e653057a8f138e97a5097bd64a9d3bcfae7f84a4e4",
+    "quote": "Tianpei Yang | Nanjing University, Suzhou, China",
+    "observed": "2025-05-28",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7138144011",
+    "sha256": "2ed3709657892c5f503979f15758a22369f34595bd755bec6d00eb1529cbbc9e",
+    "quote": "Yang, Tianpei | State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-01-07",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7168634782",
+    "sha256": "2a7e55046136f14d66fc1461646269a1ee2a6e1cfd2af435b863196c1b8f6d91",
+    "quote": "Yang, Tianpei | State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-06-03",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7166800456",
+    "sha256": "5fea0b274d8d2ff60381875e421e23fce5d0d2ef3a246fd007dbf3f394c0d714",
+    "quote": "Tianpei Yang | State Key Laboratory of Novel Software Technology , Nanjing University , Nanjing , China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-5497-7146"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 184/8221 and OpenAlex A5101619771, A5129714064, A5122597332, A5139799776."
+ },
+ "司晨阳": {
+  "dblp": [
+   "https://dblp.org/pid/220/3068"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/220/3068",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/220/3068)",
+    "sha256": "8284be021a9d22810459036b88f5c80a300f1fb0663cabbce7e93ff3eda2eb79",
+    "quote": "Chenyang Si | 87 records"
+   }
+  ],
+  "why_dblp": "220/3068 'Chenyang Si' (ORCID 0000-0002-3354-1968) shares 5 titles with the Nanjing University works of OpenAlex A5023000066, e.g. 'FreeMorph: Tuning-Free Generalized Image Morphing with Diffusion Model.' (2025).",
+  "dblp_identity_review": {
+   "pi": "司晨阳",
+   "school": "nju",
+   "dblp_pids": [
+    "220/3068"
+   ],
+   "dblp_names": [
+    "Chenyang Si"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "220/3068",
+     "verdict": "this PI",
+     "records": 87
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '司晨阳')"
+  },
+  "openalex": [
+   "https://openalex.org/A5023000066",
+   "https://openalex.org/A5121688503"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5023000066 'Chenyang Si' (ORCID 0000-0002-3354-1968), 3 Nanjing University works 2025-2026, e.g. 'AniFeats: Animate 3D Feature Meshes for Character Video Generation' (2026) bylined Nanjing University, Nanjing, China; A5121688503 'Chenyang Si' (ORCID 0000-0002-3354-1968), 2 Nanjing University works 2025-2026, e.g. 'BFA++: Hierarchical Best-Feature-Aware Token Prune for Multi-View Vision Language Action M' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7164020899",
+    "sha256": "328bd666a8c262cb4393ed2f6180037aae19a9b05d11dd636d3b1402b795ad0d",
+    "quote": "Chenyang Si | Nanjing University, Nanjing, China",
+    "observed": "2026-06-09",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7135217514",
+    "sha256": "678d35d8642a9251984a8eabd4f8b6cf9849575d8ecac60247efc07f905b010f",
+    "quote": "Chenyang Si | Nanjing University, Nanjing, China",
+    "observed": "2026-03-13",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-3354-1968"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 220/3068 and OpenAlex A5023000066, A5121688503."
+ },
+ "张绍群": {
+  "dblp": [
+   "https://dblp.org/pid/249/2560"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/249/2560",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/249/2560)",
+    "sha256": "1816d72d4d486492948dae79c09e961af8ad43622e4d0050fe1ff33bbc91d7b4",
+    "quote": "Shao-Qun Zhang | 38 records"
+   }
+  ],
+  "why_dblp": "249/2560 'Shao-Qun Zhang' shares 16 titles with the Nanjing University works of OpenAlex A5073419905, e.g. 'MEPSI: An MDL-Based Ensemble Pruning Approach with Structural Information.' (2024).",
+  "dblp_identity_review": {
+   "pi": "张绍群",
+   "school": "nju",
+   "dblp_pids": [
+    "249/2560"
+   ],
+   "dblp_names": [
+    "Shao-Qun Zhang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "249/2560",
+     "verdict": "this PI",
+     "records": 38
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '张绍群')"
+  },
+  "openalex": [
+   "https://openalex.org/A5073419905",
+   "https://openalex.org/A5129727709"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5073419905 'Shao-Qun Zhang' (ORCID 0000-0002-0614-8984), 13 Nanjing University works 2020-2026, e.g. 'Grid-based Decision Tree Learning' (2026) bylined National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China; A5129727709 'Zhang, Shao-Qun', 3 Nanjing University works 2026-2026, e.g. 'Rethinking Cross-Layer Information Routing in Diffusion Transformers' (2026) bylined Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7221058789",
+    "sha256": "5c8771e4f3ba6a4d969016ef4d7f5ef19af3fc8fcd7ef3063f9e6ef549fc304c",
+    "quote": "Shao-Qun Zhang | National Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, 210023, China",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7161938944",
+    "sha256": "5022bdec748aeaa73459d1f20c7bbe37e4a95f85bbe4ff00fc1d4803efb5a8d9",
+    "quote": "Zhang, Shao-Qun | Nanjing University",
+    "observed": "2026-05-20",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "傅朝友": {
+  "dblp": [
+   "https://dblp.org/pid/221/6738"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/221/6738",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/221/6738)",
+    "sha256": "db5c2899cf76d3e907d45cfd4187ab042867580861738d342812e0a087f42353",
+    "quote": "Chaoyou Fu | 110 records"
+   }
+  ],
+  "why_dblp": "221/6738 'Chaoyou Fu' (ORCID 0000-0002-0079-7668) shares 38 titles with the Nanjing University works of OpenAlex A5014172220, e.g. 'QuoTA: Query-oriented Token Assignment via CoT Query Decouple for Long Video Comprehension.' (2026).",
+  "dblp_identity_review": {
+   "pi": "傅朝友",
+   "school": "nju",
+   "dblp_pids": [
+    "221/6738"
+   ],
+   "dblp_names": [
+    "Chaoyou Fu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "221/6738",
+     "verdict": "this PI",
+     "records": 110
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '傅朝友')"
+  },
+  "openalex": [
+   "https://openalex.org/A5014172220"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5014172220 'Fu, Chaoyou' (ORCID 0000-0002-0079-7668), 30 Nanjing University works 2024-2026, e.g. 'OmniAssistBench: Assistant-style Interaction Benchmark for Omni-LLMs' (2026) bylined Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7204079709",
+    "sha256": "7b4b7ef83912c735f9841d59de026448917d2b47047866888bfc19ccc822dc5c",
+    "quote": "Fu, Chaoyou | Nanjing University",
+    "observed": "2026-08-21",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-0079-7668"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 221/6738 and OpenAlex A5014172220."
+ },
+ "刘佳恒": {
+  "dblp": [
+   "https://dblp.org/pid/225/1962"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/225/1962",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/225/1962)",
+    "sha256": "83aed7d2ca9e53b4140fcdae638092d0f551146435dada2c4e2365b83e836409",
+    "quote": "Jiaheng Liu | 277 records"
+   }
+  ],
+  "why_dblp": "225/1962 'Jiaheng Liu' shares 33 titles with the Nanjing University works of OpenAlex A5032858379, e.g. 'Chinese SafetyQA: A Safety Short-form Factuality Benchmark for Large Language Models.' (2025).",
+  "dblp_identity_review": {
+   "pi": "刘佳恒",
+   "school": "nju",
+   "dblp_pids": [
+    "225/1962"
+   ],
+   "dblp_names": [
+    "Jiaheng Liu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "225/1962",
+     "verdict": "this PI",
+     "records": 277
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '刘佳恒')"
+  },
+  "openalex": [
+   "https://openalex.org/A5032858379",
+   "https://openalex.org/A5139754567",
+   "https://openalex.org/A5140776636",
+   "https://openalex.org/A5137840025"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5032858379 'Liu, Jiaheng' (ORCID 0000-0002-5183-8538), 23 Nanjing University works 2023-2026, e.g. 'When to Use Subagents' (2026) bylined Nanjing University; A5139754567 'Jiaheng Liu', 6 Nanjing University works 2026-2026, e.g. 'M3TQA: Massively Multilingual Multitask Table Question Answering' (2026) bylined Nanjing University; A5140776636 'Liu, Jiaheng', 3 Nanjing University works 2026-2026, e.g. 'When Agents Look the Same: Quantifying Distillation-Induced Similarity in Tool-Use Behavio' (2026) bylined State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China; A5137840025 'Jiaheng Liu', 4 Nanjing University works 2026-2026, e.g. 'OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Calibration for Long-F' (2026) bylined Nanjing University , Nanjing , China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7213579955",
+    "sha256": "7e5e0d7eaa4359c9339c350f7807e243df1e671d798f820772b81f2528169014",
+    "quote": "Liu, Jiaheng | Nanjing University",
+    "observed": "2026-09-17",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7166891868",
+    "sha256": "280341eecec2246e32d7afc1e76f8a28e993aabf99844f16a914e45707ee3c03",
+    "quote": "Jiaheng Liu | Nanjing University",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7168410811",
+    "sha256": "0ff5e8ff71c4d6763937ad5051c96f5c149e156ea2c65f2f4b921da2320192b0",
+    "quote": "Liu, Jiaheng | State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-06-03",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7163373148",
+    "sha256": "17abf8f85281b8626580cafa11c1184ce22761ce91f6f224628c2e2d53928ce4",
+    "quote": "Jiaheng Liu | Nanjing University , Nanjing , China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "王博岩": {
+  "dblp": [
+   "https://dblp.org/pid/260/3074"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/260/3074",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/260/3074)",
+    "sha256": "a19ba9d619ec1ba5631faa08103a2037b36ea9b8d8bb8491489bb241da0d28da",
+    "quote": "Boyan Wang | 32 records"
+   }
+  ],
+  "why_dblp": "260/3074 'Boyan Wang' shares 3 titles with the Nanjing University works of OpenAlex A5100736483, e.g. 'Advancing Safe Language Generation: Exploring Alternative Constrained RLHF.' (2025).",
+  "dblp_identity_review": {
+   "pi": "王博岩",
+   "school": "nju",
+   "dblp_pids": [
+    "260/3074"
+   ],
+   "dblp_names": [
+    "Boyan Wang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "260/3074",
+     "verdict": "this PI",
+     "records": 32
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '王博岩')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100736483",
+   "https://openalex.org/A5139718705"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100736483 'Boyan Wang' (ORCID 0000-0003-0088-2106), 5 Nanjing University works 2025-2026, e.g. 'A Survey of Joint Online-Offline Fine-tuning for Large Language Models' (2026) bylined School of Intelligence Science and Technology, Nanjing University; A5139718705 'Boyan Wang', 1 Nanjing University works 2026-2026, e.g. 'Thinking-Based Non-Thinking: Solving the Reward Hacking Problem in Training Hybrid Reasoni' (2026) bylined State Key Laboratory of Novel Software Technology , Nanjing University , Nanjing , China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7213428674",
+    "sha256": "859b8e05861cf540e17d12675690818c64dae555894c4d730c17df08c1cea649",
+    "quote": "Boyan Wang | School of Intelligence Science and Technology, Nanjing University",
+    "observed": "2026-09-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7166800456",
+    "sha256": "5fea0b274d8d2ff60381875e421e23fce5d0d2ef3a246fd007dbf3f394c0d714",
+    "quote": "Boyan Wang | State Key Laboratory of Novel Software Technology , Nanjing University , Nanjing , China",
+    "observed": "2026-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "曾哲妮": {
+  "dblp": [
+   "https://dblp.org/pid/263/2686"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/263/2686",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/263/2686)",
+    "sha256": "5b2f441969f8f1611747ec7443ec43022da8ebfdcdbcf3f370c0b55a2534dd77",
+    "quote": "Zheni Zeng | 32 records"
+   }
+  ],
+  "why_dblp": "263/2686 'Zheni Zeng' shares 7 titles with the Nanjing University works of OpenAlex A5008361378, e.g. 'KBAlign: Efficient Self Adaptation on Specific Textual Knowledge Bases.' (2025).",
+  "dblp_identity_review": {
+   "pi": "曾哲妮",
+   "school": "nju",
+   "dblp_pids": [
+    "263/2686"
+   ],
+   "dblp_names": [
+    "Zheni Zeng"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "263/2686",
+     "verdict": "this PI",
+     "records": 32
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '曾哲妮')"
+  },
+  "openalex": [
+   "https://openalex.org/A5008361378"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5008361378 'Zheni Zeng' (ORCID 0000-0001-6901-5292), 7 Nanjing University works 2025-2026, e.g. 'ColdChat: benchmarking large language model personalization using limited real-user intera' (2026) bylined Department of Computer Science and Technology, Tsinghua University, Beijing, 100084, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7201949721",
+    "sha256": "28c9c0488610e0b76bdfaa2e9917d462667cbd4149490124ceeba5f441d36006",
+    "quote": "Zheni Zeng | Department of Computer Science and Technology, Tsinghua University, Beijing, 100084, China",
+    "observed": "2026-08-08",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "任宇翔": {
+  "dblp": [
+   "https://dblp.org/pid/236/5117"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/236/5117",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/236/5117)",
+    "sha256": "bdcff44a78d942d94bb1af441045bea4eed36cb88572e9fa2046e3b5127382c3",
+    "quote": "Yuxiang Ren | 63 records"
+   }
+  ],
+  "why_dblp": "236/5117 'Yuxiang Ren' shares 3 titles with the Nanjing University works of OpenAlex A5057157471, e.g. 'Advancing Graph Foundation Models: A Data-Centric Perspective.' (2025).",
+  "dblp_identity_review": {
+   "pi": "任宇翔",
+   "school": "nju",
+   "dblp_pids": [
+    "236/5117"
+   ],
+   "dblp_names": [
+    "Yuxiang Ren"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "236/5117",
+     "verdict": "this PI",
+     "records": 63
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '任宇翔')"
+  },
+  "openalex": [
+   "https://openalex.org/A5057157471",
+   "https://openalex.org/A5133862020"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5057157471 'Yuxiang Ren' (ORCID 0000-0001-8829-3984), 5 Nanjing University works 2025-2026, e.g. 'Physics-Augmented Graph Transformer for Multi-step Time-Domain Maxwell's Equations in Elec' (2026) bylined School of Intelligence Science and Technology, Nanjing University, Suzhou, China; A5133862020 'Ren, Yuxiang', 2 Nanjing University works 2026-2026, e.g. 'Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectorie' (2026) bylined NJU-LINK Team , Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7196992216",
+    "sha256": "2f14d4af267ed3e2004df0192a6a6e40d797e314cad40be3cb2dda1ca309f336",
+    "quote": "Yuxiang Ren | School of Intelligence Science and Technology, Nanjing University, Suzhou, China",
+    "observed": "2026-08-08",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7163181016",
+    "sha256": "5d29762e5de9e0f0b401fa93a32d2764a57d759bb68b1e3c0823f65129466186",
+    "quote": "Ren, Yuxiang | NJU-LINK Team , Nanjing University",
+    "observed": "2026-06-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "沈祥清": {
+  "dblp": [
+   "https://dblp.org/pid/272/0062"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/272/0062",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/272/0062)",
+    "sha256": "21fb3077795e425ed540157478d3a9c31c8ec2d9e760f64880e95566289a3e08",
+    "quote": "Xiangqing Shen | 25 records"
+   }
+  ],
+  "why_dblp": "272/0062 'Xiangqing Shen' shares 7 titles with the Nanjing University works of OpenAlex A5028086891, e.g. 'LoReFact: Bridging the Logic Gap in Fact-Checking.' (2026).",
+  "dblp_identity_review": {
+   "pi": "沈祥清",
+   "school": "nju",
+   "dblp_pids": [
+    "272/0062"
+   ],
+   "dblp_names": [
+    "Xiangqing Shen"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "272/0062",
+     "verdict": "this PI",
+     "records": 25
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '沈祥清')"
+  },
+  "openalex": [
+   "https://openalex.org/A5028086891"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5028086891 'Shen, Xiangqing' (ORCID 0000-0002-9825-7853), 6 Nanjing University works 2025-2026, e.g. 'FARCA: Fact-Aligned Reliability-Aware Credit Assignment for Reinforcement Learning with Fa' (2026) bylined School of Intelligence Science and Technology , Nanjing University , China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7204258642",
+    "sha256": "46fa34145216dabd450f2e67c8c42304b8ae29e4f365e6cd27901f19a1a71968",
+    "quote": "Shen, Xiangqing | School of Intelligence Science and Technology , Nanjing University , China",
+    "observed": "2026-08-25",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "蔡栋琪": {
+  "dblp": [
+   "https://dblp.org/pid/159/3886-1"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/159/3886-1",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/159/3886-1)",
+    "sha256": "9853d1f675a23decf50dfc24c9c3783f15aa0942ddb900ffbac2d82694a033b6",
+    "quote": "Dongqi Cai 0001 | 39 records"
+   }
+  ],
+  "why_dblp": "159/3886-1 'Dongqi Cai 0001' (notes: University of Cambridge, UK; Beijing University of Posts and Telecommunications (BUPT), State Key Laboratory of Networking and Switching Technology, China; ORCID 0000-0003-2751-2500) shares 2 titles with the Nanjing University works of OpenAlex A5070424477, e.g. 'Tina: A diffusion neural network for generating personalized AI models from text prompts.' (2026).",
+  "dblp_identity_review": {
+   "pi": "蔡栋琪",
+   "school": "nju",
+   "dblp_pids": [
+    "159/3886-1"
+   ],
+   "dblp_names": [
+    "Dongqi Cai 0001"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "159/3886-1",
+     "verdict": "this PI",
+     "records": 39
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '蔡栋琪')"
+  },
+  "openalex": [
+   "https://openalex.org/A5070424477"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5070424477 'Dongqi Cai' (ORCID 0000-0003-2751-2500), 5 Nanjing University works 2026-2026, e.g. 'RTSG-SLAM: Towards Real-Time Semantic Gaussian SLAM for Vision-Language Navigation' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7221025211",
+    "sha256": "67ffbd4450e98d192932afac179b631c9e30d5871f1daebbb0b8a72efee8b43a",
+    "quote": "Dongqi Cai | Nanjing University, Nanjing, China",
+    "observed": "2026-07-11",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0003-2751-2500"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 159/3886-1 and OpenAlex A5070424477."
+ },
+ "薛浏蒙": {
+  "dblp": [
+   "https://dblp.org/pid/239/5169"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/239/5169",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/239/5169)",
+    "sha256": "7f76ba05bad962a7ffe2b728c78953f2a0c7d6ee768e215c62513f6925e9edab",
+    "quote": "Liumeng Xue | 57 records"
+   }
+  ],
+  "why_dblp": "239/5169 'Liumeng Xue' shares 2 titles with the Nanjing University works of OpenAlex A5009337933, e.g. 'ISCSLP 2026 CoT-TTS Challenge: Chain-of-Thought Reasoning for Context-Aware Text-to-Speech.' (2026).",
+  "dblp_identity_review": {
+   "pi": "薛浏蒙",
+   "school": "nju",
+   "dblp_pids": [
+    "239/5169"
+   ],
+   "dblp_names": [
+    "Liumeng Xue"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "239/5169",
+     "verdict": "this PI",
+     "records": 57
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '薛浏蒙')"
+  },
+  "openalex": [
+   "https://openalex.org/A5009337933"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5009337933 'Xue, Liumeng' (ORCID 0000-0003-2815-8494), 8 Nanjing University works 2026-2026, e.g. 'Long-Tail Rebalancing for Non-Verbal Vocalization-Aware ASR: A Track 1 System for the NVVS' (2026) bylined School of Intelligence Science and Technology , Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214040657",
+    "sha256": "bae090d6e67e6a37189bbe519df88b666c5c5e0b8bf0c84fc602d46600418df1",
+    "quote": "Xue, Liumeng | School of Intelligence Science and Technology , Nanjing University",
+    "observed": "2026-09-20",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "郭凌冰": {
+  "dblp": [
+   "https://dblp.org/pid/228/2586"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/228/2586",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/228/2586)",
+    "sha256": "bc3026430f34485980f6386e0de5895e5ddc195b9b73c5eb1bd141cb0ad0453f",
+    "quote": "Lingbing Guo | 60 records"
+   }
+  ],
+  "why_dblp": "228/2586 'Lingbing Guo' shares 11 titles with the Nanjing University works of OpenAlex A5029128305, e.g. 'Learning to Exploit Long-term Relational Dependencies in Knowledge Graphs.' (2019).",
+  "dblp_identity_review": {
+   "pi": "郭凌冰",
+   "school": "nju",
+   "dblp_pids": [
+    "228/2586"
+   ],
+   "dblp_names": [
+    "Lingbing Guo"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "228/2586",
+     "verdict": "this PI",
+     "records": 60
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '郭凌冰')"
+  },
+  "openalex": [
+   "https://openalex.org/A5029128305"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5029128305 'Guo, Lingbing' (ORCID 0000-0002-8589-276X), 8 Nanjing University works 2018-2026, e.g. 'Toward Effective and Reliable LLM Agents via Dynamic Ontology' (2026) bylined School of Intelligence Science and Technology , Nanjing University , China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7204163929",
+    "sha256": "e9ed19fdcec02aaff5b15363504db8c9dd7c94cf301e1ed40b048bd296f84cae",
+    "quote": "Guo, Lingbing | School of Intelligence Science and Technology , Nanjing University , China",
+    "observed": "2026-08-24",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "白浩然": {
+  "dblp": [
+   "https://dblp.org/pid/235/9510-1"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/235/9510-1",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/235/9510-1)",
+    "sha256": "a3b5a18d625ea079cdb63061d7d09105b933325a58d86ebf750db088c1fd78cd",
+    "quote": "Haoran Bai 0001 | 18 records"
+   }
+  ],
+  "why_dblp": "235/9510-1 'Haoran Bai 0001' (notes: Alibaba Group, Hangzhou, China; Nanjing University of Science and Technology, School of Computer Science and Engineering, Nanjing, China; ORCID 0000-0002-3259-4339): its DBLP affiliation note names Nanjing University.",
+  "dblp_identity_review": {
+   "pi": "白浩然",
+   "school": "nju",
+   "dblp_pids": [
+    "235/9510-1"
+   ],
+   "dblp_names": [
+    "Haoran Bai 0001"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "235/9510-1",
+     "verdict": "this PI",
+     "records": 18
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '白浩然')"
+  },
+  "orcid": [
+   "0000-0002-3259-4339"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 235/9510-1."
+ },
+ "刘明谋": {
+  "dblp": [
+   "https://dblp.org/pid/176/5299"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/176/5299",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/176/5299)",
+    "sha256": "c27f9bbd90140f0fc1905a576147af0c30ef7be2db7a1caeb7bc24a4dfbb055d",
+    "quote": "Mingmou Liu | 15 records"
+   }
+  ],
+  "why_dblp": "176/5299 'Mingmou Liu' shares 8 titles with the Nanjing University works of OpenAlex A5011067605, e.g. 'Randomized Approximate Nearest Neighbor Search with Limited Adaptivity.' (2016).",
+  "dblp_identity_review": {
+   "pi": "刘明谋",
+   "school": "nju",
+   "dblp_pids": [
+    "176/5299"
+   ],
+   "dblp_names": [
+    "Mingmou Liu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "176/5299",
+     "verdict": "this PI",
+     "records": 15
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '刘明谋')"
+  },
+  "openalex": [
+   "https://openalex.org/A5011067605"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5011067605 'Liu, Mingmou' (ORCID 0000-0003-1246-6804), 5 Nanjing University works 2016-2026, e.g. 'Do Tool Calls Execute as Intended? Measuring and Repairing Intent-Execution Correspondence' (2026) bylined Nanjing University ,.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7220692780",
+    "sha256": "46539a4f3be1cf6627c1eee5071e52e9ed406c2b0aaa7bab2aebc246cefbd494",
+    "quote": "Liu, Mingmou | Nanjing University ,",
+    "observed": "2026-10-03",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Chunrong Fang [NJU primary 2fc5fef6f22e]": {
+  "dblp": [
+   "https://dblp.org/pid/124/0310"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/124/0310",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/124/0310)",
+    "sha256": "d1682f543f2361f5e084730615c0c09292001d2e1fae4db69ffc975872d4bb27",
+    "quote": "Chunrong Fang | 242 records"
+   }
+  ],
+  "why_dblp": "124/0310 'Chunrong Fang' (notes: Nanjing University, China; ORCID 0000-0002-9930-7111) shares 195 titles with the Nanjing University works of OpenAlex A5075174750, e.g. 'DiPri: Distance-Based Seed Prioritization for Greybox Fuzzing (Registered Report).' (2023).",
+  "dblp_identity_review": {
+   "pi": "Chunrong Fang [NJU primary 2fc5fef6f22e]",
+   "school": "nju",
+   "dblp_pids": [
+    "124/0310"
+   ],
+   "dblp_names": [
+    "Chunrong Fang"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "124/0310",
+     "verdict": "this PI",
+     "records": 242
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chunrong Fang [NJU primary 2fc5fef6f22e]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5075174750"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5075174750 'Chunrong Fang' (ORCID 0000-0002-9930-7111), 174 Nanjing University works 2016-2026, e.g. 'From Draft to Precision: Iterative Agentic Framework for Intent-Aware Code Summarization' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7215086984",
+    "sha256": "1990ac091d07544faf28899fa8a7154418702a41ac9cf78289fb7cc58b5cf0d1",
+    "quote": "Chunrong Fang | Nanjing University, Nanjing, China",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-9930-7111"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 124/0310 and OpenAlex A5075174750."
+ },
+ "Wenbin Li [NJU primary f2c377f8f982]": {
+  "dblp": [
+   "https://dblp.org/pid/27/1736-6"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/27/1736-6",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/27/1736-6)",
+    "sha256": "aca1cb12733ecec4e845e7d84d4e8a9c737753ef7f4645f09458be9c7583c097",
+    "quote": "Wenbin Li 0006 | 107 records"
+   }
+  ],
+  "why_dblp": "27/1736-6 'Wenbin Li 0006' (notes: Nanjing University, State Key Laboratory for Novel Software Technology, China; ORCID 0000-0002-0935-7124) shares 83 titles with the Nanjing University works of OpenAlex A5100462996, e.g. 'Learning Explicit Credit Assignment for Cooperative Multi-Agent Reinforcement Learning via Polarization Policy Gradient.' (2023).",
+  "dblp_identity_review": {
+   "pi": "Wenbin Li [NJU primary f2c377f8f982]",
+   "school": "nju",
+   "dblp_pids": [
+    "27/1736-6"
+   ],
+   "dblp_names": [
+    "Wenbin Li 0006"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "27/1736-6",
+     "verdict": "this PI",
+     "records": 107
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Wenbin Li [NJU primary f2c377f8f982]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100462996"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100462996 'Li, Wenbin' (ORCID 0000-0002-0935-7124), 99 Nanjing University works 2017-2026, e.g. 'Not All Error Yields to Scale: Where Scaling Stops in Vision-Language Inference' (2026) bylined School of Intelligence Science and Technology , Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7215839340",
+    "sha256": "0e966807a638f44dfed10ecd6fb24716b1b3463ff67a5544ceed9218c40a89f4",
+    "quote": "Li, Wenbin | School of Intelligence Science and Technology , Nanjing University",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0002-0935-7124"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 27/1736-6 and OpenAlex A5100462996."
+ },
+ "Xiaofan Li [NJU primary 4c61fb84178c]": {
+  "dblp": [
+   "https://dblp.org/pid/50/3937-4"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/50/3937-4",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/50/3937-4)",
+    "sha256": "297057bd81e7aeeefa0dbf1630292f8e5c181e52193b258e3463815fab0519ff",
+    "quote": "Xiaofan Li 0004 | 11 records"
+   }
+  ],
+  "why_dblp": "50/3937-4 'Xiaofan Li 0004' (notes: Nanjing University, School of Computer Science, China; Nanyang Technological University, College of Computing and Data Science, Singapore; Swinburne University ; ORCID 0000-0003-4379-3277): its DBLP affiliation note names Nanjing University.",
+  "dblp_identity_review": {
+   "pi": "Xiaofan Li [NJU primary 4c61fb84178c]",
+   "school": "nju",
+   "dblp_pids": [
+    "50/3937-4"
+   ],
+   "dblp_names": [
+    "Xiaofan Li 0004"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "50/3937-4",
+     "verdict": "this PI",
+     "records": 11
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Xiaofan Li [NJU primary 4c61fb84178c]')"
+  },
+  "orcid": [
+   "0000-0003-4379-3277"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 50/3937-4."
+ },
+ "Zongzhang Zhang [NJU primary 814f06098a5b]": {
+  "dblp": [
+   "https://dblp.org/pid/90/8724"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/90/8724",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/90/8724)",
+    "sha256": "bf2f0798b6030abe40afd08883c2809e51e1dd41fc52f17f297054f517d66d50",
+    "quote": "Zongzhang Zhang | 130 records"
+   }
+  ],
+  "why_dblp": "90/8724 'Zongzhang Zhang' (notes: Nanjing University, National Key Laboratory for Novel Software Technology, Nanjing, China; Soochow University, School of Computer Science and Technology, Suzhou) shares 84 titles with the Nanjing University works of OpenAlex A5035138959, e.g. 'Focus-Then-Decide: Segmentation-Assisted Reinforcement Learning.' (2024).",
+  "dblp_identity_review": {
+   "pi": "Zongzhang Zhang [NJU primary 814f06098a5b]",
+   "school": "nju",
+   "dblp_pids": [
+    "90/8724"
+   ],
+   "dblp_names": [
+    "Zongzhang Zhang"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "90/8724",
+     "verdict": "this PI",
+     "records": 130
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Zongzhang Zhang [NJU primary 814f06098a5b]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5035138959"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5035138959 'Zhang, Zongzhang' (ORCID 0000-0002-9238-4747), 72 Nanjing University works 2018-2026, e.g. 'Threat-guided Policy-aware Scene Perturbation for Safe Autonomous Driving with Online Rein' (2026) bylined Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7202293465",
+    "sha256": "b6272d0dacc61fe61fe2b7b2c26b250ae8adce9d9b6f0d47205a29f1ac44b2f3",
+    "quote": "Zhang, Zongzhang | Nanjing University",
+    "observed": "2026-08-11",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Chuyu Wang [NJU primary 305e82259bec]": {
+  "dblp": [
+   "https://dblp.org/pid/145/0641"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/145/0641",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/145/0641)",
+    "sha256": "3803d56f5a3650fdd5460fc7e9e6a45496fae5aa6ee7ce13c5f9e2a996840630",
+    "quote": "Chuyu Wang | 78 records"
+   }
+  ],
+  "why_dblp": "145/0641 'Chuyu Wang' shares 51 titles with the Nanjing University works of OpenAlex A5065806203, e.g. 'RF-Detector: 3D Structure Detection of Tiny Objects via RFID Systems.' (2020).",
+  "dblp_identity_review": {
+   "pi": "Chuyu Wang [NJU primary 305e82259bec]",
+   "school": "nju",
+   "dblp_pids": [
+    "145/0641"
+   ],
+   "dblp_names": [
+    "Chuyu Wang"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "145/0641",
+     "verdict": "this PI",
+     "records": 78
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chuyu Wang [NJU primary 305e82259bec]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5065806203"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5065806203 'Chuyu Wang' (ORCID 0000-0002-1479-9023), 63 Nanjing University works 2016-2026, e.g. 'Mutcouple-tag: A New Paradigm for Interface Design of RFID-based Sensing Mechanism via Mut' (2026) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214962071",
+    "sha256": "7e5189919880191ea3d0ae1d89ef87e365ecf49e999581e79d81a17f5523a979",
+    "quote": "Chuyu Wang | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+    "observed": "2026-09-30",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Yunlong Mao [NJU primary c87e67177838]": {
+  "dblp": [
+   "https://dblp.org/pid/147/1311"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/147/1311",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/147/1311)",
+    "sha256": "930a3d94817b3cd785aa403211274b12cb1b7b1de68fc7fbe9bd60aa9729b43b",
+    "quote": "Yunlong Mao | 43 records"
+   }
+  ],
+  "why_dblp": "147/1311 'Yunlong Mao' (ORCID 0000-0001-9024-9544) shares 32 titles with the Nanjing University works of OpenAlex A5086254999, e.g. 'Secure Split Learning Against Property Inference, Data Reconstruction, and Feature Space Hijacking Attacks.' (2023).",
+  "dblp_identity_review": {
+   "pi": "Yunlong Mao [NJU primary c87e67177838]",
+   "school": "nju",
+   "dblp_pids": [
+    "147/1311"
+   ],
+   "dblp_names": [
+    "Yunlong Mao"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "147/1311",
+     "verdict": "this PI",
+     "records": 43
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Yunlong Mao [NJU primary c87e67177838]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5086254999"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5086254999 'Mao, Yunlong' (ORCID 0000-0001-9024-9544), 36 Nanjing University works 2016-2026, e.g. 'Gradient Mirage: Trainable yet Label-Unidentifiable Gradients in Large Language Model Spli' (2026) bylined State Key Laboratory for Novel Software Technology , Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7203907376",
+    "sha256": "6340087f9228e7cd4307f796b630fdabda08b135eba821d3d1f99bfb941e2959",
+    "quote": "Mao, Yunlong | State Key Laboratory for Novel Software Technology , Nanjing University",
+    "observed": "2026-08-19",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-9024-9544"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 147/1311 and OpenAlex A5086254999."
+ },
+ "Beibei Wang [NJU primary ff966236d7a3]": {
+  "dblp": [
+   "https://dblp.org/pid/20/3346-2"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/20/3346-2",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/20/3346-2)",
+    "sha256": "82444d6eef5abc695762dc7eea6c1a694640eca444e4a9e0b2a8c56d086e02f2",
+    "quote": "Beibei Wang 0002 | 94 records"
+   }
+  ],
+  "why_dblp": "20/3346-2 'Beibei Wang 0002' (notes: Nanjing University of Science and Technolog, Nanjing, China; Shandong University, Jinan, China; ORCID 0000-0001-8943-8364, 0000-0003-4634-8398) shares 30 titles with the Nanjing University works of OpenAlex A5100335557, e.g. 'A Dynamic By-example BTF Synthesis Scheme.' (2024).",
+  "dblp_identity_review": {
+   "pi": "Beibei Wang [NJU primary ff966236d7a3]",
+   "school": "nju",
+   "dblp_pids": [
+    "20/3346-2"
+   ],
+   "dblp_names": [
+    "Beibei Wang 0002"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "20/3346-2",
+     "verdict": "this PI",
+     "records": 94
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Beibei Wang [NJU primary ff966236d7a3]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5100335557"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100335557 'Beibei Wang' (ORCID 0000-0001-8943-8364), 29 Nanjing University works 2024-2026, e.g. '3D Gaussian Texture for Real-Time Mesoscale Appearance Synthesis and Rendering' (2026) bylined Nanjing University, Nanjing, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7214981208",
+    "sha256": "0992bba4315bedb791af8c4a6b543adc2b7bcdb926ab92663ea2a35f086f1fe5",
+    "quote": "Beibei Wang | Nanjing University, Nanjing, China",
+    "observed": "2026-10-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-8943-8364",
+   "0000-0003-4634-8398"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 20/3346-2 and OpenAlex A5100335557."
+ },
+ "Chaodong Zheng [NJU primary 6346d904e4b8]": {
+  "dblp": [
+   "https://dblp.org/pid/132/4002"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/132/4002",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/132/4002)",
+    "sha256": "f67d76c619cfdf7d0ebaa0897cc995ab646b66e36d4089ef37b33cb394dc317c",
+    "quote": "Chaodong Zheng | 34 records"
+   }
+  ],
+  "why_dblp": "132/4002 'Chaodong Zheng' shares 27 titles with the Nanjing University works of OpenAlex A5036490031, e.g. 'Asynchronous Gossip in Smartphone Peer-to-Peer Networks.' (2021).",
+  "dblp_identity_review": {
+   "pi": "Chaodong Zheng [NJU primary 6346d904e4b8]",
+   "school": "nju",
+   "dblp_pids": [
+    "132/4002"
+   ],
+   "dblp_names": [
+    "Chaodong Zheng"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "132/4002",
+     "verdict": "this PI",
+     "records": 34
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chaodong Zheng [NJU primary 6346d904e4b8]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5036490031"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5036490031 'Chaodong Zheng' (ORCID 0009-0006-2618-687X), 18 Nanjing University works 2017-2026, e.g. 'Distributed Renaming with Subquadratic Bits via Scalable Committee Election' (2026) bylined State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China and University of Chinese Academy .",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7166876408",
+    "sha256": "aa7ae990e4c9221bafe3230ac5a9601f07dbd8e9e404b1cf2d080aa6cee41d4b",
+    "quote": "Chaodong Zheng | State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China and University of Chinese Academy of Sciences (Nanjing), Nanjing, China",
+    "observed": "2026-07-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ]
+ },
+ "Peng Zhao [NJU primary 55771b219a9b]": {
+  "dblp": [
+   "https://dblp.org/pid/93/4324-6"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/93/4324-6",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/93/4324-6)",
+    "sha256": "ad711562e1dda8e562f2a39e88f4d6eb0310bb3851e44f544fa6ef77583bcc9e",
+    "quote": "Peng Zhao 0006 | 112 records"
+   }
+  ],
+  "why_dblp": "93/4324-6 'Peng Zhao 0006' (notes: Nanjing University, National Key Laboratory for Novel Software Technology, Cjina; ORCID 0000-0001-7925-8255) shares 34 titles with the Nanjing University works of OpenAlex A5040157899, e.g. 'Dual Set Multi-Label Learning.' (2018).",
+  "dblp_identity_review": {
+   "pi": "Peng Zhao [NJU primary 55771b219a9b]",
+   "school": "nju",
+   "dblp_pids": [
+    "93/4324-6"
+   ],
+   "dblp_names": [
+    "Peng Zhao 0006"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "93/4324-6",
+     "verdict": "this PI",
+     "records": 112
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Peng Zhao [NJU primary 55771b219a9b]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5040157899",
+   "https://openalex.org/A5145655759",
+   "https://openalex.org/A5121632935",
+   "https://openalex.org/A5133588087"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5040157899 'Peng Zhao' (ORCID 0000-0001-7925-8255), 24 Nanjing University works 2016-2025, e.g. 'Gradient-Variation Online Adaptivity for Accelerated Optimization with Hölder Smoothness' (2025) bylined Nanjing University; A5145655759 'Peng Zhao' (ORCID 0000-0001-7925-8255), 6 Nanjing University works 2025-2026, e.g. 'Stochastic Approximation Approaches to Group Distributionally Robust Optimization and Beyo' (2026) bylined Nanjing University, Nanjing, China; A5121632935 'Zhao, Peng', 1 Nanjing University works 2025-2025, e.g. 'A Simple, Optimal and Efficient Algorithm for Online Exp-Concave Optimization' (2026) bylined Nanjing University , China; A5133588087 'Zhao, Peng', 1 Nanjing University works 2026-2026, e.g. 'Gradient-Variation Regret Bounds for Unconstrained Online Learning' (2026) bylined School of Artificial Intelligence , Nanjing University.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4416436480",
+    "sha256": "d236e78e7f63d038976b470b5ee6702f0ec7c0ec39f5e00675485291d053c0d6",
+    "quote": "Peng Zhao | Nanjing University",
+    "observed": "2025-01-01",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7164826402",
+    "sha256": "3c66fd4b38cfa5914d4bd9ec143421b54cf5bdab6b57b41552b782d6c725223d",
+    "quote": "Peng Zhao | Nanjing University, Nanjing, China",
+    "observed": "2026-06-15",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7117708245",
+    "sha256": "f52322cf0e1f9e652e42be6aaaffb37b309a886faeb9465b84015122388c4297",
+    "quote": "Zhao, Peng | Nanjing University , China",
+    "observed": "2026-06-29",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7154315484",
+    "sha256": "4c57f0269273f5ec1b2b29d733d675871dcc2d863e3e31d2438bb4f2b1b3b50f",
+    "quote": "Zhao, Peng | School of Artificial Intelligence , Nanjing University",
+    "observed": "2026-06-29",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-7925-8255"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 93/4324-6 and OpenAlex A5040157899, A5145655759, A5121632935, A5133588087."
+ },
+ "Jiaqi Zheng [NJU primary 9d5f04d78e5f]": {
+  "dblp": [
+   "https://dblp.org/pid/162/1613"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/162/1613",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/162/1613)",
+    "sha256": "eae14ff270253744631e6a2ced52c5ec4cf758abb84ad0945a56c7ce8591dfd6",
+    "quote": "Jiaqi Zheng 0001 | 124 records"
+   }
+  ],
+  "why_dblp": "162/1613 'Jiaqi Zheng 0001' (notes: Nanjing University, State Key Laboratory for Novel Software Technology, China; ORCID 0000-0001-8403-9655, 0000-0001-6855-5094) shares 99 titles with the Nanjing University works of OpenAlex A5101513130, e.g. 'Direct Heterogeneous Causal Learning for Resource Allocation Problems in Marketing.' (2023).",
+  "dblp_identity_review": {
+   "pi": "Jiaqi Zheng [NJU primary 9d5f04d78e5f]",
+   "school": "nju",
+   "dblp_pids": [
+    "162/1613"
+   ],
+   "dblp_names": [
+    "Jiaqi Zheng 0001"
+   ],
+   "route": "affiliation_note_match",
+   "evidence": [
+    {
+     "pid": "162/1613",
+     "verdict": "this PI",
+     "records": 124
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Jiaqi Zheng [NJU primary 9d5f04d78e5f]')"
+  },
+  "openalex": [
+   "https://openalex.org/A5101513130",
+   "https://openalex.org/A5133696402"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5101513130 'Jiaqi Zheng' (ORCID 0000-0001-8403-9655), 95 Nanjing University works 2016-2026, e.g. 'CubeTrace: Microscopic Network Tracing for Heterogeneous Cloud Gateways' (2026) bylined Nanjing University, Nanjing, China; A5133696402 'Jiaqi Zheng' (ORCID 0000-0001-8403-9655), 2 Nanjing University works 2026-2026, e.g. 'UBEP: Re-architecting Expert Parallelism Communication Library for Production Superpods' (2026) bylined State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, China.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7202155258",
+    "sha256": "18ca5a309d13b7fe9fd69e836cece0232c46abc55c41d6468e2fc56210b6dc60",
+    "quote": "Jiaqi Zheng | Nanjing University, Nanjing, China",
+    "observed": "2026-08-11",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7167937183",
+    "sha256": "fafe9c95863706ccbb0cb6e997920aba74eebdfcb34bb9d2d0528259a93cecc4",
+    "quote": "Jiaqi Zheng | State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, Jiangsu, China",
+    "observed": "2026-08-11",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
+   }
+  ],
+  "orcid": [
+   "0000-0001-8403-9655",
+   "0000-0001-6855-5094"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 162/1613 and OpenAlex A5101513130, A5133696402."
  }
 }
