@@ -10,6 +10,7 @@
            (`backup --loop` is the daily Slurm job fulltext-push/evidence-backup.slurm); restore puts one back (docs/EVIDENCE-STORE.md)
   add-layer <school> --layer NAME.json --shape list|map [--container-key K [--skeleton JSON]]   a new, empty layer in a store-sourced school's store
   set-meta <school> --layer F --key K --value JSON --source S --decided-by D   a top-level metadata key of a store-sourced file (meta_log)
+  remove-meta <school> --layer F --key K --source S --decided-by D --note WHY   remove one existing metadata key (meta_log keeps its value)
   retract  <school> --layer F --supersede ID --source S --decided-by D --note WHY   take one decision row out of a store-sourced school's own layer (retract_log keeps it)
   flagged  / find / record / sync / check   phase 2 (R3a): a school whose charter says [evidence] source = "store" writes its decisions HERE
            (record), and its reviewed JSON files are an export (sync) that check/pre-commit/doctor keep honest.
@@ -1223,6 +1224,54 @@ def set_meta(school, layer, key, value, *, source, decided_by, reviewed_by=None,
             raise
     return old
 
+def remove_meta(school, layer, key, *, source, decided_by, note, reviewed_by=None, stores_dir=None):
+    """Remove an existing school-local skeleton key, retaining its value in meta_log.
+
+    Decision containers, root-map entries, shared layers and verbatim files are
+    refused, as in set_meta. Missing keys fail without a logged no-op; an existing
+    JSON null is distinct and is logged as the old value. Rendering and its hash
+    update share the metadata/log transaction.
+    """
+    if source_of(school) != 'store':
+        raise SourceOfTruth(f'{school} is not store-sourced: edit its reviewed JSON files instead')
+    if not source or not decided_by or not note:
+        raise SourceOfTruth('a metadata removal needs --source, --decided-by and --note')
+    if not isinstance(key, str) or not key:
+        raise SourceOfTruth('remove-meta needs a nonempty metadata key')
+    sp = store_path(school, stores_dir)
+    if not sp.exists():
+        raise SourceOfTruth(f'{school}: no evidence store at {sp}')
+    with contextlib.closing(connect(sp)) as con:
+        create(con)
+        con.execute('BEGIN IMMEDIATE')
+        try:
+            lay = con.execute('SELECT layer_id, skeleton, containers, key_order, verbatim FROM layer WHERE name = ? AND scope = ?', (layer, 'school')).fetchone()
+            if not lay:
+                raise SourceOfTruth(f'{school}: no school-local layer {layer!r} in the store')
+            lid, skel, conts, order, verbatim = lay[0], json.loads(lay[1]) if lay[1] else None, json.loads(lay[2]), json.loads(lay[3]) if lay[3] else None, lay[4]
+            if verbatim is not None or not isinstance(skel, dict):
+                raise SourceOfTruth(f'{layer}: the file has no removable top-level metadata (a root list, a whole-document row or a verbatim file)')
+            if any(c['path'] == [key] for c in conts):
+                raise SourceOfTruth(f'{layer}: {key!r} is a decision container; retract its rows instead')
+            if any(c['path'] == [] for c in conts) and not key.startswith('_'):
+                raise SourceOfTruth(f'{layer}: {key!r} is a root-map entry; retract its row instead')
+            if key not in skel:
+                raise SourceOfTruth(f'{layer}: metadata key {key!r} is absent')
+            old = skel.pop(key)
+            if order is not None:
+                order = [name for name in order if name != key]
+            con.execute('UPDATE layer SET skeleton = ?, key_order = ? WHERE layer_id = ?', (compact(skel), None if order is None else compact(order), lid))
+            con.execute('INSERT INTO meta_log (layer, meta_key, at, decided_by, reviewed_by, source, note, old_value, new_value) VALUES (?,?,?,?,?,?,?,?,?)',
+                        (layer, key, now(), decided_by, reviewed_by, source, note, compact(old), compact(None)))
+            text = render(load_layers_con(con, sp)[layer])
+            con.execute('UPDATE layer SET sha256 = ?, nbytes = ? WHERE layer_id = ?', (sha(text), len(text.encode()), lid))
+            con.execute('COMMIT')
+        except BaseException:
+            con.execute('ROLLBACK')
+            raise
+    return old
+
+
 def load_layers_con(con, sp):
     """load_layers on an open connection (inside a write transaction, so it sees the uncommitted rows)."""
     out = {}
@@ -1348,6 +1397,15 @@ def phase2(a, ap, root):
                 ch = sync(s, root, a.store_dir)
                 print(f'JSON view rewritten under {school_dir(s, root)}: {", ".join(ch) or "nothing changed"}; commit it on your branch')
             return 0
+        if a.cmd == 'remove-meta':
+            if not a.key:
+                ap.error('remove-meta needs --key')
+            remove_meta(s, a.layer, a.key, source=a.source, decided_by=a.decided_by, note=a.note, reviewed_by=a.reviewed_by, stores_dir=a.store_dir)
+            print(f'{s}/{a.layer}: metadata {a.key!r} removed (its old value is retained in meta_log)')
+            if not a.no_sync:
+                ch = sync(s, root, a.store_dir)
+                print(f'JSON view rewritten under {school_dir(s, root)}: {", ".join(ch) or "nothing changed"}; commit it on your branch')
+            return 0
         if a.cmd == 'retract':
             if a.supersede is None:
                 ap.error('retract needs --supersede ID (the decision row to take out; `find` gives it)')
@@ -1378,7 +1436,7 @@ def phase2(a, ap, root):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['import', 'export', 'verify', 'overlay', 'coverage', 'flagged', 'find', 'record', 'sync', 'check', 'backup', 'restore', 'adopt-shared', 'add-layer', 'set-meta', 'retract'])
+    ap.add_argument('cmd', choices=['import', 'export', 'verify', 'overlay', 'coverage', 'flagged', 'find', 'record', 'sync', 'check', 'backup', 'restore', 'adopt-shared', 'add-layer', 'set-meta', 'remove-meta', 'retract'])
     ap.add_argument('schools', nargs='*')
     ap.add_argument('--all', action='store_true')
     ap.add_argument('--store-dir', help='default $CS_ATLAS_EVIDENCE_DIR or the stores dir')
@@ -1387,7 +1445,7 @@ def main(argv=None):
     ap.add_argument('--json', help='write the report here')
     ap.add_argument('--control', action='store_true', help='overlay: copy the root\'s own reviewed files instead of the exported ones')
     ap.add_argument('--layer', help='find/record: the reviewed file name, e.g. census-additions.json')
-    ap.add_argument('--key', help='find: entry key or person name; set-meta: the top-level metadata key')
+    ap.add_argument('--key', help='find: entry key or person name; set-meta/remove-meta: the top-level metadata key')
     ap.add_argument('--value', help='set-meta: the new value as JSON')
     ap.add_argument('--text', help='find: substring of the record')
     ap.add_argument('--record', help='record: the entry as JSON (exactly as the reviewed file holds it)')
@@ -1415,7 +1473,7 @@ def main(argv=None):
     ap.add_argument('--force', action='store_true', help='restore: even when the live store has more logged writes')
     a = ap.parse_args(argv)
     root = code_root(a.root)
-    if a.cmd in ('flagged', 'find', 'record', 'sync', 'check', 'backup', 'restore', 'adopt-shared', 'add-layer', 'set-meta', 'retract'):
+    if a.cmd in ('flagged', 'find', 'record', 'sync', 'check', 'backup', 'restore', 'adopt-shared', 'add-layer', 'set-meta', 'remove-meta', 'retract'):
         # the JSON view is code: write and compare the checkout this tool runs from (your worktree), never the main checkout by accident
         return phase2(a, ap, Path(a.root) if a.root else Path(__file__).resolve().parents[1])
     schools = school_ids(root) if a.all else a.schools
