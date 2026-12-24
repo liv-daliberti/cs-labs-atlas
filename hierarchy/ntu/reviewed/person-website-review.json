@@ -1911,23 +1911,6 @@
    "reason": "Coordinator ownership review, not independent (retain): School-hosted personal page personal.ntu.edu.sg/d.campolo found by one web search (\"Domenico Campolo\" NTU Singapore homepage OR lab). The page prints his title and NTU post but his name only appears inside the page address handle, so identity rests on the title/unit match with the MAE staff page (doubtful identity of text, not of owner)."
   },
   {
-   "person": "Alton Chua",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-23",
-   "at": "2026-12-23T22:53:33+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "no_web_presence_found",
-   "reason": "Read the 2025 WKWSCI people page (names Alton Chua). One web search, query: \"Alton Chua\" NTU Singapore homepage OR lab; results were NTU HASS profile, directory and Pure entries; a third-party page mentions a personal website link but gave no address, so none could be read.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20250713195627id_/https://www.ntu.edu.sg/wkwsci/about-us/our-people",
-     "sha256": "55cf7e5796ec46f79461f55753772752fd5a1f1970ba866c64a3b92c61b984f1",
-     "quote": "Alton Chua"
-    }
-   ]
-  },
-  {
    "person": "Li Junting, Benjamin",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-23",
@@ -3270,23 +3253,6 @@
      "url": "https://web.archive.org/web/20250211214607id_/https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff",
      "sha256": "e3fd395fa27cb9d737bcdafb7c91acc7e008b5cf62ec4c00867bfceb0623f8bb",
      "quote": "Song Binyang"
-    }
-   ]
-  },
-  {
-   "person": "Holden Li",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-23",
-   "at": "2026-12-23T23:34:56+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the RRC Micro Sensors Group page on ntu.edu.sg, which names Associate Professor Holden Li as lead and links no outside site. One search, query: \"Holden Li\" NTU micro sensors group homepage OR lab, returned only that page, a Sciforum profile and MAE research pages.",
-   "sources": [
-    {
-     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/micro-sensors-group",
-     "sha256": "14c1581736c88d16500ad34fca1222d4b2c74df66c18dc3f1417b6c2634e17e1",
-     "quote": "Holden Li"
     }
    ]
   },
@@ -4998,23 +4964,6 @@
    ]
   },
   {
-   "person": "Arijit Khan",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T02:34:28+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "site_at_other_institution",
-   "reason": "Read the archived 2020 NTU SCSE staff list naming Arijit Khan. His BGSU page www.cs.bgsu.edu/arijitk/index.html was read live: it is his own page but contains no mention of NTU, so it does not name the NTU post; his current Aalborg home page homes.cs.aau.dk/~arijitk/ was refused by the fetch tool (robots/opt-out). Web search, query: \"Arijit Khan\" Nanyang Technological University homepage OR lab; returned only other NTU people, nothing naming him.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20200623035947id_/https://www3.ntu.edu.sg/SCSE/moss_staffac.asp",
-     "sha256": "0bfcc36fe78fcaa197c641fb6ebeabc9719edc7af770f4e76652005227a08907",
-     "quote": "Arijit Khan"
-    }
-   ]
-  },
-  {
    "person": "Elvis Liu Sze Yeung",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-24",
@@ -5584,6 +5533,47 @@
      "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
      "sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
      "quote": "DUMKE, Rainer Associate Professor"
+    }
+   ]
+  },
+  {
+   "person": "Arijit Khan",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T02:58:08+00:00",
+   "decision": "website_found",
+   "url": "https://www.cs.bgsu.edu/arijitk/",
+   "sha256": "07a17eba1049d3c02c39c22e4e399ffab18dc4e4876d5f10d11f6f3f1c58048e",
+   "name_quote": "ARIJIT KHAN home",
+   "tie_quote": "an assistant professor at Nanyang Technological University, Singapore",
+   "reason": "Coordinator ownership review, not independent (retain): Audit r8 fix: his own homepage (now at BGSU), read live, states his past NTU assistant-professor post; the 2020 SCSE staff listing names him."
+  },
+  {
+   "person": "Holden Li",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T02:58:08+00:00",
+   "decision": "website_found",
+   "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/micro-sensors-group",
+   "sha256": "14c1581736c88d16500ad34fca1222d4b2c74df66c18dc3f1417b6c2634e17e1",
+   "name_quote": "Micro Sensors Group Associate Professor Holden Li",
+   "tie_quote": "Micro Sensors Group Associate Professor Holden Li",
+   "reason": "Coordinator ownership review, not independent (retain): Audit r8 fix: the NTU Robotics Research Centre microsite for the Micro Sensors Group names him as the group's head (sole named faculty under the group title, with its research vision); an NTU-hosted group page he leads."
+  },
+  {
+   "person": "Alton Chua",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T02:58:08+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "His own NTU homepage exists at www3.ntu.edu.sg/home/altonchua/ (a web search, query: Alton Chua Nanyang Technological University personal website, returned that address titled 'Dr Alton Chua'), but www3.ntu.edu.sg/home/ is refused by robots for our crawler, so it could not be read or stored; the newer personal.ntu.edu.sg/altonchua/ address answers 404. The WKWSCI people page (archived 2025) names him.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250713195627id_/https://www.ntu.edu.sg/wkwsci/about-us/our-people",
+     "sha256": "55cf7e5796ec46f79461f55753772752fd5a1f1970ba866c64a3b92c61b984f1",
+     "quote": "Alton Chua"
     }
    ]
   }
