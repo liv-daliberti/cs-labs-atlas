@@ -2940,6 +2940,26 @@
     "interpretation_limit": "Literal named current faculty role on the exact unchanged primary WHO source, separately read in full context. This supports capture-year2026 only, not an appointment interval. Historical news/PDFs, past institutional roles, future appointments and conflicting research qualifiers excluded.",
     "literal_source_actor_form": "王中风"
    }
+  ],
+  "periods": [
+   {
+    "id": "reviewed_s5_nju_nju_fac_zhongfeng_wang_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ese.nju.edu.cn/wzf_24054/list.htm",
+      "sha256": "24a639fa987c86d58a4b79fa56d05f3d85da87881b5d24ec173d4dd7346f4ffc",
+      "quote": "王中风博士是国家特聘专家、IEEE （电工与电子工程师协会）Fellow 和 AAIA (亚太人工智能学会）Fellow， 现任南京大学电子科学与工程学院特聘教授、博导。",
+      "observed": "2026-12-03",
+      "kind": "current_official_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the census-addition source is the person's current official Nanjing University profile (stored 2026-12-03), which gave the build no listing year, so every Nanjing University work fell outside. The stored page names no start year at Nanjing University, so the period starts at 2026 and earlier works stay outside (fail closed). The page says the person returned to work in China in 2016 ('自 2016 年回国工作以来') without naming the employer for that year, so 2016 is not used."
+   }
   ]
  },
  "Zhan Ma": {
@@ -8701,6 +8721,26 @@
     "observed": "2026-10-03",
     "source": "OpenAlex API record fetched 2026-12-24, stored in schools/nju/raw/school-captures.sqlite live"
    }
+  ],
+  "periods": [
+   {
+    "id": "reviewed_s5_nju_nju_fac_nju_ise_profile_ecdac1b1e4f6_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ise.nju.edu.cn/info/1441/2111.htm",
+      "sha256": "d1d9e628a0f553682c4875958f68e591fdf3891628e246033fee56817ba96bc2",
+      "quote": "智能软件与工程学院副教授，入选国家级青年人才项目",
+      "observed": "2026-12-03",
+      "kind": "current_official_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the census-addition source is the person's current official Nanjing University profile (stored 2026-12-03), which gave the build no listing year, so every Nanjing University work fell outside. The stored page names no start year at Nanjing University, so the period starts at 2026 and earlier works stay outside (fail closed)."
+   }
   ]
  },
  "Chunrong Fang [NJU primary 2fc5fef6f22e]": {
@@ -9683,5 +9723,164 @@
    }
   ],
   "why_openalex": "2026-12-24 (claude-s5-1222): A5040157899 'Peng Zhao' (ORCID 0000-0001-7925-8255), 24 Nanjing University works 2016-2025, e.g. 'Gradient-Variation Online Adaptivity for Accelerated Optimization with Hölder Smoothness' (2025) bylined Nanjing University; A5145655759 'Peng Zhao' (ORCID 0000-0001-7925-8255), 6 Nanjing University works 2025-2026, e.g. 'Stochastic Approximation Approaches to Group Distributionally Robust Optimization and Beyo' (2026) bylined Nanjing University, Nanjing, China; A5121632935 'Zhao, Peng', 1 Nanjing University works 2025-2025, e.g. 'A Simple, Optimal and Efficient Algorithm for Online Exp-Concave Optimization' (2026) bylined Nanjing University , China; A5133588087 'Zhao, Peng', 1 Nanjing University works 2026-2026, e.g. 'Gradient-Variation Regret Bounds for Unconstrained Online Learning' (2026) bylined School of Artificial Intelligence , Nanjing University. Bound on this census row, not on the duplicate homepage addition 'Peng Zhao' (same person, same DBLP pid)."
+ },
+ "陆一飞": {
+  "dblp": [
+   "https://dblp.org/pid/79/3426"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/79/3426",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/79/3426)",
+    "sha256": "8992b4acfd43000e3c6c276f5e0327eb825c02c88a34c16821b23e1dd8fdbc03",
+    "quote": "Yifei Lu | 49 records"
+   }
+  ],
+  "why_dblp": "79/3426 'Yifei Lu' shares 16 titles with the Nanjing University-affiliated works of OpenAlex A5079836004 (that id is not bound), e.g. 'Towards a Theoretically-Backed and Practical Framework for Selective Object-Sensitive Pointer Analysis (Artifact and Supplemental Materials).' (2025). 'Yifei Lu 0001' (79/3426-1, Nanjing University of Science and Technology) shares none of these titles and is not bound.",
+  "dblp_identity_review": {
+   "pi": "陆一飞",
+   "school": "nju",
+   "dblp_pids": [
+    "79/3426"
+   ],
+   "dblp_names": [
+    "Yifei Lu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "79/3426",
+     "verdict": "this PI",
+     "records": 49
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '陆一飞')"
+  }
+ },
+ "谢晋": {
+  "dblp": [
+   "https://dblp.org/pid/80/1949-1"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/80/1949-1",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/80/1949-1)",
+    "sha256": "46ad9de785072ed1331503b261d5d40841c9108b2c63ef089628b56b3891f2fa",
+    "quote": "Jin Xie 0001 | 170 records"
+   }
+  ],
+  "why_dblp": "80/1949-1 'Jin Xie 0001' (notes: Nanjing University of Science and Technology, Nanjing, China; New York University Abu Dhabi, Department of Electrical and Computer Engineering, NYU Multimedia a; ORCID 0000-0002-4933-5229) shares 20 titles with the Nanjing University-affiliated works of OpenAlex A5079434039 (that id is not bound), e.g. 'Cross-View Geometric Collaboration for Generalizable Sparse View Neural Surface Reconstruction.' (2025). Its affiliation note names Nanjing University of Science and Technology (an earlier post); the shared titles are Nanjing University-bylined works of 2024-2026.",
+  "dblp_identity_review": {
+   "pi": "谢晋",
+   "school": "nju",
+   "dblp_pids": [
+    "80/1949-1"
+   ],
+   "dblp_names": [
+    "Jin Xie 0001"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "80/1949-1",
+     "verdict": "this PI",
+     "records": 170
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '谢晋')"
+  },
+  "orcid": [
+   "0000-0002-4933-5229"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 80/1949-1."
+ },
+ "徐科": {
+  "dblp": [
+   "https://dblp.org/pid/181/2626"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/181/2626",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/181/2626)",
+    "sha256": "10d7c870a43ea2066445a1535a81d3080b6a143ba40746d352ec30e73eb8497f",
+    "quote": "Ke Xu | 514 records"
+   }
+  ],
+  "why_dblp": "181/2626 'Ke Xu' shares 3 titles with the Nanjing University-affiliated works of OpenAlex A5133536138 (that id is not bound), e.g. 'NetworkCanvas: Supporting Progressive Network Visualization Exploration via Adaptive Recommendations.' (2026). The pooled DBLP profile is bound (owner rule: the right person binds even if DBLP pools others); the shared titles are visualization papers bylined Nanjing University.",
+  "dblp_identity_review": {
+   "pi": "徐科",
+   "school": "nju",
+   "dblp_pids": [
+    "181/2626"
+   ],
+   "dblp_names": [
+    "Ke Xu"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "181/2626",
+     "verdict": "this PI",
+     "records": 514
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '徐科')"
+  }
+ },
+ "杨鲲": {
+  "periods": [
+   {
+    "id": "reviewed_s5_nju_nju_fac_nju_ise_profile_1f1dac082530_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ise.nju.edu.cn/info/1391/1551.htm",
+      "sha256": "927b4e75f2c427f933ae1c4359e1e2b93b33252b4caffe6509026c4c562256b0",
+      "quote": "南京大学教授，国家级高层次人才入选者，博士生导师",
+      "observed": "2026-12-03",
+      "kind": "current_official_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the census-addition source is the person's current official Nanjing University profile (stored 2026-12-03), which gave the build no listing year, so every Nanjing University work fell outside. The stored page names no start year at Nanjing University, so the period starts at 2026 and earlier works stay outside (fail closed)."
+   }
+  ]
+ },
+ "赵阳明": {
+  "periods": [
+   {
+    "id": "reviewed_s5_nju_nju_fac_nju_ise_profile_1a763304950a_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ise.nju.edu.cn/info/1461/2201.htm",
+      "sha256": "a331dee7a2db8b3326da47e3c3424b1de3481d9f6fac270aaf5e85b40028d0d2",
+      "quote": "南京大学智能软件与工程学院准聘副教授（特聘研究员），博士生导师",
+      "observed": "2026-12-03",
+      "kind": "current_official_profile"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the census-addition source is the person's current official Nanjing University profile (stored 2026-12-03), which gave the build no listing year, so every Nanjing University work fell outside. The stored page names no start year at Nanjing University, so the period starts at 2026 and earlier works stay outside (fail closed)."
+   }
+  ]
  }
 }

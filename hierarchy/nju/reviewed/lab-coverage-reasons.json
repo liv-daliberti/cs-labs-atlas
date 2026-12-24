@@ -151,5 +151,72 @@
     "built pis.json (overlay s5y-1224): labPapers 0 (this row) / 0 (王贝贝) before this change"
    ]
   }
+ },
+ "陶烨": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "Listed in the 2025 and 2026 School of Computer Science faculty listings (讲师, then 副教授) only. The Nanjing University works of the bound OpenAlex id A5074918980 date 2019-2023 (6 works, all before the first listing year), and none from 2025-2026 is in the snapshot, so all fall outside the listed years.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://web.archive.org/web/20250324223705id_/https://cs.nju.edu.cn/1651/list.htm sha 2515a96d9e6dd13f75139a2677607da72f75e0893457f30cfc3cba6d6ab06962 (2025)",
+    "https://web.archive.org/web/20260202225338id_/https://cs.nju.edu.cn/1651/list.htm sha e7bbf546389fc8864278fdba1ee49f378a89e99a0698a6042da30973bf49541f (2026)",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14), Nanjing University-affiliated works by bound ids and name",
+    "DBLP dump dblp-2026-09-01, records of the bound DBLP id"
+   ]
+  }
+ },
+ "王冉": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "Listed only in the current (2026) School of Intelligence Science and Technology faculty listing (准聘副教授). The works the build ties to the bound DBLP id 12/6277-10 'Ran Wang 0010' (Nanjing University note) date 2019-2023 (13 Nanjing University works, DBLP records 2019-2023); none from 2026 is in the snapshot, so all fall outside the listed year.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14), Nanjing University-affiliated works by bound ids and name",
+    "DBLP dump dblp-2026-09-01, records of the bound DBLP id"
+   ]
+  }
+ },
+ "李晓帆": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "Listed only in the 2026 School of Computer Science faculty listing (准聘助理教授). The bound DBLP id 50/3937-4 'Xiaofan Li 0004' (notes: Nanjing University, School of Computer Science; earlier Nanyang Technological University) has 11 records dated 2019-2025 and none from 2026, so its works fall before the listed year; the person's homepage says they previously worked at Nanyang Technological University.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://web.archive.org/web/20260202225338id_/https://cs.nju.edu.cn/1651/list.htm sha e7bbf546389fc8864278fdba1ee49f378a89e99a0698a6042da30973bf49541f (2026)",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14), Nanjing University-affiliated works by bound ids and name",
+    "DBLP dump dblp-2026-09-01, records of the bound DBLP id"
+   ]
+  }
+ },
+ "Stephen H. Muggleton": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed by the School of Artificial Intelligence in 2025 and 2026 (教授). The bound DBLP id m/StephenMuggleton notes Imperial College London; none of its 2016-2025 records is a Nanjing University-bylined work in the OpenAlex snapshot (the build found 0 Nanjing University-affiliated works under the name), so no work can be attributed to the Nanjing University appointment.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://web.archive.org/web/20250402073621id_/https://ai.nju.edu.cn/people/list.htm sha 26faff01e5480cb997e8cb812e0687561a0ae458e57e403a04356dbfe23f31b7 (2025)",
+    "https://web.archive.org/web/20260306142537id_/https://ai.nju.edu.cn/people/list.htm sha 305ecc2781a25713e454edb90a30d2ebb6d24cef9d61c5abd92314fb00acb9b5 (2026)",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14), Nanjing University-affiliated works by bound ids and name",
+    "DBLP dump dblp-2026-09-01, records of the bound DBLP id"
+   ]
+  }
+ },
+ "Xiaofan Li [NJU primary 4c61fb84178c]": {
+  "papers": {
+   "code": "duplicate_census_row",
+   "why": "This census addition (the person's own homepage phynman197.github.io: 'I am an Assistant Professor at Nanjing University') and the '李晓帆' census row (2026 School of Computer Science listing) are one person: both rows bind DBLP 50/3937-4 'Xiaofan Li 0004' and ORCID 0000-0003-4379-3277. The person's works are accounted on the '李晓帆' row (output_outside_appointment: DBLP records 2019-2025, listed 2026). A reviewed census merge is the full fix; it waits on the owner.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://phynman197.github.io/ sha 5bb16ce77f79b92d25ac68fcc6bbd70de630b370d4738899b32479ba8ed222b8 (2026)",
+    "https://web.archive.org/web/20260202225338id_/https://cs.nju.edu.cn/1651/list.htm sha e7bbf546389fc8864278fdba1ee49f378a89e99a0698a6042da30973bf49541f (2026)",
+    "DBLP dump dblp-2026-09-01, records of the bound DBLP id"
+   ]
+  }
  }
 }
