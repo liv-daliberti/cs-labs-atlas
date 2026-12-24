@@ -6,6 +6,7 @@ from contextlib import closing
 
 import pytest
 
+import atlas_paths as P
 import evidence_store as E
 
 
@@ -13,7 +14,7 @@ import evidence_store as E
 def metadata_store(tmp_path, monkeypatch):
     monkeypatch.setattr(E.S, 'keys', lambda: ['aa'])
     root = tmp_path / 'code'
-    own = root / 'hierarchy' / 'aa' / 'reviewed'
+    own = P.data('labpage-additions.json', 'aa', root=root, layout='split').parent
     own.mkdir(parents=True)
     doc = {'school': 'aa', 'recall_proposal': {'legacy': True},
            'students': [{'name': 'Student', 'pi': 'PI'}],
@@ -26,7 +27,7 @@ def metadata_store(tmp_path, monkeypatch):
     for name, value in files.items():
         (own / name).write_text(json.dumps(value, indent=1) + '\n')
     (own / 'broken.json').write_text('{"invalid":')
-    shared = root / 'hierarchy' / 'reviewed'
+    shared = P.data('student-corrections.json', root=root, layout='split').parent
     shared.mkdir()
     (shared / 'student-corrections.json').write_text(json.dumps([
         {'school': 'aa', 'pi': 'PI', 'student': 'Student', 'action': 'drop'}]) + '\n')
