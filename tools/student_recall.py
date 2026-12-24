@@ -328,6 +328,11 @@ def recorded_names(rows):
 def is_recorded(name, rows):
     han = _han_name(name)
     for row in rows:
+        relations = row.get('relations') or []
+        if relations:
+            from pihier.students import unverified_legacy_context
+            if all(unverified_legacy_context(relation) for relation in relations):
+                continue  # retained provenance affirms no PI membership
         names = recorded_names([row])
         explicit_han = {_han_name(n) for n in names} - {''}
         if han and explicit_han and han not in explicit_han:

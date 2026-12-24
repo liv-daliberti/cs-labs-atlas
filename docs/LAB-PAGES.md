@@ -404,6 +404,12 @@ or a source-proven student collaborator remains an eligible member. Missing an
 individual school label on an otherwise clear sole-school roster is insufficient
 grounds for a hold. Sparse faculty listings alone do not establish a departure.
 
+A retained native row whose every relation is explicitly
+`unverified_legacy_context` is provenance only: its name and aliases receive no
+recorded-member credit in recall. A separate supported relation on the same row
+still permits credit. This does not change ordinary generic lab membership,
+name matching, source eligibility or any recall threshold.
+
 New `student_recall.py draw` worksheets carry `scope_hold_schema: 1`. An entry
 may carry a `scope_hold` object with:
 

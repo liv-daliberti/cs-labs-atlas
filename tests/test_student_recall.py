@@ -86,6 +86,30 @@ def test_recall_latin_alias_cannot_bypass_conflicting_han_name():
     assert R.is_recorded('冯明泉', [literal_alias])
 
 
+def test_recall_held_legacy_provenance_gives_no_recorded_credit():
+    held = dict(type='researched_membership', years=[], role='member',
+                student_period_unproven=True, unverified_legacy_context=True,
+                sources=[dict(quote='Jordan Example, Graduate Student')])
+    retained = dict(name='Jordan Example', aliases=['J. Example'],
+                    roles=['member'], relations=[held, dict(held)])
+    assert not R.is_recorded('Jordan Example', [retained])
+    assert not R.is_recorded('J. Example', [retained])
+    counts = R.entry_counts(dict(listed=[dict(name='Jordan Example', role='phd',
+                                             section='current')]), [retained])
+    assert counts['L'] == 1 and counts['K'] == 0
+
+    # A separate supported point supplies membership despite held provenance.
+    supported = dict(type='researched_advising', years=[2021], role='phd')
+    mixed = dict(retained, relations=[held, supported])
+    assert R.is_recorded('Jordan Example', [mixed])
+    # A genuine generic membership is not this explicitly unverified class.
+    member = dict(retained, relations=[dict(type='researched_membership',
+                                           years=[], role='member',
+                                           student_period_unproven=True)])
+    assert R.is_recorded('Jordan Example', [member])
+    assert R.is_recorded('Jordan Example', [retained, mixed])
+
+
 def test_recall_counts_bilingual_match_without_crediting_different_han_person():
     entries = dict(listed=[
         dict(name='冯明泉', role='phd', section='current'),
