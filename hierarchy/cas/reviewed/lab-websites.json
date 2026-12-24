@@ -44711,7 +44711,7 @@
    "pi": "Bo Gao",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Coordinator check 2026-12-24. Admitted from his own ORCID record (stored copy; employment entry 'Assistant Professor' at the Institute of Computing Technology, Chinese Academy of Sciences, ending 2017-03-30); no ICT or CAS profile page names him (z1 worker found none to quote). One web search, query: \"Bo Gao\" \"Institute of Computing Technology\" assistant professor homepage; it returned only other people (namesakes at SIMIT and Beijing Jiaotong University with no stated ICT tie) and no own site or lab site tied to his ICT post.",
    "audited_at": "2026-12-20T02:22:42+00:00",
    "checks": [
     {
@@ -44731,24 +44731,37 @@
      "url": null,
      "at": "2026-12-20T02:22:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://orcid.org/0000-0002-4377-2970/affiliationGroups.json",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "b7a159fab78e03969d519bc86dd4c4f71e6ff1715b46c35be214840e17d9d9be",
+     "quote": "Assistant Professor"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Coordinator check 2026-12-24. Admitted from his own ORCID record (stored copy; employment entry 'Assistant Professor' at the Institute of Computing Technology, Chinese Academy of Sciences, ending 2017-03-30); no ICT or CAS profile page names him (z1 worker found none to quote). One web search, query: \"Bo Gao\" \"Institute of Computing Technology\" assistant professor homepage; it returned only other people (namesakes at SIMIT and Beijing Jiaotong University with no stated ICT tie) and no own site or lab site tied to his ICT post.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://orcid.org/0000-0002-4377-2970/affiliationGroups.json",
+     "sha256": "b7a159fab78e03969d519bc86dd4c4f71e6ff1715b46c35be214840e17d9d9be",
+     "quote": "Assistant Professor"
+    }
    ]
   },
   {
    "pi": "Hao Li",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2025; no school lab site yet",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The ISCAS professor list (is.cas.cn/rcdw/yjy/, pages read) names 李昊 on a card with no profile or homepage link. One web search (\"Hao Li\" professor Institute of Software Chinese Academy of Sciences 2025 homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T04:21:40+00:00",
    "checks": [
     {
@@ -44768,17 +44781,30 @@
      "url": null,
      "at": "2026-12-20T04:21:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://is.cas.cn/rcdw/yjy/index_1.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e8dbfebcb2368879aa084ff41655026de97316be01f18366b063a1f59a4d7814",
+     "quote": "刘芳芳 李昊 李会元"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "The ISCAS professor list (is.cas.cn/rcdw/yjy/, pages read) names 李昊 on a card with no profile or homepage link. One web search (\"Hao Li\" professor Institute of Software Chinese Academy of Sciences 2025 homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://is.cas.cn/rcdw/yjy/index_1.html",
+     "sha256": "e8dbfebcb2368879aa084ff41655026de97316be01f18366b063a1f59a4d7814",
+     "quote": "刘芳芳 李昊 李会元"
+    }
    ]
   },
   {
@@ -45009,8 +45035,8 @@
   {
    "pi": "Fei Sun",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T05:26:45+00:00",
    "checks": [
     {
@@ -45030,24 +45056,81 @@
      "url": null,
      "at": "2026-12-20T05:26:45+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ofey.me/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "c99499e1c1f8b925bd0ce444777a56daffea606285842f56129cc50355cf1d55",
+     "name_quote": "Fei Sun (孙飞)",
+     "tie_quote": "I am an associate professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences, where I lead the STAR Group",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://ofey.me/",
+   "kind": "pi_homepage",
+   "sha256": "c99499e1c1f8b925bd0ce444777a56daffea606285842f56129cc50355cf1d55",
+   "evidence": {
+    "url": "https://ofey.me/",
+    "sha256": "c99499e1c1f8b925bd0ce444777a56daffea606285842f56129cc50355cf1d55",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ofey.me/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "c99499e1c1f8b925bd0ce444777a56daffea606285842f56129cc50355cf1d55",
+     "name_quote": "Fei Sun (孙飞)",
+     "tie_quote": "I am an associate professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences, where I lead the STAR Group",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Fei Sun (孙飞)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Fei Sun (孙飞)') the full-name verifier cannot match; official source https://ofey.me/ binds it to the registered person ('I am an associate professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences, where I lead the STAR Group'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://ofey.me/",
+    "selected_sha256": "c99499e1c1f8b925bd0ce444777a56daffea606285842f56129cc50355cf1d55",
+    "name_quote": "Fei Sun (孙飞)",
+    "tie_quote": "I am an associate professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences, where I lead the STAR Group",
+    "binding_source": {
+     "url": "https://ofey.me/",
+     "sha256": "c99499e1c1f8b925bd0ce444777a56daffea606285842f56129cc50355cf1d55",
+     "quote": "I am an associate professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences, where I lead the STAR Group"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ji Qi",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T04:28:08+00:00",
    "checks": [
     {
@@ -45067,24 +45150,81 @@
      "url": null,
      "at": "2026-12-20T04:28:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lililqth.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "f08d32b3baa2450cf344471e2299df2fa12dd78583b7a89736d148ae4ff7f7db",
+     "name_quote": "Ji Qi (齐冀)",
+     "tie_quote": "I am an Associate Professor at the Institute of Software, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://lililqth.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "f08d32b3baa2450cf344471e2299df2fa12dd78583b7a89736d148ae4ff7f7db",
+   "evidence": {
+    "url": "https://lililqth.github.io/",
+    "sha256": "f08d32b3baa2450cf344471e2299df2fa12dd78583b7a89736d148ae4ff7f7db",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lililqth.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "f08d32b3baa2450cf344471e2299df2fa12dd78583b7a89736d148ae4ff7f7db",
+     "name_quote": "Ji Qi (齐冀)",
+     "tie_quote": "I am an Associate Professor at the Institute of Software, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Ji Qi (齐冀)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Ji Qi (齐冀)') the full-name verifier cannot match; official source https://lililqth.github.io/ binds it to the registered person ('I am an Associate Professor at the Institute of Software, Chinese Academy of Sciences'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://lililqth.github.io/",
+    "selected_sha256": "f08d32b3baa2450cf344471e2299df2fa12dd78583b7a89736d148ae4ff7f7db",
+    "name_quote": "Ji Qi (齐冀)",
+    "tie_quote": "I am an Associate Professor at the Institute of Software, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://lililqth.github.io/",
+     "sha256": "f08d32b3baa2450cf344471e2299df2fa12dd78583b7a89736d148ae4ff7f7db",
+     "quote": "I am an Associate Professor at the Institute of Software, Chinese Academy of Sciences"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jiahao Li",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2026; no school lab site yet",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:12:15+00:00",
    "checks": [
     {
@@ -45104,18 +45244,75 @@
      "url": null,
      "at": "2026-12-20T06:12:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lijiahao-alex.github.io/homepage/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "b469a938df278a7fed16a6128bf5006c0683461c3c133cb65ffa47e9dee6d092",
+     "name_quote": "Jiahao Li",
+     "tie_quote": "Assistant Professor · Institute of Computing Technology, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://lijiahao-alex.github.io/homepage/",
+   "kind": "pi_homepage",
+   "sha256": "b469a938df278a7fed16a6128bf5006c0683461c3c133cb65ffa47e9dee6d092",
+   "evidence": {
+    "url": "https://lijiahao-alex.github.io/homepage/",
+    "sha256": "b469a938df278a7fed16a6128bf5006c0683461c3c133cb65ffa47e9dee6d092",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lijiahao-alex.github.io/homepage/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "b469a938df278a7fed16a6128bf5006c0683461c3c133cb65ffa47e9dee6d092",
+     "name_quote": "Jiahao Li",
+     "tie_quote": "Assistant Professor · Institute of Computing Technology, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Jiahao Li",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Jiahao Li') the full-name verifier cannot match; official source https://lijiahao-alex.github.io/homepage/ binds it to the registered person ('Assistant Professor · Institute of Computing Technology, Chinese Academy of Sciences'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://lijiahao-alex.github.io/homepage/",
+    "selected_sha256": "b469a938df278a7fed16a6128bf5006c0683461c3c133cb65ffa47e9dee6d092",
+    "name_quote": "Jiahao Li",
+    "tie_quote": "Assistant Professor · Institute of Computing Technology, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://lijiahao-alex.github.io/homepage/",
+     "sha256": "b469a938df278a7fed16a6128bf5006c0683461c3c133cb65ffa47e9dee6d092",
+     "quote": "Assistant Professor · Institute of Computing Technology, Chinese Academy of Sciences"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jian Liang",
@@ -45507,8 +45704,8 @@
   {
    "pi": "Ruqing Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:19:40+00:00",
    "checks": [
     {
@@ -45528,18 +45725,75 @@
      "url": null,
      "at": "2026-12-20T06:19:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://daqingchong.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "ceb8471c69e9ffd60da0a976fcb643fd2ea53b54116c1b8dd936d2c2b8dcbbce",
+     "name_quote": "Ruqing Zhang (张儒清)",
+     "tie_quote": "Associate Professor at the Institute of Computing Technology (ICT), Chinese Academy of Science",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://daqingchong.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "ceb8471c69e9ffd60da0a976fcb643fd2ea53b54116c1b8dd936d2c2b8dcbbce",
+   "evidence": {
+    "url": "https://daqingchong.github.io/",
+    "sha256": "ceb8471c69e9ffd60da0a976fcb643fd2ea53b54116c1b8dd936d2c2b8dcbbce",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://daqingchong.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "ceb8471c69e9ffd60da0a976fcb643fd2ea53b54116c1b8dd936d2c2b8dcbbce",
+     "name_quote": "Ruqing Zhang (张儒清)",
+     "tie_quote": "Associate Professor at the Institute of Computing Technology (ICT), Chinese Academy of Science",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Ruqing Zhang (张儒清)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Ruqing Zhang (张儒清)') the full-name verifier cannot match; official source https://daqingchong.github.io/ binds it to the registered person ('Associate Professor at the Institute of Computing Technology (ICT), Chinese Academy of Science'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://daqingchong.github.io/",
+    "selected_sha256": "ceb8471c69e9ffd60da0a976fcb643fd2ea53b54116c1b8dd936d2c2b8dcbbce",
+    "name_quote": "Ruqing Zhang (张儒清)",
+    "tie_quote": "Associate Professor at the Institute of Computing Technology (ICT), Chinese Academy of Science",
+    "binding_source": {
+     "url": "https://daqingchong.github.io/",
+     "sha256": "ceb8471c69e9ffd60da0a976fcb643fd2ea53b54116c1b8dd936d2c2b8dcbbce",
+     "quote": "Associate Professor at the Institute of Computing Technology (ICT), Chinese Academy of Science"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wei Gao",
@@ -45689,8 +45943,8 @@
   {
    "pi": "Wei Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:08:28+00:00",
    "checks": [
     {
@@ -45710,18 +45964,75 @@
      "url": null,
      "at": "2026-12-20T06:08:28+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://weili-nlp.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "a30d6a8f150976e1187bf048b0aec17b82d8e765fafcfdc8fa73e813afd7309f",
+     "name_quote": "Wei Li（李伟）",
+     "tie_quote": "I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://weili-nlp.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "a30d6a8f150976e1187bf048b0aec17b82d8e765fafcfdc8fa73e813afd7309f",
+   "evidence": {
+    "url": "https://weili-nlp.github.io/",
+    "sha256": "a30d6a8f150976e1187bf048b0aec17b82d8e765fafcfdc8fa73e813afd7309f",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://weili-nlp.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "a30d6a8f150976e1187bf048b0aec17b82d8e765fafcfdc8fa73e813afd7309f",
+     "name_quote": "Wei Li（李伟）",
+     "tie_quote": "I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Wei Li（李伟）",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Wei Li（李伟）') the full-name verifier cannot match; official source https://weili-nlp.github.io/ binds it to the registered person ('I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences.'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://weili-nlp.github.io/",
+    "selected_sha256": "a30d6a8f150976e1187bf048b0aec17b82d8e765fafcfdc8fa73e813afd7309f",
+    "name_quote": "Wei Li（李伟）",
+    "tie_quote": "I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences.",
+    "binding_source": {
+     "url": "https://weili-nlp.github.io/",
+     "sha256": "a30d6a8f150976e1187bf048b0aec17b82d8e765fafcfdc8fa73e813afd7309f",
+     "quote": "I am an Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xiang Ling",
@@ -46582,8 +46893,8 @@
   {
    "pi": "Gang Xiong",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read his CASIA profile; the only address printed is a UCAS (gucas) profile page, which the fetch tool refused and which would not count as a site. One web search (\"Gang Xiong\" 熊刚 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:02:45+00:00",
    "checks": [
     {
@@ -46603,24 +46914,37 @@
      "url": null,
      "at": "2026-12-20T06:02:45+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131971.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f3b398f3226d06482378465669bcf0dbb85e0842b665d2c8bc3f874a09464ebe",
+     "quote": "个人主页 http://people.gucas.ac.cn/~gxiong"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read his CASIA profile; the only address printed is a UCAS (gucas) profile page, which the fetch tool refused and which would not count as a site. One web search (\"Gang Xiong\" 熊刚 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131971.html",
+     "sha256": "f3b398f3226d06482378465669bcf0dbb85e0842b665d2c8bc3f874a09464ebe",
+     "quote": "个人主页 http://people.gucas.ac.cn/~gxiong"
+    }
    ]
   },
   {
    "pi": "Heng Wu",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2026; no school lab site yet",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The ISCAS professor list (is.cas.cn/rcdw/yjy/index_2.html) names 吴恒 on a card with no profile or homepage link. One web search (\"Heng Wu\" Institute of Software Chinese Academy of Sciences homepage 吴恒 软件所 个人主页) showed no own or group site for this person.",
    "audited_at": "2026-12-20T04:53:58+00:00",
    "checks": [
     {
@@ -46640,24 +46964,37 @@
      "url": null,
      "at": "2026-12-20T04:53:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://is.cas.cn/rcdw/yjy/index_2.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3d9c87f65de77a9b431c193893aaa8471686c734885ac60bdabdc30811ad30cd",
+     "quote": "吴恒"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "The ISCAS professor list (is.cas.cn/rcdw/yjy/index_2.html) names 吴恒 on a card with no profile or homepage link. One web search (\"Heng Wu\" Institute of Software Chinese Academy of Sciences homepage 吴恒 软件所 个人主页) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://is.cas.cn/rcdw/yjy/index_2.html",
+     "sha256": "3d9c87f65de77a9b431c193893aaa8471686c734885ac60bdabdc30811ad30cd",
+     "quote": "吴恒"
+    }
    ]
   },
   {
    "pi": "Jie Tian",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:23:58+00:00",
    "checks": [
     {
@@ -46677,24 +47014,81 @@
      "url": null,
      "at": "2026-12-20T06:23:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20200216005432id_/http://www.3dmed.net/tian",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "2a610cd138980cdbf34c54c93d37b78bf39d9c21dd80952c5bdc22ec819b26d1",
+     "name_quote": "田捷",
+     "tie_quote": "中国科学院自动化研究所研究员",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Homepage printed on his CASIA profile; archived copy (live address timed out) states his CASIA post."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://web.archive.org/web/20200216005432id_/http://www.3dmed.net/tian",
+   "kind": "pi_homepage",
+   "sha256": "2a610cd138980cdbf34c54c93d37b78bf39d9c21dd80952c5bdc22ec819b26d1",
+   "evidence": {
+    "url": "https://web.archive.org/web/20200216005432id_/http://www.3dmed.net/tian",
+    "sha256": "2a610cd138980cdbf34c54c93d37b78bf39d9c21dd80952c5bdc22ec819b26d1",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20200216005432id_/http://www.3dmed.net/tian",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "2a610cd138980cdbf34c54c93d37b78bf39d9c21dd80952c5bdc22ec819b26d1",
+     "name_quote": "田捷",
+     "tie_quote": "中国科学院自动化研究所研究员",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Homepage printed on his CASIA profile; archived copy (live address timed out) states his CASIA post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Homepage printed on his CASIA profile; archived copy (live address timed out) states his CASIA post.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('田捷') the full-name verifier cannot match; official source https://web.archive.org/web/20180808225128id_/http://sourcedb.ia.cas.cn/cn/iaexpert/200908/t20090804_2310478.html binds it to the registered person ('个人主页 http://www.3dmed.net/tian'). Homepage printed on his CASIA profile; archived copy (live address timed out) states his CASIA post.",
+    "selected_url": "https://web.archive.org/web/20200216005432id_/http://www.3dmed.net/tian",
+    "selected_sha256": "2a610cd138980cdbf34c54c93d37b78bf39d9c21dd80952c5bdc22ec819b26d1",
+    "name_quote": "田捷",
+    "tie_quote": "中国科学院自动化研究所研究员",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20180808225128id_/http://sourcedb.ia.cas.cn/cn/iaexpert/200908/t20090804_2310478.html",
+     "sha256": "a72feac668bd9fc531100387436a793296f44060feef5d88b9d357fb78028669",
+     "quote": "个人主页 http://www.3dmed.net/tian"
+    }
+   },
+   "verification_quote": "田捷",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jiaming Xu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived CASIA profile (2021); it points only to a UCAS profile card (people.ucas.edu.cn/~xujiaming), which does not count as a site. One web search (\"Jiaming Xu\" 许家铭 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:17:13+00:00",
    "checks": [
     {
@@ -46714,17 +47108,30 @@
      "url": null,
      "at": "2026-12-20T06:17:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20211205135736id_/http://www.ia.cas.cn/sourcedb_ia_cas/cn/iaexpert/202005/t20200528_5599787.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f71afd44fecee3a57b56ef3ceacc42fd65323d6b9daed14a9d850e2018eac1d2",
+     "quote": "简 历： http://people.ucas.edu.cn/~xujiaming"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the archived CASIA profile (2021); it points only to a UCAS profile card (people.ucas.edu.cn/~xujiaming), which does not count as a site. One web search (\"Jiaming Xu\" 许家铭 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20211205135736id_/http://www.ia.cas.cn/sourcedb_ia_cas/cn/iaexpert/202005/t20200528_5599787.html",
+     "sha256": "f71afd44fecee3a57b56ef3ceacc42fd65323d6b9daed14a9d850e2018eac1d2",
+     "quote": "简 历： http://people.ucas.edu.cn/~xujiaming"
+    }
    ]
   },
   {
@@ -47372,8 +47779,8 @@
   {
    "pi": "min zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The ISCAS professor list (is.cas.cn/rcdw/yjy/index_4.html) names 张敏 on a card with no profile or homepage link. One web search (\"Min Zhang\" 张敏 Institute of Software Chinese Academy of Sciences professor homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T05:10:21+00:00",
    "checks": [
     {
@@ -47393,24 +47800,37 @@
      "url": null,
      "at": "2026-12-20T05:10:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://is.cas.cn/rcdw/yjy/index_4.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "298f29d5048e6f50d7a187848a6db7000205318fbbc3afd0442c7234defe9c33",
+     "quote": "张敏"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "The ISCAS professor list (is.cas.cn/rcdw/yjy/index_4.html) names 张敏 on a card with no profile or homepage link. One web search (\"Min Zhang\" 张敏 Institute of Software Chinese Academy of Sciences professor homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://is.cas.cn/rcdw/yjy/index_4.html",
+     "sha256": "298f29d5048e6f50d7a187848a6db7000205318fbbc3afd0442c7234defe9c33",
+     "quote": "张敏"
+    }
    ]
   },
   {
    "pi": "Rui Han",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Own site https://sites.google.com/site/hanruisystem read live: a Beijing Institute of Technology homepage that does not name the Institute of Computing Technology or CAS. Wayback had no capture of that address for 2014-2018. One web search (\"Rui Han\" Institute of Computing Technology Chinese Academy of Sciences homepage) showed no other own or group site. No ICT official page was found.",
    "audited_at": "2026-12-20T05:09:16+00:00",
    "checks": [
     {
@@ -47430,24 +47850,37 @@
      "url": null,
      "at": "2026-12-20T05:09:16+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sites.google.com/site/hanruisystem",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "b9a2837b2394195553faf0ff4e3f6da4555a773858fa08f095c620f8a3eeae67",
+     "quote": "Dr. Rui Han is a full professor and PhD supervisor at the School of Computer Science & Technology, Beijing Institute of Technology (BIT)."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Own site https://sites.google.com/site/hanruisystem read live: a Beijing Institute of Technology homepage that does not name the Institute of Computing Technology or CAS. Wayback had no capture of that address for 2014-2018. One web search (\"Rui Han\" Institute of Computing Technology Chinese Academy of Sciences homepage) showed no other own or group site. No ICT official page was found.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://sites.google.com/site/hanruisystem",
+     "sha256": "b9a2837b2394195553faf0ff4e3f6da4555a773858fa08f095c620f8a3eeae67",
+     "quote": "Dr. Rui Han is a full professor and PhD supervisor at the School of Computer Science & Technology, Beijing Institute of Technology (BIT)."
+    }
    ]
   },
   {
    "pi": "Rui Wang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived CASIA associate-researcher list (2022), which names 王睿; the profile it links (iaexpert/202104/t20210425_5996693) has no Wayback capture in 2016-2026 at its plain address, and the live ia.cas.cn staff lists read do not show the name. One web search (\"Rui Wang\" 王睿 Institute of Automation Chinese Academy of Sciences assistant professor homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:27:02+00:00",
    "checks": [
     {
@@ -47467,24 +47900,37 @@
      "url": null,
      "at": "2026-12-20T06:27:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220816073548id_/http://www.ia.cas.cn/rcjy/fgjgwry/index_9.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "1041cd5b72353266f4ab25fa3b69aab7150cc5b1d3b3e6952aeb698a7421ab94",
+     "quote": "王睿 王晓"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the archived CASIA associate-researcher list (2022), which names 王睿; the profile it links (iaexpert/202104/t20210425_5996693) has no Wayback capture in 2016-2026 at its plain address, and the live ia.cas.cn staff lists read do not show the name. One web search (\"Rui Wang\" 王睿 Institute of Automation Chinese Academy of Sciences assistant professor homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220816073548id_/http://www.ia.cas.cn/rcjy/fgjgwry/index_9.html",
+     "sha256": "1041cd5b72353266f4ab25fa3b69aab7150cc5b1d3b3e6952aeb698a7421ab94",
+     "quote": "王睿 王晓"
+    }
    ]
   },
   {
    "pi": "Shigang Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:01:40+00:00",
    "checks": [
     {
@@ -47504,24 +47950,81 @@
      "url": null,
      "at": "2026-12-20T06:01:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shigangli.github.io",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "c8159f557fc6ed32a993d0866d0c75d30d485913ee858e66873d93bf9cb25e11",
+     "name_quote": "Shigang Li",
+     "tie_quote": "He was an Assistant Professor in State Key Laboratory of Computer Architecture, Institute of Computing Technology, Chinese Academy of Sciences from 2014 to 2018.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://shigangli.github.io",
+   "kind": "pi_homepage",
+   "sha256": "c8159f557fc6ed32a993d0866d0c75d30d485913ee858e66873d93bf9cb25e11",
+   "evidence": {
+    "url": "https://shigangli.github.io",
+    "sha256": "c8159f557fc6ed32a993d0866d0c75d30d485913ee858e66873d93bf9cb25e11",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shigangli.github.io",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "c8159f557fc6ed32a993d0866d0c75d30d485913ee858e66873d93bf9cb25e11",
+     "name_quote": "Shigang Li",
+     "tie_quote": "He was an Assistant Professor in State Key Laboratory of Computer Architecture, Institute of Computing Technology, Chinese Academy of Sciences from 2014 to 2018.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Shigang Li",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Shigang Li') the full-name verifier cannot match; official source https://shigangli.github.io binds it to the registered person ('He was an Assistant Professor in State Key Laboratory of Computer Architecture, Institute of Computing Technology, Chinese Academy of Sciences from 2014 to 2018.'). Own page read live; names the person and states the earlier post at this CAS institute within the appointment window.",
+    "selected_url": "https://shigangli.github.io",
+    "selected_sha256": "c8159f557fc6ed32a993d0866d0c75d30d485913ee858e66873d93bf9cb25e11",
+    "name_quote": "Shigang Li",
+    "tie_quote": "He was an Assistant Professor in State Key Laboratory of Computer Architecture, Institute of Computing Technology, Chinese Academy of Sciences from 2014 to 2018.",
+    "binding_source": {
+     "url": "https://shigangli.github.io",
+     "sha256": "c8159f557fc6ed32a993d0866d0c75d30d485913ee858e66873d93bf9cb25e11",
+     "quote": "He was an Assistant Professor in State Key Laboratory of Computer Architecture, Institute of Computing Technology, Chinese Academy of Sciences from 2014 to 2018."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xiaolong Zheng",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2026; no school lab site yet",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile (title, address only; no homepage link). One web search (\"Xiaolong Zheng\" 郑晓龙 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:30:32+00:00",
    "checks": [
     {
@@ -47541,24 +48044,37 @@
      "url": null,
      "at": "2026-12-20T06:30:32+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131818.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e1ba88717b96843173937a0b9763f667e638f4b08f79ff146dbd50c0c79a7622",
+     "quote": "郑晓龙 / 职 称: 正高级"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile (title, address only; no homepage link). One web search (\"Xiaolong Zheng\" 郑晓龙 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131818.html",
+     "sha256": "e1ba88717b96843173937a0b9763f667e638f4b08f79ff146dbd50c0c79a7622",
+     "quote": "郑晓龙 / 职 称: 正高级"
+    }
    ]
   },
   {
    "pi": "Xianyang Li",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2026; no school lab site yet",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T05:07:06+00:00",
    "checks": [
     {
@@ -47578,24 +48094,81 @@
      "url": null,
      "at": "2026-12-20T05:07:06+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lixyresearch.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "f09b1b0fb6b3b40b6afe805ac377a6496c0fb10bd2d523fcca27a7cfbdf635c7",
+     "name_quote": "黎向阳 Xianyang Li",
+     "tie_quote": "Associate Professor at the Key Laboratory of Intelligent Information Processing, Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://lixyresearch.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "f09b1b0fb6b3b40b6afe805ac377a6496c0fb10bd2d523fcca27a7cfbdf635c7",
+   "evidence": {
+    "url": "https://lixyresearch.github.io/",
+    "sha256": "f09b1b0fb6b3b40b6afe805ac377a6496c0fb10bd2d523fcca27a7cfbdf635c7",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lixyresearch.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "f09b1b0fb6b3b40b6afe805ac377a6496c0fb10bd2d523fcca27a7cfbdf635c7",
+     "name_quote": "黎向阳 Xianyang Li",
+     "tie_quote": "Associate Professor at the Key Laboratory of Intelligent Information Processing, Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "黎向阳 Xianyang Li",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('黎向阳 Xianyang Li') the full-name verifier cannot match; official source https://lixyresearch.github.io/ binds it to the registered person ('Associate Professor at the Key Laboratory of Intelligent Information Processing, Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS)'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://lixyresearch.github.io/",
+    "selected_sha256": "f09b1b0fb6b3b40b6afe805ac377a6496c0fb10bd2d523fcca27a7cfbdf635c7",
+    "name_quote": "黎向阳 Xianyang Li",
+    "tie_quote": "Associate Professor at the Key Laboratory of Intelligent Information Processing, Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS)",
+    "binding_source": {
+     "url": "https://lixyresearch.github.io/",
+     "sha256": "f09b1b0fb6b3b40b6afe805ac377a6496c0fb10bd2d523fcca27a7cfbdf635c7",
+     "quote": "Associate Professor at the Key Laboratory of Intelligent Information Processing, Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Qing Xia",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the UCAS computer-science supervisor list and the ISCAS staff lists; the supervisor list links only a UCAS profile card (people.ucas.ac.cn/~xiaqing), which the fetch tool refused and which would not count as a site. One web search (\"Qing Xia\" 夏清 Institute of Software Chinese Academy of Sciences homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T05:14:43+00:00",
    "checks": [
     {
@@ -47615,17 +48188,30 @@
      "url": null,
      "at": "2026-12-20T05:14:43+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/szdw/graduateteacher",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "bb9208f645b1277cb0b11c4a7409d1fca4cf4e312527899abd74079d6245041c",
+     "quote": "夏清 夏玉立"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the UCAS computer-science supervisor list and the ISCAS staff lists; the supervisor list links only a UCAS profile card (people.ucas.ac.cn/~xiaqing), which the fetch tool refused and which would not count as a site. One web search (\"Qing Xia\" 夏清 Institute of Software Chinese Academy of Sciences homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://scce.ucas.ac.cn/index.php/zh-CN/szdw/graduateteacher",
+     "sha256": "bb9208f645b1277cb0b11c4a7409d1fca4cf4e312527899abd74079d6245041c",
+     "quote": "夏清 夏玉立"
+    }
    ]
   },
   {
@@ -47678,8 +48264,8 @@
   {
    "pi": "Yong Liu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived CASIA profile (2020); it points only to a UCAS profile card, which does not count as a site. One web search (\"Yong Liu\" 刘勇 National Laboratory of Pattern Recognition Institute of Automation brain homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T05:21:17+00:00",
    "checks": [
     {
@@ -47699,24 +48285,37 @@
      "url": null,
      "at": "2026-12-20T05:21:17+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20200519210150id_/http://www.ia.cas.cn:80/sourcedb_ia_cas/cn/iaexpert/201210/t20121002_3655034.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4a0172268b26e79b66ce2400d162ecd6618f7ef5fa0eb256ded785104e4274d6",
+     "quote": "更多详细介绍请参见：http://people.ucas.edu.cn/~yongliu"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the archived CASIA profile (2020); it points only to a UCAS profile card, which does not count as a site. One web search (\"Yong Liu\" 刘勇 National Laboratory of Pattern Recognition Institute of Automation brain homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20200519210150id_/http://www.ia.cas.cn:80/sourcedb_ia_cas/cn/iaexpert/201210/t20121002_3655034.html",
+     "sha256": "4a0172268b26e79b66ce2400d162ecd6618f7ef5fa0eb256ded785104e4274d6",
+     "quote": "更多详细介绍请参见：http://people.ucas.edu.cn/~yongliu"
+    }
    ]
   },
   {
    "pi": "Yuqing Zhu(朱妤晴)",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:33:56+00:00",
    "checks": [
     {
@@ -47736,24 +48335,81 @@
      "url": null,
      "at": "2026-12-20T06:33:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhuyuqing.github.io",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "bb282f476755cadce73bb76a2db5fd39cef0ab618fd116dfe12f0843135001bd",
+     "name_quote": "Yuqing Zhu",
+     "tie_quote": "Before, she worked at the Institute of Computing Technology, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://zhuyuqing.github.io",
+   "kind": "pi_homepage",
+   "sha256": "bb282f476755cadce73bb76a2db5fd39cef0ab618fd116dfe12f0843135001bd",
+   "evidence": {
+    "url": "https://zhuyuqing.github.io",
+    "sha256": "bb282f476755cadce73bb76a2db5fd39cef0ab618fd116dfe12f0843135001bd",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhuyuqing.github.io",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "bb282f476755cadce73bb76a2db5fd39cef0ab618fd116dfe12f0843135001bd",
+     "name_quote": "Yuqing Zhu",
+     "tie_quote": "Before, she worked at the Institute of Computing Technology, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yuqing Zhu",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Yuqing Zhu') the full-name verifier cannot match; official source https://zhuyuqing.github.io binds it to the registered person ('Before, she worked at the Institute of Computing Technology, Chinese Academy of Sciences'). Own page read live; names the person and states the earlier post at this CAS institute within the appointment window.",
+    "selected_url": "https://zhuyuqing.github.io",
+    "selected_sha256": "bb282f476755cadce73bb76a2db5fd39cef0ab618fd116dfe12f0843135001bd",
+    "name_quote": "Yuqing Zhu",
+    "tie_quote": "Before, she worked at the Institute of Computing Technology, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://zhuyuqing.github.io",
+     "sha256": "bb282f476755cadce73bb76a2db5fd39cef0ab618fd116dfe12f0843135001bd",
+     "quote": "Before, she worked at the Institute of Computing Technology, Chinese Academy of Sciences"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yuwei Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T05:15:48+00:00",
    "checks": [
     {
@@ -47773,24 +48429,81 @@
      "url": null,
      "at": "2026-12-20T05:15:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhangyw.work",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "f77a72910bf13bb95fdee7032d44c2ce2497c75a91c4c715539dda6379f6f431",
+     "name_quote": "Yuwei Zhang",
+     "tie_quote": "I am currently an associate professor at the Beijing Key Laboratory of Intelligent Software Engineering, Institute of Software Chinese Academy of Sciences (ISCAS).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states a post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://zhangyw.work",
+   "kind": "pi_homepage",
+   "sha256": "f77a72910bf13bb95fdee7032d44c2ce2497c75a91c4c715539dda6379f6f431",
+   "evidence": {
+    "url": "https://zhangyw.work",
+    "sha256": "f77a72910bf13bb95fdee7032d44c2ce2497c75a91c4c715539dda6379f6f431",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhangyw.work",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "f77a72910bf13bb95fdee7032d44c2ce2497c75a91c4c715539dda6379f6f431",
+     "name_quote": "Yuwei Zhang",
+     "tie_quote": "I am currently an associate professor at the Beijing Key Laboratory of Intelligent Software Engineering, Institute of Software Chinese Academy of Sciences (ISCAS).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states a post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states a post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yuwei Zhang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Yuwei Zhang') the full-name verifier cannot match; official source https://zhangyw.work binds it to the registered person ('I am currently an associate professor at the Beijing Key Laboratory of Intelligent Software Engineering, Institute of Software Chinese Academy of Sciences (ISCAS).'). Own page read live; names the person and states a post at a CAS institute, so it binds itself.",
+    "selected_url": "https://zhangyw.work",
+    "selected_sha256": "f77a72910bf13bb95fdee7032d44c2ce2497c75a91c4c715539dda6379f6f431",
+    "name_quote": "Yuwei Zhang",
+    "tie_quote": "I am currently an associate professor at the Beijing Key Laboratory of Intelligent Software Engineering, Institute of Software Chinese Academy of Sciences (ISCAS).",
+    "binding_source": {
+     "url": "https://zhangyw.work",
+     "sha256": "f77a72910bf13bb95fdee7032d44c2ce2497c75a91c4c715539dda6379f6f431",
+     "quote": "I am currently an associate professor at the Beijing Key Laboratory of Intelligent Software Engineering, Institute of Software Chinese Academy of Sciences (ISCAS)."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yujun Zhang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2026; no school lab site yet",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the UCAS profile card (does not count as a site, prints no homepage) and the ICT faculty-list entry; the fetch tool refused the ICT profile page on www.ict.cas.cn. One web search (\"Yujun Zhang\" 张玉军 中国科学院计算技术研究所 个人主页 OR 课题组) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:38:10+00:00",
    "checks": [
     {
@@ -47810,24 +48523,37 @@
      "url": null,
      "at": "2026-12-20T06:38:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~yujun",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "249af38617fb86e3ed13e50202e5a6668ed02d5b4c95e580d59ea6af0df98a9f",
+     "quote": "张玉军 中国科学院计算技术研究所 网络技术研究中心主任"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the UCAS profile card (does not count as a site, prints no homepage) and the ICT faculty-list entry; the fetch tool refused the ICT profile page on www.ict.cas.cn. One web search (\"Yujun Zhang\" 张玉军 中国科学院计算技术研究所 个人主页 OR 课题组) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://people.ucas.ac.cn/~yujun",
+     "sha256": "249af38617fb86e3ed13e50202e5a6668ed02d5b4c95e580d59ea6af0df98a9f",
+     "quote": "张玉军 中国科学院计算技术研究所 网络技术研究中心主任"
+    }
    ]
   },
   {
    "pi": "Zhaoxiang Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile (biography, no homepage link). Also tried http://www.zhaoxiangzhang.net/, which the fetch tool refused (not read). One web search (\"Zhaoxiang Zhang\" 张兆翔 Institute of Automation homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:06:44+00:00",
    "checks": [
     {
@@ -47847,24 +48573,37 @@
      "url": null,
      "at": "2026-12-20T06:06:44+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240422_7129877.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ed5a1580ccedc4df8259b691fb465cbdcf27a620af80dc40f90a6a2d9d711605",
+     "quote": "张兆翔，博士，中国科学院自动化研究所智能感知与计算研究中心常务副主任"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile (biography, no homepage link). Also tried http://www.zhaoxiangzhang.net/, which the fetch tool refused (not read). One web search (\"Zhaoxiang Zhang\" 张兆翔 Institute of Automation homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240422_7129877.html",
+     "sha256": "ed5a1580ccedc4df8259b691fb465cbdcf27a620af80dc40f90a6a2d9d711605",
+     "quote": "张兆翔，博士，中国科学院自动化研究所智能感知与计算研究中心常务副主任"
+    }
    ]
   },
   {
    "pi": "Zhen Shen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile (title, address only; no homepage link). The search showed only a UCAS profile card, which does not count. One web search (\"Zhen Shen\" 沈震 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T05:29:01+00:00",
    "checks": [
     {
@@ -47884,17 +48623,30 @@
      "url": null,
      "at": "2026-12-20T05:29:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131968.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a2f0d48b8fb3efecbb345493072eba7b5c884c7d1e1d50f622a8b35e0a58c71b",
+     "quote": "沈震 / 职 称: 正高级"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile (title, address only; no homepage link). The search showed only a UCAS profile card, which does not count. One web search (\"Zhen Shen\" 沈震 Institute of Automation Chinese Academy of Sciences homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131968.html",
+     "sha256": "a2f0d48b8fb3efecbb345493072eba7b5c884c7d1e1d50f622a8b35e0a58c71b",
+     "quote": "沈震 / 职 称: 正高级"
+    }
    ]
   },
   {
@@ -48213,8 +48965,8 @@
   {
    "pi": "Junliang Xing",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): He moved to Tsinghua in 2022. Read his Tsinghua profile; it links only a lab people page on pi.cs.tsinghua.edu.cn, and the fetch tool refused that host (his page there, /lab/people/jlxing/en/, not read). One web search (\"Junliang Xing\" homepage Institute of Automation) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:09:54+00:00",
    "checks": [
     {
@@ -48234,24 +48986,37 @@
      "url": null,
      "at": "2026-12-20T06:09:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.tsinghua.edu.cn/csen/info/1306/4423.htm",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "ed2415b7d218fc7484b727e84953701c806059b6334d0b2eb72b473676d69b21",
+     "quote": "Homepage：https://pi.cs.tsinghua.edu.cn/people/#faculty"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "He moved to Tsinghua in 2022. Read his Tsinghua profile; it links only a lab people page on pi.cs.tsinghua.edu.cn, and the fetch tool refused that host (his page there, /lab/people/jlxing/en/, not read). One web search (\"Junliang Xing\" homepage Institute of Automation) showed no own or group site for this person.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://www.cs.tsinghua.edu.cn/csen/info/1306/4423.htm",
+     "sha256": "ed2415b7d218fc7484b727e84953701c806059b6334d0b2eb72b473676d69b21",
+     "quote": "Homepage：https://pi.cs.tsinghua.edu.cn/people/#faculty"
+    }
    ]
   },
   {
    "pi": "Qingyi Gu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile (no homepage link). The search showed a UCAS profile card only. One web search (\"Qingyi Gu\" 顾庆毅 Institute of Automation high-speed vision lab homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T02:39:08+00:00",
    "checks": [
     {
@@ -48271,24 +49036,37 @@
      "url": null,
      "at": "2026-12-20T02:39:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/yjy/202406/t20240618_7191316.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3c9d4dcc9184b2ad8d9a30d4d8690a61e7f7b3e26594a469f2e8179149dd21ee",
+     "quote": "顾庆毅 男，博士，中国科学院自动化研究所研究员、博士生导师"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile (no homepage link). The search showed a UCAS profile card only. One web search (\"Qingyi Gu\" 顾庆毅 Institute of Automation high-speed vision lab homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202406/t20240618_7191316.html",
+     "sha256": "3c9d4dcc9184b2ad8d9a30d4d8690a61e7f7b3e26594a469f2e8179149dd21ee",
+     "quote": "顾庆毅 男，博士，中国科学院自动化研究所研究员、博士生导师"
+    }
    ]
   },
   {
    "pi": "Linjing Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived CASIA profile (2022): contact fields only, no homepage. One web search (\"Linjing Li\" 李林静 Institute of Automation homepage) showed only a UCAS profile card (people.ucas.ac.cn/~ljli; refused by the fetch tool, and a card does not count).",
    "audited_at": "2026-12-20T06:44:46+00:00",
    "checks": [
     {
@@ -48308,24 +49086,37 @@
      "url": null,
      "at": "2026-12-20T06:44:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220816070634id_/http://www.ia.cas.cn/sourcedb_ia_cas/cn/iaexpert/201603/t20160316_4551080.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "27cbc4ef7c238165dfce863a40c58b06d4f19a39e0276a0e0dfcd862d22d4e79",
+     "quote": "姓名： 李林静 性别： 男 职称： 正高级"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the archived CASIA profile (2022): contact fields only, no homepage. One web search (\"Linjing Li\" 李林静 Institute of Automation homepage) showed only a UCAS profile card (people.ucas.ac.cn/~ljli; refused by the fetch tool, and a card does not count).",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220816070634id_/http://www.ia.cas.cn/sourcedb_ia_cas/cn/iaexpert/201603/t20160316_4551080.html",
+     "sha256": "27cbc4ef7c238165dfce863a40c58b06d4f19a39e0276a0e0dfcd862d22d4e79",
+     "quote": "姓名： 李林静 性别： 男 职称： 正高级"
+    }
    ]
   },
   {
    "pi": "Hui Hui",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile (no homepage link). The search showed only a UCAS profile card, which does not count. One web search (\"Hui Hui\" 惠辉 Institute of Automation molecular imaging magnetic particle imaging homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:25:53+00:00",
    "checks": [
     {
@@ -48345,24 +49136,37 @@
      "url": null,
      "at": "2026-12-20T06:25:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/202404/t20240422_7129852.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "78eceedbbf92a5962556f4f3fb3d3466edaef5c24f0e7948f401c9af8f28cc7d",
+     "quote": "2022-04~现在, 中国科学院自动化研究所, 研究员"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile (no homepage link). The search showed only a UCAS profile card, which does not count. One web search (\"Hui Hui\" 惠辉 Institute of Automation molecular imaging magnetic particle imaging homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/202404/t20240422_7129852.html",
+     "sha256": "78eceedbbf92a5962556f4f3fb3d3466edaef5c24f0e7948f401c9af8f28cc7d",
+     "quote": "2022-04~现在, 中国科学院自动化研究所, 研究员"
+    }
    ]
   },
   {
    "pi": "Junnan Zhu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile (no homepage link). One web search (\"Junnan Zhu\" 朱军楠 Institute of Automation homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:29:21+00:00",
    "checks": [
     {
@@ -48382,17 +49186,30 @@
      "url": null,
      "at": "2026-12-20T06:29:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129924.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "87442beaa4ba36515d717bc147bf39d71b5cc240cb3cc31e6a2eef751ca733e9",
+     "quote": "自2020年7月起留在自动化所工作至今"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile (no homepage link). One web search (\"Junnan Zhu\" 朱军楠 Institute of Automation homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129924.html",
+     "sha256": "87442beaa4ba36515d717bc147bf39d71b5cc240cb3cc31e6a2eef751ca733e9",
+     "quote": "自2020年7月起留在自动化所工作至今"
+    }
    ]
   },
   {
@@ -48445,8 +49262,8 @@
   {
    "pi": "Wenji Mao",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2026; no school lab site yet",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile (no homepage link). The search showed UCAS profile cards and institute pages only. One web search (\"Wenji Mao\" 毛文吉 Institute of Automation homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T05:36:46+00:00",
    "checks": [
     {
@@ -48466,24 +49283,37 @@
      "url": null,
      "at": "2026-12-20T05:36:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131823.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f07a1ce284a11f16eaa5fbbfdd694e1efdf253714524713e83b40e151eb6dce9",
+     "quote": "2012年至今任研究员、博士生导师"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile (no homepage link). The search showed UCAS profile cards and institute pages only. One web search (\"Wenji Mao\" 毛文吉 Institute of Automation homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131823.html",
+     "sha256": "f07a1ce284a11f16eaa5fbbfdd694e1efdf253714524713e83b40e151eb6dce9",
+     "quote": "2012年至今任研究员、博士生导师"
+    }
    ]
   },
   {
    "pi": "Changde Du",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:32:46+00:00",
    "checks": [
     {
@@ -48503,18 +49333,75 @@
      "url": null,
      "at": "2026-12-20T06:32:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://changdedu.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "32a9ef9019ec58cdc857a91025783e14a5b4a5ad54aab4df9a7577003d145330",
+     "name_quote": "Changde Du (杜长德)",
+     "tie_quote": "中国科学院自动化研究所副研究员",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://changdedu.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "32a9ef9019ec58cdc857a91025783e14a5b4a5ad54aab4df9a7577003d145330",
+   "evidence": {
+    "url": "https://changdedu.github.io/",
+    "sha256": "32a9ef9019ec58cdc857a91025783e14a5b4a5ad54aab4df9a7577003d145330",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://changdedu.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "32a9ef9019ec58cdc857a91025783e14a5b4a5ad54aab4df9a7577003d145330",
+     "name_quote": "Changde Du (杜长德)",
+     "tie_quote": "中国科学院自动化研究所副研究员",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Changde Du (杜长德)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Changde Du (杜长德)') the full-name verifier cannot match; official source https://changdedu.github.io/ binds it to the registered person ('中国科学院自动化研究所副研究员'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://changdedu.github.io/",
+    "selected_sha256": "32a9ef9019ec58cdc857a91025783e14a5b4a5ad54aab4df9a7577003d145330",
+    "name_quote": "Changde Du (杜长德)",
+    "tie_quote": "中国科学院自动化研究所副研究员",
+    "binding_source": {
+     "url": "https://changdedu.github.io/",
+     "sha256": "32a9ef9019ec58cdc857a91025783e14a5b4a5ad54aab4df9a7577003d145330",
+     "quote": "中国科学院自动化研究所副研究员"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Huiguang He",
@@ -48566,8 +49453,8 @@
   {
    "pi": "张铁林",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:31:36+00:00",
    "checks": [
     {
@@ -48587,24 +49474,81 @@
      "url": null,
      "at": "2026-12-20T06:31:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.zhangtielinhomepage.com/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "3a8065e9880158c9fc178ba2c35a8505fa5cf7d0e963bd3c8e8e71bd9312e0fc",
+     "name_quote": "张铁林 博士 研究组组长",
+     "tie_quote": "2022年至今，担任中科院自动化所复杂系统认知与决策重点实验室PI组长",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Site of the research group he leads; lists him as group head and states his PI post at CASIA since 2022."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "http://www.zhangtielinhomepage.com/",
+   "kind": "pi_homepage",
+   "sha256": "3a8065e9880158c9fc178ba2c35a8505fa5cf7d0e963bd3c8e8e71bd9312e0fc",
+   "evidence": {
+    "url": "http://www.zhangtielinhomepage.com/",
+    "sha256": "3a8065e9880158c9fc178ba2c35a8505fa5cf7d0e963bd3c8e8e71bd9312e0fc",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.zhangtielinhomepage.com/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "3a8065e9880158c9fc178ba2c35a8505fa5cf7d0e963bd3c8e8e71bd9312e0fc",
+     "name_quote": "张铁林 博士 研究组组长",
+     "tie_quote": "2022年至今，担任中科院自动化所复杂系统认知与决策重点实验室PI组长",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Site of the research group he leads; lists him as group head and states his PI post at CASIA since 2022."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Site of the research group he leads; lists him as group head and states his PI post at CASIA since 2022.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "张铁林 博士 研究组组长",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('张铁林 博士 研究组组长') the full-name verifier cannot match; official source http://www.zhangtielinhomepage.com/ binds it to the registered person ('2022年至今，担任中科院自动化所复杂系统认知与决策重点实验室PI组长'). Site of the research group he leads; lists him as group head and states his PI post at CASIA since 2022.",
+    "selected_url": "http://www.zhangtielinhomepage.com/",
+    "selected_sha256": "3a8065e9880158c9fc178ba2c35a8505fa5cf7d0e963bd3c8e8e71bd9312e0fc",
+    "name_quote": "张铁林 博士 研究组组长",
+    "tie_quote": "2022年至今，担任中科院自动化所复杂系统认知与决策重点实验室PI组长",
+    "binding_source": {
+     "url": "http://www.zhangtielinhomepage.com/",
+     "sha256": "3a8065e9880158c9fc178ba2c35a8505fa5cf7d0e963bd3c8e8e71bd9312e0fc",
+     "quote": "2022年至今，担任中科院自动化所复杂系统认知与决策重点实验室PI组长"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Zidong Du",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T05:37:50+00:00",
    "checks": [
     {
@@ -48624,24 +49568,81 @@
      "url": null,
      "at": "2026-12-20T05:37:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zidongdu.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "2ee5a368212f7b40bc70ff2ba3bfc2eabfae08d57fac02db8e6f3f0b4fdb6d28",
+     "name_quote": "Zidong Du 杜子东",
+     "tie_quote": "Zidong Du 杜子东 Institute of Computing Technology, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://zidongdu.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "2ee5a368212f7b40bc70ff2ba3bfc2eabfae08d57fac02db8e6f3f0b4fdb6d28",
+   "evidence": {
+    "url": "https://zidongdu.github.io/",
+    "sha256": "2ee5a368212f7b40bc70ff2ba3bfc2eabfae08d57fac02db8e6f3f0b4fdb6d28",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zidongdu.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "2ee5a368212f7b40bc70ff2ba3bfc2eabfae08d57fac02db8e6f3f0b4fdb6d28",
+     "name_quote": "Zidong Du 杜子东",
+     "tie_quote": "Zidong Du 杜子东 Institute of Computing Technology, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Zidong Du 杜子东",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Zidong Du 杜子东') the full-name verifier cannot match; official source https://zidongdu.github.io/ binds it to the registered person ('Zidong Du 杜子东 Institute of Computing Technology, Chinese Academy of Sciences'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://zidongdu.github.io/",
+    "selected_sha256": "2ee5a368212f7b40bc70ff2ba3bfc2eabfae08d57fac02db8e6f3f0b4fdb6d28",
+    "name_quote": "Zidong Du 杜子东",
+    "tie_quote": "Zidong Du 杜子东 Institute of Computing Technology, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://zidongdu.github.io/",
+     "sha256": "2ee5a368212f7b40bc70ff2ba3bfc2eabfae08d57fac02db8e6f3f0b4fdb6d28",
+     "quote": "Zidong Du 杜子东 Institute of Computing Technology, Chinese Academy of Sciences"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "张启超",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile (no homepage link). One web search (张启超 中国科学院自动化研究所 个人主页 Qichao Zhang CASIA reinforcement learning) showed no own or group site for this person.",
    "audited_at": "2026-12-20T05:25:40+00:00",
    "checks": [
     {
@@ -48661,24 +49662,37 @@
      "url": null,
      "at": "2026-12-20T05:25:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129928.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "cf997726573438ba1c9690ea6a347f34a0817877dc0d58d0910e79df14a245cb",
+     "quote": "2019-09~至今, 中国科学院自动化研究所, 副研究员"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile (no homepage link). One web search (张启超 中国科学院自动化研究所 个人主页 Qichao Zhang CASIA reinforcement learning) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240422_7129928.html",
+     "sha256": "cf997726573438ba1c9690ea6a347f34a0817877dc0d58d0910e79df14a245cb",
+     "quote": "2019-09~至今, 中国科学院自动化研究所, 副研究员"
+    }
    ]
   },
   {
    "pi": "唐帆",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ICT profile; its personal-page link is only a Google Scholar profile. One web search (\"Fan Tang\" 唐帆 Institute of Computing Technology homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T02:59:11+00:00",
    "checks": [
     {
@@ -48698,24 +49712,37 @@
      "url": null,
      "at": "2026-12-20T02:59:11+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.ict.ac.cn/sourcedb/cn/jssrck/202403/t20240328_7058793.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3d0a00220a6692edc685d0f16983ceed7bb3152e85b0e56e95631caa5bb05573",
+     "quote": "个人网页：https://scholar.google.com/citations?user=PdKElfwAAAAJ"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the ICT profile; its personal-page link is only a Google Scholar profile. One web search (\"Fan Tang\" 唐帆 Institute of Computing Technology homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://www.ict.ac.cn/sourcedb/cn/jssrck/202403/t20240328_7058793.html",
+     "sha256": "3d0a00220a6692edc685d0f16983ceed7bb3152e85b0e56e95631caa5bb05573",
+     "quote": "个人网页：https://scholar.google.com/citations?user=PdKElfwAAAAJ"
+    }
    ]
   },
   {
    "pi": "王少楠",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:46:56+00:00",
    "checks": [
     {
@@ -48735,24 +49762,81 @@
      "url": null,
      "at": "2026-12-20T06:46:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wangshaonan.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+     "name_quote": "Shaonan Wang",
+     "tie_quote": "Previously, I was an Associate Professor at the Institute of Automation, Chinese Academy of Sciences (CAS) in Beijing.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://wangshaonan.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+   "evidence": {
+    "url": "https://wangshaonan.github.io/",
+    "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wangshaonan.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+     "name_quote": "Shaonan Wang",
+     "tie_quote": "Previously, I was an Associate Professor at the Institute of Automation, Chinese Academy of Sciences (CAS) in Beijing.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Shaonan Wang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Shaonan Wang') the full-name verifier cannot match; official source https://wangshaonan.github.io/ binds it to the registered person ('Previously, I was an Associate Professor at the Institute of Automation, Chinese Academy of Sciences (CAS) in Beijing.'). Own page read live; names the person and states the earlier post at this CAS institute within the appointment window.",
+    "selected_url": "https://wangshaonan.github.io/",
+    "selected_sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+    "name_quote": "Shaonan Wang",
+    "tie_quote": "Previously, I was an Associate Professor at the Institute of Automation, Chinese Academy of Sciences (CAS) in Beijing.",
+    "binding_source": {
+     "url": "https://wangshaonan.github.io/",
+     "sha256": "32f9dacad8ee1263e8358618076525a67e9b217653737d2119ac386762841ed5",
+     "quote": "Previously, I was an Associate Professor at the Institute of Automation, Chinese Academy of Sciences (CAS) in Beijing."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sheng Sun",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the ICT profile; its personal-page field is empty. One web search (\"Sheng Sun\" 孙胜 Institute of Computing Technology federated learning homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:49:04+00:00",
    "checks": [
     {
@@ -48772,24 +49856,37 @@
      "url": null,
      "at": "2026-12-20T06:49:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://ict.cas.cn/sourcedb/cn/jssrck/202504/t20250429_7635508.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6f7300825101ce9a2962ed569be85a66f5c18127e8c15b17f13e3284873f2fe5",
+     "quote": "2023.09—至今 中国科学院计算技术研究所 副研究员"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the ICT profile; its personal-page field is empty. One web search (\"Sheng Sun\" 孙胜 Institute of Computing Technology federated learning homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "http://ict.cas.cn/sourcedb/cn/jssrck/202504/t20250429_7635508.html",
+     "sha256": "6f7300825101ce9a2962ed569be85a66f5c18127e8c15b17f13e3284873f2fe5",
+     "quote": "2023.09—至今 中国科学院计算技术研究所 副研究员"
+    }
    ]
   },
   {
    "pi": "Zhihua Fan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:35:02+00:00",
    "checks": [
     {
@@ -48809,24 +49906,81 @@
      "url": null,
      "at": "2026-12-20T06:35:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fanzhihua-ict2024.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "6eedda7382f0f737fdacabc5790e5c588aa0cb16f9d550c9d28e897e9209b515",
+     "name_quote": "Zhihua Fan (范志华)",
+     "tie_quote": "I am an Assistant Professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states a post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://fanzhihua-ict2024.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "6eedda7382f0f737fdacabc5790e5c588aa0cb16f9d550c9d28e897e9209b515",
+   "evidence": {
+    "url": "https://fanzhihua-ict2024.github.io/",
+    "sha256": "6eedda7382f0f737fdacabc5790e5c588aa0cb16f9d550c9d28e897e9209b515",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fanzhihua-ict2024.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "6eedda7382f0f737fdacabc5790e5c588aa0cb16f9d550c9d28e897e9209b515",
+     "name_quote": "Zhihua Fan (范志华)",
+     "tie_quote": "I am an Assistant Professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states a post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states a post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Zhihua Fan (范志华)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Zhihua Fan (范志华)') the full-name verifier cannot match; official source https://fanzhihua-ict2024.github.io/ binds it to the registered person ('I am an Assistant Professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences.'). Own page read live; names the person and states a post at a CAS institute, so it binds itself.",
+    "selected_url": "https://fanzhihua-ict2024.github.io/",
+    "selected_sha256": "6eedda7382f0f737fdacabc5790e5c588aa0cb16f9d550c9d28e897e9209b515",
+    "name_quote": "Zhihua Fan (范志华)",
+    "tie_quote": "I am an Assistant Professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences.",
+    "binding_source": {
+     "url": "https://fanzhihua-ict2024.github.io/",
+     "sha256": "6eedda7382f0f737fdacabc5790e5c588aa0cb16f9d550c9d28e897e9209b515",
+     "quote": "I am an Assistant Professor at the Institute of Computing Technology (ICT), Chinese Academy of Sciences."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jiabei Zeng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:36:10+00:00",
    "checks": [
     {
@@ -48846,18 +50000,75 @@
      "url": null,
      "at": "2026-12-20T06:36:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dualplus.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "3e98cb558c7c4504523a2ef1629495ed0e21d8c97a5bcca4d945ccaaf2fe2ee9",
+     "name_quote": "Jiabei Zeng",
+     "tie_quote": "Associate Professor Institute of Computing Technology, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage, linked from her VIPL (ICT) people page."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://dualplus.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "3e98cb558c7c4504523a2ef1629495ed0e21d8c97a5bcca4d945ccaaf2fe2ee9",
+   "evidence": {
+    "url": "https://dualplus.github.io/",
+    "sha256": "3e98cb558c7c4504523a2ef1629495ed0e21d8c97a5bcca4d945ccaaf2fe2ee9",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dualplus.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "3e98cb558c7c4504523a2ef1629495ed0e21d8c97a5bcca4d945ccaaf2fe2ee9",
+     "name_quote": "Jiabei Zeng",
+     "tie_quote": "Associate Professor Institute of Computing Technology, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own homepage, linked from her VIPL (ICT) people page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own homepage, linked from her VIPL (ICT) people page.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Jiabei Zeng",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Jiabei Zeng') the full-name verifier cannot match; official source https://vipl.ict.ac.cn/people/jbzeng/ binds it to the registered person ('For more information, please refer to https://dualplus.github.io/'). Own homepage, linked from her VIPL (ICT) people page.",
+    "selected_url": "https://dualplus.github.io/",
+    "selected_sha256": "3e98cb558c7c4504523a2ef1629495ed0e21d8c97a5bcca4d945ccaaf2fe2ee9",
+    "name_quote": "Jiabei Zeng",
+    "tie_quote": "Associate Professor Institute of Computing Technology, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://vipl.ict.ac.cn/people/jbzeng/",
+     "sha256": "4bba0dcccb5ef488b0e6a22b9b5b45040c29cbc1986759256c9c626224b498ca",
+     "quote": "For more information, please refer to https://dualplus.github.io/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Guangli Li",
@@ -48956,8 +50167,8 @@
   {
    "pi": "Alexis Pengfei Zhao",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Coordinator check 2026-12-24. His own ORCID biography (stored copy) says he was an Associate Professor with the Institute of Automation, CAS, from 2021 to 2024. One web search, query: \"Alexis Pengfei Zhao\" homepage; it found no own homepage or lab site, only a Stanford Benson Lab member profile (postdoctoral scholar, a profile card of a lab he does not lead) and a bibliography aggregator (csauthors.net).",
    "audited_at": "2026-12-20T06:51:14+00:00",
    "checks": [
     {
@@ -48977,24 +50188,37 @@
      "url": null,
      "at": "2026-12-20T06:51:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://orcid.org/0000-0001-8751-9750/public-record.json",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "67314b8008e1c0ee4b92893e986f35c40d497d3ed7875d2b92d27110d71f1612",
+     "quote": "From 2021 to 2024, he was an Associate Professor with the Institute of Automation, Chinese Academy of Sciences, Beijing."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Coordinator check 2026-12-24. His own ORCID biography (stored copy) says he was an Associate Professor with the Institute of Automation, CAS, from 2021 to 2024. One web search, query: \"Alexis Pengfei Zhao\" homepage; it found no own homepage or lab site, only a Stanford Benson Lab member profile (postdoctoral scholar, a profile card of a lab he does not lead) and a bibliography aggregator (csauthors.net).",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://orcid.org/0000-0001-8751-9750/public-record.json",
+     "sha256": "67314b8008e1c0ee4b92893e986f35c40d497d3ed7875d2b92d27110d71f1612",
+     "quote": "From 2021 to 2024, he was an Associate Professor with the Institute of Automation, Chinese Academy of Sciences, Beijing."
+    }
    ]
   },
   {
    "pi": "Jiwei Yan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:53:23+00:00",
    "checks": [
     {
@@ -49014,18 +50238,75 @@
      "url": null,
      "at": "2026-12-20T06:53:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hanada31.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "0a7a2fa97b4bb02a17e4d008501ea1b7fe0b244c4c9a8b1b4876f60ed679ecca",
+     "name_quote": "Jiwei Yan 燕季薇",
+     "tie_quote": "Associate Professor at Technology Center of Software Engineering, Institute of Software, CAS.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://hanada31.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "0a7a2fa97b4bb02a17e4d008501ea1b7fe0b244c4c9a8b1b4876f60ed679ecca",
+   "evidence": {
+    "url": "https://hanada31.github.io/",
+    "sha256": "0a7a2fa97b4bb02a17e4d008501ea1b7fe0b244c4c9a8b1b4876f60ed679ecca",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hanada31.github.io/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "0a7a2fa97b4bb02a17e4d008501ea1b7fe0b244c4c9a8b1b4876f60ed679ecca",
+     "name_quote": "Jiwei Yan 燕季薇",
+     "tie_quote": "Associate Professor at Technology Center of Software Engineering, Institute of Software, CAS.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Jiwei Yan 燕季薇",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Jiwei Yan 燕季薇') the full-name verifier cannot match; official source https://hanada31.github.io/ binds it to the registered person ('Associate Professor at Technology Center of Software Engineering, Institute of Software, CAS.'). Own page read live; it names the person and the post at a CAS institute, so it binds itself.",
+    "selected_url": "https://hanada31.github.io/",
+    "selected_sha256": "0a7a2fa97b4bb02a17e4d008501ea1b7fe0b244c4c9a8b1b4876f60ed679ecca",
+    "name_quote": "Jiwei Yan 燕季薇",
+    "tie_quote": "Associate Professor at Technology Center of Software Engineering, Institute of Software, CAS.",
+    "binding_source": {
+     "url": "https://hanada31.github.io/",
+     "sha256": "0a7a2fa97b4bb02a17e4d008501ea1b7fe0b244c4c9a8b1b4876f60ed679ecca",
+     "quote": "Associate Professor at Technology Center of Software Engineering, Institute of Software, CAS."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Fu Song",
@@ -49175,8 +50456,8 @@
   {
    "pi": "Chuang Wang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile; it prints only a member page on the PAL group site (the fetch tool refused it; a member page would not count). The search showed UCAS profile cards only. One web search (\"Chuang Wang\" 王闯 Institute of Automation homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T06:00:34+00:00",
    "checks": [
     {
@@ -49196,24 +50477,37 @@
      "url": null,
      "at": "2026-12-20T06:00:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240425_7131964.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4f89e9ca47a590f87964a8727ba95c9a920e53eac1602b1346b75e2ce23f2175",
+     "quote": "http://www.nlpr.ia.ac.cn/pal/People/WangChuang.html"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile; it prints only a member page on the PAL group site (the fetch tool refused it; a member page would not count). The search showed UCAS profile cards only. One web search (\"Chuang Wang\" 王闯 Institute of Automation homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/fyjy/202404/t20240425_7131964.html",
+     "sha256": "4f89e9ca47a590f87964a8727ba95c9a920e53eac1602b1346b75e2ce23f2175",
+     "quote": "http://www.nlpr.ia.ac.cn/pal/People/WangChuang.html"
+    }
    ]
   },
   {
    "pi": "Zheng Lian",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T06:41:32+00:00",
    "checks": [
     {
@@ -49233,24 +50527,81 @@
      "url": null,
      "at": "2026-12-20T06:41:32+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zeroqiaoba.github.io/Homepage/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "6701f3b479de120e07e0004dc7b5584486caa84da5739b26c11c402b9dddd9e0",
+     "name_quote": "Zheng Lian (连政)",
+     "tie_quote": "Assistant Professor, State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences, Sep 2021 – Sep 2024",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://zeroqiaoba.github.io/Homepage/",
+   "kind": "pi_homepage",
+   "sha256": "6701f3b479de120e07e0004dc7b5584486caa84da5739b26c11c402b9dddd9e0",
+   "evidence": {
+    "url": "https://zeroqiaoba.github.io/Homepage/",
+    "sha256": "6701f3b479de120e07e0004dc7b5584486caa84da5739b26c11c402b9dddd9e0",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zeroqiaoba.github.io/Homepage/",
+     "at": "2026-12-24T18:38:20+00:00",
+     "sha256": "6701f3b479de120e07e0004dc7b5584486caa84da5739b26c11c402b9dddd9e0",
+     "name_quote": "Zheng Lian (连政)",
+     "tie_quote": "Assistant Professor, State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences, Sep 2021 – Sep 2024",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page read live; names the person and states the earlier post at this CAS institute within the appointment window.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Zheng Lian (连政)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Zheng Lian (连政)') the full-name verifier cannot match; official source https://zeroqiaoba.github.io/Homepage/ binds it to the registered person ('Assistant Professor, State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences, Sep 2021 – Sep 2024'). Own page read live; names the person and states the earlier post at this CAS institute within the appointment window.",
+    "selected_url": "https://zeroqiaoba.github.io/Homepage/",
+    "selected_sha256": "6701f3b479de120e07e0004dc7b5584486caa84da5739b26c11c402b9dddd9e0",
+    "name_quote": "Zheng Lian (连政)",
+    "tie_quote": "Assistant Professor, State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences, Sep 2021 – Sep 2024",
+    "binding_source": {
+     "url": "https://zeroqiaoba.github.io/Homepage/",
+     "sha256": "6701f3b479de120e07e0004dc7b5584486caa84da5739b26c11c402b9dddd9e0",
+     "quote": "Assistant Professor, State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences, Sep 2021 – Sep 2024"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Shuangyi Wang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the CASIA profile; its only homepage link is a UCAS profile card, which does not count as a site. One web search (\"Shuangyi Wang\" 王双翌 Institute of Automation medical robotics homepage) showed no own or group site for this person.",
    "audited_at": "2026-12-20T05:58:22+00:00",
    "checks": [
     {
@@ -49270,17 +50621,30 @@
      "url": null,
      "at": "2026-12-20T05:58:22+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131826.html",
+     "at": "2026-12-24T18:38:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6887f340373d3363a0925c03b25f1e96b11480d62fd73c40ccfe14ed042461b2",
+     "quote": "个人主页：https://people.ucas.edu.cn/~shuangyiwang"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the CASIA profile; its only homepage link is a UCAS profile card, which does not count as a site. One web search (\"Shuangyi Wang\" 王双翌 Institute of Automation medical robotics homepage) showed no own or group site for this person.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131826.html",
+     "sha256": "6887f340373d3363a0925c03b25f1e96b11480d62fd73c40ccfe14ed042461b2",
+     "quote": "个人主页：https://people.ucas.edu.cn/~shuangyiwang"
+    }
    ]
   },
   {
