@@ -498,6 +498,21 @@ def test_explicit_stage06_preflight_checks_sealed_sources(maintenance_sources, m
     assert any('audit missing' in item for item in result['findings'])
 
 
+@pytest.mark.parametrize('body', [None, '{not json'])
+def test_stage06_preflight_reports_unreadable_homes_as_findings(maintenance_sources, monkeypatch, body):
+    from pihier import preflight
+    path = maintenance_sources.data / 'home-departments-school.json'
+    if body is None:
+        path.unlink()
+    else:
+        path.write_text(body)
+    monkeypatch.setattr(preflight, 'problems', lambda school: [(path, 'missing or malformed home source')])
+    monkeypatch.setattr(C, 'evidence_view_findings', lambda school: [])
+    result = C.environment_preflight('u', through=6)
+    assert not result['ready'] and result['maintenance_inputs_checked']
+    assert any('cannot read home-department source' in item for item in result['findings'])
+
+
 def test_environment_preflight_catches_the_three_expensive_suite_setup_failures(tmp_path, monkeypatch):
     import data_dictionary
     from pihier import preflight

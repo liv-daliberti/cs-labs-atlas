@@ -201,8 +201,12 @@ def evidence_view_findings(school):
 def maintenance_input_findings(school):
     """Check sealed home evidence before a stages0-6 job can spend a build."""
     import stage_gate
-    homes = read(P.data('home-departments-school.json', school)) or []
-    by_name = {row['name']: row for row in homes}
+    path = P.data('home-departments-school.json', school)
+    try:
+        homes = read(path) or []
+        by_name = {row['name']: row for row in homes}
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        return [f'{path}: cannot read home-department source: {exc}']
     findings = stage_gate.home_department_findings(school, by_name)
     audit_findings, _ = maintenance_home_findings(school)
     return list(dict.fromkeys(findings + audit_findings))
