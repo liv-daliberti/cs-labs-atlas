@@ -16604,8 +16604,8 @@
   {
    "pi": "Kezhi Mao",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): The page recorded before, http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm (2007 copy), is the School of EEE's staff CV page (school cv directory, third-person biography), i.e. a school profile, not his own site. The current EEE people list links only his DR-NTU profile. The websites audit r10 auditor ran one web search and found no own site or lab site.",
    "audited_at": "2026-12-22T14:39:01+00:00",
    "checks": [
     {
@@ -16672,16 +16672,12 @@
      "final_url": "https://web.archive.org/web/20071214065144id_/http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
      "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
-     "at": "2026-12-22T15:12:30+00:00",
+     "at": "2026-12-24T20:53:01+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
-     "name_quote": "MAO Kezhi",
-     "tie_quote": "1998 to September 1998, a Research Fellow at Nanyang Technological University from September 1998 to May 2",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-22",
-     "note": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school."
+     "quote": "MAO Kezhi"
     }
    ],
    "places_checked": [
@@ -16695,66 +16691,18 @@
    "checked_at": "2026-12-22T14:39:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "web_search_reviewed",
-   "listed_on": null,
-   "sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
-   "evidence": {
-    "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
-    "sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
-    "source": "web_search_reviewed"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
-     "at": "2026-12-22T15:12:30+00:00",
-     "sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
-     "name_quote": "MAO Kezhi",
-     "tie_quote": "1998 to September 1998, a Research Fellow at Nanyang Technological University from September 1998 to May 2",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-22",
-     "note": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school."
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
-    "rejected_url": null,
-    "evidence": {
+   "rejected_url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
+   "rejected_reason": "The page recorded before, http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm (2007 copy), is the School of EEE's staff CV page (school cv directory, third-person biography), i.e. a school profile, not his own site. The current EEE people list links only his DR-NTU profile. The websites audit r10 auditor ran one web search and found no own site or lab site.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
      "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
      "sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
-     "source": "web_search_reviewed"
+     "quote": "MAO Kezhi"
     }
-   },
-   "verification_quote": "MAO Kezhi",
-   "retained_review": {
-    "reviewer": "claude-s3-all-1219-apply",
-    "reviewed_on": "2026-12-22",
-    "why": "Owned page names the PI by a short form ('MAO Kezhi') the full-name verifier cannot match; official source http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm binds it to the registered person ('1998 to September 1998, a Research Fellow at Nanyang Technological University from September 1998 to May 2'). Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school.",
-    "selected_url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
-    "selected_sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
-    "name_quote": "MAO Kezhi",
-    "tie_quote": "1998 to September 1998, a Research Fellow at Nanyang Technological University from September 1998 to May 2",
-    "binding_source": {
-     "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
-     "sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
-     "quote": "1998 to September 1998, a Research Fellow at Nanyang Technological University from September 1998 to May 2"
-    }
-   },
-   "preserved_review_on_refresh": true
+   ]
   },
   {
    "pi": "Kye Yak See",
@@ -34588,8 +34536,8 @@
   {
    "pi": "SOCI, Cesare",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): His own site is the Website link the NTU people list gives, http://www1.spms.ntu.edu.sg/~oson/, which redirects to web.spms.ntu.edu.sg/~oson/; the fetch tool refuses that host (robots, opt-out or host block), and also refuses the group domain www.nanophotonics.sg, so neither was read and no workaround was tried. The page recorded before, the CDPT centre's investigators list, is a list of all the centre's investigators, not his site.",
    "audited_at": "2026-12-02T03:59:14+00:00",
    "checks": [
     {
@@ -34633,16 +34581,12 @@
      "via": "department_listing_link"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/cdpt/people/investigators",
-     "at": "2026-12-24T01:26:33+00:00",
+     "at": "2026-12-24T20:53:01+00:00",
+     "result": "reviewed_host_blocked_by_robots",
      "sha256": "47ef54e637f0330597a83a18eaceb2b5b567709427f4922c66de7b5246e1893d",
-     "name_quote": "SOCI, Cesare",
-     "tie_quote": "Corporate NTU Centre for Disruptive Photonic Technologies",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-24",
-     "note": "Coordinator ownership review, not independent (retain): Investigators page of the NTU Centre for Disruptive Photonic Technologies microsite (www.ntu.edu.sg/cdpt) prints him as Acting Director. Found via the NTU research centres directory; no web search run."
+     "quote": "SOCI, Cesare"
     }
    ],
    "places_checked": [
@@ -34653,58 +34597,18 @@
    "checked_at": "2026-12-02T03:59:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://www.ntu.edu.sg/cdpt/people/investigators",
-   "kind": "pi_homepage",
-   "sha256": "47ef54e637f0330597a83a18eaceb2b5b567709427f4922c66de7b5246e1893d",
-   "evidence": {
-    "url": "https://www.ntu.edu.sg/cdpt/people/investigators",
-    "sha256": "47ef54e637f0330597a83a18eaceb2b5b567709427f4922c66de7b5246e1893d",
-    "source": "web_search_reviewed"
-   },
-   "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_reason": "His own site is the Website link the NTU people list gives, http://www1.spms.ntu.edu.sg/~oson/, which redirects to web.spms.ntu.edu.sg/~oson/; the fetch tool refuses that host (robots, opt-out or host block), and also refuses the group domain www.nanophotonics.sg, so neither was read and no workaround was tried. The page recorded before, the CDPT centre's investigators list, is a list of all the centre's investigators, not his site.",
+   "review_sources": [
     {
-     "source": "web_search_reviewed",
-     "url": "https://www.ntu.edu.sg/cdpt/people/investigators",
-     "at": "2026-12-24T01:26:33+00:00",
-     "sha256": "47ef54e637f0330597a83a18eaceb2b5b567709427f4922c66de7b5246e1893d",
-     "name_quote": "SOCI, Cesare",
-     "tie_quote": "Corporate NTU Centre for Disruptive Photonic Technologies",
-     "reviewer": "claude-s3-all-1219-apply",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-24",
-     "note": "Coordinator ownership review, not independent (retain): Investigators page of the NTU Centre for Disruptive Photonic Technologies microsite (www.ntu.edu.sg/cdpt) prints him as Acting Director. Found via the NTU research centres directory; no web search run."
-    }
-   ],
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Coordinator ownership review, not independent (retain): Investigators page of the NTU Centre for Disruptive Photonic Technologies microsite (www.ntu.edu.sg/cdpt) prints him as Acting Director. Found via the NTU research centres directory; no web search run.",
-   "review_prior": {
-    "coverage": "reason",
-    "reason_code": "host_blocked_by_robots",
-    "url": null,
-    "rejected_url": null
-   },
-   "verification_quote": "SOCI, Cesare",
-   "retained_review": {
-    "reviewer": "claude-s3-all-1219-apply",
-    "reviewed_on": "2026-12-24",
-    "why": "Owned page names the PI by a short form ('SOCI, Cesare') the full-name verifier cannot match; official source https://www.ntu.edu.sg/cdpt/people/investigators binds it to the registered person ('Acting Director, Centre for Disruptive Photonic Technologies'). Investigators page of the NTU Centre for Disruptive Photonic Technologies microsite (www.ntu.edu.sg/cdpt) prints him as Acting Director. Found via the NTU research centres directory; no web search run.",
-    "selected_url": "https://www.ntu.edu.sg/cdpt/people/investigators",
-    "selected_sha256": "47ef54e637f0330597a83a18eaceb2b5b567709427f4922c66de7b5246e1893d",
-    "name_quote": "SOCI, Cesare",
-    "tie_quote": "Corporate NTU Centre for Disruptive Photonic Technologies",
-    "binding_source": {
      "url": "https://www.ntu.edu.sg/cdpt/people/investigators",
      "sha256": "47ef54e637f0330597a83a18eaceb2b5b567709427f4922c66de7b5246e1893d",
-     "quote": "Acting Director, Centre for Disruptive Photonic Technologies"
+     "quote": "SOCI, Cesare"
     }
-   },
-   "preserved_review_on_refresh": true
+   ]
   },
   {
    "pi": "CHEW Lock Yue",

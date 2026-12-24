@@ -1427,18 +1427,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school."
   },
   {
-   "person": "Kezhi Mao",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-22",
-   "at": "2026-12-22T15:12:30+00:00",
-   "decision": "website_found",
-   "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
-   "sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
-   "name_quote": "MAO Kezhi",
-   "tie_quote": "1998 to September 1998, a Research Fellow at Nanyang Technological University from September 1998 to May 2",
-   "reason": "Coordinator ownership review, not independent (retain): Their own homepage (or the site of the group they lead), found through their profile or DBLP record; no official page read links it, so the site binds itself: it names the person and their post at this school."
-  },
-  {
    "person": "Ran Yan",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-22",
@@ -3363,18 +3351,6 @@
    "name_quote": "Annabel CHEN Shen-Hsing",
    "tie_quote": "Corporate NTU Centre for Research and Development in Learning (CRADLE)",
    "reason": "Coordinator ownership review, not independent (retain): Profile page on the NTU CRADLE microsite (www.ntu.edu.sg/cradle) prints her as Director of CRADLE. Found via the NTU research centres directory; no web search run."
-  },
-  {
-   "person": "SOCI, Cesare",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T01:26:33+00:00",
-   "decision": "website_found",
-   "url": "https://www.ntu.edu.sg/cdpt/people/investigators",
-   "sha256": "47ef54e637f0330597a83a18eaceb2b5b567709427f4922c66de7b5246e1893d",
-   "name_quote": "SOCI, Cesare",
-   "tie_quote": "Corporate NTU Centre for Disruptive Photonic Technologies",
-   "reason": "Coordinator ownership review, not independent (retain): Investigators page of the NTU Centre for Disruptive Photonic Technologies microsite (www.ntu.edu.sg/cdpt) prints him as Acting Director. Found via the NTU research centres directory; no web search run."
   },
   {
    "person": "Teo Hang Tong Edwin",
@@ -5469,6 +5445,40 @@
    "name_quote": "Polly Kang",
    "tie_quote": "Polly is currently an Assistant Professor at Nanyang Technological University",
    "reason": "Coordinator ownership review, not independent (retain): Her own Wix homepage."
+  },
+  {
+   "person": "Kezhi Mao",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:53:01+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The page recorded before, http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm (2007 copy), is the School of EEE's staff CV page (school cv directory, third-person biography), i.e. a school profile, not his own site. The current EEE people list links only his DR-NTU profile. The websites audit r10 auditor ran one web search and found no own site or lab site.",
+   "sources": [
+    {
+     "url": "http://www.ntu.edu.sg/eee/eee4/cv/ekzmao.htm",
+     "sha256": "d5516d8a14b36616bb438667e2bfd5577688476cdf7718064525b1754f1e8f24",
+     "quote": "MAO Kezhi"
+    }
+   ]
+  },
+  {
+   "person": "SOCI, Cesare",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T20:53:01+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "His own site is the Website link the NTU people list gives, http://www1.spms.ntu.edu.sg/~oson/, which redirects to web.spms.ntu.edu.sg/~oson/; the fetch tool refuses that host (robots, opt-out or host block), and also refuses the group domain www.nanophotonics.sg, so neither was read and no workaround was tried. The page recorded before, the CDPT centre's investigators list, is a list of all the centre's investigators, not his site.",
+   "sources": [
+    {
+     "url": "https://www.ntu.edu.sg/cdpt/people/investigators",
+     "sha256": "47ef54e637f0330597a83a18eaceb2b5b567709427f4922c66de7b5246e1893d",
+     "quote": "SOCI, Cesare"
+    }
+   ]
   }
  ]
 }
