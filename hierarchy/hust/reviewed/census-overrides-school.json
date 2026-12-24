@@ -7962,8 +7962,33 @@
   "why_no_identity": "2026-12-24 (claude-s5-1222): Searched: the HUST OpenAlex sweep (every HUST-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Min Tong'; the DBLP dump (dblp-2026-09-01) for persons of that name; and the stored OpenAlex works search (raw name 'Min Tong', HUST institutions). Neither returns a HUST author of the name; the single DBLP 'Min Tong' carries no affiliation and no HUST work. No paper is attributed."
  },
  "王海卫": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched: the HUST OpenAlex sweep (every HUST-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Haiwei Wang'; the DBLP dump (dblp-2026-09-01) for persons of that name; The sweep's two HUST 'Haiwei Wang' ids (A5100622551, A5100622549) carry nanostructure-optics and magnetic-materials works, not the School of Computer Science; the single DBLP 'Haiwei Wang' carries no affiliation and no HUST work. No id is tied, and no paper is attributed."
+  "openalex": [
+   "https://openalex.org/A5100622551",
+   "https://openalex.org/A5100622549"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7123653567",
+    "sha256": "264e45cf17138adcbefe160b28ad8c513e2f4f506e7dff294148d26828bda6b6",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Haiwei Wang | Huazhong University of Science and Technology",
+    "observed": "2026-01-13",
+    "source": "/n/fs/resemble/homogenizing-science/schools/hust/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 5
+   },
+   {
+    "url": "https://api.openalex.org/works/W4408279173",
+    "sha256": "8c5be5d1f114ca71e5d99088dadff82f8683101ed251f63f2cf5d357f200fd52",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Haiwei Wang | Huazhong University of Science and Technology",
+    "observed": "2025-03-05",
+    "source": "/n/fs/resemble/homogenizing-science/schools/hust/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 18
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100622551 'Haiwei Wang', 43 HUST works 2016-2026 in the sweep, e.g. 'Antidisturbance near-infrared-imaging detection based on an arrayed Si -based nanotip opti' (2026) bylined Huazhong University of Science and Technology; A5100622549 'Haiwei Wang', 33 HUST works 2016-2025 in the sweep, e.g. 'Ring-focused light fields generated through a liquid-crystal module assisted by embedded a' (2025) bylined Huazhong University of Science and Technology. The identity audit of 2026-12-24 (reviewer sonnet-reviewer-hust-1224) failed this row's earlier no_identity hold: it found HUST pages for the person (https://ses.hust.edu.cn/info/1071/1301.htm; http://faculty.hust.edu.cn/wanghaiwei/zh_CN/index.htm, linked from the CS faculty list) giving an associate professorship at the Wuhan National Laboratory for Optoelectronics. These are the sweep's only HUST 'Haiwei Wang' ids; their works are bylined HUST / Wuhan National Laboratory for Optoelectronics, and the two ids share their main co-authors (Changsheng Xie on 26 works of each, Xinyu Zhang on 31 and 24), so they are one person split in two."
  },
  "郑强": {
   "no_identity": true,
@@ -7978,8 +8003,22 @@
   "why_no_identity": "2026-12-24 (claude-s5-1222): Searched: the HUST OpenAlex sweep (every HUST-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Fenghua Li'; the DBLP dump (dblp-2026-09-01) for persons of that name; The sweep has no HUST author of the name. DBLP 'Fenghua Li 0001' notes the Chinese Academy of Sciences Institute of Information Engineering and the UCAS School of Cyber Security, with no HUST record, so nothing ties it to the CYBER listing (2023-2024). No paper is attributed."
  },
  "周威": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched: the HUST OpenAlex sweep (every HUST-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Wei Zhou'; the DBLP dump (dblp-2026-09-01) for persons of that name; The sweep's HUST 'Wei Zhou' ids include an optoelectronics-laboratory systems author (A5065120507), a services-computing author (A5101568953), an automation author and hospital authors; none carries a School of Cyber Science and Engineering byline, and DBLP's HUST 'Wei Zhou' persons (0013 WNLO, 0035 School of AI and Automation) do not name the CYBER school. No id can be chosen for the CYBER listing (2023-2026); no paper is attributed."
+  "openalex": [
+   "https://openalex.org/A5001673339"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7203489169",
+    "sha256": "c07533b0456000ce00b80aaefd324edb3a9d5df80e518d1071aca4bd6b91a3fe",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Wei Zhou | Huazhong University of Science and Technology, China",
+    "observed": "2026-08-14",
+    "source": "/n/fs/resemble/homogenizing-science/schools/hust/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 75
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5001673339 'Wei Zhou', 4 HUST works 2022-2026 in the sweep, e.g. 'Reverb: Ex-Vivo Rewinding IoT Device Faulty Execution Trace with Edge-Side Recording' (2026) bylined Huazhong University of Science and Technology, China. The identity audit of 2026-12-24 (reviewer sonnet-reviewer-hust-1224) failed this row's earlier no_identity hold: it found the person's HUST faculty page (http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm, linked from the School of Cyber Science and Engineering staff list) listing firmware-security papers. This id's 4 HUST works (IoT-firmware emulation and embedded-device security, 2022-2026) are all bylined School of Cyber Science and Engineering, HUST, the census unit (listed 2023-2026)."
  },
  "周英飚": {
   "no_identity": true,

@@ -1,0 +1,128 @@
+{
+ "school": "hust",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-24T22:53:34Z",
+ "seed": "7cee9ca59324",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "付铨 [CYBER context 61267203ef28]": "76253b15bafddc9e",
+  "付小青": "6a94d12db2270f14",
+  "孙百勇": "d68eb1b446cbdbea",
+  "童敏": "4912dddaceb3fb55",
+  "王海卫": "61709cf72f63af68",
+  "郑强": "8cf298672ed00fda",
+  "祝建华": "508958bd9b4d57db",
+  "李凤华": "1f388f640e14b10b",
+  "周威": "a402765fba5e5b32",
+  "周英飚": "fec04d6d10823255"
+ },
+ "sample": [
+  "付小青",
+  "付铨 [CYBER context 61267203ef28]",
+  "周威",
+  "周英飚",
+  "孙百勇",
+  "李凤华",
+  "王海卫",
+  "祝建华",
+  "童敏",
+  "郑强"
+ ],
+ "sample_hash": "95a0f5aed76b7a54",
+ "reviewer": "sonnet-reviewer-hust-1224",
+ "verdicts": [
+  {
+   "name": "付小青",
+   "verdict": "pass",
+   "evidence": "HUST sweep (raw/display names, both orders, pinyin and Chinese): the only HUST-byline match is A5110727819, a 2024 Tongji Hospital endocrinology paper. http://faculty.hust.edu.cn/fuxiaoqing/zh_CN/index.htm is an error page, the current CS list (cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm) does not name them, and web searches showed no identity.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "付铨 [CYBER context 61267203ef28]",
+   "verdict": "pass",
+   "evidence": "http://faculty.hust.edu.cn/fuquan/zh_CN/index.htm is their profile (teaching assistant, School of Computer Science) and its publication and patent pages show 0 items. HUST sweep (raw/display names, both orders, pinyin and Chinese): 9 'Quan Fu' matches, none with a HUST byline.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "周威",
+   "verdict": "fail",
+   "evidence": "http://faculty.hust.edu.cn/zhouwei123/zh_CN/index.htm (linked from cse.hust.edu.cn/szdw.htm) is 周威, School of Cyber Science and Engineering since 2021.9; its page http://faculty.hust.edu.cn/zhouwei123/zh_CN/lwcg/2390467/list/index.htm lists 6 papers (CCS 2022, USENIX Security 2019/2020, etc.) and it links https://weizhou.netlify.app/. The HUST sweep also has Wei Zhou A5001673339 with the Cyber School byline on 2022-2025 firmware works. FIXED 2026-12-24 (claude-s5-1222): hold removed; the sweep ids are bound with this audit cited (why_openalex).",
+   "fixed": true,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "周英飚",
+   "verdict": "pass",
+   "evidence": "http://faculty.hust.edu.cn/zhouyingbiao/zh_CN/index.htm is their CS associate-professor profile, and its publication, patent and book pages show 0 items. HUST sweep (raw/display names, both orders, pinyin and Chinese): the only HUST id A5100808292 shows 2017 School of Energy and Power Engineering coal-combustion works.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "孙百勇",
+   "verdict": "pass",
+   "evidence": "HUST sweep (raw/display names, both orders, pinyin and Chinese): no match at all. http://faculty.hust.edu.cn/sunbaiyong/zh_CN/index.htm is an error page, the current CS list does not name them, and web searches showed nothing.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "李凤华",
+   "verdict": "pass",
+   "evidence": "HUST sweep (raw/display names, both orders, pinyin and Chinese): no HUST-byline match. cse.hust.edu.cn/szdw.htm does not list them and people.ucas.ac.cn/~lifenghua66 (CAS IIE researcher) records no HUST post. A search summary said a CCF CNCC 2022 bio (ccf.org.cn/Focus/2022-11-10/776354.shtml) calls them HUST Cyber School executive vice dean, but the page returned 403 and another summary gave that title to 邹德清, so nothing I read ties the IIE researcher to this HUST listing.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "王海卫",
+   "verdict": "fail",
+   "evidence": "https://ses.hust.edu.cn/info/1071/1301.htm is HUST's page for Wang, Haiwei (WNLO associate professor since 2012; HUST Dept. of Computer Engineering 2002-2011) and lists 7 papers on hard-disk and optical-disk servo work; http://faculty.hust.edu.cn/wanghaiwei/zh_CN/index.htm, linked from the CS faculty list, shows the same unit (WNLO, computer architecture). The HUST sweep also has Haiwei Wang A5100622549/A5100622551 with WNLO bylines 2016-2026, many co-authored with Changsheng Xie, so the row's 'not the School of Computer Science' ground does not hold. FIXED 2026-12-24 (claude-s5-1222): hold removed; the sweep ids are bound with this audit cited (why_openalex).",
+   "fixed": true,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "祝建华",
+   "verdict": "pass",
+   "evidence": "HUST sweep (raw/display names, both orders, pinyin and Chinese): HUST-byline matches are Tongji/clinical, optical-and-electronic-information and unit-less medical works, none from computer science. http://faculty.hust.edu.cn/zhujianhua/zh_CN/index.htm is an error page, the current CS list does not name them, and web search found only an unrelated CityU scholar.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "童敏",
+   "verdict": "pass",
+   "evidence": "HUST sweep (raw/display names, both orders, pinyin and Chinese): no HUST-byline match. http://faculty.hust.edu.cn/tongmin/zh_CN/index.htm is an error page, the current CS list does not name them, and web searches showed nothing.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  },
+  {
+   "name": "郑强",
+   "verdict": "pass",
+   "evidence": "HUST sweep (raw/display names, both orders, pinyin and Chinese): HUST-byline matches are WNLO optical-communication works (A5101868834 and single-work records) and Tongji hospital works, none with a computer-science byline. http://faculty.hust.edu.cn/zhengqiang/zh_CN/index.htm is an error page, the current CS list does not name them, and web search showed nothing.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-hust-1224",
+   "seed": "7cee9ca59324",
+   "sample_hash": "95a0f5aed76b7a54"
+  }
+ ],
+ "reviewed_at": "2026-12-24T23:02:52Z"
+}
