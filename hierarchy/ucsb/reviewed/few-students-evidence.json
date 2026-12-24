@@ -1761,6 +1761,18 @@
     "sha256": "28f3290161ef5426a8196374cd0d22aefb04e8fd004e3a1bfec628272ad6d11c",
     "what": "student CV linked from DSL page",
     "students_found": 1
+   },
+   {
+    "url": "https://sites.cs.ucsb.edu/~amr",
+    "sha256": "315c3c6e5b713a0c39aa27009377fafc39a8d9f78e53632ff6b4e2ec417a10c2",
+    "what": "approved redirect target: 301 to trailing slash, not followed (host stopped after 403 on ~dsl)",
+    "students_found": 0
+   },
+   {
+    "url": "https://sites.cs.ucsb.edu/~dsl",
+    "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+    "what": "approved redirect target of ~dsl: HTTP 403 Forbidden on 12-24; host stopped, no other route tried",
+    "students_found": 0
    }
   ],
   "students": [
@@ -8825,6 +8837,12 @@
     "sha256": "28f3290161ef5426a8196374cd0d22aefb04e8fd004e3a1bfec628272ad6d11c",
     "what": "student CV linked from DSL page",
     "students_found": 1
+   },
+   {
+    "url": "https://sites.cs.ucsb.edu/~dsl",
+    "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+    "what": "approved redirect target of ~dsl: HTTP 403 Forbidden on 12-24; host stopped, no other route tried",
+    "students_found": 0
    }
   ],
   "students": [
@@ -10646,6 +10664,12 @@
     "sha256": "fa3eff940a05bec8948ffbe47e988d1f74ee8f3f8aa1d4923d9c0d5499ed6f04",
     "what": "301 to https (followed), then cross-host to sites.cs.ucsb.edu (not followed)",
     "students_found": 0
+   },
+   {
+    "url": "https://sites.cs.ucsb.edu/~vigna",
+    "sha256": "236caac14ec4ec32f250409884bc74e6d6dc4bcdd441d8af90537e43c7f3d313",
+    "what": "approved redirect target: 301 to trailing slash, not followed (403 on sites.cs.ucsb.edu/~dsl; this request ran in the same command, just after the 403)",
+    "students_found": 0
    }
   ],
   "students": [
@@ -11087,6 +11111,2590 @@
     "quote": "Tian Qiu Hello! I'm 邱天(qiū tiān), a 3rd year Ph.D. student at UCSB advised by Prof. Haewon Jeong",
     "rule": "R-STU-22",
     "note": "own page: 3rd year PhD advised by Jeong"
+   }
+  ]
+ },
+ {
+  "pi": "Jason Marden",
+  "reviewed_on": "2026-12-23",
+  "reviewed_by": "claude-s6-1222",
+  "review": "Lab-by-lab source review (stage 6, worker brief scratch/s6b-1224/LAB-BRIEF.md); every quote re-checked by the coordinator as a substring of the stored page with that sha256; capture-year dating for undated current members (R-STU-14); alumni only with stated years; previous-school members excluded.",
+  "sources_checked": [
+   {
+    "url": "https://web.archive.org/web/20171204083528id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "2ed8f500fca2945fb0d95c2599976ac8fe0cd23ebed0e1bcac0149b96fb52ea4",
+    "what": "PI research page with group list, 2017",
+    "students_found": 3
+   },
+   {
+    "url": "https://web.archive.org/web/20190924083338id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "232f49ae6cc7aba97003ef0867d61e63a74f1c186146287a52c087f47f1ce055",
+    "what": "PI research page with group list, 2019",
+    "students_found": 5
+   },
+   {
+    "url": "https://web.archive.org/web/20190915231613id_/http://www.ece.ucsb.edu/~pnbrown/",
+    "sha256": "9990a6dbd4cadd7a30e208c5aca5e57bc0d8e5c25aee62fc9275b95c184bb97e",
+    "what": "Philip Brown's UCSB home page",
+    "students_found": 1
+   },
+   {
+    "url": "https://web.archive.org/web/20191215124217id_/http://ece.ucsb.edu/~jrmarden/index.html",
+    "sha256": "d703c9546016485491221863290372ee37a30671f39b7bf883f8503eb0419e0d",
+    "what": "PI home: moved to UCSB 9/1/2015; news names UCSB students",
+    "students_found": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20190924090645id_/http://ece.ucsb.edu/~jrmarden/files/marden_resume.pdf",
+    "sha256": "cba1e580696e4696af8c23a370b93179baaa03b3dabcfffaae8f6d53e9aaca85",
+    "what": "CV: advising list is Colorado/Caltech era plus two undated undergraduate advisees",
+    "students_found": 0
+   },
+   {
+    "url": "https://www.ece.ucsb.edu/~jrmarden/index.html",
+    "sha256": "9b0165b93ac85ebc9da9c8b29727fc1be49f12b3e72f8b12f2707f27ec25fa8a",
+    "what": "live: 301 to web.ece.ucsb.edu, unapproved, not followed",
+    "students_found": 0
+   }
+  ],
+  "students": [
+   {
+    "name": "Philip N. Brown",
+    "role": "phd",
+    "years": [
+     2016,
+     2017
+    ],
+    "years_basis": "stated_start_current_at_capture",
+    "alumni": false,
+    "section": "Current Research Group",
+    "url": "https://web.archive.org/web/20171204083528id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "2ed8f500fca2945fb0d95c2599976ac8fe0cd23ebed0e1bcac0149b96fb52ea4",
+    "captured": "2017-12-04",
+    "quote": "Philip N. Brown -- PhD student, ECE, UCSB, 2012 -- present.",
+    "rule": "R-STU-01",
+    "note": "listed start 2012 (at CU Boulder; Marden moved 9/2015), clipped to 2016; UCSB PhD 2018"
+   },
+   {
+    "name": "Emily Jensen",
+    "role": "phd",
+    "years": [
+     2016,
+     2017
+    ],
+    "years_basis": "stated_start_current_at_capture",
+    "alumni": false,
+    "section": "Current Research Group",
+    "url": "https://web.archive.org/web/20171204083528id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "2ed8f500fca2945fb0d95c2599976ac8fe0cd23ebed0e1bcac0149b96fb52ea4",
+    "captured": "2017-12-04",
+    "quote": "Emily Jensen -- PhD student, ECE, UCSB, 2016 -- present.",
+    "rule": "R-STU-01",
+    "note": "listed on PI research page"
+   },
+   {
+    "name": "David Grimsman",
+    "role": "phd",
+    "years": [
+     2016,
+     2017
+    ],
+    "years_basis": "stated_start_current_at_capture",
+    "alumni": false,
+    "section": "Current Research Group",
+    "url": "https://web.archive.org/web/20171204083528id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "2ed8f500fca2945fb0d95c2599976ac8fe0cd23ebed0e1bcac0149b96fb52ea4",
+    "captured": "2017-12-04",
+    "quote": "David Grimsman -- PhD student, ECE, UCSB, 2016 -- present.",
+    "rule": "R-STU-01",
+    "note": "listed on PI research page"
+   },
+   {
+    "name": "David Grimsman",
+    "role": "phd",
+    "years": [
+     2016,
+     2019
+    ],
+    "years_basis": "stated_start_current_at_capture",
+    "alumni": false,
+    "section": "Current Research Group",
+    "url": "https://web.archive.org/web/20190924083338id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "232f49ae6cc7aba97003ef0867d61e63a74f1c186146287a52c087f47f1ce055",
+    "captured": "2019-09-24",
+    "quote": "David Grimsman -- PhD Student, ECE, UCSB, 2016 -- present.",
+    "rule": "R-STU-01",
+    "note": "listed on PI research page"
+   },
+   {
+    "name": "Rahul Chandan",
+    "role": "phd",
+    "years": [
+     2017,
+     2019
+    ],
+    "years_basis": "stated_start_current_at_capture",
+    "alumni": false,
+    "section": "Current Research Group",
+    "url": "https://web.archive.org/web/20190924083338id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "232f49ae6cc7aba97003ef0867d61e63a74f1c186146287a52c087f47f1ce055",
+    "captured": "2019-09-24",
+    "quote": "Rahul Chandan -- PhD Student, ECE, UCSB, 2017 -- present.",
+    "rule": "R-STU-01",
+    "note": "listed on PI research page"
+   },
+   {
+    "name": "Bryce Ferguson",
+    "role": "phd",
+    "years": [
+     2018,
+     2019
+    ],
+    "years_basis": "stated_start_current_at_capture",
+    "alumni": false,
+    "section": "Current Research Group",
+    "url": "https://web.archive.org/web/20190924083338id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "232f49ae6cc7aba97003ef0867d61e63a74f1c186146287a52c087f47f1ce055",
+    "captured": "2019-09-24",
+    "quote": "Bryce Ferguson -- PhD Student, ECE, UCSB, 2018 -- present.",
+    "rule": "R-STU-01",
+    "note": "listed on PI research page"
+   },
+   {
+    "name": "Jorge Poveda",
+    "role": "phd",
+    "years": [
+     2018,
+     2018
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Past Group Members",
+    "url": "https://web.archive.org/web/20190924083338id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "232f49ae6cc7aba97003ef0867d61e63a74f1c186146287a52c087f47f1ce055",
+    "captured": "2019-09-24",
+    "quote": "Jorge Poveda (PhD, 2018, secondary advisor with Andy Teel)",
+    "rule": "R-STU-01",
+    "note": "Marden secondary adviser; primary Andrew Teel"
+   },
+   {
+    "name": "Philip N. Brown",
+    "role": "phd",
+    "years": [
+     2018,
+     2018
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Past Group Members",
+    "url": "https://web.archive.org/web/20190924083338id_/http://ece.ucsb.edu/~jrmarden/research.html",
+    "sha256": "232f49ae6cc7aba97003ef0867d61e63a74f1c186146287a52c087f47f1ce055",
+    "captured": "2019-09-24",
+    "quote": "Philip N. Brown (PhD, 2018)",
+    "rule": "R-STU-01",
+    "note": "PhD 2018"
+   },
+   {
+    "name": "Philip N. Brown",
+    "role": "phd",
+    "years": [
+     2018,
+     2018
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "",
+    "url": "https://web.archive.org/web/20190915231613id_/http://www.ece.ucsb.edu/~pnbrown/",
+    "sha256": "9990a6dbd4cadd7a30e208c5aca5e57bc0d8e5c25aee62fc9275b95c184bb97e",
+    "captured": "2019-09-15",
+    "quote": "Philip N. Brown Home Publications Speaking Contact Me email: philip.brown (at) uccs.edu twitter: @philipnbrown LinkedIn I'm happy to announce that I've taken a faculty position at the University of Colorado, Colorado Springs (UCCS). You can find my new website here. This old UCSB website is no longer maintained. I am an Assistant Professor in the department of Computer Science at the University of Colorado, Colorado Springs. I received my PhD in Electrical and Computer Engineering in 2018 under the supervision of Jason R. Marden",
+    "rule": "R-STU-22",
+    "note": "Brown's own UCSB page: PhD ECE 2018 supervised by Marden at UCSB"
+   }
+  ]
+ },
+ {
+  "pi": "Jennifer Jacobs",
+  "reviewed_on": "2026-12-23",
+  "reviewed_by": "claude-s6-1222",
+  "review": "Lab-by-lab source review (stage 6, worker brief scratch/s6b-1224/LAB-BRIEF.md); every quote re-checked by the coordinator as a substring of the stored page with that sha256; capture-year dating for undated current members (R-STU-14); alumni only with stated years; previous-school members excluded.",
+  "sources_checked": [
+   {
+    "url": "https://web.archive.org/web/20211005043343id_/https://www.mat.ucsb.edu/students",
+    "sha256": "1598fedb701d22a819af94836d4738d5fec68e2ab25aa7550c7813dda3aaf300",
+    "what": "MAT student directory 2021",
+    "students_found": 1
+   },
+   {
+    "url": "https://web.archive.org/web/20231129025024id_/https://www.mat.ucsb.edu/students",
+    "sha256": "3d4eb670e122a0c735bafc7804d57ada032d9236aaeb61a6e2cd6486cfbcbfa2",
+    "what": "MAT student directory 2023",
+    "students_found": 2
+   },
+   {
+    "url": "https://web.archive.org/web/20251014013509id_/https://www.mat.ucsb.edu/students",
+    "sha256": "40861947de9a179e4f7358b728511ecddcdc933221b40d8fac592fd480abb961",
+    "what": "MAT student directory 2025",
+    "students_found": 4
+   },
+   {
+    "url": "https://www.mat.ucsb.edu/students/#merttoka",
+    "sha256": "d3679a387e46efad154691bda9308a018bd5a9b84ad5406796f4463df2877bc6",
+    "what": "MAT student directory 2026",
+    "students_found": 3
+   },
+   {
+    "url": "https://web.archive.org/web/20191213164616id_/https://www.mat.ucsb.edu/students",
+    "sha256": "90905a33c89644708d1394fb2c8de3454a170de1aecbe2142c28ca2103c46dd2",
+    "what": "MAT student directory 2019: no mention of Jacobs or the lab",
+    "students_found": 0
+   },
+   {
+    "url": "https://jenniferjacobs.mat.ucsb.edu/",
+    "sha256": "f1217d2a1f4204bc9f53a27a53f995f60b11ed7b67c6057a3ea938119ac1bfc2",
+    "what": "PI site live: SSL certificate error, not read",
+    "students_found": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20221214190349id_/https://jenniferjacobs.mat.ucsb.edu/",
+    "sha256": "8302c3217d07da31125c6b19c9b31c1541e18dbb1c4e371a52a46eb39d5980be",
+    "what": "PI site 2022: JavaScript app, needs render",
+    "students_found": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20250225043548id_/https://ecl.mat.ucsb.edu/",
+    "sha256": "04b94161b1a5e2d8f41a359254dd9895c7bb303db2848a0ded10c7801467bf55",
+    "what": "Expressive Computation Lab site 2025: JavaScript app, needs render",
+    "students_found": 0
+   }
+  ],
+  "students": [
+   {
+    "name": "Ashley del Valle",
+    "role": "phd",
+    "years": [
+     2021,
+     2021
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://web.archive.org/web/20211005043343id_/https://www.mat.ucsb.edu/students",
+    "sha256": "1598fedb701d22a819af94836d4738d5fec68e2ab25aa7550c7813dda3aaf300",
+    "captured": "2021-10-05",
+    "quote": "Ashley del Valle PhD student adelvalle (at) mat.ucsb.edu Ashley Del Valle-Morales is a researcher and an entrepreneur currently working in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT student directory: PhD student, bio places them in the Expressive Computation Lab (Jacobs)",
+    "relationship": "membership"
+   },
+   {
+    "name": "Ana María Cárdenas",
+    "role": "phd",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://web.archive.org/web/20231129025024id_/https://www.mat.ucsb.edu/students",
+    "sha256": "3d4eb670e122a0c735bafc7804d57ada032d9236aaeb61a6e2cd6486cfbcbfa2",
+    "captured": "2023-11-29",
+    "quote": "Ana María Cárdenas PhD student acardenas (at) mat.ucsb.edu amcard.myportfolio.com Ana Maria Cardenas (She/Her/Ella) is a PhD student in the Media Arts and Technology Program in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT student directory: PhD student, bio places them in the Expressive Computation Lab (Jacobs)",
+    "relationship": "membership"
+   },
+   {
+    "name": "Ashley del Valle",
+    "role": "phd",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://web.archive.org/web/20231129025024id_/https://www.mat.ucsb.edu/students",
+    "sha256": "3d4eb670e122a0c735bafc7804d57ada032d9236aaeb61a6e2cd6486cfbcbfa2",
+    "captured": "2023-11-29",
+    "quote": "Ashley del Valle PhD student adelvalle (at) mat.ucsb.edu www.ashleydelvalle.com Ashley Del Valle-Morales is a fiber artist and electrical engineer who received her BS degree from the University of Puerto Rico, Mayaguez. She has been recognized as an NSF-GRFP awardee in STEM Education and Learning and a University Innovation Fellow (UIF). Currently, she is working in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT student directory: PhD student, bio places them in the Expressive Computation Lab (Jacobs)",
+    "relationship": "membership"
+   },
+   {
+    "name": "Ana María Cárdenas",
+    "role": "phd",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://web.archive.org/web/20251014013509id_/https://www.mat.ucsb.edu/students",
+    "sha256": "40861947de9a179e4f7358b728511ecddcdc933221b40d8fac592fd480abb961",
+    "captured": "2025-10-14",
+    "quote": "Ana María Cárdenas PhD student acardenas (at) mat.ucsb.edu amcard.myportfolio.com Ana Maria Cardenas (She/Her/Ella) is a PhD student in the Media Arts and Technology Program in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT student directory: PhD student, bio places them in the Expressive Computation Lab (Jacobs)",
+    "relationship": "membership"
+   },
+   {
+    "name": "Ashley del Valle",
+    "role": "phd",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://web.archive.org/web/20251014013509id_/https://www.mat.ucsb.edu/students",
+    "sha256": "40861947de9a179e4f7358b728511ecddcdc933221b40d8fac592fd480abb961",
+    "captured": "2025-10-14",
+    "quote": "Ashley del Valle PhD student adelvalle (at) mat.ucsb.edu www.ashleydelvalle.com Ashley Del Valle-Morales is a fiber artist and electrical engineer who received her BS degree from the University of Puerto Rico, Mayaguez. She has been recognized as an NSF-GRFP awardee in STEM Education and Learning and a University Innovation Fellow (UIF). Currently, she is working in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT student directory: PhD student, bio places them in the Expressive Computation Lab (Jacobs)",
+    "relationship": "membership"
+   },
+   {
+    "name": "Devon Frost",
+    "role": "phd",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://web.archive.org/web/20251014013509id_/https://www.mat.ucsb.edu/students",
+    "sha256": "40861947de9a179e4f7358b728511ecddcdc933221b40d8fac592fd480abb961",
+    "captured": "2025-10-14",
+    "quote": "Devon Frost PhD student dfrost (at) mat.ucsb.edu devnfrost.com Devon (they/them) is an artist, coder, and dancer. They are researching digital fabrication and creativity support in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT student directory: PhD student, bio places them in the Expressive Computation Lab (Jacobs)",
+    "relationship": "membership"
+   },
+   {
+    "name": "Mert Toka",
+    "role": "phd",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://web.archive.org/web/20251014013509id_/https://www.mat.ucsb.edu/students",
+    "sha256": "40861947de9a179e4f7358b728511ecddcdc933221b40d8fac592fd480abb961",
+    "captured": "2025-10-14",
+    "quote": "Mert Toka PhD student merttoka (at) mat.ucsb.edu www.merttoka.com Mert Toka is a researcher, computer scientist, and media artist. His research is focused on integrating computation into creative processes --through system engineering, digital fabrication, GPU programming, visualization, generative art, and design. He collaborates with domain experts, implements interactive audiovisual software, and develops techniques to make digital/physical artifacts. He is fascinated by the emergent self-organizing patterns in complex systems and how to model them computationally. He is also interested in the dichotomy between digital and physical environments, investigating how digital creative processes contribute/fall short in addressing issues in physical-making. Mert is a Ph.D. candidate in Media Arts & Technology (MAT) at UC Santa Barbara. His interdisciplinary research is co-advised by JoAnn Kuchera-Morin, George Legrady, and Jennifer Jacobs. He currently works as a graduate student researcher in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT directory: co-advised by JoAnn Kuchera-Morin, George Legrady and Jennifer Jacobs; in Expressive Computation Lab"
+   },
+   {
+    "name": "Ana María Cárdenas",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://www.mat.ucsb.edu/students/#merttoka",
+    "sha256": "d3679a387e46efad154691bda9308a018bd5a9b84ad5406796f4463df2877bc6",
+    "captured": "2026-12-24",
+    "quote": "Ana María Cárdenas PhD student acardenas (at) mat.ucsb.edu amcard.myportfolio.com Ana Maria Cardenas (She/Her/Ella) is a PhD student in the Media Arts and Technology Program in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT student directory: PhD student, bio places them in the Expressive Computation Lab (Jacobs)",
+    "relationship": "membership"
+   },
+   {
+    "name": "Devon Frost",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://www.mat.ucsb.edu/students/#merttoka",
+    "sha256": "d3679a387e46efad154691bda9308a018bd5a9b84ad5406796f4463df2877bc6",
+    "captured": "2026-12-24",
+    "quote": "Devon Frost PhD student dfrost (at) mat.ucsb.edu devnfrost.com Devon (they/them) is an artist, coder, and dancer. They are researching digital fabrication and creativity support in the Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT student directory: PhD student, bio places them in the Expressive Computation Lab (Jacobs)",
+    "relationship": "membership"
+   },
+   {
+    "name": "Payton Croskey",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "MAT Students directory",
+    "url": "https://www.mat.ucsb.edu/students/#merttoka",
+    "sha256": "d3679a387e46efad154691bda9308a018bd5a9b84ad5406796f4463df2877bc6",
+    "captured": "2026-12-24",
+    "quote": "Payton Croskey PhD student pcroskey (at) mat.ucsb.edu paytoncroskey.com Payton Croskey is a tech justice scholar designing liberatory tools for a more just world. She is a Ph.D. student in Jennifer Jacob’s Expressive Computation Lab",
+    "rule": "R-STU-01",
+    "note": "MAT directory: Ph.D. student in Jennifer Jacob's Expressive Computation Lab",
+    "relationship": "membership"
+   }
+  ]
+ },
+ {
+  "pi": "Jonathan Balkind",
+  "reviewed_on": "2026-12-23",
+  "reviewed_by": "claude-s6-1222",
+  "review": "Lab-by-lab source review (stage 6, worker brief scratch/s6b-1224/LAB-BRIEF.md); every quote re-checked by the coordinator as a substring of the stored page with that sha256; capture-year dating for undated current members (R-STU-14); alumni only with stated years; previous-school members excluded.",
+  "sources_checked": [
+   {
+    "url": "https://web.archive.org/web/20221221171248id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "48f84dcc0aad2d910bee658d25b35413a7c54ec80f2370cc5891362188aaa75d",
+    "what": "ArchLab people, Wayback Dec 2022 (two PIs)",
+    "students_found": 3
+   },
+   {
+    "url": "https://web.archive.org/web/20241210204005id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "f1a74baa7fa9b177442d4ab51a739f59e38ca865408ab8be1378a00ef036bd97",
+    "what": "ArchLab people, Wayback Dec 2024",
+    "students_found": 7
+   },
+   {
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "what": "ArchLab people, live 2026 with dated alumni",
+    "students_found": 17
+   },
+   {
+    "url": "https://web.archive.org/web/20201031140257id_/https://www.arch.cs.ucsb.edu/",
+    "sha256": "116a464d91b02f62d5bec54cf8aa3e8d7734da21b45fcc190b3dde19d6ac40f0",
+    "what": "ArchLab front page 2020: names Prof. Balkind, links /people (no 2020-21 capture of it)",
+    "students_found": 0
+   },
+   {
+    "url": "https://jbalkind.github.io/",
+    "sha256": "87c953b5502ac3a73b28f975b5463b3dc9582e960dd35a73cb5d2efa70cdeea6",
+    "what": "PI page: no student list",
+    "students_found": 0
+   },
+   {
+    "url": "https://cs.ucsb.edu/people/faculty/jonathan-balkind",
+    "sha256": "d70a90f7e081591418c4eea607262473d249af7ee1a45d36790807629514ad13",
+    "what": "department profile; PhD Princeton (2022)",
+    "students_found": 0
+   }
+  ],
+  "students": [
+   {
+    "name": "Vasileios Samaras",
+    "role": "phd",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20221221171248id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "48f84dcc0aad2d910bee658d25b35413a7c54ec80f2370cc5891362188aaa75d",
+    "captured": "2022-12-21",
+    "quote": "Vasileios Samaras Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Jennifer Volk",
+    "role": "phd",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20221221171248id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "48f84dcc0aad2d910bee658d25b35413a7c54ec80f2370cc5891362188aaa75d",
+    "captured": "2022-12-21",
+    "quote": "Jennifer Volk ECE Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Nazerke Turtayeva",
+    "role": "phd",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20221221171248id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "48f84dcc0aad2d910bee658d25b35413a7c54ec80f2370cc5891362188aaa75d",
+    "captured": "2022-12-21",
+    "quote": "Nazerke Turtayeva Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Yeganeh Aghamohammadi",
+    "role": "phd",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20241210204005id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "f1a74baa7fa9b177442d4ab51a739f59e38ca865408ab8be1378a00ef036bd97",
+    "captured": "2024-12-10",
+    "quote": "Yeganeh (Yegi) Aghamohammadi CS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Rhys Gretsch",
+    "role": "phd",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20241210204005id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "f1a74baa7fa9b177442d4ab51a739f59e38ca865408ab8be1378a00ef036bd97",
+    "captured": "2024-12-10",
+    "quote": "Rhys Gretsch ECE Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Pranjali Jain",
+    "role": "phd",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20241210204005id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "f1a74baa7fa9b177442d4ab51a739f59e38ca865408ab8be1378a00ef036bd97",
+    "captured": "2024-12-10",
+    "quote": "Pranjali Jain CS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Parker Murray",
+    "role": "phd",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20241210204005id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "f1a74baa7fa9b177442d4ab51a739f59e38ca865408ab8be1378a00ef036bd97",
+    "captured": "2024-12-10",
+    "quote": "Parker Murray CS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Zachary Sisco",
+    "role": "phd",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20241210204005id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "f1a74baa7fa9b177442d4ab51a739f59e38ca865408ab8be1378a00ef036bd97",
+    "captured": "2024-12-10",
+    "quote": "Zachary Sisco CS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Nazerke Turtayeva",
+    "role": "phd",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20241210204005id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "f1a74baa7fa9b177442d4ab51a739f59e38ca865408ab8be1378a00ef036bd97",
+    "captured": "2024-12-10",
+    "quote": "Nazerke Turtayeva ECE Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Jennifer Volk",
+    "role": "phd",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://web.archive.org/web/20241210204005id_/https://www.arch.cs.ucsb.edu/people",
+    "sha256": "f1a74baa7fa9b177442d4ab51a739f59e38ca865408ab8be1378a00ef036bd97",
+    "captured": "2024-12-10",
+    "quote": "Jennifer Volk ECE Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Yeganeh Aghamohammadi",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Yeganeh (Yegi) AghamohammadiCS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Pranjali Jain",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Pranjali JainCS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Parker Murray",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Parker MurrayCS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Naomi Rehman",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Naomi RehmanCS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Jingtao Xia",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "The Lab",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Jingtao XiaCS Ph.D. Student and Researcher",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood",
+    "relationship": "membership"
+   },
+   {
+    "name": "Nazerke Turtayeva",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Nazerke Turtayeva — ECE Ph.D. 2026",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Rhys Gretsch",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Rhys Gretsch — ECE Ph.D. 2026",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Jennifer Volk",
+    "role": "phd",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Jennifer Volk — ECE Ph.D. 2024",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Ci-Chian Lu",
+    "role": "masters",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Ci-Chian Lu, — M.S. 2023",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Rory Zahedi",
+    "role": "masters",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Rory Zahedi — M.S. 2023",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Iris Moini-Nazeri",
+    "role": "masters",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Iris Moini-Nazeri — M.S. 2023",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Ashley Wang",
+    "role": "masters",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Ashley Wang — M.S. 2022",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "April Sanchez",
+    "role": "masters",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "April Sanchez — M.S. 2022",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Deeksha Dangwal",
+    "role": "phd",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Deeksha Dangwal — Ph.D. 2022",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Alvin Glova",
+    "role": "phd",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Alvin Glova — Ph.D. 2022",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Georgios (George) Tzimpragos",
+    "role": "phd",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Georgios (George) Tzimpragos — Ph.D. 2022",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   },
+   {
+    "name": "Zhizhou (Chris) Zhang",
+    "role": "phd",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Alumni",
+    "url": "https://www.arch.cs.ucsb.edu/people/index.html",
+    "sha256": "aff547d25aafa4335403b844212f656a56e8f575a779873386ff5b13d4197a3e",
+    "captured": "2026-12-24",
+    "quote": "Zhizhou (Chris) Zhang — Ph.D. 2022",
+    "rule": "R-STU-01",
+    "note": "two-PI ArchLab (Balkind, Sherwood); no per-student adviser; co-PI Timothy Sherwood; degree year stated",
+    "relationship": "membership"
+   }
+  ]
+ },
+ {
+  "pi": "Katie Byl",
+  "reviewed_on": "2026-12-23",
+  "reviewed_by": "claude-s6-1222",
+  "review": "Lab-by-lab source review (stage 6, worker brief scratch/s6b-1224/LAB-BRIEF.md); every quote re-checked by the coordinator as a substring of the stored page with that sha256; capture-year dating for undated current members (R-STU-14); alumni only with stated years; previous-school members excluded.",
+  "sources_checked": [
+   {
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "what": "PI CV dated 2016-01-21: current and past students",
+    "students_found": 9
+   },
+   {
+    "url": "https://web.archive.org/web/20170928041049id_/http://www.ece.ucsb.edu:80/~katiebyl/publications.html",
+    "sha256": "9fe540957816d0da35fd80bef5554111ee57aca2558da3bd93529e16689723a5",
+    "what": "PI publications page 2017: theses with years",
+    "students_found": 1
+   },
+   {
+    "url": "http://robotics.ece.ucsb.edu",
+    "sha256": "50daa15f971c7efdb1ac718114256afe881a93dda74f323de0f9fcf2be20fb65",
+    "what": "Dynamic Robotics Lab live (same as 2019 capture): \"Current Members\" names with no role cue",
+    "students_found": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20181118222330id_/https://www.ece.ucsb.edu/~katiebyl/",
+    "sha256": "a2adc296c802464151bb4a1cf1e9c1f1b8b8d9ce3adee18126adee343e27a7d7",
+    "what": "PI home 2018: links CV and lab",
+    "students_found": 0
+   }
+  ],
+  "students": [
+   {
+    "name": "Chelsea Lau",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Chelsea Lau (Ph.D candidate, ECE Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Asutay Ozmen",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Asutay Ozmen (Ph.D. candidate, ECE Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Samantha Samuelson",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Samantha Samuelson (Ph.D. candidate, ECE Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Brian Satzinger",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Brian Satzinger (Ph.D. candidate, ECE Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Sepehr Seifi",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Sepehr Seifi (Ph.D. candidate, ME Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Sebastian Sovero",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Sebastian Sovero (Ph.D. candidate, ME Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Tom Strizic",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Tom Strizic (Ph.D. candidate, ECE Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Nihar Talele",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Nihar Talele (Ph.D. candidate, ECE Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Pat Terry",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Current Students",
+    "url": "https://web.archive.org/web/20161020180912id_/https://www.ece.ucsb.edu/~katiebyl/pdf/katiebyl_cv_2016_january21.pdf",
+    "sha256": "9aa1fc5d53dea5abf50f68fe79c4693a4e5ef247cb44d1283776ad5ddc8b222f",
+    "captured": "2016-10-20",
+    "quote": "Pat Terry (Ph.D. candidate, ECE Dept.)",
+    "rule": "R-STU-01",
+    "note": "CV dated January 21, 2016, Current Students"
+   },
+   {
+    "name": "Pat Terry",
+    "role": "phd",
+    "years": [
+     2016,
+     2016
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "PhD Theses",
+    "url": "https://web.archive.org/web/20170928041049id_/http://www.ece.ucsb.edu:80/~katiebyl/publications.html",
+    "sha256": "9fe540957816d0da35fd80bef5554111ee57aca2558da3bd93529e16689723a5",
+    "captured": "2017-09-28",
+    "quote": "Pat Terry. Accurate Step Length Control Strategies for Underactuated and Realistic Series Elastic Actuated Hoppers via High Order PFL. PhD Thesis, UCSB, 2016",
+    "rule": "R-STU-01",
+    "note": "PhD thesis UCSB 2016 listed on PI publications page"
+   }
+  ]
+ },
+ {
+  "pi": "Kerem Çamasarı",
+  "reviewed_on": "2026-12-23",
+  "reviewed_by": "claude-s6-1222",
+  "review": "Lab-by-lab source review (stage 6, worker brief scratch/s6b-1224/LAB-BRIEF.md); every quote re-checked by the coordinator as a substring of the stored page with that sha256; capture-year dating for undated current members (R-STU-14); alumni only with stated years; previous-school members excluded.",
+  "sources_checked": [
+   {
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "what": "OPUS people page 2022",
+    "students_found": 11
+   },
+   {
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "what": "OPUS people page 2023",
+    "students_found": 12
+   },
+   {
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "what": "OPUS people page 2024",
+    "students_found": 13
+   },
+   {
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "what": "OPUS people page 2025",
+    "students_found": 14
+   },
+   {
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "what": "OPUS people page 2026",
+    "students_found": 29
+   },
+   {
+    "url": "https://opus.ece.ucsb.edu/people/jasper-pieterse",
+    "sha256": "ad020680a2d9e59e7fcb60e7218e7060b679c23686b4f65461bd44165073cdcc",
+    "what": "person page: Visiting Researcher 9/24-04/25, pursuing an MSc",
+    "students_found": 0
+   },
+   {
+    "url": "https://opus.ece.ucsb.edu/people/simon-arnold",
+    "sha256": "6a33219502461e6080ac988ea5fb3e809155c0fb9c81c38d654e8bc08768b3dc",
+    "what": "person page: PhD student at Max Planck, Visiting Researcher",
+    "students_found": 0
+   }
+  ],
+  "students": [
+   {
+    "name": "Navid Anjum Aadit",
+    "role": "student",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Navid Anjum Aadit Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Shaila Niazi",
+    "role": "student",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Shaila Niazi Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kemal Selçuk",
+    "role": "student",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Kemal Selçuk Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Nihal Singh",
+    "role": "student",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Nihal Singh Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Qixuan \"Shawn\" Cao",
+    "role": "undergraduate",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Qixuan \"Shawn\" Cao Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Xichen He",
+    "role": "undergraduate",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Xichen He Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Tianrui Hu",
+    "role": "undergraduate",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Tianrui Hu Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Sanaaya Lakdawala",
+    "role": "undergraduate",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Sanaaya Lakdawala Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Andrea Ni",
+    "role": "undergraduate",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Andrea Ni Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Andrea Grimaldi",
+    "role": "visiting",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Andrea Grimaldi Visiting Graduate Student",
+    "rule": "R-STU-01",
+    "note": "listed as Visiting Graduate Student"
+   },
+   {
+    "name": "Keito Kobayashi",
+    "role": "visiting",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "",
+    "url": "https://web.archive.org/web/20220811091946id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "7deb4efdd6efb2fcfd83b47d10f69d7b2b5ce47b7827d8103a7938e77f7a7dd2",
+    "captured": "2022-08-11",
+    "quote": "Keito Kobayashi Visiting Graduate Student",
+    "rule": "R-STU-01",
+    "note": "listed as Visiting Graduate Student"
+   },
+   {
+    "name": "Navid Anjum Aadit",
+    "role": "student",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Navid Anjum Aadit Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Saleh Bunaiyan",
+    "role": "student",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Saleh Bunaiyan Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Shaila Niazi",
+    "role": "student",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Shaila Niazi Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Srijan Nikhar",
+    "role": "student",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Srijan Nikhar Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kemal Selçuk",
+    "role": "student",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Kemal Selçuk Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Nihal Singh",
+    "role": "student",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Nihal Singh Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Qixuan \"Shawn\" Cao",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Qixuan \"Shawn\" Cao Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Xichen He",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Xichen He Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Tianrui Hu",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Tianrui Hu Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Sid Kannan",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Sid Kannan Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Kyle Lee",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Kyle Lee Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Andrea Ni",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20230702120613id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "0909794ca05fe8b358a5b4806222687ddeec2aef991ea1452954779317c7b469",
+    "captured": "2023-07-02",
+    "quote": "Andrea Ni Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Navid Anjum Aadit",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Navid Anjum Aadit Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Abdelrahman Abdelrahman",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Abdelrahman Abdelrahman Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Saleh Bunaiyan",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Saleh Bunaiyan Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kevin Callahan-Coray",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Kevin Callahan-Coray Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kyle Lee",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Kyle Lee Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Mazdak Mohseni-Rajaee",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Mazdak Mohseni-Rajaee Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Shaila Niazi",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Shaila Niazi Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "M Mahmudul Hasan Sajeeb",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "M Mahmudul Hasan Sajeeb Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kemal Selçuk",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Kemal Selçuk Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Nihal Sanjay Singh",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Nihal Sanjay Singh Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Xiuqi Zhang",
+    "role": "student",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Xiuqi Zhang Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Daniel Golenchenko",
+    "role": "undergraduate",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Daniel Golenchenko Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Roy Tseng",
+    "role": "undergraduate",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20241011123612id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "9666b40cea0a85bac76ccbf69b52584e27e0ed2f2993c283ba5baf78b6ed0bb2",
+    "captured": "2024-10-11",
+    "quote": "Roy Tseng Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Abdelrahman Abdelrahman",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Abdelrahman Abdelrahman Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Jared Arzate",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Jared Arzate Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Saleh Bunaiyan",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Saleh Bunaiyan Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kevin Callahan-Coray",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Kevin Callahan-Coray Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kyle Lee",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Kyle Lee Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Mazdak Mohseni-Rajaee",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Mazdak Mohseni-Rajaee Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Shaila Niazi",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Shaila Niazi Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "M Mahmudul Hasan Sajeeb",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "M Mahmudul Hasan Sajeeb Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kemal Selçuk",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Kemal Selçuk Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kriteen Shrestha",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Kriteen Shrestha Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Nihal Sanjay Singh",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Nihal Sanjay Singh Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Xiuqi Zhang",
+    "role": "student",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Xiuqi Zhang Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kyle Jiang",
+    "role": "undergraduate",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Kyle Jiang Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Jared Quintana Silva",
+    "role": "undergraduate",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://web.archive.org/web/20251217053202id_/https://opus.ece.ucsb.edu/people",
+    "sha256": "65eb5718bdd91bb0323dec60bc1bf7fbae3eca804dd076125086cf8993ef54bd",
+    "captured": "2025-12-17",
+    "quote": "Jared Quintana Silva Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Abdelrahman Abdelrahman",
+    "role": "student",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Abdelrahman Abdelrahman Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kevin Callahan-Coray",
+    "role": "student",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Kevin Callahan-Coray Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Heekyung Lee",
+    "role": "student",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Heekyung Lee Graudate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graudate Researcher"
+   },
+   {
+    "name": "Mazdak Mohseni-Rajaee",
+    "role": "student",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Mazdak Mohseni-Rajaee Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kriteen Shrestha",
+    "role": "student",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Kriteen Shrestha Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Xiuqi Zhang",
+    "role": "student",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Graduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Xiuqi Zhang Graduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Graduate Researcher"
+   },
+   {
+    "name": "Kyle Jiang",
+    "role": "undergraduate",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Kyle Jiang Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Avinash Lohitsa",
+    "role": "undergraduate",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Avinash Lohitsa Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Ryan Modafe",
+    "role": "undergraduate",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Ryan Modafe Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Jared Quintana Silva",
+    "role": "undergraduate",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "capture_date",
+    "alumni": false,
+    "section": "Undergraduate Students",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Jared Quintana Silva Undergraduate Researcher",
+    "rule": "R-STU-01",
+    "note": "listed as Undergraduate Researcher"
+   },
+   {
+    "name": "Saleh Bunaiyan",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "PhD Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Saleh Bunaiyan 2026",
+    "rule": "R-STU-01",
+    "note": "PhD Alumni: year 2026"
+   },
+   {
+    "name": "M M Sajeeb Hassan",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "PhD Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "M M Sajeeb Hassan 2026",
+    "rule": "R-STU-01",
+    "note": "PhD Alumni: year 2026"
+   },
+   {
+    "name": "Kyle Lee",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "PhD Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Kyle Lee 2026",
+    "rule": "R-STU-01",
+    "note": "PhD Alumni: year 2026"
+   },
+   {
+    "name": "Shaila Niazi",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "PhD Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Shaila Niazi 2026",
+    "rule": "R-STU-01",
+    "note": "PhD Alumni: year 2026"
+   },
+   {
+    "name": "Kemal Selçuk",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "PhD Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Kemal Selçuk 2026",
+    "rule": "R-STU-01",
+    "note": "PhD Alumni: year 2026"
+   },
+   {
+    "name": "Nihal Sanjay Singh",
+    "role": "phd",
+    "years": [
+     2026,
+     2026
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "PhD Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Nihal Sanjay Singh 2026",
+    "rule": "R-STU-01",
+    "note": "PhD Alumni: year 2026"
+   },
+   {
+    "name": "Navid Anjum Aadit",
+    "role": "phd",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "PhD Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Navid Anjum Aadit 2025",
+    "rule": "R-STU-01",
+    "note": "PhD Alumni: year 2025"
+   },
+   {
+    "name": "Srijan Nikhar",
+    "role": "masters",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "MS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Srijan Nikhar 2024",
+    "rule": "R-STU-01",
+    "note": "MS Alumni: year 2024"
+   },
+   {
+    "name": "Qixuan Cao",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Qixuan Cao 2023",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2023"
+   },
+   {
+    "name": "Michael Chen",
+    "role": "undergraduate",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Michael Chen 2024",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2024"
+   },
+   {
+    "name": "Daniel Golenchenko",
+    "role": "undergraduate",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Daniel Golenchenko 2025",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2025"
+   },
+   {
+    "name": "Xichen He",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Xichen He 2023",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2023"
+   },
+   {
+    "name": "Tianrui Hu",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Tianrui Hu 2023",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2023"
+   },
+   {
+    "name": "Sid Kannan",
+    "role": "undergraduate",
+    "years": [
+     2024,
+     2024
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Sid Kannan 2024",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2024"
+   },
+   {
+    "name": "Sanaaya Lakdawala",
+    "role": "undergraduate",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Sanaaya Lakdawala 2022",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2022"
+   },
+   {
+    "name": "Andrea Ni",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Andrea Ni 2023",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2023"
+   },
+   {
+    "name": "Roy Tseng",
+    "role": "undergraduate",
+    "years": [
+     2025,
+     2025
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Roy Tseng 2025",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2025"
+   },
+   {
+    "name": "Kyle Lee",
+    "role": "undergraduate",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "BS Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Kyle Lee 2023",
+    "rule": "R-STU-01",
+    "note": "BS Alumni: year 2023"
+   },
+   {
+    "name": "Andrea Grimaldi",
+    "role": "visiting",
+    "years": [
+     2022,
+     2022
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Visiting Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Andrea Grimaldi 2022",
+    "rule": "R-STU-01",
+    "note": "Visiting Alumni: year 2022; listed as Visiting Graduate Student in 2022"
+   },
+   {
+    "name": "Keito Kobayashi",
+    "role": "visiting",
+    "years": [
+     2023,
+     2023
+    ],
+    "years_basis": "stated",
+    "alumni": true,
+    "section": "Visiting Alumni",
+    "url": "https://opus.ece.ucsb.edu/people",
+    "sha256": "7301a3549ee90c189c4f996fa091d9a9e4b82aa9ab04bdf484f16f6ec28c1075",
+    "captured": "2026-12-24",
+    "quote": "Keito Kobayashi 2023",
+    "rule": "R-STU-01",
+    "note": "Visiting Alumni: year 2023; listed as Visiting Graduate Student in 2022"
    }
   ]
  }
