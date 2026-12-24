@@ -209,7 +209,7 @@
  "Wei Wang": {
   "papers": {
    "code": "duplicate_census_row",
-   "why": "This row ('Wei Wang', listed 2026 from https://cs.nju.edu.cn/cs_en/Professors/list5.htm) and the '王炜' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP w/WeiWang2 lists, and the '王炜' row binds the same DBLP w/WeiWang2. The person's papers are attributed on the '王炜' row (248 lab papers in the build before this change); this row binds only the DBLP id, so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
+   "why": "This row ('Wei Wang', listed 2026 from https://cs.nju.edu.cn/cs_en/Professors/list5.htm) and the '王炜' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP w/WeiWang2 lists, and the '王炜' row binds the same DBLP w/WeiWang2. The person's papers are attributed on the '王炜' row (248 lab papers in the build before this change); this row binds no id (no_identity hold), so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
    "reviewed_at": "2026-12-24",
    "reviewed_by": "claude-s5-1222",
    "sources_checked": [
@@ -223,7 +223,7 @@
  "Jia Liu": {
   "papers": {
    "code": "duplicate_census_row",
-   "why": "This row ('Jia Liu', listed 2026 from https://cs.nju.edu.cn/cs_en/AssociateProfessors/list3.htm) and the '刘佳' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP 49/1245-8 lists, and the '刘佳' row binds the same DBLP 49/1245-8. The person's papers are attributed on the '刘佳' row (151 lab papers in the build before this change); this row binds only the DBLP id, so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
+   "why": "This row ('Jia Liu', listed 2026 from https://cs.nju.edu.cn/cs_en/AssociateProfessors/list3.htm) and the '刘佳' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP 49/1245-8 lists, and the '刘佳' row binds the same DBLP 49/1245-8. The person's papers are attributed on the '刘佳' row (151 lab papers in the build before this change); this row binds no id (no_identity hold), so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
    "reviewed_at": "2026-12-24",
    "reviewed_by": "claude-s5-1222",
    "sources_checked": [
@@ -237,7 +237,7 @@
  "Ming Li [NJU primary ed963214054d]": {
   "papers": {
    "code": "duplicate_census_row",
-   "why": "This row ('Ming Li', listed 2026 from https://ai.nju.edu.cn/lim/) and the '黎铭' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP l/MingLi5 lists, and the '黎铭' row binds the same DBLP l/MingLi5. The person's papers are attributed on the '黎铭' row (77 lab papers in the build before this change); this row binds only the DBLP id, so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
+   "why": "This row ('Ming Li', listed 2026 from https://ai.nju.edu.cn/lim/) and the '黎铭' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP l/MingLi5 lists, and the '黎铭' row binds the same DBLP l/MingLi5. The person's papers are attributed on the '黎铭' row (77 lab papers in the build before this change); this row binds no id (no_identity hold), so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
    "reviewed_at": "2026-12-24",
    "reviewed_by": "claude-s5-1222",
    "sources_checked": [
@@ -245,6 +245,146 @@
     "https://web.archive.org/web/20250124075023id_/https://software.nju.edu.cn/szll/szdw/index.html sha e7502951048a9db8cafc82f51573943a321e11b46fc709394b5fa8a249990e34 (2025)",
     "https://web.archive.org/web/20260304034050id_/https://software.nju.edu.cn//szll/szdw/index.html sha 3fc9435a21a3910ff8314980102f5484a744a8de4b54640bfebfc852d9972011 (2026)",
     "built pis.json (overlay s5y-1224): labPapers 0 (this row) / 77 (黎铭) before this change"
+   ]
+  }
+ },
+ "赵敏": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 67/1336-13 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://web.archive.org/web/20261017153317id_/https://ai.nju.edu.cn/people/list.htm sha b6630bbeb8c422487791fbd133fb014b01afe21117904f1b473b50d992f02cf4 (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/67/1336-13",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "廉东泽": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 211/7697 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/211/7697",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "徐浩": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 43/6008-32 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/43/6008-32",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "卢治合": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 195/9141 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/195/9141",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "陈东东": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 92/1489-4 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/92/1489-4",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "安亮": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 187/9352-1 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/187/9352-1",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "俞迪枫": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 229/0012 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/229/0012",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "于畅": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 27/5089-1 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/27/5089-1",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "白浩然": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 235/9510-1 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/235/9510-1",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
+   ]
+  }
+ },
+ "邓思斌": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2026 only (a 2026 hire; the person's own profile, cited in why_dblp, gives the earlier posts). The bound DBLP 216/3203 holds the person's works from those earlier posts; the Nanjing University OpenAlex sweep (snapshot 2026-10-14) holds no Nanjing University-bylined work of the person, so there is no in-window school work yet.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1 sha aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e (2026)",
+    "DBLP dump dblp-2026-09-01, homepages/216/3203",
+    "OpenAlex sweep schools/nju/raw/openalex-sweep.sqlite (snapshot 2026-10-14)",
+    "built pis.json (overlay s5y-1224): labPapers 0"
    ]
   }
  }

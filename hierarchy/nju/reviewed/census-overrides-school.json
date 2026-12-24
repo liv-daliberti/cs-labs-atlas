@@ -10815,133 +10815,16 @@
   }
  },
  "Wei Wang": {
-  "dblp": [
-   "https://dblp.org/pid/w/WeiWang2"
-  ],
-  "dblp_evidence": [
-   {
-    "url": "https://dblp.org/pid/w/WeiWang2",
-    "dump": "dblp-2026-09-01.xml.gz",
-    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/w/WeiWang2)",
-    "sha256": "a5077b24761ea6c0c254c743f63cad03a970d1295a0ed43358d56a0a1e43fd56",
-    "quote": "Wei Wang 0002 | 123 records"
-   }
-  ],
-  "why_dblp": "w/WeiWang2 'Wei Wang 0002' is the person on the school's own page https://cs.nju.edu.cn/cs_en/94/9e/c55069a627870/page.htm (stored 2026-12-03, sha256 a55cfb50250f1de56e94e4a57a0914f9016cd3ef1c692a6b20870de466a086bd): the page says 'He is currently a Professor in the CS department of Nanjing University'; 'Home Page： https://cs.nju.edu.cn/ww'; the DBLP record lists the same homepage http://cs.nju.edu.cn/ww/ and notes Nanjing University and the National University of Singapore ECE Department (the page's PhD department).",
-  "dblp_identity_review": {
-   "pi": "Wei Wang",
-   "school": "nju",
-   "dblp_pids": [
-    "w/WeiWang2"
-   ],
-   "dblp_names": [
-    "Wei Wang 0002"
-   ],
-   "route": "official_profile_homepage_match",
-   "evidence": [
-    {
-     "pid": "w/WeiWang2",
-     "verdict": "this PI",
-     "records": 123,
-     "profile_url": "https://cs.nju.edu.cn/cs_en/94/9e/c55069a627870/page.htm",
-     "profile_sha256": "a55cfb50250f1de56e94e4a57a0914f9016cd3ef1c692a6b20870de466a086bd",
-     "profile_quotes": [
-      "He is currently a Professor in the CS department of Nanjing University",
-      "Home Page： https://cs.nju.edu.cn/ww"
-     ]
-    }
-   ],
-   "confidence": "high",
-   "reviewed_by": "claude-s5-1222",
-   "reviewed_on": "2026-12-24",
-   "source": "DBLP dump dblp-2026-09-01 streamed locally (records of homepages/w/WeiWang2, 'Wei Wang 0002')"
-  }
+  "no_identity": true,
+  "why_no_identity": "2026-12-24 (claude-s5-1222): this row is the person of the census row '王炜', which carries the person's identity (DBLP w/WeiWang2) and papers: the person's own page https://cs.nju.edu.cn/cs_en/94/9e/c55069a627870/page.htm (stored, sha256 a55cfb50250f…) gives the homepage that DBLP w/WeiWang2 lists. Binding the same id on this row as well made the build's namesake rule drop works from '王炜', so the identity is kept on '王炜' only and no paper is attributed here (lab-coverage reason duplicate_census_row). A reviewed census merge is the full fix; it waits on the owner."
  },
  "Jia Liu": {
-  "dblp": [
-   "https://dblp.org/pid/49/1245-8"
-  ],
-  "dblp_evidence": [
-   {
-    "url": "https://dblp.org/pid/49/1245-8",
-    "dump": "dblp-2026-09-01.xml.gz",
-    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/49/1245-8)",
-    "sha256": "920f715a1c28823ff389e1c9208b08b3deed61309779cf7959749ed3b2007633",
-    "quote": "Jia Liu 0008 | 111 records"
-   }
-  ],
-  "why_dblp": "49/1245-8 'Jia Liu 0008' is the person on the school's own page https://cs.nju.edu.cn/cs_en/97/2a/c55070a628522/page.htm (stored 2026-12-03, sha256 f048d910050be3ae389bd0705a08fbb3e30f0d64d8ea0fdd518316a37ccda43d): the page says 'Dr. Jia Liu is an associate professor in Department of Computer Science and Technology at Nanjing University'; 'Home Page： http://cs.nju.edu.cn/liujia'; the DBLP record lists the same homepage https://cs.nju.edu.cn/liujia/ and notes Nanjing University, State Key Laboratory for Novel Software Technology.",
-  "dblp_identity_review": {
-   "pi": "Jia Liu",
-   "school": "nju",
-   "dblp_pids": [
-    "49/1245-8"
-   ],
-   "dblp_names": [
-    "Jia Liu 0008"
-   ],
-   "route": "official_profile_homepage_match",
-   "evidence": [
-    {
-     "pid": "49/1245-8",
-     "verdict": "this PI",
-     "records": 111,
-     "profile_url": "https://cs.nju.edu.cn/cs_en/97/2a/c55070a628522/page.htm",
-     "profile_sha256": "f048d910050be3ae389bd0705a08fbb3e30f0d64d8ea0fdd518316a37ccda43d",
-     "profile_quotes": [
-      "Dr. Jia Liu is an associate professor in Department of Computer Science and Technology at Nanjing University",
-      "Home Page： http://cs.nju.edu.cn/liujia"
-     ]
-    }
-   ],
-   "confidence": "high",
-   "reviewed_by": "claude-s5-1222",
-   "reviewed_on": "2026-12-24",
-   "source": "DBLP dump dblp-2026-09-01 streamed locally (records of homepages/49/1245-8, 'Jia Liu 0008')"
-  }
+  "no_identity": true,
+  "why_no_identity": "2026-12-24 (claude-s5-1222): this row is the person of the census row '刘佳', which carries the person's identity (DBLP 49/1245-8) and papers: the person's own page https://cs.nju.edu.cn/cs_en/97/2a/c55070a628522/page.htm (stored, sha256 f048d910050b…) gives the homepage that DBLP 49/1245-8 lists. Binding the same id on this row as well made the build's namesake rule drop works from '刘佳', so the identity is kept on '刘佳' only and no paper is attributed here (lab-coverage reason duplicate_census_row). A reviewed census merge is the full fix; it waits on the owner."
  },
  "Ming Li [NJU primary ed963214054d]": {
-  "dblp": [
-   "https://dblp.org/pid/l/MingLi5"
-  ],
-  "dblp_evidence": [
-   {
-    "url": "https://dblp.org/pid/l/MingLi5",
-    "dump": "dblp-2026-09-01.xml.gz",
-    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/l/MingLi5)",
-    "sha256": "26c7871f9e9bb15d9d124665b93384e1cedeb9193e1ac2771fb6b40fbf74e57b",
-    "quote": "Ming Li 0005 | 117 records"
-   }
-  ],
-  "why_dblp": "l/MingLi5 'Ming Li 0005' is the person on the school's own page https://ai.nju.edu.cn/lim/ (stored 2026-12-03, sha256 f67c04ab468e8a7320be0cd9ad72a84844bfca1408e987b9859f0f36eced884d): the page says 'Professor LAMDA , School of Artificial Intelligence , Nanjing University'; 'Currently I am a Professor at LAMDA led by Professor Zhi-Hua Zhou , my Ph. D. supervisor'; the DBLP record lists the homepage http://cs.nju.edu.cn/lim/ (the same 'lim' page under the computer-science host) and notes Nanjing University, National Key Laboratory for Novel Software Technology.",
-  "dblp_identity_review": {
-   "pi": "Ming Li [NJU primary ed963214054d]",
-   "school": "nju",
-   "dblp_pids": [
-    "l/MingLi5"
-   ],
-   "dblp_names": [
-    "Ming Li 0005"
-   ],
-   "route": "official_profile_homepage_match",
-   "evidence": [
-    {
-     "pid": "l/MingLi5",
-     "verdict": "this PI",
-     "records": 117,
-     "profile_url": "https://ai.nju.edu.cn/lim/",
-     "profile_sha256": "f67c04ab468e8a7320be0cd9ad72a84844bfca1408e987b9859f0f36eced884d",
-     "profile_quotes": [
-      "Professor LAMDA , School of Artificial Intelligence , Nanjing University",
-      "Currently I am a Professor at LAMDA led by Professor Zhi-Hua Zhou , my Ph. D. supervisor"
-     ]
-    }
-   ],
-   "confidence": "high",
-   "reviewed_by": "claude-s5-1222",
-   "reviewed_on": "2026-12-24",
-   "source": "DBLP dump dblp-2026-09-01 streamed locally (records of homepages/l/MingLi5, 'Ming Li 0005')"
-  }
+  "no_identity": true,
+  "why_no_identity": "2026-12-24 (claude-s5-1222): this row is the person of the census row '黎铭', which carries the person's identity (DBLP l/MingLi5) and papers: the person's own page https://ai.nju.edu.cn/lim/ (stored, sha256 f67c04ab468e…) gives the homepage that DBLP l/MingLi5 lists. Binding the same id on this row as well made the build's namesake rule drop works from '黎铭', so the identity is kept on '黎铭' only and no paper is attributed here (lab-coverage reason duplicate_census_row). A reviewed census merge is the full fix; it waits on the owner."
  },
  "柏文阳": {
   "dblp": [
