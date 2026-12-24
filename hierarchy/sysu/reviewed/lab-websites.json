@@ -149,8 +149,8 @@
   {
    "pi": "Lei Xue",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:46+00:00",
    "checks": [
     {
@@ -170,18 +170,75 @@
      "url": null,
      "at": "2026-12-20T01:49:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cslxue.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "30f6911693025f4306bd17f4d0df2d9083f3e9d6d64a8ecb42633ad6966ed960",
+     "name_quote": "Lei Xue Professor School of Cyber Science and Technology Sun Yat-Sen University",
+     "tie_quote": "Dr. Lei Xue is a professor in School of Cyber Science and Technology at Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Lei Xue\" Sun Yat-sen University homepage cyber science and technology); the site itself states the SYSU post."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://cslxue.github.io",
+   "kind": "pi_homepage",
+   "sha256": "30f6911693025f4306bd17f4d0df2d9083f3e9d6d64a8ecb42633ad6966ed960",
+   "evidence": {
+    "url": "https://cslxue.github.io",
+    "sha256": "30f6911693025f4306bd17f4d0df2d9083f3e9d6d64a8ecb42633ad6966ed960",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cslxue.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "30f6911693025f4306bd17f4d0df2d9083f3e9d6d64a8ecb42633ad6966ed960",
+     "name_quote": "Lei Xue Professor School of Cyber Science and Technology Sun Yat-Sen University",
+     "tie_quote": "Dr. Lei Xue is a professor in School of Cyber Science and Technology at Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Lei Xue\" Sun Yat-sen University homepage cyber science and technology); the site itself states the SYSU post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Lei Xue\" Sun Yat-sen University homepage cyber science and technology); the site itself states the SYSU post.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Lei Xue Professor School of Cyber Science and Technology Sun Yat-Sen University",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Lei Xue Professor School of Cyber Science and Technology Sun Yat-Sen University') the full-name verifier cannot match; official source https://cslxue.github.io binds it to the registered person ('Dr. Lei Xue is a professor in School of Cyber Science and Technology at Sun Yat-Sen University'). Own github.io page found by web search (query: \"Lei Xue\" Sun Yat-sen University homepage cyber science and technology); the site itself states the SYSU post.",
+    "selected_url": "https://cslxue.github.io",
+    "selected_sha256": "30f6911693025f4306bd17f4d0df2d9083f3e9d6d64a8ecb42633ad6966ed960",
+    "name_quote": "Lei Xue Professor School of Cyber Science and Technology Sun Yat-Sen University",
+    "tie_quote": "Dr. Lei Xue is a professor in School of Cyber Science and Technology at Sun Yat-Sen University",
+    "binding_source": {
+     "url": "https://cslxue.github.io",
+     "sha256": "30f6911693025f4306bd17f4d0df2d9083f3e9d6d64a8ecb42633ad6966ed960",
+     "quote": "Dr. Lei Xue is a professor in School of Cyber Science and Technology at Sun Yat-Sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Nong Xiao",
@@ -465,8 +522,8 @@
   {
    "pi": "Chuan Chen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:08+00:00",
    "checks": [
     {
@@ -486,18 +543,75 @@
      "url": null,
      "at": "2026-12-20T01:49:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gtml-lab.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "feb4853dc52dc13bc5dd8358b15263f6f6c6fe8ca1f437de92c07bc25572c925",
+     "name_quote": "Biography Graph and Trustworthy Machine Learning Research Laboratory Chuan Chen",
+     "tie_quote": "Graph and Trustworthy Machine Learning Research Laboratory of Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Lab site (GTML-Lab) whose biography page is headed by Chuan Chen; found by web search (query: \"Chuan Chen\" Sun Yat-sen University computer science homepage)."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://gtml-lab.github.io",
+   "kind": "pi_homepage",
+   "sha256": "feb4853dc52dc13bc5dd8358b15263f6f6c6fe8ca1f437de92c07bc25572c925",
+   "evidence": {
+    "url": "https://gtml-lab.github.io",
+    "sha256": "feb4853dc52dc13bc5dd8358b15263f6f6c6fe8ca1f437de92c07bc25572c925",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gtml-lab.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "feb4853dc52dc13bc5dd8358b15263f6f6c6fe8ca1f437de92c07bc25572c925",
+     "name_quote": "Biography Graph and Trustworthy Machine Learning Research Laboratory Chuan Chen",
+     "tie_quote": "Graph and Trustworthy Machine Learning Research Laboratory of Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Lab site (GTML-Lab) whose biography page is headed by Chuan Chen; found by web search (query: \"Chuan Chen\" Sun Yat-sen University computer science homepage)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Lab site (GTML-Lab) whose biography page is headed by Chuan Chen; found by web search (query: \"Chuan Chen\" Sun Yat-sen University computer science homepage).",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Biography Graph and Trustworthy Machine Learning Research Laboratory Chuan Chen",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Biography Graph and Trustworthy Machine Learning Research Laboratory Chuan Chen') the full-name verifier cannot match; official source https://gtml-lab.github.io binds it to the registered person ('Graph and Trustworthy Machine Learning Research Laboratory of Sun Yat-sen University'). Lab site (GTML-Lab) whose biography page is headed by Chuan Chen; found by web search (query: \"Chuan Chen\" Sun Yat-sen University computer science homepage).",
+    "selected_url": "https://gtml-lab.github.io",
+    "selected_sha256": "feb4853dc52dc13bc5dd8358b15263f6f6c6fe8ca1f437de92c07bc25572c925",
+    "name_quote": "Biography Graph and Trustworthy Machine Learning Research Laboratory Chuan Chen",
+    "tie_quote": "Graph and Trustworthy Machine Learning Research Laboratory of Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://gtml-lab.github.io",
+     "sha256": "feb4853dc52dc13bc5dd8358b15263f6f6c6fe8ca1f437de92c07bc25572c925",
+     "quote": "Graph and Trustworthy Machine Learning Research Laboratory of Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Hongwei Wang",
@@ -687,8 +801,8 @@
   {
    "pi": "Mingwei Liu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:09+00:00",
    "checks": [
     {
@@ -708,24 +822,81 @@
      "url": null,
      "at": "2026-12-20T01:49:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mingwei-liu.github.io/",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "30ce30cccdf3cd654adcc2e889fba7404a4b1efef8809ae6b042bbcc0de4fdb5",
+     "name_quote": "Dr. Liu Mingwei (刘名威)",
+     "tie_quote": "Associate Professor, School of Software Engineering, Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Mingwei Liu\" Sun Yat-sen University software engineering homepage); header states the SYSU post."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://mingwei-liu.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "30ce30cccdf3cd654adcc2e889fba7404a4b1efef8809ae6b042bbcc0de4fdb5",
+   "evidence": {
+    "url": "https://mingwei-liu.github.io/",
+    "sha256": "30ce30cccdf3cd654adcc2e889fba7404a4b1efef8809ae6b042bbcc0de4fdb5",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mingwei-liu.github.io/",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "30ce30cccdf3cd654adcc2e889fba7404a4b1efef8809ae6b042bbcc0de4fdb5",
+     "name_quote": "Dr. Liu Mingwei (刘名威)",
+     "tie_quote": "Associate Professor, School of Software Engineering, Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Mingwei Liu\" Sun Yat-sen University software engineering homepage); header states the SYSU post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Mingwei Liu\" Sun Yat-sen University software engineering homepage); header states the SYSU post.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Dr. Liu Mingwei (刘名威)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Dr. Liu Mingwei (刘名威)') the full-name verifier cannot match; official source https://mingwei-liu.github.io/ binds it to the registered person ('Associate Professor, School of Software Engineering, Sun Yat-Sen University'). Own github.io page found by web search (query: \"Mingwei Liu\" Sun Yat-sen University software engineering homepage); header states the SYSU post.",
+    "selected_url": "https://mingwei-liu.github.io/",
+    "selected_sha256": "30ce30cccdf3cd654adcc2e889fba7404a4b1efef8809ae6b042bbcc0de4fdb5",
+    "name_quote": "Dr. Liu Mingwei (刘名威)",
+    "tie_quote": "Associate Professor, School of Software Engineering, Sun Yat-Sen University",
+    "binding_source": {
+     "url": "https://mingwei-liu.github.io/",
+     "sha256": "30ce30cccdf3cd654adcc2e889fba7404a4b1efef8809ae6b042bbcc0de4fdb5",
+     "quote": "Associate Professor, School of Software Engineering, Sun Yat-Sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Qi Zhao",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the SYSU Cancer Center English expert card (professor of cancer genomics, joined as associate professor Nov 2019); it prints no personal site link. One web search, query: \"Qi Zhao\" Sun Yat-sen University Cancer Center bioinformatics homepage, found only that card, Frontiers Loop, CSAuthors and Bohrium profile pages. Identity (batch dept BICC vs Cancer Center) not fully settled.",
    "audited_at": "2026-12-20T01:49:12+00:00",
    "checks": [
     {
@@ -745,24 +916,37 @@
      "url": null,
      "at": "2026-12-20T01:49:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://english.sysucc.org.cn/info_26.aspx?itemid=820",
+     "at": "2026-12-24T02:21:03+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ad7cca2e73715e43330e5a45bf1b0bd32c05c5fc8e683831cc4a6a0c45fa1289",
+     "quote": "Dr Qi Zhao is currently an professor of cancer genomics in Sun Yat-sen University Cancer Center (SYSUCC)"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the SYSU Cancer Center English expert card (professor of cancer genomics, joined as associate professor Nov 2019); it prints no personal site link. One web search, query: \"Qi Zhao\" Sun Yat-sen University Cancer Center bioinformatics homepage, found only that card, Frontiers Loop, CSAuthors and Bohrium profile pages. Identity (batch dept BICC vs Cancer Center) not fully settled.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://english.sysucc.org.cn/info_26.aspx?itemid=820",
+     "sha256": "ad7cca2e73715e43330e5a45bf1b0bd32c05c5fc8e683831cc4a6a0c45fa1289",
+     "quote": "Dr Qi Zhao is currently an professor of cancer genomics in Sun Yat-sen University Cancer Center (SYSUCC)"
+    }
    ]
   },
   {
    "pi": "Qing Gao",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2026; no school lab site yet",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:13+00:00",
    "checks": [
     {
@@ -782,24 +966,81 @@
      "url": null,
      "at": "2026-12-20T01:49:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jimmyqing.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "654b73c80fd3986fd52fc4d74d20a759dc74a72d9976834e813ce7e0ddc148c6",
+     "name_quote": "Qing Gao (高庆) Associate Professor Sun Yat-sen University",
+     "tie_quote": "associate professor at School of Electronics and Communication Engineering, Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Qing Gao\" Sun Yat-sen University Shenzhen electronics communication engineering homepage robotics); states the SECE post."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://jimmyqing.github.io",
+   "kind": "pi_homepage",
+   "sha256": "654b73c80fd3986fd52fc4d74d20a759dc74a72d9976834e813ce7e0ddc148c6",
+   "evidence": {
+    "url": "https://jimmyqing.github.io",
+    "sha256": "654b73c80fd3986fd52fc4d74d20a759dc74a72d9976834e813ce7e0ddc148c6",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jimmyqing.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "654b73c80fd3986fd52fc4d74d20a759dc74a72d9976834e813ce7e0ddc148c6",
+     "name_quote": "Qing Gao (高庆) Associate Professor Sun Yat-sen University",
+     "tie_quote": "associate professor at School of Electronics and Communication Engineering, Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Qing Gao\" Sun Yat-sen University Shenzhen electronics communication engineering homepage robotics); states the SECE post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Qing Gao\" Sun Yat-sen University Shenzhen electronics communication engineering homepage robotics); states the SECE post.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Qing Gao (高庆) Associate Professor Sun Yat-sen University",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Qing Gao (高庆) Associate Professor Sun Yat-sen University') the full-name verifier cannot match; official source https://jimmyqing.github.io binds it to the registered person ('associate professor at School of Electronics and Communication Engineering, Sun Yat-Sen University'). Own github.io page found by web search (query: \"Qing Gao\" Sun Yat-sen University Shenzhen electronics communication engineering homepage robotics); states the SECE post.",
+    "selected_url": "https://jimmyqing.github.io",
+    "selected_sha256": "654b73c80fd3986fd52fc4d74d20a759dc74a72d9976834e813ce7e0ddc148c6",
+    "name_quote": "Qing Gao (高庆) Associate Professor Sun Yat-sen University",
+    "tie_quote": "associate professor at School of Electronics and Communication Engineering, Sun Yat-Sen University",
+    "binding_source": {
+     "url": "https://jimmyqing.github.io",
+     "sha256": "654b73c80fd3986fd52fc4d74d20a759dc74a72d9976834e813ce7e0ddc148c6",
+     "quote": "associate professor at School of Electronics and Communication Engineering, Sun Yat-Sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Sheng Yue",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2025; no school lab site yet",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:10+00:00",
    "checks": [
     {
@@ -819,18 +1060,75 @@
      "url": null,
      "at": "2026-12-20T01:49:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shaunyue.github.io/",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "2c0f882a6859b7ef2f57cfacc4f9f7db5050ce96926773682e6e2492772fbcdf",
+     "name_quote": "Sheng Yue 岳晟 Associate Professor Sun Yat-sen University",
+     "tie_quote": "Associate Professor in the School of Cyber Science and Technology at Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Sheng Yue\" Sun Yat-sen University cyber science and technology homepage)."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://shaunyue.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "2c0f882a6859b7ef2f57cfacc4f9f7db5050ce96926773682e6e2492772fbcdf",
+   "evidence": {
+    "url": "https://shaunyue.github.io/",
+    "sha256": "2c0f882a6859b7ef2f57cfacc4f9f7db5050ce96926773682e6e2492772fbcdf",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://shaunyue.github.io/",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "2c0f882a6859b7ef2f57cfacc4f9f7db5050ce96926773682e6e2492772fbcdf",
+     "name_quote": "Sheng Yue 岳晟 Associate Professor Sun Yat-sen University",
+     "tie_quote": "Associate Professor in the School of Cyber Science and Technology at Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Sheng Yue\" Sun Yat-sen University cyber science and technology homepage)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Sheng Yue\" Sun Yat-sen University cyber science and technology homepage).",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Sheng Yue 岳晟 Associate Professor Sun Yat-sen University",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Sheng Yue 岳晟 Associate Professor Sun Yat-sen University') the full-name verifier cannot match; official source https://shaunyue.github.io/ binds it to the registered person ('Associate Professor in the School of Cyber Science and Technology at Sun Yat-sen University'). Own github.io page found by web search (query: \"Sheng Yue\" Sun Yat-sen University cyber science and technology homepage).",
+    "selected_url": "https://shaunyue.github.io/",
+    "selected_sha256": "2c0f882a6859b7ef2f57cfacc4f9f7db5050ce96926773682e6e2492772fbcdf",
+    "name_quote": "Sheng Yue 岳晟 Associate Professor Sun Yat-sen University",
+    "tie_quote": "Associate Professor in the School of Cyber Science and Technology at Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://shaunyue.github.io/",
+     "sha256": "2c0f882a6859b7ef2f57cfacc4f9f7db5050ce96926773682e6e2492772fbcdf",
+     "quote": "Associate Professor in the School of Cyber Science and Technology at Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wei Lu",
@@ -946,8 +1244,8 @@
   {
    "pi": "Di Tang",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "joined in 2025; no school lab site yet",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:11+00:00",
    "checks": [
     {
@@ -967,18 +1265,75 @@
      "url": null,
      "at": "2026-12-20T01:49:11+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tdteach.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "61ae0f10e6e9eedc1cbe00a01450713d43361869782877b013188091e7fff400",
+     "name_quote": "Di Tang Associate Professor, SYSU",
+     "tie_quote": "I am currently an Associate Professor at Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Di Tang\" Sun Yat-sen University cyber science and technology homepage); search also showed a scst.sysu.edu.cn teacher card (robots-blocked here), consistent with the cyber school post."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://tdteach.github.io",
+   "kind": "pi_homepage",
+   "sha256": "61ae0f10e6e9eedc1cbe00a01450713d43361869782877b013188091e7fff400",
+   "evidence": {
+    "url": "https://tdteach.github.io",
+    "sha256": "61ae0f10e6e9eedc1cbe00a01450713d43361869782877b013188091e7fff400",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tdteach.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "61ae0f10e6e9eedc1cbe00a01450713d43361869782877b013188091e7fff400",
+     "name_quote": "Di Tang Associate Professor, SYSU",
+     "tie_quote": "I am currently an Associate Professor at Sun Yat-Sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Di Tang\" Sun Yat-sen University cyber science and technology homepage); search also showed a scst.sysu.edu.cn teacher card (robots-blocked here), consistent with the cyber school post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Di Tang\" Sun Yat-sen University cyber science and technology homepage); search also showed a scst.sysu.edu.cn teacher card (robots-blocked here), consistent with the cyber school post.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Di Tang Associate Professor, SYSU",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Di Tang Associate Professor, SYSU') the full-name verifier cannot match; official source https://tdteach.github.io binds it to the registered person ('I am currently an Associate Professor at Sun Yat-Sen University'). Own github.io page found by web search (query: \"Di Tang\" Sun Yat-sen University cyber science and technology homepage); search also showed a scst.sysu.edu.cn teacher card (robots-blocked here), consistent with the cyber school post.",
+    "selected_url": "https://tdteach.github.io",
+    "selected_sha256": "61ae0f10e6e9eedc1cbe00a01450713d43361869782877b013188091e7fff400",
+    "name_quote": "Di Tang Associate Professor, SYSU",
+    "tie_quote": "I am currently an Associate Professor at Sun Yat-Sen University",
+    "binding_source": {
+     "url": "https://tdteach.github.io",
+     "sha256": "61ae0f10e6e9eedc1cbe00a01450713d43361869782877b013188091e7fff400",
+     "quote": "I am currently an Associate Professor at Sun Yat-Sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Di Wu",
@@ -1373,8 +1728,8 @@
   {
    "pi": "Ming Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:15+00:00",
    "checks": [
     {
@@ -1394,24 +1749,81 @@
      "url": null,
      "at": "2026-12-20T01:49:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://smiip-mli.github.io/people/",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "a2461f3c1494cb1d163779b9b6113149dc4faced99fd940c90596ffd3322494a",
+     "name_quote": "Prof. Ming Li, Ph.D.",
+     "tie_quote": "Sun Yat-sen University — Guangzhou, China Associate Professor, School of Electronics and Information Technology (2017.04–2018.02)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): SMIIP lab site led by Ming Li (speech); found by web search (query: \"Ming Li\" Sun Yat-sen University School of Electronics and Information Technology homepage). Its employment list gives SYSU 2013.09-2018.02 incl. SEIT associate professor, matching the batch period 2013-2018; identity match by SEIT post and dates."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://smiip-mli.github.io/people/",
+   "kind": "pi_homepage",
+   "sha256": "a2461f3c1494cb1d163779b9b6113149dc4faced99fd940c90596ffd3322494a",
+   "evidence": {
+    "url": "https://smiip-mli.github.io/people/",
+    "sha256": "a2461f3c1494cb1d163779b9b6113149dc4faced99fd940c90596ffd3322494a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://smiip-mli.github.io/people/",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "a2461f3c1494cb1d163779b9b6113149dc4faced99fd940c90596ffd3322494a",
+     "name_quote": "Prof. Ming Li, Ph.D.",
+     "tie_quote": "Sun Yat-sen University — Guangzhou, China Associate Professor, School of Electronics and Information Technology (2017.04–2018.02)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): SMIIP lab site led by Ming Li (speech); found by web search (query: \"Ming Li\" Sun Yat-sen University School of Electronics and Information Technology homepage). Its employment list gives SYSU 2013.09-2018.02 incl. SEIT associate professor, matching the batch period 2013-2018; identity match by SEIT post and dates."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): SMIIP lab site led by Ming Li (speech); found by web search (query: \"Ming Li\" Sun Yat-sen University School of Electronics and Information Technology homepage). Its employment list gives SYSU 2013.09-2018.02 incl. SEIT associate professor, matching the batch period 2013-2018; identity match by SEIT post and dates.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Prof. Ming Li, Ph.D.",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Prof. Ming Li, Ph.D.') the full-name verifier cannot match; official source https://smiip-mli.github.io/people/ binds it to the registered person ('Sun Yat-sen University — Guangzhou, China Associate Professor, School of Electronics and Information Technology (2017.04–2018.02)'). SMIIP lab site led by Ming Li (speech); found by web search (query: \"Ming Li\" Sun Yat-sen University School of Electronics and Information Technology homepage). Its employment list gives SYSU 2013.09-2018.02 incl. SEIT associate professor, matching the batch period 2013-2018; identity match by SEIT post and dates.",
+    "selected_url": "https://smiip-mli.github.io/people/",
+    "selected_sha256": "a2461f3c1494cb1d163779b9b6113149dc4faced99fd940c90596ffd3322494a",
+    "name_quote": "Prof. Ming Li, Ph.D.",
+    "tie_quote": "Sun Yat-sen University — Guangzhou, China Associate Professor, School of Electronics and Information Technology (2017.04–2018.02)",
+    "binding_source": {
+     "url": "https://smiip-mli.github.io/people/",
+     "sha256": "a2461f3c1494cb1d163779b9b6113149dc4faced99fd940c90596ffd3322494a",
+     "quote": "Sun Yat-sen University — Guangzhou, China Associate Professor, School of Electronics and Information Technology (2017.04–2018.02)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xiaoxi Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:12+00:00",
    "checks": [
     {
@@ -1431,18 +1843,75 @@
      "url": null,
      "at": "2026-12-20T01:49:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://0xxz.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "4211a1a105f9123f53500c9961ab1f9cb759ea1f3016c0b950066a90df233f30",
+     "name_quote": "Xiaoxi Zhang Associate Processor, School of Computer Science and Engineering Sun Yat-sen University",
+     "tie_quote": "Associate Processor, School of Computer Science and Engineering Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Xiaoxi Zhang\" Sun Yat-sen University computer science edge computing homepage); states SYSU CSE post, joined Oct 2020."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://0xxz.github.io",
+   "kind": "pi_homepage",
+   "sha256": "4211a1a105f9123f53500c9961ab1f9cb759ea1f3016c0b950066a90df233f30",
+   "evidence": {
+    "url": "https://0xxz.github.io",
+    "sha256": "4211a1a105f9123f53500c9961ab1f9cb759ea1f3016c0b950066a90df233f30",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://0xxz.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "4211a1a105f9123f53500c9961ab1f9cb759ea1f3016c0b950066a90df233f30",
+     "name_quote": "Xiaoxi Zhang Associate Processor, School of Computer Science and Engineering Sun Yat-sen University",
+     "tie_quote": "Associate Processor, School of Computer Science and Engineering Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Xiaoxi Zhang\" Sun Yat-sen University computer science edge computing homepage); states SYSU CSE post, joined Oct 2020."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Xiaoxi Zhang\" Sun Yat-sen University computer science edge computing homepage); states SYSU CSE post, joined Oct 2020.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Xiaoxi Zhang Associate Processor, School of Computer Science and Engineering Sun Yat-sen University",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Xiaoxi Zhang Associate Processor, School of Computer Science and Engineering Sun Yat-sen University') the full-name verifier cannot match; official source https://0xxz.github.io binds it to the registered person ('Associate Processor, School of Computer Science and Engineering Sun Yat-sen University'). Own github.io page found by web search (query: \"Xiaoxi Zhang\" Sun Yat-sen University computer science edge computing homepage); states SYSU CSE post, joined Oct 2020.",
+    "selected_url": "https://0xxz.github.io",
+    "selected_sha256": "4211a1a105f9123f53500c9961ab1f9cb759ea1f3016c0b950066a90df233f30",
+    "name_quote": "Xiaoxi Zhang Associate Processor, School of Computer Science and Engineering Sun Yat-sen University",
+    "tie_quote": "Associate Processor, School of Computer Science and Engineering Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://0xxz.github.io",
+     "sha256": "4211a1a105f9123f53500c9961ab1f9cb759ea1f3016c0b950066a90df233f30",
+     "quote": "Associate Processor, School of Computer Science and Engineering Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yanlin Wang",
@@ -2680,8 +3149,8 @@
   {
    "pi": "Yuxin Su",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:49:37+00:00",
    "checks": [
     {
@@ -2701,18 +3170,75 @@
      "url": null,
      "at": "2026-12-20T01:49:37+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yxsu.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "d5dbbfe4390dd8051f5d9b0fc0cd4c67cec0cbe652307a68ae202437f367d1cd",
+     "name_quote": "Yuxin Su Associate Professor @ Sun Yat-sen University",
+     "tie_quote": "I am currently an associate professor of the School of Software Engineering in the Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Yuxin Su\" Sun Yat-sen University software engineering homepage)."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://yxsu.github.io",
+   "kind": "pi_homepage",
+   "sha256": "d5dbbfe4390dd8051f5d9b0fc0cd4c67cec0cbe652307a68ae202437f367d1cd",
+   "evidence": {
+    "url": "https://yxsu.github.io",
+    "sha256": "d5dbbfe4390dd8051f5d9b0fc0cd4c67cec0cbe652307a68ae202437f367d1cd",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yxsu.github.io",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "d5dbbfe4390dd8051f5d9b0fc0cd4c67cec0cbe652307a68ae202437f367d1cd",
+     "name_quote": "Yuxin Su Associate Professor @ Sun Yat-sen University",
+     "tie_quote": "I am currently an associate professor of the School of Software Engineering in the Sun Yat-sen University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Yuxin Su\" Sun Yat-sen University software engineering homepage)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own github.io page found by web search (query: \"Yuxin Su\" Sun Yat-sen University software engineering homepage).",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Yuxin Su Associate Professor @ Sun Yat-sen University",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Yuxin Su Associate Professor @ Sun Yat-sen University') the full-name verifier cannot match; official source https://yxsu.github.io binds it to the registered person ('I am currently an associate professor of the School of Software Engineering in the Sun Yat-sen University'). Own github.io page found by web search (query: \"Yuxin Su\" Sun Yat-sen University software engineering homepage).",
+    "selected_url": "https://yxsu.github.io",
+    "selected_sha256": "d5dbbfe4390dd8051f5d9b0fc0cd4c67cec0cbe652307a68ae202437f367d1cd",
+    "name_quote": "Yuxin Su Associate Professor @ Sun Yat-sen University",
+    "tie_quote": "I am currently an associate professor of the School of Software Engineering in the Sun Yat-sen University",
+    "binding_source": {
+     "url": "https://yxsu.github.io",
+     "sha256": "d5dbbfe4390dd8051f5d9b0fc0cd4c67cec0cbe652307a68ae202437f367d1cd",
+     "quote": "I am currently an associate professor of the School of Software Engineering in the Sun Yat-sen University"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wuhui Chen",
@@ -2754,8 +3280,8 @@
   {
    "pi": "Zhichao Lu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T01:52:17+00:00",
    "checks": [
     {
@@ -2775,18 +3301,75 @@
      "url": null,
      "at": "2026-12-20T01:52:17+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.cityu.edu.hk/~zhichalu/index_vitae.html",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "a2513e4e2197600a344827341d963aa3f7159c65591facf64bc748bce1c705af",
+     "name_quote": "Zhichao Lu received Ph.D degree in Electrical and Computer Engineering",
+     "tie_quote": "Sun Yat-sen University Assistant Professor 09/2022 - 10/2023 School of Software Engineering",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own CityU-hosted homepage found by web search (query: \"Zhichao Lu\" Sun Yat-sen University neural architecture search homepage); its vitae page lists the SYSU School of Software Engineering post 09/2022-10/2023 (matches the batch period 2022-2023)."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://www.cs.cityu.edu.hk/~zhichalu/index_vitae.html",
+   "kind": "pi_homepage",
+   "sha256": "a2513e4e2197600a344827341d963aa3f7159c65591facf64bc748bce1c705af",
+   "evidence": {
+    "url": "https://www.cs.cityu.edu.hk/~zhichalu/index_vitae.html",
+    "sha256": "a2513e4e2197600a344827341d963aa3f7159c65591facf64bc748bce1c705af",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.cityu.edu.hk/~zhichalu/index_vitae.html",
+     "at": "2026-12-24T02:21:03+00:00",
+     "sha256": "a2513e4e2197600a344827341d963aa3f7159c65591facf64bc748bce1c705af",
+     "name_quote": "Zhichao Lu received Ph.D degree in Electrical and Computer Engineering",
+     "tie_quote": "Sun Yat-sen University Assistant Professor 09/2022 - 10/2023 School of Software Engineering",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own CityU-hosted homepage found by web search (query: \"Zhichao Lu\" Sun Yat-sen University neural architecture search homepage); its vitae page lists the SYSU School of Software Engineering post 09/2022-10/2023 (matches the batch period 2022-2023)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own CityU-hosted homepage found by web search (query: \"Zhichao Lu\" Sun Yat-sen University neural architecture search homepage); its vitae page lists the SYSU School of Software Engineering post 09/2022-10/2023 (matches the batch period 2022-2023).",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Zhichao Lu received Ph.D degree in Electrical and Computer Engineering",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Zhichao Lu received Ph.D degree in Electrical and Computer Engineering') the full-name verifier cannot match; official source https://www.cs.cityu.edu.hk/~zhichalu/index_vitae.html binds it to the registered person ('Sun Yat-sen University Assistant Professor 09/2022 - 10/2023 School of Software Engineering'). Own CityU-hosted homepage found by web search (query: \"Zhichao Lu\" Sun Yat-sen University neural architecture search homepage); its vitae page lists the SYSU School of Software Engineering post 09/2022-10/2023 (matches the batch period 2022-2023).",
+    "selected_url": "https://www.cs.cityu.edu.hk/~zhichalu/index_vitae.html",
+    "selected_sha256": "a2513e4e2197600a344827341d963aa3f7159c65591facf64bc748bce1c705af",
+    "name_quote": "Zhichao Lu received Ph.D degree in Electrical and Computer Engineering",
+    "tie_quote": "Sun Yat-sen University Assistant Professor 09/2022 - 10/2023 School of Software Engineering",
+    "binding_source": {
+     "url": "https://www.cs.cityu.edu.hk/~zhichalu/index_vitae.html",
+     "sha256": "a2513e4e2197600a344827341d963aa3f7159c65591facf64bc748bce1c705af",
+     "quote": "Sun Yat-sen University Assistant Professor 09/2022 - 10/2023 School of Software Engineering"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jun Li",
@@ -2865,8 +3448,8 @@
   {
    "pi": "Peijia Zheng",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored Wayback copy of the SYSU CSE teacher list (names him with the 教授 title; card only, no outbound homepage link). The cse.sysu.edu.cn live card and related SYSU hosts refuse our crawler (robots). One web search, query: \"Peijia Zheng\" Sun Yat-sen University homepage, returned only the cse.sysu.edu.cn English card, a SciProfiles page and Frontiers Loop pages; no github.io, Google Site or own domain. Also no personal-platform id found.",
    "audited_at": "2026-12-20T01:49:17+00:00",
    "checks": [
     {
@@ -2886,17 +3469,30 @@
      "url": null,
      "at": "2026-12-20T01:49:17+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260928031925id_/https://cse.sysu.edu.cn/teacher",
+     "at": "2026-12-24T02:21:03+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "4862062e18521d562963287c4219e095639dfb6538f08d6c62b0230360990e2d",
+     "quote": "郑培嘉教授"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the stored Wayback copy of the SYSU CSE teacher list (names him with the 教授 title; card only, no outbound homepage link). The cse.sysu.edu.cn live card and related SYSU hosts refuse our crawler (robots). One web search, query: \"Peijia Zheng\" Sun Yat-sen University homepage, returned only the cse.sysu.edu.cn English card, a SciProfiles page and Frontiers Loop pages; no github.io, Google Site or own domain. Also no personal-platform id found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260928031925id_/https://cse.sysu.edu.cn/teacher",
+     "sha256": "4862062e18521d562963287c4219e095639dfb6538f08d6c62b0230360990e2d",
+     "quote": "郑培嘉教授"
+    }
    ]
   },
   {
