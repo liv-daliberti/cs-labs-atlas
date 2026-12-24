@@ -48,5 +48,29 @@
     "schools/cuboulder/raw/openalex-sweep.sqlite (2016-2026): the CU Boulder works of A5015514585 are dated 2016-2019 (before any stored listing), and its one 2026 item is an interview profile ('Meet One of the Pioneers of Integrated Circuits and Systems'), not a paper"
    ]
   }
+ },
+ "Robin Dowell-Deen": {
+  "papers": {
+   "code": "no_attributed_paper_in_supported_scope",
+   "why": "Duplicate census row: the same person is also the census row 'Robin D. Dowell' (CUBOULDER-DOWELL-DUP-1214). The bound identity's in-window papers are attributed once, to that row (109 in-appointment works 2016-2026 there; this row's only listing is 2016, whose 9 works are among them); this row keeps the identity and no separate papers. Resolves when the rows are merged (owner decision).",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "schools/cuboulder/raw/openalex-sweep.sqlite (2016-2026)",
+    "census row 'Robin D. Dowell'"
+   ]
+  }
+ },
+ "Ramin Ayanzadeh": {
+  "papers": {
+   "code": "no_attributed_paper_in_supported_scope",
+   "why": "Duplicate census row: the same person is also the census row 'Ramen Ayanzadeh' (the 2025-26 and 2026 catalogs misspell the first name). The bound identity's in-window papers are attributed once, to that row (8 in-appointment works there); this row keeps the identity and no separate papers. Resolves when the rows are merged (owner decision).",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "schools/cuboulder/raw/openalex-sweep.sqlite (2016-2026)",
+    "census row 'Ramen Ayanzadeh'"
+   ]
+  }
  }
 }
