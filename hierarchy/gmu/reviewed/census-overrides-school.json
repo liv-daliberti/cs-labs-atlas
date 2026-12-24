@@ -47,7 +47,24 @@
   "why_home_department": "Stored official faculty listing names the academic department; normalize the department label without treating the rank, honorary title, college, or affiliate suffix as a department.",
   "reviewed_by": "codex-gmu-20261214",
   "superseded_home_department": "Mathematical Sciences Department, College of Science",
-  "why_superseded_home_department": "This is the Mathematical Sciences department with its college appended; normalize to the charter academic department."
+  "why_superseded_home_department": "This is the Mathematical Sciences department with its college appended; normalize to the charter academic department.",
+  "aliases": [
+   "Michael Jarret"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): the GMU CS listing names 'Michael Jarret Baume, Assistant Professor, Mathematical Sciences Department'; the person's papers are bylined 'Michael Jarret'.",
+  "openalex": [
+   "https://openalex.org/A5040068922"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7170151963",
+    "sha256": "b5a950fb06c966860f889d08ac690d5cc2f5fcf7b20d0aef48b286b433c6b01d",
+    "quote": "Michael Jarret | George Mason University, Fairfax, VA, USA",
+    "observed": "2026-07-23",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/gmu/raw/school-captures.sqlite live"
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5040068922 'Michael Jarret' holds 4 George Mason works (2020, 2025, 2026), e.g. 'Challenges in applying quantum optimization to agent-based modeling: A Schelling ...' (2026) bylined 'Michael Jarret | George Mason University, Fairfax, VA, USA', with GMU co-authors Arie Croitoru, Ross Joseph Gore and William G. Kennedy. No other OpenAlex author named Jarret has a GMU work."
  },
  "Shima Mohebbi": {
   "home_department": "Systems Engineering and Operations Research",
@@ -2391,5 +2408,129 @@
   ],
   "why": "Every GMU listing of this person (2026) gives only an adjunct title: Adjunct Professor, Department of Computer Science. Adjunct appointments are non-ladder and not PIs (D-0209; Duke Jing Cai precedent); no reviewed group or advisee evidence recorded.",
   "review_note": "D-0209 (owner 2026-12-18): non-ladder / teaching-track titles are not PIs; coordinator claude-s3-1216 instruction. Reversible."
+ },
+ "Bo Liu": {
+  "dblp": [
+   "https://dblp.org/pid/58/2670-6"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/58/2670-6",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/58/2670-6)",
+    "sha256": "17c2e59d008c8e4ffa2f040da084bbf503d82ca4355d2235b21bc67c4fb02358",
+    "quote": "Bo Liu 0006 | 73 records"
+   }
+  ],
+  "why_dblp": "58/2670-6 'Bo Liu 0006' (notes: Auburn University; former University of Massachusetts, Amherst; ORCID 0000-0003-2519-6196) matches the person's GMU CS profile (Wayback copy https://web.archive.org/web/20220120191848id_/https://cs.gmu.edu/directory/detail/121/, stored 2026-12-24, sha256 f0452cfaf4eaef1b6fb3802879d769c6558a4e66290e68acee8ba7bddb80dfe1): 'Bo Liu Assistant Professor ... PhD., University of Massachusetts Amherst, 2015 Decision-making under uncertainty, human-aided machine learning, symbolic AI, trustworthiness and interpretability in machine learning'. The DBLP person carries the UMass Amherst note and records of exactly these topics in the GMU years, e.g. 'TDM: Trustworthy Decision-Making Via Interpretability Enhancement' (2022) and 'PRIMA: Planner-Reasoner Inside a Multi-task Reasoning Agent' (2022). No other DBLP Bo Liu has a UMass Amherst note. DBLP may pool some records of namesakes; the listed person's own records bind it.",
+  "dblp_identity_review": {
+   "pi": "Bo Liu",
+   "school": "gmu",
+   "dblp_pids": [
+    "58/2670-6"
+   ],
+   "dblp_names": [
+    "Bo Liu 0006"
+   ],
+   "route": "official_profile_match",
+   "evidence": [
+    {
+     "pid": "58/2670-6",
+     "verdict": "this PI",
+     "records": 73
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Bo Liu')"
+  }
+ },
+ "Timothy D. Sauer": {
+  "periods": [
+   {
+    "id": "reviewed_s5_gmu_timothy_d_sauer_20261224",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://catalog.gmu.edu/2019-20.pdf",
+      "sha256": "e6d958d51f342e5277d72b3daf5dd847dbbf84fa6e498c913ad718d9f49c453c",
+      "quote": "Sauer, Timothy D., COS Distinguished Scholar; Professor, Mathematical Sciences. BS 1977, Michigan State University; PhD 1982, University of California, Berkeley.",
+      "observed": "2019",
+      "kind": "official_catalog_faculty_listing"
+     },
+     {
+      "url": "https://science.gmu.edu/directory/timothy-sauer",
+      "sha256": "c483bfa70a4ed21d4fedc366a64abc4db54ac35809eb0af513b7232ab9e25f20",
+      "quote": "Name Dr. Timothy Sauer Job Title Professor",
+      "observed": "2026-12-13T10:16:47",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "The census addition (the current College of Science directory profile) gave the build no listing year before 2026. The official University Catalog 2019-2020 (prepared April 2019, stored copy) lists 'Sauer, Timothy D., COS Distinguished Scholar; Professor, Mathematical Sciences'; the current profile (captured 2026-12-13) lists the person as Professor. Same-year listing proves the appointment in each dated year; the same unit and rank line in both dated sources and no departure statement, so the period runs from the first and stays open. Earlier years are not admitted (no stored source)."
+   }
+  ]
+ },
+ "Shun Ye": {
+  "periods": [
+   {
+    "id": "reviewed_s5_gmu_shun_ye_20261224",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://catalog.gmu.edu/2019-20.pdf",
+      "sha256": "e6d958d51f342e5277d72b3daf5dd847dbbf84fa6e498c913ad718d9f49c453c",
+      "quote": "Ye, Shun, Assistant Professor of Information Systems and Operations Management. BE, BS 2004, MS 2007, University of Science and Technology of China; PhD 2012, University of Maryland.",
+      "observed": "2019",
+      "kind": "official_catalog_faculty_listing"
+     },
+     {
+      "url": "https://catalog.gmu.edu/about-mason/faculty/",
+      "sha256": "a69b8e8e5979f2743d220474bd4041ac79d3a3825f77d8548f6b9469a1ef6308",
+      "quote": "Ye, Shun, Associate Professor of Information Systems and Operations Management.",
+      "observed": "2026-12-13T10:17:53",
+      "kind": "official_catalog_faculty_listing"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "The census addition (the current catalog Faculty list) gave the build no listing year before 2026. The University Catalog 2019-2020 (prepared April 2019) lists 'Ye, Shun, Assistant Professor of Information Systems and Operations Management' with the same degrees; the current Faculty list (captured 2026-12-13) lists Associate Professor. Same-year listing proves the appointment in each dated year; the same unit and rank line in both dated sources and no departure statement, so the period runs from the first and stays open. Earlier years are not admitted (no stored source)."
+   }
+  ]
+ },
+ "Bernd-Peter Paris": {
+  "periods": [
+   {
+    "id": "reviewed_s5_gmu_bernd_peter_paris_20261224",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://catalog.gmu.edu/2019-20.pdf",
+      "sha256": "e6d958d51f342e5277d72b3daf5dd847dbbf84fa6e498c913ad718d9f49c453c",
+      "quote": "Paris, Bernd-Peter, Associate Professor, Electrical and Computer Engineering, Volgenau School of Engineering. Dipl-Ing 1986, Ruhr University, Germany; PhD 1990, Rice University.",
+      "observed": "2019",
+      "kind": "official_catalog_faculty_listing"
+     },
+     {
+      "url": "https://ece.gmu.edu/people/faculty?page=2",
+      "sha256": "778a4fe77b40c4b237488eee193fd9cba30e20a1c039100a9e3af224984b70bf",
+      "quote": "Bernd-Peter Paris Associate Professor, Department of Electrical and Computer Engineering",
+      "observed": "2026-12-13T10:11:14",
+      "kind": "dept_listing:ECE"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "The census addition is the archived ECE people page of 2016-01 ('Bernd-Peter Paris Associate Professor'), so the build admitted 2016 only. The University Catalog 2019-2020 lists 'Paris, Bernd-Peter, Associate Professor, Electrical and Computer Engineering', and the current ECE faculty list (captured 2026-12-13) lists 'Bernd-Peter Paris Associate Professor, Department of Electrical and Computer Engineering'. Same-year listing proves the appointment in 2016, 2019 and 2026; same unit and rank throughout and no departure statement, so the period runs from 2016 and stays open."
+   }
+  ]
  }
 }

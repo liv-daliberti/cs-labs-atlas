@@ -1,0 +1,66 @@
+{
+ "Richard Carver": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2016 only (CS faculty, 'Richard Carver Associate Professor', two archived 2016 pages). No GMU-affiliated work 2016 or later in the OpenAlex snapshot under any 'Richard (H.) Carver' variant, and the bound OpenAlex id A5110257588 has none either; the yield is empty because there is no in-window school output to count.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "census-faculty.json / census-additions.json listing years: 2016",
+    "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Richard (H\\.? )?Carver')"
+   ]
+  }
+ },
+ "Bo Liu": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "Listed 2021-2022 (CS Assistant Professor). The bound DBLP person 58/2670-6 has 2021-2022 records, but no OpenAlex work by any Bo Liu is bylined George Mason in the snapshot (the only GMU-bylined author the candidate search surfaced is Bertram Liu, 2025-2026, a different person); the papers of those years carry other affiliations, so no in-window school work exists to count.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "census-faculty.json / census-additions.json listing years: 2021-2022",
+    "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Bo Liu')",
+    "DBLP 58/2670-6 records 2021-2022"
+   ]
+  }
+ },
+ "Ran Ji": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "Listed with a ladder title only in 2026 (SEOR faculty page: 'Ran Ji Associate Professor'). The University Catalog 2019-2020 lists 'Ji, Ran, Term Assistant Professor, Department of System Engineering and Operations Research', a teaching-track (Term) title that D-0209 does not admit, and no stored source dates the move to the ladder. OpenAlex A5021431713 holds 29 GMU works 2017-2025, all before the first ladder evidence; none in 2026 (snapshot 2026-10-14).",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "census-faculty.json / census-additions.json listing years: 2026",
+    "https://catalog.gmu.edu/2019-20.pdf (stored)",
+    "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Ran Ji')"
+   ]
+  }
+ },
+ "Bo Yu": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "Listed only in 2026 (Cyber Security Engineering faculty page: 'Bo Yu Associate Professor'). The University Catalog 2019-2020 has no 'Yu, Bo' entry and no other stored source dates an earlier appointment. The GMU-bylined Bo Yu works in OpenAlex (A5101738662 2016-2022, A5111951385 2024-2025, singletons) all predate the 2026 listing; none in 2026 (snapshot 2026-10-14).",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "census-faculty.json / census-additions.json listing years: 2026",
+    "https://catalog.gmu.edu/2019-20.pdf (stored)",
+    "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Bo Yu')"
+   ]
+  }
+ },
+ "Qian Liu": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "The census addition is a dated event page ('Presented on January 18, 2024 by Qian Liu, Research Assistant Professor, Department of Geography & Geoinformation Science'), which proves 2024 only. OpenAlex A5100318607 holds 26 GMU works in 2019-2023 and 2025 and none in 2024; no stored source dates the appointment in those years (not in the University Catalog 2019-2020).",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "census-faculty.json / census-additions.json listing years: 2024",
+    "https://catalog.gmu.edu/2019-20.pdf (stored)",
+    "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Qian Liu')"
+   ]
+  }
+ }
+}
