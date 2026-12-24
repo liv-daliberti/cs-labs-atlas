@@ -1,0 +1,29 @@
+{
+ "school": "cityu",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-24T03:51:45Z",
+ "seed": "c6b28e99b451",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "Ziye 馬梓業 MA": "295c7307b0c509e6"
+ },
+ "sample": [
+  "Ziye 馬梓業 MA"
+ ],
+ "sample_hash": "d81465db0b54b02a",
+ "reviewer": "cityu-identity-r1-reviewer",
+ "verdicts": [
+  {
+   "name": "Ziye 馬梓業 MA",
+   "verdict": "pass",
+   "evidence": "Read https://gavenma.github.io (status 200, sha e972f7e0...): \"Ziye Ma Assistant Professor @CS, CityUHK ... Hi, my name is Ziye Ma (马梓业), and I’m currently an assistant professor in the CS department at City Universtiy of Hong Kong ... I obtained my Ph.D. from the EECS department of UC Berkeley\". Read https://gavenma.github.io/publications/ (status 200, sha 921f0d6...): \"2026 Improving the Optimization Landscape of Matrix Completion with ε-close Surrogates ... Ziye Ma Neural Information Processing Systems (NeurIPS) 2026\"; also \"Over-parameterization Is Neither Robust nor Fragile in Matrix Sensing ... Runze Shi, Ziye Ma. Preprint. 2026\". Same faculty-owned site, so credited works belong to the CityU assistant professor, not a namesake. OpenAlex title search for the NeurIPS 2026 work returned no work record (likely not yet indexed; the one author string returned was only 'Ziye Ma City University of Hong Kong'), so byline was not independently confirmed there. No source read contradicts the row; pass of recorded evidence (the page.py --grep option reported NOT on page for terms that the unfiltered text does contain, so the verdict rests on the unfiltered text).",
+   "fixed": false,
+   "reviewed_by": "cityu-identity-r1-reviewer",
+   "seed": "c6b28e99b451",
+   "sample_hash": "d81465db0b54b02a"
+  }
+ ],
+ "reviewed_at": "2026-12-24T03:52:29Z"
+}
