@@ -35324,8 +35324,8 @@
   {
    "pi": "Yasemin Vardar",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.tudelft.nl/en/3me/about/departments/cognitive-robotics-cor/people: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-23T06:50:36+00:00",
    "checks": [
     {
@@ -35355,6 +35355,18 @@
      "url": null,
      "at": "2026-12-23T06:50:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/hitlabdelft",
+     "at": "2026-12-24T22:51:22+00:00",
+     "sha256": "0d0ee607244718b3bd81833c678a017711c178cea05a19b76c236d716789007a",
+     "name_quote": "The Haptic Interface Technology Lab (HITLab) is an interdisciplinary research group led by Dr. Yasemin Vardar.",
+     "tie_quote": "We locate in the Human-Robot Interaction Section of the Cognitive Robotics Department at the 3mE Faculty of the Delft University of Technology.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Lab site she leads, linked from her stored TU Delft staff page. Her own domain yaseminvardar.com (also linked there) refused the fetch (robots, opt-out or block), so it was not read."
     }
    ],
    "places_checked": [
@@ -35363,11 +35375,63 @@
    "checked_at": "2026-12-23T06:47:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/hitlabdelft",
+   "kind": "pi_homepage",
+   "sha256": "0d0ee607244718b3bd81833c678a017711c178cea05a19b76c236d716789007a",
+   "evidence": {
+    "url": "https://sites.google.com/view/hitlabdelft",
+    "sha256": "0d0ee607244718b3bd81833c678a017711c178cea05a19b76c236d716789007a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/hitlabdelft",
+     "at": "2026-12-24T22:51:22+00:00",
+     "sha256": "0d0ee607244718b3bd81833c678a017711c178cea05a19b76c236d716789007a",
+     "name_quote": "The Haptic Interface Technology Lab (HITLab) is an interdisciplinary research group led by Dr. Yasemin Vardar.",
+     "tie_quote": "We locate in the Human-Robot Interaction Section of the Cognitive Robotics Department at the 3mE Faculty of the Delft University of Technology.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Lab site she leads, linked from her stored TU Delft staff page. Her own domain yaseminvardar.com (also linked there) refused the fetch (robots, opt-out or block), so it was not read."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Lab site she leads, linked from her stored TU Delft staff page. Her own domain yaseminvardar.com (also linked there) refused the fetch (robots, opt-out or block), so it was not read.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/hitlabdelft",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://sites.google.com/view/hitlabdelft",
+     "sha256": "0d0ee607244718b3bd81833c678a017711c178cea05a19b76c236d716789007a",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "The Haptic Interface Technology Lab (HITLab) is an interdisciplinary research group led by Dr. Yasemin Vardar.",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('The Haptic Interface Technology Lab (HITLab) is an interdisciplinary research group led by Dr. Yasemin Vardar.') the full-name verifier cannot match; official source https://www.tudelft.nl/staff/y.vardar/ binds it to the registered person ('where I am leading the Haptic Interface Technology Group (HITLab).'). Lab site she leads, linked from her stored TU Delft staff page. Her own domain yaseminvardar.com (also linked there) refused the fetch (robots, opt-out or block), so it was not read.",
+    "selected_url": "https://sites.google.com/view/hitlabdelft",
+    "selected_sha256": "0d0ee607244718b3bd81833c678a017711c178cea05a19b76c236d716789007a",
+    "name_quote": "The Haptic Interface Technology Lab (HITLab) is an interdisciplinary research group led by Dr. Yasemin Vardar.",
+    "tie_quote": "We locate in the Human-Robot Interaction Section of the Cognitive Robotics Department at the 3mE Faculty of the Delft University of Technology.",
+    "binding_source": {
+     "url": "https://www.tudelft.nl/staff/y.vardar/",
+     "sha256": "c290f6cbe7654985673b3802aa213499688ca5f8301ee80e203b5b7c7aea5ea8",
+     "quote": "where I am leading the Haptic Interface Technology Group (HITLab)."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Scott Cunningham",
@@ -35493,29 +35557,57 @@
   },
   {
    "pi": "Tiago L. Costa",
-   "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Tiago L. Costa (outbound links and text): no personal or led-group site linked. Web search: \"Tiago Costa\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the MITUS lab he heads appears only on the department staff profile. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Tiago L. Costa (outbound links and text): no personal or led-group site linked. Web search: \"Tiago Costa\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the MITUS lab he heads appears only on the department staff profile. No own homepage or led-group site found.",
-   "review_sources": [
-    {
-     "url": "https://web.archive.org/web/20250113194702id_/http://www.microelectronics.tudelft.nl/People/",
-     "sha256": "e2ba4a3832440fca560a9db38fe4ee7346c5a9542e3e551de6f87c15eb843a16",
-     "quote": "Tiago Costa Assistant Professor Analog and mixed-signal circuit design, Mic"
-    }
-   ],
+   "status": "none_found",
+   "coverage": "website",
+   "reason_code": "lab_site",
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Lab site he leads (team page names him Principal Investigator); found by web search.",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://mitus-lab.netlify.app/"
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250113194702id_/http://www.microelectronics.tudelft.nl/People/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "e2ba4a3832440fca560a9db38fe4ee7346c5a9542e3e551de6f87c15eb843a16",
-     "quote": "Tiago Costa Assistant Professor Analog and mixed-signal circuit design, Mic"
+     "source": "web_search_reviewed",
+     "url": "https://mitus-lab.netlify.app/",
+     "at": "2026-12-24T22:51:22+00:00",
+     "sha256": "95c4c2826780baa68f1d74b17325383130b05417d1b5f58cf0e8a9b7ec0948bc",
+     "name_quote": "The MITUS lab at TU Delft is a team of engineers",
+     "tie_quote": "The MITUS lab at TU Delft is a team of engineers",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Lab site he leads (team page names him Principal Investigator); found by web search."
     }
-   ]
+   ],
+   "url": "https://mitus-lab.netlify.app/",
+   "sha256": "95c4c2826780baa68f1d74b17325383130b05417d1b5f58cf0e8a9b7ec0948bc",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://mitus-lab.netlify.app/members/tiago-costa",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('The MITUS lab at TU Delft is a team of engineers') the full-name verifier cannot match; official source https://mitus-lab.netlify.app/members/tiago-costa binds it to the registered person ('Since October 2019, he has been an assistant professor in the Bioelectronics section at the Delft University of Technology, The Netherlands. He leads the MITUS lab'). Lab site he leads (team page names him Principal Investigator); found by web search.",
+    "selected_url": "https://mitus-lab.netlify.app/",
+    "selected_sha256": "95c4c2826780baa68f1d74b17325383130b05417d1b5f58cf0e8a9b7ec0948bc",
+    "name_quote": "The MITUS lab at TU Delft is a team of engineers",
+    "tie_quote": "The MITUS lab at TU Delft is a team of engineers",
+    "binding_source": {
+     "url": "https://mitus-lab.netlify.app/members/tiago-costa",
+     "sha256": "f74ac23cafd559e77fd290dfddd809479e1711d857fedd4cda2a1c0ee0328a6e",
+     "quote": "Since October 2019, he has been an assistant professor in the Bioelectronics section at the Delft University of Technology, The Netherlands. He leads the MITUS lab"
+    }
+   },
+   "verified": true,
+   "verification_quote": "The MITUS lab at TU Delft is a team of engineers",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Christos Strydis",
@@ -35548,24 +35640,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Winfred Mugge (outbound links and text): no personal or led-group site linked. Web search: \"Winfred Mugge\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "rejected_reason": "Read the archived TU Delft staff page (2023-08) with its outbound links and text: it links only project pages (NWO, TREND consortium), no personal or own-lab site. Web search \"Winfred Mugge\" TU Delft homepage returned the staff page, research portal, an OpenCourseWare profile and repository records. No personal site and no site of a group this person heads was found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Winfred Mugge (outbound links and text): no personal or led-group site linked. Web search: \"Winfred Mugge\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2023-08) with its outbound links and text: it links only project pages (NWO, TREND consortium), no personal or own-lab site. Web search \"Winfred Mugge\" TU Delft homepage returned the staff page, research portal, an OpenCourseWare profile and repository records. No personal site and no site of a group this person heads was found.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20230814181548id_/https://www.tudelft.nl/staff/w.mugge",
      "sha256": "cb3d452c863ddc5f247d99961e3bcd4da529a1e26772b23ebfe1929b770d621c",
-     "quote": "Mugge Dr.ir. W. Mugge Mail Werktuigbouwkunde, Maritieme Techniek en Technis"
+     "quote": "Dr.ir. W. Mugge"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20230814181548id_/https://www.tudelft.nl/staff/w.mugge",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-24T22:51:22+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "cb3d452c863ddc5f247d99961e3bcd4da529a1e26772b23ebfe1929b770d621c",
-     "quote": "Mugge Dr.ir. W. Mugge Mail Werktuigbouwkunde, Maritieme Techniek en Technis"
+     "quote": "Dr.ir. W. Mugge"
     }
    ]
   },
@@ -35748,24 +35840,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Haiko van der Voort (outbound links and text): no personal or led-group site linked. Web search: \"Haiko van der Voort\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "rejected_reason": "Read the archived TU Delft staff page (2024-02) with its outbound links and text: it links no website of his own. Web search \"Haiko van der Voort\" TU Delft homepage returned TU Delft profile pages, research portal, repository records, an edX bio and a news portrait. No personal site and no site of a group this person heads was found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Haiko van der Voort (outbound links and text): no personal or led-group site linked. Web search: \"Haiko van der Voort\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2024-02) with its outbound links and text: it links no website of his own. Web search \"Haiko van der Voort\" TU Delft homepage returned TU Delft profile pages, research portal, repository records, an edX bio and a news portrait. No personal site and no site of a group this person heads was found.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
-     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
-     "quote": "Haiko van der Voort Assistant Professor Joyce van Velzen Department manager"
+     "url": "https://web.archive.org/web/20240227201522id_/https://www.tudelft.nl/staff/h.g.vandervoort/?cHash=5dc716529b260756c8c25c8d5096d1bc",
+     "sha256": "6ad117bc178cc38af07494c26df17db2dfc5e2e04b37e37b8b3d58f3705be996",
+     "quote": "Haiko van der Voort is Associate Professor Organization & Governance."
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
-     "at": "2026-12-24T03:56:24+00:00",
+     "url": "https://web.archive.org/web/20240227201522id_/https://www.tudelft.nl/staff/h.g.vandervoort/?cHash=5dc716529b260756c8c25c8d5096d1bc",
+     "at": "2026-12-24T22:51:22+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
-     "quote": "Haiko van der Voort Assistant Professor Joyce van Velzen Department manager"
+     "sha256": "6ad117bc178cc38af07494c26df17db2dfc5e2e04b37e37b8b3d58f3705be996",
+     "quote": "Haiko van der Voort is Associate Professor Organization & Governance."
     }
    ]
   },
@@ -35800,24 +35892,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Ajay Seth (outbound links and text): no personal or led-group site linked. Web search: \"Ajay Seth\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Computational Biomechanics Lab he leads is described on his staff page only. No own homepage or led-group site found.",
+   "rejected_reason": "Read the archived TU Delft staff page (2024-04) with its outbound links and text: it links only GitHub code organisations (the lab's and OpenSim), no lab website; computationalbiomechanicslab.github.io returned 404. Web search \"Ajay Seth\" TU Delft homepage returned the staff pages, research portal, repository records and a ranking profile. No personal site and no site of a group this person heads was found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Ajay Seth (outbound links and text): no personal or led-group site linked. Web search: \"Ajay Seth\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Computational Biomechanics Lab he leads is described on his staff page only. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2024-04) with its outbound links and text: it links only GitHub code organisations (the lab's and OpenSim), no lab website; computationalbiomechanicslab.github.io returned 404. Web search \"Ajay Seth\" TU Delft homepage returned the staff pages, research portal, repository records and a ranking profile. No personal site and no site of a group this person heads was found.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20220118202313id_/https://www.tudelft.nl/en/3me/about/departments/biomechanical-engineering/people/biomechatronics-human-machine-control",
-     "sha256": "6977f196c6e3e44e1c1211a26fa0abf4f3574c2b0b730e7e959aa58e5803db9f",
-     "quote": "Seth, dr.ir. A. (Ajay) Biomechatronics & Human-Machine Control T: 86985 Res"
+     "url": "https://web.archive.org/web/20240416183334id_/https://www.tudelft.nl/en/staff/a.seth/",
+     "sha256": "7e067f1e2ab01a0ba3436c4533914b4a2a2e79e33d36d95f638209af5ae07ea3",
+     "quote": "I lead the Computational Biomechanics Lab in the department of Biomechanical Engineering here at TU Delft."
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220118202313id_/https://www.tudelft.nl/en/3me/about/departments/biomechanical-engineering/people/biomechatronics-human-machine-control",
-     "at": "2026-12-24T03:56:24+00:00",
+     "url": "https://web.archive.org/web/20240416183334id_/https://www.tudelft.nl/en/staff/a.seth/",
+     "at": "2026-12-24T22:51:22+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "6977f196c6e3e44e1c1211a26fa0abf4f3574c2b0b730e7e959aa58e5803db9f",
-     "quote": "Seth, dr.ir. A. (Ajay) Biomechatronics & Human-Machine Control T: 86985 Res"
+     "sha256": "7e067f1e2ab01a0ba3436c4533914b4a2a2e79e33d36d95f638209af5ae07ea3",
+     "quote": "I lead the Computational Biomechanics Lab in the department of Biomechanical Engineering here at TU Delft."
     }
    ]
   },
@@ -35899,25 +35991,25 @@
    "pi": "Kateřina Staňková",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Kateřina Staňková (outbound links and text): no personal or led-group site linked. Web search: \"Kateřina Staňková\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Read the archived department listings naming her. Web search \"Kateřina Staňková\" TU Delft homepage returned the TU Delft staff profile, research portal, a news item and third-party profiles, no personal or led-group site. One Wayback look-up of https://www.tudelft.nl/en/staff/k.stankova/ found no capture.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Kateřina Staňková (outbound links and text): no personal or led-group site linked. Web search: \"Kateřina Staňková\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived department listings naming her. Web search \"Kateřina Staňková\" TU Delft homepage returned the TU Delft staff profile, research portal, a news item and third-party profiles, no personal or led-group site. One Wayback look-up of https://www.tudelft.nl/en/staff/k.stankova/ found no capture.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20240202113952id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/associate-professors",
-     "sha256": "274ed8d3a5df1f8823d4950cfc4a51eb3a9dc9d2d497124d43a4ea2cd3762bfe",
-     "quote": "Staňková Dr.ir. R.A. (Remco) Verzijlbergh Dr. A.M.G. (Anneke) Zuiderwijk- v"
+     "url": "https://web.archive.org/web/20250223134400id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/",
+     "sha256": "724a11fc86f47791b78429b4f6714b0a7fd713239ffee60fcb35c0a47122e9c5",
+     "quote": "Kateřina Staňková"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240202113952id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/associate-professors",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "274ed8d3a5df1f8823d4950cfc4a51eb3a9dc9d2d497124d43a4ea2cd3762bfe",
-     "quote": "Staňková Dr.ir. R.A. (Remco) Verzijlbergh Dr. A.M.G. (Anneke) Zuiderwijk- v"
+     "url": "https://web.archive.org/web/20250223134400id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/",
+     "at": "2026-12-24T22:51:22+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "724a11fc86f47791b78429b4f6714b0a7fd713239ffee60fcb35c0a47122e9c5",
+     "quote": "Kateřina Staňková"
     }
    ]
   },
@@ -35994,8 +36086,8 @@
   {
    "pi": "Jie Gao",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.tudelft.nl/en/staff/j.gao.1/: ok_wayback; pi_evidence_url https://www.tudelft.nl/en/staff/j.gao.1/: listed.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2025-10) with its outbound links and text: it links only the Transport and Planning department site. Web search \"Jie Gao\" TU Delft homepage returned only other people named Gao (no page for her). No personal site and no site of a group this person heads was found.",
    "audited_at": "2026-12-23T06:59:05+00:00",
    "checks": [
     {
@@ -36031,6 +36123,14 @@
      "url": "https://www.tudelft.nl/en/staff/j.gao.1/",
      "at": "2026-12-23T06:59:05+00:00",
      "result": "listed"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251029033228id_/https://www.tudelft.nl/en/staff/j.gao.1/",
+     "at": "2026-12-24T22:51:22+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ed290ff8f6885376da3798d9abef4145d708357c60401647cf723cd246bcbf06",
+     "quote": "Dr. Jie Gao is an Assistant Professor in multimodal transport network sustainability at the Department of Transport and Planning."
     }
    ],
    "places_checked": [
@@ -36044,13 +36144,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the archived TU Delft staff page (2025-10) with its outbound links and text: it links only the Transport and Planning department site. Web search \"Jie Gao\" TU Delft homepage returned only other people named Gao (no page for her). No personal site and no site of a group this person heads was found.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251029033228id_/https://www.tudelft.nl/en/staff/j.gao.1/",
+     "sha256": "ed290ff8f6885376da3798d9abef4145d708357c60401647cf723cd246bcbf06",
+     "quote": "Dr. Jie Gao is an Assistant Professor in multimodal transport network sustainability at the Department of Transport and Planning."
+    }
+   ]
   },
   {
    "pi": "Ewoud J. J. Smeur",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://mavlab.tudelft.nl/people/: ok.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2024-04) with its outbound links and text: it links only the MAVLab site, a group he does not head by anything read. Web search \"Ewoud J. J. Smeur\" TU Delft homepage returned research portal and repository records, LinkedIn and aggregator profiles. No personal site and no site of a group this person heads was found.",
    "audited_at": "2026-12-23T07:02:16+00:00",
    "checks": [
     {
@@ -36079,6 +36186,14 @@
      "url": null,
      "at": "2026-12-23T07:02:16+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240416075115id_/https://www.tudelft.nl/en/staff/e.j.j.smeur/",
+     "at": "2026-12-24T22:51:22+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "04e43fb2b20606afa7a1e86c0cf84c72d66350215d8d3640bb1119e0703029e6",
+     "quote": "E.J.J. Smeur"
     }
    ],
    "places_checked": [
@@ -36091,7 +36206,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the archived TU Delft staff page (2024-04) with its outbound links and text: it links only the MAVLab site, a group he does not head by anything read. Web search \"Ewoud J. J. Smeur\" TU Delft homepage returned research portal and repository records, LinkedIn and aggregator profiles. No personal site and no site of a group this person heads was found.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240416075115id_/https://www.tudelft.nl/en/staff/e.j.j.smeur/",
+     "sha256": "04e43fb2b20606afa7a1e86c0cf84c72d66350215d8d3640bb1119e0703029e6",
+     "quote": "E.J.J. Smeur"
+    }
+   ]
   },
   {
    "pi": "Olya Kudina",
@@ -36154,28 +36276,77 @@
   {
    "pi": "Salua Hamaza",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Salua Hamaza (outbound links and text): no personal or led-group site linked. Web search: \"Salua Hamaza\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the BioMorphic Intelligence Lab she directs lives on tudelft.nl (robots-refused) pages, and the stored Control & Simulation page lists only profile links. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Salua Hamaza (outbound links and text): no personal or led-group site linked. Web search: \"Salua Hamaza\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the BioMorphic Intelligence Lab she directs lives on tudelft.nl (robots-refused) pages, and the stored Control & Simulation page lists only profile links. No own homepage or led-group site found.",
-   "review_sources": [
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "7a8a353af46efd7f5726e803267e99834c3d01ab71b976b1d99319b7bb144893",
+   "evidence": {
+    "url": "https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab",
+    "sha256": "7a8a353af46efd7f5726e803267e99834c3d01ab71b976b1d99319b7bb144893",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250217194055id_/https://cs.lr.tudelft.nl/people/dr-salua-hamaza/",
-     "sha256": "d63945436575bcd15c990162c3e898e9e24a0ed19cf0830723f1249a838f8dbb",
-     "quote": "Salua Hamaza People Current Members Head of Section Academic Staff Supporti"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab",
+     "at": "2026-12-24T22:51:22+00:00",
+     "sha256": "7a8a353af46efd7f5726e803267e99834c3d01ab71b976b1d99319b7bb144893",
+     "name_quote": "Directors Salua Hamaza Faculty of AE Lab director",
+     "tie_quote": "The BioMorphic Intelligence Lab is part of the TU Delft AI Labs programme.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Lab site she directs (archived copy of the TU Delft AI Lab pages), found by web search."
     }
    ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Lab site she directs (archived copy of the TU Delft AI Lab pages), found by web search.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab",
+     "sha256": "7a8a353af46efd7f5726e803267e99834c3d01ab71b976b1d99319b7bb144893",
+     "source": "web_search_reviewed"
+    }
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250217194055id_/https://cs.lr.tudelft.nl/people/dr-salua-hamaza/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "d63945436575bcd15c990162c3e898e9e24a0ed19cf0830723f1249a838f8dbb",
-     "quote": "Salua Hamaza People Current Members Head of Section Academic Staff Supporti"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab",
+     "at": "2026-12-24T22:51:22+00:00",
+     "sha256": "7a8a353af46efd7f5726e803267e99834c3d01ab71b976b1d99319b7bb144893",
+     "name_quote": "Directors Salua Hamaza Faculty of AE Lab director",
+     "tie_quote": "The BioMorphic Intelligence Lab is part of the TU Delft AI Labs programme.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Lab site she directs (archived copy of the TU Delft AI Lab pages), found by web search."
     }
-   ]
+   ],
+   "verification_quote": "Directors Salua Hamaza Faculty of AE Lab director",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Directors Salua Hamaza Faculty of AE Lab director') the full-name verifier cannot match; official source https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab binds it to the registered person ('Directors Salua Hamaza Faculty of AE Lab director'). Lab site she directs (archived copy of the TU Delft AI Lab pages), found by web search.",
+    "selected_url": "https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab",
+    "selected_sha256": "7a8a353af46efd7f5726e803267e99834c3d01ab71b976b1d99319b7bb144893",
+    "name_quote": "Directors Salua Hamaza Faculty of AE Lab director",
+    "tie_quote": "The BioMorphic Intelligence Lab is part of the TU Delft AI Labs programme.",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20251202071744id_/https://www.tudelft.nl/ai/biomorphic-intelligence-lab",
+     "sha256": "7a8a353af46efd7f5726e803267e99834c3d01ab71b976b1d99319b7bb144893",
+     "quote": "Directors Salua Hamaza Faculty of AE Lab director"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Thomas Durieux",
@@ -36208,24 +36379,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Sandra Verhagen (outbound links and text): no personal or led-group site linked. Web search: \"Sandra Verhagen\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "rejected_reason": "Read the archived TU Delft staff page (2024-05) with its outbound links and text: it links only the department site (grs.citg.tudelft.nl). Web search \"Sandra Verhagen\" TU Delft homepage returned staff profiles, course instructor pages, a course staff file and research portal entries. No personal site and no site of a group this person heads was found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Sandra Verhagen (outbound links and text): no personal or led-group site linked. Web search: \"Sandra Verhagen\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2024-05) with its outbound links and text: it links only the department site (grs.citg.tudelft.nl). Web search \"Sandra Verhagen\" TU Delft homepage returned staff profiles, course instructor pages, a course staff file and research portal entries. No personal site and no site of a group this person heads was found.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20191114034255id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-remote-sensing/staff/scientific-staff/drir-aa-sandra-verhagen/",
-     "sha256": "3d401323caa48e890d00a3a4f260d8f1ce1c7a4e93810205d52c02fd025a2bc0",
-     "quote": "Sandra Verhagen obtained her MSc and PhD in geodesy and is now an assistant"
+     "url": "https://web.archive.org/web/20240506145053id_/https://www.tudelft.nl/en/staff/sandra.verhagen/",
+     "sha256": "b3f23eadb06ab42c57a608f8b2c1cfa5db035c1c213f6b0da67fac148003fad0",
+     "quote": "Dr.ir. A.A. (Sandra) Verhagen"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20191114034255id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-remote-sensing/staff/scientific-staff/drir-aa-sandra-verhagen/",
-     "at": "2026-12-24T03:56:24+00:00",
+     "url": "https://web.archive.org/web/20240506145053id_/https://www.tudelft.nl/en/staff/sandra.verhagen/",
+     "at": "2026-12-24T22:51:22+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "3d401323caa48e890d00a3a4f260d8f1ce1c7a4e93810205d52c02fd025a2bc0",
-     "quote": "Sandra Verhagen obtained her MSc and PhD in geodesy and is now an assistant"
+     "sha256": "b3f23eadb06ab42c57a608f8b2c1cfa5db035c1c213f6b0da67fac148003fad0",
+     "quote": "Dr.ir. A.A. (Sandra) Verhagen"
     }
    ]
   },
@@ -36234,24 +36405,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Rolf van Wegberg (outbound links and text): no personal or led-group site linked. Web search: \"Rolf van Wegberg\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "rejected_reason": "Read the archived TU Delft staff page (2024-03) with its outbound links and text: it links only his thesis in the repository. Web search \"Rolf van Wegberg\" TU Delft homepage returned the staff profile, research portal, repository, a CV file and a conference page. No personal site and no site of a group this person heads was found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Rolf van Wegberg (outbound links and text): no personal or led-group site linked. Web search: \"Rolf van Wegberg\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2024-03) with its outbound links and text: it links only his thesis in the repository. Web search \"Rolf van Wegberg\" TU Delft homepage returned the staff profile, research portal, repository, a CV file and a conference page. No personal site and no site of a group this person heads was found.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
-     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
-     "quote": "Rolf van Wegberg Savvas Zannettou Section of Systems Engineering and Simula"
+     "url": "https://web.archive.org/web/20240302202803id_/https://www.tudelft.nl/staff/r.s.vanwegberg/?cHash=45e9b209c5974a028f818aac9e5a72f5",
+     "sha256": "2739b07d6ad03061b5050cabbef99764e4338375dad9f0be7998b7afd005cf9d",
+     "quote": "Rolf van Wegberg is an assistant professor at the Faculty of Technology, Policy and Management of Delft University of Technology"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
-     "at": "2026-12-24T03:56:24+00:00",
+     "url": "https://web.archive.org/web/20240302202803id_/https://www.tudelft.nl/staff/r.s.vanwegberg/?cHash=45e9b209c5974a028f818aac9e5a72f5",
+     "at": "2026-12-24T22:51:22+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
-     "quote": "Rolf van Wegberg Savvas Zannettou Section of Systems Engineering and Simula"
+     "sha256": "2739b07d6ad03061b5050cabbef99764e4338375dad9f0be7998b7afd005cf9d",
+     "quote": "Rolf van Wegberg is an assistant professor at the Faculty of Technology, Policy and Management of Delft University of Technology"
     }
    ]
   },
@@ -36260,24 +36431,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Her stored TU Delft Applied Probability staff page (Wayback 2021-10) gives her CV ('Since 2006: Associate professor Technical University of Delft') and no link to an own or group site. Web search run: \"Dorota Kurowicka\" TU Delft homepage — results were her tudelft.nl staff card, research.tudelft.nl portal pages and TU Delft repository listings; no own or lab site. Live www.tudelft.nl is robots-refused; research.tudelft.nl is barred.",
+   "rejected_reason": "Read the archived TU Delft staff page (2021-10) with its outbound links and text: it links only group pages, courses and zbMATH. Web search \"Dorota Kurowicka\" TU Delft homepage returned the staff page, research portal and repository records. No personal site and no site of a group this person heads was found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Her stored TU Delft Applied Probability staff page (Wayback 2021-10) gives her CV ('Since 2006: Associate professor Technical University of Delft') and no link to an own or group site. Web search run: \"Dorota Kurowicka\" TU Delft homepage — results were her tudelft.nl staff card, research.tudelft.nl portal pages and TU Delft repository listings; no own or lab site. Live www.tudelft.nl is robots-refused; research.tudelft.nl is barred.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2021-10) with its outbound links and text: it links only group pages, courses and zbMATH. Web search \"Dorota Kurowicka\" TU Delft homepage returned the staff page, research portal and repository records. No personal site and no site of a group this person heads was found.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20211018144720id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/applied-mathematics/applied-probability/people/d-kurowicka",
      "sha256": "0493d1911437ecbb2b7be5b5800eb2197aa8c30cb6073acdb835045a824c37d6",
-     "quote": "Since 2006: Associate professor Technical University of Delft"
+     "quote": "Dr. D. (Dorota) Kurowicka"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20211018144720id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/applied-mathematics/applied-probability/people/d-kurowicka",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-24T22:51:22+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "0493d1911437ecbb2b7be5b5800eb2197aa8c30cb6073acdb835045a824c37d6",
-     "quote": "Since 2006: Associate professor Technical University of Delft"
+     "quote": "Dr. D. (Dorota) Kurowicka"
     }
    ]
   },
@@ -36676,28 +36847,77 @@
   {
    "pi": "Helma Torkamaan",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Helma Torkamaan (outbound links and text): no personal or led-group site linked. Web search: \"Helma Torkamaan\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Helma Torkamaan (outbound links and text): no personal or led-group site linked. Web search: \"Helma Torkamaan\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
-   "review_sources": [
+   "coverage": "website",
+   "url": "https://torkamaan.de/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "e237bd20f1bc56a120735a3ce5d57e005b91fb21085bce6f217fa8521c297df2",
+   "evidence": {
+    "url": "https://torkamaan.de/",
+    "sha256": "e237bd20f1bc56a120735a3ce5d57e005b91fb21085bce6f217fa8521c297df2",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250223134240id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/multi-actor-systems/people/",
-     "sha256": "4fb0d94ee396f2067c869357c49aeca0f9842e00011a1e1970137df6cd33b2e1",
-     "quote": "Torkamaan Researchers Section of Policy Analysis Dr. A.D. (Ashika) Maharaj"
+     "source": "web_search_reviewed",
+     "url": "https://torkamaan.de/",
+     "at": "2026-12-24T22:51:22+00:00",
+     "sha256": "e237bd20f1bc56a120735a3ce5d57e005b91fb21085bce6f217fa8521c297df2",
+     "name_quote": "Helma Torkamaan Assistant Professor in Artificial Intelligence (AI) for Health Systems TU Delft",
+     "tie_quote": "Helma Torkamaan is an assistant professor in AI for Health Systems and a member of the Systems Engineering section in the Multi-Actor Systems Department at Delft University of Technology (TU Delft).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own domain linked from her archived TU Delft staff page."
     }
    ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own domain linked from her archived TU Delft staff page.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://torkamaan.de/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://torkamaan.de/",
+     "sha256": "e237bd20f1bc56a120735a3ce5d57e005b91fb21085bce6f217fa8521c297df2",
+     "source": "web_search_reviewed"
+    }
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250223134240id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/multi-actor-systems/people/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "4fb0d94ee396f2067c869357c49aeca0f9842e00011a1e1970137df6cd33b2e1",
-     "quote": "Torkamaan Researchers Section of Policy Analysis Dr. A.D. (Ashika) Maharaj"
+     "source": "web_search_reviewed",
+     "url": "https://torkamaan.de/",
+     "at": "2026-12-24T22:51:22+00:00",
+     "sha256": "e237bd20f1bc56a120735a3ce5d57e005b91fb21085bce6f217fa8521c297df2",
+     "name_quote": "Helma Torkamaan Assistant Professor in Artificial Intelligence (AI) for Health Systems TU Delft",
+     "tie_quote": "Helma Torkamaan is an assistant professor in AI for Health Systems and a member of the Systems Engineering section in the Multi-Actor Systems Department at Delft University of Technology (TU Delft).",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own domain linked from her archived TU Delft staff page."
     }
-   ]
+   ],
+   "verification_quote": "Helma Torkamaan Assistant Professor in Artificial Intelligence (AI) for Health Systems TU Delft",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Helma Torkamaan Assistant Professor in Artificial Intelligence (AI) for Health Systems TU Delft') the full-name verifier cannot match; official source https://web.archive.org/web/20240817034808id_/https://www.tudelft.nl/en/staff/h.torkamaan/ binds it to the registered person ('Go to https://torkamaan.de/'). Own domain linked from her archived TU Delft staff page.",
+    "selected_url": "https://torkamaan.de/",
+    "selected_sha256": "e237bd20f1bc56a120735a3ce5d57e005b91fb21085bce6f217fa8521c297df2",
+    "name_quote": "Helma Torkamaan Assistant Professor in Artificial Intelligence (AI) for Health Systems TU Delft",
+    "tie_quote": "Helma Torkamaan is an assistant professor in AI for Health Systems and a member of the Systems Engineering section in the Multi-Actor Systems Department at Delft University of Technology (TU Delft).",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240817034808id_/https://www.tudelft.nl/en/staff/h.torkamaan/",
+     "sha256": "5c96cc1fcf9e67c80462ede5a41864ff7d0b49e4b5e727bdf669ab081552154d",
+     "quote": "Go to https://torkamaan.de/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Francois Le Chevalier",
@@ -36930,24 +37150,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Sabine Roeser (outbound links and text): no personal or led-group site linked. Web search: \"Sabine Roeser\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "rejected_reason": "Read the archived TU Delft staff page (2025-06) with its outbound links and text: its links go to TU Delft unit pages, books, Google Scholar and the ESDiT programme (not a group she is shown to head). Web search \"Sabine Roeser\" TU Delft homepage returned the staff profile, research portal, 4TU member page, news items and instructor profiles. No personal site and no site of a group this person heads was found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Sabine Roeser (outbound links and text): no personal or led-group site linked. Web search: \"Sabine Roeser\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the archived TU Delft staff page (2025-06) with its outbound links and text: its links go to TU Delft unit pages, books, Google Scholar and the ESDiT programme (not a group she is shown to head). Web search \"Sabine Roeser\" TU Delft homepage returned the staff profile, research portal, 4TU member page, news items and instructor profiles. No personal site and no site of a group this person heads was found.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20240922012143id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/full-professors",
-     "sha256": "6ab360efc4112338e9fa61e9660e64051b1577f3be494fb6b4c469c7a8a101b2",
-     "quote": "Sabine Roeser Full professor, section Ethics/Philosophy of Technology (EPT)"
+     "url": "https://web.archive.org/web/20250611152938id_/https://www.tudelft.nl/staff/s.roeser",
+     "sha256": "63337a2be6e8335763b4ce09d2d9ed41e62b240e313633125a185429cad1b2ca",
+     "quote": "Sabine Roeser is professor of ethics. She has worked at TU Delft since 2001"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240922012143id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/full-professors",
-     "at": "2026-12-24T03:56:24+00:00",
+     "url": "https://web.archive.org/web/20250611152938id_/https://www.tudelft.nl/staff/s.roeser",
+     "at": "2026-12-24T22:51:22+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "6ab360efc4112338e9fa61e9660e64051b1577f3be494fb6b4c469c7a8a101b2",
-     "quote": "Sabine Roeser Full professor, section Ethics/Philosophy of Technology (EPT)"
+     "sha256": "63337a2be6e8335763b4ce09d2d9ed41e62b240e313633125a185429cad1b2ca",
+     "quote": "Sabine Roeser is professor of ethics. She has worked at TU Delft since 2001"
     }
    ]
   },
