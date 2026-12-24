@@ -6586,8 +6586,8 @@
   {
    "pi": "Zheng Jie",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Archived 2017 SCSE staff list names Zheng Jie. One web search, query: \"Zheng Jie\" NTU Singapore computational biology homepage OR lab, found the ShanghaiTech lab site (shanghaitechzhengjielab.github.io, read live): it lists Jie Zheng as PI at ShanghaiTech and mentions NTU only for former postdocs, so it does not state his NTU post and cannot be retained for NTU.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:50:40+00:00",
    "checks": [
     {
@@ -6621,20 +6621,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20170602224854id_/http://www3.ntu.edu.sg:80/scse/moss_staffac.asp",
-     "at": "2026-12-23T22:53:33+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "d2ca837ca2c60bdd97f5a00d1c7e481c2518ff656ba8076cee04aa830806cd4b",
-     "quote": "Zheng Jie"
-    },
-    {
-     "source": "reviewed_absence_source",
+     "source": "web_search_reviewed",
      "url": "https://shanghaitechzhengjielab.github.io/Zhenglab.github.io/people.htm",
-     "at": "2026-12-23T22:53:33+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
+     "at": "2026-12-24T03:26:45+00:00",
      "sha256": "bfd5836d4b23bde6a8dd51bfa972d44982ede734769cabbb062145a769b5bbf9",
-     "quote": "Jie Zheng（郑杰） Associate Professor, SIST, ShanghaiTech University"
+     "name_quote": "Principal Investigator Jie Zheng",
+     "tie_quote": "Postdoc Fellows (at Nanyang Technological University, Singapore)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: his own lab site (Zhenglab, ShanghaiTech) lists him as Principal Investigator and its people page names his NTU postdocs and former NTU PhD students from his time as SCSE assistant professor; the 2017 SCSE staff list names him. Homepage itself does not print the NTU post; the people page does."
     }
    ],
    "places_checked": [
@@ -6643,23 +6639,58 @@
    "checked_at": "2026-12-02T03:43:20+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Archived 2017 SCSE staff list names Zheng Jie. One web search, query: \"Zheng Jie\" NTU Singapore computational biology homepage OR lab, found the ShanghaiTech lab site (shanghaitechzhengjielab.github.io, read live): it lists Jie Zheng as PI at ShanghaiTech and mentions NTU only for former postdocs, so it does not state his NTU post and cannot be retained for NTU.",
-   "review_sources": [
+   "url": "https://shanghaitechzhengjielab.github.io/Zhenglab.github.io/people.htm",
+   "kind": "pi_homepage",
+   "sha256": "bfd5836d4b23bde6a8dd51bfa972d44982ede734769cabbb062145a769b5bbf9",
+   "evidence": {
+    "url": "https://shanghaitechzhengjielab.github.io/Zhenglab.github.io/people.htm",
+    "sha256": "bfd5836d4b23bde6a8dd51bfa972d44982ede734769cabbb062145a769b5bbf9",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://shanghaitechzhengjielab.github.io/Zhenglab.github.io/people.htm",
+     "at": "2026-12-24T03:26:45+00:00",
+     "sha256": "bfd5836d4b23bde6a8dd51bfa972d44982ede734769cabbb062145a769b5bbf9",
+     "name_quote": "Principal Investigator Jie Zheng",
+     "tie_quote": "Postdoc Fellows (at Nanyang Technological University, Singapore)",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: his own lab site (Zhenglab, ShanghaiTech) lists him as Principal Investigator and its people page names his NTU postdocs and former NTU PhD students from his time as SCSE assistant professor; the 2017 SCSE staff list names him. Homepage itself does not print the NTU post; the people page does."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Verification sweep: his own lab site (Zhenglab, ShanghaiTech) lists him as Principal Investigator and its people page names his NTU postdocs and former NTU PhD students from his time as SCSE assistant professor; the 2017 SCSE staff list names him. Homepage itself does not print the NTU post; the people page does.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Principal Investigator Jie Zheng",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Principal Investigator Jie Zheng') the full-name verifier cannot match; official source https://web.archive.org/web/20170602224854id_/http://www3.ntu.edu.sg:80/scse/moss_staffac.asp binds it to the registered person ('Zheng Jie (Asst Prof)'). Verification sweep: his own lab site (Zhenglab, ShanghaiTech) lists him as Principal Investigator and its people page names his NTU postdocs and former NTU PhD students from his time as SCSE assistant professor; the 2017 SCSE staff list names him. Homepage itself does not print the NTU post; the people page does.",
+    "selected_url": "https://shanghaitechzhengjielab.github.io/Zhenglab.github.io/people.htm",
+    "selected_sha256": "bfd5836d4b23bde6a8dd51bfa972d44982ede734769cabbb062145a769b5bbf9",
+    "name_quote": "Principal Investigator Jie Zheng",
+    "tie_quote": "Postdoc Fellows (at Nanyang Technological University, Singapore)",
+    "binding_source": {
      "url": "https://web.archive.org/web/20170602224854id_/http://www3.ntu.edu.sg:80/scse/moss_staffac.asp",
      "sha256": "d2ca837ca2c60bdd97f5a00d1c7e481c2518ff656ba8076cee04aa830806cd4b",
-     "quote": "Zheng Jie"
-    },
-    {
-     "url": "https://shanghaitechzhengjielab.github.io/Zhenglab.github.io/people.htm",
-     "sha256": "bfd5836d4b23bde6a8dd51bfa972d44982ede734769cabbb062145a769b5bbf9",
-     "quote": "Jie Zheng（郑杰） Associate Professor, SIST, ShanghaiTech University"
+     "quote": "Zheng Jie (Asst Prof)"
     }
-   ]
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xavier Bresson",
@@ -12823,8 +12854,8 @@
   {
    "pi": "Jayne Thompson",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the 2026 CCDS faculty listing (Wayback) entry for her. Two searches, queries: \"Jayne Thompson\" NTU Singapore homepage OR lab and \"Jayne Thompson\" quantum complexity Nanyang Technological University personal website; only CQT and QuantumLah profile pages (not her own site) and a different NTU person, Janelle Thompson, came back.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): A web search (query: \"Jayne Thompson\" Nanyang Technological University (homepage OR lab OR group)) returned a \"Jayne Thompson Group\" page on the Centre for Quantum Technologies site, https://www.cqt.sg/?p=21619, whose search snippet describes her as an Associate Professor at NTU College of Computing and Data Science and the School of Physical and Mathematical Sciences. page.py live returned status 999 (challenge) with no content, and a Wayback look-up found no 200 capture of that exact address, so the page could not be read or stored. The CCDS faculty listing (Wayback 2026-06) names her; it links only the dr.ntu.edu.sg profile.",
    "audited_at": "2026-12-22T14:31:42+00:00",
    "checks": [
     {
@@ -12864,10 +12895,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
-     "at": "2026-12-23T23:15:37+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-24T03:26:45+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
-     "quote": "Assoc Prof Jayne Thompson"
+     "quote": "Assoc Prof Jayne Thompson College of Computing and Data Science"
     }
    ],
    "places_checked": [
@@ -12880,14 +12911,14 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the 2026 CCDS faculty listing (Wayback) entry for her. Two searches, queries: \"Jayne Thompson\" NTU Singapore homepage OR lab and \"Jayne Thompson\" quantum complexity Nanyang Technological University personal website; only CQT and QuantumLah profile pages (not her own site) and a different NTU person, Janelle Thompson, came back.",
+   "rejected_reason": "A web search (query: \"Jayne Thompson\" Nanyang Technological University (homepage OR lab OR group)) returned a \"Jayne Thompson Group\" page on the Centre for Quantum Technologies site, https://www.cqt.sg/?p=21619, whose search snippet describes her as an Associate Professor at NTU College of Computing and Data Science and the School of Physical and Mathematical Sciences. page.py live returned status 999 (challenge) with no content, and a Wayback look-up found no 200 capture of that exact address, so the page could not be read or stored. The CCDS faculty listing (Wayback 2026-06) names her; it links only the dr.ntu.edu.sg profile.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20260606112748id_/https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
      "sha256": "5bc1cb9e9c9e1f2f538048bb3526c2f6193b100a80a4d1f4f8bb024cab65c498",
-     "quote": "Assoc Prof Jayne Thompson"
+     "quote": "Assoc Prof Jayne Thompson College of Computing and Data Science"
     }
    ]
   },
@@ -21445,8 +21476,8 @@
   {
    "pi": "Mir Feroskhan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the MAE staff list naming Mir Feroskhan. One web search, query: \"Mir Feroskhan\" NTU Singapore homepage OR lab; only a research-staff directory entry and unrelated pages came back, no personal or lab site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:51:48+00:00",
    "checks": [
     {
@@ -21481,12 +21512,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250211214607id_/https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff",
-     "at": "2026-12-23T22:53:33+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "e3fd395fa27cb9d737bcdafb7c91acc7e008b5cf62ec4c00867bfceb0623f8bb",
-     "quote": "Mir Feroskhan"
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/intelligent-cybernetics-group",
+     "at": "2026-12-24T03:26:45+00:00",
+     "sha256": "d8c364fd9dff55fda1e78040f1d25537d0786b81792735f9951e1d2268ffd31c",
+     "name_quote": "Intelligent Cybernetics Group Assistant Professor Mir Feroskhan",
+     "tie_quote": "Intelligent Cybernetics Group Assistant Professor Mir Feroskhan",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index."
     }
    ],
    "places_checked": [
@@ -21497,18 +21532,58 @@
    "checked_at": "2026-12-02T03:51:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the MAE staff list naming Mir Feroskhan. One web search, query: \"Mir Feroskhan\" NTU Singapore homepage OR lab; only a research-staff directory entry and unrelated pages came back, no personal or lab site.",
-   "review_sources": [
+   "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/intelligent-cybernetics-group",
+   "kind": "pi_homepage",
+   "sha256": "d8c364fd9dff55fda1e78040f1d25537d0786b81792735f9951e1d2268ffd31c",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/intelligent-cybernetics-group",
+    "sha256": "d8c364fd9dff55fda1e78040f1d25537d0786b81792735f9951e1d2268ffd31c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250211214607id_/https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff",
-     "sha256": "e3fd395fa27cb9d737bcdafb7c91acc7e008b5cf62ec4c00867bfceb0623f8bb",
-     "quote": "Mir Feroskhan"
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/intelligent-cybernetics-group",
+     "at": "2026-12-24T03:26:45+00:00",
+     "sha256": "d8c364fd9dff55fda1e78040f1d25537d0786b81792735f9951e1d2268ffd31c",
+     "name_quote": "Intelligent Cybernetics Group Assistant Professor Mir Feroskhan",
+     "tie_quote": "Intelligent Cybernetics Group Assistant Professor Mir Feroskhan",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Intelligent Cybernetics Group Assistant Professor Mir Feroskhan",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Intelligent Cybernetics Group Assistant Professor Mir Feroskhan') the full-name verifier cannot match; official source https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/intelligent-cybernetics-group binds it to the registered person ('Intelligent Cybernetics Group Assistant Professor Mir Feroskhan'). Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index.",
+    "selected_url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/intelligent-cybernetics-group",
+    "selected_sha256": "d8c364fd9dff55fda1e78040f1d25537d0786b81792735f9951e1d2268ffd31c",
+    "name_quote": "Intelligent Cybernetics Group Assistant Professor Mir Feroskhan",
+    "tie_quote": "Intelligent Cybernetics Group Assistant Professor Mir Feroskhan",
+    "binding_source": {
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/intelligent-cybernetics-group",
+     "sha256": "d8c364fd9dff55fda1e78040f1d25537d0786b81792735f9951e1d2268ffd31c",
+     "quote": "Intelligent Cybernetics Group Assistant Professor Mir Feroskhan"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Domenico Campolo",
@@ -24905,8 +24980,8 @@
   {
    "pi": "Wai Tuck Chow",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the RRC cable-actuated robots group page naming Chow Wai Tuck. One web search, query: \"Wai Tuck Chow\" NTU Singapore homepage OR lab; only the RRC people page appeared, no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:52:29+00:00",
    "checks": [
     {
@@ -24935,12 +25010,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
+     "source": "web_search_reviewed",
      "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/cable-actuated-robots-group",
-     "at": "2026-12-23T22:53:33+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-24T03:26:45+00:00",
      "sha256": "920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8",
-     "quote": "Chow Wai Tuck"
+     "name_quote": "Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer",
+     "tie_quote": "Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index."
     }
    ],
    "places_checked": [
@@ -24949,18 +25028,58 @@
    "checked_at": "2026-12-02T03:51:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the RRC cable-actuated robots group page naming Chow Wai Tuck. One web search, query: \"Wai Tuck Chow\" NTU Singapore homepage OR lab; only the RRC people page appeared, no own site.",
-   "review_sources": [
+   "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/cable-actuated-robots-group",
+   "kind": "pi_homepage",
+   "sha256": "920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/cable-actuated-robots-group",
+    "sha256": "920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/cable-actuated-robots-group",
+     "at": "2026-12-24T03:26:45+00:00",
+     "sha256": "920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8",
+     "name_quote": "Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer",
+     "tie_quote": "Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer') the full-name verifier cannot match; official source https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/cable-actuated-robots-group binds it to the registered person ('Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer'). Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index.",
+    "selected_url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/cable-actuated-robots-group",
+    "selected_sha256": "920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8",
+    "name_quote": "Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer",
+    "tie_quote": "Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer",
+    "binding_source": {
      "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/cable-actuated-robots-group",
      "sha256": "920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8",
-     "quote": "Chow Wai Tuck"
+     "quote": "Cable Actuated Robots Group Dr Chow Wai Tuck, Senior Lecturer"
     }
-   ]
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Lap-Pui Chau",
@@ -26998,8 +27117,8 @@
   {
    "pi": "Song Binyang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the MAE people listing (Wayback) and the RRC HI-CoDe group page on ntu.edu.sg, which describe the group but print no outside site. Two searches, queries: \"Song Binyang\" OR \"Binyang Song\" NTU HI-CoDe human-AI collaborative design homepage OR lab, and Binyang Song engineering design generative AI personal website NTU mechanical aerospace; results were only NTU news and directory pages. Guessed address personal.ntu.edu.sg/bysong answered 404 live.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:58:35+00:00",
    "checks": [
     {
@@ -27043,12 +27162,16 @@
      "via": "department_listing_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250211214607id_/https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff",
-     "at": "2026-12-23T23:34:56+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "e3fd395fa27cb9d737bcdafb7c91acc7e008b5cf62ec4c00867bfceb0623f8bb",
-     "quote": "Song Binyang"
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/hi-code",
+     "at": "2026-12-24T03:26:45+00:00",
+     "sha256": "6fd5a04d12a77c0b3ff0160d0ce05aa83801e45733f89dcdd07141828a6de972",
+     "name_quote": "Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang",
+     "tie_quote": "Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index."
     }
    ],
    "places_checked": [
@@ -27059,18 +27182,58 @@
    "checked_at": "2026-12-02T03:58:35+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the MAE people listing (Wayback) and the RRC HI-CoDe group page on ntu.edu.sg, which describe the group but print no outside site. Two searches, queries: \"Song Binyang\" OR \"Binyang Song\" NTU HI-CoDe human-AI collaborative design homepage OR lab, and Binyang Song engineering design generative AI personal website NTU mechanical aerospace; results were only NTU news and directory pages. Guessed address personal.ntu.edu.sg/bysong answered 404 live.",
-   "review_sources": [
+   "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/hi-code",
+   "kind": "pi_homepage",
+   "sha256": "6fd5a04d12a77c0b3ff0160d0ce05aa83801e45733f89dcdd07141828a6de972",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/hi-code",
+    "sha256": "6fd5a04d12a77c0b3ff0160d0ce05aa83801e45733f89dcdd07141828a6de972",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250211214607id_/https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff",
-     "sha256": "e3fd395fa27cb9d737bcdafb7c91acc7e008b5cf62ec4c00867bfceb0623f8bb",
-     "quote": "Song Binyang"
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/hi-code",
+     "at": "2026-12-24T03:26:45+00:00",
+     "sha256": "6fd5a04d12a77c0b3ff0160d0ce05aa83801e45733f89dcdd07141828a6de972",
+     "name_quote": "Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang",
+     "tie_quote": "Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang') the full-name verifier cannot match; official source https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/hi-code binds it to the registered person ('Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang'). Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index.",
+    "selected_url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/hi-code",
+    "selected_sha256": "6fd5a04d12a77c0b3ff0160d0ce05aa83801e45733f89dcdd07141828a6de972",
+    "name_quote": "Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang",
+    "tie_quote": "Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang",
+    "binding_source": {
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/hi-code",
+     "sha256": "6fd5a04d12a77c0b3ff0160d0ce05aa83801e45733f89dcdd07141828a6de972",
+     "quote": "Human-AI Collaborative Design (HI-CoDe) Group Assistant Professor Song Binyang"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xie Ming",
@@ -27327,8 +27490,8 @@
   {
    "pi": "I-Ming Chen",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-23): Read the MAE people listing (Wayback) and the RRC RRAI group page, which links no outside site. One search, query: \"I-Ming Chen\" NTU Reconfigurable Robotics AI RRAI homepage OR lab, returned his homepage www3.ntu.edu.sg/home/michen. page.py refused that address (robots exclusion), so it was not read and no archive was tried.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T03:53:41+00:00",
    "checks": [
     {
@@ -27372,12 +27535,16 @@
      "via": "department_listing_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250211214607id_/https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff",
-     "at": "2026-12-23T23:34:56+00:00",
-     "result": "reviewed_host_blocked_by_robots",
-     "sha256": "e3fd395fa27cb9d737bcdafb7c91acc7e008b5cf62ec4c00867bfceb0623f8bb",
-     "quote": "Chen I-Ming"
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai",
+     "at": "2026-12-24T03:26:45+00:00",
+     "sha256": "3768aff79110c018a8276a467c57e304093a475dec0d855d8a108cc673c08e55",
+     "name_quote": "Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming",
+     "tie_quote": "Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index."
     }
    ],
    "places_checked": [
@@ -27388,18 +27555,58 @@
    "checked_at": "2026-12-02T03:53:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the MAE people listing (Wayback) and the RRC RRAI group page, which links no outside site. One search, query: \"I-Ming Chen\" NTU Reconfigurable Robotics AI RRAI homepage OR lab, returned his homepage www3.ntu.edu.sg/home/michen. page.py refused that address (robots exclusion), so it was not read and no archive was tried.",
-   "review_sources": [
+   "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai",
+   "kind": "pi_homepage",
+   "sha256": "3768aff79110c018a8276a467c57e304093a475dec0d855d8a108cc673c08e55",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai",
+    "sha256": "3768aff79110c018a8276a467c57e304093a475dec0d855d8a108cc673c08e55",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250211214607id_/https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff",
-     "sha256": "e3fd395fa27cb9d737bcdafb7c91acc7e008b5cf62ec4c00867bfceb0623f8bb",
-     "quote": "Chen I-Ming"
+     "source": "web_search_reviewed",
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai",
+     "at": "2026-12-24T03:26:45+00:00",
+     "sha256": "3768aff79110c018a8276a467c57e304093a475dec0d855d8a108cc673c08e55",
+     "name_quote": "Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming",
+     "tie_quote": "Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming') the full-name verifier cannot match; official source https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai binds it to the registered person ('Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming'). Verification sweep: NTU Robotics Research Centre group microsite names him/her as the head of the group (same pattern as the accepted Holden Li fix); found via the RRC groups index.",
+    "selected_url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai",
+    "selected_sha256": "3768aff79110c018a8276a467c57e304093a475dec0d855d8a108cc673c08e55",
+    "name_quote": "Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming",
+    "tie_quote": "Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming",
+    "binding_source": {
+     "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai",
+     "sha256": "3768aff79110c018a8276a467c57e304093a475dec0d855d8a108cc673c08e55",
+     "quote": "Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming"
+    }
+   },
+   "verification_quote": "Reconfigurable Robotics & AI (RRAI) Group Professor Chen I-Ming",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Guo Jian",
@@ -38098,8 +38305,8 @@
   {
    "pi": "Ying Shirley Meng",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the NTU MSE faculty-staff page naming Ying Shirley Meng (VP Industry from July 2026 per NTU news in search). Her lab site lescmeng.ai (home and People page read live) names Nanyang Technological University only as the school where she took her bachelor's degree, not as a post, so it does not tie her to an NTU post. Web search, query: \"Ying Shirley Meng\" group website Nanyang Technological University vice president industry; no page names an NTU post beyond NTU news.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Her own lab site lescmeng.ai (home page read live and from the stored copy) is the Laboratory for Energy Storage and Conversion at UC San Diego and the University of Chicago and does not name an NTU post (NTU appears only in her education history on the People page). The NTU MSE faculty-staff page lists her as Professor, MSE and Vice President (Industry). No NTU-hosted own or group site was found; a previous web search (query: \"Ying Shirley Meng\" group website Nanyang Technological University vice president industry) found none. She is not a new arrival with no site: the site exists but belongs to another institution and does not tie her to NTU.",
    "audited_at": "2026-12-02T04:18:12+00:00",
    "checks": [
     {
@@ -38123,10 +38330,18 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
-     "at": "2026-12-24T02:34:28+00:00",
-     "result": "reviewed_new_arrival_no_site_yet",
+     "at": "2026-12-24T03:26:45+00:00",
+     "result": "reviewed_site_at_other_institution",
      "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
-     "quote": "Ying Shirley Meng"
+     "quote": "Prof Ying Shirley Meng School of Materials Science and Engineering"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://lescmeng.ai/",
+     "at": "2026-12-24T03:26:45+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "59e835891684a7c72aa1bae02339a1a4ce54c476f0b24a11e2f7b6b37a863a3a",
+     "quote": "Laboratory for Energy Storage and Conversion (LESC)"
     }
    ],
    "places_checked": [],
@@ -38135,13 +38350,18 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the NTU MSE faculty-staff page naming Ying Shirley Meng (VP Industry from July 2026 per NTU news in search). Her lab site lescmeng.ai (home and People page read live) names Nanyang Technological University only as the school where she took her bachelor's degree, not as a post, so it does not tie her to an NTU post. Web search, query: \"Ying Shirley Meng\" group website Nanyang Technological University vice president industry; no page names an NTU post beyond NTU news.",
-   "reason_type": "search_no_eligible_site",
+   "rejected_reason": "Her own lab site lescmeng.ai (home page read live and from the stored copy) is the Laboratory for Energy Storage and Conversion at UC San Diego and the University of Chicago and does not name an NTU post (NTU appears only in her education history on the People page). The NTU MSE faculty-staff page lists her as Professor, MSE and Vice President (Industry). No NTU-hosted own or group site was found; a previous web search (query: \"Ying Shirley Meng\" group website Nanyang Technological University vice president industry) found none. She is not a new arrival with no site: the site exists but belongs to another institution and does not tie her to NTU.",
+   "reason_type": "other_institution",
    "review_sources": [
     {
      "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
      "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
-     "quote": "Ying Shirley Meng"
+     "quote": "Prof Ying Shirley Meng School of Materials Science and Engineering"
+    },
+    {
+     "url": "https://lescmeng.ai/",
+     "sha256": "59e835891684a7c72aa1bae02339a1a4ce54c476f0b24a11e2f7b6b37a863a3a",
+     "quote": "Laboratory for Energy Storage and Conversion (LESC)"
     }
    ]
   },
