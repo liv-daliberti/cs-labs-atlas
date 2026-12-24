@@ -541,8 +541,48 @@
    }
   ],
   "why_home_department": "The official OSU profile (TDAI directory page) gives the job title naming Radiologic Sciences and Therapy; that title is the ladder appointment's unit, not an institute role.",
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Listed 2026 as Assistant Professor, Division of Radiologic Sciences and Therapy. There is no DBLP person of the name; the sweep's one OSU work under it, 'Bone Histology' (2016, A5004219538), is bylined 'University Fellow, Anthropology', which cannot be tied to the listed person without a CV, and no stored homepage or CV names a record. No papers are attributed."
+  "aliases": [
+   "Mary E. Cole",
+   "Mary Elizabeth Cole"
+  ],
+  "why_aliases": "2026-12-24 (claude-s5-1222): Publishes as 'Mary E. Cole' (OpenAlex A5046026374; the OSU profile lists her papers as 'Cole ME').",
+  "orcid": [
+   "0000-0002-2864-054X"
+  ],
+  "why_orcid": "2026-12-24 (claude-s5-1222): Linked from the OSU School of Health and Rehabilitation Sciences profile (https://hrs.osu.edu/faculty-and-staff/faculty-directory/cole-mary, stored 2026-12-24 in schools/osu/raw/school-captures.sqlite live, sha256 88410221642a42fae7680bbb5bb430e2c30d0e77692a638bcd4411eb17380348): 'Mary Beth Cole, PhD Assistant Professor Division Radiologic Sciences and Therapy Mary.Cole@osumc.edu', whose page links orcid.org/0000-0002-2864-054X.",
+  "openalex": [
+   "https://openalex.org/A5046026374"
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5046026374 'Mary E. Cole' (ORCID 0000-0002-2864-054X, the ORCID her OSU profile links) holds 'Modeling injury severity among motor vehicle occupants...' (2026) bylined School of Health and Rehabilitation Sciences, Division of Radiologic Sciences and Therapy, The Ohio State University. Found by the independent identity audit (2026-12-24), which failed the earlier hold: the hold searched only the name 'Mary Beth Cole'.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7150816442",
+    "sha256": "f193319463bbfe1a8cebdfe3217e0149f1a5e59f288f41ced5fd79746ae182fa",
+    "quote": "Mary E. Cole | School of Health and Rehabilitation Sciences, Division of Radiologic Sciences and Therapy and Injury Biomechanics Research Center, College of Medicine, The Ohio State University Wexner Medical Center, 453 W 10th Avenue, Columbus, OH, 43210, USA",
+    "observed": "2026-04-06",
+    "source": "OpenAlex API record fetched 2026-12-24, stored in schools/osu/raw/school-captures.sqlite live"
+   }
+  ],
+  "periods": [
+   {
+    "id": "reviewed_s5_osu_mary_beth_cole_20261224",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-24",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://hrs.osu.edu/faculty-and-staff/faculty-directory/cole-mary",
+      "sha256": "88410221642a42fae7680bbb5bb430e2c30d0e77692a638bcd4411eb17380348",
+      "quote": "Mary Beth Cole, PhD Assistant Professor Division Radiologic Sciences and Therapy",
+      "observed": "2026-12-24",
+      "kind": "unit_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-24",
+    "note": "Lower bound: the census-addition source is a TDAI profile, which gives the build no listing year. The HRS profile states a current OSU appointment; no earlier dated appointment source was stored, so the period starts at 2026 and earlier papers are not admitted (fail closed)."
+   }
+  ]
  },
  "Matt Lewis": {
   "home_department": "Design",
