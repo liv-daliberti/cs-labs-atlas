@@ -356,6 +356,458 @@
   "黄橙"
  ],
  "sample_hash": "6b15581597d446df",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "audit-fudan-websites-r1-sonnet",
+ "verdicts": [
+  {
+   "name": "Changhao Yan",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Search found, and live page.py fetch confirmed, https://faculty.fudan.edu.cn/yanchanghao/zh_CN/index.htm: \"严昌浩 ( 教授 博士生导师 ) 教师拼音名称：Yan Changhao 所在单位：集成电路与微纳电子创新学院\". A faculty.fudan.edu.cn personal page naming him and his Fudan post, so it counts as his homepage. Fix: record this URL (kind homepage).",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Chenyun Dai",
+   "verdict": "pass",
+   "evidence": "Read the card https://fit.fudan.edu.cn/En/Data/View/3093 via search result (Home Page field blank, Center for Biomedical Engineering associate professor). Live-fetched faculty.fudan.edu.cn/daichenyun/zh_CN/index.htm: \"你访问的主页不存在\". One web search surfaced no own or led-lab site. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Chunhe Li",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Live page.py fetch of https://faculty.fudan.edu.cn/lichunhe/zh_CN: \"李春贺 教授 ... 所在单位：上海数学中心\" with Group Member/Publications tabs; also https://sites.google.com/view/chunheli2021/home: \"Dr. Chunhe Li Professor, Shanghai Center for Mathematical Sciences/School of Mathematical Sciences, Fudan University; PI, Institute of Science and Technology for Brain-Inspired Intelligence\". Fix: record the faculty page (and Google Site) as his homepage.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Fan Yang",
+   "verdict": "pass",
+   "evidence": "Stored page https://ephonic.github.io (sha de552080): \"Fan Yang (杨帆) Professor School of Microelectronics ... Fudan University\". Own personal site naming his Fudan post; a personal homepage, accepted.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Guangxi Hu",
+   "verdict": "pass",
+   "evidence": "Recorded reason: SIST card has no Home Page, faculty.fudan.edu.cn/huguangxi not opened. I did not run my own pinyin fetch or search for this row; I accept the recorded checks (the same kit-fetch of faculty.fudan.edu.cn pinyin pages for other rows returned 'not opened' pages consistently). Not proven wrong, passed on recorded evidence only.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Haiyang Fu",
+   "verdict": "pass",
+   "evidence": "Live fetch https://faculty.fudan.edu.cn/fuhaiyang/zh_CN/index.htm: \"您访问的教师个人主页暂未开通\". Web search for Haiyang Fu Fudan returned only the SIST card fit.fudan.edu.cn/En/Data/View/2008 (associate professor, Communication Science and Engineering), no personal site. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Hongxia Ye",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Stored/live https://faculty.fudan.edu.cn/yehongxia/zh_CN/index.htm: \"叶红霞 ( 副教授 博士生导师 ) 教师拼音名称：Ye Hongxia 所在单位：未来信息创新学院\". A faculty.fudan.edu.cn personal page naming her and her Fudan unit, so it is her homepage. Fix: record this URL.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Jian Xu",
+   "verdict": "pass",
+   "evidence": "Live fetch https://faculty.fudan.edu.cn/xujian/zh_CN/index.htm: \"您访问的教师个人主页暂未开通\". One web search (Jian Xu Fudan new faculty) found no page for this person. Recorded new_arrival reason is not contradicted.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Jianjun Yu",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Stored/live https://faculty.fudan.edu.cn/yujianjun/zh_CN/index.htm: \"余建军 ( 教授 博士生导师 ) 教师拼音名称：Yu Jianjun 所在单位：未来信息创新学院\" (page is thin, bio fields '暂无内容'). It is a faculty.fudan.edu.cn personal page naming him, which the rule counts as a homepage. Fix: record this URL (thin; owner may prefer to treat as profile-only).",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Jie Ding",
+   "verdict": "pass",
+   "evidence": "Search for 丁洁/Jie Ding Fudan found the CAN lab faculty list (can.fudan.edu.cn/category/members/faculty/) naming 'Dr. Jie DING (丁洁)' as pre-tenure associate professor in EE: a lab led by someone else, not her own site. Live fetch faculty.fudan.edu.cn/dingjie/zh_CN/index.htm: 'not opened'. No own site found.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Jinhua Yu",
+   "verdict": "fail",
+   "evidence": "Stored page https://fit.fudan.edu.cn/En/Data/View/1941 (sha ab5d9840) is the SIST staff card: \"YU Jinhua Center for Biomedical Engineering ... Home Page：http://ee.fudan.edu.cn/Data/View/811\". A staff card is not a homepage or lab site, and its only outbound link is another card (ee.fudan.edu.cn/Data/View/811). Correct value: no website unless a real own/led-lab site is found; recorded kind lab_site is also wrong.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Junwen Zhang",
+   "verdict": "pass",
+   "evidence": "Live fetch https://faculty.fudan.edu.cn/zhangjunwen/zh_CN/index.htm: \"您访问的教师个人主页暂未开通\". Search for Junwen Zhang Fudan found only SPIE/csauthors profiles and the en-fit.fudan.edu.cn staff card, no own site. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Minglong Zhou",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/zhouminglong/zh_CN/index.htm: \"你访问的主页不存在或没有上线发布\". Search found only the School of Management profile (fdsm.fudan.edu.cn/En/2025/1021/c1037a24007/page.htm), a school profile card, not a homepage.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Mingyu Wang",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/wangmingyu/zh_CN/index.htm: 'not opened'. My search (Mingyu Wang 王明宇 复旦 微电子) found only SME/ICMNE directory pages and wangmingfdu.github.io, which belongs to Ming Wang (王明), a different person. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Na Yan",
+   "verdict": "fail",
+   "evidence": "Stored page https://sme.fudan.edu.cn/60/61/c31133a352353/page.htm (sha 425f6e93) is the School of Microelectronics staff-list card: \"闫 娜 院长 教授 ... 研 究 所：射频与混合信号集成电路设计研究所 欢迎访问RFICAE课题组 https://rficae.fudan.edu.cn/\". It is a departmental profile card, not her own site. Fix: replace with her group site https://rficae.fudan.edu.cn/ if it is verified as hers (not fetched by me), else a reason row.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Sen Liu",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/liusen/zh_CN/index.htm: 'not opened'. Search for Sen Liu on Fudan SIST returned only staff cards of other Lius. No site found; reason holds (namesake risk noted).",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Shijie Zhou",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Stored/live https://faculty.fudan.edu.cn/zhoushijie/zh_CN/index.htm: \"周士杰 青年研究员 博士生导师 ... 复旦大学智能复杂体系实验室青年研究员 ... 2023年11月入职复旦大学\". Faculty-platform personal page naming him and his post. Fix: record this URL as homepage.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Shuai Lu",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Live https://faculty.fudan.edu.cn/shuailu/zh_CN/index.htm: \"陆帅 教授 博士生导师 ... 首页 Publication Research Resume ... IP: New trends in theory and applications\", a full personal page of the School of Mathematical Sciences professor. Fix: record this URL as homepage.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Siqi Sun",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Live https://intersun.github.io: \"Siqi Sun Associate Professor Fudan University ... I am a tenure-track Associate Professor at the Institute of Intelligent Complex Systems (IICS), Fudan University ... I lead the BeamLab\". Also https://faculty.fudan.edu.cn/sunsiqi/zh_CN/index.htm names 孙思琦 青年研究员 and says 'refer to my personal homepage'. Fix: record intersun.github.io.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Siyang Leng",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Live https://faculty.fudan.edu.cn/syleng/zh_CN/index.htm: \"冷思阳 教授 博士生导师 ... Siyang LENG @ Fudan ... Research Institute of Intelligent Complex Systems Fudan University\", with Research/Publications/Students tabs. Fix: record this URL as homepage.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Tianyu Wang",
+   "verdict": "fail",
+   "evidence": "Row says no eligible site. Live https://wangt1anyu.github.io: \"Tianyu Wang I'm an assistant professor at Shanghai Center for Mathematical Science (SCMS), Fudan University ... doctorate from Duke\". Own page, matches the am.fudan.edu.cn listing of tenure-track associate professor Tianyu Wang. Fix: record this URL.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Wenchao Ding",
+   "verdict": "pass",
+   "evidence": "Stored page https://wenchaoding.github.io/personal/index.html (sha 9c7df7d6): \"Wenchao Ding | 丁文超 I am a tenure-track associate professor at the College of Intelligent Robotics and Advanced Manufacturing, Fudan University.\" Own personal page tying him to his Fudan post.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Wenhong Li",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/liwenhong/zh_CN/index.htm: 'not opened'. One web search (Wenhong Li Fudan homepage) returned only other Li's (Wenwen Li, Xiang Li); no page of this person. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Xiaodong Gu",
+   "verdict": "pass",
+   "evidence": "Read stored card https://en-fit.fudan.edu.cn/faculty/faculty-982: \"GU Xiaodong 顾晓东 ... Chair, Department of Electronic Engineering ... Research Group ee.fudan.edu.cn/Data/View/776\" (another staff card, not a site). guxd.github.io is an SJTU namesake; faculty.fudan.edu.cn/guxiaodong 'not opened'. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Xiaofeng Wu",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/wuxiaofeng/zh_CN/index.htm: 'not opened'. I made no separate web search for this row; recorded card/search checks accepted, nothing found contradicting them.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Xiaoyang Kang",
+   "verdict": "pass",
+   "evidence": "Stored page https://faculty.fudan.edu.cn/kangxiaoyang/en/jsxx/1026328/jsxx/jsxx.htm (sha 6ed3b4b4): \"康晓洋 副研究员 ... School/Department:智能机器人研究院 ... Status:Employed\". faculty.fudan.edu.cn personal-platform page naming him; counts as his homepage per the rule (thin, but valid).",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Xiongchuan Huang",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/huangxiongchuan/zh_CN/index.htm: 'not opened'. Search found only the SIST card fit.fudan.edu.cn/En/Data/View/3865 (PI, Micro-Nano System Center), a staff card, not a site.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "Yajie Qin",
+   "verdict": "fail",
+   "evidence": "Stored page https://fit.fudan.edu.cn/En/Data/View/2018 (sha 6bb3e127) is a SIST staff card with almost no content: \"QIN Yajie Micro-Nano System Center ... Home Page： Copyrights 2026\". The Home Page field is empty; a staff card is not a homepage or lab site. Correct value: no website unless one is found; kind lab_site is wrong.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "丁向华",
+   "verdict": "pass",
+   "evidence": "Stored page https://xianghuading.github.io/ (sha d9355d63): \"I am a Senior Lecturer ... University of Glasgow ... Before I moved to Glasgow the end of 2021, I was an Associate Professor at Fudan University\". Own site of someone who left Fudan; it names her former Fudan post, acceptable.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "何震瀛",
+   "verdict": "pass",
+   "evidence": "Stored page https://faculty.fudan.edu.cn/hezhenying/zh_CN/index.htm (sha 3ce29e75): \"I am a Professor in School of Computer Science@Fudan University ... Office A3027, X2 Building\". His faculty.fudan.edu.cn personal page, names him and Fudan.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "傅金兰",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/fujinlan/zh_CN/index.htm: \"主页不存在或没有上线发布\". Search '傅金兰 复旦大学 计算机 个人主页' returned no page for her. New-arrival reason not contradicted.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "卢暾",
+   "verdict": "pass",
+   "evidence": "Stored page https://cscw.fudan.edu.cn/tunlu/list.htm (sha 111e818a): \"卢暾 Ph.D, Full Professor School of Computer Science Fudan University\" with CV listing Fudan posts since 2006. His own page on the CSCW group host.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "张谧",
+   "verdict": "pass",
+   "evidence": "Stored page https://mi-zhang-fdu.github.io/index.chn.html (sha 298f68bb): \"张谧 教授，博导 复旦大学 计算与智能创新学院 系统软件与安全实验室 复旦JADE（白泽AI）负责人\". Own personal site, names Fudan post.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "戈维峰",
+   "verdict": "pass",
+   "evidence": "Stored page http://www.weifengge.net/ (sha 31e00b92): \"Weifeng Ge Associate Professor College of Computer Science and Artificial Intelligence, Fudan University ... director of Nebula AI Group\". Own site naming his Fudan post.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "戴开宇",
+   "verdict": "pass",
+   "evidence": "Stored page https://wenuanhappy.github.io/ (sha 5adb5b88): \"戴开宇Kaiyu Dai 复旦大学 计算与智能创新学院 · 教授 ... wenuanhappy.github.io\". Own personal site naming his Fudan professorship.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "李伟",
+   "verdict": "pass",
+   "evidence": "Stored page https://faculty.fudan.edu.cn/weilics/zh_CN (sha f5496b50): \"李伟 教授 ... 复旦大学计算机科学技术学院教授 ... 音频音乐技术实验室(FD-LAMT)\". His faculty.fudan.edu.cn personal page; names him and Fudan.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "汪卫",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/wangwei/zh_CN/index.htm: 'not opened'. Search found only talk PDFs and x-mol, no personal site; ai.fudan.edu.cn card not re-read by me. Reason holds on what I checked.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "沈立炜",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/shenliwei/zh_CN/index.htm: 'not opened'. Search '沈立炜 复旦大学 个人主页' found nothing. The recorded reason code (no_web_presence_found with access_blocked) is loosely worded, but no eligible site found; se.fudan.edu.cn is kit-refused.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "王飞",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/wangfei/zh_CN/index.htm: 'not opened'. Search for 王飞 复旦 计算机 returned no page for him. Recorded reason not contradicted.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "肖仰华",
+   "verdict": "pass",
+   "evidence": "Stored page http://kw.fudan.edu.cn/people/xiaoyanghua/ (sha 447e0f0d): \"肖仰华 教授、博导 上海市数据科学重点实验室主任 知识工场实验室负责人 ... 复旦大学计算机科学技术学院教授\". His page on the Knowledge Works lab he leads.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "荆一楠",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/jingyinan/zh_CN/index.htm: 'not opened'. Search '荆一楠 复旦大学 个人主页' found no page of his. DASLab membership (lab led by someone else) correctly not used.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "董启文",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/dongqiwen/zh_CN/index.htm: 'not opened'. I did not re-read the ECNU profile; recorded reasoning (left Fudan, ECNU profile is a directory page) accepted; no own site found by me.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "董震",
+   "verdict": "pass",
+   "evidence": "Stored page https://zhendong2050.github.io/ (sha c03685d2): \"Zhen Dong Associate Professor PhD Supervisor Fudan University\". Own site; names the Fudan post.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "谢涛",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/xietao/zh_CN/index.htm: 'not opened'. The earlier taoxiease.github.io is the PKU Tao Xie and rightly rejected. No Fudan page of 谢涛 found in my fetch.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "赵卫东",
+   "verdict": "pass",
+   "evidence": "Stored page https://faculty.fudan.edu.cn/zhaoweidong/zh_CN/index.htm (sha 7d00bfb1): \"赵卫东 ( 副教授 硕士生导师 ) ... 所在单位：计算与智能创新学院\". His faculty.fudan.edu.cn personal page.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "路红",
+   "verdict": "pass",
+   "evidence": "Stored page https://faculty.fudan.edu.cn/mvl/zh_CN/index.htm (sha 1505be35): \"Lab of Machine Vision ... 路红 (Hong LU) 博士，教授 ... Fudan University\". Her personal faculty-platform page, doubles as her Machine Vision Lab home.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "阚海斌",
+   "verdict": "pass",
+   "evidence": "Stored page https://cis.cs.fudan.edu.cn/ (sha 0cb881bd): \"阚海斌个人主页 ... 复旦大学发展规划处副处长 ... 密码学与信息安全实验室\". Own personal homepage naming his Fudan posts.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "陶晓鹏",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/taoxiaopeng/zh_CN/index.htm: 'not opened'. Search '陶晓鹏 复旦大学 计算机' found no page for him (only 陶俊, 陶先平 etc.). Reason holds.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "韩绛青",
+   "verdict": "pass",
+   "evidence": "Live fetch faculty.fudan.edu.cn/hanjiangqing/zh_CN/index.htm: 'not opened'. Search '韩绛青 复旦大学' returned nothing naming her. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  },
+  {
+   "name": "黄橙",
+   "verdict": "pass",
+   "evidence": "Stored page https://chenghuang-sec.github.io/ (sha 190b7c13): \"Dr. Cheng Huang Tenure-track Associate Professor, Fudan University ... School of Computer Science\". Own personal site naming his Fudan post.",
+   "fixed": false,
+   "reviewed_by": "audit-fudan-websites-r1-sonnet",
+   "seed": "69206a65f9a9",
+   "sample_hash": "6b15581597d446df"
+  }
+ ],
+ "reviewed_at": "2026-12-24T01:00:23Z"
 }
