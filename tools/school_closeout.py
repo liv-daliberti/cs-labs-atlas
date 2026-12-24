@@ -198,11 +198,23 @@ def evidence_view_findings(school):
     return E.check_view(school, root=P.CODE)
 
 
-def environment_preflight(school, tests=False):
+def maintenance_input_findings(school):
+    """Check sealed home evidence before a stages0-6 job can spend a build."""
+    import stage_gate
+    homes = read(P.data('home-departments-school.json', school)) or []
+    by_name = {row['name']: row for row in homes}
+    findings = stage_gate.home_department_findings(school, by_name)
+    audit_findings, _ = maintenance_home_findings(school)
+    return list(dict.fromkeys(findings + audit_findings))
+
+
+def environment_preflight(school, tests=False, through=None):
     """Find missing build inputs and test prerequisites before spending a job."""
     from pihier import preflight
     findings = [f'{path}: {why}' for path, why in preflight.problems(school)]
     findings.extend(evidence_view_findings(school))
+    if through == 6:
+        findings.extend(maintenance_input_findings(school))
     if tests:
         import data_dictionary
         git = subprocess.run(['git', '-C', str(CODE), 'rev-parse', '--is-inside-work-tree'],
@@ -216,7 +228,8 @@ def environment_preflight(school, tests=False):
         if not any((root / relative).is_file() for root in (CODE, Path(P.CODE))):
             findings.append('Name lexicon missing from both code and data roots; restore the existing data fallback.')
     return dict(school=school, code_root=str(CODE), data_root=str(P.CODE),
-                test_prerequisites_checked=tests, findings=findings, ready=not findings)
+                test_prerequisites_checked=tests, maintenance_inputs_checked=through == 6,
+                findings=findings, ready=not findings)
 
 
 def private_stage06_outputs(school):
@@ -339,6 +352,10 @@ def seal_run(school, directory, repairs, through=None):
     if failed:
         raise ValueError('Source prerequisites fail at stages ' + ', '.join(failed)
                          + '; inspect closeout stages and finish source repairs before sealing')
+    if through == 6:
+        findings = maintenance_input_findings(school)
+        if findings:
+            raise ValueError('Finish sealed Stage 3 source prerequisites before building: ' + '; '.join(findings))
     board = repair_cases(repairs, school)
     dirty = subprocess.check_output(['git', '-C', str(CODE), 'diff', '--name-only', 'HEAD'], text=True).strip()
     if dirty:
@@ -767,7 +784,7 @@ def main(argv=None):
             print(json.dumps(board, indent=2) if args.json else render_stages(board))
             return 0
         if args.command == 'preflight':
-            result = environment_preflight(args.school, tests=args.tests)
+            result = environment_preflight(args.school, tests=args.tests, through=args.through)
             print(json.dumps(result, indent=2))
             return 0 if result['ready'] else 1
         if args.command == 'plan':

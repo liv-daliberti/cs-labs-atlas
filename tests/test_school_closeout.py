@@ -426,6 +426,7 @@ def test_stage06_seal_accepts_a_released_school_only_in_private_target_scope(tmp
     monkeypatch.setattr(S, 'get', lambda school: {'status': 'released'})
     monkeypatch.setattr(preflight, 'check', lambda school: None)
     monkeypatch.setattr(C, 'source_preflight', lambda school: {'0': {'gate': 'pass'}, '1': {'gate': 'pass'}})
+    monkeypatch.setattr(C, 'maintenance_input_findings', lambda school: [])
     monkeypatch.setattr(C, 'repair_cases', lambda *args: {'school': 'u', 'cases': []})
     monkeypatch.setattr(C, 'input_specs', lambda school: {})
     monkeypatch.setattr(C.subprocess, 'check_output', lambda *args, **kwargs: '')
@@ -434,6 +435,67 @@ def test_stage06_seal_accepts_a_released_school_only_in_private_target_scope(tmp
         C.seal_run('u', tmp_path / 'default', tmp_path / 'repairs.json')
     seal = C.seal_run('u', tmp_path / 'scoped', tmp_path / 'repairs.json', through=6)
     assert seal['through'] == 6 and seal['scope_frozen']
+
+
+@pytest.fixture
+def maintenance_sources(tmp_path, monkeypatch):
+    import stage_gate as G
+    import school_config as S
+    from pihier import preflight
+    data = tmp_path / 'private'
+    data.mkdir()
+    monkeypatch.setattr(C.P, 'CODE', data)
+    monkeypatch.setattr(C.P, 'SCRATCH', tmp_path)
+    monkeypatch.setattr(C.P, 'data', lambda name, *args: data / name)
+    monkeypatch.setattr(C.P, 'data_w', lambda name, *args: data / name)
+    monkeypatch.setattr(S, 'get', lambda school: {'status': 'released', 'departments': [{'name': 'Computing'}]})
+    basis = dict(url='https://example.test/people', sha256='a' * 64, quote='Named faculty')
+    monkeypatch.setattr(G, 'pis_of', lambda school: [dict(name=n, pi_basis=basis) for n in ('A', 'B')])
+    monkeypatch.setattr(preflight, 'check', lambda school: None)
+    monkeypatch.setattr(C, 'source_preflight', lambda school: {'0': {'gate': 'pass'}, '1': {'gate': 'pass'}})
+    homes = [dict(name=n, status='accepted', home_department='Computing', also=[], evidence=basis) for n in ('A', 'B')]
+    C.write(data / 'home-departments-school.json', homes)
+    return SimpleNamespace(data=data, homes=homes)
+
+
+def test_stage06_seal_rejects_unknown_home_unit_before_creating_run(maintenance_sources, tmp_path, monkeypatch):
+    f = maintenance_sources
+    f.homes[0]['home_department'] = 'Unregistered clinical department'
+    C.write(f.data / 'home-departments-school.json', f.homes)
+    monkeypatch.setattr(C, 'repair_cases', lambda *a: pytest.fail('Reached sealing despite known source error'))
+    out = tmp_path / 'native'
+    with pytest.raises(ValueError, match='Unregistered clinical department'):
+        C.seal_run('u', out, tmp_path / 'repairs.json', through=6)
+    assert not out.exists()
+
+
+def test_stage06_seal_rejects_incomplete_home_audit_before_creating_run(maintenance_sources, tmp_path, monkeypatch):
+    import stage_audit as A
+    A.draw('u', 'homes', 'source-worker')
+    A.record('u', 'homes', 'independent-reviewer', [dict(name='A', verdict='pass', evidence='Read actual source')])
+    monkeypatch.setattr(C, 'repair_cases', lambda *a: pytest.fail('Reached sealing despite incomplete audit'))
+    out = tmp_path / 'native'
+    with pytest.raises(ValueError, match='verdicts do not cover exactly'):
+        C.seal_run('u', out, tmp_path / 'repairs.json', through=6)
+    assert not out.exists()
+
+
+def test_complete_registered_homes_pass_same_pre_native_checks(maintenance_sources):
+    import stage_audit as A
+    A.draw('u', 'homes', 'source-worker')
+    A.record('u', 'homes', 'independent-reviewer',
+             [dict(name=n, verdict='pass', evidence='Read actual source') for n in ('A', 'B')])
+    assert C.maintenance_input_findings('u') == []
+
+
+def test_explicit_stage06_preflight_checks_sealed_sources(maintenance_sources, monkeypatch):
+    from pihier import preflight
+    monkeypatch.setattr(preflight, 'problems', lambda school: [])
+    monkeypatch.setattr(C, 'evidence_view_findings', lambda school: [])
+    assert C.environment_preflight('u')['ready']
+    result = C.environment_preflight('u', through=6)
+    assert not result['ready'] and result['maintenance_inputs_checked']
+    assert any('audit missing' in item for item in result['findings'])
 
 
 def test_environment_preflight_catches_the_three_expensive_suite_setup_failures(tmp_path, monkeypatch):

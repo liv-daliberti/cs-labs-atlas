@@ -479,9 +479,10 @@ def website_expected(key, website_doc):
     return out
 
 
-def g3(key):
-    homes = {r['name']: r for r in read(P.data('home-departments-school.json', key), [])}
+def home_department_findings(key, homes):
+    """Read-only Stage 3 source checks; these do not require a native build."""
     bad = []
+    known = known_homes(key)
     for x in pis_of(key):
         b = x.get('pi_basis') or {}
         if not (b.get('url') and b.get('sha256') and b.get('quote')):
@@ -489,8 +490,14 @@ def g3(key):
         h = homes.get(x['name']) or next((homes[a] for a in x.get('aliases') or [] if a in homes), None)   # a home keyed by the census name a reviewed display_name replaced (Northeastern 2026-12-02: Liu Yang -> Yang (Emily) Liu), as website_expected does
         if not h or h.get('status') != 'accepted' or not h.get('home_department'):
             bad.append(f"{x['name']}: no accepted home department")
-        elif known_homes(key) and h['home_department'] not in known_homes(key):   # R8: a home must be a department, a searched unit or a charter home_units name
+        elif known and h['home_department'] not in known:   # R8: a home must be a department, a searched unit or a charter home_units name
             bad.append(f"{x['name']}: home department {h['home_department']!r} is not a charter department, affiliated unit or [census].home_units name (title text? fix home_units or hold)")
+    return bad
+
+
+def g3(key):
+    homes = {r['name']: r for r in read(P.data('home-departments-school.json', key), [])}
+    bad = home_department_findings(key, homes)
     # a build older than the reviewed inputs that feed the census is stale (Georgia Tech friction 22: a stage-3 chain started by a leftover background
     # command built from the census before the last stage-2 review landed); re-run census-refresh and build with --force
     pis_f = Path(P.data('pis.json', key))

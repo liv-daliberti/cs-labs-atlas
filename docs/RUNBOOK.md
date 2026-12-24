@@ -277,7 +277,9 @@ fresh sample, independent review and accuracy requirements.
 
 ### School-by-school stages 0–6 maintenance
 
-Finish one school before advancing to the next. Use the existing gate definitions;
+Keep one owner per school and run independent schools in parallel. Each owner
+closes the school's complete known repair batch before spending another build.
+Use the existing gate definitions;
 completion means every requested gate passes with zero open items and no waivers.
 Released schools use an explicit private maintenance scope; the default research
 closeout retains its onboarding restriction.
@@ -288,8 +290,12 @@ closeout retains its onboarding restriction.
    use `cause` and `source_family` labels where available. Inventory complete
    current and dated rosters across the known affected class, rather than fixing
    only a sampled person. Retain uncertain identities and positive scope holds.
-2. Run `atlas closeout preflight SCHOOL` before a build. Before the full test
-   suite, run `atlas closeout preflight SCHOOL --tests` with that test job's code
+2. Run `atlas closeout preflight SCHOOL --through 6` before a maintenance build.
+   This also checks the existing Stage 3 PI-basis/home-unit requirements and
+   the completed, current independent home audit. These sealed inputs must be
+   ready before submitting; the producer does not repair them. `seal --through 6`
+   enforces the same checks before creating a run directory. Before the full test
+   suite, run `atlas closeout preflight SCHOOL --through 6 --tests` with that test job's code
    and data roots: it checks Git metadata, generated schema documentation and the
    existing ignored name-lexicon fallback as well as required builder inputs.
    A node-local source archive needs its own real Git index for repository tests;
@@ -299,6 +305,14 @@ closeout retains its onboarding restriction.
    the private managed views, and commit the inputs. Each repair-board case must
    be resolved with a hash-bound receipt. A researched hold can be an explicit
    disposition; it never establishes absence or authorizes an unsupported claim.
+   Review one complete cause-level batch, including exceptions with independently
+   supported relations. Do not serialize a new build for every sampled error.
+   Prepare one reusable evidence packet per immutable source version, including
+   capture dates, role/PI context and limitations. Peer reviewers can share its
+   original files and decoded text; they still judge every final sampled claim.
+   Once a batch has genuine independent approval, its owner can perform the
+   exact reversible private application and normal build without another routine
+   coordinator checkpoint. Changed scientific facts or scope need a new review.
 4. Freeze the candidate with the sequence below. Native work for this scope runs
    only build, diagnosis and student audit; copies and availability are outside
    stages 0–6. Earlier native files are preserved before replacement. Source
@@ -330,6 +344,7 @@ closeout retains its onboarding restriction.
    observations while preserving other schools and downstream measurements.
 
 ```sh
+bin/atlas closeout preflight SCHOOL --through 6 --tests
 bin/atlas closeout seal SCHOOL --through 6 --run-dir RUN --repairs BOARD
 bin/atlas closeout submit SCHOOL --run-dir RUN
 bin/atlas closeout status SCHOOL --run-dir RUN
