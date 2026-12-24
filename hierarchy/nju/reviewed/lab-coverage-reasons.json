@@ -205,5 +205,47 @@
     "DBLP dump dblp-2026-09-01, records of the bound DBLP id"
    ]
   }
+ },
+ "Wei Wang": {
+  "papers": {
+   "code": "duplicate_census_row",
+   "why": "This row ('Wei Wang', listed 2026 from https://cs.nju.edu.cn/cs_en/Professors/list5.htm) and the '王炜' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP w/WeiWang2 lists, and the '王炜' row binds the same DBLP w/WeiWang2. The person's papers are attributed on the '王炜' row (248 lab papers in the build before this change); this row binds only the DBLP id, so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://cs.nju.edu.cn/cs_en/Professors/list5.htm sha 79228d5f5e48d2596ad6e81e085a37e119e13c22b76eccf08d2f16ec035c7b5b (2026)",
+    "https://web.archive.org/web/20250324223705id_/https://cs.nju.edu.cn/1651/list.htm sha 2515a96d9e6dd13f75139a2677607da72f75e0893457f30cfc3cba6d6ab06962 (2025)",
+    "https://web.archive.org/web/20260202225338id_/https://cs.nju.edu.cn/1651/list.htm sha e7bbf546389fc8864278fdba1ee49f378a89e99a0698a6042da30973bf49541f (2026)",
+    "built pis.json (overlay s5y-1224): labPapers 0 (this row) / 248 (王炜) before this change"
+   ]
+  }
+ },
+ "Jia Liu": {
+  "papers": {
+   "code": "duplicate_census_row",
+   "why": "This row ('Jia Liu', listed 2026 from https://cs.nju.edu.cn/cs_en/AssociateProfessors/list3.htm) and the '刘佳' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP 49/1245-8 lists, and the '刘佳' row binds the same DBLP 49/1245-8. The person's papers are attributed on the '刘佳' row (151 lab papers in the build before this change); this row binds only the DBLP id, so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://cs.nju.edu.cn/cs_en/AssociateProfessors/list3.htm sha 15cf88d65db9ac75dde28e74463271b05981d79460fe5795190f154f20c1da64 (2026)",
+    "https://web.archive.org/web/20250324223705id_/https://cs.nju.edu.cn/1651/list.htm sha 2515a96d9e6dd13f75139a2677607da72f75e0893457f30cfc3cba6d6ab06962 (2025)",
+    "https://web.archive.org/web/20260202225338id_/https://cs.nju.edu.cn/1651/list.htm sha e7bbf546389fc8864278fdba1ee49f378a89e99a0698a6042da30973bf49541f (2026)",
+    "built pis.json (overlay s5y-1224): labPapers 0 (this row) / 151 (刘佳) before this change"
+   ]
+  }
+ },
+ "Ming Li [NJU primary ed963214054d]": {
+  "papers": {
+   "code": "duplicate_census_row",
+   "why": "This row ('Ming Li', listed 2026 from https://ai.nju.edu.cn/lim/) and the '黎铭' census row are one person: the person's own page (why_dblp) gives the homepage that DBLP l/MingLi5 lists, and the '黎铭' row binds the same DBLP l/MingLi5. The person's papers are attributed on the '黎铭' row (77 lab papers in the build before this change); this row binds only the DBLP id, so the works are not claimed twice. A reviewed census merge is the full fix; it waits on the owner.",
+   "reviewed_at": "2026-12-24",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://ai.nju.edu.cn/lim/ sha f67c04ab468e8a7320be0cd9ad72a84844bfca1408e987b9859f0f36eced884d (2026)",
+    "https://web.archive.org/web/20250124075023id_/https://software.nju.edu.cn/szll/szdw/index.html sha e7502951048a9db8cafc82f51573943a321e11b46fc709394b5fa8a249990e34 (2025)",
+    "https://web.archive.org/web/20260304034050id_/https://software.nju.edu.cn//szll/szdw/index.html sha 3fc9435a21a3910ff8314980102f5484a744a8de4b54640bfebfc852d9972011 (2026)",
+    "built pis.json (overlay s5y-1224): labPapers 0 (this row) / 77 (黎铭) before this change"
+   ]
+  }
  }
 }
