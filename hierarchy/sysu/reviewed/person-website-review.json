@@ -278,23 +278,6 @@
    "reason": "Coordinator ownership review, not independent (retain): Own site chenliang.tech (linked as Website from his alphaxiv profile); the site names the SYSU post. Search: \"Liang Chen\" Sun Yat-sen University computer science homepage."
   },
   {
-   "person": "Nong Xiao",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-24",
-   "at": "2026-12-24T03:32:10+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the stored SYSU news item naming 计算机学院肖侬教授 among AI experts. His school card (cse.sysu.edu.cn) and faculty.sysu.edu.cn are robots-refused for our crawler, so neither could be read. Searches: English \"Nong Xiao\" Sun Yat-sen University homepage (nothing), then Chinese 肖侬 中山大学 计算机学院 个人主页 (found only the cse.sysu.edu.cn card and an old paper.edu.cn scholar page, no own site). No github.io, Google Site or own domain turned up.",
-   "sources": [
-    {
-     "url": "https://www.sysu.edu.cn/news/info/2161/1295951.htm",
-     "sha256": "6c8fd132df5bde2f4b7e1e9e79c9b1031471bfef5909fb50f2de574bf0afa200",
-     "quote": "计算机学院肖侬教授"
-    }
-   ]
-  },
-  {
    "person": "Dan Huang",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-24",
@@ -2125,6 +2108,57 @@
      "url": "https://ml-stat.github.io/MLSTAT2026/schedule/sessions/yangyunfei/",
      "sha256": "b69fbdaf3d2843be51b723d37aa8361b0dd9f9c791b412adce837d40e43dce1f",
      "quote": "杨云斐，中山大学数学学院（珠海）副教授，2022年博士毕业于香港科技大学。"
+    }
+   ]
+  },
+  {
+   "person": "Nong Xiao",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T23:07:30+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Their archived SDCS faculty profile (2019 copy of sdcs.sysu.edu.cn/content/2484, linked from the archived SDCS teacher list) was read: it prints no 个人主页 field. One web search, query \"肖侬\" 中山大学 个人主页 OR 课题组 OR 实验室 (website batch w1, 2026-12-24): results showed no own site or lab site. No own homepage found.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20191031024129id_/http://sdcs.sysu.edu.cn/content/2484",
+     "sha256": "3df72fb76d9928a0e46a0025547c9c6a7d09bc9de682615bb4cc2efb3f301dee",
+     "quote": "肖侬 所属研究所、院系: 超算中心 职称: 教授"
+    }
+   ]
+  },
+  {
+   "person": "卢宇彤",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T23:07:30+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Their archived SDCS faculty profile (2019 copy of sdcs.sysu.edu.cn/content/2483, linked from the archived SDCS teacher list) was read: it prints no 个人主页 field. One web search, query \"卢宇彤\" 中山大学 个人主页 OR 课题组 OR 实验室 (website batch w1, 2026-12-24): results showed no own site or lab site. No own homepage found.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20191031032615id_/http://sdcs.sysu.edu.cn/content/2483",
+     "sha256": "8efca91dcf6028076d24c81663130a67097f4b769702e92d400b536edc93e43b",
+     "quote": "卢宇彤 所属研究所、院系: 超算中心 职称: 教授"
+    }
+   ]
+  },
+  {
+   "person": "谢晓华",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-24",
+   "at": "2026-12-24T23:07:30+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Their archived SDCS faculty profile (2019 copy of sdcs.sysu.edu.cn/content/2478, linked from the archived SDCS teacher list) was read: it prints 个人主页 as the profile's own address (sdcs.sysu.edu.cn/content/2478), not a separate site. One web search, query \"谢晓华\" 中山大学 个人主页 OR 课题组 OR 实验室 (website batch w1, 2026-12-24): results showed no own site or lab site. No own homepage found.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20191229185512id_/http://sdcs.sysu.edu.cn/content/2478",
+     "sha256": "9884233272c1491c5280cb0b8e2b7ef799d1ecd4cfd5af61baf5d15469af8c4b",
+     "quote": "谢晓华 所属研究所、院系: 智能科学与技术研究所 职称: 副教授"
     }
    ]
   }
