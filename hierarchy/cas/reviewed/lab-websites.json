@@ -22521,7 +22521,7 @@
    "pi": "刘勇 [IIE roster 52097ef0e116]",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read. Web searches: [\"Yong Liu\" \"Institute of Information Engineering\" professor homepage software security] ; [\"刘勇\" 信息工程研究所 研究员 博导 主页] ; [Yong Liu Gaoling School of AI Renmin University homepage previously Institute of Information Engineering associate professor]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yongliu.github.io/ (404). Opened liuyonggsai.github.io and its /chinese/ page: that 刘勇 (now Renmin University) was at IIE only as assistant and associate researcher from 2016 to 2020-07, works on machine learning, and is not shown to be the 研究员/博导 网络空间安全 刘勇 of the 2021 roster (the 2020 UCAS supervisor list prints two 刘勇 at this school), so it was not accepted.",
    "audited_at": "2026-12-20T03:05:42+00:00",
    "checks": [
     {
@@ -22551,6 +22551,14 @@
      "url": null,
      "at": "2026-12-20T03:05:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "刘勇 研究员 博导"
     }
    ],
    "places_checked": [
@@ -22563,13 +22571,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read. Web searches: [\"Yong Liu\" \"Institute of Information Engineering\" professor homepage software security] ; [\"刘勇\" 信息工程研究所 研究员 博导 主页] ; [Yong Liu Gaoling School of AI Renmin University homepage previously Institute of Information Engineering associate professor]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yongliu.github.io/ (404). Opened liuyonggsai.github.io and its /chinese/ page: that 刘勇 (now Renmin University) was at IIE only as assistant and associate researcher from 2016 to 2020-07, works on machine learning, and is not shown to be the 研究员/博导 网络空间安全 刘勇 of the 2021 roster (the 2020 UCAS supervisor list prints two 刘勇 at this school), so it was not accepted.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "刘勇 研究员 博导"
+    }
+   ]
   },
   {
    "pi": "张超 [IIE roster 93989552eaa3]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read. Web searches: [\"张超\" 清华大学 软件与系统安全 个人主页 信息工程研究所 客座]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. The search led to netsec.ccert.edu.cn/people/chaoz/ (own page of Chao Zhang, Tsinghua), which was read and names no IIE post; nisl.github.io/people/chaoz/ was not fetched (refused by the fetch tool). The roster lists him as a guest supervisor (客座博导).",
    "audited_at": "2026-12-20T03:45:56+00:00",
    "checks": [
     {
@@ -22599,6 +22614,22 @@
      "url": null,
      "at": "2026-12-20T03:45:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "张超 副教授 客座博导"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://netsec.ccert.edu.cn/people/chaoz/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "9f39f10abbaa57dc86c04e5afc10440be9ddd6f54a9bed99a7bb1eb97534ea2e",
+     "quote": "Chao Zhang PKU->UCB->THU"
     }
    ],
    "places_checked": [
@@ -22609,15 +22640,27 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read. Web searches: [\"张超\" 清华大学 软件与系统安全 个人主页 信息工程研究所 客座]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. The search led to netsec.ccert.edu.cn/people/chaoz/ (own page of Chao Zhang, Tsinghua), which was read and names no IIE post; nisl.github.io/people/chaoz/ was not fetched (refused by the fetch tool). The roster lists him as a guest supervisor (客座博导).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "张超 副教授 客座博导"
+    },
+    {
+     "url": "https://netsec.ccert.edu.cn/people/chaoz/",
+     "sha256": "9f39f10abbaa57dc86c04e5afc10440be9ddd6f54a9bed99a7bb1eb97534ea2e",
+     "quote": "Chao Zhang PKU->UCB->THU"
+    }
+   ]
   },
   {
    "pi": "黄庆佳 [IIE roster 2119d31dc422]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~huangqingjia (with its links; no own homepage printed). Web searches: [\"黄庆佳\" 信息工程研究所 主页 课题组] ; [\"Qingjia Huang\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://huangqingjia.github.io/ (404), https://qingjiahuang.github.io/ (404).",
    "audited_at": "2026-12-20T02:50:26+00:00",
    "checks": [
     {
@@ -22657,6 +22700,22 @@
      "url": null,
      "at": "2026-12-20T02:50:26+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：陈李维、范伟、冯维淼、黄庆佳"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~huangqingjia",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "cd17dc0779627829b29f70d6bbae532ffd810f8559dcba94c0ea988661deb96f",
+     "quote": "黄庆佳 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -22669,7 +22728,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~huangqingjia (with its links; no own homepage printed). Web searches: [\"黄庆佳\" 信息工程研究所 主页 课题组] ; [\"Qingjia Huang\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://huangqingjia.github.io/ (404), https://qingjiahuang.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：陈李维、范伟、冯维淼、黄庆佳"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~huangqingjia",
+     "sha256": "cd17dc0779627829b29f70d6bbae532ffd810f8559dcba94c0ea988661deb96f",
+     "quote": "黄庆佳 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "姜波 [UCAS profile 5f3db9d1ff06]",
@@ -22852,7 +22923,7 @@
    "pi": "刘潮歌 [IIE roster cb315facece6]",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"刘潮歌\" 信息工程研究所 主页] ; [\"Chaoge Liu\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://liuchaoge.github.io/ (404), https://chaogeliu.github.io/ (404).",
    "audited_at": "2026-12-20T02:23:56+00:00",
    "checks": [
     {
@@ -22882,6 +22953,14 @@
      "url": null,
      "at": "2026-12-20T02:23:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "刘潮歌 副研究员 硕导"
     }
    ],
    "places_checked": [
@@ -22894,7 +22973,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"刘潮歌\" 信息工程研究所 主页] ; [\"Chaoge Liu\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://liuchaoge.github.io/ (404), https://chaogeliu.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "刘潮歌 副研究员 硕导"
+    }
+   ]
   },
   {
    "pi": "刘俊荣 [UCAS profile 4afaa2f5d0a1]",
@@ -23018,7 +23104,7 @@
    "pi": "袁子牧 [IIE roster 47e394b09d5b]",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"袁子牧\" 信息工程研究所 主页 github] ; [\"Zimu Yuan\" \"Institute of Information Engineering\" homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yuanzimu.github.io/ (404), https://zimuyuan.github.io/ (404).",
    "audited_at": "2026-12-20T03:56:42+00:00",
    "checks": [
     {
@@ -23048,6 +23134,14 @@
      "url": null,
      "at": "2026-12-20T03:56:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "袁子牧 副研究员 硕导"
     }
    ],
    "places_checked": [
@@ -23060,7 +23154,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"袁子牧\" 信息工程研究所 主页 github] ; [\"Zimu Yuan\" \"Institute of Information Engineering\" homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yuanzimu.github.io/ (404), https://zimuyuan.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20210419004626id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "8204dacf0fd8ca725560dd92974a9418e1bd1374c426c502a3e2f8b141c6991d",
+     "quote": "袁子牧 副研究员 硕导"
+    }
+   ]
   },
   {
    "pi": "沈华伟 [UCAS profile 77ca2961154f]",
@@ -23455,7 +23556,7 @@
    "pi": "杨林 [IIE roster 9c5d3a1ea67c]",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20211024182840id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read. Web searches: [\"杨林\" 信息工程研究所 客座博导 移动互联网安全 研究员 主页]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Results listed showed no own site. Guest supervisor (客座博导), no English search.",
    "audited_at": "2026-12-20T02:31:46+00:00",
    "checks": [
     {
@@ -23485,6 +23586,14 @@
      "url": null,
      "at": "2026-12-20T02:31:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20211024182840id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5b42dc85e84008ae0c664d82fb6e0c88e512e263f5a9edf5d1bb4e24544c191b",
+     "quote": "杨林 研究员 客座博导"
     }
    ],
    "places_checked": [
@@ -23497,7 +23606,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20211024182840id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read. Web searches: [\"杨林\" 信息工程研究所 客座博导 移动互联网安全 研究员 主页]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Results listed showed no own site. Guest supervisor (客座博导), no English search.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20211024182840id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "5b42dc85e84008ae0c664d82fb6e0c88e512e263f5a9edf5d1bb4e24544c191b",
+     "quote": "杨林 研究员 客座博导"
+    }
+   ]
   },
   {
    "pi": "吕世超 [UCAS profile dedd81a8036a]",
@@ -23562,7 +23678,7 @@
    "pi": "肖利民 [IIE roster 16ca1913131f]",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20211024182840id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read. Web searches: [\"肖利民\" 教授 北京航空航天大学 主页 信息工程研究所 客座]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. shi.buaa.edu.cn/xiaolimin was tried and shows only a campus-network-required notice. Guest supervisor (客座博导), no English search.",
    "audited_at": "2026-12-20T03:27:16+00:00",
    "checks": [
     {
@@ -23592,6 +23708,14 @@
      "url": null,
      "at": "2026-12-20T03:27:16+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20211024182840id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "5b42dc85e84008ae0c664d82fb6e0c88e512e263f5a9edf5d1bb4e24544c191b",
+     "quote": "肖利民 教授 客座博导"
     }
    ],
    "places_checked": [
@@ -23604,13 +23728,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20211024182840id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read. Web searches: [\"肖利民\" 教授 北京航空航天大学 主页 信息工程研究所 客座]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. shi.buaa.edu.cn/xiaolimin was tried and shows only a campus-network-required notice. Guest supervisor (客座博导), no English search.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20211024182840id_/https://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "5b42dc85e84008ae0c664d82fb6e0c88e512e263f5a9edf5d1bb4e24544c191b",
+     "quote": "肖利民 教授 客座博导"
+    }
+   ]
   },
   {
    "pi": "游瑞邦 [IIE roster 417da4edffea]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~youruibang (with its links; no own homepage printed). Web searches: [\"游瑞邦\" 信息工程研究所 主页 github] ; [\"Ruibang You\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://youruibang.github.io/ (404), https://ruibangyou.github.io/ (404).",
    "audited_at": "2026-12-20T03:29:29+00:00",
    "checks": [
     {
@@ -23650,6 +23781,22 @@
      "url": null,
      "at": "2026-12-20T03:29:29+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：霍冬冬、李宏佳、唐鼎、汪丹、游瑞邦"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~youruibang",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "018248a90713d5cc4bd719bb5b79b802242103e4fb7c88b3583e59d49887ff62",
+     "quote": "游瑞邦 博士 男 硕士研究生导师 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -23662,7 +23809,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~youruibang (with its links; no own homepage printed). Web searches: [\"游瑞邦\" 信息工程研究所 主页 github] ; [\"Ruibang You\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://youruibang.github.io/ (404), https://ruibangyou.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：霍冬冬、李宏佳、唐鼎、汪丹、游瑞邦"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~youruibang",
+     "sha256": "018248a90713d5cc4bd719bb5b79b802242103e4fb7c88b3583e59d49887ff62",
+     "quote": "游瑞邦 博士 男 硕士研究生导师 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "SU Guiping [UCAS roster 7574deb53c92]",
@@ -25386,8 +25545,8 @@
   {
    "pi": "贾世杰 [IIE roster 2627bb8c99bb]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T03:24:01+00:00",
    "checks": [
     {
@@ -25427,6 +25586,18 @@
      "url": null,
      "at": "2026-12-20T03:24:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jia-shijie.github.io/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3",
+     "name_quote": "Dr. Shijie Jia (贾世杰)",
+     "tie_quote": "Associate Professor @ Institute of Information Engineering, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; linked from the UCAS page."
     }
    ],
    "places_checked": [
@@ -25435,11 +25606,63 @@
    "checked_at": "2026-12-20T03:16:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jia-shijie.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3",
+   "evidence": {
+    "url": "https://jia-shijie.github.io/",
+    "sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jia-shijie.github.io/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3",
+     "name_quote": "Dr. Shijie Jia (贾世杰)",
+     "tie_quote": "Associate Professor @ Institute of Information Engineering, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; linked from the UCAS page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; linked from the UCAS page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jia-shijie.github.io/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://jia-shijie.github.io/",
+     "sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3",
+     "source": "web_search_reviewed"
+    }
+   },
+   "verification_quote": "Dr. Shijie Jia (贾世杰)",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Dr. Shijie Jia (贾世杰)') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~jiashijie binds it to the registered person ('个人主页 https://jia-shijie.github.io/'). Own page naming the IIE post; linked from the UCAS page.",
+    "selected_url": "https://jia-shijie.github.io/",
+    "selected_sha256": "4b319f097e75d881a3054b2008b384812bd81ab203efa2f8037704a2017677d3",
+    "name_quote": "Dr. Shijie Jia (贾世杰)",
+    "tie_quote": "Associate Professor @ Institute of Information Engineering, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~jiashijie",
+     "sha256": "c47151e4791839c311c432cccda1be54acc34c793c3836e87dae361b90819212",
+     "quote": "个人主页 https://jia-shijie.github.io/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "李明 [UCAS profile c5f458e80de8]",
@@ -25562,8 +25785,8 @@
   {
    "pi": "于伟 [IIE roster d70b09d363b4]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~yuwei (with its links; no own homepage printed). Web searches: [\"于伟\" 信息工程研究所 主页 密码 副研究员] ; [\"Wei Yu\" \"Institute of Information Engineering\" cryptography homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yuwei.github.io/ (404), https://weiyu.github.io/ (404).",
    "audited_at": "2026-12-20T02:08:27+00:00",
    "checks": [
     {
@@ -25603,6 +25826,22 @@
      "url": null,
      "at": "2026-12-20T02:08:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：陈天宇、顾小卓、黄桂芳、黄震宇、贾世杰、雷灵光、李明、李永强、刘丽敏、芦翔、马原、史丹萍、王平建、吴保峰、徐海霞、许军、姚刚、于伟"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~yuwei",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a6f8bbe99665d617a0025623ed3f9dea24feae72dbd6cdaf0435101f8a63916b",
+     "quote": "于伟 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -25615,7 +25854,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~yuwei (with its links; no own homepage printed). Web searches: [\"于伟\" 信息工程研究所 主页 密码 副研究员] ; [\"Wei Yu\" \"Institute of Information Engineering\" cryptography homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yuwei.github.io/ (404), https://weiyu.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：陈天宇、顾小卓、黄桂芳、黄震宇、贾世杰、雷灵光、李明、李永强、刘丽敏、芦翔、马原、史丹萍、王平建、吴保峰、徐海霞、许军、姚刚、于伟"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~yuwei",
+     "sha256": "a6f8bbe99665d617a0025623ed3f9dea24feae72dbd6cdaf0435101f8a63916b",
+     "quote": "于伟 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "房梁 [UCAS profile 35b3d5252302]",
@@ -25810,8 +26061,8 @@
   {
    "pi": "张玲翠 [IIE roster efee687fabca]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zhanglingcui (with its links; no own homepage printed). Web searches: [\"张玲翠\" 信息工程研究所 主页 数据安全] ; [\"Lingcui Zhang\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zhanglingcui.github.io/ (404), https://lingcuizhang.github.io/ (404).",
    "audited_at": "2026-12-20T03:41:34+00:00",
    "checks": [
     {
@@ -25851,6 +26102,22 @@
      "url": null,
      "at": "2026-12-20T03:41:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：韩言妮、李杨、林海伦、刘延伟、吕克伟、马存庆、马晖、屠晨阳、张玲翠"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~zhanglingcui",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b1674c3ce278549237b93b9f4e7afaa4718d81236aff21ff3a1d85611a847c9e",
+     "quote": "张玲翠 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -25863,7 +26130,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zhanglingcui (with its links; no own homepage printed). Web searches: [\"张玲翠\" 信息工程研究所 主页 数据安全] ; [\"Lingcui Zhang\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zhanglingcui.github.io/ (404), https://lingcuizhang.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：韩言妮、李杨、林海伦、刘延伟、吕克伟、马存庆、马晖、屠晨阳、张玲翠"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~zhanglingcui",
+     "sha256": "b1674c3ce278549237b93b9f4e7afaa4718d81236aff21ff3a1d85611a847c9e",
+     "quote": "张玲翠 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "曹聪 [UCAS profile caa1c9189727]",
@@ -26049,8 +26328,8 @@
   {
    "pi": "李钊 [IIE roster 5743f5c43053]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~mesalz (with its links; no own homepage printed). Web searches: [\"李钊\" 信息工程研究所 主页 网络空间测绘] ; [\"Zhao Li\" \"Institute of Information Engineering\" homepage cyberspace mapping traffic analysis]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://mesalz.github.io/ (404), https://zhaoli.github.io/ (404).",
    "audited_at": "2026-12-20T02:09:32+00:00",
    "checks": [
     {
@@ -26090,6 +26369,22 @@
      "url": null,
      "at": "2026-12-20T02:09:32+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：曹聪、戴琼、方芳、姜磊、李舒、李钊"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~mesalz",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5d061beacf023564b12e23d30d57c0979eb76dc6ccc42f6d934549e1e8a26bf5",
+     "quote": "李钊 男 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -26102,7 +26397,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~mesalz (with its links; no own homepage printed). Web searches: [\"李钊\" 信息工程研究所 主页 网络空间测绘] ; [\"Zhao Li\" \"Institute of Information Engineering\" homepage cyberspace mapping traffic analysis]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://mesalz.github.io/ (404), https://zhaoli.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：曹聪、戴琼、方芳、姜磊、李舒、李钊"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~mesalz",
+     "sha256": "5d061beacf023564b12e23d30d57c0979eb76dc6ccc42f6d934549e1e8a26bf5",
+     "quote": "李钊 男 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "尚燕敏 [UCAS profile 30814a12a194]",
@@ -26343,8 +26650,8 @@
   {
    "pi": "于静 [IIE roster e0f3a750d52a]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-20T04:23:49+00:00",
    "checks": [
     {
@@ -26374,6 +26681,18 @@
      "url": null,
      "at": "2026-12-20T04:23:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20200919154905id_/https://mmlab-iie.github.io/author/jing-yu/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "sha256": "f21c8bd30b8430f9b163d1219c7aa0690c2a3cf2426cdc756dc5c9c1f6a2f13a",
+     "name_quote": "Jing Yu Assistant professor of NELIST Lab",
+     "tie_quote": "Jing Yu is an assistant professor in the National Engineering Laboratory for Information Security Technology (NELIST) Lab Faculty of the Institute of Information Engineering",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Archived own page on her CogModal group site (first person, IIE post; PhD 2019 under Yue Hu, whose UCAS page lists 于静 as doctoral student). Live page answers 404. 于晶 is a different person (data provenance)."
     }
    ],
    "places_checked": [
@@ -26382,17 +26701,69 @@
    "checked_at": "2026-12-20T04:18:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20200919154905id_/https://mmlab-iie.github.io/author/jing-yu/",
+   "kind": "pi_homepage",
+   "sha256": "f21c8bd30b8430f9b163d1219c7aa0690c2a3cf2426cdc756dc5c9c1f6a2f13a",
+   "evidence": {
+    "url": "https://web.archive.org/web/20200919154905id_/https://mmlab-iie.github.io/author/jing-yu/",
+    "sha256": "f21c8bd30b8430f9b163d1219c7aa0690c2a3cf2426cdc756dc5c9c1f6a2f13a",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20200919154905id_/https://mmlab-iie.github.io/author/jing-yu/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "sha256": "f21c8bd30b8430f9b163d1219c7aa0690c2a3cf2426cdc756dc5c9c1f6a2f13a",
+     "name_quote": "Jing Yu Assistant professor of NELIST Lab",
+     "tie_quote": "Jing Yu is an assistant professor in the National Engineering Laboratory for Information Security Technology (NELIST) Lab Faculty of the Institute of Information Engineering",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Archived own page on her CogModal group site (first person, IIE post; PhD 2019 under Yue Hu, whose UCAS page lists 于静 as doctoral student). Live page answers 404. 于晶 is a different person (data provenance)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Archived own page on her CogModal group site (first person, IIE post; PhD 2019 under Yue Hu, whose UCAS page lists 于静 as doctoral student). Live page answers 404. 于晶 is a different person (data provenance).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20200919154905id_/https://mmlab-iie.github.io/author/jing-yu/",
+    "rejected_url": null,
+    "evidence": {
+     "url": "https://web.archive.org/web/20200919154905id_/https://mmlab-iie.github.io/author/jing-yu/",
+     "sha256": "f21c8bd30b8430f9b163d1219c7aa0690c2a3cf2426cdc756dc5c9c1f6a2f13a",
+     "source": "web_search_reviewed"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Jing Yu Assistant professor of NELIST Lab') the full-name verifier cannot match; official source https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/ binds it to the registered person ('硕导：李全刚、李真真、李镇、刘长军、石俊峥、孙永、易小伟、于静'). Archived own page on her CogModal group site (first person, IIE post; PhD 2019 under Yue Hu, whose UCAS page lists 于静 as doctoral student). Live page answers 404. 于晶 is a different person (data provenance).",
+    "selected_url": "https://web.archive.org/web/20200919154905id_/https://mmlab-iie.github.io/author/jing-yu/",
+    "selected_sha256": "f21c8bd30b8430f9b163d1219c7aa0690c2a3cf2426cdc756dc5c9c1f6a2f13a",
+    "name_quote": "Jing Yu Assistant professor of NELIST Lab",
+    "tie_quote": "Jing Yu is an assistant professor in the National Engineering Laboratory for Information Security Technology (NELIST) Lab Faculty of the Institute of Information Engineering",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李全刚、李真真、李镇、刘长军、石俊峥、孙永、易小伟、于静"
+    }
+   },
+   "verification_quote": "Jing Yu Assistant professor of NELIST Lab",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "张弘 [IIE roster a4c0ba31b785]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zhanghong9698 (with its links; no own homepage printed). Web searches: [\"张弘\" 信息工程研究所 主页 信息隐藏 视频] ; [\"Hong Zhang\" \"Institute of Information Engineering\" information hiding video homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zhanghong.github.io/ (404), https://hongzhang.github.io/ (404).",
    "audited_at": "2026-12-20T04:50:42+00:00",
    "checks": [
     {
@@ -26432,6 +26803,22 @@
      "url": null,
      "at": "2026-12-20T04:50:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李全刚、李真真、李镇、刘长军、石俊峥、孙永、易小伟、于静、张闯、张弘"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~zhanghong9698",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "383451423aab30c1345beccb059172d45e09bcff84f7cd5cc3d14ec55941f58e",
+     "quote": "张弘 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -26444,13 +26831,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zhanghong9698 (with its links; no own homepage printed). Web searches: [\"张弘\" 信息工程研究所 主页 信息隐藏 视频] ; [\"Hong Zhang\" \"Institute of Information Engineering\" information hiding video homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zhanghong.github.io/ (404), https://hongzhang.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李全刚、李真真、李镇、刘长军、石俊峥、孙永、易小伟、于静、张闯、张弘"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~zhanghong9698",
+     "sha256": "383451423aab30c1345beccb059172d45e09bcff84f7cd5cc3d14ec55941f58e",
+     "quote": "张弘 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "戴娇 [IIE roster 8173daa90cf4]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~daijiao (with its links; no own homepage printed). Web searches: [\"戴娇\" 信息工程研究所 主页] ; [\"Jiao Dai\" \"Institute of Information Engineering\" homepage multimedia deepfake]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://daijiao.github.io/ (404), https://jiaodai.github.io/ (404).",
    "audited_at": "2026-12-20T02:10:37+00:00",
    "checks": [
     {
@@ -26490,6 +26889,22 @@
      "url": null,
      "at": "2026-12-20T02:10:37+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：戴娇"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~daijiao",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "77ce88e1e694e8916a796adee80cd98d5a993cacc43c767464b266d2e740556d",
+     "quote": "戴娇 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -26502,7 +26917,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~daijiao (with its links; no own homepage printed). Web searches: [\"戴娇\" 信息工程研究所 主页] ; [\"Jiao Dai\" \"Institute of Information Engineering\" homepage multimedia deepfake]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://daijiao.github.io/ (404), https://jiaodai.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：戴娇"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~daijiao",
+     "sha256": "77ce88e1e694e8916a796adee80cd98d5a993cacc43c767464b266d2e740556d",
+     "quote": "戴娇 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "付鹏 [UCAS profile ec74982292fc]",
@@ -26686,8 +27113,8 @@
   {
    "pi": "木伟民 [IIE roster 1dc04cb37c42]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~muweimin (with its links; no own homepage printed). Web searches: [\"木伟民\" 信息工程研究所 主页 大数据] ; [\"Weimin Mu\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://muweimin.github.io/ (404), https://weiminmu.github.io/ (404).",
    "audited_at": "2026-12-20T03:37:02+00:00",
    "checks": [
     {
@@ -26727,6 +27154,22 @@
      "url": null,
      "at": "2026-12-20T03:37:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：戴娇、付鹏、胡静远、李斌斌、李健、刘万涛、吕红蕾、弭伟、木伟民"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~muweimin",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e257ebfec1cb1e881e698d3382212856e0def71c1acac8fd08579aa174dd8e19",
+     "quote": "木伟民 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -26739,13 +27182,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~muweimin (with its links; no own homepage printed). Web searches: [\"木伟民\" 信息工程研究所 主页 大数据] ; [\"Weimin Mu\" \"Institute of Information Engineering\" homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://muweimin.github.io/ (404), https://weiminmu.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：戴娇、付鹏、胡静远、李斌斌、李健、刘万涛、吕红蕾、弭伟、木伟民"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~muweimin",
+     "sha256": "e257ebfec1cb1e881e698d3382212856e0def71c1acac8fd08579aa174dd8e19",
+     "quote": "木伟民 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "王鑫 [IIE roster 806edf472c02]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~wang0813xin (with its links; no own homepage printed). Web searches: [\"王鑫\" 信息工程研究所 高级工程师 主页] ; [\"Xin Wang\" \"Institute of Information Engineering\" homepage large language model retrieval deepfake github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://wang0813xin.github.io/ (404), https://xinwang.github.io/ (404).",
    "audited_at": "2026-12-20T02:11:41+00:00",
    "checks": [
     {
@@ -26785,6 +27240,22 @@
      "url": null,
      "at": "2026-12-20T02:11:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：戴娇、付鹏、胡静远、李斌斌、李健、刘万涛、吕红蕾、弭伟、木伟民、王雷、王鑫"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~wang0813xin",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "9e5c344edf9b0170c45dcf21708785fa4eea06b1eb0a2b39f0defa54de98cae9",
+     "quote": "王鑫 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -26797,7 +27268,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~wang0813xin (with its links; no own homepage printed). Web searches: [\"王鑫\" 信息工程研究所 高级工程师 主页] ; [\"Xin Wang\" \"Institute of Information Engineering\" homepage large language model retrieval deepfake github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://wang0813xin.github.io/ (404), https://xinwang.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：戴娇、付鹏、胡静远、李斌斌、李健、刘万涛、吕红蕾、弭伟、木伟民、王雷、王鑫"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~wang0813xin",
+     "sha256": "9e5c344edf9b0170c45dcf21708785fa4eea06b1eb0a2b39f0defa54de98cae9",
+     "quote": "王鑫 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "吴大衍 [UCAS profile 7483efb7ba1c]",
@@ -27066,8 +27549,8 @@
   {
    "pi": "孙玉砚 [IIE roster f2b53f87b2be]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~sunyuyan (with its links; no own homepage printed). Web searches: [\"孙玉砚\" 信息工程研究所 主页] ; [\"Yuyan Sun\" \"Institute of Information Engineering\" homepage industrial control security]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://sunyuyan.github.io/ (404), https://yuyansun.github.io/ (404).",
    "audited_at": "2026-12-20T03:15:24+00:00",
    "checks": [
     {
@@ -27107,6 +27590,22 @@
      "url": null,
      "at": "2026-12-20T03:15:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：胡波、李志、吕遒健、吕世超、毛锐、潘志文、石志鑫、孙玉砚"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~sunyuyan",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2d0767d4c2afd1574e4a6e401150848467b8b72e51406f1f9fc49d86f166bd08",
+     "quote": "孙玉砚 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -27119,7 +27618,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~sunyuyan (with its links; no own homepage printed). Web searches: [\"孙玉砚\" 信息工程研究所 主页] ; [\"Yuyan Sun\" \"Institute of Information Engineering\" homepage industrial control security]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://sunyuyan.github.io/ (404), https://yuyansun.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：胡波、李志、吕遒健、吕世超、毛锐、潘志文、石志鑫、孙玉砚"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~sunyuyan",
+     "sha256": "2d0767d4c2afd1574e4a6e401150848467b8b72e51406f1f9fc49d86f166bd08",
+     "quote": "孙玉砚 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "于楠 [UCAS profile f4915b85f83c]",
@@ -27467,8 +27978,8 @@
   {
    "pi": "李宁 [IIE roster af77853459d6]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~ln (with its links; no own homepage printed). Web searches: [\"李宁\" 信息工程研究所 网络威胁 主页] ; [\"Ning Li\" \"Institute of Information Engineering\" threat detection homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://lining.github.io/ (404), https://ningli.github.io/ (404).",
    "audited_at": "2026-12-20T04:38:59+00:00",
    "checks": [
     {
@@ -27508,6 +28019,22 @@
      "url": null,
      "at": "2026-12-20T04:38:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李宁"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~ln",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "df514591192aba73509012e394ea8bdd9bf66e5eaa366db6221d651de5a6bbd0",
+     "quote": "李宁 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -27520,13 +28047,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~ln (with its links; no own homepage printed). Web searches: [\"李宁\" 信息工程研究所 网络威胁 主页] ; [\"Ning Li\" \"Institute of Information Engineering\" threat detection homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://lining.github.io/ (404), https://ningli.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李宁"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~ln",
+     "sha256": "df514591192aba73509012e394ea8bdd9bf66e5eaa366db6221d651de5a6bbd0",
+     "quote": "李宁 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "姚叶鹏 [IIE roster d8875a43a496]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-20T04:01:01+00:00",
    "checks": [
     {
@@ -27566,6 +28105,18 @@
      "url": null,
      "at": "2026-12-20T04:01:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yaoyepeng.github.io/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "sha256": "50c50b8285988d035cb01d1617fa710f2241a205b64fb4528084b023fb455b39",
+     "name_quote": "Yepeng Yao / 姚叶鹏",
+     "tie_quote": "An associate professor of IIE",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; found by English web search (Chinese search showed only the UCAS card)."
     }
    ],
    "places_checked": [
@@ -27574,11 +28125,42 @@
    "checked_at": "2026-12-20T03:55:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; found by English web search (Chinese search showed only the UCAS card).",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://yaoyepeng.github.io/"
+   },
+   "url": "https://yaoyepeng.github.io/",
+   "sha256": "50c50b8285988d035cb01d1617fa710f2241a205b64fb4528084b023fb455b39",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~yaoyepeng",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Yepeng Yao / 姚叶鹏') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~yaoyepeng binds it to the registered person ('姚叶鹏 男 中国科学院信息工程研究所'). Own page naming the IIE post; found by English web search (Chinese search showed only the UCAS card).",
+    "selected_url": "https://yaoyepeng.github.io/",
+    "selected_sha256": "50c50b8285988d035cb01d1617fa710f2241a205b64fb4528084b023fb455b39",
+    "name_quote": "Yepeng Yao / 姚叶鹏",
+    "tie_quote": "An associate professor of IIE",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~yaoyepeng",
+     "sha256": "162c10635d564951c621063cf5c623fa2655488c724a8b2841a45a7c0192c760",
+     "quote": "姚叶鹏 男 中国科学院信息工程研究所"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Yepeng Yao / 姚叶鹏",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "汪秋云 [UCAS profile 88b7a4d59632]",
@@ -27701,8 +28283,8 @@
   {
    "pi": "文辉 [IIE roster 60d7a2f65d18]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~wenhui (with its links; no own homepage printed). Web searches: [\"文辉\" 信息工程研究所 主页] ; [\"Hui Wen\" \"Institute of Information Engineering\" IoT firmware security homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://wenhui.github.io/ (404), https://huiwen.github.io/ (404).",
    "audited_at": "2026-12-20T03:57:47+00:00",
    "checks": [
     {
@@ -27742,6 +28324,22 @@
      "url": null,
      "at": "2026-12-20T03:57:47+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李丰、李红、李伦、马多贺、宋振宇、文辉"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~wenhui",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "9e14064cc1a02f86f460206a592b2d7e9c696b4366dd87b62706d16a3c2a82d5",
+     "quote": "文辉 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -27754,13 +28352,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~wenhui (with its links; no own homepage printed). Web searches: [\"文辉\" 信息工程研究所 主页] ; [\"Hui Wen\" \"Institute of Information Engineering\" IoT firmware security homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://wenhui.github.io/ (404), https://huiwen.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李丰、李红、李伦、马多贺、宋振宇、文辉"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~wenhui",
+     "sha256": "9e14064cc1a02f86f460206a592b2d7e9c696b4366dd87b62706d16a3c2a82d5",
+     "quote": "文辉 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "肖扬 [IIE roster 1df133fd4729]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-20T04:06:25+00:00",
    "checks": [
     {
@@ -27800,6 +28410,18 @@
      "url": null,
      "at": "2026-12-20T04:06:25+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yangy-xiao.github.io/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "sha256": "89de9bbd197e791650331d5b2794e5f31db6d820707d75f0b7911a05e225cc1f",
+     "name_quote": "Yang Xiao Associate professor at Institute of Information Engineering",
+     "tie_quote": "Institute of Information Engineering, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; linked from his UCAS page."
     }
    ],
    "places_checked": [
@@ -27808,17 +28430,48 @@
    "checked_at": "2026-12-20T04:01:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; linked from his UCAS page.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://yangy-xiao.github.io/"
+   },
+   "url": "https://yangy-xiao.github.io/",
+   "sha256": "89de9bbd197e791650331d5b2794e5f31db6d820707d75f0b7911a05e225cc1f",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~xiaoyang",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Yang Xiao Associate professor at Institute of Information Engineering') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~xiaoyang binds it to the registered person ('个人主页：https://yangy-xiao.github.io/'). Own page naming the IIE post; linked from his UCAS page.",
+    "selected_url": "https://yangy-xiao.github.io/",
+    "selected_sha256": "89de9bbd197e791650331d5b2794e5f31db6d820707d75f0b7911a05e225cc1f",
+    "name_quote": "Yang Xiao Associate professor at Institute of Information Engineering",
+    "tie_quote": "Institute of Information Engineering, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~xiaoyang",
+     "sha256": "c5aa7ca7a200f785313e901a9bd6dae6eb4ab9941234eaba80c5da56bf536b98",
+     "quote": "个人主页：https://yangy-xiao.github.io/"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Yang Xiao Associate professor at Institute of Information Engineering",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "邹燕燕 [IIE roster 984c928525da]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zouyanyan (with its links; no own homepage printed). Web searches: [\"邹燕燕\" 信息工程研究所 主页] ; [\"Yanyan Zou\" \"Institute of Information Engineering\" vulnerability discovery homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zouyanyan.github.io/ (404), https://yanyanzou.github.io/ (404).",
    "audited_at": "2026-12-20T02:55:54+00:00",
    "checks": [
     {
@@ -27858,6 +28511,22 @@
      "url": null,
      "at": "2026-12-20T02:55:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李丰、李红、李伦、马多贺、宋振宇、文辉、肖扬、邹燕燕"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~zouyanyan",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b5d445d8afe45cb707e788cdbf6915aeb8fb4e4d59d02d037d7751d55e7d5d1a",
+     "quote": "邹燕燕 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -27870,13 +28539,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zouyanyan (with its links; no own homepage printed). Web searches: [\"邹燕燕\" 信息工程研究所 主页] ; [\"Yanyan Zou\" \"Institute of Information Engineering\" vulnerability discovery homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zouyanyan.github.io/ (404), https://yanyanzou.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：李丰、李红、李伦、马多贺、宋振宇、文辉、肖扬、邹燕燕"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~zouyanyan",
+     "sha256": "b5d445d8afe45cb707e788cdbf6915aeb8fb4e4d59d02d037d7751d55e7d5d1a",
+     "quote": "邹燕燕 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "霍冬冬 [IIE roster 57236aec78f0]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~huodd (with its links; no own homepage printed). Web searches: [\"霍冬冬\" 信息工程研究所 主页] ; [\"Dongdong Huo\" \"Institute of Information Engineering\" homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://huodongdong.github.io/ (404), https://dongdonghuo.github.io/ (404).",
    "audited_at": "2026-12-20T03:59:56+00:00",
    "checks": [
     {
@@ -27916,6 +28597,22 @@
      "url": null,
      "at": "2026-12-20T03:59:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：霍冬冬"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~huodd",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "d94a33b78b827ed5c966977cd43e1ec4dd301cdb7e706606173846639d88d7ce",
+     "quote": "霍冬冬 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -27928,13 +28625,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~huodd (with its links; no own homepage printed). Web searches: [\"霍冬冬\" 信息工程研究所 主页] ; [\"Dongdong Huo\" \"Institute of Information Engineering\" homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://huodongdong.github.io/ (404), https://dongdonghuo.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：霍冬冬"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~huodd",
+     "sha256": "d94a33b78b827ed5c966977cd43e1ec4dd301cdb7e706606173846639d88d7ce",
+     "quote": "霍冬冬 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "张坤 [IIE roster deaf78d02d1a]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zhk (with its links; no own homepage printed). Web searches: [\"张坤\" 信息工程研究所 主页 可信计算 女] ; [\"Kun Zhang\" \"Institute of Information Engineering\" trusted computing confidential computing homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zhangkun.github.io/ (404), https://kunzhang.github.io/ (404).",
    "audited_at": "2026-12-20T04:43:09+00:00",
    "checks": [
     {
@@ -27974,6 +28683,22 @@
      "url": null,
      "at": "2026-12-20T04:43:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：霍冬冬、李宏佳、唐鼎、汪丹、游瑞邦、张坤"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~zhk",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "98ec5a1edae5e5c2e6ac8d9376c245cc46e86d92d2ec4d4b6e205736c8304c56",
+     "quote": "张坤 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -27986,13 +28711,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zhk (with its links; no own homepage printed). Web searches: [\"张坤\" 信息工程研究所 主页 可信计算 女] ; [\"Kun Zhang\" \"Institute of Information Engineering\" trusted computing confidential computing homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zhangkun.github.io/ (404), https://kunzhang.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240523162101id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "099880e2e163447a1816c70fb3b51df1a574e94907ea83bd5fdfad321b9634e9",
+     "quote": "硕导：霍冬冬、李宏佳、唐鼎、汪丹、游瑞邦、张坤"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~zhk",
+     "sha256": "98ec5a1edae5e5c2e6ac8d9376c245cc46e86d92d2ec4d4b6e205736c8304c56",
+     "quote": "张坤 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "李婷 [IIE roster c26e2d53a247]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~lting (with its links; no own homepage printed). Web searches: [\"李婷\" 中国科学院信息工程研究所 副研究员 个人网站 github] ; [\"Ting Li\" \"Institute of Information Engineering\" symmetric cryptography homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://liting.github.io/ (404), https://tingli.github.io/ (404). A first Chinese query (李婷 信息工程研究所 主页 密码) was declined by the search tool.",
    "audited_at": "2026-12-20T04:11:48+00:00",
    "checks": [
     {
@@ -28032,6 +28769,22 @@
      "url": null,
      "at": "2026-12-20T04:11:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：陈天宇、顾小卓、黄桂芳、黄震宇、贾世杰、雷灵光、李明、李婷"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~lting",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "db4bf19c8faff50e941e60314ea5ae6db0781587851afc5e164dbb65c49d4438",
+     "quote": "李婷 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -28044,7 +28797,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~lting (with its links; no own homepage printed). Web searches: [\"李婷\" 中国科学院信息工程研究所 副研究员 个人网站 github] ; [\"Ting Li\" \"Institute of Information Engineering\" symmetric cryptography homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://liting.github.io/ (404), https://tingli.github.io/ (404). A first Chinese query (李婷 信息工程研究所 主页 密码) was declined by the search tool.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：陈天宇、顾小卓、黄桂芳、黄震宇、贾世杰、雷灵光、李明、李婷"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~lting",
+     "sha256": "db4bf19c8faff50e941e60314ea5ae6db0781587851afc5e164dbb65c49d4438",
+     "quote": "李婷 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "田松 [UCAS profile 7daf29cd7eca]",
@@ -28168,7 +28933,7 @@
    "pi": "王兴宾 [IIE roster bee23d165280]",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"王兴宾\" 信息工程研究所 主页] ; [\"Xingbin Wang\" \"Institute of Information Engineering\" homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://wangxingbin.github.io/ (404), https://xingbinwang.github.io/ (404).",
    "audited_at": "2026-12-20T04:49:38+00:00",
    "checks": [
     {
@@ -28208,6 +28973,14 @@
      "url": null,
      "at": "2026-12-20T04:49:38+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：鄂跃鹏、房梁、耿魁、韩春静、李佟、李子孚、梁瑞刚、王文浩、王兴宾"
     }
    ],
    "places_checked": [
@@ -28220,13 +28993,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"王兴宾\" 信息工程研究所 主页] ; [\"Xingbin Wang\" \"Institute of Information Engineering\" homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://wangxingbin.github.io/ (404), https://xingbinwang.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：鄂跃鹏、房梁、耿魁、韩春静、李佟、李子孚、梁瑞刚、王文浩、王兴宾"
+    }
+   ]
   },
   {
    "pi": "赵路坦 [IIE roster d99e126f753a]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured lab/group website; official source and reviewer in retained_review.",
    "audited_at": "2026-12-20T04:05:20+00:00",
    "checks": [
     {
@@ -28266,6 +29046,18 @@
      "url": null,
      "at": "2026-12-20T04:05:20+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhaolutan.github.io/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "sha256": "1968acd00917ba0f5af6ddbb325303d6ea9caf8cd6fb5f59a524a28ed9b2d84c",
+     "name_quote": "Lutan Zhao Associate Researcher",
+     "tie_quote": "Institute of Information Engineering, Chinese Academy of Sciences",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-24",
+     "note": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; found by a guessed github.io address, not by either search."
     }
    ],
    "places_checked": [
@@ -28274,17 +29066,48 @@
    "checked_at": "2026-12-20T03:59:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Own page naming the IIE post; found by a guessed github.io address, not by either search.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": null,
+    "rejected_url": "https://zhaolutan.github.io/"
+   },
+   "url": "https://zhaolutan.github.io/",
+   "sha256": "1968acd00917ba0f5af6ddbb325303d6ea9caf8cd6fb5f59a524a28ed9b2d84c",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://people.ucas.ac.cn/~zhaolutan",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-24",
+    "why": "Owned page names the PI by a short form ('Lutan Zhao Associate Researcher') the full-name verifier cannot match; official source https://people.ucas.ac.cn/~zhaolutan binds it to the registered person ('赵路坦 男 中国科学院信息工程研究所'). Own page naming the IIE post; found by a guessed github.io address, not by either search.",
+    "selected_url": "https://zhaolutan.github.io/",
+    "selected_sha256": "1968acd00917ba0f5af6ddbb325303d6ea9caf8cd6fb5f59a524a28ed9b2d84c",
+    "name_quote": "Lutan Zhao Associate Researcher",
+    "tie_quote": "Institute of Information Engineering, Chinese Academy of Sciences",
+    "binding_source": {
+     "url": "https://people.ucas.ac.cn/~zhaolutan",
+     "sha256": "db455b8b78f0ec730000356c43597a908aaa86d53c3b3788d9ed89efc9917068",
+     "quote": "赵路坦 男 中国科学院信息工程研究所"
+    }
+   },
+   "verified": true,
+   "verification_quote": "Lutan Zhao Associate Researcher",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "赵世军 [IIE roster e8cfc68f1d3c]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~shijunzhao (with its links; no own homepage printed). Web searches: [\"赵世军\" 信息工程研究所 主页] ; [\"Shijun Zhao\" \"Institute of Information Engineering\" operating system security homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://shijunzhao.github.io/ (404), https://zhaoshijun.github.io/ (404). The UCAS page prints only a Google Scholar link.",
    "audited_at": "2026-12-20T03:04:35+00:00",
    "checks": [
     {
@@ -28324,6 +29147,22 @@
      "url": null,
      "at": "2026-12-20T03:04:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：鄂跃鹏、房梁、耿魁、韩春静、李佟、李子孚、梁瑞刚、王文浩、王兴宾、游军玲、赵路坦、赵世军"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~shijunzhao",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "356bb95675e131b00944b5080bf210e421b0bb2e042255bf95d3397b3e3cddf0",
+     "quote": "赵世军 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -28336,7 +29175,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~shijunzhao (with its links; no own homepage printed). Web searches: [\"赵世军\" 信息工程研究所 主页] ; [\"Shijun Zhao\" \"Institute of Information Engineering\" operating system security homepage github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://shijunzhao.github.io/ (404), https://zhaoshijun.github.io/ (404). The UCAS page prints only a Google Scholar link.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：鄂跃鹏、房梁、耿魁、韩春静、李佟、李子孚、梁瑞刚、王文浩、王兴宾、游军玲、赵路坦、赵世军"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~shijunzhao",
+     "sha256": "356bb95675e131b00944b5080bf210e421b0bb2e042255bf95d3397b3e3cddf0",
+     "quote": "赵世军 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "赵月 [UCAS profile 5fd1f35f1333]",
@@ -28487,8 +29338,8 @@
   {
    "pi": "田雪 [IIE roster 4cb61ff4097d]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~tianxue (with its links; no own homepage printed). Web searches: [\"田雪\" 信息工程研究所 云安全 主页] ; [\"Xue Tian\" \"Institute of Information Engineering\" cloud security homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://tianxue.github.io/ (404), https://xuetian.github.io/ (200). https://xuetian.github.io/ answered with a 17-character placeholder page naming no one.",
    "audited_at": "2026-12-20T03:48:03+00:00",
    "checks": [
     {
@@ -28528,6 +29379,22 @@
      "url": null,
      "at": "2026-12-20T03:48:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：韩言妮、李杨、林海伦、刘延伟、吕克伟、马晖、田雪"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~tianxue",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "52c1af379250144324e21b4f1d1a69b5365f73afde8b548fd9dc5477dc3ccaba",
+     "quote": "田雪 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -28540,13 +29407,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~tianxue (with its links; no own homepage printed). Web searches: [\"田雪\" 信息工程研究所 云安全 主页] ; [\"Xue Tian\" \"Institute of Information Engineering\" cloud security homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://tianxue.github.io/ (404), https://xuetian.github.io/ (200). https://xuetian.github.io/ answered with a 17-character placeholder page naming no one.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：韩言妮、李杨、林海伦、刘延伟、吕克伟、马晖、田雪"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~tianxue",
+     "sha256": "52c1af379250144324e21b4f1d1a69b5365f73afde8b548fd9dc5477dc3ccaba",
+     "quote": "田雪 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "于晶 [IIE roster 1ddedf652869]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~yujing01 (with its links; no own homepage printed). Web searches: [\"于晶\" 信息工程研究所 数据溯源 主页] ; [\"Jing Yu\" \"Institute of Information Engineering\" data provenance data security homepage 于晶]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yujing01.github.io/ (404).",
    "audited_at": "2026-12-20T04:16:07+00:00",
    "checks": [
     {
@@ -28586,6 +29465,22 @@
      "url": null,
      "at": "2026-12-20T04:16:07+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：韩言妮、李杨、林海伦、刘延伟、吕克伟、马晖、田雪、屠晨阳、汪丹、于晶"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~yujing01",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "8bd7904a3e035e71122cd96b12bad314bc4ea83445933e1d140fb7f5820abb9e",
+     "quote": "于晶 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -28598,7 +29493,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~yujing01 (with its links; no own homepage printed). Web searches: [\"于晶\" 信息工程研究所 数据溯源 主页] ; [\"Jing Yu\" \"Institute of Information Engineering\" data provenance data security homepage 于晶]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yujing01.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：韩言妮、李杨、林海伦、刘延伟、吕克伟、马晖、田雪、屠晨阳、汪丹、于晶"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~yujing01",
+     "sha256": "8bd7904a3e035e71122cd96b12bad314bc4ea83445933e1d140fb7f5820abb9e",
+     "quote": "于晶 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "傅兴玉 [UCAS profile 900a649c32cd]",
@@ -28676,7 +29583,7 @@
    "pi": "李京知 [IIE roster b77d8f6f4d79]",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"李京知\" 信息工程研究所 主页] ; [\"Jingzhi Li\" \"Institute of Information Engineering\" homepage face privacy github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://lijingzhi.github.io/ (404), https://jingzhili.github.io/ (404).",
    "audited_at": "2026-12-20T02:12:46+00:00",
    "checks": [
     {
@@ -28716,6 +29623,14 @@
      "url": null,
      "at": "2026-12-20T02:12:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：曹聪、戴琼、方芳、傅兴玉、姜磊、李京知"
     }
    ],
    "places_checked": [
@@ -28728,7 +29643,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"李京知\" 信息工程研究所 主页] ; [\"Jingzhi Li\" \"Institute of Information Engineering\" homepage face privacy github.io]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://lijingzhi.github.io/ (404), https://jingzhili.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：曹聪、戴琼、方芳、傅兴玉、姜磊、李京知"
+    }
+   ]
   },
   {
    "pi": "王学宾 [UCAS profile 3cb6c7882ead]",
@@ -28792,8 +29714,8 @@
   {
    "pi": "崔明鑫 [IIE roster 30fe79dc2518]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~cuimingxin (with its links; no own homepage printed). Web searches: [\"崔明鑫\" 信息工程研究所 主页 加密流量] ; [\"Mingxin Cui\" \"Institute of Information Engineering\" encrypted traffic homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://cuimingxin.github.io/ (404), https://mingxincui.github.io/ (404).",
    "audited_at": "2026-12-20T05:13:38+00:00",
    "checks": [
     {
@@ -28833,6 +29755,22 @@
      "url": null,
      "at": "2026-12-20T05:13:38+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：崔明鑫"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~cuimingxin",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2609cb7478a17d1bac307b46d3f309c13430d9d86be49b83a87eec024d48545d",
+     "quote": "崔明鑫 男 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -28845,13 +29783,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~cuimingxin (with its links; no own homepage printed). Web searches: [\"崔明鑫\" 信息工程研究所 主页 加密流量] ; [\"Mingxin Cui\" \"Institute of Information Engineering\" encrypted traffic homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://cuimingxin.github.io/ (404), https://mingxincui.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：崔明鑫"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~cuimingxin",
+     "sha256": "2609cb7478a17d1bac307b46d3f309c13430d9d86be49b83a87eec024d48545d",
+     "quote": "崔明鑫 男 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "扶佩佩 [IIE roster 4e459371a13b]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~fpp88 (with its links; no own homepage printed). Web searches: [\"扶佩佩\" 信息工程研究所 主页] ; [\"Peipei Fu\" \"Institute of Information Engineering\" network measurement homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://fpp88.github.io/ (404), https://peipeifu.github.io/ (404).",
    "audited_at": "2026-12-20T04:08:34+00:00",
    "checks": [
     {
@@ -28891,6 +29841,22 @@
      "url": null,
      "at": "2026-12-20T04:08:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：崔明鑫、扶佩佩"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~fpp88",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "50c331b7def547924f20fd2ed73e3b5f791ba6f6c5c82b6813b6545489edf71d",
+     "quote": "扶佩佩 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -28903,7 +29869,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~fpp88 (with its links; no own homepage printed). Web searches: [\"扶佩佩\" 信息工程研究所 主页] ; [\"Peipei Fu\" \"Institute of Information Engineering\" network measurement homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://fpp88.github.io/ (404), https://peipeifu.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：崔明鑫、扶佩佩"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~fpp88",
+     "sha256": "50c331b7def547924f20fd2ed73e3b5f791ba6f6c5c82b6813b6545489edf71d",
+     "quote": "扶佩佩 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "夏葳 [UCAS profile 14c6bee8822e]",
@@ -29026,8 +30004,8 @@
   {
    "pi": "李勇 [IIE roster c0659149369a]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~iieliyong (with its links; no own homepage printed). Web searches: [\"李勇\" 信息工程研究所 高级工程师 人工智能 主页 github] ; [\"Yong Li\" \"Institute of Information Engineering\" network security AI ICML ACM MM homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://iieliyong.github.io/ (404), https://yongli.github.io/ (404).",
    "audited_at": "2026-12-20T05:24:34+00:00",
    "checks": [
     {
@@ -29067,6 +30045,22 @@
      "url": null,
      "at": "2026-12-20T05:24:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：戴娇、付鹏、胡静远、李斌斌、李勇"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~iieliyong",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "1d0fadbc73224f4cfadba0fdf379d8c3086669b97325d2b02a5f1eed933b04af",
+     "quote": "李勇 男 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -29079,7 +30073,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~iieliyong (with its links; no own homepage printed). Web searches: [\"李勇\" 信息工程研究所 高级工程师 人工智能 主页 github] ; [\"Yong Li\" \"Institute of Information Engineering\" network security AI ICML ACM MM homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://iieliyong.github.io/ (404), https://yongli.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：戴娇、付鹏、胡静远、李斌斌、李勇"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~iieliyong",
+     "sha256": "1d0fadbc73224f4cfadba0fdf379d8c3086669b97325d2b02a5f1eed933b04af",
+     "quote": "李勇 男 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "刘泽艺 [UCAS profile cab1eccc5639]",
@@ -29144,7 +30150,7 @@
    "pi": "殷荣 [IIE roster c890e532e286]",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"殷荣\" 信息工程研究所 主页] ; [\"Rong Yin\" \"Institute of Information Engineering\" homepage machine learning]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yinrong.github.io/ (404), https://rongyin.github.io/ (404). The results pointed to a Beihang personal page shi.buaa.edu.cn/yinrong (her later post); it was fetched and shows only a campus-network-required notice. ronalchan.github.io/lab is another person's lab page and was not accepted. A live UCAS page fetch was refused.",
    "audited_at": "2026-12-20T04:20:34+00:00",
    "checks": [
     {
@@ -29184,6 +30190,14 @@
      "url": null,
      "at": "2026-12-20T04:20:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：戴娇、付鹏、胡静远、李斌斌、李勇、刘万涛、刘泽艺、吕红蕾、弭伟、木伟民、王雷、王鑫、吴大衍、殷荣"
     }
    ],
    "places_checked": [
@@ -29196,7 +30210,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/); no stored UCAS card was read; a guessed live UCAS card address was refused by the fetch tool. Web searches: [\"殷荣\" 信息工程研究所 主页] ; [\"Rong Yin\" \"Institute of Information Engineering\" homepage machine learning]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yinrong.github.io/ (404), https://rongyin.github.io/ (404). The results pointed to a Beihang personal page shi.buaa.edu.cn/yinrong (her later post); it was fetched and shows only a campus-network-required notice. ronalchan.github.io/lab is another person's lab page and was not accepted. A live UCAS page fetch was refused.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：戴娇、付鹏、胡静远、李斌斌、李勇、刘万涛、刘泽艺、吕红蕾、弭伟、木伟民、王雷、王鑫、吴大衍、殷荣"
+    }
+   ]
   },
   {
    "pi": "李晓娜 [UCAS profile 50590591b5a5]",
@@ -29260,8 +30281,8 @@
   {
    "pi": "张艳芳 [IIE roster b9ba898f6d62]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zhangyanfang (with its links; no own homepage printed). Web searches: [\"张艳芳\" 信息工程研究所 主页 物联网安全] ; [\"Yanfang Zhang\" \"Institute of Information Engineering\" IoT security homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zhangyanfang.github.io/ (404), https://yanfangzhang.github.io/ (404).",
    "audited_at": "2026-12-20T05:30:08+00:00",
    "checks": [
     {
@@ -29301,6 +30322,22 @@
      "url": null,
      "at": "2026-12-20T05:30:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：胡波、李晓娜、吕遒健、吕世超、毛锐、潘志文、石志鑫、孙玉砚、王思叶、王文（女）、魏冬、徐艳云、于楠、喻民、张宁、张艳芳"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~zhangyanfang",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6b95dc39d4d65f7b86f8bd36380326e7d69a3dc19171f55bf2f08497f64e7075",
+     "quote": "张艳芳 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -29313,13 +30350,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~zhangyanfang (with its links; no own homepage printed). Web searches: [\"张艳芳\" 信息工程研究所 主页 物联网安全] ; [\"Yanfang Zhang\" \"Institute of Information Engineering\" IoT security homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://zhangyanfang.github.io/ (404), https://yanfangzhang.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：胡波、李晓娜、吕遒健、吕世超、毛锐、潘志文、石志鑫、孙玉砚、王思叶、王文（女）、魏冬、徐艳云、于楠、喻民、张宁、张艳芳"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~zhangyanfang",
+     "sha256": "6b95dc39d4d65f7b86f8bd36380326e7d69a3dc19171f55bf2f08497f64e7075",
+     "quote": "张艳芳 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "蔡利君 [IIE roster bef6e2c06a7c]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~cailijun (with its links; no own homepage printed). Web searches: [\"蔡利君\" 信息工程研究所 主页] ; [\"Lijun Cai\" \"Institute of Information Engineering\" threat detection homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://cailijun.github.io/ (404), https://lijuncai.github.io/ (404).",
    "audited_at": "2026-12-20T02:14:56+00:00",
    "checks": [
     {
@@ -29359,6 +30408,22 @@
      "url": null,
      "at": "2026-12-20T02:14:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：蔡利君"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~cailijun",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c8b67768e634fb6fd16fabb45a29bffd15452814e7ec93b2a4ff3a3152f32578",
+     "quote": "蔡利君 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -29371,13 +30436,25 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~cailijun (with its links; no own homepage printed). Web searches: [\"蔡利君\" 信息工程研究所 主页] ; [\"Lijun Cai\" \"Institute of Information Engineering\" threat detection homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://cailijun.github.io/ (404), https://lijuncai.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：蔡利君"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~cailijun",
+     "sha256": "c8b67768e634fb6fd16fabb45a29bffd15452814e7ec93b2a4ff3a3152f32578",
+     "quote": "蔡利君 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "韩冬旭 [IIE roster 89bbaa817fed]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~handongxu (with its links; no own homepage printed). Web searches: [\"韩冬旭\" 信息工程研究所 主页] ; [\"Dongxu Han\" \"Institute of Information Engineering\" malicious domain homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://handongxu.github.io/ (404), https://dongxuhan.github.io/ (404).",
    "audited_at": "2026-12-20T04:25:58+00:00",
    "checks": [
     {
@@ -29417,6 +30494,22 @@
      "url": null,
      "at": "2026-12-20T04:25:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：韩冬旭"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~handongxu",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f29a9395fe406a09e58b04d30aab97ed42e31c3f7a01839e7689ba386f3732c1",
+     "quote": "基本信息 韩冬旭 男 工学博士/高级工程师/硕导"
     }
    ],
    "places_checked": [
@@ -29429,7 +30522,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~handongxu (with its links; no own homepage printed). Web searches: [\"韩冬旭\" 信息工程研究所 主页] ; [\"Dongxu Han\" \"Institute of Information Engineering\" malicious domain homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://handongxu.github.io/ (404), https://dongxuhan.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：韩冬旭"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~handongxu",
+     "sha256": "f29a9395fe406a09e58b04d30aab97ed42e31c3f7a01839e7689ba386f3732c1",
+     "quote": "基本信息 韩冬旭 男 工学博士/高级工程师/硕导"
+    }
+   ]
   },
   {
    "pi": "靳泽 [UCAS profile 8027b56cce23]",
@@ -29552,8 +30657,8 @@
   {
    "pi": "李孟豪 [IIE roster 556de152a394]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~limenghao (with its links; no own homepage printed). Web searches: [\"李孟豪\" 信息工程研究所 主页] ; [\"Menghao Li\" \"Institute of Information Engineering\" firmware protocol fuzzing homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://limenghao.github.io/ (404), https://menghaoli.github.io/ (404).",
    "audited_at": "2026-12-20T02:16:00+00:00",
    "checks": [
     {
@@ -29593,6 +30698,22 @@
      "url": null,
      "at": "2026-12-20T02:16:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：李丰、李红、李伦、李孟豪"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~limenghao",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "50c7a187ed30ee007f5c22dbab2469b9e8fc61573d4bc650111fb48822141f53",
+     "quote": "李孟豪 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -29605,7 +30726,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~limenghao (with its links; no own homepage printed). Web searches: [\"李孟豪\" 信息工程研究所 主页] ; [\"Menghao Li\" \"Institute of Information Engineering\" firmware protocol fuzzing homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://limenghao.github.io/ (404), https://menghaoli.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：李丰、李红、李伦、李孟豪"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~limenghao",
+     "sha256": "50c7a187ed30ee007f5c22dbab2469b9e8fc61573d4bc650111fb48822141f53",
+     "quote": "李孟豪 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "李页霆 [UCAS profile 15e7bd8bbe7c]",
@@ -29815,8 +30948,8 @@
   {
    "pi": "杨婧 [IIE roster 8ca402ed019a]",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback; department_listing https://www.iie.cas.cn/xsjy2020/dsjs2020/: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~yangjing306 (with its links; no own homepage printed). Web searches: [\"杨婧\" 信息工程研究所 高级工程师 主页] ; [\"Jing Yang\" \"Institute of Information Engineering\" anomaly detection traffic analysis homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yangjing306.github.io/ (404), https://jingyang.github.io/ (404).",
    "audited_at": "2026-12-20T05:35:40+00:00",
    "checks": [
     {
@@ -29856,6 +30989,22 @@
      "url": null,
      "at": "2026-12-20T05:35:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：霍冬冬、杨婧"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ucas.ac.cn/~yangjing306",
+     "at": "2026-12-24T20:49:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "50e187775fcf53573be0d8db91f9cc9efdec4c84a7d0a8f797634e6e60f7d04b",
+     "quote": "杨婧 女 中国科学院信息工程研究所"
     }
    ],
    "places_checked": [
@@ -29868,7 +31017,19 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Read the stored IIE supervisor roster entry (https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/) and the UCAS supervisor card https://people.ucas.ac.cn/~yangjing306 (with its links; no own homepage printed). Web searches: [\"杨婧\" 信息工程研究所 高级工程师 主页] ; [\"Jing Yang\" \"Institute of Information Engineering\" anomaly detection traffic analysis homepage]. Only the result lists were read unless stated; no own site or led group site naming this school was confirmed. Guessed addresses: https://yangjing306.github.io/ (404), https://jingyang.github.io/ (404).",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241005100339id_/http://www.iie.cas.cn/xsjy2020/dsjs2020/",
+     "sha256": "b4c7ee19b3446740fe9b1b79ee43439ccd40ede77a96b6c2781ca1de7955c7f6",
+     "quote": "硕导：霍冬冬、杨婧"
+    },
+    {
+     "url": "https://people.ucas.ac.cn/~yangjing306",
+     "sha256": "50e187775fcf53573be0d8db91f9cc9efdec4c84a7d0a8f797634e6e60f7d04b",
+     "quote": "杨婧 女 中国科学院信息工程研究所"
+    }
+   ]
   },
   {
    "pi": "钱文飞 [UCAS profile 0ab088d25bae]",
