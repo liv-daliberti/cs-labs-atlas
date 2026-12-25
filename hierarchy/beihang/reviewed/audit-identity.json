@@ -1,0 +1,95 @@
+{
+ "school": "beihang",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-25T03:18:11Z",
+ "seed": "fe2435a1e50c",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "周彬": "b7a4dd5fa7e58e7f",
+  "葛声": "6a7251db4e34010b",
+  "吴秀娟": "1b2b065d7cda3ca1",
+  "徐红": "3a3bd2a14514906f",
+  "邓永恒": "933eec192a8e7638",
+  "张康宁": "36448297e1623d27",
+  "申雪萍": "1d6f45fdf708b939"
+ },
+ "sample": [
+  "吴秀娟",
+  "周彬",
+  "张康宁",
+  "徐红",
+  "申雪萍",
+  "葛声",
+  "邓永恒"
+ ],
+ "sample_hash": "35db8512c1553c5d",
+ "reviewer": "sonnet-reviewer-beihang-1225",
+ "verdicts": [
+  {
+   "name": "吴秀娟",
+   "verdict": "pass",
+   "evidence": "schools/beihang/raw/school-captures.sqlite live scse.buaa.edu.cn/info/1131/3293.htm (own profile, 副教授, 计算机网络实验 teaching; lists no publications) and info/1131/3311.htm ('刘艳芳，张力军，吕良双，吴秀娟… 计算机教育, 2025(5)'). schools/beihang/raw/openalex-sweep.sqlite: no Xiujuan Wu / 吴秀娟 authorship. DBLP 369/1693 titles (scratch/s5-1222/dblp-b12.json) are underwater-network routing with Guangjie Han/Jun-Hong Cui and one cultural-heritage paper; nothing ties them to this person.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-beihang-1225",
+   "seed": "fe2435a1e50c",
+   "sample_hash": "35db8512c1553c5d"
+  },
+  {
+   "name": "周彬",
+   "verdict": "fail",
+   "evidence": "schools/beihang/raw/openalex-sweep.sqlite: OpenAlex A5103014592 (ORCID 0000-0003-2091-1090), 21 Beihang-sweep works, mostly this VR-lab person, e.g. 'Shape2Motion: Joint Analysis of Motion Parts and Attributes From 3D Shapes', 'Modeling yarn-level geometry from a single micro-image', indoor-scene synthesis with Qinping Zhao/Xiaowu Chen, affiliation 'State Key Laboratory of Virtual Reality Technology and Systems'; matches the research in schools/beihang/raw/school-captures.sqlite live scse.buaa.edu.cn/info/1131/3271.htm. Strays seen: railway signal light (2021), mining LiDAR-camera fusion (2024), mining-vehicle localization (2025). Under the owner's 2026-12-17 rule (pooled profile of the right person binds; wrong only if the PI is a minority) this identity exists. Those strays are Beihang-bylined (transportation 周彬), so binding needs per-work holds. A5050122606 (holds 'GIR: 3D Gaussian Inverse Rendering…', listed on the profile) is also majority VR-lab work.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-beihang-1225",
+   "seed": "fe2435a1e50c",
+   "sample_hash": "35db8512c1553c5d"
+  },
+  {
+   "name": "张康宁",
+   "verdict": "pass",
+   "evidence": "schools/beihang/raw/school-captures.sqlite live soft.buaa.edu.cn/info/1016/2225.htm ('张康宁 教授… 2024年 美国加州大学戴维斯分校… [4] IE-GADCI…'); shi.buaa.edu.cn/zhangkangning lists no papers. DBLP 266/4362 (dblp-b12.json, 30 records) has this person's IE-GADCI and 'MRI Restoration Using Edge-Guided Adversarial Learning' as a small minority inside mostly SJTU LLM/recommendation work (plus Oxford ultrasound), so not bindable. schools/beihang/raw/openalex-sweep.sqlite: only A5101860068, a Shandong University photovoltaics namesake.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-beihang-1225",
+   "seed": "fe2435a1e50c",
+   "sample_hash": "35db8512c1553c5d"
+  },
+  {
+   "name": "徐红",
+   "verdict": "pass",
+   "evidence": "schools/beihang/raw/openalex-sweep.sqlite: Hong Xu variants are single or unrelated works (A5018093835 2017 Alzheimer's MRI, A5022420830 'Hong Li Xu' EEG, A5084983727 2025 segmentation, different ORCIDs); A5111641195 is 'Hong Xu Jiang', A5101419703 'Bing Hong XU'. cands-beihang.json: suffixed DBLP Hong Xu homes carry other affiliations in those read. Nothing ties any to this 副教授.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-beihang-1225",
+   "seed": "fe2435a1e50c",
+   "sample_hash": "35db8512c1553c5d"
+  },
+  {
+   "name": "申雪萍",
+   "verdict": "pass",
+   "evidence": "schools/beihang/raw/school-captures.sqlite live soft.buaa.edu.cn/info/1016/1991.htm (副教授; education and work history only, no publications). schools/beihang/raw/openalex-sweep.sqlite: no Xueping Shen / 申雪萍 authorship; cands-beihang.json has no DBLP home or OpenAlex id.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-beihang-1225",
+   "seed": "fe2435a1e50c",
+   "sample_hash": "35db8512c1553c5d"
+  },
+  {
+   "name": "葛声",
+   "verdict": "pass",
+   "evidence": "schools/beihang/raw/school-captures.sqlite live scse.buaa.edu.cn/info/1131/3230.htm (Beihang PhD 2001, 软件中间件/人工智能/复杂网络, no paper list). DBLP 39/461 (dblp-b12.json, 46 records) has a few likely theirs ('Single Sign-On Mechanism for ASP Pattern' 2004 with Tianyu Wo, Dianfu Ma) but is dominated by EEG/BCI namesake work, so not bindable. schools/beihang/raw/openalex-sweep.sqlite: A5108954855 has one 2018 Beihang CSE work (GARCH-VaR, with Jingyuan Wang, Chao Li) and ORCID 0000-0001-6152-1318; a web search did not identify that ORCID's owner, so not proven.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-beihang-1225",
+   "seed": "fe2435a1e50c",
+   "sample_hash": "35db8512c1553c5d"
+  },
+  {
+   "name": "邓永恒",
+   "verdict": "pass",
+   "evidence": "DBLP 251/2735 titles (dblp-b12.json) are federated learning/edge LLM with Ju Ren; schools/beihang/raw/openalex-sweep.sqlite: A5037386169 2026 CSVAR bylined 'Tsinghua University, Department of Computer Science'. Web search (scholar.google.com/citations?user=FFbX948AAAAJ, as summarized) shows Tsinghua, no Beihang; https://shi.buaa.edu.cn/dengyongheng/zh_CN/index.htm is not activated. No source read ties this person to the Beihang post.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer-beihang-1225",
+   "seed": "fe2435a1e50c",
+   "sample_hash": "35db8512c1553c5d"
+  }
+ ],
+ "reviewed_at": "2026-12-25T03:23:05Z"
+}

@@ -14861,8 +14861,19 @@
     }
   },
   "周彬": {
-    "no_identity": true,
-    "why_no_identity": "2026-12-25 (claude-s5-1222): Searched 'Bin Zhou'. Profile titles (GSV3D, GIR, fine-grained shape grouping, indoor-scene synthesis, garment modeling; scse/info/1131/3271.htm) sit in DBLP's undisambiguated 'Bin Zhou' 66/3973, not in any of Bin Zhou 0001-0007. OpenAlex A5103014592 (ORCID 0000-0003-2091-1090; 17 of 21 works are this VR-lab person but 4 are mining-vehicle/transportation works), A5050122606 and A5049016575 (ORCID of Bin Zhou 0007, School of Transportation) all mix this person with the transportation-school 周彬 (shi.buaa.edu.cn/zhoubin1), so none is clean. An identity exists but only inside pooled records; A5103014592 is the closest if a minority of strays is tolerable."
+    "source_owned_publication_review": {
+      "decision": "owned_per_work_only",
+      "reviewed_by": "claude-s5-1222",
+      "reviewed_on": "2026-12-25",
+      "evidence": [
+        {
+          "url": "https://scse.buaa.edu.cn/info/1131/3271.htm",
+          "sha256": "e78ca25e8efd5221c7606d37371663962e9b81dc5fea65e69ca2ad4ba3772ece",
+          "quote": "Ye Tao#, Jiawei Zhang, Yahao Shi, Dongqing Zou, Bin Zhou*. GSV3D: Gaussian Splatting-Based Geometric Distillation With Stable Video Diffusion for Single-Image 3D Object Generation. the 2025 IEEE/CVF International Conference on Computer Vision (ICCV 2025), pp.7751-7760, Honolulu, USA, October 9-25, 2025."
+        }
+      ],
+      "why": "Official SCSE profile (VR state key lab; 2014-2020 lecturer, 2020- associate professor) lists 代表性论文 with the literal credited name 'Bin Zhou'; 4 of them are 2016+. Scoped to these cited works only. In the Beihang OpenAlex sweep the 4 sit under four different author ids (A5135063323, A5050122606, A5049016575, A5103014592); A5103014592 also holds School of Transportation 周彬 works (railway signal light 2021, mining-vehicle localisation 2025), and A5050122606 and A5049016575 also mix in transportation work. The profile titles sit in DBLP's undisambiguated 'Bin Zhou' 66/3973. So no provider identity is bound. The independent identity audit (sonnet-reviewer-beihang-1225, 2026-12-25) failed the earlier no-identity hold; this per-work list is the fix."
+    }
   },
   "葛声": {
     "no_identity": true,
