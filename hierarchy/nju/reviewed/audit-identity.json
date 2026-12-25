@@ -2,7 +2,7 @@
  "school": "nju",
  "cls": "identity",
  "stage": "5",
- "drawn_at": "2026-12-24T23:41:21Z",
+ "drawn_at": "2026-12-25T00:04:33Z",
  "seed": "40a624d28c52",
  "n": 50,
  "worker": "claude-s5-1222",
@@ -20,9 +20,6 @@
   "范红军": "18a997dacf27930c",
   "刘向阳": "e3dde1a612f73e3b",
   "刘玲": "d214df97fba9f86f",
-  "张洁": "e074e87378d26510",
-  "张莉": "7a69f4e6d67eab3d",
-  "张杰": "2ff4fc0a698534a8",
   "欧阳帮森": "be479ad05b21f758",
   "赖辉源": "20151f36773bcccf",
   "宋宇航": "9c624be2b3d7b1e2"
@@ -34,9 +31,6 @@
   "刘向阳",
   "刘玲",
   "宋宇航",
-  "张杰",
-  "张洁",
-  "张莉",
   "徐家福",
   "朱怀宏",
   "欧阳帮森",
@@ -48,180 +42,153 @@
   "陈佩佩",
   "黄卫华"
  ],
- "sample_hash": "9a70c2f2c95ead82",
- "reviewer": "sonnet-reviewer-nju-1224",
+ "sample_hash": "e0d95115aef36900",
+ "reviewer": "sonnet-reviewer-nju-r2-1224",
  "verdicts": [
   {
    "name": "Jia Liu",
    "verdict": "pass",
-   "evidence": "https://cs.nju.edu.cn/cs_en/97/2a/c55070a628522/page.htm links http://cs.nju.edu.cn/liujia, which reads 'Jia Liu 刘佳'; https://cs.nju.edu.cn/58/6a/c2639a153706/page.htm (刘佳) gives the same homepage. Same person confirmed; that the 刘佳 row holds the DBLP id is taken from the audit note (census not opened).",
+   "evidence": "https://cs.nju.edu.cn/liujia/index.htm reads 'Jia Liu (刘佳)', NJU computer science, PhD NJU 2016, RFID/IoT; this matches https://cs.nju.edu.cn/cs_en/97/2a/c55070a628522/page.htm (associate professor, RFID, PhD 2016). The same-person claim holds; I did not check which id the '刘佳' row carries (DBLP not fetched).",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "Ming Li [NJU primary ed963214054d]",
    "verdict": "pass",
-   "evidence": "The 黎铭（教授） entry on https://ai.nju.edu.cn/people/list.htm redirects to https://ai.nju.edu.cn/lim/, Ming Li's LAMDA home page. Same person confirmed; that the 黎铭 row holds the DBLP id is taken from the audit note (census not opened).",
+   "evidence": "https://ai.nju.edu.cn/lim/ is Ming Li, LAMDA professor, PhD under Zhi-Hua Zhou, software mining; a web search result (X-MOL snippet) gives the same profile under 黎铭. The same-person claim holds; the binding on '黎铭' was not checked (DBLP not fetched).",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "Wei Wang",
    "verdict": "pass",
-   "evidence": "https://cs.nju.edu.cn/cs_en/94/9e/c55069a627870/page.htm and https://cs.nju.edu.cn/c9/52/c2639a51538/page.htm (王炜) both give the homepage cs.nju.edu.cn/ww and ww@nju.edu.cn. Same person confirmed; that the 王炜 row holds the DBLP id is taken from the audit note (census not opened).",
+   "evidence": "https://cs.nju.edu.cn/cs_en/94/9e/c55069a627870/page.htm and https://cs.nju.edu.cn/ww/ are Wei Wang (MS NJU 2000, PhD NUS 2008, device-free/ultrasound sensing); https://cs.nju.edu.cn/lands/research3.html and search results name 王炜 as the NJU supervisor for that ultrasound sensing work. The same-person claim holds; the binding on '王炜' was not checked (DBLP not fetched).",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "刘向阳",
-   "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Xiangyang Liu': one work, bylined Chinese Academy of Agricultural Sciences. A web search found no NJU computing page or papers for this person.",
-   "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "verdict": "fail",
+   "evidence": "https://keysoftlab.nju.edu.cn/1598/list.htm lists 刘向阳 (born 1974, Jilin Univ. and UT Austin degrees, formerly Michigan State, at NJU since 2012, networking/security, books 'Firewall Design and Analysis' and 'Hardware Based Packet Classification...'), i.e. Alex X. Liu. The local sweep has 45 NJU-affiliated records for 'Alex X. Liu', all author id A5008787905, 2016-2020, bylined State Key Laboratory for Novel Software Technology (e.g. doi 10.1145/2973750.2973764, 10.1109/infocom.2016.7524385); the row searched only 'Xiangyang Liu'.",
+   "fixed": true,
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "刘玲",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Ling Liu': chemistry, medicine, pharmacy and life-science bylines; no computer-science, software or AI byline seen for this name. A web search found nothing further.",
+   "evidence": "Local NJU sweep (name in both orders) 'Ling Liu': 11 NJU ids, all neurology/respiratory/clinical or chemistry authors (the CS-keyword hits are theoretical-chemistry affiliations); a web search for NJU CS/software 刘玲 found only namesakes elsewhere.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "宋宇航",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Yuhang Song': two 2024 works, both biology bylines. A web search found no NJU page or publication list for this person.",
+   "evidence": "Local NJU sweep (name in both orders) 'Yuhang Song': the only NJU id A5113385841 is life-sciences (plant/soil) work; two web searches found no NJU page or publications for 宋宇航.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
-  },
-  {
-   "name": "张杰",
-   "verdict": "fail",
-   "evidence": "https://ai.nju.edu.cn/zhangjie/ gives email zhangj_ai@nju.edu.cn and lists recent papers (spatial omics, Genome Biology, Genome Research). The sweep has SMOPCA (https://doi.org/10.1186/s13059-025-03576-9, author A5100436834) and kernel-bounded clustering (https://doi.org/10.1101/gr.278983.124, A5107932600), each with NJU School of AI bylines carrying that email, so papers attributable to this person exist. FIXED 2026-12-24 (claude-s5-1222): hold removed; the sweep ids are bound with this audit cited (why_openalex).",
-   "fixed": true,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
-   "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
-  },
-  {
-   "name": "张洁",
-   "verdict": "fail",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Jie Zhang': A5100640665 has NJU Dept. of Computer Science teaching papers 2019-2023 (https://doi.org/10.1109/iccse49874.2020.9201695, .9201623, .9201894) with co-authors Jin Ying, Tao Ye, Huang Daming and Zhang Li. https://cs.nju.edu.cn/1651/list.htm lists all of them as NJU CS staff, including 张洁（高级讲师）, and https://cs.nju.edu.cn/1692/ is the computing-basics teaching department matching the papers' subject. FIXED 2026-12-24 (claude-s5-1222): hold removed; the sweep ids are bound with this audit cited (why_openalex).",
-   "fixed": true,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
-   "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
-  },
-  {
-   "name": "张莉",
-   "verdict": "fail",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Li Zhang': NJU Dept. of Computer Science teaching papers https://doi.org/10.1109/iccse49874.2020.9201623, https://doi.org/10.1109/iccse49874.2020.9201695 (A5100418973) and https://doi.org/10.1007/978-981-99-2449-3_14, co-authored with Jin Ying, Zhang Jie, Tao Ye / Huang Daming. https://cs.nju.edu.cn/1651/list.htm lists 张莉（博士） alongside those colleagues. FIXED 2026-12-24 (claude-s5-1222): hold removed; the sweep ids are bound with this audit cited (why_openalex).",
-   "fixed": true,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
-   "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "徐家福",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Jiafu Xu' / 徐家福: no NJU-affiliated author of the name.",
+   "evidence": "Local NJU sweep (name in both orders) 'Jiafu Xu' / 'Chia-Fu Hsu': no records. A web search snippet shows a DBLP page (pid 80/5079, not fetched) with 'Jiafu Xu' papers from the 1990s up to 1997, all before the 2016-2026 window; nothing in-window was found.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "朱怀宏",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Huaihong Zhu' / 朱怀宏: no NJU-affiliated author of the name.",
+   "evidence": "Local NJU sweep (name in both orders) 'Huaihong Zhu': no records. I did no further web check.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "欧阳帮森",
    "verdict": "pass",
-   "evidence": "https://is.nju.edu.cn/oybs/main.htm counts 16 SCI papers but lists no titles, profile id or publication link; the sweep has no NJU author 'Bangsen Ouyang' and a web search found no paper under the name. Caveat: earlier (pre-NJU) papers evidently exist, but nothing read identifies an id or an NJU byline.",
+   "evidence": "Local NJU sweep (name in both orders) 'Bangsen Ouyang': no records. https://is.nju.edu.cn/oybs/main.htm reports 16 SCI papers (PolyU/UCAS background) but lists no titles; https://nano.nju.edu.cn/ front page does not name them, so no NJU-bylined paper or bindable id was shown.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "王冉",
    "verdict": "pass",
-   "evidence": "https://is.nju.edu.cn/wr/main.htm (BCI researcher, NYU/UCSF, names Nature, PNAS, Nature Machine Intelligence but lists no papers or id); no NJU sweep work under 'Ran Wang' is BCI. Caveat: one 2025 optics paper (https://doi.org/10.1364/ao.571020) bylines NJU School of Intelligence Science and Technology, but its topic and electronic-engineering co-authors do not tie it to this person.",
+   "evidence": "https://is.nju.edu.cn/wr/main.htm (BCI, NYU/UCSF) and https://scholar.google.com/citations?hl=en&user=MlYnbSoAAAAJ (Ran Wang, Nanjing University, nju.edu.cn verified) show this person's NYU-era papers (Nature Machine Intelligence 2024, PNAS 2023), but none I read has an NJU byline (PMC11649861, 2025, is NYU only) and the sweep's NJU 'Ran Wang' ids are NLP, materials, optics and clinical authors. Borderline: a pre-NJU identity exists on Scholar; no DBLP/OpenAlex id for it was established.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "范红军",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Hongjun Fan' / 范红军: no NJU-affiliated author of the name.",
+   "evidence": "Local NJU sweep (name in both orders) 'Hongjun Fan': no records. I did no further web check.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "费祥林",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Xianglin Fei' / 费祥林: no NJU-affiliated author of the name.",
+   "evidence": "Local NJU sweep (name in both orders) 'Xianglin Fei': one record, a 2026 Zhejiang University animal-science paper, none NJU. I did no further web check.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "赖辉源",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Huiyuan Lai' / 赖辉源: no NJU-affiliated author of the name. A web search found no page or paper for this person.",
+   "evidence": "Local NJU sweep (name in both orders) 'Huiyuan Lai': no records; a web search for 赖辉源 / Huiyuan Lai at NJU found no page or paper.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "金志权",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Zhiquan Jin' / 金志权: no NJU-affiliated author of the name.",
+   "evidence": "Local NJU sweep (name in both orders) 'Zhiquan Jin': no records; a web search for NJU 金志权 found no publication page.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "陈佩佩",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Peipei Chen': architecture/urban planning, life-science and neurology bylines only. A web search found no NJU computing page for this person.",
+   "evidence": "Local NJU sweep (name in both orders) 'Peipei Chen': 6 NJU ids in urban planning/architecture (including the one 'Urban AI' lab affiliation), life sciences and neurology; a web search found no NJU CS/software 陈佩佩.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   },
   {
    "name": "黄卫华",
    "verdict": "pass",
-   "evidence": "NJU sweep (read-only, order-free and Chinese raw names, NJU affiliation) for 'Weihua Huang' / 黄卫华: no NJU-affiliated author of the name.",
+   "evidence": "Local NJU sweep (name in both orders) 'Weihua Huang': 6 records, none NJU (Wuhan University chemistry/environment and others). I did no further web check.",
    "fixed": false,
-   "reviewed_by": "sonnet-reviewer-nju-1224",
+   "reviewed_by": "sonnet-reviewer-nju-r2-1224",
    "seed": "40a624d28c52",
-   "sample_hash": "9a70c2f2c95ead82"
+   "sample_hash": "e0d95115aef36900"
   }
  ],
- "reviewed_at": "2026-12-24T23:50:44Z"
+ "reviewed_at": "2026-12-25T00:14:56Z"
 }

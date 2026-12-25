@@ -10972,8 +10972,38 @@
   "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the Nanjing University OpenAlex sweep (every NJU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Hongjun Fan'. It has no Nanjing University author of the name; the stored census sources list the person only on old faculty or retiree lists. No paper is attributed."
  },
  "刘向阳": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the Nanjing University OpenAlex sweep (every NJU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Xiangyang Liu'. Its only author of the name is bylined Chinese Academy of Agricultural Sciences (a 2024 ecology work); none carries a computer-science byline. No paper is attributed."
+  "openalex": [
+   "https://openalex.org/A5008787905"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3016095375",
+    "sha256": "4ef1a64cf3493f6df3f331fc5e6aed9ff4327a518b98b8a03e76ba4248e9ec62",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Alex X. Liu | Nanjing University, Nanjing, China",
+    "observed": "2020-04-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/nju/raw/openalex-sweep.sqlite",
+    "source_year": 2020,
+    "source_page": 12
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5008787905 'Alex X. Liu', 45 Nanjing University works 2016-2020 in the sweep, e.g. 'Thresholded Monitoring in Distributed Data Streams' (2020) bylined Nanjing University, Nanjing, China. The identity audit of 2026-12-24 (round 2, reviewer sonnet-reviewer-nju-r2-1224) failed this row's earlier no_identity hold, which had searched only 'Xiangyang Liu'. The department's own profile of 刘向阳 (https://web.archive.org/web/20160801085226id_/http://cs.nju.edu.cn/c8/02/c2639a51202/page.htm, stored in school-captures.sqlite, sha256 59a77cb880948223af7aa0ec4a3f0e944198f8d73870a7df7c5bd958e4035c19) says the person is a professor in the Department of Computer Science and Technology who received the PhD from the University of Texas at Austin in 2006, was assistant and associate professor at Michigan State University's Department of Computer Science and Engineering 2006-2013, and works on networking and security; the 2016 profile (https://web.archive.org/web/20200503022200id_/https://cs.nju.edu.cn/58/07/c2639a153607/page.htm, sha256 3e8fed83691d5fae7009e20d505875e7df5d9f6176858260eec05b10d707f8ec) gives the personal homepage http://cs.nju.edu.cn/alexliu. The bound id's works are networking and security papers bylined the State Key Laboratory for Novel Software Technology, Nanjing University, some with a Michigan State co-affiliation, which matches that career.",
+  "aliases": [
+   "Alex X. Liu"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Alex X. Liu",
+   "why": "The census lists the person only as 刘向阳; the person publishes as 'Alex X. Liu' (the homepage path is /alexliu and the department profile gives the same career as the bound works), which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W3016095375",
+     "sha256": "4ef1a64cf3493f6df3f331fc5e6aed9ff4327a518b98b8a03e76ba4248e9ec62",
+     "quote": "Alex X. Liu | Nanjing University, Nanjing, China"
+    }
+   ]
+  }
  },
  "刘玲": {
   "no_identity": true,
