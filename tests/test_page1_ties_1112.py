@@ -194,6 +194,52 @@ def test_candidates_consider_every_pi_authorship():
     assert F.unaffiliated_pi_authorship({'authorships': [au('A2', raw=['x'])]}, {'A2'}) is None
 
 
+def test_sweep_pi_authorship_kinds():
+    """2026-12-24 (Cambridge stage 7): a sweep record whose copy lists no institution for the PI needs page 1 too, not only a
+    cross-affiliated one, because the build reads the sweep copy and ignores a fresher pi-works copy of the same work."""
+    def au(i, inst=(), raw=()):
+        return {'author': {'id': i}, 'institutions': list(inst), 'raw_affiliation_strings': list(raw)}
+    school = {'id': 'https://openalex.org/I1', 'lineage': ['https://openalex.org/I1'], 'type': 'education'}
+    company = {'id': 'https://openalex.org/I9', 'type': 'company'}
+    cross = {'authorships': [au('A1', [company]), au('S', [school])]}
+    assert F.sweep_pi_authorship(cross, {'A1'}, 'https://openalex.org/I1')[1] == 'cross'
+    bare = {'authorships': [au('S', [school], ['Department of Computer Science, University of Cambridge']), au('A1')]}
+    a, kind = F.sweep_pi_authorship(bare, {'A1'}, 'https://openalex.org/I1')
+    assert kind == 'unaffiliated' and a['author']['id'] == 'A1'
+    affiliated = {'authorships': [au('A1', [school])]}
+    assert F.sweep_pi_authorship(affiliated, {'A1'}, 'https://openalex.org/I1') == (None, None)
+
+
+def test_candidates_read_unaffiliated_sweep_arxiv_work_without_api(monkeypatch, tmp_path):
+    """The pi-works copy names the school (so the first loop skips it); the sweep copy does not: the sweep loop queues its arXiv page 1
+    and makes no OpenAlex request for this kind."""
+    import json
+    import sqlite3
+    import zlib
+    con = sqlite3.connect(':memory:')
+    con.execute('create table works (id text primary key, body blob)')
+    con.execute('create table pages (work text primary key, arxiv text, url text, status text, pdf_sha256 text, page1 blob, school_named int, quote text, fetched_at text)')
+    inst = {'id': 'https://openalex.org/' + F.INST['cambridge'], 'type': 'education'}
+    fresh = {'id': 'https://openalex.org/W1', 'doi': 'https://doi.org/10.48550/arxiv.2305.09060', 'title': 'T',
+             'authorships': [{'author': {'id': 'A1', 'display_name': 'Pietro Lio'}, 'institutions': [inst], 'raw_affiliation_strings': []}]}
+    con.execute('insert into works values (?,?)', (fresh['id'], zlib.compress(json.dumps(fresh).encode())))
+    stale = dict(fresh, authorships=[{'author': {'id': 'A1', 'display_name': 'Pietro Lio'}, 'institutions': [], 'raw_affiliation_strings': []}])
+    sweep = tmp_path / 'openalex-sweep.sqlite'
+    sc = sqlite3.connect(sweep)
+    sc.execute('create table pages (body blob)')
+    sc.execute('insert into pages values (?)', (zlib.compress(json.dumps([stale]).encode()),))
+    sc.commit()
+    monkeypatch.setattr(F, 'db', lambda school: con)
+    monkeypatch.setattr(F, 'read', lambda path: [dict(pi='Pietro Lio', names=['Pietro Lio'], oaAuthorIds=['A1'])])
+    monkeypatch.setattr(F, 'dblp_pages', lambda pis: {})
+    monkeypatch.setattr(F, 'local_pdfs', lambda school: {})
+    real = F.P.data
+    monkeypatch.setattr(F.P, 'data', lambda name, school=None, **kw: sweep if name == 'openalex-sweep.sqlite' else real(name, school, **kw))
+    monkeypatch.setattr(F.requests, 'get', lambda *a, **k: (_ for _ in ()).throw(AssertionError('no API call for unaffiliated sweep works')))
+    out = F.candidates('cambridge')
+    assert [(w, ax) for w, ax, _, _ in out] == [('https://openalex.org/W1', '2305.09060')]
+
+
 def test_numbered_unit_footnote_accepts_a_blank_line_after_the_marker():
     # ICML 2024 Chen/Kwok: pdftotext places the affiliation marker on its own line.
     page = ('Efficient Pareto Manifold Learning\nWeiyu Chen 1 James T. Kwok 1\n'

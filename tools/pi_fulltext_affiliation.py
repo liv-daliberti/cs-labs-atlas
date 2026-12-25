@@ -468,6 +468,19 @@ def cross_affiliated_pi_authorship(w, mine, inst_url):
                  and {i.get('type') for i in x['institutions']} <= CROSS_KINDS), None)
 
 
+def sweep_pi_authorship(w, mine, inst_url):
+    """(authorship, kind) of a sweep record that needs page 1, else (None, None). kind 'cross' (R-PAP-29): the PI is credited only to
+    non-university institutions; kind 'unaffiliated' (2026-12-24, Cambridge stage 7): the sweep's copy lists no institution for the PI.
+    The build reads the sweep copy of a work that is in the sweep and ignores the pi-works copy (pihier.identity), so a fresher pi-works
+    body that does name the school never helps. And `candidates` skips such a work because its pi-works body is affiliated.
+    Liò's arXiv preprints with Cambridge students stayed out of his lab for this reason."""
+    a = cross_affiliated_pi_authorship(w, mine, inst_url)
+    if a is not None:
+        return a, 'cross'
+    a = unaffiliated_pi_authorship(w, mine)
+    return (a, 'unaffiliated') if a is not None else (None, None)
+
+
 def candidates(school):
     """Works of the school's PIs whose PI authorship lists no institution (needs page 1): (work, arXiv id or None, name forms,
     local catalog PDF or None). Two kinds: (a) a work of one of the PI's anchored or reviewed OpenAlex author ids; (b) (R8,
@@ -524,7 +537,8 @@ def candidates(school):
                     loc = 'url:' + u; break
         if ax or loc:
             out.append((w['id'], ax, forms, loc))
-    # (R-PAP-29, 2026-11-18) cross-affiliated bylines of the sweep (works pi-works does not hold: Tambe's SAHELI paper): the sweep's records carry no locations,
+    # (R-PAP-29, 2026-11-18) cross-affiliated bylines of the sweep (works pi-works does not hold: Tambe's SAHELI paper), and (2026-12-24) unaffiliated PI
+    # authorships of the sweep (arXiv or local copy only): the sweep's records carry no locations,
     # so the arXiv id or open PDF comes from OpenAlex's singleton DOI lookup (free)
     seen = {r[0] for r in out}
     sweep = P.data('openalex-sweep.sqlite', school)
@@ -535,13 +549,16 @@ def candidates(school):
             for w in json.loads(zlib.decompress(b)):
                 if w['id'] in done or w['id'] in seen:
                     continue
-                a = cross_affiliated_pi_authorship(w, mine, inst_url)
+                a, kind = sweep_pi_authorship(w, mine, inst_url)
                 if a is None:
                     continue
                 forms = names_of.get((a.get('author') or {}).get('id'))
                 ax = arxiv_id(w); loc = None
                 doi = re.sub(r'^https?://(?:dx\.)?doi\.org/', '', w.get('doi') or '', flags=re.I).lower()
-                if not ax and doi:
+                if kind == 'unaffiliated':
+                    # no API lookup for this kind: page 1 only from the arXiv id or a local catalog copy
+                    loc = None if ax else (local.get(doi) or local.get(f"{school}_oa_{w['id'].rsplit('/', 1)[-1]}"))
+                elif not ax and doi:
                     try:
                         r = requests.get(f'https://api.openalex.org/works/doi:{doi}', params={'select': 'id,locations,primary_location,ids'}, headers={'User-Agent': UA}, timeout=60)
                         full = r.json() if r.status_code == 200 else {}
