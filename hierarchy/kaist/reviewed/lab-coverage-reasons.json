@@ -1,0 +1,86 @@
+{
+ "Hangjung Zo": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "2026-12-25 (claude-s5-1222): The build holds no dated listing year for the person (the census row comes from an undated profile), so no appointment window is placed. It ties 44 school-bylined works to the bound identity, dated 2016-2026 (2016: 8, 2017: 4, 2018: 1, 2019: 5, 2020: 3, 2021: 3, 2022: 1, 2023: 3, 2024: 2, 2025: 4, 2026: 10); under the appointment-window rule none is a lab paper until a dated appointment source places the person's years.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "built pis.json funnel (/n/fs/resemble/homogenizing-science/schools/kaist/tmp/s5z-1224/school-data/kaist/derived/pis.json)"
+   ]
+  }
+ },
+ "가현욱": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "2026-12-25 (claude-s5-1222): The build holds no dated listing year for the person (the census row comes from an undated profile), so no appointment window is placed. It ties 12 school-bylined works to the bound identity, dated 2019-2026 (2019: 1, 2021: 1, 2023: 1, 2024: 1, 2025: 2, 2026: 6); under the appointment-window rule none is a lab paper until a dated appointment source places the person's years.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "built pis.json funnel (/n/fs/resemble/homogenizing-science/schools/kaist/tmp/s5z-1224/school-data/kaist/derived/pis.json)"
+   ]
+  }
+ },
+ "김우준": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "2026-12-25 (claude-s5-1222): The person is listed only in 2026 (https://airs.kaist.ac.kr/ (2026)), and no dated appointment period covers other years. The build ties 7 school-bylined works to the bound identity, dated 2019-2023 (2019: 1, 2020: 1, 2021: 1, 2022: 1, 2023: 3); none falls in a listed year, so under the appointment-window rule none is a lab paper. A dated appointment source for the earlier years would admit them.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://airs.kaist.ac.kr/",
+    "built pis.json funnel (/n/fs/resemble/homogenizing-science/schools/kaist/tmp/s5z-1224/school-data/kaist/derived/pis.json)"
+   ]
+  }
+ },
+ "이병욱": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "2026-12-25 (claude-s5-1222): The build holds no dated listing year for the person (the census row comes from an undated profile), so no appointment window is placed. It ties 5 school-bylined works to the bound identity, dated 2016-2026 (2016: 1, 2018: 1, 2019: 1, 2022: 1, 2026: 1); under the appointment-window rule none is a lab paper until a dated appointment source places the person's years.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "built pis.json funnel (/n/fs/resemble/homogenizing-science/schools/kaist/tmp/s5z-1224/school-data/kaist/derived/pis.json)"
+   ]
+  }
+ },
+ "KwangMoo Choe": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "2026-12-25 (claude-s5-1222): The person is listed 2016-2024 on the CS lists (as emeritus). The bound DBLP record c/KwangMooChoe holds 37 works dated 1997-2013, and the KAIST OpenAlex sweep holds no KAIST-bylined work of the person in 2016-2024; no paper falls inside the listed years.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://dblp.org/pid/c/KwangMooChoe (stored DBLP dump record; not fetched)",
+    "schools/kaist/raw/openalex-sweep.sqlite (snapshot 2026-10-14)"
+   ]
+  }
+ },
+ "김경민": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "2026-12-25 (claude-s5-1222): The person is first listed in the 2026-09 School of Computing faculty list (https://web.archive.org/web/20260926102412id_/https://cs.kaist.ac.kr/people/faculty). The reviewed owned publication list (hierarchy/kaist/reviewed/pi-publication-lists.json, 17 works) holds 7 works dated 2026, but none of them, nor any other work of the list, is in the stored KAIST OpenAlex sweep, so no KAIST-bylined paper of the listed year can be attributed yet; earlier works predate the appointment.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://web.archive.org/web/20260926102412id_/https://cs.kaist.ac.kr/people/faculty",
+    "hierarchy/kaist/reviewed/pi-publication-lists.json",
+    "schools/kaist/raw/openalex-sweep.sqlite (snapshot 2026-10-14)"
+   ]
+  }
+ },
+ "김혁": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "2026-12-25 (claude-s5-1222): The person's reviewed period starts 2026-09-26 (School of Computing faculty list https://web.archive.org/web/20260926102412id_/https://cs.kaist.ac.kr/people/faculty; own site: Assistant Professor starting Fall 2026). The reviewed owned publication list (hierarchy/kaist/reviewed/pi-publication-lists.json, 10 works) has one 2026 paper (two entries), which is not in the stored KAIST OpenAlex sweep; earlier works predate the appointment. No KAIST-bylined paper inside the period can be attributed yet.",
+   "reviewed_at": "2026-12-22",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://web.archive.org/web/20260926102412id_/https://cs.kaist.ac.kr/people/faculty",
+    "https://hyeok.me",
+    "hierarchy/kaist/reviewed/pi-publication-lists.json",
+    "schools/kaist/raw/openalex-sweep.sqlite (snapshot 2026-10-14)"
+   ]
+  }
+ }
+}
