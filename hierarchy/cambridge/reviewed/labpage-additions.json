@@ -1,0 +1,3586 @@
+{
+ "school": "cambridge",
+ "generated_at": "2026-12-25T06:24:13+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [],
+ "papers": [
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:133cd30eef6cdcdf4abab93650b89a340565dc72",
+   "title": "Evaluating AI agents on the IUCN Red List assessor exam: Tradeoffs and opportunities for AI assistants in extinction risk assessments",
+   "year": 2026,
+   "doi": "10.32942/x2870h",
+   "venue": "EcoEvoRxiv",
+   "byline": [
+    "Shane Weisz",
+    "Michael Dales",
+    "Sadiq Jaffer",
+    "Steven Bachman",
+    "Anil Madhavapeddy"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7225169826",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: Department of Computer Science and Technology , University of Cambridge , Cambridge , United Kingdom"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "Department of Computer Science and Technology , University of Cambridge , Cambridge , United Kingdom"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225169826",
+     "authorships": [
+      {
+       "raw_author_name": "Shane Weisz",
+       "author": {
+        "id": "https://openalex.org/A5093330839"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Technology , University of Cambridge , Cambridge , United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Michael Dales",
+       "author": {
+        "id": "https://openalex.org/A5000123977"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Technology , University of Cambridge , Cambridge , United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Sadiq Jaffer",
+       "author": {
+        "id": "https://openalex.org/A5011733309"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Technology , University of Cambridge , Cambridge , United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Steven Bachman",
+       "author": {
+        "id": "https://openalex.org/A5080092478"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I2799614521",
+         "display_name": "Royal Botanic Gardens, Kew",
+         "lineage": [
+          "https://openalex.org/I2799614521"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Royal Botanic Gardens , Kew , Richmond , Surrey , United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Anil Madhavapeddy",
+       "author": {
+        "id": "https://openalex.org/A5004447568"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Technology , University of Cambridge , Cambridge , United Kingdom"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "Evaluating AI agents on the IUCN Red List assessor exam: Tradeoffs and opportunities for AI assistants in extinction risk assessments Nov 2026 Shane Weisz , Michael Dales , Sadiq Jaffer , Steven Bachman , and Anil Madhavapeddy . Working paper at EcoEvoRxiv . Nov 2026 DOI BIB PDF URL (ecoevorxiv.org)",
+     "listed_title": "Evaluating AI agents on the IUCN Red List assessor exam: Tradeoffs and opportunities for AI assistants in extinction risk assessments",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "7919a3dbfd19d9b4"
+  },
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:0fc4a05e347acd5fc770468b08d764c5d97f4296",
+   "title": "Forecasting Earth Surface Change in Embedding Space",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2611.02211",
+   "venue": "arXiv",
+   "byline": [
+    "Li, Jingtao",
+    "Jaffer, Sadiq",
+    "Madhavapeddy, Anil",
+    "Sousa, Pedro",
+    "Ortiz, Anthony",
+    "Gao, Kyle",
+    "Feng, Zhengpeng",
+    "Zhong, Yanfei",
+    "White, Kevin",
+    "Keshav, Srinivasan"
+   ],
+   "arxiv": "2611.02211",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7225163929",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: Department of Computer Science , University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "Department of Computer Science , University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225163929",
+     "authorships": [
+      {
+       "raw_author_name": "Li, Jingtao",
+       "author": {
+        "id": "https://openalex.org/A5136478611"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science , University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Jaffer, Sadiq",
+       "author": {
+        "id": "https://openalex.org/A5011733309"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science , University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Madhavapeddy, Anil",
+       "author": {
+        "id": "https://openalex.org/A5004447568"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science , University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Sousa, Pedro",
+       "author": {
+        "id": "https://openalex.org/A5113280020"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science , University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Ortiz, Anthony",
+       "author": {
+        "id": "https://openalex.org/A5101621929"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "Microsoft AI for Good Research Lab"
+       ]
+      },
+      {
+       "raw_author_name": "Gao, Kyle",
+       "author": {
+        "id": "https://openalex.org/A5080492904"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I9927081",
+         "display_name": "Aalto University",
+         "lineage": [
+          "https://openalex.org/I9927081"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Aalto University"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Zhengpeng",
+       "author": {
+        "id": "https://openalex.org/A5057115596"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science , University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Zhong, Yanfei",
+       "author": {
+        "id": "https://openalex.org/A5100754351"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Wuhan University"
+       ]
+      },
+      {
+       "raw_author_name": "White, Kevin",
+       "author": {
+        "id": "https://openalex.org/A5126699303"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "Microsoft AI for Good Research Lab"
+       ]
+      },
+      {
+       "raw_author_name": "Keshav, Srinivasan",
+       "author": {
+        "id": "https://openalex.org/A5090054353"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science , University of Cambridge"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "Forecasting Earth Surface Change in Embedding Space Nov 2026 Jingtao Li , Sadiq Jaffer , Anil Madhavapeddy , Pedro Sousa , Anthony Ortiz , Kyle Gao , Frank Feng , Yanfei Zhong , Kevin White , and Srinivasan Keshav . Working paper at arXiv . Nov 2026 DOI BIB URL (arxiv.org)",
+     "listed_title": "Forecasting Earth Surface Change in Embedding Space",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "ac4785cf52929df8"
+  },
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:160fddb4bb247ed3f8c773cf80d3ce6647f2361d",
+   "title": "TESSERA: Temporal Embeddings of Surface Spectra for Earth Representation and Analysis",
+   "year": 2026,
+   "doi": "10.1109/cvpr54509.2026.03248",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "byline": [
+    "Zhengpeng Feng",
+    "Clement Atzberger",
+    "Sadiq Jaffer",
+    "Jovana Knezevic",
+    "Silja Sormunen",
+    "Robin Young",
+    "Madeline C. Lisaius",
+    "Markus Immitzer",
+    "Toby Jackson",
+    "James Ball",
+    "David A. Coomes",
+    "Anil Madhavapeddy",
+    "Andrew Blake",
+    "Srinivasan Keshav"
+   ],
+   "arxiv": "2506.20380",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4414691205",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4414691205",
+     "authorships": [
+      {
+       "raw_author_name": "Zhengpeng Feng",
+       "author": {
+        "id": "https://openalex.org/A5057115596"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Clement Atzberger",
+       "author": {
+        "id": "https://openalex.org/A5014728233"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "DClimate Labs"
+       ]
+      },
+      {
+       "raw_author_name": "Sadiq Jaffer",
+       "author": {
+        "id": "https://openalex.org/A5011733309"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Jovana Knezevic",
+       "author": {
+        "id": "https://openalex.org/A5124144464"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Silja Sormunen",
+       "author": {
+        "id": "https://openalex.org/A5119791813"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I9927081",
+         "display_name": "Aalto University",
+         "lineage": [
+          "https://openalex.org/I9927081"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Aalto University"
+       ]
+      },
+      {
+       "raw_author_name": "Robin Young",
+       "author": {
+        "id": "https://openalex.org/A5144069463"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Madeline C. Lisaius",
+       "author": {
+        "id": "https://openalex.org/A5067655956"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Markus Immitzer",
+       "author": {
+        "id": "https://openalex.org/A5060846410"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "DClimate Labs"
+       ]
+      },
+      {
+       "raw_author_name": "Toby Jackson",
+       "author": {
+        "id": "https://openalex.org/A5081692824"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I36234482",
+         "display_name": "University of Bristol",
+         "lineage": [
+          "https://openalex.org/I36234482"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Bristol"
+       ]
+      },
+      {
+       "raw_author_name": "James Ball",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "David A. Coomes",
+       "author": {
+        "id": "https://openalex.org/A5089619012"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Anil Madhavapeddy",
+       "author": {
+        "id": "https://openalex.org/A5004447568"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Andrew Blake",
+       "author": {
+        "id": "https://openalex.org/A5166020615"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Srinivasan Keshav",
+       "author": {
+        "id": "https://openalex.org/A5123820041"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "TESSERA: Temporal Embeddings of Surface Spectra for Earth Representation and Analysis Jun 2026 Frank Feng , Clement Atzberger , Sadiq Jaffer , Jovana Knezevic , Silja Sormunen , Robin Young , Madeline Lisaius , Markus Immitzer , Toby Jackson , James G. C. Ball , David Coomes , Anil Madhavapeddy , Andrew Blake , and Srinivasan Keshav . Paper in the Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) . Jun 2026 DOI BIB PDF URL (openaccess.thecvf.com)",
+     "listed_title": "TESSERA: Temporal Embeddings of Surface Spectra for Earth Representation and Analysis",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "f63bfaa82e8a293b"
+  },
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:8fc78ee6237c44ed7e08f0e295878f59d119f4b0",
+   "title": "An Architecture for Spatial Networking",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2507.22687",
+   "venue": "arXiv",
+   "byline": [
+    "Millar, Josh",
+    "Gibb, Ryan",
+    "Ang, Roy",
+    "Haddadi, Hamed",
+    "Madhavapeddy, Anil"
+   ],
+   "arxiv": "2507.22687",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4414812764",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4414812764",
+     "authorships": [
+      {
+       "raw_author_name": "Millar, Josh",
+       "author": {
+        "id": "https://openalex.org/A5101820209"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I47508984",
+         "display_name": "Imperial College London",
+         "lineage": [
+          "https://openalex.org/I47508984"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Imperial College London"
+       ]
+      },
+      {
+       "raw_author_name": "Gibb, Ryan",
+       "author": {
+        "id": "https://openalex.org/A5016751718"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Ang, Roy",
+       "author": {
+        "id": "https://openalex.org/A5119842028"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Haddadi, Hamed",
+       "author": {
+        "id": "https://openalex.org/A5043326652"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I47508984",
+         "display_name": "Imperial College London",
+         "lineage": [
+          "https://openalex.org/I47508984"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Imperial College London"
+       ]
+      },
+      {
+       "raw_author_name": "Madhavapeddy, Anil",
+       "author": {
+        "id": "https://openalex.org/A5004447568"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "An Architecture for Spatial Networking Oct 2025 Josh Millar , Ryan Gibb , Roy Ang , Hamed Haddadi , and Anil Madhavapeddy . Working paper at arXiv . Oct 2025 DOI BIB PDF URL (arxiv.org) O",
+     "listed_title": "An Architecture for Spatial Networking",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "8371d61745e2ae3a"
+  },
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:cf4d9203c3fd51570499f6a301aaf899829adbb8",
+   "title": "Airborne assessment uncovers socioeconomic stratification of urban nature in England",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2510.13861",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "2510.13861",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "marker",
+    "quotes": [
+     "Anil Madhavapeddy2",
+     "2 Department of Computer Science and Technology, University of Cambridge, Street, Cambridge,"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2510/2510.13861v1.pdf",
+    "pdf_sha256": "9696eb8e11fdb51ef2f8a6c8641246bba27d9da6a60bebb950a273980d6fdcd0",
+    "step": "arxiv",
+    "match": "entry_link",
+    "appointment": {
+     "listing": 2025
+    },
+    "arxiv": "2510.13861",
+    "page1_text_variant": "markers_split",
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "Airborne assessment uncovers socioeconomic stratification of urban nature in England Oct 2025 Andres Zuñiga-Gonzalez , Anil Madhavapeddy , and Ronita Bardhan . Working paper at arXiv . Oct 2025 DOI BIB PDF URL (arxiv.org)",
+     "listed_title": "Airborne assessment uncovers socioeconomic stratification of urban nature in England",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "56f3b65e6d33384b",
+   "title_basis": "page1_verified_title"
+  },
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:e8fa47d6a534a67654dd528c96087de9a4b6aa73",
+   "title": "What if we could hot swap our Biometrics?",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2509.17962",
+   "venue": "arXiv",
+   "byline": [
+    "Crowcroft, Jon",
+    "Madhavapeddy, Anil",
+    "Hicks, Chris",
+    "Mortier, Richard",
+    "Mavroudis, Vasilios"
+   ],
+   "arxiv": "2509.17962",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4415250973",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge Cambridge , England , UK"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge Cambridge , England , UK"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4415250973",
+     "authorships": [
+      {
+       "raw_author_name": "Crowcroft, Jon",
+       "author": {
+        "id": "https://openalex.org/A5062093738"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge Cambridge , England , UK"
+       ]
+      },
+      {
+       "raw_author_name": "Madhavapeddy, Anil",
+       "author": {
+        "id": "https://openalex.org/A5004447568"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge Cambridge , England , UK"
+       ]
+      },
+      {
+       "raw_author_name": "Hicks, Chris",
+       "author": {
+        "id": "https://openalex.org/A5080048241"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210128584",
+         "display_name": "The Alan Turing Institute",
+         "lineage": [
+          "https://openalex.org/I4210128584"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Turing Institute London , England , UK"
+       ]
+      },
+      {
+       "raw_author_name": "Mortier, Richard",
+       "author": {
+        "id": "https://openalex.org/A5043629070"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge Cambridge , England , UK"
+       ]
+      },
+      {
+       "raw_author_name": "Mavroudis, Vasilios",
+       "author": {
+        "id": "https://openalex.org/A5008006072"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210128584",
+         "display_name": "The Alan Turing Institute",
+         "lineage": [
+          "https://openalex.org/I4210128584"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Turing Institute London , England , UK"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "What if we could hot swap our Biometrics? Sep 2025 Jon Crowcroft , Anil Madhavapeddy , Chris Hicks , Richard Mortier , and Vasilios Mavroudis . Working paper at arXiv . Sep 2025 DOI BIB PDF URL (arxiv.org)",
+     "listed_title": "What if we could hot swap our Biometrics?",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "917b4bcf2ee31ba7"
+  },
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:6478947d6d457543d05887e6a4f3db1d877dd783",
+   "title": "Emission Impossible: privacy-preserving carbon emissions claims",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2506.16347",
+   "venue": "arXiv",
+   "byline": [
+    "Man, Jessica",
+    "Jaffer, Sadiq",
+    "Ferris, Patrick",
+    "Kleppmann, Martin",
+    "Madhavapeddy, Anil"
+   ],
+   "arxiv": "2506.16347",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4415058631",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "Department of Computer Science & Technology , Cambridge , UK"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4415058631",
+     "authorships": [
+      {
+       "raw_author_name": "Man, Jessica",
+       "author": {
+        "id": "https://openalex.org/A5113157162"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science & Technology , Cambridge , UK"
+       ]
+      },
+      {
+       "raw_author_name": "Jaffer, Sadiq",
+       "author": {
+        "id": "https://openalex.org/A5011733309"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science & Technology , Cambridge , UK"
+       ]
+      },
+      {
+       "raw_author_name": "Ferris, Patrick",
+       "author": {
+        "id": "https://openalex.org/A5140967693"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science & Technology , Cambridge , UK"
+       ]
+      },
+      {
+       "raw_author_name": "Kleppmann, Martin",
+       "author": {
+        "id": "https://openalex.org/A5083870363"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science & Technology , Cambridge , UK"
+       ]
+      },
+      {
+       "raw_author_name": "Madhavapeddy, Anil",
+       "author": {
+        "id": "https://openalex.org/A5004447568"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science & Technology , Cambridge , UK"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "Emission Impossible: privacy-preserving carbon emissions claims Jun 2025 Jessica Man , Sadiq Jaffer , Patrick Ferris , Martin Kleppmann , and Anil Madhavapeddy . Working paper at arXiv . Jun 2025 DOI BIB PDF URL (arxiv.org)",
+     "listed_title": "Emission Impossible: privacy-preserving carbon emissions claims",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "87abec12963a4505"
+  },
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:fd6f84753c1666627b1a19360099270e12cf7857",
+   "title": "Solving Package Management via Hypergraph Dependency Resolution",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2506.10803",
+   "venue": "arXiv",
+   "byline": [
+    "Gibb, Ryan",
+    "Ferris, Patrick",
+    "Allsopp, David",
+    "Dales, Michael Winston",
+    "Elvers, Mark",
+    "Gazagnaire, Thomas",
+    "Jaffer, Sadiq",
+    "Leonard, Thomas",
+    "Ludlam, Jon",
+    "Madhavapeddy, Anil"
+   ],
+   "arxiv": "2506.10803",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "near",
+    "quotes": [
+     "ANIL MADHAVAPEDDY∗ , University of Cambridge"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.10803v1.pdf",
+    "pdf_sha256": "0df639aa9cb612db9aa9fe046d90a85b17c9850a7b5cb0875189ef98017f7c5d",
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4417356761",
+    "appointment": {
+     "listing": 2025
+    },
+    "arxiv": "2506.10803",
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "Solving Package Management via Hypergraph Dependency Resolution Jun 2025 Ryan Gibb , Patrick Ferris , David Allsopp , Michael Dales , Mark Elvers , Thomas Gazagnaire , Sadiq Jaffer , Thomas Leonard , Jon Ludlam , and Anil Madhavapeddy . Working paper at arXiv . Jun 2025 DOI BIB PDF URL (arxiv.org) O",
+     "listed_title": "Solving Package Management via Hypergraph Dependency Resolution",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "fc11a66198d78deb"
+  },
+  {
+   "pi": "Anil Madhavapeddy",
+   "key": "labpage:6deda5e39561da1764d7974225afda3772e1ad3a",
+   "title": "Energy-Aware Deep Learning on Resource-Constrained Hardware",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2505.12523",
+   "venue": "arXiv",
+   "byline": [
+    "Millar, Josh",
+    "Haddadi, Hamed",
+    "Madhavapeddy, Anil"
+   ],
+   "arxiv": "2505.12523",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4417301011",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4417301011",
+     "authorships": [
+      {
+       "raw_author_name": "Millar, Josh",
+       "author": {
+        "id": "https://openalex.org/A5101820209"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I47508984",
+         "display_name": "Imperial College London",
+         "lineage": [
+          "https://openalex.org/I47508984"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Imperial College London"
+       ]
+      },
+      {
+       "raw_author_name": "Haddadi, Hamed",
+       "author": {
+        "id": "https://openalex.org/A5043326652"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I47508984",
+         "display_name": "Imperial College London",
+         "lineage": [
+          "https://openalex.org/I47508984"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Imperial College London"
+       ]
+      },
+      {
+       "raw_author_name": "Madhavapeddy, Anil",
+       "author": {
+        "id": "https://openalex.org/A5004447568"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://anil.recoil.org/papers",
+     "capture_url": null,
+     "sha256": "a53dea2729cd999f6ae49cea94c9f730782317a813fc920686d3186b7201fa62",
+     "quote": "Energy-Aware Deep Learning on Resource-Constrained Hardware May 2025 Josh Millar , Hamed Haddadi , and Anil Madhavapeddy . Working paper at arXiv . May 2025 DOI BIB PDF URL (arxiv.org)",
+     "listed_title": "Energy-Aware Deep Learning on Resource-Constrained Hardware",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "77581fbfd1e9bda2"
+  },
+  {
+   "pi": "Andreas Vlachos",
+   "key": "labpage:4efd499aaa075feec17d632b151d3bce07bceb44",
+   "title": "TimelineAgent: An LLM-based Framework for Query-Centric Event Timeline Extraction Across Multiple Documents",
+   "year": 2026,
+   "doi": "10.18653/2026.emnlp-main.2328",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "byline": [
+    "Qingkai Min",
+    "Yunxin Bao",
+    "Yifeng Lu",
+    "Zhenyu Feng",
+    "Yulong Chen",
+    "Andreas Vlachos",
+    "Yue Zhang"
+   ],
+   "arxiv": "2610.25733",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7222995291",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7222995291",
+     "authorships": [
+      {
+       "raw_author_name": "Qingkai Min",
+       "author": {
+        "id": "https://openalex.org/A5036432162"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I3133055985",
+         "display_name": "Westlake University",
+         "lineage": [
+          "https://openalex.org/I3133055985"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Engineering , Westlake University",
+        "Zhejiang University"
+       ]
+      },
+      {
+       "raw_author_name": "Yunxin Bao",
+       "author": {
+        "id": "https://openalex.org/A5139590904"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Zhejiang University"
+       ]
+      },
+      {
+       "raw_author_name": "Yifeng Lu",
+       "author": {
+        "id": "https://openalex.org/A5159137953"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I3133055985",
+         "display_name": "Westlake University",
+         "lineage": [
+          "https://openalex.org/I3133055985"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute of Advanced Technology , Westlake Institute for Advanced Study",
+        "School of Engineering , Westlake University"
+       ]
+      },
+      {
+       "raw_author_name": "Zhenyu Feng",
+       "author": {
+        "id": "https://openalex.org/A5068459866"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I91712215",
+         "display_name": "Saarland University",
+         "lineage": [
+          "https://openalex.org/I91712215"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Universität des Saarlandes"
+       ]
+      },
+      {
+       "raw_author_name": "Yulong Chen",
+       "author": {
+        "id": "https://openalex.org/A5159152259"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I195460627",
+         "display_name": "University of Aberdeen",
+         "lineage": [
+          "https://openalex.org/I195460627"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Aberdeen",
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Andreas Vlachos",
+       "author": {
+        "id": "https://openalex.org/A5067943980"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Yue Zhang",
+       "author": {
+        "id": "https://openalex.org/A5100333729"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I3133055985",
+         "display_name": "Westlake University",
+         "lineage": [
+          "https://openalex.org/I3133055985"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute of Advanced Technology , Westlake Institute for Advanced Study",
+        "School of Engineering , Westlake University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://andreasvlachos.github.io//publications/",
+     "capture_url": null,
+     "sha256": "7a86fda4380c4b0df7a478eab9a59766f670aeb66ef4212f111afe3203415fbd",
+     "quote": "TimelineAgent: An LLM-based Framework for Query-Centric Event Timeline Extraction Across Multiple Documents , Qingkai Min, Yunxin Bao, Yifeng Lu, Zhenyu Feng, Yulong Chen, Andreas Vlachos, Yue Zhang, Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing acl bib arxiv",
+     "listed_title": "TimelineAgent: An LLM-based Framework for Query-Centric Event Timeline Extraction Across Multiple Documents",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "e82cba138ed1929f"
+  },
+  {
+   "pi": "Andreas Vlachos",
+   "key": "labpage:c5f14139fadca0bc66673a460377b049ed969a37",
+   "title": "Evaluating the Semantic Specificity of Representation Steering in Language Models",
+   "year": 2026,
+   "doi": "10.18653/2026.findings-emnlp.562",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "byline": [
+    "Moy Yuan",
+    "Andreas Vlachos"
+   ],
+   "arxiv": "2608.29431",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7204907709",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7204907709",
+     "authorships": [
+      {
+       "raw_author_name": "Moy Yuan",
+       "author": {
+        "id": "https://openalex.org/A5020881253"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Andreas Vlachos",
+       "author": {
+        "id": "https://openalex.org/A5067943980"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://andreasvlachos.github.io//publications/",
+     "capture_url": null,
+     "sha256": "7a86fda4380c4b0df7a478eab9a59766f670aeb66ef4212f111afe3203415fbd",
+     "quote": "Evaluating the Semantic Specificity of Representation Steering in Language Models . Zhangdie Yuan, Andreas Vlachos, Findings of the 2026 Conference on Empirical Methods in Natural Language Processing acl bib arxiv",
+     "listed_title": "Evaluating the Semantic Specificity of Representation Steering in Language Models",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "2cf565f105cb9d1f"
+  },
+  {
+   "pi": "Andreas Vlachos",
+   "key": "labpage:9bf54fb0365fbf42f5a990ab1cce9875d0747fec",
+   "title": "Demystifying Multi-Agent Debate: The Role of Confidence and Diversity",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2601.19921",
+   "venue": "arXiv (Cornell University)",
+   "byline": [
+    "Zhu, Xiaochen",
+    "Zhang, Caiqi",
+    "Chi, Yizhou",
+    "Stafford, Tom",
+    "Collier, Nigel",
+    "Vlachos, Andreas"
+   ],
+   "arxiv": "2601.19921",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "near",
+    "quotes": [
+     "Andreas Vlachos University of Cambridge"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2601/2601.19921v1.pdf",
+    "pdf_sha256": "850799281cb5ab5904f9cffa087fa9752052e497ddef47031132cd3e9bccaacf",
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7126106259",
+    "appointment": {
+     "listing": 2026
+    },
+    "arxiv": "2601.19921",
+    "labpage": {
+     "url": "https://andreasvlachos.github.io//publications/",
+     "capture_url": null,
+     "sha256": "7a86fda4380c4b0df7a478eab9a59766f670aeb66ef4212f111afe3203415fbd",
+     "quote": "Demystifying Multi-Agent Debate: The Role of Confidence and Diversity , Xiaochen Zhu, Caiqi Zhang, Tom Stafford, Nigel Collier, Andreas Vlachos, Findings of the 64th Annual Meeting of the Association for Computational Linguistics acl bib arxiv",
+     "listed_title": "Demystifying Multi-Agent Debate: The Role of Confidence and Diversity",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "6db6e2dbeada9afa"
+  },
+  {
+   "pi": "Andreas Vlachos",
+   "key": "labpage:9c844ae2efd8e9e262a58503c26fc4bc903d71fd",
+   "title": "Uncertainty Quantification for Evaluating Machine Translation Bias",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2507.18338",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "2507.18338",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "near",
+    "quotes": [
+     "Andreas Vlachos University of Cambridge"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2507/2507.18338v1.pdf",
+    "pdf_sha256": "605848f17de8a42e99391cef26460f798e002cfd5a2a20a3c326bdaa2b59f298",
+    "step": "arxiv",
+    "match": "entry_link",
+    "appointment": {
+     "listing": 2025
+    },
+    "arxiv": "2507.18338",
+    "labpage": {
+     "url": "https://andreasvlachos.github.io//publications/",
+     "capture_url": null,
+     "sha256": "7a86fda4380c4b0df7a478eab9a59766f670aeb66ef4212f111afe3203415fbd",
+     "quote": "Uncertainty Quantification for Evaluating Machine Translation Bias , Ieva Raminta Staliūnaitė, Julius Cheng, Andreas Vlachos, Findings of the 19th Conference of the European Chapter of the Association for Computational Linguistics arxiv acl bib",
+     "listed_title": "Uncertainty Quantification for Evaluating Machine Translation Bias",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "ad0cf28486a3652d",
+   "title_basis": "page1_verified_title"
+  },
+  {
+   "pi": "Andreas Vlachos",
+   "key": "labpage:69d6e2a7bd7a5e35e463b9cf98132542c871c176",
+   "title": "FOReCAst: The Future Outcome Reasoning and Confidence Assessment Benchmark",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2502.19676",
+   "venue": "arXiv",
+   "byline": [
+    "Yuan, Zhangdie",
+    "Ding, Zifeng",
+    "Vlachos, Andreas"
+   ],
+   "arxiv": "2502.19676",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4414626256",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4414626256",
+     "authorships": [
+      {
+       "raw_author_name": "Yuan, Zhangdie",
+       "author": {
+        "id": "https://openalex.org/A5020881253"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Ding, Zifeng",
+       "author": {
+        "id": "https://openalex.org/A5077866696"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Vlachos, Andreas",
+       "author": {
+        "id": "https://openalex.org/A5067943980"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://andreasvlachos.github.io//publications/",
+     "capture_url": null,
+     "sha256": "7a86fda4380c4b0df7a478eab9a59766f670aeb66ef4212f111afe3203415fbd",
+     "quote": "FOReCAst: The Future Outcome Reasoning and Confidence Assessment Benchmark , Zhangdie Yuan, Zifeng Ding, Andreas Vlachos, Proceedings of the 39th Conference on Neural Information Processing Systems Datasets and Benchmarks Track arxiv",
+     "listed_title": "FOReCAst: The Future Outcome Reasoning and Confidence Assessment Benchmark",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "63e7a4bbc844137c"
+  },
+  {
+   "pi": "Andreas Vlachos",
+   "key": "labpage:947284122e7ffdd27c34a1cefefdac819ad08b4b",
+   "title": "MTPA: MultiTask Personalization Assessment",
+   "year": 2025,
+   "doi": null,
+   "venue": "Findings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+   "byline": [],
+   "arxiv": null,
+   "evidence": {
+    "basis": "page1_open",
+    "how": "near",
+    "quotes": [
+     "Andreas Vlachos Department of Computer Science University of Cambridge"
+    ],
+    "url": "https://aclanthology.org/2025.findings-emnlp.640.pdf",
+    "pdf_sha256": "f7f6d1ff0ea3db5afa703bcac435766b0eb77cd4af6724e6fa77587ae7fb08ce",
+    "step": "proceedings",
+    "match": "entry_link",
+    "appointment": {
+     "listing": 2025
+    },
+    "labpage": {
+     "url": "https://andreasvlachos.github.io//publications/",
+     "capture_url": null,
+     "sha256": "7a86fda4380c4b0df7a478eab9a59766f670aeb66ef4212f111afe3203415fbd",
+     "quote": "MTPA: MultiTask Personalization Assessment , Matthieu Tehenan, Eric Chamoun, Andreas Vlachos, Findings of the 2025 Conference on Empirical Methods in Natural Language Processing acl bib",
+     "listed_title": "MTPA: MultiTask Personalization Assessment",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "bf78e2905e60713b"
+  },
+  {
+   "pi": "Andreas Vlachos",
+   "key": "labpage:4f2885f4809bbd6efc821aaae3e001134176b5da",
+   "title": "Conformity in Large Language Models",
+   "year": 2024,
+   "doi": "10.48550/arxiv.2410.12428",
+   "venue": "arXiv (Cornell University)",
+   "byline": [
+    "Zhu, Xiaochen",
+    "Zhang, Caiqi",
+    "Stafford, Tom",
+    "Collier, Nigel",
+    "Vlachos, Andreas"
+   ],
+   "arxiv": "2410.12428",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "near",
+    "quotes": [
+     "Andreas Vlachos University of Cambridge"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2410/2410.12428v1.pdf",
+    "pdf_sha256": "57525f87a9e026f05560c9abdf41b5c20435ad702edca782806dcebb0c872553",
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4403578070",
+    "appointment": {
+     "listing": 2024
+    },
+    "arxiv": "2410.12428",
+    "labpage": {
+     "url": "https://andreasvlachos.github.io//publications/",
+     "capture_url": null,
+     "sha256": "7a86fda4380c4b0df7a478eab9a59766f670aeb66ef4212f111afe3203415fbd",
+     "quote": "Conformity in Large Language Models , Xiaochen Zhu, Caiqi Zhang, Tom Stafford, Nigel Collier, Andreas Vlachos, Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics ACL bib arxiv",
+     "listed_title": "Conformity in Large Language Models",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "e33d7bfd71ab3a00"
+  },
+  {
+   "pi": "Fulvio Forni",
+   "key": "labpage:26e66d0e1ddb140de106f9f8cebf5df7d6115b9b",
+   "title": "Spiking neuromodulation: a linear control perspective",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2611.08571",
+   "venue": "arXiv",
+   "byline": [
+    "Forni, Fulvio",
+    "Sepulchre, Rodolphe"
+   ],
+   "arxiv": "2611.08571",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "footnote",
+    "quotes": [
+     "Fulvio Forni1",
+     "1 University of Cambridge, Department of Engineering, Trumpington Street, CB"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2611/2611.08571v1.pdf",
+    "pdf_sha256": "75d8e28540f015988fd1ed40b01623ac0314959aea2a1b0b6944ffcc3daf84c5",
+    "step": "pi_works",
+    "match": "title_in_citation",
+    "oa": "https://openalex.org/W7225615787",
+    "appointment": {
+     "listing": 2026
+    },
+    "arxiv": "2611.08571",
+    "labpage": {
+     "url": "https://sites.google.com/site/fulvioforni/publications",
+     "capture_url": null,
+     "sha256": "04769ac784e34c1a589cbad03fb1edba5b7282f09cc537450de89eea525ef7ab",
+     "quote": "Spiking neuromodulation: a linear control perspective , F. Forni, R. Sepulchre, ECC 2027. PDF",
+     "listed_title": "Spiking neuromodulation: a linear control perspective , F",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "0377e88640524b4c"
+  },
+  {
+   "pi": "Fulvio Forni",
+   "key": "labpage:a53007fe008a5b69f327821c01f34979bd448fc5",
+   "title": "Input-output characterization of robotic grasping: Connecting design parameters to grasp behavior through the admittance",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2611.16507",
+   "venue": "arXiv",
+   "byline": [
+    "Vanderheyden, Julien",
+    "Drion, Guillaume",
+    "Sacré, Pierre",
+    "Forni, Fulvio"
+   ],
+   "arxiv": "2611.16507",
+   "evidence": {
+    "step": "pi_works",
+    "match": "title_in_citation",
+    "oa": "https://openalex.org/W7225994025",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: Department of Engineering, University of Cambridge, United Kingdom"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "Department of Engineering, University of Cambridge, United Kingdom"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225994025",
+     "authorships": [
+      {
+       "raw_author_name": "Vanderheyden, Julien",
+       "author": {
+        "id": "https://openalex.org/A5125956196"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I157674565",
+         "display_name": "University of Liège",
+         "lineage": [
+          "https://openalex.org/I157674565"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Electrical Engineering and Computer Science, University of Liège, Belgium"
+       ]
+      },
+      {
+       "raw_author_name": "Drion, Guillaume",
+       "author": {
+        "id": "https://openalex.org/A5084189456"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I157674565",
+         "display_name": "University of Liège",
+         "lineage": [
+          "https://openalex.org/I157674565"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Electrical Engineering and Computer Science , University of Liège , Belgium"
+       ]
+      },
+      {
+       "raw_author_name": "Sacré, Pierre",
+       "author": {
+        "id": "https://openalex.org/A5009797399"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I157674565",
+         "display_name": "University of Liège",
+         "lineage": [
+          "https://openalex.org/I157674565"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Electrical Engineering and Computer Science , University of Liège , Belgium"
+       ]
+      },
+      {
+       "raw_author_name": "Forni, Fulvio",
+       "author": {
+        "id": "https://openalex.org/A5034730197"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Engineering, University of Cambridge, United Kingdom"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://sites.google.com/site/fulvioforni/publications",
+     "capture_url": null,
+     "sha256": "04769ac784e34c1a589cbad03fb1edba5b7282f09cc537450de89eea525ef7ab",
+     "quote": "Input-output characterization of robotic grasping: connecting design parameters to grasp behavior through the admittance , J. Vanderheyden, G. Drion, P. Sacré, F. Forni , ECC 2027. PDF",
+     "listed_title": "Input-output characterization of robotic grasping: connecting design parameters to grasp behavior through the admittance , J",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "bb7c3604a152e566"
+  },
+  {
+   "pi": "Fulvio Forni",
+   "key": "labpage:3364668b4d58815a55e04056892c0176cf4ae4da",
+   "title": "Passive iFIR filters for data-driven velocity control in robotics",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2603.29882",
+   "venue": "arXiv",
+   "byline": [
+    "Zhang, Yi",
+    "Wang, Zixing",
+    "Forni, Fulvio"
+   ],
+   "arxiv": "2603.29882",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "footnote",
+    "quotes": [
+     "Fulvio Forni1",
+     "1 Department of Engineering, University of Cambridge, UK. robot and environment (if the controller sampling frequency is sufficiently large). Velocity control play"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2603/2603.29882v1.pdf",
+    "pdf_sha256": "e97633485f519adb2f7b40063ee26e83e3591df2e5f6e7718990b6a1e552e38d",
+    "step": "pi_works",
+    "match": "title_in_citation",
+    "oa": "https://openalex.org/W7147202791",
+    "appointment": {
+     "listing": 2026
+    },
+    "arxiv": "2603.29882",
+    "labpage": {
+     "url": "https://sites.google.com/site/fulvioforni/publications",
+     "capture_url": null,
+     "sha256": "04769ac784e34c1a589cbad03fb1edba5b7282f09cc537450de89eea525ef7ab",
+     "quote": "Passive iFIR filters for data-driven velocity control in robotics, Y. Zhang, Z. Wang, F. Forni, IEEE Transactions on control systems technology. PDF",
+     "listed_title": "Passive iFIR filters for data-driven velocity control in robotics, Y",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "447d5906a0f28cd2"
+  },
+  {
+   "pi": "José Miguel Hernández-Lobato",
+   "key": "labpage:6f8584c112ee6c7fe9099f4fd25b31e019e67153",
+   "title": "Improving molecular property prediction with score-based diffusion models",
+   "year": 2026,
+   "doi": "10.1038/s41467-026-79240-y",
+   "venue": "Nature Communications",
+   "byline": [
+    "Julien Horwood",
+    "Dino Oglic",
+    "José Miguel Hernández-Lobato"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7225413699",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge, Cambridge, UK"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge, Cambridge, UK"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225413699",
+     "authorships": [
+      {
+       "raw_author_name": "Julien Horwood",
+       "author": {
+        "id": "https://openalex.org/A5061067204"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge, Cambridge, UK"
+       ]
+      },
+      {
+       "raw_author_name": "Dino Oglic",
+       "author": {
+        "id": "https://openalex.org/A5061934775"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I105036370",
+         "display_name": "AstraZeneca (United Kingdom)",
+         "lineage": [
+          "https://openalex.org/I105036370"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "AI for Science Innovation, Enterprise AI, AstraZeneca, Cambridge, UK"
+       ]
+      },
+      {
+       "raw_author_name": "José Miguel Hernández-Lobato",
+       "author": {
+        "id": "https://openalex.org/A5102890597"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge, Cambridge, UK"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://jmhl.org/publications/",
+     "capture_url": null,
+     "sha256": "78718d82e06fe8db68fe68e852950ecb2feac35110bd33342f54dc2db185547e",
+     "quote": "Horwood J., Oglic D. and Hernández-Lobato, J. M. Improving Molecular Property Prediction with Score-Based Diffusion Models , Nature Communications, In press, 2026.",
+     "listed_title": "Improving Molecular Property Prediction with Score-Based Diffusion Models",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "1ab813ecbf0eee58"
+  },
+  {
+   "pi": "José Miguel Hernández-Lobato",
+   "key": "labpage:56d6c190897ec6a1de1f868e7d06a5ad952bcfec",
+   "title": "BNEM: A Boltzmann Sampler Based on Bootstrapped Noised Energy Matching",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2409.09787",
+   "venue": "Transactions on machine learning research",
+   "byline": [
+    "OuYang, RuiKang",
+    "Qiang, Bo",
+    "Hernández-Lobato, José Miguel"
+   ],
+   "arxiv": "2409.09787",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4403362757",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4403362757",
+     "authorships": [
+      {
+       "raw_author_name": "OuYang, RuiKang",
+       "author": {
+        "id": "https://openalex.org/A5111396317"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Qiang, Bo",
+       "author": {
+        "id": "https://openalex.org/A5113759200"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I201448701",
+         "display_name": "University of Washington",
+         "lineage": [
+          "https://openalex.org/I201448701"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Washington"
+       ]
+      },
+      {
+       "raw_author_name": "Hernández-Lobato, José Miguel",
+       "author": {
+        "id": "https://openalex.org/A5102890597"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://jmhl.org/publications/",
+     "capture_url": null,
+     "sha256": "78718d82e06fe8db68fe68e852950ecb2feac35110bd33342f54dc2db185547e",
+     "quote": "OuYang R., Qiang B., and Hernández-Lobato J. M. BNEM: A Boltzmann Sampler Based on Bootstrapped Noised Energy Matching , Transactions of Machine Learning Research, 2026. [pdf]",
+     "listed_title": "BNEM: A Boltzmann Sampler Based on Bootstrapped Noised Energy Matching",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "de39caa20354471d"
+  },
+  {
+   "pi": "José Miguel Hernández-Lobato",
+   "key": "labpage:0cd4769d2f36617cf9f1c4b709b3228c4e220ec9",
+   "title": "Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2606.29110",
+   "venue": "arXiv",
+   "byline": [
+    "OuYang, RuiKang",
+    "Yu, Hanlin",
+    "Ai, Xinyue",
+    "He, Yutong",
+    "Boffi, Nicholas M.",
+    "Ravikumar, Pradeep",
+    "Hernandez-Lobato, Jose Miguel",
+    "Simchowitz, Max",
+    "Miller, Benjamin Kurt",
+    "Chehab, Omar"
+   ],
+   "arxiv": "2606.29110",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7166720669",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge ,"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge ,"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7166720669",
+     "authorships": [
+      {
+       "raw_author_name": "OuYang, RuiKang",
+       "author": {
+        "id": "https://openalex.org/A5111396317"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge ,"
+       ]
+      },
+      {
+       "raw_author_name": "Yu, Hanlin",
+       "author": {
+        "id": "https://openalex.org/A5124898293"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I133731052",
+         "display_name": "University of Helsinki",
+         "lineage": [
+          "https://openalex.org/I133731052"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Helsinki ,"
+       ]
+      },
+      {
+       "raw_author_name": "Ai, Xinyue",
+       "author": {
+        "id": "https://openalex.org/A5136559319"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I20231570",
+         "display_name": "Peking University",
+         "lineage": [
+          "https://openalex.org/I20231570"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Peking University"
+       ]
+      },
+      {
+       "raw_author_name": "He, Yutong",
+       "author": {
+        "id": "https://openalex.org/A5121999607"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I74973139",
+         "display_name": "Carnegie Mellon University",
+         "lineage": [
+          "https://openalex.org/I74973139"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Carnegie Mellon University"
+       ]
+      },
+      {
+       "raw_author_name": "Boffi, Nicholas M.",
+       "author": {
+        "id": "https://openalex.org/A5054972412"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I74973139",
+         "display_name": "Carnegie Mellon University",
+         "lineage": [
+          "https://openalex.org/I74973139"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Carnegie Mellon University , 5 Amazon FAR ,"
+       ]
+      },
+      {
+       "raw_author_name": "Ravikumar, Pradeep",
+       "author": {
+        "id": "https://openalex.org/A5053209283"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I74973139",
+         "display_name": "Carnegie Mellon University",
+         "lineage": [
+          "https://openalex.org/I74973139"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Carnegie Mellon University , 5 Amazon FAR ,"
+       ]
+      },
+      {
+       "raw_author_name": "Hernandez-Lobato, Jose Miguel",
+       "author": {
+        "id": "https://openalex.org/A5102890597"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge ,"
+       ]
+      },
+      {
+       "raw_author_name": "Simchowitz, Max",
+       "author": {
+        "id": "https://openalex.org/A5037154191"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I74973139",
+         "display_name": "Carnegie Mellon University",
+         "lineage": [
+          "https://openalex.org/I74973139"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Carnegie Mellon University , 5 Amazon FAR ,"
+       ]
+      },
+      {
+       "raw_author_name": "Miller, Benjamin Kurt",
+       "author": {
+        "id": "https://openalex.org/A5013006767"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "FAIR at Meta"
+       ]
+      },
+      {
+       "raw_author_name": "Chehab, Omar",
+       "author": {
+        "id": "https://openalex.org/A5091523357"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I74973139",
+         "display_name": "Carnegie Mellon University",
+         "lineage": [
+          "https://openalex.org/I74973139"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Carnegie Mellon University , 5 Amazon FAR ,"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://jmhl.org/publications/",
+     "capture_url": null,
+     "sha256": "78718d82e06fe8db68fe68e852950ecb2feac35110bd33342f54dc2db185547e",
+     "quote": "OuYang R., Yu H., Ai X., He Y., Boffi N. M., Ravikumar P., Hernández-Lobato J. M., Simchowitz M., Miller B. K. and Chehab O. Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps , In NeurIPS, 2026.",
+     "listed_title": "Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "72958e4b89a0e1b0"
+  },
+  {
+   "pi": "José Miguel Hernández-Lobato",
+   "key": "labpage:b3ec27d1b93571079703af21ea461bd179094e6e",
+   "title": "S$^3$GNN: Efficient Global Mixing and Local Message Passing for Long-Range Graph Learning",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2605.23467",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Shi, Dai",
+    "Thompson, Luke",
+    "Luo, Linhan",
+    "Lin, Lequan",
+    "Han, Andi",
+    "Gao, Junbin",
+    "Lobato, José Miguel Hernández"
+   ],
+   "arxiv": "2605.23467",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7162299090",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge, Cambridge, UK"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge, Cambridge, UK"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7162299090",
+     "authorships": [
+      {
+       "raw_author_name": "Shi, Dai",
+       "author": {
+        "id": "https://openalex.org/A5102570224"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge, Cambridge, UK"
+       ]
+      },
+      {
+       "raw_author_name": "Thompson, Luke",
+       "author": {
+        "id": "https://openalex.org/A5137010467"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney, Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Luo, Linhan",
+       "author": {
+        "id": "https://openalex.org/A5038128063"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney, Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Lin, Lequan",
+       "author": {
+        "id": "https://openalex.org/A5028027697"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney, Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Han, Andi",
+       "author": {
+        "id": "https://openalex.org/A5031625303"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney, Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Gao, Junbin",
+       "author": {
+        "id": "https://openalex.org/A5015817857"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney, Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Lobato, José Miguel Hernández",
+       "author": {
+        "id": "https://openalex.org/A5102890597"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge, Cambridge, UK"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://jmhl.org/publications/",
+     "capture_url": null,
+     "sha256": "78718d82e06fe8db68fe68e852950ecb2feac35110bd33342f54dc2db185547e",
+     "quote": "Shi D., Luo L., Thompson L., Lin L., Han A., Gao J. and Hernández-Lobato J. M. S3GNN: Efficient Global Mixing and Local Message Passing for Long-Range Graph Learning , In ICML, 2026.",
+     "listed_title": "S3GNN: Efficient Global Mixing and Local Message Passing for Long-Range Graph Learning",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "734b3a8b40c1691d"
+  },
+  {
+   "pi": "José Miguel Hernández-Lobato",
+   "key": "labpage:b6bb26ee6b51c27e83d8ce5734a9024ef134eac6",
+   "title": "Expanding the Chaos: Neural Operator for Stochastic (Partial) Differential Equations",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2601.01021",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Shi, Dai",
+    "Lin, Lequan",
+    "Han, Andi",
+    "Thompson, Luke",
+    "Hernández-Lobato, José Miguel",
+    "Wang, Zhiyong",
+    "Gao, Junbin"
+   ],
+   "arxiv": "2601.01021",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7118246703",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7118246703",
+     "authorships": [
+      {
+       "raw_author_name": "Shi, Dai",
+       "author": {
+        "id": "https://openalex.org/A5128663272"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Lin, Lequan",
+       "author": {
+        "id": "https://openalex.org/A5028027697"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney"
+       ]
+      },
+      {
+       "raw_author_name": "Han, Andi",
+       "author": {
+        "id": "https://openalex.org/A5031625303"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney"
+       ]
+      },
+      {
+       "raw_author_name": "Thompson, Luke",
+       "author": {
+        "id": "https://openalex.org/A5137010467"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney"
+       ]
+      },
+      {
+       "raw_author_name": "Hernández-Lobato, José Miguel",
+       "author": {
+        "id": "https://openalex.org/A5102890597"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Wang, Zhiyong",
+       "author": {
+        "id": "https://openalex.org/A5122014222"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney"
+       ]
+      },
+      {
+       "raw_author_name": "Gao, Junbin",
+       "author": {
+        "id": "https://openalex.org/A5015817857"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I129604602",
+         "display_name": "The University of Sydney",
+         "lineage": [
+          "https://openalex.org/I129604602"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Sydney"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://jmhl.org/publications/",
+     "capture_url": null,
+     "sha256": "78718d82e06fe8db68fe68e852950ecb2feac35110bd33342f54dc2db185547e",
+     "quote": "Shi D., Lin L., Han A., Thompson L., Hernández-Lobato J. M., Wang Z. and Gao J. Expanding the Chaos: Neural Operator for Stochastic (Partial) Differential Equations , In ICML, 2026.",
+     "listed_title": "Expanding the Chaos: Neural Operator for Stochastic (Partial) Differential Equations",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "4523d7486cc3a4e2"
+  },
+  {
+   "pi": "José Miguel Hernández-Lobato",
+   "key": "labpage:e6a8fd91f92cedd32c017f25995ceb274fbb3ba7",
+   "title": "CREPE: Controlling Diffusion with Replica Exchange",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2509.23265",
+   "venue": "International Conference on Learning Representations",
+   "byline": [
+    "He, Jiajun",
+    "Jeha, Paul",
+    "Potaptchik, Peter",
+    "Zhang, Leo",
+    "Hernández-Lobato, José Miguel",
+    "Du, Yuanqi",
+    "Syed, Saifuddin",
+    "Vargas, Francisco"
+   ],
+   "arxiv": "2509.23265",
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4415332177",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge ,"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge ,"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4415332177",
+     "authorships": [
+      {
+       "raw_author_name": "He, Jiajun",
+       "author": {
+        "id": "https://openalex.org/A5100601603"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge ,"
+       ]
+      },
+      {
+       "raw_author_name": "Jeha, Paul",
+       "author": {
+        "id": "https://openalex.org/A5028945898"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I96673099",
+         "display_name": "Technical University of Denmark",
+         "lineage": [
+          "https://openalex.org/I96673099"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Technical University of Denmark ,"
+       ]
+      },
+      {
+       "raw_author_name": "Potaptchik, Peter",
+       "author": {
+        "id": "https://openalex.org/A5098824367"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I40120149",
+         "display_name": "University of Oxford",
+         "lineage": [
+          "https://openalex.org/I40120149"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Oxford ,"
+       ]
+      },
+      {
+       "raw_author_name": "Zhang, Leo",
+       "author": {
+        "id": "https://openalex.org/A5015011245"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I40120149",
+         "display_name": "University of Oxford",
+         "lineage": [
+          "https://openalex.org/I40120149"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Oxford ,"
+       ]
+      },
+      {
+       "raw_author_name": "Hernández-Lobato, José Miguel",
+       "author": {
+        "id": "https://openalex.org/A5102890597"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge ,"
+       ]
+      },
+      {
+       "raw_author_name": "Du, Yuanqi",
+       "author": {
+        "id": "https://openalex.org/A5006709853"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I205783295",
+         "display_name": "Cornell University",
+         "lineage": [
+          "https://openalex.org/I205783295"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Cornell University"
+       ]
+      },
+      {
+       "raw_author_name": "Syed, Saifuddin",
+       "author": {
+        "id": "https://openalex.org/A5003160514"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I141945490",
+         "display_name": "University of British Columbia",
+         "lineage": [
+          "https://openalex.org/I141945490"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of British Columbia ,"
+       ]
+      },
+      {
+       "raw_author_name": "Vargas, Francisco",
+       "author": {
+        "id": "https://openalex.org/A5101541775"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "Xaira Therapeutics "
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://jmhl.org/publications/",
+     "capture_url": null,
+     "sha256": "78718d82e06fe8db68fe68e852950ecb2feac35110bd33342f54dc2db185547e",
+     "quote": "He J. Jeha P., Potaptchik P., Zhang L., Hernández-Lobato J. M., Du Y., Syed S. and Vargas F. CREPE: Controlling diffusion with REPlica Exchange , In ICLR, 2026.",
+     "listed_title": "CREPE: Controlling diffusion with REPlica Exchange",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "3175aeac2e3b8b03"
+  },
+  {
+   "pi": "Matthias J. Ehrhardt",
+   "key": "labpage:79090c6780cdaae8bbe852cad9ee60a6b0fb827c",
+   "title": "Stochastic Primal-Dual Hybrid Gradient Algorithm with Arbitrary Sampling and Imaging Applications",
+   "year": 2017,
+   "doi": "10.48550/arxiv.1706.04957",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "1706.04957",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "footnote",
+    "quotes": [
+     "MATTHIAS J. EHRHARDT‡",
+     "‡ Department for Applied Mathematics and Theoretical Physics, University of Cambridge, Cambridge CB3 0WA, UK (m.j.ehrhardt@damtp.cam.ac.uk, cbs31@cam.ac.uk)."
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1706/1706.04957v1.pdf",
+    "pdf_sha256": "f002dee0adc5a1194e5a6c52050597a85b73c0bcd7737605680248d66aa234e8",
+    "step": "arxiv",
+    "match": "entry_link",
+    "appointment": {
+     "periodId": "override_period_cambridge_ehrhardt_explicit14"
+    },
+    "arxiv": "1706.04957",
+    "labpage": {
+     "url": "https://mehrhardt.github.io/#publications",
+     "capture_url": null,
+     "sha256": "57fa6e5a1702986db1f89c3e8c54d029d0c3ea30be5d895d0eb89dd876bf94d7",
+     "quote": "07/2018 A python implementation of the Stochastic Primal-Dual Hybrid Gradient Algorithm (SPDHG), see arXiv , is now available on github .",
+     "listed_title": "07/2018 A python implementation of the Stochastic Primal-Dual Hybrid Gradient Algorithm (SPDHG), see arXiv , is now available on github",
+     "listed_year": 2017
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "ce64ea654cb8bd2b",
+   "listed_title": "07/2018 A python implementation of the Stochastic Primal-Dual Hybrid Gradient Algorithm (SPDHG), see arXiv , is now available on github",
+   "title_basis": "arxiv_oai"
+  },
+  {
+   "pi": "Matthias J. Ehrhardt",
+   "key": "labpage:5a0227c27201f92b2a2f3e4fe7349f3abf30e919",
+   "title": "Stochastic Primal-Dual Hybrid Gradient Algorithm with Arbitrary Sampling and Imaging Applications",
+   "year": 2017,
+   "doi": "10.48550/arxiv.1706.04957",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "1706.04957",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "footnote",
+    "quotes": [
+     "MATTHIAS J. EHRHARDT‡",
+     "‡ Department for Applied Mathematics and Theoretical Physics, University of Cambridge, Cambridge CB3 0WA, UK (m.j.ehrhardt@damtp.cam.ac.uk, cbs31@cam.ac.uk)."
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1706/1706.04957v1.pdf",
+    "pdf_sha256": "f002dee0adc5a1194e5a6c52050597a85b73c0bcd7737605680248d66aa234e8",
+    "step": "arxiv",
+    "match": "entry_link",
+    "appointment": {
+     "periodId": "override_period_cambridge_ehrhardt_explicit14"
+    },
+    "arxiv": "1706.04957",
+    "labpage": {
+     "url": "https://mehrhardt.github.io/#publications",
+     "capture_url": null,
+     "sha256": "57fa6e5a1702986db1f89c3e8c54d029d0c3ea30be5d895d0eb89dd876bf94d7",
+     "quote": "04/2018 The Stochastic Primal-Dual Hybrid Gradient Algorithm (SPDHG) which was first proposed and analysed in arXiv is now available as part of ODL on [ github ].",
+     "listed_title": "04/2018 The Stochastic Primal-Dual Hybrid Gradient Algorithm (SPDHG) which was first proposed and analysed in arXiv is now available as part of ODL on [ github ]",
+     "listed_year": 2017
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "7471bbf345909542",
+   "listed_title": "04/2018 The Stochastic Primal-Dual Hybrid Gradient Algorithm (SPDHG) which was first proposed and analysed in arXiv is now available as part of ODL on [ github ]",
+   "title_basis": "arxiv_oai"
+  },
+  {
+   "pi": "Matthias J. Ehrhardt",
+   "key": "labpage:3b73bcd66383b2f9c24eea4120e1ed443b4b4f9b",
+   "title": "Choose your path wisely: gradient descent in a Bregman distance framework",
+   "year": 2017,
+   "doi": "10.48550/arxiv.1712.04045",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "1712.04045",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "footnote",
+    "quotes": [
+     "MATTHIAS J. EHRHARDT†",
+     "† Department of Applied Mathematics and Theoretical Physics, University of Cambridge, UK (mb941@cam.ac.uk, m.j.ehrhardt@damtp.cam.ac.uk, cbs31@cam.ac.uk)."
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1712/1712.04045v1.pdf",
+    "pdf_sha256": "69a3bd164e252bc0a8fd79f4a52a6b0df34dbedd61619f6257f7259da8dae99d",
+    "step": "arxiv",
+    "match": "entry_link",
+    "appointment": {
+     "periodId": "override_period_cambridge_ehrhardt_explicit14"
+    },
+    "arxiv": "1712.04045",
+    "labpage": {
+     "url": "https://mehrhardt.github.io/#publications",
+     "capture_url": null,
+     "sha256": "57fa6e5a1702986db1f89c3e8c54d029d0c3ea30be5d895d0eb89dd876bf94d7",
+     "quote": "12/2017 New paper Choose Your Path Wisely: Gradient Descent in a Bregman Distance Framework is now available.",
+     "listed_title": "Choose Your Path Wisely: Gradient Descent in a Bregman Distance Framework",
+     "listed_year": 2017
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "308d5e66e4075444",
+   "previous_metadata_title": "Choose Your Path Wisely: Gradient Descent in a Bregman Distance Framework",
+   "title_basis": "page1_verified_title"
+  },
+  {
+   "pi": "Per Ola Kristensson",
+   "key": "labpage:9703536613e987ff7626c73c226b4ff499e69ad4",
+   "title": "Do Simulated Users Steer Like Humans? A Biomechanical Reinforcement Learning Testbed for Systematic Steering Law Evaluation",
+   "year": 2026,
+   "doi": "10.1145/3830398.3830528",
+   "venue": "ACM Symposium on User Interface Software and Technology (UIST)",
+   "byline": [
+    "Hannah Selder",
+    "Ankit Bhattarai",
+    "Florian Fischer",
+    "Per Ola Kristensson",
+    "Arthur Fleig"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "pi_works",
+    "match": "title_in_citation",
+    "oa": "https://openalex.org/W7225009739",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge, Cambridge, United Kingdom"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge, Cambridge, United Kingdom"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225009739",
+     "authorships": [
+      {
+       "raw_author_name": "Hannah Selder",
+       "author": {
+        "id": "https://openalex.org/A5117354347"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4401726909",
+         "display_name": "Center for Scalable Data Analytics and Artificial Intelligence",
+         "lineage": [
+          "https://openalex.org/I4401726909",
+          "https://openalex.org/I78650965",
+          "https://openalex.org/I926574661"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I926574661",
+         "display_name": "Leipzig University",
+         "lineage": [
+          "https://openalex.org/I926574661"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "ScaDS.AI, Leipzig University, Leipzig, Germany"
+       ]
+      },
+      {
+       "raw_author_name": "Ankit Bhattarai",
+       "author": {
+        "id": "https://openalex.org/A5126347294"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge, Cambridge, United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Florian Fischer",
+       "author": {
+        "id": "https://openalex.org/A5062843975"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge, Cambridge, United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Per Ola Kristensson",
+       "author": {
+        "id": "https://openalex.org/A5042452579"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge, Cambridge, United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Arthur Fleig",
+       "author": {
+        "id": "https://openalex.org/A5070110567"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4401726909",
+         "display_name": "Center for Scalable Data Analytics and Artificial Intelligence",
+         "lineage": [
+          "https://openalex.org/I4401726909",
+          "https://openalex.org/I78650965",
+          "https://openalex.org/I926574661"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I926574661",
+         "display_name": "Leipzig University",
+         "lineage": [
+          "https://openalex.org/I926574661"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "ScaDS.AI, Leipzig University, Leipzig, Germany"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://pokristensson.com/publications.html",
+     "capture_url": null,
+     "sha256": "a81537dc924f71793f104061ffc8440378fad33131ee6ce934427ec5e56d4cc0",
+     "quote": "Selder, H., Bhattarai, A., Fischer, F., Kristensson, P.O. and Fleig, A. 2026. Do simulated users steer like humans? A biomechanical reinforcement learning testbed for systematic steering law evaluation. In Proceedings of the 39 th Annual ACM Symposium on User Interface Software and Technology (UIST 2026) . ACM Press: forthcoming, (pdf) (publisher)",
+     "listed_title": "Do simulated users steer like humans?",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "5208c461d2d93d2b"
+  },
+  {
+   "pi": "Per Ola Kristensson",
+   "key": "labpage:684b8f189998d6051b5906c70800c4200f402722",
+   "title": "An exploration of collaboration strategies across levels of co-presence in VR exergames",
+   "year": 2026,
+   "doi": "10.1007/s10055-026-01437-9",
+   "venue": "Virtual Reality",
+   "byline": [
+    "Wei He",
+    "Xiang Li",
+    "Mark Colley",
+    "Per Ola Kristensson",
+    "Ge Lin Kan",
+    "Hai-Ning Liang"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7114892640",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: Department of Engineering, University of Cambridge, Trumpington Street, Cambridge, CB2 1PZ, United Kingdom"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "Department of Engineering, University of Cambridge, Trumpington Street, Cambridge, CB2 1PZ, United Kingdom"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7114892640",
+     "authorships": [
+      {
+       "raw_author_name": "Wei He",
+       "author": {
+        "id": "https://openalex.org/A5050400041"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4405261251",
+         "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+         "lineage": [
+          "https://openalex.org/I4405261251"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Thrust of Urban Governance and Design, Hong Kong University of Science and Technology (Guangzhou), Du Xue Road, Guangzhou, 511453, China"
+       ]
+      },
+      {
+       "raw_author_name": "Xiang Li",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I889458895",
+         "display_name": "University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I889458895"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Data and Systems Engineering, The University of Hong Kong, Pokfulam Road, Hong Kong, China",
+        "Department of Engineering, University of Cambridge, Trumpington Street, Cambridge, CB2 1PZ, United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Mark Colley",
+       "author": {
+        "id": "https://openalex.org/A5026729075"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I45129253",
+         "display_name": "University College London",
+         "lineage": [
+          "https://openalex.org/I124357947",
+          "https://openalex.org/I45129253"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "UCL Interaction Centre, University College London, 20 Bedford Way London, London, WC1H 0AL, United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Per Ola Kristensson",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Engineering, University of Cambridge, Trumpington Street, Cambridge, CB2 1PZ, United Kingdom"
+       ]
+      },
+      {
+       "raw_author_name": "Ge Lin Kan",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4405261251",
+         "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+         "lineage": [
+          "https://openalex.org/I4405261251"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Thrust of Urban Governance and Design, Hong Kong University of Science and Technology (Guangzhou), Du Xue Road, Guangzhou, 511453, China"
+       ]
+      },
+      {
+       "raw_author_name": "Hai-Ning Liang",
+       "author": {
+        "id": "https://openalex.org/A5031886887"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4405261251",
+         "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+         "lineage": [
+          "https://openalex.org/I4405261251"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Thrust of Computational Media and Arts, Hong Kong University of Science and Technology (Guangzhou), Du Xue Road, Guangzhou, 511453, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://pokristensson.com/publications.html",
+     "capture_url": null,
+     "sha256": "a81537dc924f71793f104061ffc8440378fad33131ee6ce934427ec5e56d4cc0",
+     "quote": "Kan, G.L., He, W., Li, X., Colley, M., Kristensson, P.O. and Liang, H.N. 2026. An exploration of collaboration strategies across levels of co-presence in VR exergames. Virtual Reality : forthcoming.",
+     "listed_title": "An exploration of collaboration strategies across levels of co-presence in VR exergames",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "f479758c3c028ade"
+  },
+  {
+   "pi": "Per Ola Kristensson",
+   "key": "labpage:c61c4a30cabef0551ae3a6d6cc56697c21a07828",
+   "title": "Tackling Open Set Gesture and Voice Interaction in 3D with Runtime Code Generation",
+   "year": 2026,
+   "doi": "10.1109/ismar70079.2026.00075",
+   "venue": "Proceedings - International Symposium on Mixed and Augmented Reality, ISMAR",
+   "byline": [
+    "Clare Elizabeth Heinbaugh",
+    "Zhaomou Song",
+    "John Dudley",
+    "Per Ola Kristensson"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "pi_works",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7225658221",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Cambridge",
+     "text: University of Cambridge"
+    ],
+    "institutions": [
+     "University of Cambridge"
+    ],
+    "raw_affiliations": [
+     "University of Cambridge"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225658221",
+     "authorships": [
+      {
+       "raw_author_name": "Clare Elizabeth Heinbaugh",
+       "author": {
+        "id": "https://openalex.org/A5120038082"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Zhaomou Song",
+       "author": {
+        "id": "https://openalex.org/A5020381897"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "John Dudley",
+       "author": {
+        "id": "https://openalex.org/A5068640497"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      },
+      {
+       "raw_author_name": "Per Ola Kristensson",
+       "author": {
+        "id": "https://openalex.org/A5042452579"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I241749",
+         "display_name": "University of Cambridge",
+         "lineage": [
+          "https://openalex.org/I241749"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Cambridge"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://pokristensson.com/publications.html",
+     "capture_url": null,
+     "sha256": "a81537dc924f71793f104061ffc8440378fad33131ee6ce934427ec5e56d4cc0",
+     "quote": "Heinbaugh, C.E., Song, Z., Dudley, J.J. and Kristensson, P.O. 2026. Tackling open set gesture and voice interaction in 3D with runtime code generation. In Proceedings of the 25 th IEEE International Symposium on Mixed and Augmented Reality (ISMAR 2026) . IEEE Press: forthcoming. (pdf) (publisher)",
+     "listed_title": "Tackling open set gesture and voice interaction in 3D with runtime code generation",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "2007d83a364b1b8f"
+  },
+  {
+   "pi": "Stephen J. Eglen",
+   "key": "labpage:3e5a80e015a47cf6e356d12bc697805926ba793f",
+   "title": "Burst detection methods",
+   "year": 2018,
+   "doi": "10.48550/arxiv.1802.01287",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "1802.01287",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "near",
+    "quotes": [
+     "Stephen J. Eglen Department of Applied Mathematics and Theoretical Physics University of Cambridge"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1802/1802.01287v1.pdf",
+    "pdf_sha256": "02bb4d0e87efc1e44e415a184268368215f0caa550a587548ac026104fc7b9f1",
+    "step": "arxiv",
+    "match": "entry_link",
+    "appointment": {
+     "periodId": "override_period_cambridge_officer_stephen-j-eglen_2019-02-15"
+    },
+    "arxiv": "1802.01287",
+    "labpage": {
+     "url": "https://sje30.github.io/publications.html",
+     "capture_url": null,
+     "sha256": "b75251eeb3c0600fe0908ff8a89b616ff62ab6d13d7f29bafc2c77a3b5588daf",
+     "quote": "Cotterill E, Eglen SJ (2019) Burst Detection Methods. In: In Vitro Neuronal Networks, From Culturing Methods to Neuro-Technological Applications, pp 185–206 Paper .",
+     "listed_title": "Cotterill E, Eglen SJ (2019) Burst Detection Methods",
+     "listed_year": 2019
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "5a2da0ecb56403e4",
+   "listed_title": "Cotterill E, Eglen SJ (2019) Burst Detection Methods",
+   "title_basis": "arxiv_oai"
+  }
+ ]
+}
