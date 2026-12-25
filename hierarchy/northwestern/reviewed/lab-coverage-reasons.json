@@ -10,6 +10,21 @@
     "schools/northwestern/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): authorships by name 'jennifer cutler': 3, all Northwestern-affiliated, 2016/2017/2019; 2 identity-tied by DBLP title, both outside the appointment",
     "census listings 2016-2026 (ranks_by_year): courtesy, 2023 only"
    ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Kellogg faculty with a courtesy CS appointment. Her Kellogg profile (live 404; 2025 capture) names no students, lab or site, and the CV link now lands on a 'Faculty Activity Reporting has moved' notice with no CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.kellogg.northwestern.edu/faculty/directory/cutler_jennifer.aspx (Kellogg profile, live: 404)",
+    "https://web.archive.org/web/20250617074358id_/https://www.kellogg.northwestern.edu/faculty/directory/cutler_jennifer.aspx (Kellogg profile, Wayback 2025: no students, lab or site; links CV only)",
+    "https://faculty.kellogg.northwestern.edu/fac_cv_download.php?fac_id=12619 (CV link: 307 to https://files.kellogg.northwestern.edu/kis/far.html?fac_id=12619 (flagged, not followed))",
+    "https://files.kellogg.northwestern.edu/kis/far.html?fac_id=12619 (approved redirect target of the CV link: a static 'Faculty Activity Reporting has moved to https://far.kellogg.northwestern.edu' notice (not a JS shell, no CV); new site not fetched)"
+   ]
   }
  },
  "Chang Liu": {
@@ -22,6 +37,388 @@
     "DBLP dump dblp-2026-09-01 person 52/5716-6: 13 records, none 2016; 2017-2021 records under the CAS affiliation",
     "schools/northwestern/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): 2016-2017 Northwestern authorships named 'Chang Liu': W4250245579 (reference-entry, this PI, ORCID 0000-0001-5561-7137 on OpenAlex), 4 spectrum-economics works of a namesake (A5100353172)",
     "census listings 2016-2026 (ranks_by_year): ladder, 2016 only"
+   ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Mechanical engineering professor (at Northwestern since 2007). His MedX lab site no longer answers, and its Members and News pages have no 2016-2022 capture; his McCormick profile is 404. The 2016 captures name no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://web.archive.org/web/20160320043736id_/http://medx.mech.northwestern.edu/about-members/profiles/changliu.html (MedX profile, Wayback 2016-03)",
+    "https://web.archive.org/web/20160401123214id_/http://medx.mech.northwestern.edu/ (MedX lab home, Wayback 2016-04)",
+    "http://medx.mech.northwestern.edu/about-members/profiles/changliu.html (live: connection failed)",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/liu-chang.html (McCormick profile: 404)"
+   ]
+  }
+ },
+ "Abel N. Kho": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Feinberg (medicine) faculty with a CS listing. His profile and the Institute for Augmented Intelligence in Medicine page link no lab or group and name no students; Feinberg center pages are not lab membership.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=16090 (Feinberg faculty profile)",
+    "https://www.feinberg.northwestern.edu/sites/artificial-intelligence/about/message.html (Institute for Augmented Intelligence in Medicine membership page)"
+   ]
+  }
+ },
+ "Adrienne Kline": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "TENSOR Lab PI. The lab home (live and July 2026 capture) lists no members; the People and About Us pages answer 410 Gone, and Wayback has no 2022-2026 capture of People.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://sites.northwestern.edu/tensorlab/ (TENSOR Lab home; no members listed)",
+    "https://web.archive.org/web/20260702035918id_/https://sites.northwestern.edu/tensorlab/ (TENSOR Lab home, Wayback 2026-07; no members)"
+   ]
+  }
+ },
+ "Bruce Ankenman": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "IEMS professor. His own page lists education, awards, service and publications only, with no student list, lab page or CV; his McCormick profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "http://users.iems.northwestern.edu/~bea/ (own page (users.iems ~bea))",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/ankenman-bruce.html (McCormick faculty profile)"
+   ]
+  }
+ },
+ "Chris Riesbeck": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "CS associate professor. His McCormick public CV's PhD-student list ends in 2009, before the window; his homepage redirects to users.cs.northwestern.edu, which answers 403 to our fetcher, and archived copies of that host await an owner decision.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.mccormick.northwestern.edu/documents/research-faculty/public-cv-annual-report/Riesbeck_Public_CV.pdf (McCormick public CV (PhD students list ends 2009))",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/riesbeck-chris.html (McCormick profile)",
+    "http://www.cs.northwestern.edu/~riesbeck/ (302 to users.cs.northwestern.edu (flagged; host returns 403): not followed)"
+   ]
+  }
+ },
+ "Daniel Kim": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Feinberg faculty. His lab home and profile name no members; the lab's Lab Members page was refused by the kit and was not worked around. The CVMRI roster is a center roster (not recorded).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://labs.feinberg.northwestern.edu/daniel-kim/index.html (Daniel Kim lab home; no members named)",
+    "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=34612 (Feinberg faculty profile; no advisees)"
+   ]
+  }
+ },
+ "David M. Liebovitz": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Clinician-faculty at Feinberg. His profile and the Center for Medical Education in Data Science and Digital Health page name no students or lab.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=12353 (Feinberg faculty profile)",
+    "https://www.feinberg.northwestern.edu/sites/artificial-intelligence/centers/medical-education-data-science-digital-health.html (Center for Medical Education in Data Science and Digital Health page)"
+   ]
+  }
+ },
+ "Dongning Guo": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE professor. His homepage (live and 2019 capture) names no students; the Commnet lab people page is shared by six or more faculty with no adviser per student (center roster, not recorded), and student pages read name other advisers or none.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://sites.northwestern.edu/commnet/people/ (Commnet lab people (6+ faculty roster, no advisers))",
+    "https://web.archive.org/web/20220705152234id_/http://commnet.eecs.northwestern.edu/ (commnet.eecs home, Wayback 2022-07 (center roster))",
+    "https://users.eecs.northwestern.edu/~dguo/ (PI home page https (approved redirect followed))",
+    "https://web.archive.org/web/20191224141437id_/http://users.ece.northwestern.edu/~dguo/ (PI home, Wayback 2019-12 (old frameset))",
+    "https://sites.northwestern.edu/hwabrahamson/ (student page Abrahamson: advised by Ermin Wei)",
+    "https://pawan18.github.io/ (student page Poojary: advised by Randall Berry)",
+    "https://yanzhi-cs.github.io/ (student page Yanzhi Li: no adviser stated)",
+    "https://rhayek.com/ (not fetched: kit refused (robots / AI opt-out / block); host dropped)"
+   ]
+  }
+ },
+ "Erik C. Nisbet": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Communication professor. His faculty profile names no students and links no CV or lab; the CCPP graduate-affiliate page is a center roster with no adviser per student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://communication.northwestern.edu/faculty/erik-nisbet.html (Communication faculty profile (no students named, no CV or lab link))",
+    "https://www.polcomm.northwestern.edu/coordinating-team/ (CCPP coordinating team (faculty affiliates only, no advising))",
+    "https://www.polcomm.northwestern.edu/doctoral-student-researchers/ (CCPP Graduate Student Affiliates (center roster, no adviser per student))"
+   ]
+  }
+ },
+ "Hai Zhou": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE professor. His students page lists 'Current PhD students' with no years, its alumni stop at 2013, the group page reads 'Last updated April, 2018', and no archived capture dates the page, so it is stale and gives no capture-year rows; his CV dates from about 2006-07.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "http://www.eecs.northwestern.edu/~haizhou/ (homepage (last updated 2004), live)",
+    "http://www.eecs.northwestern.edu/~haizhou/menu.html (frame menu, live)",
+    "http://www.eecs.northwestern.edu/~haizhou/students.html (NuLogiCS students page, live 2026-12-24; Wayback 2016-2019 and 2020-2024: no 200 capture)",
+    "http://www.eecs.northwestern.edu/~haizhou/nulogics.html (group page, 'Last updated April, 2018')",
+    "http://www.eecs.northwestern.edu/~haizhou/introduction.html (intro page)",
+    "http://www.eecs.northwestern.edu/~haizhou/cv.pdf (CV (about 2006-2007), no in-window students)",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/zhou-hai.html (faculty profile)"
+   ],
+   "evidence": [
+    {
+     "url": "http://www.eecs.northwestern.edu/~haizhou/nulogics.html",
+     "sha256": "a810c2f49372d55f2fc91bc9c587029be1a6268bdbe3d0f53cde4bced1596310",
+     "quote": "Last updated April, 2018"
+    }
+   ]
+  }
+ },
+ "Ian Horswill": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS professor. His homepage has nothing dated 2016 or later and names only pre-window graduate students; no lab people page is linked; his users.cs.northwestern.edu pages answer 403 and were not read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "http://www.cs.northwestern.edu/~ian/ (PI homepage, stored copy (show); no year 2016+ anywhere on it)",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/horswill-ian.html (faculty profile, stored; links only the homepage)"
+   ]
+  }
+ },
+ "Ilya Morozov": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Kellogg marketing faculty with a CS listing. His personal site and Kellogg profile name no students; his CV (on GitHub raw) was refused by the kit (robots) and the Kellogg vita link points to a new host that was not approved.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://sites.google.com/view/imorozov (PI personal site, live (no students))",
+    "https://www.kellogg.northwestern.edu/academics-research/faculty/morozov_ilya/ (Kellogg faculty profile, live (no students))",
+    "https://files.kellogg.northwestern.edu/kis/far.html?fac_id=12619 (Kellogg Vita link target: \"moved to far.kellogg\" notice (far.kellogg not approved))"
+   ]
+  }
+ },
+ "Lance J. Rips": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Psychology professor. His lab People page (2017, 2024 captures and live) lists names with no role heading or degree word, and his 2024 CV has no advising or student section.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://psychology.northwestern.edu/people/faculty/core/profiles/lance-rips.html (psychology faculty profile (stored); no advisees)",
+    "https://sites.northwestern.edu/ripslab/ (lab home, live; no people)",
+    "https://web.archive.org/web/20171208153002id_/https://sites.northwestern.edu/ripslab/people/ (lab People, Wayback 2017-12; no role heading or degree word)",
+    "https://web.archive.org/web/20240724055956id_/https://sites.northwestern.edu/ripslab/people/ (lab People, Wayback 2024-07; same)",
+    "https://sites.northwestern.edu/ripslab/people/ (lab People, live; same)",
+    "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/4/1328/files/2024/10/Vita3.pdf (CV dated 2024-10-28 (approved redirect); no advising section, no student/advisee text)"
+   ]
+  }
+ },
+ "Matthew C. Tresch": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "BME/PM&R professor. His McCormick profile links no lab and names no advisees; the treschlab site is 404 and the robotics student and alumni pages do not name him.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/tresch-matthew.html (McCormick profile (stored); no advisees, no lab link)",
+    "https://sites.northwestern.edu/treschlab/ (sites.northwestern.edu/treschlab/: 404 (stored))"
+   ]
+  }
+ },
+ "Michael Markl": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Radiology/BME professor. The CVMRI people page (2024 capture and live, identical) is an 11-faculty center roster with undated past members and no roles (not recorded); his short CV and Feinberg profile list no students; no 2016-2023 capture of the people page exists.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://web.archive.org/web/20240724054654id_/https://cvmri.northwestern.edu/people/ (CVMRI people, Wayback 2024-07)",
+    "https://cvmri.northwestern.edu/people/ (CVMRI people, live; identical list, so no 2026 rows)",
+    "https://ar.mccormick.northwestern.edu/services/profiles/194/curriculum_vitae (CV (ar.mccormick); short bio CV, no student list)",
+    "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=21060 (Feinberg profile (stored); no advisees)"
+   ]
+  }
+ },
+ "Mohammad Hosseini": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Feinberg faculty. His site (home, Other Activities) and Feinberg profile name no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://mohammadhosseini.net/ (PI site home, live; no students)",
+    "https://mohammadhosseini.net/other-activities/ (PI site Other Activities; no students)",
+    "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=62124 (Feinberg profile; no students)"
+   ]
+  }
+ },
+ "Mozziyar Etemadi": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Anesthesiology/engineering faculty. His anesthesiology and Feinberg profiles and news expert page link no lab or personal site and name no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.feinberg.northwestern.edu/sites/anesthesiology/faculty/profile.html?xid=42645 (Anesthesiology profile; no students or lab link)",
+    "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=42645 (Feinberg profile (stored); no students)",
+    "https://news.northwestern.edu/for-journalists/faculty-experts/expert/mozziyar-etemadi-md-phd (Northwestern news expert page (stored); no students)"
+   ]
+  }
+ },
+ "Noelle I Samia": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Statistics professor. Her profile lists publications only, and the department's MS research, PhD research, dissertation-defense and placement pages do not name her.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://statistics.northwestern.edu/people/faculty/noelle-samia.html (Statistics profile; publications only, no students or website link)",
+    "https://statistics.northwestern.edu/research/ad_hoc_ms_research.html (Ad hoc MS research page; not named)",
+    "https://statistics.northwestern.edu/research/phd-student-research.html (PhD student research page; not named)",
+    "https://statistics.northwestern.edu/events/dissertation-defense.html (Dissertation defense talks; not named)",
+    "https://statistics.northwestern.edu/graduate/phd-placements.html (PhD placements; not named)"
+   ]
+  }
+ },
+ "Ohad Perry": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "IEMS professor. His only student list is an undated 'first jobs' list with no degree years, which cannot be dated (R-STU-14); the 2018 capture of his homepage has no student section.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://users.iems.northwestern.edu/~perry/ (homepage live: undated 'Students' First Jobs' list only)",
+    "https://web.archive.org/web/20181031071138id_/https://users.iems.northwestern.edu/~perry/ (homepage Wayback 2018-10: no student section)",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/perry-ohad.html (McCormick profile; no CV link, no students)"
+   ]
+  }
+ },
+ "R James Cotton": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Shirley Ryan AbilityLab physician-scientist. His site and profile name no advisees; the Center for Bionic Medicine people page names six PIs with no adviser per student (center roster), and the PhD-candidate profile that mentions him lists him only as a colleague.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://peabody124.github.io/about.html (PI site)",
+    "https://www.sralab.org/researchers/r-james-cotton-md-phd (AbilityLab profile)",
+    "https://www.sralab.org/research/labs/bionic-medicine/people (center-wide roster (six PIs, no adviser per student))",
+    "https://www.sralab.org/researchers/jd-peiffer (PhD candidate profile: Cotton only as \"Professional Colleagues\")",
+    "https://www.sralab.org/researchers/isabella-montanaro-ms (PhD candidate profile (Hargrove as colleague))"
+   ]
+  }
+ },
+ "Sidhanth Mohanty": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Assistant professor since 2025. His homepage has research and teaching sections only and his McCormick profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://sidhanthm.com/ (own homepage, live; names no students, no people page)",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/mohanty-sidhanth.html (McCormick profile; names no students)"
+   ]
+  }
+ },
+ "Wenxin Jiang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Statistics professor. His CV-style homepage and faculty page name no students, no group page is linked, and the PhD placements page has no adviser field.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://faculty.wcas.northwestern.edu/wji047/ (personal homepage (CV-style); no students named)",
+    "https://statistics.northwestern.edu/people/faculty/wenxin-jiang.html (Statistics faculty page; no students)",
+    "https://statistics.northwestern.edu/graduate/phd-placements.html (Statistics PhD placements; no adviser field, Jiang not named)"
+   ]
+  }
+ },
+ "Zhaoran Wang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "IEMS/CS associate professor. His homepage (live 404; November 2025 capture) and McCormick profile name no students, and the CS PhD directory lists none.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "Northwestern Arch theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs, profiles and the CS PhD directory",
+    "Northwestern CS PhD student directory (coordinator parse, scratch/s6n-1224/labs-dir): no student there names this PI as adviser",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6n-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://web.archive.org/web/20251108035559id_/https://zhaoranwang.github.io/ (homepage, Wayback 2025-11 (live 404))",
+    "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/wang-zhaoran.html (McCormick profile)"
    ]
   }
  }
