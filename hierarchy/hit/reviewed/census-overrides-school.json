@@ -7153,7 +7153,23 @@
     "source_year": 2025,
     "source_page": 59
    }
-  ]
+  ],
+  "aliases": [
+   "Jingjing Luo"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-25",
+   "alias": "Jingjing Luo",
+   "why": "The census lists the person only as 罗晶晶; the works of the bound DBLP person (137/0095) are bylined 'Jingjing Luo', the person's Latin name, which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://dblp.org/pid/137/0095",
+     "sha256": "efeec4139aef016fecf5cba24f1572859caf31859086d232cdad1b02a005942e",
+     "quote": "Jingjing Luo | 122 records"
+    }
+   ]
+  }
  },
  "杨晓钧": {
   "dblp": [
@@ -8566,7 +8582,23 @@
     "source_year": 2022,
     "source_page": 68
    }
-  ]
+  ],
+  "aliases": [
+   "Linlin Tang"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-25",
+   "alias": "Linlin Tang",
+   "why": "The census lists the person only as 唐琳琳; the works of the bound DBLP person (93/7484) are bylined 'Linlin Tang', the person's Latin name, which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://dblp.org/pid/93/7484",
+     "sha256": "af5f242f433b02fec7a0ba45b94246d6ba823de41dfe1db28d93f0214217c283",
+     "quote": "Linlin Tang | 65 records"
+    }
+   ]
+  }
  },
  "吕为工": {
   "dblp": [
@@ -8792,7 +8824,23 @@
   "orcid": [
    "0000-0003-0972-8842"
   ],
-  "why_orcid": "2026-12-25 (claude-s5-1222): carried by DBLP 61/3976-2 and OpenAlex A5100455676, A5139763499, A5129727119."
+  "why_orcid": "2026-12-25 (claude-s5-1222): carried by DBLP 61/3976-2 and OpenAlex A5100455676, A5139763499, A5129727119.",
+  "aliases": [
+   "Xiaofeng Zhang"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-25",
+   "alias": "Xiaofeng Zhang",
+   "why": "The census lists the person only as 张晓峰; the works of the bound DBLP person (61/3976-2) are bylined 'Xiaofeng Zhang', the person's Latin name, which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://dblp.org/pid/61/3976-2",
+     "sha256": "b517cbab851b1cb91b4de03a5ae6e47df27eb243f08b4ca28eab6670335f779a",
+     "quote": "Xiaofeng Zhang 0002 | 93 records"
+    }
+   ]
+  }
  },
  "薛永增": {
   "dblp": [
@@ -12845,42 +12893,8 @@
   ]
  },
  "张淼（计算机科学与技术学院（威海））": {
-  "openalex": [
-   "https://openalex.org/A5100376455"
-  ],
-  "why_openalex": "2026-12-25 (claude-s5-1222): A5100376455 'Miao Zhang' (ORCID 0000-0001-9428-0573), 83 Harbin Institute of Technology works 2016-2026, e.g. 'DiVE: Efficient Multi-View Driving Scenes Generation Based on Video Diffusion Transformer' (2026) bylined School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China. 45 of the id's 83 HIT works are bylined the School of Computer Science and Technology, Weihai, the person's home unit (chaos-based image and video encryption, with 佟晓筠).",
-  "openalex_evidence": [
-   {
-    "url": "https://api.openalex.org/works/W4417012199",
-    "sha256": "c8218e66b521292dc2725fed52e40069788fe8c98b898e0b0d90808355dafcdb",
-    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
-    "quote": "Miao Zhang | School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China",
-    "observed": "2026-01-01",
-    "source": "/n/fs/resemble/homogenizing-science/schools/hit/raw/openalex-sweep.sqlite",
-    "source_year": 2026,
-    "source_page": 1
-   }
-  ],
-  "orcid": [
-   "0000-0001-9428-0573"
-  ],
-  "why_orcid": "2026-12-25 (claude-s5-1222): carried by OpenAlex A5100376455.",
-  "aliases": [
-   "Miao Zhang"
-  ],
-  "source_name_alias_review": {
-   "reviewed_by": "claude-s5-1222",
-   "reviewed_on": "2026-12-25",
-   "alias": "Miao Zhang",
-   "why": "The census lists the person only as 张淼; the works of the bound OpenAlex author (A5100376455, why_openalex) are bylined 'Miao Zhang', the person's Latin name, which the build's name matching needs.",
-   "evidence": [
-    {
-     "url": "https://api.openalex.org/works/W4417012199",
-     "sha256": "c8218e66b521292dc2725fed52e40069788fe8c98b898e0b0d90808355dafcdb",
-     "quote": "Miao Zhang | School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China"
-    }
-   ]
-  }
+  "no_identity": true,
+  "why_no_identity": "2026-12-25 (claude-s5-1222): Searched the HIT OpenAlex sweep for 'Miao Zhang'/'Zhang Miao' authorships. The one id with School of Computer Science and Technology (Weihai) bylines, A5100376455, pools several HIT people of the name: of its 82 school works in the build, 31 are bylined the School of Computer Science and Technology (Weihai, Harbin and Shenzhen campuses), 21 the Department of Control Science and Engineering (Harbin), and others Electrical Engineering and Automation and the School of Environment, and it holds the 2017 control-science paper that the institutional publication list credits to 张淼（航天学院）. A whole-cluster binding would credit other people's work, so no id is tied to the person and no paper is attributed."
  },
  "佟晓筠": {
   "openalex": [
