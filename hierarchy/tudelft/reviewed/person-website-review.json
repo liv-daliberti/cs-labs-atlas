@@ -5521,23 +5521,6 @@
    ]
   },
   {
-   "person": "Edoardo Charbon",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-25",
-   "at": "2026-12-25T06:27:35+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "Read the stored EPFL profile (directory card), the EPFL AQUA lab front page and its People page: the People page does not mention Delft; the profile states the 2008-2016 Delft chair but is a directory card.",
-   "sources": [
-    {
-     "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
-     "sha256": "f41cf19ab8b15646060f21099b05d550de62e88e717a61f79596f3dd876a8146",
-     "quote": "5. From 2008 to 2016 he was full professor and chair at the Delft University of Technology, where he spearheaded the universi"
-    }
-   ]
-  },
-  {
    "person": "Eugeni L. Doubrovski",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-25",
@@ -5914,23 +5897,6 @@
    ]
   },
   {
-   "person": "Petr Kellnhofer",
-   "reviewer": "claude-s3-all-1219-apply",
-   "reviewed_on": "2026-12-25",
-   "at": "2026-12-25T06:27:35+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the stored TU Delft profile and its outbound links: no personal or own-group website. Search \"Petr Kellnhofer personal website computer graphics Delft publications projects\" found only university and Max Planck pages. The guessed address kellnhofer.xyz, printed on no page read, answered 401 and is not taken as his.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20241118123729id_/https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/computer-graphics-and-visualization/people/petr-kellnhofer",
-     "sha256": "81f1b15874d31d8c368e9f902f8647cf95dea14a964474791d617e61a0e07d05",
-     "quote": "and Visualization People Petr Kellnhofer Petr Kellnhofer About Petr Kellnhofer has completed"
-    }
-   ]
-  },
-  {
    "person": "Qinwen Fan",
    "reviewer": "claude-s3-all-1219-apply",
    "reviewed_on": "2026-12-25",
@@ -6169,6 +6135,30 @@
      "quote": "Assistant Professors Dr.ir. Ö. (Özge) Okur Open menu Management Team Professors Professors Emeriti"
     }
    ]
+  },
+  {
+   "person": "Petr Kellnhofer",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-25",
+   "at": "2026-12-25T06:43:16+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20261209213751id_/https://kellnhofer.xyz/",
+   "sha256": "52aeebe06cdbbe402912335cc2d137545c98a79e734decadb20e4bf7e88a7eed",
+   "name_quote": "Petr Kellnhofer",
+   "tie_quote": "I am an Assistant Professor in the Computer Graphics and Visualization Group at the Delft University of Technology.",
+   "reason": "Coordinator ownership review, not independent (retain): Own homepage (Wayback 2026-12-09; the live host answers with a challenge, 401). Found by websites audit r5 (claude-s3-all-1219-auditor-tudelft-w-r5); applied as the in-sample fix."
+  },
+  {
+   "person": "Edoardo Charbon",
+   "reviewer": "claude-s3-all-1219-apply",
+   "reviewed_on": "2026-12-25",
+   "at": "2026-12-25T06:43:16+00:00",
+   "decision": "website_found",
+   "url": "https://www.epfl.ch/labs/aqua/",
+   "sha256": "018de73fed6ea1bf7ef5c0ccf83e09f787582b8f6d5da1639441cd1f48b03b63",
+   "name_quote": "Edoardo Charbon and Claudio Bruschini are also involved in the following courses",
+   "tie_quote": "Researchers at EPFL AQUA, TU Delft and Intel were awarded the AMD Best Paper award",
+   "reason": "Coordinator ownership review, not independent (retain): The EPFL AQUA lab he heads (people page: Head of Laboratory); the lab site names TU Delft. Found by websites audit r5; applied as the in-sample fix."
   }
  ]
 }
