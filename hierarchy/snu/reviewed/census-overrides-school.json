@@ -6574,8 +6574,41 @@
   "gap_ladder": {
    "2018": "closed: department_page_same_year http://eng.snu.ac.kr:80/professor?&title=&language=en&page=5 (observed 2018-03-25)"
   },
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Yanghee Choi' / 'Yang-Hee Choi' / 'Yang Hee Choi'. It has no SNU author of the name (the census lists the person as emeritus). No paper is attributed. The sweep's two other records naming the person are W6963512803 'CRAWDAD snu/bittorrent' (2022, a dataset record, not a paper) and W4298182027 (2022, a USP44-promoter methylation study bylined Sejong University and Yonsei University, a biology namesake); neither is attributed (2026-12-25 review, claude-s5-1222)."
+  "dblp": [
+   "https://dblp.org/pid/82/2088"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/82/2088",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/82/2088)",
+    "sha256": "1405324e34b876cd194c50addb9fae0d47017f5fc453d8bcad320f55af60d14d",
+    "quote": "Yanghee Choi | 201 records"
+   }
+  ],
+  "why_dblp": "2026-12-25 (claude-s5-1222): The identity audit of 2026-12-25 (round 2, reviewer sonnet-reviewer-snu-r2-1224) failed this row's earlier no_identity hold. 82/2088 'Yanghee Choi' is the only DBLP person of the name (201 networking records, 2008-2015 in the stored dump, many with the SNU CSE networking group). The reviewer read the person's Google Scholar profile (https://scholar.google.com/citations?user=Xm_UZdkAAAAJ: 'YANGHEE CHOI', Seoul National University, verified snu.ac.kr email) with the same information-centric-networking papers.",
+  "dblp_identity_review": {
+   "pi": "Yanghee Choi",
+   "school": "snu",
+   "dblp_pids": [
+    "82/2088"
+   ],
+   "dblp_names": [
+    "Yanghee Choi"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "82/2088",
+     "verdict": "this PI",
+     "records": 201
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-25",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Yanghee Choi')"
+  }
  },
  "Byung-Gon Chun": {
   "periods": [
@@ -12884,8 +12917,41 @@
   }
  },
  "In-Joong Ha": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'In-Joong Ha' / 'In Joong Ha' / 'Injoong Ha'. It has no SNU author of the name; the census tenure ends 2016-08. No paper is attributed. The sweep's only work naming 'In-Joong Ha' is W2343551298 (2016, Journal of the Korean Society for Aeronautical & Space Sciences, a missile terminal-guidance law, doi 10.5139/jksas.2016.44.3.203): its record bylines In-Joong Ha and Jin-Woo Hong at Samsung Electronics Co., Ltd and only the first author (Seong-Jae Yoo) at SNU ECE/ASRI, and its author id A5103593800 holds no other work. The topic fits the person's guidance-and-control field, but the record does not byline the person at SNU and one work is too little to tie the id, so it is not bound and not attributed (2026-12-25 review, claude-s5-1222)."
+  "dblp": [
+   "https://dblp.org/pid/09/2449"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/09/2449",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/09/2449)",
+    "sha256": "c32d1905287c8b5c33a208ddf1017504a4a94371bc6c5d3a3a23652f4ebfdc3d",
+    "quote": "In-Joong Ha | 42 records"
+   }
+  ],
+  "why_dblp": "2026-12-25 (claude-s5-1222): The identity audit of 2026-12-25 (round 2, reviewer sonnet-reviewer-snu-r2-1224) failed this row's earlier no_identity hold. 09/2449 'In-Joong Ha' is the only DBLP person of the name (42 records to 2014: nonlinear control and guidance papers). The reviewer read the publisher PDF of the person's 2016 paper (https://koreascience.or.kr/article/JAKO201611059007115.pdf, J. KSAS 44(3):203-211), which bylines 'In-Joong Ha' at Seoul National University as corresponding author (ijha@snu.ac.kr); the SNU OpenAlex sweep holds the same paper as W2343551298, where OpenAlex misplaces the person's affiliation as Samsung Electronics.",
+  "dblp_identity_review": {
+   "pi": "In-Joong Ha",
+   "school": "snu",
+   "dblp_pids": [
+    "09/2449"
+   ],
+   "dblp_names": [
+    "In-Joong Ha"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "09/2449",
+     "verdict": "this PI",
+     "records": 42
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-25",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'In-Joong Ha')"
+  }
  },
  "김성준 [ECE source 49b4b9b5145d]": {
   "openalex": [
@@ -13029,7 +13095,56 @@
   }
  },
  "김형일": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Hyung Il Kim' and its romanizations. The stored 2019 ECE list (https://web.archive.org/web/20190406194936id_/http://ee.snu.ac.kr:80/faculty/professor) gives kimchris@snu.ac.kr, https://chriskimvlsi.wordpress.com/ and 'VLSI design and integrated circuits'; the sweep's SNU 'Hyung-Il Kim' ids are a mechanical-aerospace author and a periodontics author, and no SNU work is bylined to a VLSI 'Chris Kim'. No id is tied (listed 2019 only); no paper is attributed."
+  "dblp": [
+   "https://dblp.org/pid/31/4424"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/31/4424",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/31/4424)",
+    "sha256": "be6b85cf36a225e615234981448df6737cdab5b9d76611c0fee3ecad863e7a46",
+    "quote": "Chris H. Kim | 183 records"
+   }
+  ],
+  "why_dblp": "2026-12-25 (claude-s5-1222): The identity audit of 2026-12-25 (round 2, reviewer sonnet-reviewer-snu-r2-1224) failed this row's earlier no_identity hold. 31/4424 'Chris H. Kim' (183 records, VLSI circuit design; ORCID 0000-0002-4194-1347 in the record) is the person: the stored 2019 ECE faculty list (https://web.archive.org/web/20190406194936id_/http://ee.snu.ac.kr:80/faculty/professor) gives 김형일 with kimchris@snu.ac.kr, https://chriskimvlsi.wordpress.com/ and 'VLSI design and integrated circuits'; the reviewer found the Google Scholar profile 'Chris H. Kim' (https://scholar.google.com/citations?user=qv-YB50AAAAJ) and a Korean faculty-listing post naming 김형일 as an SNU EE graduate with a Purdue doctorate, and DBLP's split record 61/4727 'Chris Hyung-Il Kim' (3 records, 2001-2006) carries the Korean given name.",
+  "dblp_identity_review": {
+   "pi": "김형일",
+   "school": "snu",
+   "dblp_pids": [
+    "31/4424"
+   ],
+   "dblp_names": [
+    "Chris H. Kim"
+   ],
+   "route": "official_profile_biography_match",
+   "evidence": [
+    {
+     "pid": "31/4424",
+     "verdict": "this PI",
+     "records": 183
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-25",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '김형일')"
+  },
+  "aliases": [
+   "Chris H. Kim",
+   "Chris Hyung-Il Kim"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-25",
+   "alias": "Chris H. Kim",
+   "why": "The census lists the person only as 김형일; the person publishes as 'Chris H. Kim' / 'Chris Hyung-Il Kim' (why_dblp), which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20190406194936id_/http://ee.snu.ac.kr:80/faculty/professor",
+     "quote": "김형일 kimchris@snu.ac.kr https://chriskimvlsi.wordpress.com/ VLSI design and integrated circuits"
+    }
+   ]
+  }
  }
 }

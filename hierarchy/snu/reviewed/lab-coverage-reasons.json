@@ -90,5 +90,43 @@
     "schools/snu/raw/openalex-sweep.sqlite"
    ]
   }
+ },
+ "In-Joong Ha": {
+  "papers": {
+   "code": "provider_byline_error",
+   "why": "2026-12-25 (claude-s5-1222): The person is listed in 2016, 2024 and 2026 (ECE lists). The bound DBLP record (09/2449) ends in 2014. The one in-window work, W2343551298 (2016, J. KSAS, a missile terminal-guidance law), bylines the person at SNU in the publisher PDF, but its OpenAlex record places the person at Samsung Electronics Co., Ltd, so the build cannot attribute it to the SNU lab; no other SNU work of the person exists in the sweep.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://dblp.org/pid/09/2449 (stored DBLP dump record; not fetched)",
+    "https://koreascience.or.kr/article/JAKO201611059007115.pdf (read by the audit reviewer)",
+    "schools/snu/raw/openalex-sweep.sqlite"
+   ]
+  }
+ },
+ "Yanghee Choi": {
+  "papers": {
+   "code": "output_outside_appointment",
+   "why": "2026-12-25 (claude-s5-1222): The person is listed 2016-2025 on the CSE lists (as emeritus). The bound DBLP record (82/2088) holds works to 2015, and the SNU OpenAlex sweep holds no SNU-bylined paper of the person in 2016-2025 (its two other records of the name are a 2022 CRAWDAD dataset record and a Sejong/Yonsei biology namesake). No paper falls inside the listed years.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://dblp.org/pid/82/2088 (stored DBLP dump record; not fetched)",
+    "schools/snu/raw/openalex-sweep.sqlite"
+   ]
+  }
+ },
+ "김형일": {
+  "papers": {
+   "code": "no_in_window_school_work",
+   "why": "2026-12-25 (claude-s5-1222): The person is listed only in the 2019 ECE list (https://web.archive.org/web/20190406194936id_/http://ee.snu.ac.kr:80/faculty/professor). The bound DBLP record's 2019 works (31/4424, 8 records) are University of Minnesota circuit papers, and the SNU OpenAlex sweep holds no SNU-bylined work of 'Chris H. Kim' / 'Hyung-Il Kim' in the VLSI field; no paper bylined SNU falls inside the listed year.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s5-1222",
+   "sources_checked": [
+    "https://dblp.org/pid/31/4424 (stored DBLP dump record; not fetched)",
+    "https://web.archive.org/web/20190406194936id_/http://ee.snu.ac.kr:80/faculty/professor",
+    "schools/snu/raw/openalex-sweep.sqlite"
+   ]
+  }
  }
 }
