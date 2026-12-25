@@ -9,6 +9,17 @@
     "census listings (ranks_by_year): 2026 only",
     "schools/umass/raw/openalex-sweep.sqlite (2016-2026): A5065555691, 7 works 2017-2024 plus one 2025 work under the ORCID"
    ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE professor. His engineering profile names no students and links no personal or lab site; no other page to read was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.umass.edu/engineering/about/directory/mani-krishna (engineering profile: no students, no personal or lab page linked)"
+   ]
   }
  },
  "Daeyoung Kim": {
@@ -70,6 +81,18 @@
     "DBLP dump dblp-2026-09-01: h/LauraMHaas 90 records 1982-2018",
     "schools/umass/raw/openalex-sweep.sqlite (2016-2026): 'Laura M. Haas' A5086612708 W2954384830"
    ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Joined UMass from IBM in 2017 (former Dean). No homepage or own lab page; the DREAM lab roster lists six faculty with no adviser per student (center roster, not recorded) and none of its names is tied to her.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://dream.cs.umass.edu/people/ (DREAM lab roster, live: 6 faculty, students and alumni with no per-student adviser (center roster, not recorded))",
+    "https://www.cics.umass.edu/about/directory/laura-haas (CICS profile: joined 2017 from IBM, former Dean; no student names)"
+   ]
   }
  },
  "Jack Wileden": {
@@ -83,6 +106,20 @@
     "DBLP dump dblp-2026-09-01: w/JackCWileden 72 records 1977-2014",
     "schools/umass/raw/openalex-sweep.sqlite (2016-2026): 'Wileden': none"
    ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor and Associate Dean. His homepage and the CCSL group site date from the late 1990s ('Last Update 2/28/98') and list students with no years; his CICS profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://people.cs.umass.edu/~jack/ccsl-www/ (PI/CCSL page: Last Update 2/28/98, no students)",
+    "https://web.archive.org/web/20241103061330id_/http://www-ccsl.cs.umass.edu/ (CCSL site capture: graduate/former students with no years, late-1990s publications)",
+    "https://www.cics.umass.edu/about/directory/jack-wileden (CICS profile: Associate Dean, no students)",
+    "http://www-ccsl.cs.umass.edu/ (www-ccsl 301 to https; https fetch failed (status -1))"
+   ]
   }
  },
  "David A. Mix Barrington": {
@@ -95,6 +132,423 @@
     "census listings (ranks_by_year): 2018-2026",
     "DBLP dump dblp-2026-09-01: b/DAMBarrington 49 records 1986-2014",
     "schools/umass/raw/openalex-sweep.sqlite (2016-2026): 'Barrington': none"
+   ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor Emeritus (retired May 2026). His homepage covers teaching and past administrative roles and names no advisees; his publications page was last changed in 2010; the Theory Group page is a multi-faculty roster (center roster, not recorded).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://people.cs.umass.edu/~barring/ (PI homepage, live: emeritus, retired May 2026; courses only, no students)",
+    "https://people.cs.umass.edu/~barring/publications/ (publications (last modified 2010): no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.cs.umass.edu/~barring/",
+     "sha256": "547ecb893447a72c453ea6447c5e97504fa0d494b89504653d4915430a37e05e",
+     "quote": "I retired in May 2026"
+    }
+   ]
+  }
+ },
+ "Akshay Krishnamurthy": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Assistant professor at UMass for two years, then left for Microsoft Research NYC; his ~akshay page already shows MSR NYC in the 2018 and 2019 captures, and no capture of it from 2016 or of his teaching page from 2016-2019 exists. No lab or group page is linked and no stored page names an advisee.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://people.cs.umass.edu/~akshay/ (live ~akshay: page moved to akshaykrishnamurthy.com)",
+    "https://akshaykrishnamurthy.com/ (current homepage (live and archived 2026-11-08): no students)",
+    "https://web.archive.org/web/20180830102504id_/https://people.cs.umass.edu/~akshay/ (~akshay, Wayback 2017/2018: already at MSR NYC)",
+    "https://web.archive.org/web/20191118173220id_/https://people.cs.umass.edu/~akshay/ (~akshay, Wayback 2019: already at MSR NYC)"
+   ],
+   "evidence": [
+    {
+     "url": "https://akshaykrishnamurthy.com/",
+     "sha256": "c9b8c8053aa628128548797235553cbeb075b2a45675f526a4a96b753078e3ca",
+     "quote": "Previously, I spent two years as an assistant professor"
+    }
+   ]
+  }
+ },
+ "Annie Raymond": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Mathematics associate professor with a CS listing. Her homepage and math profile have no students or advising section (undergraduate co-authors are starred on papers, which is not an advising statement); her CV is on Google Drive, which the kit refuses, and no 2019-2023 capture of the homepage exists.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://sites.google.com/view/annie-raymond/ (PI homepage, live 2026: no students or advising section (undergraduate coauthors starred on publications))",
+    "https://www.umass.edu/mathematics-statistics/about/directory/annie-raymond (math profile: no students)",
+    "https://www.umass.edu/mathematics-statistics/people/graduate-students (math graduate student directory: no adviser field)"
+   ]
+  }
+ },
+ "Arya Mazumdar": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Left UMass for UC San Diego in 2022. His UMass homepage (2019, 2021, 2022 captures) has no student or group section; his UCSD page sits behind a redirect that was not followed.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://web.archive.org/web/20190719105333id_/https://people.cs.umass.edu/~arya/ (PI home page, Wayback 2019: no student list)",
+    "https://web.archive.org/web/20210127170323id_/https://people.cs.umass.edu/~arya/ (PI home page, Wayback 2021: no student list)",
+    "https://web.archive.org/web/20220706063502id_/http://people.cs.umass.edu/~arya/ (PI home page, Wayback 2022: move notice, no student list)",
+    "http://people.cs.umass.edu/~arya/research.html (flagged http->https redirect, not followed)",
+    "http://mazumdar.ucsd.edu (new page: flagged redirect to https, not followed, archive not read)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20210127170323id_/https://people.cs.umass.edu/~arya/",
+     "sha256": "dba4c510fad412ec2bbab4b76d9cc9ac366a0c85b180cadceff16c350e936232",
+     "quote": "After five wonderful years at UMass, I am moving to UC San Diego soon."
+    }
+   ]
+  }
+ },
+ "Carlos Soto": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Joined UMass in September 2023. His site (home, bio, research, teaching) and current CV have no students or advising section; co-authors carry no advising statement.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://carlos-soto-phd.netlify.app (PI site home)",
+    "https://carlos-soto-phd.netlify.app/bio/ (bio: no students)",
+    "https://carlos-soto-phd.netlify.app/research/ (research: coauthors only)",
+    "https://carlos-soto-phd.netlify.app/teaching/ (teaching: no students)",
+    "https://carlos-soto-phd.netlify.app/CV.pdf (CV (current): no advising section)"
+   ]
+  }
+ },
+ "Eric Polizzi": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE professor. His personal page links software sites only; the FEAST contributor list gives no roles, and the NESSIE site (rendered, job 33195730) is a software description with no team. No CV or student list.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.umass.edu/engineering/about/directory/eric-polizzi (directory profile: links personal website; no students)",
+    "https://people.umass.edu/polizzi/ (personal page: links to software sites; no students, no CV)",
+    "http://www.feast-solver.org (FEAST solver home)",
+    "http://www.feast-solver.org/author.htm (FEAST developers/contributors list, no roles)",
+    "http://www.spike-solver.org (SPIKE home)",
+    "https://www.nessie-code.org/ (NESSIE site: JavaScript-built, kit text empty; needs render)",
+    "https://www.nessie-code.org/ (NESSIE site js render (job 33195730): software description only, no team)",
+    "https://www.nessie-code.org/contact (NESSIE contact page: JavaScript, empty kit text; not rendered)"
+   ]
+  }
+ },
+ "Ethan Zuckerman": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Joined UMass in fall 2020. His About page names two doctoral advisees but gives no years, so they cannot be dated (R-STU-14); his CV page is empty in our text and its 2021-2023 captures failed; the iDPI site (publicinfrastructure.org) answered 403 and was not worked around.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://ethanzuckerman.com/about-me/ (About Me: joined UMass fall 2020; \"I have advised Dr. Ifat Gazia and Dr. Spencer Lane on their doctoral dissertations\" (no years))",
+    "https://ethanzuckerman.com/cv/ (CV page: empty in kit text)",
+    "https://ethanzuckerman.com/ (homepage, no student list)",
+    "https://www.cics.umass.edu/about/directory/ethan-zuckerman (CICS profile: director of iDPI, previously MIT; no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ethanzuckerman.com/about-me/",
+     "sha256": "3aa8afc6f4564938e34282a6c3516f0ca74f1ae4360206395bfcb6d616d6406b",
+     "quote": "I have advised Dr. Ifat Gazia and Dr. Spencer Lane on their doctoral dissertations"
+    }
+   ]
+  }
+ },
+ "Grant Van Horn": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Assistant professor at UMass since September 2023. His homepage, teaching page and CV list no students; the only roster naming him is the five-faculty Vision Lab page (center roster, not recorded).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://gvh.codes (own homepage: no students section)",
+    "https://gvh.codes/assets/gvh_cv.pdf (CV: no advising section; UMass Assistant Professor 09/2023-)",
+    "https://gvh.codes/teaching/ (teaching page: no students)",
+    "http://vis-www.cs.umass.edu/people.html (live fetch failed (status -1); multi-faculty Vision Lab roster is a center roster under the batch-4 decision)"
+   ]
+  }
+ },
+ "Holly Yanco": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Distinguished Professor who moved to UMass Amherst from UMass Lowell (listed at Amherst only in 2026). Her CICS profile names no lab or students; the HRI Lab pages belong to UMass Lowell (previous school) and were not mined.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.cics.umass.edu/about/directory/holly-yanco (CICS profile: Distinguished Professor, no lab or students)",
+    "https://web.archive.org/web/20260319100640id_/https://www.cs.uml.edu/~holly/ (UMass Lowell homepage and HRI lab (previous school), no student list)"
+   ]
+  }
+ },
+ "J. Eliot Moss": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Emeritus since 2020 (CV, Spring 2021). His personal page (last changed 2015), CV and CICS profile list no supervised students; the ALI group page was last changed in 1998.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://web.archive.org/web/20260803092736id_/https://people.cs.umass.edu/~moss/ (personal page, Wayback 2026 (last modified 2015); no student list)",
+    "https://people.cs.umass.edu/~moss/fullcv.pdf (CV dated Spring 2021: emeritus 2020; no supervision list)",
+    "https://www.cics.umass.edu/about/directory/j-eliot-moss (CICS profile)",
+    "https://web.archive.org/web/20170513072906id_/http://www-ali.cs.umass.edu/main.html (ALI group page (last changed 1998); Personnel.html only redirects back to a 2015 capture, not followed)"
+   ]
+  }
+ },
+ "James Allan": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "CIIR co-director. His homepage names no students; CIIR's student and alumni pages give no adviser per student (center roster, not recorded) and CIIR news has no advisee statements. Thesis records, the main source for his students, are on ScholarWorks, which refused our fetcher.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://ciir.cs.umass.edu/~allan/?_gl=1*pcqgjh*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcxOTI1MTAyMi4xNy4xLjE3MTkyNTYyODAuMC4wLjA. (PI homepage: no student list)",
+    "https://ciir.cs.umass.edu/graduate_students (CIIR Graduate Students: no advisers (center roster))",
+    "https://ciir.cs.umass.edu/alumni (CIIR alumni: names/degree/year, no advisers (center roster))",
+    "https://ciir.cs.umass.edu/news (CIIR news: searched for Allan, no advisee statements found)"
+   ]
+  }
+ },
+ "James Kurose": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Distinguished Professor (NSF leave 2015-2019). His completed-PhD lists on the group site and CV are undated, and the group people page shared with Towsley is unchanged from 2021 to 2026 and still lists people who had left (stale), so no 2016-2026 student can be dated.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www-net.cs.umass.edu/personnel/kurose.html (bio; on NSF leave 2015-2019)",
+    "https://www-net.cs.umass.edu/personnel/students.htm (graduated PhD students and postdocs, undated)",
+    "https://gaia.cs.umass.edu/personnel/kurose_full_cv.pdf (CV: completed PhD students and post-docs, undated)",
+    "https://www-net.cs.umass.edu// (group home (led by Kurose and Towsley))",
+    "https://web.archive.org/web/20210426060159id_/http://www-net.cs.umass.edu/networks/people.html (group people page, earliest capture found (2021), same bytes as live: stale)"
+   ]
+  }
+ },
+ "James MacGregor Smith": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "MIE professor who died in February 2024. The college obituary names no students, and no homepage or lab page is known.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.umass.edu/engineering/news/jim-smith (College obituary news (2024): no students named)"
+   ]
+  }
+ },
+ "Justin Domke": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS associate professor. His homepage (live and 2021 capture), prospective-PhD page and CICS profile list publications and teaching only and name no students; no CV or lab page is linked.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://people.cs.umass.edu/~domke/ (PI homepage, live: no student list; no CV link)",
+    "https://web.archive.org/web/20211017123258id_/https://people.cs.umass.edu/~domke/ (PI homepage, Wayback 2021: no student list)",
+    "https://people.cs.umass.edu/~domke/prospective_phd.html (prospective PhD page: no names)",
+    "https://www.cics.umass.edu/about/directory/justin-domke (CICS profile: no names)"
+   ]
+  }
+ },
+ "Katrin Erk": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Moved to UMass Amherst from UT Austin in 2025. Her Students and PostDocs page lists only UT Austin-era students (previous school) and no UMass student is named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.katrinerk.com (PI homepage, live)",
+    "https://www.katrinerk.com/about (About page: moved to UMass Amherst in 2025)",
+    "https://www.katrinerk.com/teaching/students-and-postdocs (Students and PostDocs page: all pre-move (University of Texas at Austin era))",
+    "https://www.cics.umass.edu/about/directory/katrin-erk (CICS profile)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.katrinerk.com/about",
+     "sha256": "964a25742e144b2a1513900f590d7a7d1b3643bad89cc8913b6960e84ab580be",
+     "quote": "In 2025, she moved to the University of Massachusetts Amherst."
+    }
+   ]
+  }
+ },
+ "Laure Thompson": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Former UMass assistant professor, now a research software engineer at Princeton. Her homepage and CV list teaching, publications and service only, with no advisees.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://laurejt.github.io/ (PI homepage, live: now research software engineer at Princeton; previously assistant professor at UMass; no students)",
+    "https://laurejt.github.io/CV.pdf (CV: no advising section or student names)"
+   ]
+  }
+ },
+ "Lee Spector": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Primary appointment at Hampshire College and then Amherst College; a UMass adjunct from 2019. His CV's single list mixes committee membership and advising with no years, and the PUSH Lab page lists participants without roles, so no UMass advisee can be bound.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://lspector.github.io (home page)",
+    "https://lspector.github.io/push.html (PUSH Lab participants with school tags, no role words)",
+    "https://lspector.github.io/spector-cv-20260701.pdf (CV 2026: one mixed undated \"Committee Memberships or Advisorships\" list)"
+   ]
+  }
+ },
+ "Lixin Gao": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE professor. Her directory profile links no personal site, lab page or CV and names no students; stored UMass PDFs name her only as a committee member (2014, before the window).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.umass.edu/engineering/about/directory/lixin-gao (directory profile: no personal/lab site or CV link; no students)",
+    "https://www.umass.edu/engineering/about/directory?s=&field_person__profile_type_ref_target_id%5B411%5D=411&page=6 (faculty directory listing (known page): profile link only)"
+   ]
+  }
+ },
+ "Mark D. Corner": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Left academia for Google in January 2022. His site (live, 2018 and 2021 captures) links About, Publications, Teaching and MS advising only, with no group or people page, CV or named student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://markdcorner.com/ (PI homepage, live: left academia for Google in January 2022; no students named)",
+    "https://web.archive.org/web/20181120221845id_/https://markdcorner.com/ (PI homepage, Wayback 2018: no student page linked)",
+    "https://web.archive.org/web/20211202105906id_/https://markdcorner.com/ (PI homepage, Wayback 2021: no students named)"
+   ],
+   "evidence": [
+    {
+     "url": "https://markdcorner.com/",
+     "sha256": "9e13597f6ea25300c2ed5d3dc896490a58698cc4d1a58393950aca49b2c39bef",
+     "quote": "in January of 2022 I left academia to work at Google"
+    }
+   ]
+  }
+ },
+ "Markos A. Katsoulakis": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Mathematics professor. His homepage (2024 capture) and directory profile name no students; his 2026 CV sits behind a Dropbox JavaScript viewer with no readable text and was not read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://web.archive.org/web/20241210061705id_/https://people.math.umass.edu/~markos/ (personal homepage (Wayback 2024): no students, no CV)",
+    "https://www.umass.edu/mathematics-statistics/about/directory/markos-katsoulakis (directory profile: links Brief CV (2026) on Dropbox; no students named)",
+    "https://www.dropbox.com/scl/fi/vmxafvhorxnliqrs3f3zt/BriefCV_KATSOULAKIS_2026.pdf?rlkey=eda2wfjlydtr8ie21doxate2v&st=in20qrmm&dl=0 (Brief CV: Dropbox viewer page, empty kit text; not read (no download URL constructed))"
+   ]
+  }
+ },
+ "Neha Makhija": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Assistant professor at UMass since September 2025. Her homepage is recruiting text only and her December 2025 CV names no UMass advisee; the DREAM people page is a six-faculty center roster.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://people.cs.umass.edu/~nehamakhija/ (PI homepage, live: recruiting text only, no student list)",
+    "https://people.cs.umass.edu/~nehamakhija/files/251205-Neha-Makhija-CV.pdf (CV dated 2025-12-05: no UMass advisees named)",
+    "https://dream.cs.umass.edu/ (DREAM lab home)",
+    "https://dream.cs.umass.edu/people/ (DREAM people: 6 faculty, no per-student adviser (center roster, not recorded))"
+   ]
+  }
+ },
+ "René Just": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Moved to the University of Washington. His UMass homepage (2017-2018 captures) has no student list; his UW students page lists only current UW students with no years or alumni.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://web.archive.org/web/20180102002539id_/https://people.cs.umass.edu/~rjust/ (PI homepage, Wayback 2018 (same text 2017): no student list)",
+    "https://web.archive.org/web/20210415052452id_/https://people.cs.umass.edu/~rjust/ (Wayback 2021: meta refresh to the UW homepage)",
+    "https://people.cs.umass.edu/~rjust/ (live 2026: 404)",
+    "https://homes.cs.washington.edu/~rjust/ (UW homepage (approved refresh target; bare path 301 to trailing slash), live 2026: no student list)",
+    "https://homes.cs.washington.edu/~rjust/students.html (UW students page, live 2026: current UW students only, no years, no alumni)",
+    "https://bkushigian.github.io (Kushigian homepage (linked from UW students page): UW PhD student; no UMass study stated)"
+   ]
+  }
+ },
+ "Roderic A. Grupen": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "LPR lab director. His homepage (2024 capture) has no student list; the LPR People page (2020 and 2024 captures) lists 'Members' without roles and undated alumni, and no page read gives a member's role or adviser.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://web.archive.org/web/20240807053717id_/https://www-robotics.cs.umass.edu/~grupen/ (PI homepage, Wayback 2024 (no student list))",
+    "https://web.archive.org/web/20221207154304id_/http://www-robotics.cs.umass.edu (LPR home, Wayback 2022)",
+    "https://web.archive.org/web/20200613192622id_/https://www-robotics.cs.umass.edu/index.php/Main/People (LPR People, Wayback 2020: Members (no role) and undated Alumni)",
+    "https://web.archive.org/web/20241105092117id_/https://www-robotics.cs.umass.edu/index.php/Main/People (LPR People, Wayback 2024: Members (no role) and undated Alumni)",
+    "https://github.com/oscar-youngquist (linked member page: PhD student in the HCR lab, does not name Grupen)"
+   ]
+  }
+ },
+ "Weibo Gong": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE professor. His directory profile links a CV (March 2022) that says only that his students are well placed and names none; no lab or personal page.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "UMass ScholarWorks theses and dissertations: not harvested (the repository refused our fetcher at school setup, 12-24), so advisers come only from lab pages, CVs and profiles",
+    "stage-6 lab-by-lab review 12-24/25 (scratch/s6m-1224/LAB-BRIEF.md): lab/personal sites, CVs, Wayback captures, department pages",
+    "https://www.umass.edu/engineering/about/directory/weibo-gong (directory profile: CV link, no lab or personal site)",
+    "https://www.umass.edu/engineering/media/1636/download?inline (CV March 2022: no student list)"
    ]
   }
  }
