@@ -2,105 +2,23 @@
  "school": "snu",
  "cls": "identity",
  "stage": "5",
- "drawn_at": "2026-12-24T23:41:24Z",
+ "drawn_at": "2026-12-25T00:21:59Z",
  "seed": "fc0d883a98e0",
  "n": 50,
  "worker": "claude-s5-1222",
  "population": {
   "한경구": "d765de7716aabc0d",
-  "Jun-Seok Park": "f1536bfbc69890ec",
-  "Hyunjoo Jenny Lee": "3fc1acbf1c159697",
-  "김태형": "8e3341a3a5e1bd5f",
-  "Yanghee Choi": "8d29e66726519248",
-  "Jinsoo Kim": "ee41497f3f6a0ca0",
-  "In-Joong Ha": "3b89ada981d14e32",
+  "Yanghee Choi": "ebae598c041c044b",
+  "In-Joong Ha": "0aa7c494492f53a9",
   "김형일": "5b4efed5a0435206"
  },
  "sample": [
-  "Hyunjoo Jenny Lee",
   "In-Joong Ha",
-  "Jinsoo Kim",
-  "Jun-Seok Park",
   "Yanghee Choi",
-  "김태형",
   "김형일",
   "한경구"
  ],
- "sample_hash": "8390d8299debe693",
- "reviewer": "sonnet-reviewer-snu-1224",
- "verdicts": [
-  {
-   "name": "Hyunjoo Jenny Lee",
-   "verdict": "fail",
-   "evidence": "https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime lists 'Lee, Hyunjoo (Jenny)', Professor, homepage http://bmm-lab.com, hyunjoo@snu.ac.kr; http://bmm-lab.com (SNU ECE, PI Hyunjoo Jenny Lee) lists four 2026 papers. Local sweep author A5049159170: W7204479512 and W7213878724 (2026) carry 'Department of Electrical and Computer Engineering, Seoul National University' in this person's byline, contrary to the held reason. FIXED 2026-12-24 (claude-s5-1222): hold removed; bound with this audit cited.",
-   "fixed": true,
-   "reviewed_by": "sonnet-reviewer-snu-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "8390d8299debe693"
-  },
-  {
-   "name": "In-Joong Ha",
-   "verdict": "pass",
-   "evidence": "Sweep name search found only W2343551298 (2016, A5103593800), where 'In-Joong Ha' is bylined Samsung Electronics (a co-author is SNU ASRI/ECE), not an SNU unit. A WebSearch for the name and 2016 publications showed no SNU page or author record for this person.",
-   "fixed": false,
-   "reviewed_by": "sonnet-reviewer-snu-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "8390d8299debe693"
-  },
-  {
-   "name": "Jinsoo Kim",
-   "verdict": "fail",
-   "evidence": "SNU ECE list (https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime) gives 'Kim, Jinsoo', Wearable Robotics, homepage https://sites.google.com/snu.ac.kr/jkim, jinskim@snu.ac.kr. https://sites.google.com/snu.ac.kr/jkim/publications lists their papers, e.g. Science 2019 (exosuit, walking and running), Scientific Reports 2022, Nature Medicine 2024. FIXED 2026-12-24 (claude-s5-1222): hold removed; bound with this audit cited.",
-   "fixed": true,
-   "reviewed_by": "sonnet-reviewer-snu-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "8390d8299debe693"
-  },
-  {
-   "name": "Jun-Seok Park",
-   "verdict": "fail",
-   "evidence": "SNU ECE list gives 'Park, Jun-Seok', Assistant Professor, homepage https://sites.google.com/snu.ac.kr/soc, junseok.park@snu.ac.kr. https://sites.google.com/snu.ac.kr/soc/publication/journals lists Jun-Seok Park's papers, including a 2025 JSSC article (4nm mobile SoC neural processing unit) and 2011-2015 papers. FIXED 2026-12-24 (claude-s5-1222): hold removed; bound with this audit cited.",
-   "fixed": true,
-   "reviewed_by": "sonnet-reviewer-snu-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "8390d8299debe693"
-  },
-  {
-   "name": "Yanghee Choi",
-   "verdict": "pass",
-   "evidence": "https://mmlab.snu.ac.kr/~yhchoi/ shows no publications; the first 200,000 characters of https://mmlab.snu.ac.kr/publications/international/ showed no 2016-or-later paper by Yanghee Choi (the rest was not read). Sweep name hits have no SNU-unit paper: one Sejong byline (another person) and a CRAWDAD dataset record (W6963512803, 'eoul National University', 2022), which is not a paper.",
-   "fixed": false,
-   "reviewed_by": "sonnet-reviewer-snu-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "8390d8299debe693"
-  },
-  {
-   "name": "김태형",
-   "verdict": "fail",
-   "evidence": "https://laba.snu.ac.kr/ (SNU Lab of AI and Big Data for Agriculture, PI Prof. Taehyeong Kim) lists their papers 2023-2026. Sweep authors A5100707037 (W4413333876, W4416951728) and A5125666785 (W7124435019) carry SNU Biosystems Engineering bylines, so the held claim that no clean id exists is wrong. FIXED 2026-12-24 (claude-s5-1222): hold removed; bound with this audit cited.",
-   "fixed": true,
-   "reviewed_by": "sonnet-reviewer-snu-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "8390d8299debe693"
-  },
-  {
-   "name": "김형일",
-   "verdict": "pass",
-   "evidence": "https://chriskimvlsi.wordpress.com/ is private and shows nothing. Sweep name search (Hyung/Hyoung/Hyeong Il Kim, Chris Kim) showed only mechanical-aerospace, periodontics, microbiology/surgery, civil-engineering and similar authors, and two WebSearches found no SNU page or VLSI author record for this person.",
-   "fixed": false,
-   "reviewed_by": "sonnet-reviewer-snu-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "8390d8299debe693"
-  },
-  {
-   "name": "한경구",
-   "verdict": "pass",
-   "evidence": "Sweep search on Han romanizations and on SNU Liberal Studies/Anthropology bylines found no work by this person. WebSearch showed they are an SNU College of Liberal Studies anthropologist with older publications (e.g. Korea Journal 2003, 2010 items), but I saw no SNU page listing papers and no SNU-bylined work in the listed years.",
-   "fixed": false,
-   "reviewed_by": "sonnet-reviewer-snu-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "8390d8299debe693"
-  }
- ],
- "reviewed_at": "2026-12-25T00:04:26Z"
+ "sample_hash": "6a3158629b4240e2",
+ "reviewer": null,
+ "verdicts": []
 }
