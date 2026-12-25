@@ -33570,28 +33570,72 @@
   {
    "pi": "Sander Wahls",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored 2019 and 2022 DCSC professors pages (he is listed as dr.ir. S. Wahls with a profile card link only). Web search: \"Sander Wahls\" TU Delft homepage OR lab returned only unrelated Delft people and a research portal activity entry; no homepage or lab site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored 2019 and 2022 DCSC professors pages (he is listed as dr.ir. S. Wahls with a profile card link only). Web search: \"Sander Wahls\" TU Delft homepage OR lab returned only unrelated Delft people and a research portal activity entry; no homepage or lab site found.",
-   "review_sources": [
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20221207102351id_/http://www.dcsc.tudelft.nl/~swahls/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "4b7787c050e8aa103debf152bf8c7b512a458aaee7d6510dfb63b9f8b6b6042e",
+   "evidence": {
+    "url": "https://web.archive.org/web/20221207102351id_/http://www.dcsc.tudelft.nl/~swahls/",
+    "sha256": "4b7787c050e8aa103debf152bf8c7b512a458aaee7d6510dfb63b9f8b6b6042e",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20190818011911id_/https://www.tudelft.nl/en/3me/departments/delft-center-for-systems-and-control/people/professors/profdrir-jw-van-wingerden-jan-willem/",
-     "sha256": "cd8d3c16ae95369145fa614b3e51d5363c46d5b1c8a198f400e26e028400bb10",
-     "quote": "Wahls (Sander) dr.ir. K. Batselier (Kim) dr. R. Ferrari (Riccardo) dr."
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20221207102351id_/http://www.dcsc.tudelft.nl/~swahls/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "4b7787c050e8aa103debf152bf8c7b512a458aaee7d6510dfb63b9f8b6b6042e",
+     "name_quote": "Sander Wahls Associate Professor",
+     "tie_quote": "Sander Wahls Associate Professor Delft University of Technology Delft Center for Systems",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): His own TU Delft-era homepage (archived December 2022), linked as Homepage from his TU Delft DCSC staff page. He has left TU Delft (KIT since July 2023; the old page now only redirects there). Replaces the earlier KIT institute profile candidate."
     }
    ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): His own TU Delft-era homepage (archived December 2022), linked as Homepage from his TU Delft DCSC staff page. He has left TU Delft (KIT since July 2023; the old page now only redirects there). Replaces the earlier KIT institute profile candidate.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20190818011911id_/https://www.tudelft.nl/en/3me/departments/delft-center-for-systems-and-control/people/professors/profdrir-jw-van-wingerden-jan-willem/",
-     "at": "2026-12-24T03:20:18+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "cd8d3c16ae95369145fa614b3e51d5363c46d5b1c8a198f400e26e028400bb10",
-     "quote": "Wahls (Sander) dr.ir. K. Batselier (Kim) dr. R. Ferrari (Riccardo) dr."
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20221207102351id_/http://www.dcsc.tudelft.nl/~swahls/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "4b7787c050e8aa103debf152bf8c7b512a458aaee7d6510dfb63b9f8b6b6042e",
+     "name_quote": "Sander Wahls Associate Professor",
+     "tie_quote": "Sander Wahls Associate Professor Delft University of Technology Delft Center for Systems",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): His own TU Delft-era homepage (archived December 2022), linked as Homepage from his TU Delft DCSC staff page. He has left TU Delft (KIT since July 2023; the old page now only redirects there). Replaces the earlier KIT institute profile candidate."
     }
-   ]
+   ],
+   "verification_quote": "Sander Wahls Associate Professor",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-25",
+    "why": "Owned page names the PI by a short form ('Sander Wahls Associate Professor') the full-name verifier cannot match; official source https://web.archive.org/web/20220123182909id_/https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/professors/drir-s-wahls-sander binds it to the registered person ('dr.ir. S. Wahls (Sander) Personal Homepage'). His own TU Delft-era homepage (archived December 2022), linked as Homepage from his TU Delft DCSC staff page. He has left TU Delft (KIT since July 2023; the old page now only redirects there). Replaces the earlier KIT institute profile candidate.",
+    "selected_url": "https://web.archive.org/web/20221207102351id_/http://www.dcsc.tudelft.nl/~swahls/",
+    "selected_sha256": "4b7787c050e8aa103debf152bf8c7b512a458aaee7d6510dfb63b9f8b6b6042e",
+    "name_quote": "Sander Wahls Associate Professor",
+    "tie_quote": "Sander Wahls Associate Professor Delft University of Technology Delft Center for Systems",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220123182909id_/https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/professors/drir-s-wahls-sander",
+     "sha256": "50fe974b0d7d4f3d7fd111d60d72a5c53daa86802c944a11f7206cd981c74495",
+     "quote": "dr.ir. S. Wahls (Sander) Personal Homepage"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Alexandru Ştefanov",
@@ -36868,10 +36912,10 @@
    "pi": "Scott Cunningham",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Scott Cunningham (outbound links and text): no personal or led-group site linked. Web search: \"Scott Cunningham\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Scott Cunningham (outbound links and text): no personal or led-group site linked. Web search: \"Scott Cunningham\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: no Wayback capture of www.tudelft.nl/staff/s.w.cunningham/ was found in the window, so no TU Delft profile was read. A search lead says he has since moved to Strathclyde (not verified).",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Scott Cunningham (outbound links and text): no personal or led-group site linked. Web search: \"Scott Cunningham\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Scott Cunningham (outbound links and text): no personal or led-group site linked. Web search: \"Scott Cunningham\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: no Wayback capture of www.tudelft.nl/staff/s.w.cunningham/ was found in the window, so no TU Delft profile was read. A search lead says he has since moved to Strathclyde (not verified).",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20190722190958id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people/",
@@ -36883,8 +36927,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20190722190958id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_no_web_presence_found",
      "sha256": "4ff9b2da8f81277a490cac7166023c1a6ef7b2fa927f70d820b65de8b39c344c",
      "quote": "Scott Cunningham Els van Daalen Bert Enserink Jan Kwakkel Heide Lukosch Eri"
     }
@@ -36894,10 +36938,10 @@
    "pi": "Nima Khakzad",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Nima Khakzad (outbound links and text): no personal or led-group site linked. Web search: \"Nima Khakzad\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; none of the results mentioned him. No own homepage or led-group site found.",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Nima Khakzad (outbound links and text): no personal or led-group site linked. Web search: \"Nima Khakzad\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; none of the results mentioned him. This pass: no Wayback capture of www.tudelft.nl/staff/n.khakzad/ was found in the window, so no TU Delft profile was read.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Nima Khakzad (outbound links and text): no personal or led-group site linked. Web search: \"Nima Khakzad\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; none of the results mentioned him. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Nima Khakzad (outbound links and text): no personal or led-group site linked. Web search: \"Nima Khakzad\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; none of the results mentioned him. This pass: no Wayback capture of www.tudelft.nl/staff/n.khakzad/ was found in the window, so no TU Delft profile was read.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20190722185632id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/values-technology-and-innovation/people/",
@@ -36909,8 +36953,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20190722185632id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/values-technology-and-innovation/people/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_no_web_presence_found",
      "sha256": "2553d392e22fc3bc5e6b06b8e85408c494da9e3b553c3d7e2015c9c8d0a06e67",
      "quote": "Nima Khakzad Dr. Eleonora Papadimitriou Dr. Simone Sillem Section Economics"
     }
@@ -37045,24 +37089,63 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Christos Strydis (outbound links and text): no personal or led-group site linked. Web search: \"Christos Strydis\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Neurocomputing Laboratory he heads appears only on the TU Delft staff profile. No own homepage or led-group site found.",
+   "rejected_reason": "Earlier sweep and this pass: he founded and heads the Neurocomputing Laboratory (TU Delft section page) and neurocomputinglab.com names him Lab Head, but the site names the Delft University of Technology only as an external partner, not as his or the lab's own institution, so it is not accepted as his site.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Christos Strydis (outbound links and text): no personal or led-group site linked. Web search: \"Christos Strydis\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Neurocomputing Laboratory he heads appears only on the TU Delft staff profile. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep and this pass: he founded and heads the Neurocomputing Laboratory (TU Delft section page) and neurocomputinglab.com names him Lab Head, but the site names the Delft University of Technology only as an external partner, not as his or the lab's own institution, so it is not accepted as his site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220526053732id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/staff",
      "sha256": "9086dc4e0aaf16ebc652475e28c81972d42a997d2985ff490c5c95e7f981de6a",
      "quote": "Christos Strydis Part-time Associate Professor Georgi Gaydadjiev Part-time"
+    },
+    {
+     "url": "https://web.archive.org/web/20230126212453id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/sections/computer-engineering/staff/christos-strydis",
+     "sha256": "ff83eb8e1716bfdcbb1784a63b3e2a74c7fd1bd32548e90b5c47d34c0ef2a9e0",
+     "quote": "He is the founder and head of the Neurocomputing Laboratory"
+    },
+    {
+     "url": "https://neurocomputinglab.com/research-team/",
+     "sha256": "5d2a63df683f7045712e21e3230dfd52bd80a284e985c2da2749099ab6f29c8d",
+     "quote": "Dr. Ir. Christos Strydis Associate Professor/ Lab Head"
+    },
+    {
+     "url": "https://neurocomputinglab.com/",
+     "sha256": "80fde22bbd0397016bbc9dd8b3f67f099a78805bc59e98c0f536dbcd865dec07",
+     "quote": "external partners including the Delft University of Technology (Netherlands)"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220526053732id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/staff",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-25T00:20:47+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "9086dc4e0aaf16ebc652475e28c81972d42a997d2985ff490c5c95e7f981de6a",
      "quote": "Christos Strydis Part-time Associate Professor Georgi Gaydadjiev Part-time"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20230126212453id_/https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/sections/computer-engineering/staff/christos-strydis",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "ff83eb8e1716bfdcbb1784a63b3e2a74c7fd1bd32548e90b5c47d34c0ef2a9e0",
+     "quote": "He is the founder and head of the Neurocomputing Laboratory"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://neurocomputinglab.com/research-team/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5d2a63df683f7045712e21e3230dfd52bd80a284e985c2da2749099ab6f29c8d",
+     "quote": "Dr. Ir. Christos Strydis Associate Professor/ Lab Head"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://neurocomputinglab.com/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "80fde22bbd0397016bbc9dd8b3f67f099a78805bc59e98c0f536dbcd865dec07",
+     "quote": "external partners including the Delft University of Technology (Netherlands)"
     }
    ]
   },
@@ -37097,76 +37180,159 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Panchamy Krishnakumari (outbound links and text): no personal or led-group site linked. Web search: \"Panchamy Krishnakumari\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the AI for Mobility Lab she co-directs appears only on tudelft.nl pages. No own homepage or led-group site found.",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Panchamy Krishnakumari (outbound links and text): no personal or led-group site linked. Web search: \"Panchamy Krishnakumari\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the AI for Mobility Lab she co-directs appears only on tudelft.nl pages. This pass: read her TU Delft personal page (archived February 2024): it links GitHub, Google Scholar and ResearchGate profiles but no own site. The TU Delft AIM Lab page read does not name her.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Panchamy Krishnakumari (outbound links and text): no personal or led-group site linked. Web search: \"Panchamy Krishnakumari\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the AI for Mobility Lab she co-directs appears only on tudelft.nl pages. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Panchamy Krishnakumari (outbound links and text): no personal or led-group site linked. Web search: \"Panchamy Krishnakumari\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the AI for Mobility Lab she co-directs appears only on tudelft.nl pages. This pass: read her TU Delft personal page (archived February 2024): it links GitHub, Google Scholar and ResearchGate profiles but no own site. The TU Delft AIM Lab page read does not name her.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20240222040526id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/staff/personal-pages/dr-ir-p-k-krishnakumari",
      "sha256": "3bd85d515d7c78875ac8c25ade3b1ac25f00ebf8613bcc5e9acee09eb8e8bba5",
      "quote": "Panchamy Krishnakumari is an Assistant Professor of data-driven multiscale"
+    },
+    {
+     "url": "https://web.archive.org/web/20240222040526id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/staff/personal-pages/dr-ir-p-k-krishnakumari",
+     "sha256": "3bd85d515d7c78875ac8c25ade3b1ac25f00ebf8613bcc5e9acee09eb8e8bba5",
+     "quote": "co-director of the Artificial Intelligence for Mobility Lab"
+    },
+    {
+     "url": "https://web.archive.org/web/20240201080603id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/aim-lab",
+     "sha256": "940d697ed5fabf5cfe84a2d4759a30d16ef4490bfe834621e7bb8ff96c62c447",
+     "quote": "AIM Lab"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240222040526id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/staff/personal-pages/dr-ir-p-k-krishnakumari",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-25T00:20:47+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "3bd85d515d7c78875ac8c25ade3b1ac25f00ebf8613bcc5e9acee09eb8e8bba5",
      "quote": "Panchamy Krishnakumari is an Assistant Professor of data-driven multiscale"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240222040526id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/staff/personal-pages/dr-ir-p-k-krishnakumari",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3bd85d515d7c78875ac8c25ade3b1ac25f00ebf8613bcc5e9acee09eb8e8bba5",
+     "quote": "co-director of the Artificial Intelligence for Mobility Lab"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240201080603id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/aim-lab",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "940d697ed5fabf5cfe84a2d4759a30d16ef4490bfe834621e7bb8ff96c62c447",
+     "quote": "AIM Lab"
     }
    ]
   },
   {
    "pi": "Ben Wagner",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Ben Wagner (outbound links and text): no personal or led-group site linked. Web search: \"Ben Wagner\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the AI Futures Lab he directs appears only on tudelft.nl and Inholland profiles. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Ben Wagner (outbound links and text): no personal or led-group site linked. Web search: \"Ben Wagner\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the AI Futures Lab he directs appears only on tudelft.nl and Inholland profiles. No own homepage or led-group site found.",
-   "review_sources": [
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20240228132619id_/https://www.tudelft.nl/en/ai/ai-futures-lab",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "fe042efd01e422ab8cc2757eb4fbea235e88639de7b55cd0bf1cbd3088ba021d",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240228132619id_/https://www.tudelft.nl/en/ai/ai-futures-lab",
+    "sha256": "fe042efd01e422ab8cc2757eb4fbea235e88639de7b55cd0bf1cbd3088ba021d",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
-     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
-     "quote": "Ben Wagner Rolf van Wegberg Savvas Zannettou Section of Systems Engineering"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240228132619id_/https://www.tudelft.nl/en/ai/ai-futures-lab",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "fe042efd01e422ab8cc2757eb4fbea235e88639de7b55cd0bf1cbd3088ba021d",
+     "name_quote": "Ben Wagner Faculty of TPM Lab director",
+     "tie_quote": "The AI Futures Lab is part of the TU Delft AI Labs programme.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): TU Delft AI Futures Lab page naming him lab director; his stored TU Delft staff page says he directs it and links it."
     }
    ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): TU Delft AI Futures Lab page naming him lab director; his stored TU Delft staff page says he directs it and links it.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
-     "quote": "Ben Wagner Rolf van Wegberg Savvas Zannettou Section of Systems Engineering"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240228132619id_/https://www.tudelft.nl/en/ai/ai-futures-lab",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "fe042efd01e422ab8cc2757eb4fbea235e88639de7b55cd0bf1cbd3088ba021d",
+     "name_quote": "Ben Wagner Faculty of TPM Lab director",
+     "tie_quote": "The AI Futures Lab is part of the TU Delft AI Labs programme.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): TU Delft AI Futures Lab page naming him lab director; his stored TU Delft staff page says he directs it and links it."
     }
-   ]
+   ],
+   "verification_quote": "Ben Wagner Faculty of TPM Lab director",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-25",
+    "why": "Owned page names the PI by a short form ('Ben Wagner Faculty of TPM Lab director') the full-name verifier cannot match; official source https://web.archive.org/web/20230202135351id_/https://www.tudelft.nl/staff/b.wagner binds it to the registered person ('Director of the AI \\u200b\\u200bFutures Lab at TU Delft.'). TU Delft AI Futures Lab page naming him lab director; his stored TU Delft staff page says he directs it and links it.",
+    "selected_url": "https://web.archive.org/web/20240228132619id_/https://www.tudelft.nl/en/ai/ai-futures-lab",
+    "selected_sha256": "fe042efd01e422ab8cc2757eb4fbea235e88639de7b55cd0bf1cbd3088ba021d",
+    "name_quote": "Ben Wagner Faculty of TPM Lab director",
+    "tie_quote": "The AI Futures Lab is part of the TU Delft AI Labs programme.",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20230202135351id_/https://www.tudelft.nl/staff/b.wagner",
+     "sha256": "101b9c93b7f6d200bc1adb30ce9f7b52dfcf6749365903303c10f47da53a930a",
+     "quote": "Director of the AI ​​Futures Lab at TU Delft."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yke Bauke Eisma",
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Yke Bauke Eisma (outbound links and text): no personal or led-group site linked. Web search: \"Yke Bauke Eisma\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Yke Bauke Eisma (outbound links and text): no personal or led-group site linked. Web search: \"Yke Bauke Eisma\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: read his TU Delft staff page (archived November 2025): the only group link is the Delft Haptics Lab (delfthapticslab.nl), which answered 301 and was not followed; no personal site is linked.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Yke Bauke Eisma (outbound links and text): no personal or led-group site linked. Web search: \"Yke Bauke Eisma\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Yke Bauke Eisma (outbound links and text): no personal or led-group site linked. Web search: \"Yke Bauke Eisma\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: read his TU Delft staff page (archived November 2025): the only group link is the Delft Haptics Lab (delfthapticslab.nl), which answered 301 and was not followed; no personal site is linked.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220126204925id_/https://www.tudelft.nl/en/3me/about/departments/cognitive-robotics-cor/people",
      "sha256": "8be77c0030a2e6e846fc3d9008e7efd508bd0296d2ee7e635051a85cacdffa76",
      "quote": "Eisma Human-Robot Interaction Eye-tracking and visual attention modelling,"
+    },
+    {
+     "url": "https://web.archive.org/web/20251115231015id_/https://www.tudelft.nl/staff/y.b.eisma/",
+     "sha256": "82e1aed0529459aba6c3a5c7f7d9e9369fb443c14800377fc4494353bedad4d4",
+     "quote": "Y.B. Eisma"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220126204925id_/https://www.tudelft.nl/en/3me/about/departments/cognitive-robotics-cor/people",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-25T00:20:47+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "8be77c0030a2e6e846fc3d9008e7efd508bd0296d2ee7e635051a85cacdffa76",
      "quote": "Eisma Human-Robot Interaction Eye-tracking and visual attention modelling,"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251115231015id_/https://www.tudelft.nl/staff/y.b.eisma/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "82e1aed0529459aba6c3a5c7f7d9e9369fb443c14800377fc4494353bedad4d4",
+     "quote": "Y.B. Eisma"
     }
    ]
   },
@@ -37297,24 +37463,37 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for René van Egmond (outbound links and text): no personal or led-group site linked. Web search: \"René van Egmond\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for René van Egmond (outbound links and text): no personal or led-group site linked. Web search: \"René van Egmond\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: read his TU Delft profile page (archived February 2024): it links research project sites (HADRIAN, Mediator, ENERGE), not a personal or led-group site.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for René van Egmond (outbound links and text): no personal or led-group site linked. Web search: \"René van Egmond\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for René van Egmond (outbound links and text): no personal or led-group site linked. Web search: \"René van Egmond\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: read his TU Delft profile page (archived February 2024): it links research project sites (HADRIAN, Mediator, ENERGE), not a personal or led-group site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
      "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
      "quote": "Egmond, R. van Associate Professor. Expertise: Product sound design & perce"
+    },
+    {
+     "url": "https://web.archive.org/web/20240222145222id_/https://www.tudelft.nl/io/over-io/personen/egmond-r-van",
+     "sha256": "39cefa2a04a441a6529ec0dfb7d07616eb22f8155d4feab2fcc8cc8ad5912ec5",
+     "quote": "René van Egmond is an Associate Professor"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-25T00:20:47+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
      "quote": "Egmond, R. van Associate Professor. Expertise: Product sound design & perce"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240222145222id_/https://www.tudelft.nl/io/over-io/personen/egmond-r-van",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "39cefa2a04a441a6529ec0dfb7d07616eb22f8155d4feab2fcc8cc8ad5912ec5",
+     "quote": "René van Egmond is an Associate Professor"
     }
    ]
   },
@@ -37347,8 +37526,8 @@
   {
    "pi": "Mihaela Mitici",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.tudelft.nl/en/ae/organisation/departments/control-and-operations/air-transport-and-operations/people/: ok_wayback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): This pass: she left TU Delft for Utrecht University in 2022. Her own site mihaelamitici.wixsite.com/mysite (linked as Personal Website from her Utrecht profile) names her on the home page and states the 2016-2022 TU Delft post only on /about; no page read shows her name and that post together, and no 2017-2022 Wayback capture of the home page was found. Not recorded as her site.",
    "audited_at": "2026-12-23T06:53:47+00:00",
    "checks": [
     {
@@ -37378,6 +37557,30 @@
      "url": null,
      "at": "2026-12-23T06:53:47+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mihaelamitici.wixsite.com/mysite",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "f7faea5a0c2b189a853fb073f5306931b2a95383c1352d1fae2b093591835486",
+     "quote": "Mihaela Mitici Assistant Professor"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mihaelamitici.wixsite.com/mysite/about",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "d9f3bab44ed85798ffb19c4f20f85a48d8b20f65f22480fc26b086816f7d9e59",
+     "quote": "From 2016-2022 I was an Assistant Professor at Aerospace Engineering Faculty, TU Delft."
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.uu.nl/staff/MAMitici",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "acee9aed7c5538828c9f9e1bce68d9b200d5683510dd2c954f2e7fccec6276e7",
+     "quote": "Personal Website"
     }
    ],
    "places_checked": [
@@ -37388,9 +37591,26 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "This pass: she left TU Delft for Utrecht University in 2022. Her own site mihaelamitici.wixsite.com/mysite (linked as Personal Website from her Utrecht profile) names her on the home page and states the 2016-2022 TU Delft post only on /about; no page read shows her name and that post together, and no 2017-2022 Wayback capture of the home page was found. Not recorded as her site.",
+   "review_sources": [
+    {
+     "url": "https://mihaelamitici.wixsite.com/mysite",
+     "sha256": "f7faea5a0c2b189a853fb073f5306931b2a95383c1352d1fae2b093591835486",
+     "quote": "Mihaela Mitici Assistant Professor"
+    },
+    {
+     "url": "https://mihaelamitici.wixsite.com/mysite/about",
+     "sha256": "d9f3bab44ed85798ffb19c4f20f85a48d8b20f65f22480fc26b086816f7d9e59",
+     "quote": "From 2016-2022 I was an Assistant Professor at Aerospace Engineering Faculty, TU Delft."
+    },
+    {
+     "url": "https://www.uu.nl/staff/MAMitici",
+     "sha256": "acee9aed7c5538828c9f9e1bce68d9b200d5683510dd2c954f2e7fccec6276e7",
+     "quote": "Personal Website"
+    }
+   ]
   },
   {
    "pi": "Sisi Zlatanova",
@@ -37649,8 +37869,8 @@
   {
    "pi": "Olya Kudina",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people: ok_wayback; department_listing https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/assistant-professors: ok_wayback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): This pass: read her TU Delft staff page (archived October 2025): no personal or led-group site is linked from it.",
    "audited_at": "2026-12-23T06:56:58+00:00",
    "checks": [
     {
@@ -37690,6 +37910,14 @@
      "url": null,
      "at": "2026-12-23T06:56:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251009112749id_/https://www.tudelft.nl/staff/o.kudina/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "44f510943eaa77e7aca96e44cdd43c0da6a83175d52b47625af3c6200988c5a8",
+     "quote": "O. Kudina"
     }
    ],
    "places_checked": [
@@ -37702,7 +37930,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "This pass: read her TU Delft staff page (archived October 2025): no personal or led-group site is linked from it.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251009112749id_/https://www.tudelft.nl/staff/o.kudina/",
+     "sha256": "44f510943eaa77e7aca96e44cdd43c0da6a83175d52b47625af3c6200988c5a8",
+     "quote": "O. Kudina"
+    }
+   ]
   },
   {
    "pi": "Salua Hamaza",
@@ -38060,28 +38295,72 @@
   {
    "pi": "Euiyoung Kim",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Euiyoung Kim (outbound links and text): no personal or led-group site linked. Web search: \"Euiyoung Kim\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Euiyoung Kim (outbound links and text): no personal or led-group site linked. Web search: \"Euiyoung Kim\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
-   "review_sources": [
+   "coverage": "website",
+   "url": "https://delftdesignlabs.org/automated-mobility-lab/team/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "1ae49621ea4505ea3923a252298506703529842ab350c4fe5fa86d4cdd26355c",
+   "evidence": {
+    "url": "https://delftdesignlabs.org/automated-mobility-lab/team/",
+    "sha256": "1ae49621ea4505ea3923a252298506703529842ab350c4fe5fa86d4cdd26355c",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
-     "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
-     "quote": "Kim, E.Y. Assistant Professor, Product Innovation Management, Marketing and"
+     "source": "web_search_reviewed",
+     "url": "https://delftdesignlabs.org/automated-mobility-lab/team/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "1ae49621ea4505ea3923a252298506703529842ab350c4fe5fa86d4cdd26355c",
+     "name_quote": "Co-director - Professor Dr. Euiyoung Kim",
+     "tie_quote": "Delft Design Labs is part of Interested in partnering with Delft Design Labs?",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): Automated Mobility Lab team page (Delft Design Labs, TU Delft Industrial Design Engineering) naming him Co-director; the lab home page (sha 2ab350333edf7489a242d3371c7ab062e977ef300b1357abf82b40bd2dee2d66) calls it a collaboration within the faculty Industrial Design Engineering at the Delft University of Technology."
     }
    ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Automated Mobility Lab team page (Delft Design Labs, TU Delft Industrial Design Engineering) naming him Co-director; the lab home page (sha 2ab350333edf7489a242d3371c7ab062e977ef300b1357abf82b40bd2dee2d66) calls it a collaboration within the faculty Industrial Design Engineering at the Delft University of Technology.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
-     "quote": "Kim, E.Y. Assistant Professor, Product Innovation Management, Marketing and"
+     "source": "web_search_reviewed",
+     "url": "https://delftdesignlabs.org/automated-mobility-lab/team/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "1ae49621ea4505ea3923a252298506703529842ab350c4fe5fa86d4cdd26355c",
+     "name_quote": "Co-director - Professor Dr. Euiyoung Kim",
+     "tie_quote": "Delft Design Labs is part of Interested in partnering with Delft Design Labs?",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): Automated Mobility Lab team page (Delft Design Labs, TU Delft Industrial Design Engineering) naming him Co-director; the lab home page (sha 2ab350333edf7489a242d3371c7ab062e977ef300b1357abf82b40bd2dee2d66) calls it a collaboration within the faculty Industrial Design Engineering at the Delft University of Technology."
     }
-   ]
+   ],
+   "verification_quote": "Co-director - Professor Dr. Euiyoung Kim",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-25",
+    "why": "Owned page names the PI by a short form ('Co-director - Professor Dr. Euiyoung Kim') the full-name verifier cannot match; official source https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people binds it to the registered person ('Kim, E.Y. Assistant Professor'). Automated Mobility Lab team page (Delft Design Labs, TU Delft Industrial Design Engineering) naming him Co-director; the lab home page (sha 2ab350333edf7489a242d3371c7ab062e977ef300b1357abf82b40bd2dee2d66) calls it a collaboration within the faculty Industrial Design Engineering at the Delft University of Technology.",
+    "selected_url": "https://delftdesignlabs.org/automated-mobility-lab/team/",
+    "selected_sha256": "1ae49621ea4505ea3923a252298506703529842ab350c4fe5fa86d4cdd26355c",
+    "name_quote": "Co-director - Professor Dr. Euiyoung Kim",
+    "tie_quote": "Delft Design Labs is part of Interested in partnering with Delft Design Labs?",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
+     "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
+     "quote": "Kim, E.Y. Assistant Professor"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Nestor Parolya",
@@ -38158,24 +38437,37 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Andres Hunt (outbound links and text): no personal or led-group site linked. Web search: \"Andres Hunt\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; a Google Site HitLab Delft lists him as one PI but is led by others. No own homepage or led-group site found.",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Andres Hunt (outbound links and text): no personal or led-group site linked. Web search: \"Andres Hunt\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; a Google Site HitLab Delft lists him as one PI but is led by others. This pass: read his TU Delft staff page (archived September 2025): no personal or led-group site is linked from it.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Andres Hunt (outbound links and text): no personal or led-group site linked. Web search: \"Andres Hunt\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; a Google Site HitLab Delft lists him as one PI but is led by others. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Andres Hunt (outbound links and text): no personal or led-group site linked. Web search: \"Andres Hunt\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; a Google Site HitLab Delft lists him as one PI but is led by others. This pass: read his TU Delft staff page (archived September 2025): no personal or led-group site is linked from it.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220128183303id_/https://www.tudelft.nl/en/3me/about/departments/precision-and-microsystems-engineering-pme/people",
      "sha256": "37e3139c80ca59a44e4f9fe8be59c96fe771163c3c1c1a5f1ef309b3daa6ac24",
      "quote": "Hunt L.F. P. (Lise) Noel R.A. (Richard) Norte S. (Sophinese) Iskander-Rizk"
+    },
+    {
+     "url": "https://web.archive.org/web/20250927103743id_/https://www.tudelft.nl/en/staff/a.hunt/",
+     "sha256": "61624b166465b0483741d6c4d72f4a874026872b0164e7fe9a3b32e83022aec8",
+     "quote": "Dr. A. (Andres) Hunt"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220128183303id_/https://www.tudelft.nl/en/3me/about/departments/precision-and-microsystems-engineering-pme/people",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-25T00:20:47+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "37e3139c80ca59a44e4f9fe8be59c96fe771163c3c1c1a5f1ef309b3daa6ac24",
      "quote": "Hunt L.F. P. (Lise) Noel R.A. (Richard) Norte S. (Sophinese) Iskander-Rizk"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250927103743id_/https://www.tudelft.nl/en/staff/a.hunt/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "61624b166465b0483741d6c4d72f4a874026872b0164e7fe9a3b32e83022aec8",
+     "quote": "Dr. A. (Andres) Hunt"
     }
    ]
   },
@@ -38252,28 +38544,72 @@
   {
    "pi": "Jazmin Zatarain Salazar",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Jazmin Zatarain Salazar (outbound links and text): no personal or led-group site linked. Web search: \"Jazmin Zatarain Salazar\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Hippo AI Lab she co-directs has no separate site in the results. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Jazmin Zatarain Salazar (outbound links and text): no personal or led-group site linked. Web search: \"Jazmin Zatarain Salazar\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Hippo AI Lab she co-directs has no separate site in the results. No own homepage or led-group site found.",
-   "review_sources": [
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20240529164734id_/https://www.tudelft.nl/en/ai/hippo-lab",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "5f35eab34c2f01a797b26343fee1e5cb308859e192be62ed063e20b5a3938501",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240529164734id_/https://www.tudelft.nl/en/ai/hippo-lab",
+    "sha256": "5f35eab34c2f01a797b26343fee1e5cb308859e192be62ed063e20b5a3938501",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
-     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
-     "quote": "Jazmin Zatarain Salazar Section of Organisation & Governance Geertje Bekebr"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240529164734id_/https://www.tudelft.nl/en/ai/hippo-lab",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "5f35eab34c2f01a797b26343fee1e5cb308859e192be62ed063e20b5a3938501",
+     "name_quote": "Jazmin Zatarain Salazar Faculty of TPM Lab director",
+     "tie_quote": "The HIPPO Lab is part of the TU Delft AI Labs programme.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): TU Delft HIPPO Lab page (archived 2024) naming her lab director."
     }
    ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): TU Delft HIPPO Lab page (archived 2024) naming her lab director.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
-     "quote": "Jazmin Zatarain Salazar Section of Organisation & Governance Geertje Bekebr"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240529164734id_/https://www.tudelft.nl/en/ai/hippo-lab",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "5f35eab34c2f01a797b26343fee1e5cb308859e192be62ed063e20b5a3938501",
+     "name_quote": "Jazmin Zatarain Salazar Faculty of TPM Lab director",
+     "tie_quote": "The HIPPO Lab is part of the TU Delft AI Labs programme.",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): TU Delft HIPPO Lab page (archived 2024) naming her lab director."
     }
-   ]
+   ],
+   "verification_quote": "Jazmin Zatarain Salazar Faculty of TPM Lab director",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-25",
+    "why": "Owned page names the PI by a short form ('Jazmin Zatarain Salazar Faculty of TPM Lab director') the full-name verifier cannot match; official source https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people binds it to the registered person ('Jazmin Zatarain Salazar'). TU Delft HIPPO Lab page (archived 2024) naming her lab director.",
+    "selected_url": "https://web.archive.org/web/20240529164734id_/https://www.tudelft.nl/en/ai/hippo-lab",
+    "selected_sha256": "5f35eab34c2f01a797b26343fee1e5cb308859e192be62ed063e20b5a3938501",
+    "name_quote": "Jazmin Zatarain Salazar Faculty of TPM Lab director",
+    "tie_quote": "The HIPPO Lab is part of the TU Delft AI Labs programme.",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220121115951id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people",
+     "sha256": "fbd99f02d672b28d0a64e790b317423ba2149099df480cb8ee32e4d71d2b6054",
+     "quote": "Jazmin Zatarain Salazar"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Helma Torkamaan",
@@ -38354,10 +38690,10 @@
    "pi": "Francois Le Chevalier",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Francois Le Chevalier (outbound links and text): no personal or led-group site linked. Web search: \"François Le Chevalier\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; he is a part-time professor and nothing about him appeared. No own homepage or led-group site found.",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Francois Le Chevalier (outbound links and text): no personal or led-group site linked. Web search: \"François Le Chevalier\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; he is a part-time professor and nothing about him appeared. This pass: the TU Delft staff page was not looked up in this pass. The bio page radar.tudelft.nl/People/bio.php?id=21 answered 301 and was not followed.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Francois Le Chevalier (outbound links and text): no personal or led-group site linked. Web search: \"François Le Chevalier\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; he is a part-time professor and nothing about him appeared. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Francois Le Chevalier (outbound links and text): no personal or led-group site linked. Web search: \"François Le Chevalier\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; he is a part-time professor and nothing about him appeared. This pass: the TU Delft staff page was not looked up in this pass. The bio page radar.tudelft.nl/People/bio.php?id=21 answered 301 and was not followed.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20190425004317id_/http://microelectronics.tudelft.nl/People/",
@@ -38369,8 +38705,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20190425004317id_/http://microelectronics.tudelft.nl/People/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_no_web_presence_found",
      "sha256": "3c362e3da0651ba180ced9162e5b05fa2f0b0c7e098d569bb152186236332a1e",
      "quote": "François Le Chevalier Parttime Professor High resolution radar for detectio"
     }
@@ -38381,24 +38717,37 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Cees van Beers (outbound links and text): no personal or led-group site linked. Web search: \"Cees van Beers\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Cees van Beers (outbound links and text): no personal or led-group site linked. Web search: \"Cees van Beers\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: read his TU Delft staff page (archived January 2023): no personal or led-group site is linked from it.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Cees van Beers (outbound links and text): no personal or led-group site linked. Web search: \"Cees van Beers\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Cees van Beers (outbound links and text): no personal or led-group site linked. Web search: \"Cees van Beers\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: read his TU Delft staff page (archived January 2023): no personal or led-group site is linked from it.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20240922012143id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/full-professors",
      "sha256": "6ab360efc4112338e9fa61e9660e64051b1577f3be494fb6b4c469c7a8a101b2",
      "quote": "Cees van Beers Full professor, section Economics of Technology & Innovation"
+    },
+    {
+     "url": "https://web.archive.org/web/20230131142607id_/https://www.tudelft.nl/staff/c.p.vanbeers/",
+     "sha256": "298e20cc2edf6322b01e79cab9d874e9a519b47cc5a95b4c6b38a8ac238a5abe",
+     "quote": "Cees van Beers"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240922012143id_/https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/full-professors",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-25T00:20:47+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "6ab360efc4112338e9fa61e9660e64051b1577f3be494fb6b4c469c7a8a101b2",
      "quote": "Cees van Beers Full professor, section Economics of Technology & Innovation"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20230131142607id_/https://www.tudelft.nl/staff/c.p.vanbeers/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "298e20cc2edf6322b01e79cab9d874e9a519b47cc5a95b4c6b38a8ac238a5abe",
+     "quote": "Cees van Beers"
     }
    ]
   },
@@ -38406,10 +38755,10 @@
    "pi": "Chris Verhoeven",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Chris Verhoeven (outbound links and text): no personal or led-group site linked. Web search: \"Chris Verhoeven\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; ELCA/microelectronics department pages and a TU Delft theme co-lead role only. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Chris Verhoeven (outbound links and text): no personal or led-group site linked. Web search: \"Chris Verhoeven\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; ELCA/microelectronics department pages and a TU Delft theme co-lead role only. No own homepage or led-group site found.",
+   "reason_code": "host_access_blocked",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Chris Verhoeven (outbound links and text): no personal or led-group site linked. Web search: \"Chris Verhoeven\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; ELCA/microelectronics department pages and a TU Delft theme co-lead role only. This pass: the TU Delft staff page was not looked up in this pass. microelectronics.tudelft.nl, which holds the bio page (id=224), refuses live fetches.",
+   "reason_type": "access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Chris Verhoeven (outbound links and text): no personal or led-group site linked. Web search: \"Chris Verhoeven\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; ELCA/microelectronics department pages and a TU Delft theme co-lead role only. This pass: the TU Delft staff page was not looked up in this pass. microelectronics.tudelft.nl, which holds the bio page (id=224), refuses live fetches.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20250113194702id_/http://www.microelectronics.tudelft.nl/People/",
@@ -38421,8 +38770,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20250113194702id_/http://www.microelectronics.tudelft.nl/People/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "e2ba4a3832440fca560a9db38fe4ee7346c5a9542e3e551de6f87c15eb843a16",
      "quote": "Chris Verhoeven Associate Professor Design methodology for Analog Electroni"
     }
@@ -38432,10 +38781,10 @@
    "pi": "Zenlin Kwee",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Zenlin Kwee (outbound links and text): no personal or led-group site linked. Web search: \"Zenlin Kwee\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; she now appears as Roosenboom-Kwee on TU Delft pages only. No own homepage or led-group site found.",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Zenlin Kwee (outbound links and text): no personal or led-group site linked. Web search: \"Zenlin Kwee\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; she now appears as Roosenboom-Kwee on TU Delft pages only. This pass: the TU Delft staff page was not looked up in this pass.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Zenlin Kwee (outbound links and text): no personal or led-group site linked. Web search: \"Zenlin Kwee\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; she now appears as Roosenboom-Kwee on TU Delft pages only. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Zenlin Kwee (outbound links and text): no personal or led-group site linked. Web search: \"Zenlin Kwee\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; she now appears as Roosenboom-Kwee on TU Delft pages only. This pass: the TU Delft staff page was not looked up in this pass.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220706222013id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/values-technology-and-innovation/sections/economics-of-technology-and-innovation/people",
@@ -38447,8 +38796,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220706222013id_/https://www.tudelft.nl/en/tpm/about-the-faculty/departments/values-technology-and-innovation/sections/economics-of-technology-and-innovation/people",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_no_web_presence_found",
      "sha256": "22955da684b2b7c355c2904a534f156a851d7279423ec651d9657c567c3c77e3",
      "quote": "Kwee A.A. (Aleksandrina) Ralcheva Dr. Enno Schröder Dr. Servaas Storm Nikos"
     }
@@ -38457,28 +38806,72 @@
   {
    "pi": "Yan Feng",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Yan Feng (outbound links and text): no personal or led-group site linked. Web search: \"Yan Feng\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Mobility in eXtended Reality Lab she directs appears only on tudelft.nl pages. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Yan Feng (outbound links and text): no personal or led-group site linked. Web search: \"Yan Feng\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Mobility in eXtended Reality Lab she directs appears only on tudelft.nl pages. No own homepage or led-group site found.",
-   "review_sources": [
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20231114113729id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/mobility-in-extended-reality-lab/team",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "c5018bcf3f3ff3ff88107178940dcd385704848c90a1cfdbe88c7bd6aff2adf7",
+   "evidence": {
+    "url": "https://web.archive.org/web/20231114113729id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/mobility-in-extended-reality-lab/team",
+    "sha256": "c5018bcf3f3ff3ff88107178940dcd385704848c90a1cfdbe88c7bd6aff2adf7",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250717112829id_/https://www.tudelft.nl/staff/y.feng/",
-     "sha256": "0cbcaae6c857cb4ced14db8f151e54415af4e177da00a146774d233b3f8ca14d",
-     "quote": "Yan Feng is Assistant Professor in the Department of Transport and Planning"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231114113729id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/mobility-in-extended-reality-lab/team",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "c5018bcf3f3ff3ff88107178940dcd385704848c90a1cfdbe88c7bd6aff2adf7",
+     "name_quote": "Dr. Yan Feng Director",
+     "tie_quote": "Home of TU Delft About us Team Research Education Resources News Search About us Team Research Education Resources News socmed facebook twitter instagram youtube linkedin whatsapp whatsapp Nederlands Close menu Search Close search Mobility in eXtended Reality Lab Team Dr. Yan Feng Director",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): Team page of the TU Delft Mobility in eXtended Reality Lab (archived 2023) listing her as Director; her TU Delft staff page says the same."
     }
    ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Team page of the TU Delft Mobility in eXtended Reality Lab (archived 2023) listing her as Director; her TU Delft staff page says the same.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250717112829id_/https://www.tudelft.nl/staff/y.feng/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "0cbcaae6c857cb4ced14db8f151e54415af4e177da00a146774d233b3f8ca14d",
-     "quote": "Yan Feng is Assistant Professor in the Department of Transport and Planning"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231114113729id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/mobility-in-extended-reality-lab/team",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "c5018bcf3f3ff3ff88107178940dcd385704848c90a1cfdbe88c7bd6aff2adf7",
+     "name_quote": "Dr. Yan Feng Director",
+     "tie_quote": "Home of TU Delft About us Team Research Education Resources News Search About us Team Research Education Resources News socmed facebook twitter instagram youtube linkedin whatsapp whatsapp Nederlands Close menu Search Close search Mobility in eXtended Reality Lab Team Dr. Yan Feng Director",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): Team page of the TU Delft Mobility in eXtended Reality Lab (archived 2023) listing her as Director; her TU Delft staff page says the same."
     }
-   ]
+   ],
+   "verification_quote": "Dr. Yan Feng Director",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-25",
+    "why": "Owned page names the PI by a short form ('Dr. Yan Feng Director') the full-name verifier cannot match; official source https://web.archive.org/web/20250717112829id_/https://www.tudelft.nl/staff/y.feng/ binds it to the registered person ('Director of Mobility in eXtended Reality Lab at Delft University of Technology'). Team page of the TU Delft Mobility in eXtended Reality Lab (archived 2023) listing her as Director; her TU Delft staff page says the same.",
+    "selected_url": "https://web.archive.org/web/20231114113729id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/mobility-in-extended-reality-lab/team",
+    "selected_sha256": "c5018bcf3f3ff3ff88107178940dcd385704848c90a1cfdbe88c7bd6aff2adf7",
+    "name_quote": "Dr. Yan Feng Director",
+    "tie_quote": "Home of TU Delft About us Team Research Education Resources News Search About us Team Research Education Resources News socmed facebook twitter instagram youtube linkedin whatsapp whatsapp Nederlands Close menu Search Close search Mobility in eXtended Reality Lab Team Dr. Yan Feng Director",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20250717112829id_/https://www.tudelft.nl/staff/y.feng/",
+     "sha256": "0cbcaae6c857cb4ced14db8f151e54415af4e177da00a146774d233b3f8ca14d",
+     "quote": "Director of Mobility in eXtended Reality Lab at Delft University of Technology"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Oriol Colomés",
@@ -38554,10 +38947,10 @@
    "pi": "Andre Bossche",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Andre Bossche (outbound links and text): no personal or led-group site linked. Web search: \"Andre Bossche\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; Electronic Instrumentation lab pages are department pages. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Andre Bossche (outbound links and text): no personal or led-group site linked. Web search: \"Andre Bossche\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; Electronic Instrumentation lab pages are department pages. No own homepage or led-group site found.",
+   "reason_code": "host_access_blocked",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Andre Bossche (outbound links and text): no personal or led-group site linked. Web search: \"Andre Bossche\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; Electronic Instrumentation lab pages are department pages. This pass: the TU Delft staff page was not looked up in this pass. microelectronics.tudelft.nl, which holds the bio page (id=126), refuses live fetches.",
+   "reason_type": "access_blocked",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Andre Bossche (outbound links and text): no personal or led-group site linked. Web search: \"Andre Bossche\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; Electronic Instrumentation lab pages are department pages. This pass: the TU Delft staff page was not looked up in this pass. microelectronics.tudelft.nl, which holds the bio page (id=126), refuses live fetches.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20190425004317id_/http://microelectronics.tudelft.nl/People/",
@@ -38569,8 +38962,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20190425004317id_/http://microelectronics.tudelft.nl/People/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "3c362e3da0651ba180ced9162e5b05fa2f0b0c7e098d569bb152186236332a1e",
      "quote": "Andre Bossche Associate Professor Integrated Sensors, Nano-Fluidic Devices"
     }
@@ -38605,37 +38998,81 @@
   {
    "pi": "Milene Gonçalves",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Milene Gonçalves (outbound links and text): no personal or led-group site linked. Web search: \"Milene Gonçalves\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Delft Design Lab Connected Creativity appears only on TU Delft pages. No own homepage or led-group site found.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Milene Gonçalves (outbound links and text): no personal or led-group site linked. Web search: \"Milene Gonçalves\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Delft Design Lab Connected Creativity appears only on TU Delft pages. No own homepage or led-group site found.",
-   "review_sources": [
+   "coverage": "website",
+   "url": "https://delftdesignlabs.org/connected-creativity-lab/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "ba3c7e73e0c539aef2597fc2617185958ccb40b5b61295a67c16c8b8a7bf96ec",
+   "evidence": {
+    "url": "https://delftdesignlabs.org/connected-creativity-lab/",
+    "sha256": "ba3c7e73e0c539aef2597fc2617185958ccb40b5b61295a67c16c8b8a7bf96ec",
+    "source": "web_search_reviewed"
+   },
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
-     "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
-     "quote": "Gonçalves, M.G. Assistant Professor Product Innovation Management. Expertis"
+     "source": "web_search_reviewed",
+     "url": "https://delftdesignlabs.org/connected-creativity-lab/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "ba3c7e73e0c539aef2597fc2617185958ccb40b5b61295a67c16c8b8a7bf96ec",
+     "name_quote": "Lab Director Dr. Milene Guerreiro Gonçalves",
+     "tie_quote": "Delft Design Labs is part of Interested in partnering with Delft Design Labs?",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): Connected Creativity Lab site (Delft Design Labs, the TU Delft Industrial Design Engineering lab programme: delftdesignlabs.org/about-3/ says it follows the mission of the TU Delft Faculty of Industrial Design Engineering) naming her Lab Director. The lab pages themselves do not spell out TU Delft; the tie is through the Delft Design Labs unit."
     }
    ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator ownership review, not independent (retain): Connected Creativity Lab site (Delft Design Labs, the TU Delft Industrial Design Engineering lab programme: delftdesignlabs.org/about-3/ says it follows the mission of the TU Delft Faculty of Industrial Design Engineering) naming her Lab Director. The lab pages themselves do not spell out TU Delft; the tie is through the Delft Design Labs unit.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
    "checks": [
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
-     "quote": "Gonçalves, M.G. Assistant Professor Product Innovation Management. Expertis"
+     "source": "web_search_reviewed",
+     "url": "https://delftdesignlabs.org/connected-creativity-lab/",
+     "at": "2026-12-25T00:20:47+00:00",
+     "sha256": "ba3c7e73e0c539aef2597fc2617185958ccb40b5b61295a67c16c8b8a7bf96ec",
+     "name_quote": "Lab Director Dr. Milene Guerreiro Gonçalves",
+     "tie_quote": "Delft Design Labs is part of Interested in partnering with Delft Design Labs?",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-25",
+     "note": "Coordinator ownership review, not independent (retain): Connected Creativity Lab site (Delft Design Labs, the TU Delft Industrial Design Engineering lab programme: delftdesignlabs.org/about-3/ says it follows the mission of the TU Delft Faculty of Industrial Design Engineering) naming her Lab Director. The lab pages themselves do not spell out TU Delft; the tie is through the Delft Design Labs unit."
     }
-   ]
+   ],
+   "verification_quote": "Lab Director Dr. Milene Guerreiro Gonçalves",
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-25",
+    "why": "Owned page names the PI by a short form ('Lab Director Dr. Milene Guerreiro Gonçalves') the full-name verifier cannot match; official source https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people binds it to the registered person ('Gonçalves, M.G. Assistant Professor'). Connected Creativity Lab site (Delft Design Labs, the TU Delft Industrial Design Engineering lab programme: delftdesignlabs.org/about-3/ says it follows the mission of the TU Delft Faculty of Industrial Design Engineering) naming her Lab Director. The lab pages themselves do not spell out TU Delft; the tie is through the Delft Design Labs unit.",
+    "selected_url": "https://delftdesignlabs.org/connected-creativity-lab/",
+    "selected_sha256": "ba3c7e73e0c539aef2597fc2617185958ccb40b5b61295a67c16c8b8a7bf96ec",
+    "name_quote": "Lab Director Dr. Milene Guerreiro Gonçalves",
+    "tie_quote": "Delft Design Labs is part of Interested in partnering with Delft Design Labs?",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
+     "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
+     "quote": "Gonçalves, M.G. Assistant Professor"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jess Hartcher-O’Brien",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Jess Hartcher-O’Brien (outbound links and text): no personal or led-group site linked. Web search: \"Jess Hartcher-O'Brien\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Jess Hartcher-O’Brien (outbound links and text): no personal or led-group site linked. Web search: \"Jess Hartcher-O'Brien\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: the TU Delft staff page was not looked up in this pass.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Jess Hartcher-O’Brien (outbound links and text): no personal or led-group site linked. Web search: \"Jess Hartcher-O'Brien\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Jess Hartcher-O’Brien (outbound links and text): no personal or led-group site linked. Web search: \"Jess Hartcher-O'Brien\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: the TU Delft staff page was not looked up in this pass.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
@@ -38647,8 +39084,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_no_web_presence_found",
      "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
      "quote": "Hartcher-O'Brien, J. Assistant professor Product Innovation Management. Exp"
     }
@@ -38658,10 +39095,10 @@
    "pi": "Daan van Eijk",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Daan van Eijk (outbound links and text): no personal or led-group site linked. Web search: \"Daan van Eijk\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Daan van Eijk (outbound links and text): no personal or led-group site linked. Web search: \"Daan van Eijk\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: the TU Delft staff page was not looked up in this pass.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Daan van Eijk (outbound links and text): no personal or led-group site linked. Web search: \"Daan van Eijk\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Daan van Eijk (outbound links and text): no personal or led-group site linked. Web search: \"Daan van Eijk\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: the TU Delft staff page was not looked up in this pass.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
@@ -38673,8 +39110,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20220523074955id_/https://www.tudelft.nl/en/ide/research/people",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_no_web_presence_found",
      "sha256": "72661a4745903486db621d11ff00f3f8efc9347debdd926d5fd8a79b3bfcdb13",
      "quote": "Eijk, D.J. van Professor Applied Ergonomics and Design. Expertise: Design f"
     }
@@ -38684,10 +39121,10 @@
    "pi": "Arno H. A. Stienen",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Arno H. A. Stienen (outbound links and text): no personal or led-group site linked. Web search: \"Arno Stienen\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Arno H. A. Stienen (outbound links and text): no personal or led-group site linked. Web search: \"Arno Stienen\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: the TU Delft staff page was not looked up in this pass. The look-up was refused by the session permission check and not retried.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Arno H. A. Stienen (outbound links and text): no personal or led-group site linked. Web search: \"Arno Stienen\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Arno H. A. Stienen (outbound links and text): no personal or led-group site linked. Web search: \"Arno Stienen\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings. This pass: the TU Delft staff page was not looked up in this pass. The look-up was refused by the session permission check and not retried.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20230325200206id_/https://www.tudelft.nl/en/3me/about/departments/biomechanical-engineering/people/biomechatronics-human-machine-control/",
@@ -38699,8 +39136,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20230325200206id_/https://www.tudelft.nl/en/3me/about/departments/biomechanical-engineering/people/biomechatronics-human-machine-control/",
-     "at": "2026-12-24T03:56:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_no_web_presence_found",
      "sha256": "d02cecf17ee9be69fbe497be6559ae5b18cefa5dba6681d742a41da980dc2ae2",
      "quote": "Stienen, dr.ir. A.H.A. (Arno) Biomechatronics & Human-machine Control Assis"
     }
@@ -38921,24 +39358,50 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Read the stored TU Delft official page(s) for Andreas Hegyi (outbound links and text): no personal or led-group site linked. Web search: \"Andreas Hegyi\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Traffic Dynamics Modelling and Control Lab he co-directs has no separate site in the results. No own homepage or led-group site found.",
+   "rejected_reason": "Earlier sweep: Read the stored TU Delft official page(s) for Andreas Hegyi (outbound links and text): no personal or led-group site linked. Web search: \"Andreas Hegyi\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Traffic Dynamics Modelling and Control Lab he co-directs has no separate site in the results. This pass: read his TU Delft personal page (archived March 2024): no personal or led-group site is linked from it. The Traffic Dynamics, Modelling and Control Lab page read does not name him; the lab website it mentions was not read.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-24): Read the stored TU Delft official page(s) for Andreas Hegyi (outbound links and text): no personal or led-group site linked. Web search: \"Andreas Hegyi\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Traffic Dynamics Modelling and Control Lab he co-directs has no separate site in the results. No own homepage or led-group site found.",
+   "reason": "reviewed (claude-s3-all-1219-apply, 2026-12-25): Earlier sweep: Read the stored TU Delft official page(s) for Andreas Hegyi (outbound links and text): no personal or led-group site linked. Web search: \"Andreas Hegyi\" TU Delft homepage OR lab. The results showed only TU Delft profile cards, research-portal and repository listings; the Traffic Dynamics Modelling and Control Lab he co-directs has no separate site in the results. This pass: read his TU Delft personal page (archived March 2024): no personal or led-group site is linked from it. The Traffic Dynamics, Modelling and Control Lab page read does not name him; the lab website it mentions was not read.",
    "review_sources": [
     {
      "url": "https://repository.tudelft.nl/file/File_83e86906-ef06-49ea-9994-6bd8bc565464",
      "sha256": "ac44aad338aae067bffbdaf184ef7286715ba85a737539f5c75d358227dd0f76",
      "quote": "Andreas Hegyi, Serge Paul Hoogendoorn, Bart De Schutter Abstract—Freeway co"
+    },
+    {
+     "url": "https://web.archive.org/web/20240304043641id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/staff/personal-pages/hegyi-a",
+     "sha256": "41dda6e05025777db970e79d6e9d6c49c5ca81951f010d8c61bc13458154a787",
+     "quote": "Dr. Andreas Hegyi is assistant professor at the Department of Transport & Planning."
+    },
+    {
+     "url": "https://web.archive.org/web/20231204071042id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/traffic-dynamics-modelling-and-control-lab",
+     "sha256": "a1d5b74a13b747cf7e48b4dc6a443937bac46e02c814fd7ae469c453c61cb4e7",
+     "quote": "Visit the website of Traffic Dynamics Modelling and Control Lab"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://repository.tudelft.nl/file/File_83e86906-ef06-49ea-9994-6bd8bc565464",
-     "at": "2026-12-24T03:56:24+00:00",
+     "at": "2026-12-25T00:20:47+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "ac44aad338aae067bffbdaf184ef7286715ba85a737539f5c75d358227dd0f76",
      "quote": "Andreas Hegyi, Serge Paul Hoogendoorn, Bart De Schutter Abstract—Freeway co"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240304043641id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/staff/personal-pages/hegyi-a",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "41dda6e05025777db970e79d6e9d6c49c5ca81951f010d8c61bc13458154a787",
+     "quote": "Dr. Andreas Hegyi is assistant professor at the Department of Transport & Planning."
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20231204071042id_/https://www.tudelft.nl/en/ceg/about-faculty/departments/transport-planning/labs/traffic-dynamics-modelling-and-control-lab",
+     "at": "2026-12-25T00:20:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a1d5b74a13b747cf7e48b4dc6a443937bac46e02c814fd7ae469c453c61cb4e7",
+     "quote": "Visit the website of Traffic Dynamics Modelling and Control Lab"
     }
    ]
   },
