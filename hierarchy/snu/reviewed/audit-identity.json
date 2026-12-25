@@ -2,61 +2,28 @@
  "school": "snu",
  "cls": "identity",
  "stage": "5",
- "drawn_at": "2026-12-25T00:21:59Z",
+ "drawn_at": "2026-12-25T00:51:01Z",
  "seed": "fc0d883a98e0",
  "n": 50,
  "worker": "claude-s5-1222",
  "population": {
-  "한경구": "d765de7716aabc0d",
-  "Yanghee Choi": "ebae598c041c044b",
-  "In-Joong Ha": "0aa7c494492f53a9",
-  "김형일": "5b4efed5a0435206"
+  "한경구": "d765de7716aabc0d"
  },
  "sample": [
-  "In-Joong Ha",
-  "Yanghee Choi",
-  "김형일",
   "한경구"
  ],
- "sample_hash": "6a3158629b4240e2",
- "reviewer": "sonnet-reviewer-snu-r2-1224",
+ "sample_hash": "2c06d04c6a51da64",
+ "reviewer": "sonnet-reviewer-snu-r3-1225",
  "verdicts": [
-  {
-   "name": "In-Joong Ha",
-   "verdict": "fail",
-   "fixed": true,
-   "evidence": "Read the publisher PDF https://koreascience.or.kr/article/JAKO201611059007115.pdf (J. KSAS 44(3):203-211, 2016, doi 10.5139/JKSAS.2016.44.3.203): 'Seong-Jae Yoo*, Jin-Woo Hong** and In-Joong Ha***' / 'ASRI/Dept. of Electrical and Computer Engineering, Seoul National University* ***' / 'Samsung Electronics Co., Ltd.**' / '*** Corresponding author, E-mail : ijha@snu.ac.kr'. In-Joong Ha carries the *** marker, so they are bylined to SNU (not only Samsung) and are corresponding author, received Oct 2015, in the listed year 2016. The why_no_identity reading of the affiliations is wrong. This is W2343551298, author id A5103593800 in the stored sweep. Also searched the sweep and WebSearch for other 2016 work; none found.",
-   "reviewed_by": "sonnet-reviewer-snu-r2-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "6a3158629b4240e2"
-  },
-  {
-   "name": "Yanghee Choi",
-   "verdict": "fail",
-   "fixed": true,
-   "evidence": "Read https://scholar.google.com/citations?user=Xm_UZdkAAAAJ: 'YANGHEE CHOI', 'Seoul National University/Hallym University (verified email at snu.ac.kr)', with e.g. 'Content discovery for information-centric networking', M Lee, J Song, K Cho, S Pack, J Kangasharju, Y Choi, Computer Networks 2015. WebSearch snippets show a DBLP page https://dblp.org/pid/82/2088 (not fetched; header not seen) listing the same ICN/BitTorrent work with Yanghee Choi; https://mmlab.snu.ac.kr/~yhchoi/ (read) confirms the SNU professor and lab director. So an identifiable publication identity exists. Judgment call for the coordinator: this disproves 'no identity' but I found NO SNU CS paper by them in the listed years 2016-2025 (stored sweep under name variants and with T. Kwon co-authorship, Scholar, WebSearch; they were science minister July 2014-July 2017). The one 2017 Scholar entry (diaphragm tissue engineering) looks like a namesake and the Scholar list appears to mix in others, so binding it needs care.",
-   "reviewed_by": "sonnet-reviewer-snu-r2-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "6a3158629b4240e2"
-  },
-  {
-   "name": "김형일",
-   "verdict": "fail",
-   "fixed": true,
-   "evidence": "The person is very likely Chris H. (Hyung-il) Kim of the University of Minnesota. Read https://m.cafe.daum.net/wangoutput/KZhk/6 under '27. 미네소타-트윈시티': '전컴 김형일 부교수 : 서울대 전자 [학, 석] - 퍼듀대 전자 [박]'. WebSearch snippet for https://experts.umn.edu/en/publications/ultra-low-power-dlms-adaptive-filter-for-hearing-aid-applications/ (fetch returned 403) gives authors 'Chris Hyung-Il Kim, Hendrawan Soeleman, and Kaushik Roy'. Snippet for https://ee.snu.ac.kr/community/notice/admissions?bm=v&bbsidx=47945 (fetch timed out) lists 김형일 among new faculty appointed 2019.3.1 in ultra-high-density integrated circuits. These match the stored SNU row (kimchris@snu.ac.kr, chriskimvlsi site, VLSI, listed 2019). Read the identity https://scholar.google.com/citations?user=qv-YB50AAAAJ: 'Chris H. Kim', University of Minnesota (IEEE Xplore author 37279788100). IEEE bios quoted in search give SNU B.S./M.S. and Purdue Ph.D. The curator never searched the Chris H. Kim publication identity. No SNU-bylined 2019 paper by them found in the sweep. The chriskimvlsi.wordpress.com site is now private.",
-   "reviewed_by": "sonnet-reviewer-snu-r2-1224",
-   "seed": "fc0d883a98e0",
-   "sample_hash": "6a3158629b4240e2"
-  },
   {
    "name": "한경구",
    "verdict": "pass",
+   "evidence": "PASS with caveats: no DBLP or OpenAlex author id and no SNU-bylined 2020-2021 paper was shown by any source read. Own searches of the SNU OpenAlex sweep (romanizations and 한경구) found no matching author. https://www.snu.ac.kr/about/winners/education/2019/348 confirms an anthropologist, SNU professor since 2009.03, head of Liberal Studies 2013-2017. Caveats: the person does publish as Kyung-Koo Han. https://api.semanticscholar.org/graph/v1/author/83263240/papers lists 10 papers under that name (e.g. 'The Archaeology of the Ethnically Homogeneous Nation-State and Multiculturalism in Korea', 2007); its one 2021 item (autoethnography, qualitative inquiry) looks like a namesake or is unconfirmed. https://kiss.kstudy.com/Detail/Ar?key=3836709 lists a 2020 article by 한경구 (지식의 지평 29, pp. 201-242), affiliation not stated on the page. https://api.crossref.org/works?query.author=Kyung-Koo+Han returns book chapters (2017, 2022) with no affiliation. ResearchGate returned 403. No DBLP, OpenAlex or ORCID fetch was made.",
    "fixed": false,
-   "evidence": "Searched the stored sweep (Kyung-Koo / Kyungkoo / Gyong-Gu / Hangul variants) and WebSearch in English and Korean: no SNU-bylined paper in the listed years 2020-2021 found. Seen only in search snippets: https://www.researchgate.net/profile/Kyungkoo-Han (fetch 403; SNU Liberal Studies anthropologist, two 2010 items), http://www.crassh.cam.ac.uk/people/profile/professor, and Korea Journal articles 1998-2007; a Jeju Forum bio snippet says they moved to the Korean National Commission for UNESCO in Dec 2020. No DBLP or OpenAlex identity and no in-window paper shown.",
-   "reviewed_by": "sonnet-reviewer-snu-r2-1224",
+   "reviewed_by": "sonnet-reviewer-snu-r3-1225",
    "seed": "fc0d883a98e0",
-   "sample_hash": "6a3158629b4240e2"
+   "sample_hash": "2c06d04c6a51da64"
   }
  ],
- "reviewed_at": "2026-12-25T00:36:58Z"
+ "reviewed_at": "2026-12-25T00:55:14Z"
 }
