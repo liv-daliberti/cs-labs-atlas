@@ -764,6 +764,11 @@ OpenAlex co-authorship is never on its own evidence of advising.
   Records made before 2026-12-25 bind raw bytes: while gate 6 still passes, and BEFORE the first stage 7 rebuild, run
   `student_recall.py rebind <key>` and (native schools) `native_student_acceptance.py rebind <key> --worker <session>`. Both refuse
   once the raw bytes have moved, and then only a new draw helps.
+  The stage 7 `labpage_audit.py audit` keeps the students section of labpage-additions.json unchanged once stage 6 accepted
+  the students (an LP students acceptance, or the native ledger's accepted judgment: `labpage_audit.students_closed`). New
+  student finds go to `work/labpage-student-proposals-held.json`, which no build or gate reads. An LP acceptance is
+  restamped onto the regenerated file, so its students stay wired, and a papers kind with new rows needs its own round. A
+  deliberate stage 6 rerun passes `--refresh-students`.
 - **Debt:** `dblp_recover.py` reads a pre-protocol school's cached DBLP lists (`pi_hierarchy.DBLP`). A protocol school needs it to read `hierarchy/dblp-dump-persons.json.gz` instead, or a `hierarchy/<key>/raw/dblp_pubs.json.gz` written from it.
 
 - **v3 (2026-11-05).**

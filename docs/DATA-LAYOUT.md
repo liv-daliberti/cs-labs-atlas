@@ -138,6 +138,7 @@ Tracked: tracked files / files on disk today, across the schools. Size: the larg
 | `department-directory-evidence.json` | reviewed | `hierarchy/{school}/department-directory-evidence.json` | `hierarchy/{school}/reviewed/department-directory-evidence.json` | 0/1 | <100MB |
 | `thesis-held-years-evidence.json` | reviewed | `hierarchy/{school}/thesis-held-years-evidence.json` | `hierarchy/{school}/reviewed/thesis-held-years-evidence.json` | 0/1 | <100MB |
 | `labpage-evidence.json` | reviewed | `hierarchy/{school}/labpage-evidence.json` | `hierarchy/{school}/reviewed/labpage-evidence.json` | 0/6 | <100MB |
+| `labpage-student-proposals-held.json` | work | `hierarchy/{school}/labpage-student-proposals-held.json` | `hierarchy/{school}/work/labpage-student-proposals-held.json` | 1/1 | <1MB |
 | `labpage-acceptance.json` | reviewed | `hierarchy/{school}/labpage-acceptance.json` | `hierarchy/{school}/reviewed/labpage-acceptance.json` | 1/1 | <10KB |
 | `native-student-acceptance.json` | work | `hierarchy/{school}/native-student-acceptance.json` | `hierarchy/{school}/work/native-student-acceptance.json` | - | immutable native-membership draws and independent reviews; audit output |
 | `student-recall-check.json` | reviewed | `hierarchy/{school}/student-recall-check.json` | `hierarchy/{school}/reviewed/student-recall-check.json` | 1/1 | <100KB |

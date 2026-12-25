@@ -6632,9 +6632,42 @@ def apply_source_corrections(rows, existing, school, kit):
     return out
 
 
+REFRESH_STUDENTS = False   # --refresh-students: a deliberate stage 6 rerun regenerates the students section even after acceptance
+
+
+def students_closed(school):
+    """'lp' | 'native' | None: stage 6 has accepted this school's students, by a lab-page students acceptance or by the native
+    membership ledger's judged, accepted draw (tools/native_student_acceptance.py). Once closed, a later audit (stage 7 papers
+    work) must not rewrite the students section: new students would reopen stage 6 (owner 2026-12-24)."""
+    ap = P.data('labpage-acceptance.json', school)
+    acc = read(ap) if ap.exists() else {}
+    if ((acc or {}).get('students') or {}).get('accepted'):
+        return 'lp'
+    import native_student_acceptance as N
+    if N.ledger_path(school).exists():
+        try:
+            _, reviewed, _ = N.latest_judged(N.load(school))
+        except (OSError, ValueError, KeyError, TypeError):
+            return None
+        if reviewed.get('accepted'):
+            return 'native'
+    return None
+
+
+def hold_student_proposals(school, rows, closed):
+    """Write the students a post-acceptance audit found beside the additions, for the next stage 6 round; nothing reads them."""
+    doc = dict(school=school, generated_at=now(), tool='tools/labpage_audit.py',
+               held_because=f'stage 6 students accepted ({closed}); the audit kept the accepted students section unchanged. '
+                            'Run `labpage_audit.py audit <school> --refresh-students` in a stage 6 round to propose these.',
+               students=rows)
+    json.dump(doc, open(P.data_w('labpage-student-proposals-held.json', school), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+
+
 def write_audit(school, recs, stu_adds, pap_adds):
     prev_f = P.data('labpage-additions.json', school)
-    prev = read(prev_f) if prev_f.exists() else {}
+    prev_raw = prev_f.read_bytes() if prev_f.exists() else None
+    prev = json.loads(prev_raw.decode('utf-8')) if prev_raw is not None else {}
+    closed = None if REFRESH_STUDENTS else students_closed(school)
     pages = cached_title_pages(pap_adds, school)
     fix_titles_from_arxiv(pap_adds, school=school, pages=pages)
     apply_paper_metadata_reviews(pap_adds, prev.get('hand_review_paper_metadata') or [], pages)
@@ -6657,7 +6690,18 @@ def write_audit(school, recs, stu_adds, pap_adds):
     for k, v in (prev or {}).items():   # recorded hand reviews survive a regeneration
         if k.startswith('hand_review'):
             adds[k] = v
+    if closed:
+        # stage 7 does not reopen stage 6: the accepted students section is kept byte-for-byte; new finds wait in a side file
+        hold_student_proposals(school, adds['students'], closed)
+        adds['students'] = list((prev or {}).get('students') or [])
     json.dump(adds, open(P.data_w('labpage-additions.json', school), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    if closed == 'lp' and prev_raw is not None:
+        ap_ = P.data('labpage-acceptance.json', school)
+        if read(ap_).get('additions_sha256') == hashlib.sha256(prev_raw).hexdigest():
+            # the accepted students are unchanged, so they stay wired; a papers kind with new rows loses acceptance (its own stage 7 round)
+            print(json.dumps(dict(restamp=restamp(school, root=Path(P.data_w('labpage-acceptance.json', school)).parent, old=prev)), ensure_ascii=False), flush=True)
+        else:
+            print(f'{school}: labpage-acceptance.json does not name the previous additions file; not restamped (students may be unwired until restamped)', flush=True)
     if onboarding(school):
         # an onboarding school's summary stays in its own file: hierarchy/labpage-audit-summary.json and LABPAGE-AUDIT.md are TRACKED shared build
         # files that only the release rebuild writes (a stage-3 job rewrote them and blocked the release freeze: UChicago PROTOCOL-FRICTION 30)
@@ -6954,7 +6998,10 @@ def main():
     ap.add_argument('--live-first', action='store_true', help='Live discovery with cached-only Wayback; uncached archive requests remain pending')
     ap.add_argument('--redo-unrecorded', action='store_true', help='discover again every lab the 2026-10-22 pass did not record')
     ap.add_argument('--title-credits', type=int, default=600)
+    ap.add_argument('--refresh-students', action='store_true', help='audit: regenerate the students section even after stage 6 accepted the students (a deliberate stage 6 rerun)')
     a = ap.parse_args()
+    global REFRESH_STUDENTS
+    REFRESH_STUDENTS = a.refresh_students
     if a.live_first:
         os.environ['CS_ATLAS_LABPAGE_LIVE_ONLY'] = '1'
     if a.cmd in ('recover', 'recover-audit', 'all'):  # where a stalled run waits (2026-10-31: Princeton and MIT stalled twice)

@@ -292,6 +292,7 @@ DATA_FILES = [  # (name, kind, path today, path after the move); {school} is the
     ('publisher-publications.json', 'reviewed', 'hierarchy/{school}/publisher-publications.json', 'hierarchy/{school}/reviewed/publisher-publications.json'),
     ('recovery-source-review.json', 'reviewed', 'hierarchy/{school}/recovery-source-review.json', 'hierarchy/{school}/reviewed/recovery-source-review.json'),
     ('labpage-additions.json', 'reviewed', 'hierarchy/{school}/labpage-additions.json', 'hierarchy/{school}/reviewed/labpage-additions.json'),
+    ('labpage-student-proposals-held.json', 'work', 'hierarchy/{school}/labpage-student-proposals-held.json', 'hierarchy/{school}/work/labpage-student-proposals-held.json'),   # 2026-12-24: student rows a stage 7 lab-page audit found after stage 6 accepted the students (labpage_audit.students_closed); read by no build or gate
     ('labpage-acceptance.json', 'reviewed', 'hierarchy/{school}/labpage-acceptance.json', 'hierarchy/{school}/reviewed/labpage-acceptance.json'),
     ('student-recall-check.json', 'reviewed', 'hierarchy/{school}/student-recall-check.json', 'hierarchy/{school}/reviewed/student-recall-check.json'),
     ('student-recall-captures.sqlite', 'work', 'hierarchy/{school}/student-recall-captures.sqlite', 'hierarchy/{school}/work/student-recall-captures.sqlite'),
