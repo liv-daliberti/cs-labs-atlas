@@ -2880,8 +2880,43 @@
    "첨단융합학부"
   ],
   "why_home_department": "The latest ECE full-time roster (2026-10-26) lists the person with a concurrent (겸무) appointment in 첨단융합학부; ECE is the listing unit and the concurrent unit is kept as an also, without claiming it is primary.",
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Jun-Seok Park' / 'Junseok Park'. The SNU ids of the name are an industrial-engineering author (A5101980171), internal-medicine and ophthalmology authors and an agronomy author; none carries an Electrical and Computer Engineering byline, and the DBLP 'Jun-Seok Park' record pools several people. No id can be tied to the ECE listing; no paper is attributed."
+  "dblp": [
+   "https://dblp.org/pid/82/10168"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/82/10168",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/82/10168)",
+    "sha256": "3872905e73092f0303819072379406920d41cf75b59ab89d741fb66c8e883221",
+    "quote": "Jun-Seok Park | 31 records"
+   }
+  ],
+  "why_dblp": "2026-12-24 (claude-s5-1222): The identity audit of 2026-12-24 (reviewer sonnet-reviewer-snu-1224) failed this row's earlier no_identity hold. The stored ECE faculty list https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime (sha256 eb1fef2b1aaf…) gives 'Park, Jun-Seok Assistant Professor' with the SoC lab homepage https://sites.google.com/snu.ac.kr/soc, whose journal list (read by the audit) includes a 2025 JSSC article and 2011-2015 work. 82/10168 'Jun-Seok Park' holds that line: KAIST vision and multimedia processors with Lee-Sup Kim (2010-2017) and Samsung neural processing units (2019-2025, e.g. '16.3 An on-Device Generative AI Focused Neural Processing Unit in 4nm Flagship Mobile SoC', 2025). The DBLP profile also pools other people's RFID and finance records (owner rule 2026-12-17: the right person binds even if DBLP pools others).",
+  "dblp_identity_review": {
+   "pi": "Jun-Seok Park",
+   "school": "snu",
+   "dblp_pids": [
+    "82/10168"
+   ],
+   "dblp_names": [
+    "Jun-Seok Park"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "82/10168",
+     "verdict": "this PI",
+     "records": 31,
+     "profile_url": "https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime",
+     "profile_sha256": "eb1fef2b1aaf1aee6c177652a41b2c8659b87321659fab746ee2eeb43a6dd217"
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally (records of homepages/82/10168, 'Jun-Seok Park')"
+  }
  },
  "Sung-Wan Hong": {
   "home_department": "Department of Electrical and Computer Engineering",
@@ -2949,8 +2984,39 @@
    "Department of Brain and Cognitive Sciences"
   ],
   "why_home_department": "The latest ECE full-time roster (2026-10-26) lists the person with a concurrent (겸무) appointment in 뇌인지과학과; ECE is the listing unit and the concurrent unit is kept as an also, without claiming it is primary.",
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Hyunjoo Jenny Lee' / 'Hyunjoo J. Lee' / 'Hyunjoo Lee'. Its only 'Hyunjoo Jenny Lee' work (2026) has no SNU byline of its own (first byline KAIST School of Electrical Engineering); the SNU 'Hyun Joo Lee' / 'Hyunjoo Lee' ids are thoracic-surgery, plant-biology and technology-policy authors. No id can be tied to the ECE listing; no paper is attributed."
+  "openalex": [
+   "https://openalex.org/A5049159170"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7161948168",
+    "sha256": "8ce87a299cd195786cd53e4f29b031634e384925b235cc3d07983f7a1b6838ed",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hyunjoo Lee | Seoul National University",
+    "observed": "2026-09-29",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 35
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5049159170 'Hyunjoo Lee', 3 Seoul National University works 2026-2026 in the sweep, e.g. 'On the limits and opportunities of AI reviewers: Reviewing the reviews of Nature-family pa' (2026) bylined Seoul National University. The identity audit of 2026-12-24 (reviewer sonnet-reviewer-snu-1224) failed this row's earlier no_identity hold. The id's 2026 works include two bylined Department of Electrical and Computer Engineering / Department of Brain & Cognitive Sciences, SNU (focused-ultrasound neuromodulation and organoid micro-electrode works), matching the census ECE listing with 뇌인지과학과 겸무.",
+  "aliases": [
+   "Hyunjoo J. Lee",
+   "Hyunjoo Lee"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Hyunjoo J. Lee",
+   "why": "The census row name is 'Hyunjoo Jenny Lee'; the bound works are bylined 'Hyunjoo J. Lee' / 'Hyunjoo Lee', which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W7161948168",
+     "sha256": "8ce87a299cd195786cd53e4f29b031634e384925b235cc3d07983f7a1b6838ed",
+     "quote": "Hyunjoo Lee | Seoul National University"
+    }
+   ]
+  }
  },
  "유승주 [CSE source b2b206066685]": {
   "home_department": "Department of Computer Science and Engineering",
@@ -5518,8 +5584,55 @@
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
   ],
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): Searched the SNU OpenAlex sweep (every SNU-affiliated work 2016-2026, snapshot 2026-10-14; raw author names compared order-free) for 'Taehyeong Kim' / 'Tae-Hyung Kim' / 'Taehyung Kim'. The stored 2026 GSAI list (https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/) gives 'Taehyeong Kim, 인공지능 및 농업 빅데이터'. The only matching SNU id, A5100707036, mixes Department of Biosystems Engineering works (machine vision for agriculture, this person's field) with a Mathematical Sciences Diophantine-approximation work and an ECE motor-control work, so it is not this person's own; no clean id exists. No paper is attributed."
+  "openalex": [
+   "https://openalex.org/A5100707037",
+   "https://openalex.org/A5125666785"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4416951728",
+    "sha256": "17dcea33a186195462ca9672683fdd73e0c6f63f7b96c2eef3822ffe691afaf5",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Taehyeong Kim | Artificial Intelligence Institute, Seoul National University, 1 Gwanak-ro, Seoul, 08826, Gwanak-gu, Republic of Korea; Department of Biosystems Engineering, Seoul National University, 1 Gwanak-ro, Seoul, 08826, Gwanak-gu, Republic of Korea; Integrated Major in Global Smart Farm, Seoul National University, 1 Gwanak-ro, Seoul, 08826, Gwanak-gu, Republic of Korea; Interdisciplinary Pr",
+    "observed": "2026-04-06",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 1
+   },
+   {
+    "url": "https://api.openalex.org/works/W7124435019",
+    "sha256": "4507e7a0d384b3e88aa579a75014fdb20885937407f837f8722a01fddcfe27e1",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Kim, Taehyeong | Department of Biosystems Engineering , Seoul National University; Interdisciplinary Program in Cognitive Science , Seoul National University",
+    "observed": "2026-01-15",
+    "source": "/n/fs/resemble/homogenizing-science/schools/snu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 4
+   }
+  ],
+  "why_openalex": "2026-12-24 (claude-s5-1222): A5100707037 'Taehyeong Kim', 2 Seoul National University works 2025-2026 in the sweep, e.g. 'LeafVision: Self-supervised agricultural vision foundation models for plant disease classi' (2026) bylined Artificial Intelligence Institute, Seoul National University, 1 Gwanak-ro, Seoul, 08826, Gwanak-gu, Republic o; A5125666785 'Kim, Taehyeong', 3 Seoul National University works 2026-2026 in the sweep, e.g. 'SocraticKG: Knowledge Graph Construction via QA-Driven Fact Extraction' (2026) bylined Department of Biosystems Engineering , Seoul National University; Interdisciplinary Program in Cognitive Scien. The identity audit of 2026-12-24 (reviewer sonnet-reviewer-snu-1224) failed this row's earlier no_identity hold. The stored 2026 GSAI list gives 'Taehyeong Kim, 인공지능 및 농업 빅데이터'; both ids' works (2025-2026: smart-farm vision, agricultural vision foundation models, knowledge-graph construction) are bylined Department of Biosystems Engineering / Convergence Major in Global Smart Farm, SNU. (A5100707036, a mixed id, stays unbound.)",
+  "aliases": [
+   "Taehyeong Kim",
+   "Kim, Taehyeong"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "alias": "Taehyeong Kim",
+   "why": "The census lists the person in Hangul only (김태형); the stored GSAI list gives 'Taehyeong Kim', the raw name on the bound works, which the build's name matching needs.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W4416951728",
+     "sha256": "17dcea33a186195462ca9672683fdd73e0c6f63f7b96c2eef3822ffe691afaf5",
+     "quote": "Taehyeong Kim | Artificial Intelligence Institute, Seoul National University, 1 Gwanak-ro, Seoul, 08826, Gwanak-gu, Republic of Korea; Department of Biosystems Engineering, Seoul National University, 1 Gwanak-ro, Seoul, 08826, Gwanak-gu, Republic of Korea; Integrated Major in Global Smart Farm, Seoul National University, 1 Gwanak-ro, Seoul, 08826, Gwanak-gu, Republic of Korea; Interdisciplinary Pr"
+    },
+    {
+     "url": "https://api.openalex.org/works/W7124435019",
+     "sha256": "4507e7a0d384b3e88aa579a75014fdb20885937407f837f8722a01fddcfe27e1",
+     "quote": "Kim, Taehyeong | Department of Biosystems Engineering , Seoul National University; Interdisciplinary Program in Cognitive Science , Seoul National University"
+    }
+   ]
+  }
  },
  "이경분": {
   "home_department": "Medicine",
@@ -11039,8 +11152,43 @@
   "why_orcid": "2026-12-24 (claude-s5-1222): carried by DBLP 138/3462 and OpenAlex A5090223842."
  },
  "Jinsoo Kim": {
-  "no_identity": true,
-  "why_no_identity": "2026-12-24 (claude-s5-1222): the stored ECE faculty list (https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime, sha256 eb1fef2b1aaf…) gives 'Kim, Jinsoo Assistant Professor Wearable Robotics' (jinskim@snu.ac.kr), and the 2026 GSAI list gives '로보틱스, 웨어러블 로봇, 생체역학, 제어, 머신러닝'. An earlier binding of this row to DBLP 45/1315-1 'Jin-Soo Kim 0001' (made in this review on an affiliation-note match) is withdrawn: that record is the CSE systems-software professor (SSD and file-system works since 2003), another person. Searched the SNU OpenAlex sweep (snapshot 2026-10-14) for 'Jinsoo Kim' / 'Jin-Soo Kim' / 'Jin Soo Kim': its SNU ids are genome-engineering, medical, materials and systems-software authors; none has robotics or ECE bylines. No id is tied; no paper is attributed."
+  "dblp": [
+   "https://dblp.org/pid/45/1315-6"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/45/1315-6",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/45/1315-6)",
+    "sha256": "99bebf032d09d24f896448048948b93b372079cb07f69462aa81d399c53f28e1",
+    "quote": "Jinsoo Kim 0006 | 6 records"
+   }
+  ],
+  "why_dblp": "2026-12-24 (claude-s5-1222): The identity audit of 2026-12-24 (reviewer sonnet-reviewer-snu-1224) failed this row's earlier no_identity hold. The stored ECE faculty list https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime (sha256 eb1fef2b1aaf…) gives 'Kim, Jinsoo Assistant Professor Wearable Robotics' with homepage https://sites.google.com/snu.ac.kr/jkim, whose publication list (read by the audit) includes Science 2019. 45/1315-6 'Jinsoo Kim 0006' (notes: Harvard SEAS / Wyss Institute; ORCID 0000-0002-5302-938X) holds the soft-exosuit papers of 2017-2019 (e.g. 'Autonomous Multi-Joint Soft Exosuit for Assistance with Walking Overground.', 2018), the wearable-robotics line; no other DBLP 'Jinsoo Kim' works in that field.",
+  "dblp_identity_review": {
+   "pi": "Jinsoo Kim",
+   "school": "snu",
+   "dblp_pids": [
+    "45/1315-6"
+   ],
+   "dblp_names": [
+    "Jinsoo Kim 0006"
+   ],
+   "route": "official_profile_biography_match",
+   "evidence": [
+    {
+     "pid": "45/1315-6",
+     "verdict": "this PI",
+     "records": 6,
+     "profile_url": "https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime",
+     "profile_sha256": "eb1fef2b1aaf1aee6c177652a41b2c8659b87321659fab746ee2eeb43a6dd217"
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-24",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally (records of homepages/45/1315-6, 'Jinsoo Kim 0006')"
+  }
  },
  "Jaeyoung Do": {
   "dblp": [
