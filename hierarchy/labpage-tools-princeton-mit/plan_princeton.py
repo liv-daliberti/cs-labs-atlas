@@ -60,15 +60,7 @@ P["Alex Lombardi"] = dict(
 )
 
 # ---------------------------------------------------------------- Amit Levy
-P["Amit Levy"] = dict(
-    site="https://amitlevy.com/",
-    people=["https://amitlevy.com/"],
-    wb=["https://amitlevy.com/"],
-    alumni_ok=True,
-    pubs=[Pubs("https://amitlevy.com/publications/")],
-    notes=("Homepage lists PhD students and alumni (with degree years). He joined Princeton in 2018 after a Stanford "
-           "PhD/postdoc; the alumni listed graduated 2022-2024 at Princeton."),
-)
+# amitlevy.com is barred (robots.txt names ClaudeBot/anthropic-ai, Disallow: /): never fetched, live or archived (owner 2026-12-25).
 
 # ---------------------------------------------------------------- Andrés Monroy-Hernández
 P["Andrés Monroy-Hernández"] = dict(

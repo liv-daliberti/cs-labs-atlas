@@ -1709,31 +1709,16 @@
   },
   {
    "pi": "Amit Levy",
-   "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website. The own substantive research homepage explicitly reports Princeton professor until September2025 and continuing Visiting Research Scholar while advising his listed PhD students; the actual October2026 official Princeton CS named card independently says Visiting Research Scholar. Retain this own research/advising website as a qualified Princeton visiting/historical academic source, not an unqualified current professorship. No employment dates/eligibility/student or paper admissions are changed. The actual own PhD Students roster also supplies the existing lists-members site-kind rule on this root URL; classify lab_site without inventing an own-group heading.",
-   "audited_at": "2026-11-11T02:14:54+00:00",
+   "status": "linked_not_fetched",
+   "coverage": "reason",
+   "url": "https://amitlevy.com/",
+   "kind": "linked_homepage_unfetched",
+   "reason_code": "official_link_not_fetched_robots",
+   "reason": "The official Princeton CS profile links this homepage (via ~aalevy). Its robots.txt has a group naming ClaudeBot and anthropic-ai with Disallow: /, so under the project rule the site is not read, live or archived. Earlier stored copies were deleted on 2026-12-25 on the owner's instruction and nothing from the site is used. Access barrier only, not proof that the site is absent.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Known literal URL; no claim to have read target content.",
+   "checked_at": "2026-12-25",
    "checks": [
-    {
-     "source": "prior_labpage_pass_2026-10-22",
-     "url": "https://amitlevy.com/",
-     "at": "2026-10-30T17:21:07+00:00",
-     "result": "recorded_lab_site"
-    },
-    {
-     "source": "prior_labpage_pass_2026-10-22",
-     "url": "https://amitlevy.com/",
-     "at": "2026-10-30T17:21:07+00:00",
-     "result": "recorded_people_page"
-    },
-    {
-     "source": "prior_labpage_pass_2026-10-22",
-     "url": "https://amitlevy.com/",
-     "at": "2026-10-30T17:21:07+00:00",
-     "result": "ok",
-     "kind": "seed",
-     "sha256": "e6dae5b14b8eb2997ff98fb8f4357c2c4e35f610b5e7c6d54323d552af848b99"
-    },
     {
      "source": "prior_labpage_pass_2026-10-22",
      "url": "https://www.cs.princeton.edu/people/profile/aalevy",
@@ -1752,14 +1737,6 @@
     },
     {
      "source": "prior_labpage_pass_2026-10-22",
-     "url": "https://www.cs.princeton.edu/~aalevy",
-     "at": "2026-10-30T17:21:07+00:00",
-     "result": "ok",
-     "kind": "site",
-     "sha256": "687a54fca220ad49b850e51c4af748e4285ca74d94b7d92e19c58ec7b5edd1c1"
-    },
-    {
-     "source": "prior_labpage_pass_2026-10-22",
      "url": "https://sns.cs.princeton.edu/",
      "at": "2026-10-30T17:21:07+00:00",
      "result": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='sns.cs.princeton.edu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f7d2e627bd0>, 'Connection to sns.cs.princeton.edu timed out. (connect timeout=10)'))\"))",
@@ -1774,14 +1751,6 @@
      "sha256": "61028ca50d6d52449a8f5a8b1d7b817bc34b6a010af4279e0187dfb2a23a91ab"
     },
     {
-     "source": "prior_labpage_pass_2026-10-22",
-     "url": "https://amitlevy.com/publications/",
-     "at": "2026-10-30T17:21:07+00:00",
-     "result": "ok",
-     "kind": "pubs",
-     "sha256": "f1e557c8077a47c1d92ec8bb1e55945d94c769eb69efea98fe4ad57ed8f8cf1d"
-    },
-    {
      "source": "department_listing",
      "url": "https://www.cs.princeton.edu/people/faculty",
      "at": "2026-10-30T17:21:07+00:00",
@@ -1794,26 +1763,6 @@
      "at": "2026-10-30T17:21:07+00:00",
      "result": "ok",
      "sha256": "93f0f49c2acf85919bfbae24d131cd7c8efd29958c512858aca7a245a1cf6e6c"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/68/8881",
-     "at": "2026-10-30T17:21:07+00:00",
-     "result": "listed",
-     "urls": [
-      "https://amitlevy.com/"
-     ]
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0003-1479-8917/person.json",
-     "at": "2026-10-30T17:21:08+00:00",
-     "result": "listed",
-     "sha256": "7763d5f2d842096af258673871abe069dd0c07daf058144b9f42e3bda14e935a",
-     "urls": [
-      "https://amitlevy.com",
-      "https://orcid.org/0000-0003-1479-8917"
-     ]
     },
     {
      "source": "openalex_author",
@@ -1832,86 +1781,15 @@
      "url": "https://www.cs.princeton.edu/people/profile/aalevy",
      "at": "2026-10-30T17:21:08+00:00",
      "result": "listed"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://amitlevy.com",
-     "at": "2026-10-30T17:21:08+00:00",
-     "result": "ok",
-     "via": "orcid_researcher_url",
-     "sha256": "468da7efbeecf4e5c60513ae48b51305c027db14cade96e798d3ae1a8ff26051",
-     "final_url": "https://amitlevy.com/"
-    },
-    {
-     "source": "official_link_chain",
-     "url": "https://amitlevy.com/",
-     "on": "https://www.cs.princeton.edu/people/profile/aalevy",
-     "at": "2026-10-22T18:40:59+00:00",
-     "result": "listed_via_recorded_chain",
-     "original_link": "https://www.cs.princeton.edu/~aalevy",
-     "provenance_chain": [
-      {
-       "source_url": "https://www.cs.princeton.edu/people/profile/aalevy",
-       "url": "https://www.cs.princeton.edu/~aalevy",
-       "href": "/~aalevy",
-       "anchor": "Homepage",
-       "source_sha256": "93f0f49c2acf85919bfbae24d131cd7c8efd29958c512858aca7a245a1cf6e6c",
-       "source_fetched_at": "2026-10-22T18:40:59+00:00",
-       "source_capture_url": null,
-       "via": "literal_html_href"
-      },
-      {
-       "source_url": "https://www.cs.princeton.edu/~aalevy",
-       "url": "https://amitlevy.com/",
-       "linked_url": "https://amitlevy.com/",
-       "href": "/",
-       "anchor": "About",
-       "source_sha256": "687a54fca220ad49b850e51c4af748e4285ca74d94b7d92e19c58ec7b5edd1c1",
-       "source_fetched_at": "2026-10-22T18:41:17+00:00",
-       "source_capture_url": null,
-       "via": "literal_html_href"
-      }
-     ],
-     "provenance": "recovered_from_cached_profile_lab_chain",
-     "intermediate_identity_quote": "amit levy"
     }
    ],
-   "places_checked": [
-    "candidate_site:ok",
-    "dblp_person_url:listed",
-    "department_listing:ok",
-    "orcid_researcher_urls:listed",
-    "pi_evidence_url:listed",
-    "prior_labpage_pass_2026-10-22:ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='sns.cs.princeton.edu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f7d2e627bd0>, 'Connection to sns.cs.princeton.edu timed out. (connect timeout=10)'))\"))",
-    "prior_labpage_pass_2026-10-22:ok",
-    "prior_labpage_pass_2026-10-22:recorded_lab_site",
-    "prior_labpage_pass_2026-10-22:recorded_people_page",
-    "school_profile:ok"
-   ],
-   "checked_at": "2026-10-30T17:21:08+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "audited",
-   "url": "https://amitlevy.com/",
-   "kind": "lab_site",
-   "people_page": "https://amitlevy.com/",
-   "alumni_page": null,
-   "pubs_page": "https://amitlevy.com/publications/",
-   "found_via": "prior_labpage_pass_2026-10-22",
-   "listed_on": "https://www.cs.princeton.edu/people/profile/aalevy",
-   "sha256": "468da7efbeecf4e5c60513ae48b51305c027db14cade96e798d3ae1a8ff26051",
-   "evidence": {
-    "url": "https://amitlevy.com",
-    "sha256": "468da7efbeecf4e5c60513ae48b51305c027db14cade96e798d3ae1a8ff26051",
-    "quote": "amit levy | About amit levy Researcher & Executive Director Tock Foun"
-   },
-   "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "official_link_chain",
-     "url": "https://amitlevy.com/",
+     "url": "https://www.cs.princeton.edu/~aalevy",
      "on": "https://www.cs.princeton.edu/people/profile/aalevy",
      "at": "2026-10-22T18:40:59+00:00",
-     "result": "listed_via_recorded_chain",
+     "result": "listed",
      "original_link": "https://www.cs.princeton.edu/~aalevy",
      "provenance_chain": [
       {
@@ -1923,44 +1801,17 @@
        "source_fetched_at": "2026-10-22T18:40:59+00:00",
        "source_capture_url": null,
        "via": "literal_html_href"
-      },
-      {
-       "source_url": "https://www.cs.princeton.edu/~aalevy",
-       "url": "https://amitlevy.com/",
-       "linked_url": "https://amitlevy.com/",
-       "href": "/",
-       "anchor": "About",
-       "source_sha256": "687a54fca220ad49b850e51c4af748e4285ca74d94b7d92e19c58ec7b5edd1c1",
-       "source_fetched_at": "2026-10-22T18:41:17+00:00",
-       "source_capture_url": null,
-       "via": "literal_html_href"
       }
      ],
      "provenance": "recovered_from_cached_profile_lab_chain",
-     "intermediate_identity_quote": "amit levy"
+     "note": "The profile's Homepage link (~aalevy) redirects to https://amitlevy.com/ (a capture of 2026-10-22 recorded final_url amitlevy.com; that copy was deleted 2026-12-25)."
     }
    ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "amit levy about amit levy researcher executive director tock foundation better bytes emai",
-   "reviewed_kind": {
-    "url": "https://amitlevy.com/",
-    "sha256": "468da7efbeecf4e5c60513ae48b51305c027db14cade96e798d3ae1a8ff26051",
-    "reviewer": "codex-stage3-next-fiveb-20261216",
-    "reviewed_on": "2026-12-16",
-    "note": "lists members: True",
-    "qualification": "Actual own PhD Students section names continuing advised students; no personal-path precedence on this root URL."
-   },
-   "source_point_role_qualification": "The own substantive research homepage explicitly reports Princeton professor until September2025 and continuing Visiting Research Scholar while advising his listed PhD students; the actual October2026 official Princeton CS named card independently says Visiting Research Scholar. Retain this own research/advising website as a qualified Princeton visiting/historical academic source, not an unqualified current professorship. No employment dates/eligibility/student or paper admissions are changed. The actual own PhD Students roster also supplies the existing lists-members site-kind rule on this root URL; classify lab_site without inventing an own-group heading.",
-   "verification_reason": "The own substantive research homepage explicitly reports Princeton professor until September2025 and continuing Visiting Research Scholar while advising his listed PhD students; the actual October2026 official Princeton CS named card independently says Visiting Research Scholar. Retain this own research/advising website as a qualified Princeton visiting/historical academic source, not an unqualified current professorship. No employment dates/eligibility/student or paper admissions are changed. The actual own PhD Students roster also supplies the existing lists-members site-kind rule on this root URL; classify lab_site without inventing an own-group heading.",
-   "retained_review": {
-    "reviewer": "codex-stage3-next-fiveb-20261216",
-    "reviewed_on": "2026-12-16",
-    "why": "The own substantive research homepage explicitly reports Princeton professor until September2025 and continuing Visiting Research Scholar while advising his listed PhD students; the actual October2026 official Princeton CS named card independently says Visiting Research Scholar. Retain this own research/advising website as a qualified Princeton visiting/historical academic source, not an unqualified current professorship. No employment dates/eligibility/student or paper admissions are changed. The actual own PhD Students roster also supplies the existing lists-members site-kind rule on this root URL; classify lab_site without inventing an own-group heading.",
-    "url": "https://amitlevy.com/",
-    "sha256": "468da7efbeecf4e5c60513ae48b51305c027db14cade96e798d3ae1a8ff26051"
+   "robots": {
+    "host": "amitlevy.com",
+    "allowed": false,
+    "verdict": "names_our_agents",
+    "rule": "robots.txt group for ClaudeBot / anthropic-ai: Disallow: / (stage 6 kit refusal 2026-12-25)"
    }
   },
   {
