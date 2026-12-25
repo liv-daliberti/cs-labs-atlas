@@ -6,7 +6,7 @@ and the chain audit's students check only asks that a PI has >= 1 student. This 
   (A) metrics      computed from derived data on every run, no network: rows, people, PIs with students / current PhD students, students per PI,
                    member-list source mix, role mix, withheld roles, boilerplate reasons                       -> student_recall.py report <key>
   (B) hand record  hierarchy/<key>/reviewed/student-recall-check.json: a SEEDED, STRATIFIED sample of PIs drawn after the last rebuild and bound to
-                   the sha256 of students.json and pis.json (a rebuild or rule change invalidates it, like the stage-9 draw). For each sampled PI the
+                   the sha256 of students.json and of the stage 6 view of pis.json (tools/stage6_view.py; a rebuild that changes students or PI facts invalidates it, a papers-only stage 7 rebuild does not). For each sampled PI the
                    checker opens the PI's member-list page, stores the capture (student-recall-captures.sqlite), lists the names ACTUALLY on it
                    and gives a verdict: readable | unverifiable (+ reason class). The TOOL compares those names with students.json and computes
                    recall; the checker never writes "recorded". A fresh reviewer (not the drawer, not the filler) signs off.
@@ -161,7 +161,40 @@ def _reasons(key):
 
 
 def bindings(key):
+    """What a recall record binds (owner 2026-12-25: stage 7 must not reopen stage 6): the exact students.json and the stage 6
+    view of pis.json (tools/stage6_view.py), which ignores the paper-output measures and the as-of stamps a papers rebuild rewrites."""
+    import stage6_view as V
+    return {'students.json': sha_file(P.data('students.json', key)), V.KEY: V.view_sha(P.data('pis.json', key))}
+
+
+def legacy_bindings(key):
+    """The raw-byte binding of records drawn before 2026-12-25."""
     return {'students.json': sha_file(P.data('students.json', key)), 'pis.json': sha_file(P.data('pis.json', key))}
+
+
+def is_bound(rec, key, binds_now=None):
+    """True when the record binds this build: the stage 6 binding, or (a record drawn before 2026-12-25) the exact raw bytes."""
+    binds = (rec or {}).get('binds') or {}
+    if binds == (bindings(key) if binds_now is None else binds_now):
+        return True
+    return 'pis.json' in binds and binds == legacy_bindings(key)
+
+
+def rebind(key):
+    """Move a pre-2026-12-25 record to the stage 6 binding. Allowed only while its raw-byte binding still matches the build,
+    so the record never vouches for a build it was not drawn on; the old binding is kept under binds_legacy."""
+    out_p = Path(P.data_w('student-recall-check.json', key))
+    rec = _read(out_p)
+    if not rec:
+        raise SystemExit(f'{key}: no recall record to rebind')
+    if rec.get('binds') == bindings(key):
+        return rec, False
+    if rec.get('binds') != legacy_bindings(key):
+        raise SystemExit(f'{key}: the record no longer binds this build byte for byte; draw a new sample instead of rebinding')
+    rec = dict(rec, binds_legacy=rec['binds'], binds=bindings(key),
+               rebound_at=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
+    out_p.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + '\n')
+    return rec, True
 
 
 # ---- classification ---------------------------------------------------------------------------------------------------------------------------
@@ -492,7 +525,7 @@ def draw(key, seed=None, drawn_by=None, force=False, now=None):
     by = {p['pi']: p for p in pis}
     out_p = Path(P.data_w('student-recall-check.json', key))
     prev = _read(out_p)
-    if prev and not force and prev.get('binds') == binds:
+    if prev and not force and is_bound(prev, key, binds):
         raise SystemExit(f'{out_p} is already a draw on this build (seed {prev.get("seed")}); --force archives it and redraws (use --seed for a new sample)')
     if prev and force:
         out_p.rename(out_p.with_name(f'student-recall-check.{(prev.get("drawn_at") or "old")[:19].replace(":", "")}.json'))
@@ -1245,8 +1278,9 @@ def evaluate_record(key, rec, st=None, binds_now=None, conn=None, pis=None):
     fnd, num = [], {}
     if rec.get('schema') != SCHEMA:
         fnd.append(f'record: schema {rec.get("schema")} is not {SCHEMA}')
-    if rec.get('binds') != binds_now:
-        stale = [k for k in binds_now if (rec.get('binds') or {}).get(k) != binds_now[k]]
+    if not is_bound(rec, key, binds_now):
+        want = binds_now if 'pis.json' not in (rec.get('binds') or {}) else legacy_bindings(key)
+        stale = [k for k in want if (rec.get('binds') or {}).get(k) != want[k]]
         return dict(findings=[f'bound: the build changed since the draw ({", ".join(stale)} differ); a rebuild or rule change invalidates the sample: '
                               f'run student_recall.py draw {key} --force and re-check a NEW sample'], numbers=num)
     pis = [p['pi'] for p in (_pis(key) if pis is None else pis)]
@@ -1426,7 +1460,7 @@ def would_fail(key, th=None):
 def main(argv=None):
     import argparse
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=('report', 'draw', 'capture', 'check', 'text', 'approve-redirect'))
+    ap.add_argument('cmd', choices=('report', 'draw', 'capture', 'check', 'text', 'approve-redirect', 'rebind'))
     ap.add_argument('key')
     ap.add_argument('args', nargs='*')
     ap.add_argument('--seed'); ap.add_argument('--drawn-by', default=''); ap.add_argument('--force', action='store_true')
@@ -1442,6 +1476,10 @@ def main(argv=None):
         rec = draw(a.key, seed=a.seed, drawn_by=a.drawn_by, force=a.force)
         print(f'{a.key}: drew {len(rec["sample"])} PIs (seed {rec["seed"]}, strata {rec["sizes"]} -> {rec["picked"]}); fill the entries, then check. '
               f'Commit {P.data("student-recall-check.json", a.key)} with git add (hierarchy/*/reviewed/student-recall-check.json is whitelisted in .gitignore; without it stages 3 and 5 fail the ignored-file trap)')
+        return 0
+    if a.cmd == 'rebind':
+        rec, changed = rebind(a.key)
+        print(f'{a.key}: ' + ('record moved to the stage 6 binding' if changed else 'record already on the stage 6 binding') + f' {rec["binds"]}')
         return 0
     if a.cmd == 'capture':
         if len(a.args) != 2:

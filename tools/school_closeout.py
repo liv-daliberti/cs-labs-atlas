@@ -656,7 +656,7 @@ def draw_once(school, directory, drawn_by):
     worksheet = Path(P.data_w('student-recall-check.json', school))
     if worksheet.exists():
         prior = worksheet.read_bytes()
-        if read(worksheet).get('binds') == R.bindings(school):
+        if R.is_bound(read(worksheet), school):
             raise ValueError('A review already exists on this build; resume it rather than drawing again')
         (directory / 'prior-recall.json').write_bytes(prior)
         if worksheet.is_symlink():

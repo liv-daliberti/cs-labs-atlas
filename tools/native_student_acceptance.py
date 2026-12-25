@@ -130,14 +130,20 @@ def load(school):
         raise ValueError('Invalid native acceptance ledger')
     if not isinstance(doc.get('events'), list):
         raise ValueError('Native acceptance events must be a list')
-    previous, pending, seen, judged = None, None, set(), set()
+    previous, pending, seen, judged, events_by_sha = None, None, set(), set(), {}
     for event in doc['events']:
-        if not isinstance(event, dict) or event.get('event') not in ('draw', 'review'):
+        if not isinstance(event, dict) or event.get('event') not in ('draw', 'review', 'rebind'):
             raise ValueError('Invalid native acceptance event')
         number = event.get('round')
         if type(number) is not int or not 1 <= number <= LIMIT or event.get('kind') != KIND:
             raise ValueError('Invalid native acceptance round or kind')
-        if event['event'] == 'draw':
+        if event['event'] == 'rebind':
+            drawn, judgment = events_by_sha.get(event.get('draw_sha256')), events_by_sha.get(event.get('review_sha256'))
+            if (pending is not None or number not in judged or number != max(seen) or not drawn or drawn.get('event') != 'draw'
+                    or drawn.get('round') != number or not judgment or judgment.get('event') != 'review' or judgment.get('round') != number
+                    or not isinstance(event.get('native_stage6'), dict) or not isinstance(event.get('population_stage6'), dict)):
+                raise ValueError('Native rebind must follow the judged latest draw and carry its stage 6 view')
+        elif event['event'] == 'draw':
             if pending is not None or number in seen or (seen and number <= max(seen)):
                 raise ValueError('Native draw history is repeated or skips an unjudged draw')
             seen.add(number)
@@ -154,6 +160,7 @@ def load(school):
         if event.get('previous_sha256') != previous or event.get('event_sha256') != digest(payload):
             raise ValueError('Native acceptance history changed')
         previous = event['event_sha256']
+        events_by_sha[previous] = event
     return doc
 
 
@@ -256,6 +263,66 @@ def validate_draw(school, drawn, binds, rows):
         raise ValueError('Native acceptance fixed sample or full facts changed')
 
 
+def stage6_state(school, rows=None):
+    """(binds, population) of the stage 6 view (tools/stage6_view.py; owner 2026-12-25: stage 7 must not reopen stage 6): the exact
+    students.json, the PI file without its paper-output measures and as-of stamps, and one fingerprint per member row with its PI
+    record projected the same way."""
+    import stage6_view as V
+    if rows is None:
+        _, rows = population(school)
+    binds = {'students.json': file_hash(P.data('students.json', school)), V.KEY: V.view_sha(P.data('pis.json', school))}
+    pop = {key: digest(dict(pi=row['pi'], member=row['member'], PI=V.pi_view(row['PI']))) for key, row in rows.items()}
+    return binds, pop
+
+
+def latest_judged(doc):
+    draws = [e for e in doc['events'] if e['event'] == 'draw']
+    reviews = [e for e in doc['events'] if e['event'] == 'review']
+    if not draws or not reviews or reviews[-1]['round'] != draws[-1]['round']:
+        raise ValueError('Native membership acceptance fixed30 has not been independently judged')
+    drawn, reviewed = draws[-1], reviews[-1]
+    rebinds = [e for e in doc['events'] if e['event'] == 'rebind'
+               and e.get('draw_sha256') == drawn['event_sha256'] and e.get('review_sha256') == reviewed['event_sha256']]
+    return drawn, reviewed, (rebinds[-1] if rebinds else None)
+
+
+def validate_rebound(school, drawn, rebound, rows):
+    """A judged draw moved to the stage 6 binding: the certificate and history still verify against what was drawn, and the
+    current build must equal the stage 6 view recorded when the raw-byte binding last held."""
+    if drawn.get('kind') != KIND:
+        raise ValueError('Native membership acceptance is stale')
+    verify_certificate(school, drawn['certified_native'], drawn['native'])
+    if drawn.get('prior_lp_history_sha256') != digest(lp_history(school)):
+        raise ValueError('Prior student acceptance history changed')
+    binds, pop = stage6_state(school, rows)
+    if rebound.get('native_stage6') != binds or rebound.get('population_stage6') != pop:
+        raise ValueError('Native acceptance stage 6 view changed (students, PI identities or periods differ from the accepted build)')
+
+
+def rebind(school, worker):
+    """Record the stage 6 view of the accepted build. Allowed only while the judged draw still verifies byte for byte."""
+    if school not in SCHOOLS or not isinstance(worker, str) or not worker.strip():
+        raise ValueError('Native rebind needs an authorized school and named worker')
+    with locked(school):
+        doc = load(school)
+        drawn, reviewed, rebound = latest_judged(doc)
+        binds, rows = population(school)
+        if rebound is not None:
+            validate_rebound(school, drawn, rebound, rows)
+            return rebound, False
+        validate_draw(school, drawn, binds, rows)
+        expected = review_result(drawn, reviewed['spec'])
+        if reviewed.get('draw_sha256') != drawn['event_sha256'] or any(reviewed.get(k) != v for k, v in expected.items()):
+            raise ValueError('Native membership acceptance scores or provenance changed')
+        if not expected['accepted']:
+            raise ValueError('Only an accepted judgment can be rebound')
+        binds6, pop6 = stage6_state(school, rows)
+        event = append(school, doc, dict(event='rebind', kind=KIND, round=drawn['round'], worker=worker.strip(),
+                                         draw_sha256=drawn['event_sha256'], review_sha256=reviewed['event_sha256'],
+                                         native_raw=binds, native_stage6=binds6, population_stage6=pop6))
+        return event, True
+
+
 def source_url(value):
     if not isinstance(value, str) or any(ch.isspace() or ord(ch) < 32 for ch in value):
         return False
@@ -353,13 +420,12 @@ def findings(school):
         no_lp_additions(school)
         binds, rows = population(school)
         doc = load(school)
-        draws = [e for e in doc['events'] if e['event'] == 'draw']
-        reviews = [e for e in doc['events'] if e['event'] == 'review']
-        if not draws or not reviews or reviews[-1]['round'] != draws[-1]['round']:
-            raise ValueError('Native membership acceptance fixed30 has not been independently judged')
+        drawn, reviewed, rebound = latest_judged(doc)
         total_history(school)
-        drawn, reviewed = draws[-1], reviews[-1]
-        validate_draw(school, drawn, binds, rows)
+        if rebound is not None:
+            validate_rebound(school, drawn, rebound, rows)
+        else:
+            validate_draw(school, drawn, binds, rows)
         expected = review_result(drawn, reviewed['spec'])
         if reviewed.get('draw_sha256') != drawn['event_sha256'] or any(reviewed.get(k) != v for k, v in expected.items()):
             raise ValueError('Native membership acceptance scores or provenance changed')
@@ -372,7 +438,7 @@ def findings(school):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=('draw', 'record', 'check'))
+    parser.add_argument('command', choices=('draw', 'record', 'check', 'rebind'))
     parser.add_argument('school')
     parser.add_argument('--run-dir', type=Path)
     parser.add_argument('--worker')
@@ -389,6 +455,11 @@ def main():
         if spec.get('school') != args.school:
             parser.error('school differs from the review spec')
         result = record(spec)
+    elif args.command == 'rebind':
+        if not args.worker:
+            parser.error('rebind requires the actual --worker')
+        event, changed = rebind(args.school, args.worker)
+        result = dict(rebound=changed, round=event['round'], native_stage6=event['native_stage6'])
     else:
         result = findings(args.school)
     print(json.dumps(result, ensure_ascii=False, indent=2))

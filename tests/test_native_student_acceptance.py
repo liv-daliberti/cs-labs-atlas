@@ -363,3 +363,75 @@ def test_fixed_source_claim_cannot_be_relabeled_as_the_original_native(candidate
     spec['verdicts'][0]['fixed'] = True
     with pytest.raises(ValueError, match='new certified native'):
         N.record(spec)
+
+
+def _papers_rebuild(candidate, asof='2026-12-25'):
+    """What a stage 7 rebuild does to pis.json: new paper-output measures and a new as-of stamp, nothing else."""
+    path = candidate['data']('pis.json')
+    pis = json.loads(path.read_text())
+    for p in pis:
+        p['funnel'] = dict(name_hits=116, verifiedWorks=102)
+        p['counts'] = dict(labPapers=41)
+        for q in p.get('periods') or []:
+            q['asof'] = asof
+    path.write_text(json.dumps(pis, indent=1))
+
+
+def test_rebind_lets_a_papers_rebuild_keep_stage6_acceptance(candidate):
+    """Owner 2026-12-25: stage 7 must not reopen stage 6."""
+    sample = drawn(candidate)
+    N.record(review(candidate, sample))
+    event, changed = N.rebind('cambridge', 'coordinator')
+    assert changed and event['event'] == 'rebind' and N.findings('cambridge') == []
+    assert N.rebind('cambridge', 'coordinator')[1] is False   # idempotent
+    _papers_rebuild(candidate)
+    assert N.findings('cambridge') == []
+    _papers_rebuild(candidate, asof='2026-12-26')
+    assert N.findings('cambridge') == []
+
+
+def test_without_rebind_a_papers_rebuild_is_still_stale(candidate):
+    sample = drawn(candidate)
+    N.record(review(candidate, sample))
+    _papers_rebuild(candidate)
+    assert 'stale' in N.findings('cambridge')[0]
+    with pytest.raises(ValueError):
+        N.rebind('cambridge', 'coordinator')   # the raw binding no longer holds: never rebind onto a build it was not drawn on
+
+
+@pytest.mark.parametrize('change', ['period', 'pi', 'student'])
+def test_rebound_acceptance_still_fails_on_stage6_facts(candidate, change):
+    sample = drawn(candidate)
+    N.record(review(candidate, sample))
+    N.rebind('cambridge', 'coordinator')
+    _papers_rebuild(candidate)
+    if change == 'student':
+        path = candidate['data']('students.json')
+        st = json.loads(path.read_text())
+        st['PI'][0]['name'] = 'Someone Else'
+        path.write_text(json.dumps(st))
+    else:
+        path = candidate['data']('pis.json')
+        pis = json.loads(path.read_text())
+        if change == 'period':
+            pis[0]['periods'][0]['start'] = '2025'
+        else:
+            pis[0]['title'] = 'Emeritus'
+        path.write_text(json.dumps(pis))
+    assert 'stage 6 view changed' in N.findings('cambridge')[0]
+
+
+def test_rebind_needs_an_accepted_judgment(candidate):
+    drawn(candidate)
+    with pytest.raises(ValueError):
+        N.rebind('cambridge', 'coordinator')
+
+
+def test_forged_rebind_event_is_rejected(candidate):
+    sample = drawn(candidate)
+    N.record(review(candidate, sample))
+    N.rebind('cambridge', 'coordinator')
+    doc = json.loads(N.ledger_path('cambridge').read_text())
+    doc['events'][-1]['native_stage6']['pis.json#stage6'] = '0' * 64
+    N.ledger_path('cambridge').write_text(json.dumps(doc))
+    assert 'history changed' in N.findings('cambridge')[0]

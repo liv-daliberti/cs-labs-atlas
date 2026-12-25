@@ -191,6 +191,47 @@ def test_draw_binds_build_and_refuses_overwrite(tree):
     assert rec2['seed'] == 5 and list(tree['dir'].glob('student-recall-check.*.json'))
 
 
+def _bound_finding(tree):
+    ev = R.evaluate_record('u', json.loads((tree['dir'] / 'student-recall-check.json').read_text()))
+    return [f for f in ev['findings'] if f.startswith('bound:')]
+
+
+def test_papers_rebuild_does_not_unbind_the_recall_record(tree):
+    """Owner 2026-12-25: stage 7 must not reopen stage 6. Paper-output measures and as-of stamps are outside the binding."""
+    R.draw('u', drawn_by='drawer')
+    tree['put']('pis.json', [dict(p, funnel=dict(name_hits=3), counts=dict(labPapers=9), periods=[dict(start='2020', end=None, asof='2026-12-25')])
+                             for p in tree['pis']])
+    first = _bound_finding(tree)
+    assert first and 'pis.json#stage6' in first[0]   # the period itself is new: a stage 6 fact
+    R.draw('u', force=True, drawn_by='drawer')
+    tree['put']('pis.json', [dict(p, funnel=dict(name_hits=4), counts=dict(labPapers=10), periods=[dict(start='2020', end=None, asof='2026-12-26')])
+                             for p in tree['pis']])
+    assert _bound_finding(tree) == []
+    tree['put']('pis.json', [dict(p, periods=[dict(start='2019', end=None)]) for p in tree['pis']])   # a moved period start
+    assert _bound_finding(tree)
+
+
+def test_legacy_record_counts_while_raw_bytes_match_and_rebinds_once(tree):
+    rec = R.draw('u', drawn_by='drawer')
+    legacy = dict(rec, binds=R.legacy_bindings('u'))
+    (tree['dir'] / 'student-recall-check.json').write_text(json.dumps(legacy))
+    assert R.is_bound(legacy, 'u') and _bound_finding(tree) == []
+    moved, changed = R.rebind('u')
+    assert changed and moved['binds'] == R.bindings('u') and moved['binds_legacy'] == legacy['binds']
+    assert R.rebind('u')[1] is False
+    tree['put']('pis.json', [dict(p, counts=dict(labPapers=1)) for p in tree['pis']])
+    assert _bound_finding(tree) == []
+
+
+def test_legacy_record_cannot_rebind_onto_a_changed_build(tree):
+    rec = R.draw('u', drawn_by='drawer')
+    (tree['dir'] / 'student-recall-check.json').write_text(json.dumps(dict(rec, binds=R.legacy_bindings('u'))))
+    tree['put']('pis.json', [dict(p, counts=dict(labPapers=1)) for p in tree['pis']])
+    assert _bound_finding(tree)
+    with pytest.raises(SystemExit):
+        R.rebind('u')
+
+
 def make_store(tree, pages):
     path = tree['dir'] / 'cap.sqlite'
     c = sqlite3.connect(path)

@@ -758,6 +758,12 @@ OpenAlex co-authorship is never on its own evidence of advising.
     credits left); `genuinely_missing` papers are in `labpage-additions.json` (rule LP-PAP-01); a fresh random 20 proposed
     papers has at most 1 error (doubtful = half, wrong metadata = an error) before they are wired, under the same rounds rule
     as stage 6.
+- **Stage 7 does not reopen stage 6** (owner 2026-12-25). Gate 6's student recall record and native membership acceptance bind
+  students.json and the *stage 6 view* of pis.json (`tools/stage6_view.py`: pis.json without `funnel`, `counts` and `periods[].asof`),
+  not the raw bytes. A papers rebuild leaves that view unchanged; a changed student, PI, identity or period still invalidates gate 6.
+  Records made before 2026-12-25 bind raw bytes: while gate 6 still passes, and BEFORE the first stage 7 rebuild, run
+  `student_recall.py rebind <key>` and (native schools) `native_student_acceptance.py rebind <key> --worker <session>`. Both refuse
+  once the raw bytes have moved, and then only a new draw helps.
 - **Debt:** `dblp_recover.py` reads a pre-protocol school's cached DBLP lists (`pi_hierarchy.DBLP`). A protocol school needs it to read `hierarchy/dblp-dump-persons.json.gz` instead, or a `hierarchy/<key>/raw/dblp_pubs.json.gz` written from it.
 
 - **v3 (2026-11-05).**
