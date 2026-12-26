@@ -243,6 +243,21 @@ def test_a_name_inside_another_name_is_not_a_match():
         assert s(f, n) == 'full_name_in_file_name', f
 
 
+def test_gone_takes_only_the_pis_with_a_dead_image_link(case, tmp_path, monkeypatch):
+    names = ['Dead Link', 'Refused Site', 'Host Down', 'Seny Kamara']
+    (tmp_path / 'pis.json').write_text(json.dumps([{'pi': n} for n in names]))
+    c = H.connect('u')
+    for n, result in zip(names, ('http_404', 'robots_or_host_refusal', 'http_-1')):
+        c.execute('insert into outcomes values (?,?,?,?)', (n, 'fetch_failed', 'now', json.dumps(dict(tried=[dict(url='u', result=result)]))))
+    c.commit()
+    seen = []
+    monkeypatch.setattr(H, 'websites', lambda s: {})
+    monkeypatch.setattr(H, 'Pages', lambda s: None)
+    monkeypatch.setattr(H, 'collect_one', lambda c, W, p, *a: (seen.append(p['pi']), ('fetch_failed', {}))[1])
+    H.collect('u', offline=True, gone=True)
+    assert seen == ['Dead Link', 'Host Down']
+
+
 def test_a_plain_portrait_beats_a_news_picture():
     html = '<img src="news.jpg" alt="Seny Kamara receiving an award certificate from Marco Livesu"><img src="kamara.jpg">'
     assert [c['url'][-10:] for c in H.candidates([(html, 'https://x.edu/kamara', 'school_profile', 's')], KEYS)] == ['kamara.jpg', '.edu/news.jpg'[-10:]]

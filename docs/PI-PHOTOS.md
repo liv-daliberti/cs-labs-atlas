@@ -84,3 +84,4 @@ Export every published school in one call: the install replaces the whole folder
 - A lab site whose address carries the PI's name and no word for a group (`ylmao.github.io`) is read as their own homepage.
 - Counters, trackers and page furniture never count as the first image. 头像, 照片 and 证件照 are portrait words, not names. On a school profile, an alt text that only repeats the file name is ignored.
 - A file name counts as the full name only when both parts stand as words or are run together. A part found inside another name does not count (`zhangjingzhao.jpg` is not Zhao Hang).
+- Archive lookups share one request every 6 seconds with every other session. Collect the live sites first, then run `collect <school> --wayback --gone` with `WAYBACK_LOW=1`, a few schools at a time.

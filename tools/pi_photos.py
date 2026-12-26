@@ -604,7 +604,7 @@ def try_images(c, W, pi, cands, no, detail, wayback, retry):
     return None, failed, refused
 
 
-def collect(school, only=None, limit=None, offline=False, wayback=False, retry=False, again=False):
+def collect(school, only=None, limit=None, offline=False, wayback=False, retry=False, again=False, gone=False):
     pis = json.loads(Path(P.data('pis.json', school)).read_text())
     keys = {p['pi']: name_keys([p['pi'], *(p.get('names') or [])]) for p in pis}
     sites, pages = websites(school), Pages(school)
@@ -613,6 +613,10 @@ def collect(school, only=None, limit=None, offline=False, wayback=False, retry=F
     out = opted_out(c)
     done = {pi for pi, st in c.execute('select pi, status from outcomes') if st in ('proposed', 'accepted', 'opted_out') or (st == 'no_photo_on_checked_pages' and not again)}
     todo = [p for p in pis if p['pi'] not in out and (p['pi'] == only if only else retry or p['pi'] not in done)][:limit]
+    if gone:   # only the PIs whose image link is dead: the archive may still hold it, and its request slots are shared by every session
+        lost = {pi for pi, d in c.execute("select pi, detail from outcomes where status='fetch_failed'")
+                if any(t['result'] in ('http_404', 'http_410', 'http_-1') for t in json.loads(d).get('tried', []))}
+        todo = [p for p in todo if p['pi'] in lost]
     for i, p in enumerate(todo, 1):
         others = {k for n, ks in keys.items() if n != p['pi'] for k in ks}
         try:
@@ -793,6 +797,7 @@ def main(argv=None):
     ap.add_argument('--wayback', action='store_true', help='an image gone from the live web is read from the archive (shared 6 s slot)')
     ap.add_argument('--retry', action='store_true', help='also PIs that already have an outcome, with fresh requests')
     ap.add_argument('--again', action='store_true', help='also judge again the PIs closed without a photo, from stored answers')
+    ap.add_argument('--gone', action='store_true', help='with --wayback: only the PIs whose image link is dead')
     ap.add_argument('--write', action='store_true')
     ap.add_argument('--display', choices=('link', 'thumbnail'))
     ap.add_argument('--out')
@@ -804,7 +809,7 @@ def main(argv=None):
     if a.action == 'export' and not a.display:
         ap.error('--display is required (docs/PI-PHOTOS.md)')
     if a.action == 'collect':
-        collect(school, a.pi, a.limit, a.offline, a.wayback, a.retry, a.again)
+        collect(school, a.pi, a.limit, a.offline, a.wayback, a.retry, a.again, a.gone)
     elif a.action == 'sheet':
         print(sheet(school, a.out), 'proposals')
         return 0
