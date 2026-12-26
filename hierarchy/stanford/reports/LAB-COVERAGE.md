@@ -1,240 +1,249 @@
 # stanford: lab coverage (students, papers, reasons)
 
-Labs 232; with students 232; with papers 232; median papers per lab 63.
+Labs 241; with students 235; with papers 241; median papers per lab 61.
 
-Reasons for 0 students: {}. Reasons for 0 papers: {}.
+Reasons for 0 students: {'sources_exhausted': 3, 'new_hire_no_students_yet': 2, 'emeritus_no_listed_students': 1}. Reasons for 0 papers: {}.
 
 | PI | dept | students | sources | papers | reason (students) | reason (papers) |
 |---|---|---|---|---|---|---|
-| Aaron Sidford | CS | 10 | lab page 10 | 134 |  |  |
-| Abbas El Gamal | EE | 2 | lab page 2 | 36 |  |  |
-| Adam Bouland | CS | 6 | lab page 6 | 20 |  |  |
-| Alex Aiken | CS | 9 | lab page 9 | 94 |  |  |
-| Allison Okamura | CS | 63 | lab page 63 | 205 |  |  |
-| Amin Arbabian | EE | 35 | lab page 35 | 121 |  |  |
-| Amin Saberi | Management Science and Engineering | 14 | lab page 14 | 81 |  |  |
-| Andrea Goldsmith | EE | 12 | lab page 12 | 113 |  |  |
-| Andrea Montanari | EE | 20 | lab page 20 | 109 |  |  |
-| Andrew Ng | CS | 1 | lab page 1 | 114 |  |  |
-| Anshul Kundaje | CS | 58 | lab page 58 | 244 |  |  |
-| Antony Jameson | Aeronautics and Astronautics | 4 | lab page 4 | 26 |  |  |
-| Art Owen | Statistics | 11 | lab page 11 | 80 |  |  |
-| Ashish Goel | CS | 13 | lab page 13 | 54 |  |  |
-| Aviad Rubinstein | CS | 11 | lab page 11 | 61 |  |  |
-| Ayfer Ozgur | EE | 12 | lab page 12 | 96 |  |  |
-| Azalia Mirhoseini | CS | 7 | lab page 7 | 39 |  |  |
+| Jason Alan Fries | Department of Biomedical Data Science | 0 | - | 8 | new_hire_no_students_yet |  |
+| Mark Musen | Computational Medicine | 0 | - | 99 | sources_exhausted |  |
+| Michael Levitt | CS | 0 | - | 45 | sources_exhausted |  |
+| Mike Cherry | None | 0 | - | 46 | emeritus_no_listed_students |  |
+| Sergios Gatidis | Radiology - Pediatric Radiology | 0 | - | 52 | sources_exhausted |  |
+| Tijana Zrnic | Statistics | 0 | - | 7 | new_hire_no_students_yet |  |
+| Aaron Sidford | CS | 13 | lab page 13 | 132 |  |  |
+| Abbas El Gamal | EE | 3 | lab page 3 | 36 |  |  |
+| Adam Bouland | CS | 12 | lab page 12 | 20 |  |  |
+| Alex Aiken | CS | 18 | lab page 18 | 91 |  |  |
+| Allison Okamura | CS | 294 | lab page 294 | 193 |  |  |
+| Amin Arbabian | EE | 65 | lab page 65 | 120 |  |  |
+| Amin Saberi | Management Science and Engineering | 13 | lab page 13 | 80 |  |  |
+| Andrea Goldsmith | EE | 5 | lab page 5 | 115 |  |  |
+| Andrea Montanari | EE | 14 | lab page 14 | 107 |  |  |
+| Andrew Ng | CS | 3 | lab page 3 | 114 |  |  |
+| Anshul Kundaje | CS | 45 | lab page 45 | 217 |  |  |
+| Antony Jameson | Aeronautics and Astronautics | 3 | lab page 3 | 28 |  |  |
+| Art Owen | Statistics | 12 | lab page 12 | 78 |  |  |
+| Ashish Goel | CS | 17 | lab page 17 | 50 |  |  |
+| Aviad Rubinstein | CS | 11 | lab page 11 | 60 |  |  |
+| Ayfer Ozgur | EE | 17 | lab page 17 | 97 |  |  |
+| Azalia Mirhoseini | CS | 35 | lab page 35 | 40 |  |  |
 | Balaji Prabhakar | CS | 7 | lab page 7 | 14 |  |  |
-| Barbara Elizabeth Engelhardt | Department of Biomedical Data Science | 5 | lab page 5 | 37 |  |  |
-| Benjamin Van Roy | CS | 17 | lab page 17 | 67 |  |  |
-| Bernd Girod | EE | 2 | lab page 2 | 24 |  |  |
-| Boris Murmann | EE | 19 | lab page 19 | 117 |  |  |
-| Brian A. Wandell | Psychology | 6 | lab page 6 | 72 |  |  |
-| Bruce Daniel | Radiology | 3 | lab page 3 | 88 |  |  |
-| Byron Reeves | Communication | 5 | lab page 5 | 45 |  |  |
-| Candace Thille | Graduate School of Education | 2 | lab page 2 | 14 |  |  |
-| Carlos Guestrin | CS | 13 | lab page 13 | 36 |  |  |
-| Caroline Trippel | CS | 6 | lab page 6 | 27 |  |  |
-| Chelsea Finn | CS | 30 | lab page 30 | 249 |  |  |
-| Chris Chafe | Music | 9 | lab page 9 | 34 |  |  |
-| Chris Manning | CS | 21 | lab page 21 | 168 |  |  |
-| Chris Piech | CS | 10 | lab page 10 | 82 |  |  |
-| Chris Potts | CS | 21 | lab page 21 | 143 |  |  |
-| Chris Re | CS | 49 | lab page 49 | 271 |  |  |
-| Christos Kozyrakis | CS | 15 | lab page 15 | 104 |  |  |
-| Clark Barrett | CS | 29 | lab page 29 | 186 |  |  |
-| Curtis Langlotz | Radiology | 9 | lab page 9 | 178 |  |  |
-| Dan Boneh | CS | 23 | lab page 23 | 120 |  |  |
-| Dan Jurafsky | CS | 12 | lab page 12 | 172 |  |  |
-| Daniel Bruce Ennis | Radiology | 18 | lab page 18 | 110 |  |  |
-| Daniel Ho | CS | 9 | lab page 9 | 141 |  |  |
-| Daniel McFarland | Graduate School of Education | 13 | lab page 13 | 43 |  |  |
-| Daniel Rubin | CS | 20 | lab page 20 | 264 |  |  |
+| Barbara Elizabeth Engelhardt | Department of Biomedical Data Science | 7 | lab page 7 | 36 |  |  |
+| Benjamin Van Roy | CS | 20 | lab page 20 | 68 |  |  |
+| Bernd Girod | EE | 5 | lab page 5 | 23 |  |  |
+| Boris Murmann | EE | 29 | lab page 29 | 112 |  |  |
+| Brian A. Wandell | Psychology | 7 | lab page 7 | 68 |  |  |
+| Bruce Daniel | Radiology | 2 | lab page 2 | 86 |  |  |
+| Byron Reeves | Communication | 4 | lab page 4 | 43 |  |  |
+| Candace Thille | Graduate School of Education | 1 | lab page 1 | 12 |  |  |
+| Carlos Guestrin | CS | 18 | lab page 18 | 36 |  |  |
+| Caroline Trippel | CS | 16 | lab page 16 | 27 |  |  |
+| Charbel Farhat | Aeronautics and Astronautics | 52 | lab page 52 | 11 |  |  |
+| Chelsea Finn | CS | 64 | lab page 64 | 248 |  |  |
+| Chris Chafe | Music | 10 | lab page 10 | 32 |  |  |
+| Chris Manning | CS | 20 | lab page 20 | 163 |  |  |
+| Chris Piech | CS | 9 | lab page 9 | 79 |  |  |
+| Chris Potts | CS | 43 | lab page 43 | 139 |  |  |
+| Chris Re | CS | 71 | lab page 68, adviser list 3 | 265 |  |  |
+| Christos Kozyrakis | CS | 22 | lab page 22 | 104 |  |  |
+| Clark Barrett | CS | 20 | lab page 20 | 184 |  |  |
+| Curtis Langlotz | Radiology | 16 | lab page 16 | 179 |  |  |
+| Dan Boneh | CS | 25 | lab page 25 | 106 |  |  |
+| Dan Jurafsky | CS | 44 | lab page 44 | 173 |  |  |
+| Daniel Bruce Ennis | Radiology | 34 | lab page 34 | 110 |  |  |
+| Daniel Ho | CS | 41 | lab page 41 | 136 |  |  |
+| Daniel McFarland | Graduate School of Education | 11 | lab page 11 | 41 |  |  |
+| Daniel Rubin | CS | 11 | lab page 11 | 248 |  |  |
 | Daniel Schwartz | Graduate School of Education | 5 | lab page 5 | 29 |  |  |
-| Daniel Yamins | CS | 24 | lab page 24 | 107 |  |  |
-| Daniela Saban | Operations, Information & Technology | 5 | lab page 5 | 25 |  |  |
-| David Donoho | Statistics | 13 | lab page 13 | 42 |  |  |
-| David Lobell | Earth System Science | 13 | lab page 13 | 173 |  |  |
-| David Mazieres | CS | 7 | lab page 7 | 20 |  |  |
-| David Tse | EE | 6 | lab page 6 | 95 |  |  |
+| Daniel Yamins | CS | 28 | lab page 28 | 100 |  |  |
+| Daniela Saban | Operations, Information & Technology | 4 | lab page 4 | 23 |  |  |
+| David Donoho | Statistics | 6 | lab page 6 | 41 |  |  |
+| David Lobell | Earth System Science | 7 | lab page 7 | 167 |  |  |
+| David Mazieres | CS | 15 | lab page 15 | 22 |  |  |
+| David Tse | EE | 12 | lab page 12 | 93 |  |  |
 | Dawson Engler | CS | 3 | lab page 3 | 3 |  |  |
-| Dennis Wall | Clinical Informatics | 12 | lab page 12 | 143 |  |  |
-| Diyi Yang | CS | 12 | lab page 12 | 191 |  |  |
-| Dora Demszky | CS | 10 | lab page 10 | 48 |  |  |
-| Dorsa Sadigh | CS | 29 | lab page 29 | 180 |  |  |
-| Doug James | CS | 9 | lab page 9 | 35 |  |  |
-| Dustin Schroeder | EE | 10 | lab page 10 | 172 |  |  |
-| E.J. Chichilnisky | Neurosurgery | 17 | lab page 17 | 69 |  |  |
-| Ehsan Adeli | CS | 17 | lab page 17 | 112 |  |  |
+| Dennis Wall | Clinical Informatics | 26 | lab page 26 | 133 |  |  |
+| Diyi Yang | CS | 22 | lab page 22 | 183 |  |  |
+| Dora Demszky | CS | 23 | lab page 23 | 4 |  |  |
+| Dorsa Sadigh | CS | 57 | lab page 57 | 179 |  |  |
+| Doug James | CS | 18 | lab page 18 | 35 |  |  |
+| Dustin Schroeder | EE | 116 | lab page 116 | 169 |  |  |
+| E.J. Chichilnisky | Neurosurgery | 10 | lab page 10 | 60 |  |  |
+| Ehsan Adeli | CS | 29 | lab page 29 | 111 |  |  |
 | Ellen Vitercik | CS | 8 | lab page 8 | 24 |  |  |
-| Emily Alsentzer | CS | 4 | lab page 4 | 34 |  |  |
-| Emily Fox | CS | 8 | lab page 8 | 32 |  |  |
-| Emma Brunskill | CS | 21 | lab page 21 | 135 |  |  |
-| Eric Darve | Mechanical Engineering | 27 | lab page 27 | 135 |  |  |
-| Erica Plambeck | Operations, Information & Technology | 4 | lab page 4 | 18 |  |  |
-| Fei-Fei Li | CS | 34 | lab page 34 | 290 |  |  |
-| Fredrik Kjolstad | CS | 9 | lab page 9 | 58 |  |  |
+| Emily Alsentzer | CS | 3 | lab page 3 | 32 |  |  |
+| Emily Fox | CS | 7 | lab page 7 | 32 |  |  |
+| Emma Brunskill | CS | 24 | lab page 24 | 135 |  |  |
+| Emmanuel Candès | Statistics | 22 | lab page 22 | 13 |  |  |
+| Eric Darve | Mechanical Engineering | 29 | lab page 29 | 133 |  |  |
+| Erica Plambeck | Operations, Information & Technology | 2 | lab page 2 | 15 |  |  |
+| Fei-Fei Li | CS | 40 | lab page 40 | 282 |  |  |
+| Fredrik Kjolstad | CS | 14 | lab page 14 | 57 |  |  |
 | Fuhito Kojima | Economics | 1 | lab page 1 | 15 |  |  |
 | Gabriel Y. Weintraub | Operations, Information & Technology | 5 | lab page 5 | 23 |  |  |
-| Gabriella M. Harari | Communication | 6 | lab page 6 | 63 |  |  |
-| Gary Glover | Radiology | 5 | lab page 5 | 50 |  |  |
-| Ge Wang | CS | 6 | lab page 6 | 17 |  |  |
-| Geoffrey Sonn | Urology | 4 | lab page 4 | 142 |  |  |
-| George Papanicolaou | Mathematics | 11 | lab page 11 | 43 |  |  |
-| Gill Bejerano | CS | 6 | lab page 6 | 56 |  |  |
-| Gordon Wetzstein | CS | 38 | lab page 38 | 318 |  |  |
-| Grace Gao | Aeronautics and Astronautics | 17 | lab page 17 | 125 |  |  |
-| Greg Valiant | CS | 14 | lab page 14 | 60 |  |  |
-| Gunnar Carlsson | Mathematics | 6 | lab page 6 | 42 |  |  |
-| H.-S. Philip Wong | Electrical Engineering | 31 | lab page 31 | 238 |  |  |
-| Hae Young Noh | Civil and Environmental Engineering | 7 | lab page 7 | 119 |  |  |
-| Hariharan Subramonyam | CS | 2 | lab page 2 | 50 |  |  |
-| Harikesh S. Nair | Marketing | 2 | lab page 2 | 19 |  |  |
-| Howard Zebker | EE | 9 | lab page 9 | 66 |  |  |
-| Ingmar Riedel-Kruse | Bioengineering | 13 | lab page 13 | 35 |  |  |
-| Iro Armeni | Civil and Environmental Engineering | 5 | lab page 5 | 35 |  |  |
-| Itai Ashlagi | Management Science and Engineering | 12 | lab page 12 | 67 |  |  |
-| J. Christian Gerdes | None | 21 | lab page 21 | 57 |  |  |
-| Jacob Fox | CS | 12 | lab page 12 | 122 |  |  |
-| James Landay | CS | 29 | lab page 29 | 106 |  |  |
-| James Zou | CS | 43 | lab page 43 | 537 |  |  |
-| Jan Vondrak | Mathematics | 8 | lab page 8 | 30 |  |  |
-| Jason Alan Fries | Department of Biomedical Data Science | 1 | lab page 1 | 8 |  |  |
-| Jay McClelland | CS | 11 | lab page 11 | 63 |  |  |
-| Jeannette Bohg | CS | 31 | lab page 31 | 120 |  |  |
-| Jeffrey Hancock | Communication | 11 | lab page 11 | 193 |  |  |
-| Jennifer A McNab | Radiology | 7 | lab page 7 | 65 |  |  |
-| Jeremy Bailenson | Communication | 11 | lab page 11 | 167 |  |  |
-| Jiajun Wu | CS | 38 | lab page 38 | 282 |  |  |
-| Johan Ugander | Management Science and Engineering | 14 | lab page 14 | 51 |  |  |
+| Gabriella M. Harari | Communication | 13 | lab page 13 | 45 |  |  |
+| Gary Glover | Radiology | 5 | lab page 5 | 46 |  |  |
+| Ge Wang | CS | 10 | lab page 10 | 16 |  |  |
+| Geoffrey Sonn | Urology | 9 | lab page 9 | 121 |  |  |
+| George Papanicolaou | Mathematics | 11 | lab page 11 | 41 |  |  |
+| Gill Bejerano | CS | 3 | lab page 3 | 53 |  |  |
+| Gordon Wetzstein | CS | 40 | lab page 40 | 308 |  |  |
+| Grace Gao | Aeronautics and Astronautics | 46 | lab page 46 | 100 |  |  |
+| Greg Valiant | CS | 17 | lab page 17 | 61 |  |  |
+| Greg Zaharchuk | Radiology | 1 | lab page 1 | 22 |  |  |
+| Gunnar Carlsson | Mathematics | 6 | lab page 6 | 44 |  |  |
+| H.-S. Philip Wong | Electrical Engineering | 42 | lab page 42 | 241 |  |  |
+| Hae Young Noh | Civil and Environmental Engineering | 10 | lab page 10 | 113 |  |  |
+| Hariharan Subramonyam | CS | 30 | lab page 30 | 33 |  |  |
+| Harikesh S. Nair | Marketing | 1 | lab page 1 | 18 |  |  |
+| Howard Zebker | EE | 8 | lab page 8 | 61 |  |  |
+| Ingmar Riedel-Kruse | Bioengineering | 7 | lab page 7 | 32 |  |  |
+| Irene Lo | Management Science and Engineering | 3 | lab page 3 | 2 |  |  |
+| Iro Armeni | Civil and Environmental Engineering | 18 | lab page 18 | 35 |  |  |
+| Itai Ashlagi | Management Science and Engineering | 13 | lab page 13 | 67 |  |  |
+| J. Christian Gerdes | None | 24 | lab page 24 | 59 |  |  |
+| Jacob Fox | CS | 11 | lab page 11 | 118 |  |  |
+| James Landay | CS | 23 | lab page 23 | 104 |  |  |
+| James Zou | CS | 44 | lab page 44 | 520 |  |  |
+| Jan Vondrak | Mathematics | 8 | lab page 8 | 31 |  |  |
+| Jay McClelland | CS | 10 | lab page 10 | 61 |  |  |
+| Jeannette Bohg | CS | 71 | lab page 71 | 119 |  |  |
+| Jeffrey Hancock | Communication | 31 | lab page 31 | 159 |  |  |
+| Jennifer A McNab | Radiology | 11 | lab page 11 | 61 |  |  |
+| Jennifer Widom | CS | 1 | lab page 1 | 2 |  |  |
+| Jeremy Bailenson | Communication | 16 | lab page 16 | 154 |  |  |
+| Jiajun Wu | CS | 35 | lab page 35 | 281 |  |  |
+| Johan Ugander | Management Science and Engineering | 15 | lab page 15 | 51 |  |  |
 | Johannes van Benthem | Philosophy | 1 | lab page 1 | 35 |  |  |
-| John Duchi | CS | 19 | lab page 19 | 108 |  |  |
-| John L. Hennessy | CS | 1 | lab page 1 | 12 |  |  |
-| John M. Cioffi | Electrical Engineering | 1 | lab page 1 | 57 |  |  |
-| John M. Pauly | EE | 18 | lab page 18 | 114 |  |  |
-| John Mitchell | CS | 5 | lab page 5 | 44 |  |  |
-| John Ousterhout | CS | 5 | lab page 5 | 11 |  |  |
-| Jonathan Berger | Music | 13 | lab page 13 | 38 |  |  |
-| Jose H. Blanchet | Management Science and Engineering | 18 | lab page 18 | 183 |  |  |
-| Joseph M. Kahn | EE | 11 | lab page 11 | 93 |  |  |
-| Juan Carlos Niebles | CS | 1 | lab page 1 | 55 |  |  |
-| Judith Degen | Linguistics | 5 | lab page 5 | 25 |  |  |
-| Judith Fan | CS | 9 | lab page 9 | 60 |  |  |
-| Julian Nyarko | Stanford Law School | 4 | lab page 4 | 31 |  |  |
-| Jure Leskovec | CS | 42 | lab page 42 | 347 |  |  |
-| Justin Grimmer | CS | 10 | lab page 10 | 24 |  |  |
-| Karen Liu | CS | 5 | lab page 5 | 126 |  |  |
-| Kawin Setsompop | Radiology | 16 | lab page 16 | 82 |  |  |
-| Kay Giesecke | Management Science and Engineering | 9 | lab page 9 | 26 |  |  |
-| Kayvon Fatahalian | CS | 10 | lab page 10 | 50 |  |  |
-| Keith Winstein | CS | 7 | lab page 7 | 31 |  |  |
-| Kenneth Salisbury | CS | 1 | lab page 1 | 19 |  |  |
-| Kilian M. Pohl | Psychiatry and Behavioral Sciences | 5 | lab page 5 | 123 |  |  |
-| Kincho Law | Civil and Environmental Engineering | 4 | lab page 4 | 62 |  |  |
-| Kuang Xu | Operations, Information & Technology | 4 | lab page 4 | 37 |  |  |
-| Kunle Olukotun | CS | 17 | lab page 17 | 71 |  |  |
-| Kwabena Boahen | CS | 7 | lab page 7 | 27 |  |  |
-| Leonidas Guibas | CS | 34 | lab page 34 | 314 |  |  |
-| Lexing Ying | Mathematics | 18 | lab page 18 | 169 |  |  |
-| Li-Yang Tan | CS | 6 | lab page 6 | 54 |  |  |
-| Mac Schwager | Aeronautics and Astronautics | 36 | lab page 36 | 192 |  |  |
-| Madeleine Udell | Management Science and Engineering | 10 | lab page 10 | 54 |  |  |
-| Maneesh Agrawala | CS | 29 | lab page 29 | 117 |  |  |
-| Marc Levenston | Mechanical Engineering | 13 | lab page 13 | 40 |  |  |
-| Marco Pavone | CS | 46 | lab page 46 | 422 |  |  |
-| Mark Cutkosky | Mechanical Engineering | 47 | lab page 47 | 144 |  |  |
-| Mark Horowitz | CS | 29 | lab page 29 | 87 |  |  |
-| Mark Musen | Computational Medicine | 2 | lab page 2 | 90 |  |  |
-| Mark Zhandry | CS | 2 | lab page 2 | 10 |  |  |
-| Martin Fischer | CS | 40 | lab page 40 | 100 |  |  |
-| Mary Wootters | CS | 13 | lab page 13 | 92 |  |  |
-| Matei Zaharia | CS | 15 | lab page 15 | 122 |  |  |
-| Md Tauhidul Islam | Radiation Oncology | 4 | lab page 4 | 33 |  |  |
-| Melissa Valentine | Management Science and Engineering | 9 | lab page 9 | 26 |  |  |
+| John Duchi | CS | 24 | lab page 24 | 107 |  |  |
+| John L. Hennessy | CS | 1 | lab page 1 | 7 |  |  |
+| John M. Cioffi | Electrical Engineering | 7 | lab page 7 | 66 |  |  |
+| John M. Pauly | EE | 19 | lab page 19 | 114 |  |  |
+| John Mitchell | CS | 6 | lab page 6 | 43 |  |  |
+| John Ousterhout | CS | 8 | lab page 8 | 11 |  |  |
+| Jonathan Berger | Music | 14 | lab page 14 | 35 |  |  |
+| Jose H. Blanchet | Management Science and Engineering | 30 | lab page 30 | 192 |  |  |
+| Joseph M. Kahn | EE | 22 | lab page 22 | 92 |  |  |
+| Juan Carlos Niebles | CS | 3 | lab page 3 | 60 |  |  |
+| Judith Degen | Linguistics | 4 | lab page 4 | 23 |  |  |
+| Judith Fan | CS | 11 | lab page 11 | 54 |  |  |
+| Julian Nyarko | Stanford Law School | 4 | lab page 4 | 32 |  |  |
+| Jure Leskovec | CS | 134 | lab page 134 | 331 |  |  |
+| Justin Grimmer | CS | 11 | lab page 11 | 21 |  |  |
+| Karen Liu | CS | 33 | lab page 33 | 131 |  |  |
+| Kawin Setsompop | Radiology | 18 | lab page 18 | 82 |  |  |
+| Kay Giesecke | Management Science and Engineering | 9 | lab page 9 | 24 |  |  |
+| Kayvon Fatahalian | CS | 14 | lab page 14 | 51 |  |  |
+| Keith Winstein | CS | 24 | lab page 24 | 31 |  |  |
+| Kenneth Salisbury | CS | 4 | lab page 4 | 19 |  |  |
+| Kilian M. Pohl | Psychiatry and Behavioral Sciences | 13 | lab page 12, adviser list 1 | 118 |  |  |
+| Kincho Law | Civil and Environmental Engineering | 9 | lab page 7, adviser list 2 | 62 |  |  |
+| Kuang Xu | Operations, Information & Technology | 5 | lab page 5 | 35 |  |  |
+| Kunle Olukotun | CS | 22 | lab page 22 | 70 |  |  |
+| Kwabena Boahen | CS | 12 | lab page 12 | 26 |  |  |
+| Lei Xing | Radiation Oncology | 5 | lab page 5 | 503 |  |  |
+| Leonidas Guibas | CS | 30 | lab page 30 | 311 |  |  |
+| Lexing Ying | Mathematics | 24 | lab page 24 | 164 |  |  |
+| Li-Yang Tan | CS | 6 | lab page 6 | 52 |  |  |
+| Mac Schwager | Aeronautics and Astronautics | 41 | lab page 41 | 193 |  |  |
+| Madeleine Udell | Management Science and Engineering | 32 | lab page 32 | 57 |  |  |
+| Maneesh Agrawala | CS | 20 | lab page 20 | 117 |  |  |
+| Marc Levenston | Mechanical Engineering | 19 | lab page 19 | 40 |  |  |
+| Marco Pavone | CS | 52 | lab page 52 | 418 |  |  |
+| Mark Cutkosky | Mechanical Engineering | 81 | lab page 81 | 148 |  |  |
+| Mark Horowitz | CS | 29 | lab page 29 | 84 |  |  |
+| Mark Zhandry | CS | 3 | lab page 3 | 11 |  |  |
+| Martin Fischer | CS | 40 | lab page 40 | 88 |  |  |
+| Mary Wootters | CS | 25 | lab page 25 | 83 |  |  |
+| Matei Zaharia | CS | 15 | lab page 15 | 121 |  |  |
+| Md Tauhidul Islam | Radiation Oncology | 1 | lab page 1 | 29 |  |  |
+| Mehran Sahami | CS | 1 | lab page 1 | 20 |  |  |
+| Melissa Valentine | Management Science and Engineering | 11 | lab page 11 | 24 |  |  |
 | Mendel Rosenblum | CS | 1 | lab page 1 | 10 |  |  |
-| Mert Pilanci | EE | 19 | lab page 19 | 139 |  |  |
-| Michael Bernstein | CS | 16 | lab page 16 | 154 |  |  |
-| Michael Levitt | CS | 6 | lab page 6 | 46 |  |  |
-| Michael Saunders | Management Science and Engineering | 1 | lab page 1 | 34 |  |  |
-| Mike Cherry | None | 1 | lab page 1 | 49 |  |  |
-| Mike Genesereth | CS | 5 | lab page 5 | 17 |  |  |
-| Mirabela Rusu | Radiology | 12 | lab page 12 | 99 |  |  |
-| Mitchell L. Stevens | Graduate School of Education | 9 | lab page 9 | 35 |  |  |
+| Mert Pilanci | EE | 19 | lab page 19 | 136 |  |  |
+| Michael Bernstein | CS | 66 | lab page 66 | 149 |  |  |
+| Michael Saunders | Management Science and Engineering | 3 | adviser list 2, lab page 1 | 41 |  |  |
+| Mike Genesereth | CS | 1 | lab page 1 | 18 |  |  |
+| Mirabela Rusu | Radiology | 4 | lab page 4 | 81 |  |  |
+| Mitchell L. Stevens | Graduate School of Education | 20 | lab page 20 | 31 |  |  |
 | Mohammad Akbarpour | CS | 1 | lab page 1 | 22 |  |  |
-| Mohsen Bayati | Operations, Information & Technology | 10 | lab page 10 | 63 |  |  |
-| Monica Lam | CS | 8 | lab page 8 | 58 |  |  |
-| Monroe Kennedy III | CS | 23 | lab page 23 | 39 |  |  |
-| Moses Charikar | CS | 24 | lab page 24 | 85 |  |  |
-| Mykel Kochenderfer | CS | 71 | lab page 71 | 404 |  |  |
+| Mohsen Bayati | Operations, Information & Technology | 12 | lab page 12 | 61 |  |  |
+| Monica Lam | CS | 16 | lab page 16 | 58 |  |  |
+| Monroe Kennedy III | CS | 100 | lab page 100 | 38 |  |  |
+| Moses Charikar | CS | 17 | lab page 17 | 80 |  |  |
+| Mykel Kochenderfer | CS | 169 | lab page 169 | 397 |  |  |
 | Nicholas Bambos | EE | 7 | lab page 7 | 118 |  |  |
-| Nicholas Haber | CS | 14 | lab page 14 | 80 |  |  |
-| Nick McKeown | CS | 6 | lab page 6 | 35 |  |  |
-| Nigam H. Shah | Computational Medicine | 20 | lab page 20 | 331 |  |  |
-| Nima Anari | CS | 4 | lab page 4 | 56 |  |  |
-| Noah Goodman | CS | 24 | lab page 24 | 220 |  |  |
-| Omer Reingold | CS | 13 | lab page 13 | 45 |  |  |
-| Oussama Khatib | CS | 12 | lab page 12 | 56 |  |  |
-| Pamela Hinds | Management Science and Engineering | 8 | lab page 8 | 16 |  |  |
-| Parag Mallick | Radiology | 3 | lab page 3 | 55 |  |  |
-| Patrick Hanrahan | CS | 14 | lab page 14 | 52 |  |  |
-| Patrick Hayden | CS | 24 | lab page 24 | 49 |  |  |
-| Paul Milgrom | Economics | 8 | lab page 8 | 18 |  |  |
+| Nicholas Haber | CS | 16 | lab page 16 | 76 |  |  |
+| Nick McKeown | CS | 8 | lab page 8 | 34 |  |  |
+| Nigam H. Shah | Computational Medicine | 32 | lab page 32 | 313 |  |  |
+| Nima Anari | CS | 15 | lab page 15 | 56 |  |  |
+| Noah Goodman | CS | 24 | lab page 24 | 210 |  |  |
+| Olivier Gevaert | Medicine (Computational Medicine); Biomedical Data Science | 21 | lab page 21 | 21 |  |  |
+| Omer Reingold | CS | 8 | lab page 8 | 44 |  |  |
+| Oussama Khatib | CS | 25 | lab page 25 | 55 |  |  |
+| Pamela Hinds | Management Science and Engineering | 7 | lab page 7 | 14 |  |  |
+| Parag Mallick | Radiology | 3 | lab page 3 | 54 |  |  |
+| Patrick Hanrahan | CS | 12 | lab page 12 | 48 |  |  |
+| Patrick Hayden | CS | 18 | lab page 18 | 48 |  |  |
+| Paul Milgrom | Economics | 12 | lab page 12 | 18 |  |  |
 | Per Enge | Aeronautics and Astronautics | 4 | lab page 4 | 18 |  |  |
-| Percy Liang | CS | 38 | lab page 38 | 264 |  |  |
-| Peter Bailis | CS | 9 | lab page 9 | 78 |  |  |
-| Peter Glynn | Management Science and Engineering | 16 | lab page 16 | 153 |  |  |
-| Philip Levis | CS | 13 | lab page 13 | 68 |  |  |
-| Priyanka Raina | CS | 14 | lab page 14 | 63 |  |  |
-| Ram Rajagopal | EE | 37 | lab page 37 | 215 |  |  |
-| Ramesh Johari | CS | 13 | lab page 13 | 84 |  |  |
-| Renyuan Xu | Management Science and Engineering | 6 | lab page 6 | 18 |  |  |
-| Ron Dror | CS | 23 | lab page 23 | 116 |  |  |
-| Ron Fedkiw | CS | 14 | lab page 14 | 42 |  |  |
-| Roy Pea | CS | 9 | lab page 9 | 63 |  |  |
-| Russ Altman | CS | 31 | lab page 31 | 203 |  |  |
-| Russell Poldrack | CS | 28 | lab page 28 | 228 |  |  |
-| Ryan Williams | CS | 1 | lab page 1 | 10 |  |  |
-| S Simon Wong | Electrical Engineering | 3 | lab page 3 | 24 |  |  |
+| Percy Liang | CS | 40 | lab page 40 | 266 |  |  |
+| Peter Bailis | CS | 8 | lab page 8 | 71 |  |  |
+| Peter Glynn | Management Science and Engineering | 17 | lab page 17 | 153 |  |  |
+| Philip Levis | CS | 15 | lab page 15 | 65 |  |  |
+| Priyanka Raina | CS | 27 | lab page 27 | 61 |  |  |
+| Ram Rajagopal | EE | 36 | lab page 36 | 204 |  |  |
+| Ramesh Johari | CS | 16 | lab page 16 | 84 |  |  |
+| Renyuan Xu | Management Science and Engineering | 5 | lab page 5 | 17 |  |  |
+| Robert Tibshirani | Biomedical Data Science; Statistics | 6 | lab page 6 | 178 |  |  |
+| Ron Dror | CS | 38 | lab page 38 | 111 |  |  |
+| Ron Fedkiw | CS | 27 | lab page 27 | 42 |  |  |
+| Roy Pea | CS | 9 | lab page 9 | 62 |  |  |
+| Russ Altman | CS | 34 | lab page 34 | 201 |  |  |
+| Russell Poldrack | CS | 15 | lab page 15 | 205 |  |  |
+| Ryan Williams | CS | 5 | lab page 5 | 10 |  |  |
+| S Simon Wong | Electrical Engineering | 2 | lab page 2 | 25 |  |  |
 | Sachin Katti | CS | 11 | lab page 11 | 52 |  |  |
-| Sanjay Lall | EE | 5 | lab page 5 | 36 |  |  |
-| Sanmi Koyejo | CS | 30 | lab page 30 | 199 |  |  |
+| Sanjay Lall | EE | 5 | lab page 5 | 35 |  |  |
+| Sanmi Koyejo | CS | 49 | lab page 49 | 193 |  |  |
 | Sara Achour | CS | 6 | lab page 6 | 25 |  |  |
-| Scott Linderman | CS | 26 | lab page 26 | 79 |  |  |
-| Sean Follmer | CS | 29 | lab page 29 | 104 |  |  |
-| Serena Yeung-Levy | CS | 25 | lab page 25 | 148 |  |  |
-| Sergios Gatidis | Radiology - Pediatric Radiology | 6 | lab page 6 | 53 |  |  |
-| Sharad Goel | CS | 10 | lab page 10 | 43 |  |  |
-| Sherri Rose | CS | 5 | lab page 5 | 47 |  |  |
-| Shuran Song | CS | 14 | lab page 14 | 67 |  |  |
-| Silvio Savarese | CS | 18 | lab page 18 | 168 |  |  |
-| Simona Onori | Energy Science & Engineering | 17 | lab page 17 | 132 |  |  |
-| Somil Bansal | Aeronautics and Astronautics | 7 | lab page 7 | 24 |  |  |
-| Stefan Wager | Operations, Information & Technology | 18 | lab page 18 | 90 |  |  |
-| Stefano Ermon | CS | 37 | lab page 37 | 392 |  |  |
-| Stephen A. Baccus | Neurobiology | 12 | lab page 12 | 34 |  |  |
-| Stephen Boyd | CS | 32 | lab page 32 | 181 |  |  |
-| Stephen Montgomery | CS | 34 | lab page 34 | 149 |  |  |
-| Stephen Rock | Aeronautics and Astronautics | 8 | lab page 8 | 10 |  |  |
-| Steven Hartley Collins | Mechanical Engineering | 15 | lab page 15 | 65 |  |  |
-| Subhasish Mitra | CS | 3 | lab page 3 | 146 |  |  |
-| Surya Ganguli | CS | 38 | lab page 38 | 142 |  |  |
-| Tatsunori Hashimoto | CS | 20 | lab page 20 | 104 |  |  |
-| Tengyu Ma | CS | 17 | lab page 17 | 100 |  |  |
-| Thomas Icard | CS | 10 | lab page 10 | 56 |  |  |
-| Thomas Lee | EE | 7 | lab page 7 | 30 |  |  |
-| Tijana Zrnic | Statistics | 1 | lab page 1 | 7 |  |  |
-| Tim Roughgarden | CS | 5 | lab page 5 | 39 |  |  |
-| Tobias Gerstenberg | CS | 12 | lab page 12 | 103 |  |  |
-| Todd Coleman | Bioengineering | 16 | lab page 16 | 38 |  |  |
-| Todd Walter | Aeronautics and Astronautics | 11 | lab page 11 | 88 |  |  |
-| Tsachy Weissman | EE | 7 | lab page 7 | 109 |  |  |
-| Tselil Schramm | CS | 4 | lab page 4 | 19 |  |  |
-| Vasilis Syrgkanis | CS | 9 | lab page 9 | 51 |  |  |
-| Victor R. Lee | Graduate School of Education | 4 | lab page 4 | 57 |  |  |
-| Virginia Williams | CS | 7 | lab page 7 | 9 |  |  |
-| Wing Hung Wong | Statistics | 18 | lab page 18 | 120 |  |  |
-| Yejin Choi | CS | 9 | lab page 9 | 47 |  |  |
-| Yinyu Ye | Management Science and Engineering | 6 | lab page 6 | 141 |  |  |
+| Scott Linderman | CS | 25 | lab page 25 | 77 |  |  |
+| Sean Follmer | CS | 40 | lab page 40 | 102 |  |  |
+| Serena Yeung-Levy | CS | 35 | lab page 35 | 145 |  |  |
+| Sharad Goel | CS | 20 | lab page 20 | 43 |  |  |
+| Sherri Rose | CS | 14 | lab page 14 | 44 |  |  |
+| Shuran Song | CS | 12 | lab page 12 | 70 |  |  |
+| Silvio Savarese | CS | 32 | lab page 32 | 174 |  |  |
+| Simona Onori | Energy Science & Engineering | 29 | lab page 29 | 129 |  |  |
+| Somil Bansal | Aeronautics and Astronautics | 17 | lab page 17 | 28 |  |  |
+| Stefan Wager | Operations, Information & Technology | 12 | lab page 12 | 84 |  |  |
+| Stefano Ermon | CS | 47 | lab page 47 | 382 |  |  |
+| Stephen A. Baccus | Neurobiology | 12 | lab page 12 | 30 |  |  |
+| Stephen Boyd | CS | 38 | lab page 38 | 162 |  |  |
+| Stephen Montgomery | CS | 28 | lab page 28 | 138 |  |  |
+| Stephen Rock | Aeronautics and Astronautics | 14 | lab page 14 | 10 |  |  |
+| Steven Hartley Collins | Mechanical Engineering | 30 | lab page 30 | 66 |  |  |
+| Subhasish Mitra | CS | 21 | lab page 12, roster+co-author 9 | 142 |  |  |
+| Surya Ganguli | CS | 39 | lab page 39 | 137 |  |  |
+| Tatsunori Hashimoto | CS | 20 | lab page 20 | 107 |  |  |
+| Tengyu Ma | CS | 17 | lab page 17 | 104 |  |  |
+| Thomas Icard | CS | 10 | lab page 10 | 54 |  |  |
+| Thomas Lee | EE | 11 | lab page 11 | 29 |  |  |
+| Tim Roughgarden | CS | 5 | lab page 5 | 40 |  |  |
+| Tobias Gerstenberg | CS | 18 | lab page 18 | 94 |  |  |
+| Todd Coleman | Bioengineering | 12 | lab page 12 | 40 |  |  |
+| Todd Walter | Aeronautics and Astronautics | 18 | lab page 18 | 76 |  |  |
+| Tsachy Weissman | EE | 28 | lab page 28 | 106 |  |  |
+| Tselil Schramm | CS | 5 | lab page 5 | 21 |  |  |
+| Vasilis Syrgkanis | CS | 13 | lab page 13 | 53 |  |  |
+| Victor R. Lee | Graduate School of Education | 5 | lab page 5 | 58 |  |  |
+| Virginia Williams | CS | 7 | lab page 7 | 7 |  |  |
+| Wing Hung Wong | Statistics | 22 | lab page 22 | 107 |  |  |
+| Yejin Choi | CS | 11 | lab page 11 | 56 |  |  |
+| Yinyu Ye | Management Science and Engineering | 5 | lab page 5 | 142 |  |  |
 | Yoav Shoham | CS | 1 | lab page 1 | 9 |  |  |
-| Zachary Manchester | Aeronautics and Astronautics | 7 | lab page 7 | 13 |  |  |
-| Zakir Durumeric | CS | 3 | lab page 3 | 51 |  |  |
-| Zerina Kapetanovic | CS | 6 | lab page 6 | 13 |  |  |
+| Zachary Manchester | Aeronautics and Astronautics | 7 | lab page 7 | 12 |  |  |
+| Zakir Durumeric | CS | 95 | lab page 95 | 55 |  |  |
+| Zerina Kapetanovic | CS | 22 | lab page 22 | 13 |  |  |
