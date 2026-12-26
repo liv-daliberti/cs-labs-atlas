@@ -292,3 +292,12 @@ def test_measure_and_thumbnail():
     assert H.measure(H.thumbnail(png, 'png')) == ('jpeg', 256, 320)
     assert H.measure(b'<html>not an image</html>') is None
     assert H.shape_problem(1200, 300) and H.shape_problem(40, 40) and not H.shape_problem(300, 400)
+
+
+def test_archive_addresses_are_ascii():
+    asked = []
+    W = type('W', (), dict(wb=type('B', (), dict(raw_get=staticmethod(lambda url: (asked.append(url), (url, 200, {}, b'x'))[1])))))
+    assert H.get_archived(W, dict(url='http://x.edu.cn/jiang_副本7.jpg', archive_ts=None)) == (b'x', 'ok')
+    H.get_archived(W, dict(url='http://x.edu/a%20b.jpg?v=1&w=2', archive_ts='2020'))
+    assert asked == ['https://web.archive.org/web/2024id_/http://x.edu.cn/jiang_%E5%89%AF%E6%9C%AC7.jpg',
+                     'https://web.archive.org/web/2020id_/http://x.edu/a%20b.jpg?v=1&w=2']

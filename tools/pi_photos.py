@@ -23,6 +23,7 @@ import json
 import os
 import re
 import sqlite3
+import string
 import subprocess
 import tempfile
 import time
@@ -492,7 +493,8 @@ def get_live(W, c, url, retry=False):
 
 
 def get_archived(W, cand):
-    url = f"https://web.archive.org/web/{cand['archive_ts'] or '2024'}id_/{cand['url']}"
+    # a request line is ASCII: jiang_副本7.jpg goes percent-encoded; what is encoded already stays as it is
+    url = f"https://web.archive.org/web/{cand['archive_ts'] or '2024'}id_/{urllib.parse.quote(cand['url'], safe=string.punctuation)}"
     _, st, _, body = W.wb.raw_get(url)
     return (body, 'ok') if st == 200 else (None, f'archive_{st}')
 
