@@ -156,6 +156,42 @@ def test_a_placeholder_is_refused_for_everybody(case):
     assert not H.candidates([('<img src="profile-default.jpg" alt="Profile Image">', 'https://x.edu/kamara', 'school_profile', 's')], KEYS)
 
 
+def test_a_directory_served_as_data_gives_the_photo_and_the_page():
+    data = json.dumps({'people': [{'name': 'Seny Kamara', 'link': '/p/kamara.html', 'image': '/i/kamara-1.jpg'}, {'name': 'Brenda Rubenstein', 'link': '/p/br.html', 'image': '/i/br.jpg'}]}).encode()
+    assert [c['url'] for c in H.candidates([(data, 'https://x.edu/data.json', 'department_listing', 's')], KEYS, COLLEAGUES)] == ['https://x.edu/i/kamara-1.jpg']
+    assert H.name_links(data, 'https://x.edu/data.json', KEYS) == [('https://x.edu/p/kamara.html', None)]
+
+
+def test_name_links_skip_ambiguous_and_profile_hosts():
+    url = 'https://x.edu/people'
+    assert not H.name_links('<a href="/a">Seny Kamara</a><a href="/b">Seny Kamara</a>', url, KEYS)
+    assert not H.name_links('<a href="https://orcid.org/1">Seny Kamara</a><a href="mailto:x">Seny Kamara</a>', url, KEYS)
+
+
+@pytest.mark.parametrize('page, status', [((b'<img src="kamara.jpg">', 'ok'), 'proposed'), ((b'<p>none</p>', 'ok'), 'no_photo_on_checked_pages'), ((None, 'http_404'), 'no_stored_page')])
+def test_the_link_under_the_name_is_followed_and_a_listing_alone_never_closes(case, monkeypatch, page, status):
+    listing = type('L', (), {'get': lambda self, sha: b'<a href="/~seny/">Seny Kamara</a>'})()
+    c = H.connect('u')
+    c.execute('create table live (url text, sha256 text, raw_zlib blob)')
+    monkeypatch.setattr(H, 'get_live', lambda W, c, url, retry=False: page if url.endswith('/~seny/') else (b'img', 'ok'))
+    monkeypatch.setattr(H, 'measure', lambda b: ('jpeg', 300, 300))
+    pi = {'pi': 'Seny Kamara', 'listings': [dict(sha256='l', url='https://x.edu/people', year=2026)]}
+    assert H.collect_one(c, object(), pi, None, listing, ())[0] == status
+
+
+def test_an_unnamed_picture_shown_for_a_colleague_too_is_not_proposed(case, monkeypatch):
+    page = type('L', (), {'get': lambda self, sha: b'<img src="campus.jpg">'})()
+    c = H.connect('u')
+    c.execute('create table live (url text, sha256 text, raw_zlib blob)')
+    monkeypatch.setattr(H, 'get_live', lambda *a: (b'img', 'ok'))
+    monkeypatch.setattr(H, 'measure', lambda b: ('jpeg', 300, 300))
+    site = dict(url='https://x.edu/a', sha256='s', kind='school_profile')
+    first, detail = H.collect_one(c, object(), {'pi': 'No Photo'}, site, page, ())
+    c.execute('insert or replace into outcomes values (?,?,?,?)', ('No Photo', first, 'now', json.dumps(detail)))
+    assert first == 'proposed' and detail['photo']['why'] == 'lead_image_on_own_profile'
+    assert H.collect_one(c, object(), {'pi': 'Seny Kamara'}, site, page, ())[0] == 'no_photo_on_checked_pages'
+
+
 def test_a_plain_portrait_beats_a_news_picture():
     html = '<img src="news.jpg" alt="Seny Kamara receiving an award certificate from Marco Livesu"><img src="kamara.jpg">'
     assert [c['url'][-10:] for c in H.candidates([(html, 'https://x.edu/kamara', 'school_profile', 's')], KEYS)] == ['kamara.jpg', '.edu/news.jpg'[-10:]]

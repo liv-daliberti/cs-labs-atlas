@@ -34,7 +34,7 @@ from pathlib import Path
 import atlas_paths as P
 
 HINT = re.compile(r'head-?_?shot|portrait|profile|photo|avatar|selfie|(?<![a-z])(?:me|face|pic|picture|bio|faculty)(?![a-z])', re.I)
-NOT_PORTRAIT = re.compile(r'logo|icon|sprite|banner|favicon|pixel|badge|spinner|tracking|header|footer|button|arrow|qr-?code|/flags?/|placeholder|default[-_]?(?:user|avatar|profile|image)|(?:user|avatar|profile|image|person)[-_]default|silhouette', re.I)
+NOT_PORTRAIT = re.compile(r'logo|icon|sprite|banner|favicon|pixel|badge|spinner|tracking|header|footer|button|arrow|qr-?code|/flags?/|placeholder|default[-_]?(?:user|avatar|profile|image)|(?:user|avatar|profile|image|person)[-_]default|silhouette|^(?:error|loading|blank|menu)\b', re.I)
 GENERIC_ALT = set('''a an and the of for to my me i photo photograph picture pic image img headshot head shot portrait profile user avatar face bio
 faculty professor prof dr phd thumbnail icon self selfie by in at on is with alt missing not available small large square cropped copy final web new
 personal homepage home page jpg jpeg png gif webp'''.split())
@@ -43,7 +43,7 @@ OWN = ('pi_homepage', 'school_profile')    # pages about one person; a lab_site 
 LISTING = ('department_listing',)          # many people: only an image that carries the PI's full name counts
 MAGIC = ((b'\xff\xd8\xff', 'jpeg'), (b'\x89PNG\r\n\x1a\n', 'png'), (b'GIF8', 'gif'))
 MIN_SIDE, MAX_BYTES, TRIES = 80, 20_000_000, 4
-LOOKED_AT = ('not_an_image', 'too_small', 'not_portrait_shaped', 'rejected_by_review', 'archive_404')
+LOOKED_AT = ('on_several_pis_pages', 'not_an_image', 'too_small', 'not_portrait_shaped', 'rejected_by_review', 'archive_404')
 DEAD = set()   # hosts whose robots.txt did not answer in this process
 CLOSED = ('accepted', 'no_photo_on_checked_pages', 'opted_out')
 DECISIONS = {'accept': 'accepted', 'reject': 'rejected', 'opt_out': 'opted_out'}
@@ -120,10 +120,68 @@ def score(text, filename, keys, page_kind, others=()):
     return 0, 'nothing_ties_it_to_the_pi'
 
 
+IMAGE_LINK = re.compile(r'^[^\s<>"]+\.(?:jpe?g|png|webp|gif)(?:\?[^\s<>"]*)?$', re.I)
+NOT_A_HOME = re.compile(r'(?:^|\.)(?:orcid\.org|dblp\.org|dblp\.uni-trier\.de|google\.[a-z.]+|linkedin\.com|twitter\.com|x\.com|facebook\.com|youtube\.com|github\.com|wikipedia\.org|doi\.org|arxiv\.org|researchgate\.net|semanticscholar\.org)$', re.I)
+
+
+def json_rows(html):
+    """Every object of a JSON document, or None when the page is not JSON."""
+    raw = html.encode() if isinstance(html, str) else html
+    if raw.lstrip()[:1] not in (b'{', b'['):
+        return None
+    try:
+        todo, rows = [json.loads(raw.decode('utf-8', 'replace'), strict=False)], []
+    except ValueError:
+        return None
+    while todo:
+        x = todo.pop()
+        if isinstance(x, dict):
+            rows.append(x)
+        todo += [v for v in (x.values() if isinstance(x, dict) else x) if isinstance(v, (dict, list))]
+    return rows
+
+
+def row_name(d):
+    return next((d[k] for k in ('name', 'fullName', 'full_name', 'displayName', 'title') if isinstance(d.get(k), str)), '')
+
+
+def name_links(html, page_url, keys):
+    """The page a listing or lab site gives for the PI: the link whose words hold the full name. Two different ones = ambiguous = none."""
+    from bs4 import BeautifulSoup
+    base, ts = original(page_url)
+    if (rows := json_rows(html)) is not None:
+        pairs = [(row_name(d), d[k]) for d in rows for k in ('link', 'url', 'href') if isinstance(d.get(k), str)]
+    else:
+        soup = BeautifulSoup(html, 'html.parser')
+        pairs = [(a.get_text(' ') or a.get('title') or '', a['href']) for a in soup.find_all('a', href=True)]
+    found = {}
+    for text, href in pairs:
+        w = words(text)
+        if len(w) > 12 or not any(a in w and b in w for a, b in keys):
+            continue
+        try:
+            url, stamp = original(urllib.parse.urldefrag(urllib.parse.urljoin(base, href.strip()))[0])
+            u = urllib.parse.urlsplit(url)
+        except ValueError:
+            continue
+        if u.scheme in ('http', 'https') and u.hostname and not NOT_A_HOME.search(u.hostname) and not re.search(r'\.(?:pdf|docx?|bib|vcf|jpe?g|png|gif)$', u.path, re.I):
+            found.setdefault(re.sub(r'^https?://|/$', '', url), (url, stamp or ts))
+    return list(found.values()) if len(found) == 1 else []
+
+
 def images(html, page_url):
     """Every image of a page: (absolute original url, archive timestamp, text, file name). page_url may be a Wayback url."""
     from bs4 import BeautifulSoup
     base, ts = original(page_url)
+    if (rows := json_rows(html)) is not None:   # a directory served as data (TAMU)
+        found = {}
+        for d in rows:
+            for v in d.values():
+                if isinstance(v, str) and IMAGE_LINK.search(v):
+                    url = urllib.parse.urljoin(base, v)
+                    if url.startswith(('http://', 'https://')):
+                        found.setdefault(url, (url, ts, row_name(d), urllib.parse.urlsplit(url).path.rsplit('/', 1)[-1]))
+        return list(found.values())
     soup = BeautifulSoup(html, 'html.parser')
     tag = soup.find('base', href=True)
     if tag:
@@ -170,8 +228,8 @@ def candidates(pages, keys, others=()):
             if NOT_PORTRAIT.search(fn) or NOT_PORTRAIT.search(text):
                 continue
             points, why = score(text, fn, keys, kind, others)
-            if not points and why == 'nothing_ties_it_to_the_pi' and kind == 'pi_homepage' and not lead:
-                points, why = 20, 'lead_image_on_own_homepage'
+            if not points and why == 'nothing_ties_it_to_the_pi' and kind in OWN and not lead:
+                points, why = (20, 'lead_image_on_own_homepage') if kind == 'pi_homepage' else (15, 'lead_image_on_own_profile')
             lead = True
             if points and (src not in found or points > found[src]['points']):
                 found[src] = dict(url=src, archive_ts=ts, text=text, why=why, points=points, order=order,
@@ -384,14 +442,13 @@ def collect_one(c, W, pi, site, pages, others, wayback=False, retry=False):
     cands = candidates(read, keys, others)
     detail['candidates'] = len(cands)
     no = rejected(c, pi['pi'])
-    photo, failed, refused = try_images(c, W, cands[:TRIES], no, detail, wayback, retry)
+    photo, failed, refused = try_images(c, W, pi['pi'], cands[:TRIES], no, detail, wayback, retry)
     stale = {t['url'] for t in detail['tried'] if t['result'] in ('http_404', 'http_410')}
     fresh = {}
-    for page in dict.fromkeys(x['page'] for x in cands if x['url'] in stale and x['page_kind'] in OWN and not photo):
+    for page, kind in {x['page']: x['page_kind'] for x in cands if x['url'] in stale and x['page_kind'] in OWN and not photo}.items():
         # the stored page is older than its image links (EPFL signs them for a week): read the PI's own page again, once
         body, _ = get_live(W, c, original(page)[0], True)
         if body:
-            kind = next(k for _, u, k, _ in read if u == page)
             fresh[page] = (body, original(page)[0], kind, hashlib.sha256(body).hexdigest())
         if len(fresh) == 2:
             break
@@ -399,20 +456,49 @@ def collect_one(c, W, pi, site, pages, others, wayback=False, retry=False):
         detail['pages_read_again'] = [dict(url=u, kind=k, sha256=x) for _, u, k, x in fresh.values()]
         seen = {t['url'] for t in detail['tried']}
         new = [x for x in candidates(list(fresh.values()), keys, others) if x['url'] not in seen]
-        photo, f2, r2 = try_images(c, W, new[:TRIES], no, detail, wayback, retry)
+        photo, f2, r2 = try_images(c, W, pi['pi'], new[:TRIES], no, detail, wayback, retry)
         # a link the live page no longer shows is replaced by what it shows now
         failed, refused = (f2, r2) if new else (failed, refused)
+    if not photo and W is not None:   # open the page that the listing or lab site links under the PI's name
+        seen = {re.sub(r'^https?://|/$', '', original(u)[0]) for _, u, _, _ in read}
+        links = {}
+        for body, url, kind, _ in read:
+            for link, ts in name_links(body, url, keys):
+                inside = same_site(original(url)[0], link)
+                if re.sub(r'^https?://|/$', '', link) not in seen and (inside or kind in LISTING):
+                    links.setdefault(link, (ts, 'school_profile' if inside else 'pi_homepage'))
+        followed = []
+        for link, (ts, kind) in list(links.items())[-2:]:
+            body, result = get_live(W, c, link, retry)
+            if body is None and wayback and result in ('http_404', 'http_410', 'http_-1'):
+                body, result = get_archived(W, dict(url=link, archive_ts=ts))
+            detail.setdefault('pages_followed', []).append(dict(url=link, kind=kind, result=result, sha256=hashlib.sha256(body).hexdigest() if body else None))
+            if body:
+                followed.append((body, link, kind, hashlib.sha256(body).hexdigest()))
+            refused |= result == 'robots_or_host_refusal'
+        if followed:
+            read += followed
+            tried = {t['url'] for t in detail['tried']}
+            new = [x for x in candidates(followed, keys, others) if x['url'] not in tried]
+            photo, f2, r2 = try_images(c, W, pi['pi'], new[:TRIES], no, detail, wayback, retry)
+            failed, refused = failed or f2, refused or r2
     if photo:
         detail['photo'] = photo
         return 'proposed', detail
-    if own and not any(k not in LISTING for *_, k, _ in read):
-        failed = True   # only a listing could be read, not the PI's own page
+    if not any(k not in LISTING for *_, k, _ in read):   # only a listing could be read, not the PI's own page
+        if not own and not failed and not refused:
+            return 'no_stored_page', detail
+        failed = failed or bool(own)
     if failed or refused:   # a candidate nobody could look at is not an absence
         return ('fetch_failed' if failed else 'robots_or_host_refusal'), detail
     return 'no_photo_on_checked_pages', detail
 
 
-def try_images(c, W, cands, no, detail, wayback, retry):
+def shared(c, sha, pi):
+    return c.execute('select 1 from outcomes where pi<>? and instr(detail, ?) limit 1', (pi, f'"sha256": "{sha}", "format"')).fetchone() is not None
+
+
+def try_images(c, W, pi, cands, no, detail, wayback, retry):
     """(photo or None, failed, refused): the first image that opens, looks like a portrait and was not rejected."""
     failed = refused = False
     for cand in cands:
@@ -427,6 +513,8 @@ def try_images(c, W, cands, no, detail, wayback, retry):
         sha = hashlib.sha256(body).hexdigest() if body else None
         if body:
             result = ('not_an_image' if not m else shape_problem(*m[1:])) or ('rejected_by_review' if sha in no else 'ok')
+            if result == 'ok' and cand['points'] <= 40 and shared(c, sha, pi):   # nothing names the PI and a colleague's page shows it too
+                result = 'on_several_pis_pages'
         detail['tried'].append(dict(url=cand['url'], why=cand['why'], result=result))
         if result == 'ok':
             c.execute('insert or ignore into images values (?,?,?,?,?,?)', (sha, *m, len(body), body))

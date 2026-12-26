@@ -76,3 +76,6 @@ Export every published school in one call: the install replaces the whole folder
 - A long, news-like caption ranks below any plain portrait.
 - When the image link on a stored page is gone (404 or 410), the PI's own page is read once more, live, and its current links are tried. A 403 is a refusal and is not retried.
 - An image rejected with a note that starts with `placeholder` is refused for every PI of that school.
+- When nothing usable is on the stored pages, the page that a department listing or the lab site links under the PI's full name is opened (same site, or a homepage a listing links; two different links for one name = none). Listings served as JSON are read too.
+- A PI for whom only a listing could be read stays open (`no_stored_page`): a listing alone never proves that there is no photo.
+- The first content image of the PI's own school profile may be proposed as a weak tie. An unnamed picture that is also shown for a colleague is refused.
