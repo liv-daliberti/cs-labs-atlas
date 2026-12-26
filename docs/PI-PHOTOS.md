@@ -12,6 +12,7 @@ atlas pi-photos sheet <school> --out <dir>          # numbered contact sheets an
 atlas pi-photos record <school> REVIEW.json         # accept / reject / opt_out
 atlas pi-photos collect <school>                    # after rejections: the next candidate
 atlas pi-photos collect <school> --wayback          # images gone from the live web
+atlas submit --array=0-<n-1>%8 tools/pi-photos.slurm <school> ...   # many schools
 atlas stage-gate <school> 12 --record
 ```
 

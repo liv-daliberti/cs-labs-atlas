@@ -324,7 +324,9 @@ def get_live(W, c, url, retry=False):
             return None, 'robots_or_host_refusal'
         st = r[0]
         if st == 200:
-            return unpack(c.execute('select raw_zlib from live where url=?', (url,)).fetchone()[0]), 'ok'
+            raw = c.execute('select raw_zlib from live where url=?', (url,)).fetchone()[0]
+            kept = None if raw else c.execute('select content from images where sha256=?', (r[1],)).fetchone()   # moved there by collect_one
+            return (kept[0] if kept else unpack(raw)), 'ok'
         if not 300 <= st < 400:
             return None, f'http_{st}'
         loc = json.loads(unpack(c.execute('select raw_zlib from live where url=?', (url,)).fetchone()[0])).get('location')
@@ -374,6 +376,8 @@ def collect_one(c, W, pi, site, pages, others, wayback=False, retry=False):
         detail['tried'].append(dict(url=cand['url'], why=cand['why'], result=result))
         if result == 'ok':
             c.execute('insert or ignore into images values (?,?,?,?,?,?)', (sha, *m, len(body), body))
+            if W is not None:   # one copy of the bytes is enough
+                c.execute('update live set raw_zlib=null where sha256=?', (sha,))
             detail['photo'] = dict(cand, sha256=sha, format=m[0], width=m[1], height=m[2], fetched_at=now(), licence='not_stated')
             return 'proposed', detail
         refused |= result == 'robots_or_host_refusal'
