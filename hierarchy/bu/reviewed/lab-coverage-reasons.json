@@ -10,6 +10,1222 @@
     "schools/bu/raw/openalex-sweep.sqlite: authorships by name 'wayne snyder' / 'snyder, w': 0 hits",
     "census listings 2016-2026 (ranks_by_year)"
    ]
+  },
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor Emeritus in CS and Lecturer in CDS. The homepage is on cs-www.bu.edu, which fails TLS and was not read, and the BU profiles name no lab or students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cs/profiles/wayne-snyder/ (BU CS profile, live: Professor Emeritus, teaching at BU since 1987; no lab or students)",
+    "https://www.bu.edu/cds-faculty/profile/wayne-snyder/ (CDS profile, live: Lecturer in Computing & Data Sciences and Associate Professor Emeritus in CS; no lab or students)",
+    "https://cs-www.bu.edu/faculty/snyder/Home.html (homepage (http 302 -> https): TLS certificate hostname mismatch for cs-www.bu.edu; not read, no Wayback)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/wayne-snyder/",
+     "sha256": "efcae145574a1c2a4e501be2d8a788f15d9b3d0dec97d655372e9b1b8511eb04",
+     "quote": "Lecturer in Computing & Data Sciences and Associate Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "A. Max Reppen": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Assistant Professor of finance at Questrom. The homepage and Hariri profile carry no student or lab list, so no student source was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://max.reppen.ch (personal homepage, live 2026: preprints, publications, appointments; no students or group section)",
+    "https://www.bu.edu/hic/profile/a-max-reppen/ (Hariri Institute profile, live 2026)"
+   ],
+   "evidence": [
+    {
+     "url": "https://max.reppen.ch",
+     "sha256": "9e1c43b2ca4df97e5ef5d4735f3d4578ea2f5a62186ed547ad1693b8a494e0e3",
+     "quote": "Assistant Professor, Questrom School of Business, Boston University"
+    }
+   ]
+  }
+ },
+ "Allison McDonald": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS and CDS faculty. The personal site, BU profiles and collective pages were read and name no student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://amcdon.com (personal site, live)",
+    "https://web.archive.org/web/20241213124740id_/https://amcdon.com (personal site, Wayback 2024-12)",
+    "https://www.bu.edu/cs/profiles/allison-mcdonald/ (CS profile)",
+    "https://www.bu.edu/cds-faculty/profile/allison-mcdonald/ (CDS profile)",
+    "https://www.safedigitalintimacy.org/ (Safer Digital Intimacy collective home)",
+    "https://www.safedigitalintimacy.org/about (collective About page (leadership only))"
+   ]
+  }
+ },
+ "Andrey Fradkin": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Associate Professor of marketing at Questrom with no research lab. The CV lists only thesis committee memberships, so no advisee source was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://andreyfradkin.com/ (personal homepage, live: no student list)",
+    "https://andreyfradkin.com/about.html (about page)",
+    "https://andreyfradkin.com/assets/fradkin_cv.pdf (CV: only 'Thesis Committee Member' entries, no advisees)",
+    "https://www.bu.edu/questrom/profile/andrey-fradkin/ (301, not followed (todo lists the /profiles/ form))",
+    "https://www.bu.edu/questrom/profiles/andrey-fradkin/ (Questrom profile: no student list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://andreyfradkin.com/assets/fradkin_cv.pdf",
+     "sha256": "8c097bee0ca21f30b451cee4ef0a9522ff326ce2c4bb87ddb1e9462f56e33d6c",
+     "quote": "Associate Professor with tenure, Boston University Questrom School of Business"
+    },
+    {
+     "url": "https://andreyfradkin.com/assets/fradkin_cv.pdf",
+     "sha256": "8c097bee0ca21f30b451cee4ef0a9522ff326ce2c4bb87ddb1e9462f56e33d6c",
+     "quote": "Thesis Committee Member"
+    }
+   ]
+  }
+ },
+ "Assaf Kfoury": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS Professor. The homepage, its captures, the CS profile and linked group pages name no one as a student of Kfoury.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.cs.bu.edu/~kfoury/ (personal page, live (no student names))",
+    "https://web.archive.org/web/20210508083101id_/https://www.cs.bu.edu/~kfoury/ (personal page, Wayback 2021-05)",
+    "https://web.archive.org/web/20171218020418id_/http://www.cs.bu.edu/~kfoury/ (personal page, Wayback 2017-12 (short stub))",
+    "https://www.bu.edu/cs/profiles/assaf-kfoury/ (CS profile)",
+    "https://www.bu.edu/cs/research-groups/popv/ (POPV group page: center roster, not recorded)",
+    "https://web.archive.org/web/20230605222232id_/http://cs-people.bu.edu/bmsisson/ (Graph Reassembling project site, Wayback 2023: co-author Ben Sisson, no role)",
+    "https://web.archive.org/web/20181231124150id_/http://www.cs.bu.edu/groups/ibench/ (iBench group URL, Wayback 2018: meta refresh only)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cs/profiles/assaf-kfoury/",
+     "sha256": "6f8c8d9c696f86c32f9c68696d2301e762d3c67d792a683db8675716069a259a",
+     "quote": "Kfoury is a professor of computer science"
+    }
+   ]
+  }
+ },
+ "Bin Gu": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Questrom Information Systems Professor at BU since 2020. The CV names no BU chaired student, and the PhD student directory showed no entry naming Gu.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/questrom/profiles/bin-gu/ (Questrom profile, live)",
+    "http://questromapps.bu.edu/faculty/uploadFiles/cvUploadsProfile/IS_Gu_Bin_CV.pdf (CV PDF, live)",
+    "https://www.bu.edu/questrom/phd-program/phd-student-directory/ (Questrom PhD student directory, live: kit text is navigation only)",
+    "https://www.bu.edu/hic/profile/bin-gu/ (Hariri profile, live: no students)"
+   ],
+   "evidence": [
+    {
+     "url": "http://questromapps.bu.edu/faculty/uploadFiles/cvUploadsProfile/IS_Gu_Bin_CV.pdf",
+     "sha256": "6675e96522063f52d34d06753200e5dd40ac13b10b01982b6d66bdfe1c645121",
+     "quote": "2020-present Professor Department of Information Systems"
+    }
+   ]
+  }
+ },
+ "Canan G. Corlu": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "MET Professor. The only lab page belongs to a three-faculty group that names no adviser per student, so no student can be tied to Corlu.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://sites.bu.edu/met-dslab/people/ (DSLab people, live)",
+    "https://sites.bu.edu/met-dslab/people/people-faculty/ (DSLab faculty: Corlu, Maleyeff (director), Weidman (adjunct))",
+    "https://sites.bu.edu/met-dslab/people/research-assistants/ (4 current MS research assistants, no adviser)",
+    "https://sites.bu.edu/met-dslab/people/alumni/ (undated alumni list, no advisers)",
+    "https://sites.bu.edu/met-dslab/about-the-lab/ (lab is a collaboration among MET faculty and students)",
+    "https://sites.bu.edu/met-dslab/2026/09/14/dslab-welcomes-fall-2026-researchers/ (Fall 2026 news: 4 MS students, no adviser named)",
+    "https://www.bu.edu/met/profile/canan-gunes-corlu/ (MET profile: Professor, no students listed)"
+   ]
+  }
+ },
+ "Chang Xiao": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS Assistant Professor. The CS profile and faculty list name no student and link no lab or personal site.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cs/profiles/chang-xiao/ (CS profile (live))",
+    "https://www.bu.edu/cs/about/people/faculty/ (CS faculty list (stored))"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cs/profiles/chang-xiao/",
+     "sha256": "ec246476dc9e6159072d73615a971a3faa51c2eed097e2c030bbe43361338b73",
+     "quote": "Chang Xiao is an Assistant Professor of Computer Science at Boston University."
+    }
+   ]
+  }
+ },
+ "Charalampos Tsourakakis": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "At BU from 2017, now Associate Professor at the University of Crete with an adjunct title at BU. The CV is only on Dropbox and the fetcher got no text; the pages read list no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://tsourakakis.com/ (home page, live: 'Associate Professor CSD, University of Crete Adjunct Professor CS, Boston University'; no people/students page linked)",
+    "https://web.archive.org/web/20201223105208id_/https://tsourakakis.com/ (home page, Wayback 2020: BU Assistant Professor (CS and ECE), start January 2017; no students listed)",
+    "https://tsourakakis.com/cv/ (CV page, live: links a Dropbox CV)",
+    "https://www.dropbox.com/s/a3luks7tzeum23q/CV-Tsourakakis.pdf?dl=0 (linked Dropbox CV, live: kit text empty (viewer page), CV not read)",
+    "https://web.archive.org/web/20201024084706id_/https://tsourakakis.com/cv/ (CV page, Wayback 2020: links another Dropbox CV (.../s/f5nmoznt36i8wmf/CV-Tsourakakis.pdf?dl=0), not fetched)",
+    "https://tsourakakis.com/publications/ (publications, live: no mention of 'student')",
+    "https://www.bu.edu/cs/profiles/charalampos-tsourakakis/ (BU CS profile, live: 404)",
+    "https://www.bu.edu/cs/about/people/faculty/ (BU CS faculty list, live: Tsourakakis not listed (not even as adjunct))",
+    "https://www.bu.edu/cs/about/people/researchers/ (BU CS postdocs and PhD students, live: names no advisers)"
+   ],
+   "evidence": [
+    {
+     "url": "https://tsourakakis.com/",
+     "sha256": "f43e54c1bc28df16cc9231cb26115a3c302c6123f0faa675cc503f11ec3fd3fe",
+     "quote": "Associate Professor CSD, University of Crete Adjunct Professor CS, Boston University"
+    }
+   ]
+  }
+ },
+ "Chris Chao Su": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Assistant Professor in Emerging Media Studies since 2021. The personal site, web CV and CDS profile name no student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/suchao/ (CDS profile)",
+    "https://chrischaosu.com/ (homepage: invites prospective PhD students, lists none)",
+    "https://chrischaosu.com/research (research page: no students)",
+    "https://chrischaosu.com/pagecv (web CV: no advising section)",
+    "https://chrischaosu.com/news (news page: no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://chrischaosu.com/pagecv",
+     "sha256": "6d88f8e9e25bf7f5ad59f758fa1558f7197c28958a6207197007ffa5e52722f9",
+     "quote": "2021-present, Assistant Professor, Emerging Media Studies Division"
+    }
+   ]
+  }
+ },
+ "Chris Wells": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Communication faculty in Emerging Media Studies. The COM and CDS profiles name no student and link no lab, personal site or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/com/profile/chris-wells/ (COM profile, live: no students, no lab or personal page linked)",
+    "https://www.bu.edu/cds-faculty/profile/chris-wells/ (CDS profile, live: no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/com/profile/chris-wells/",
+     "sha256": "ba92ef26884eeff2770a251eb3e90151a11730c97b0f1b044e6a6e5ef62b5b18",
+     "quote": "Professor, Emerging Media Studies"
+    }
+   ]
+  }
+ },
+ "Christoph Nolte": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Earth and Environment faculty and CDS affiliate. The CDS profile names no student and links no lab site.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/christoph-nolte/ (CDS profile, live: no students; no lab, department or personal page linked)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/christoph-nolte/",
+     "sha256": "f90496af83dfebaeeb975f34a855021b778b27637e9c04975d61ff1a27b3a833",
+     "quote": "Associate Professor of Earth & Environment"
+    }
+   ]
+  }
+ },
+ "Daniel L. Sussman": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Mathematics and Statistics faculty at BU from 2016. The personal pages are on math.bu.edu, which fails TLS; an owner ruling on the archived copies is pending, and the CISE profile lists no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20240613042751id_/http://math.bu.edu/people/sussman/advising/ (PI advising page, Wayback 2024)",
+    "https://web.archive.org/web/20240523020102id_/http://math.bu.edu/people/sussman/ (PI homepage, Wayback 2024: started at BU July 2016; links advising page and CV)",
+    "https://web.archive.org/web/20240306065612id_/http://math.bu.edu/people/sussman/uploads/curriculum_vitae.pdf (CV: PhD advising names and years in separate columns (positional), not used for rows)",
+    "https://www.bu.edu/cise/profile/daniel-sussman/ (CISE profile, live: no students)"
+   ]
+  }
+ },
+ "David A. Castañón": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE professor at BU since 1990. The personal pages list no students, the MDSP lab site timed out live, and the one archived lab home page lists no members.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.bu.edu/dac/ (PI home page: no students)",
+    "https://people.bu.edu/dac/html/vitae.html (CV page: unfilled template)",
+    "https://people.bu.edu/dac/html/profile.html (profile page: courses and interests only)",
+    "https://www.bu.edu/cise/profile/david-castanon/ (CISE profile: joined BU ECE 1990; no students)",
+    "https://web.archive.org/web/20181227223353id_/http://mdsp.bu.edu:80/ (MDSP lab home, Wayback 2018: directed by W. Clem Karl; no members listed)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cise/profile/david-castanon/",
+     "sha256": "7dc88eb5be40f94a1360644b4c9a062064c240c8c82ecd7f80265bb5a692ba16",
+     "quote": "until 1990, when he joined Boston University"
+    }
+   ]
+  }
+ },
+ "Elaine Nsoesie": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor of Global Health and CDS faculty. The BU profiles read name no student or lab page, and the BU Profiles page closed the connection.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/sph/profile/elaine-nsoesie/ (SPH profile: biography and publications, no students or lab page)",
+    "https://www.bu.edu/cds-faculty/profile/elaine-nsoesie/ (CDS profile: affiliated faculty, no lab link)",
+    "https://www.bu.edu/hic/profile/elaineo-nsoesie/ (HIC profile: no students)",
+    "https://www.bu.edu/antiracism-center/profile/elaine-nsoesie/ (404)",
+    "https://profiles.bu.edu/display/10761420 (BUMC profile: connection closed by server; not retried)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/sph/profile/elaine-nsoesie/",
+     "sha256": "058ba6709e6cdb2023f2c7b9da8714ffed018f9bb69f7f85cd8d8e497db96df2",
+     "quote": "Associate Professor in the Department of Global Health"
+    }
+   ]
+  }
+ },
+ "Eran Tromer": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "BU CS faculty. The BU pages name no BU student, and the linked lab pages are a Tel Aviv University lab and a multi-institution project without BU members.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs-people.bu.edu/tromer/ (BU home page: no students listed)",
+    "https://cs-people.bu.edu/tromer/leisec (LEISec page: states it is a Tel Aviv University lab; publications only, no members)",
+    "https://cs-people.bu.edu/tromer/scipr-lab (SCIPR Lab page: multi-institutional collaboration, no members)",
+    "https://cs-people.bu.edu/tromer/join (Join page: recruiting, no members)",
+    "https://www.bu.edu/cs/profiles/eran-tromer/ (BU CS profile: no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs-people.bu.edu/tromer/leisec",
+     "sha256": "8e9ec632f2e750a3c74d843607ea06c49460f6251b5c4ece1b815868bcb8badd",
+     "quote": "LEISec is a research lab, headed by Eran Tromer, in Tel Aviv University's School of Computer Science"
+    }
+   ]
+  }
+ },
+ "Eric Kolaczyk": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Founding CDS faculty member in 2020. The only personal page linked is on math.bu.edu, which fails TLS and was not read, and the BU CDS profile returns 404.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/eric-kolaczyk/ (404 live; kit wayback 2020-22: no 200 capture (checked 2026-12-25))",
+    "https://www.bu.edu/cds-faculty/founding-members/ (404 live)",
+    "https://web.archive.org/web/20200620214744id_/https://www.bu.edu/cds-faculty/founding-members/ (June 2020: CDS founding member; only personal link is http://math.bu.edu/people/kolaczyk/)",
+    "https://www.bu.edu/cds-faculty/people/faculty/ (301 to culture-community/faculty (not fetched))"
+   ]
+  }
+ },
+ "Gary Benson": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Faculty with a BU CS profile. The lab host now redirects to a server that could not be reached, and the archived team page was last updated in 2012.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://tandem.bu.edu/benson.html (tandem.bu.edu/benson.html: meta refresh only)",
+    "https://tandem.bu.edu (tandem.bu.edu: meta refresh to tandem-test.bu.edu)",
+    "https://tandem-test.bu.edu (tandem-test.bu.edu: connection failed)",
+    "https://www.bu.edu/cs/profiles/gary-benson/ (BU CS profile live: 404)",
+    "https://web.archive.org/web/20241009153212id_/https://www.bu.edu/cs/profiles/gary-benson/ (BU CS profile, 2024 capture: no students)",
+    "https://web.archive.org/web/20210922182632id_/http://tandem.bu.edu/benson.html (Benson page Wayback 2021-09: no students; links team.html)",
+    "https://web.archive.org/web/20171229092749id_/http://tandem.bu.edu/team.html (team.html Wayback 2017-12 and 2022-12 (identical): \"Page last updated:11/29/12\", stale)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20210922182632id_/http://tandem.bu.edu/benson.html",
+     "sha256": "3c7891f264741561c396d5a978b26e55ab559f15748469668b66c2b28266137f",
+     "quote": "Page last updated:11/29/12"
+    }
+   ]
+  }
+ },
+ "Gregg Jaeger": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor in the College of General Studies. The personal website is on math.bu.edu, which fails TLS, and the Hariri profile names no student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/hic/profile/gregg-jaeger-phd/ (Hariri profile: Associate Professor, College of General Studies)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/hic/profile/gregg-jaeger-phd/",
+     "sha256": "135b5bbe5533d1db494f91fe6924776e86aaae027ed769147f00fe322952c20a",
+     "quote": "Associate Professor, Department of Natural Sciences and Mathematics, College of General Studies"
+    }
+   ]
+  }
+ },
+ "Guanglan Zhang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor of Computer Science at Metropolitan College. The MET profile lists no lab or students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/met/profile/guanglan-zhang/ (MET profile (full text searched: no students))"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/met/profile/guanglan-zhang/",
+     "sha256": "cf6828a343720d98db0e7156981ebe2edfcb14f80759cca7cb944baac7a9d0e0",
+     "quote": "Guanglan Zhang Associate Professor, Computer Science"
+    }
+   ]
+  }
+ },
+ "Hua O. Wang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor in ME and SE. The ENG profile and linked award news name no student and link no lab site or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/eng/profile/hua-wang/ (ENG profile: Associate Professor ME/SE; no lab link)",
+    "https://www.bu.edu/eng/2024/01/31/dr-hua-wang-wins-most-influential-asian-american-pacific-islanders-award/ (2024 award news linked from profile; names no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/eng/profile/hua-wang/",
+     "sha256": "466fa7ae5ee3bdde5236d0a1287899047eb431159a1356dd9943f24b470aa1a4",
+     "quote": "Associate Professor (ME, SE Appointed)"
+    }
+   ]
+  }
+ },
+ "Irena Vodenska": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "MET finance professor. The 2024 CV mixes PhD advising and committee roles in one sentence and gives an undated master's advisee list, so no dated advisee can be recorded.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/met/profile/irena-vodenska/ (MET profile)",
+    "https://www.bu.edu/met/files/2024/12/Vodenska-CV-2024-12.pdf (CV 2024-12: mixed advisor/committee PhD sentence; undated master's advisee list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/met/files/2024/12/Vodenska-CV-2024-12.pdf",
+     "sha256": "b718e2839dfb258038918c92683a57fae5d1d309906b99fa893eef6653b48813",
+     "quote": "Ph.D. student advisor and Ph.D. dissertation committee member"
+    }
+   ]
+  }
+ },
+ "James Cummings": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Faculty in COM Emerging Media Studies. The archived CV (2018 capture) answered HTTP 503 twice, and the other pages read list no lab or students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "http://www.jjcummings.com/ (PI home, live: kit fetch hung past 110 s, stopped by task id)",
+    "https://web.archive.org/web/20191207235141id_/http://jjcummings.com/ (PI home, Wayback 2019 (kit wayback timed out; capture found through availability API); no people page linked)",
+    "https://web.archive.org/web/20180903105018id_/http://jjcummings.com/CV_Cummings.pdf (PI CV: kit wayback timed out; the availability-API capture answered 503; not read, not retried)",
+    "https://www.bu.edu/com/profile/jim-cummings/ (COM profile, live; links only the multi-faculty Communication Research Center and MISI center)",
+    "https://www.bu.edu/hic/profile/james-cummings/ (HIC profile, live)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/com/profile/jim-cummings/",
+     "sha256": "715b002b45b3adcf20e0e5d1ab5311a77270060079bcdb847648ed141cc83af4",
+     "quote": "Associate Professor, Emerging Media Studies"
+    }
+   ]
+  }
+ },
+ "Jessica Simes": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Sociology faculty at BU since 2016. The 2020 CV gives an undated advising list, the current CV is a Google Drive file that is not read, and the lab page lists no members.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.jessicasimes.org/ (PI home, live)",
+    "https://www.jessicasimes.org/open-justice-lab (BU Open Justice Lab page: no members)",
+    "https://www.jessicasimes.org/cv (CV page: embedded Google Drive file Simes_CV.pdf, not readable through the kit)",
+    "https://www.bu.edu/sociology/profile/jessica-simes/ (BU Sociology profile)",
+    "https://www.bu.edu/sociology/files/2020/07/Simes_CV_June2020-Jessica-Simes.pdf (CV June 2020: undated ADVISING list)",
+    "https://www.bu.edu/sociology/people/graduate-alumni/ (Sociology graduate alumni: no mention of Simes)",
+    "https://www.bu.edu/sociology/people/graduate-students/ (Sociology graduate students: no mention of Simes)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/sociology/files/2020/07/Simes_CV_June2020-Jessica-Simes.pdf",
+     "sha256": "6d907db4114a540c032cca8ea91fe258bc0f27a01e8b349630a7dd6b87e045aa",
+     "quote": "Assistant Professor of Sociology, Boston University, 2016"
+    }
+   ]
+  }
+ },
+ "Jinglong Zhao": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Questrom Operations and Technology Management faculty since 2021. The profile, CV and center page name no student, and the JavaScript PhD directory was not read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://sites.bu.edu/precarity/people/ (Precarity Lab people: multi-faculty center; 'Zhao' not on the page)",
+    "https://www.bu.edu/questrom/profiles/jinglong-zhao/ (Questrom profile; no personal site linked)",
+    "http://questromapps.bu.edu/faculty/uploadFiles/cvUploadsProfile/OM_Zhao_Jinglong_CV.pdf (CV (short): no advising section)",
+    "https://www.bu.edu/cise/profile/jinglong-zhao/ (CISE profile)"
+   ],
+   "evidence": [
+    {
+     "url": "http://questromapps.bu.edu/faculty/uploadFiles/cvUploadsProfile/OM_Zhao_Jinglong_CV.pdf",
+     "sha256": "64a918d4a9a78656f0713f3005684424350b5c4ff4a1fc00daac933fe6ca489a",
+     "quote": "July 2021 - Boston University"
+    }
+   ]
+  }
+ },
+ "Jonathan Huggins": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Mathematics and Statistics faculty affiliated with CS. The group site jhhuggins.org is refused by the fetcher, and the BU profiles name no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cs/profiles/huggins/ (BU CS profile: links only jhhuggins.org)",
+    "https://www.bu.edu/cds-faculty/profile/huggins/ (CDS profile: \"His group's research\", no members)",
+    "https://www.bu.edu/cds-faculty/stories/jonathan-huggins/ (CDS faculty story: no students)",
+    "http://jhhuggins.org/ (personal site: kit refused (robots/opt-out/host block); not fetched, no other route tried)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cs/profiles/huggins/",
+     "sha256": "ff46a5777b213dcad925d3f626dabe6759ed26eadca63f358ad8d13c473e61b9",
+     "quote": "Jonathan Huggins is an Assistant Professor in the Department of Mathematics & Statistics"
+    }
+   ]
+  }
+ },
+ "Joseph W. Larkin": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Assistant Professor of Physics. No lab website is linked, and the profile, CV and physics graduate student page name no advisee of Larkin.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/physics/profile/joe-larkin/ (physics profile: group described, no lab site linked)",
+    "https://www.bu.edu/physics/files/2021/05/Larkin_CV.pdf (CV (uploaded 2021): no advising/student/lab-site text)",
+    "https://www.bu.edu/physics/people/graduate-students/ (physics graduate students: 'Larkin' not on the page)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/physics/profile/joe-larkin/",
+     "sha256": "ec069095737959d88bb97411ac757237b467642753cf8d49ce9c85ccdf99a0ae",
+     "quote": "Title Assistant Professor"
+    }
+   ]
+  }
+ },
+ "Joshua Campbell": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor of Medicine and CDS. The lab site camplab.net is refused by the fetcher, and the BU CDS profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "http://camplab.net (lab site linked from the BU CDS profile; kit refused the live fetch (robots / AI-agent opt-out / host block; the kit message does not say which). Nothing else requested from this host, no Wayback)",
+    "https://www.bu.edu/cds-faculty/profile/joshua-campbell/ (BU CDS profile, live; appointment only, no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/joshua-campbell/",
+     "sha256": "d1bbff0e2ae8cfdd578b3c80d7ec7d30d76a4dcd38856ee2afd1c1e10c34e444",
+     "quote": "Joshua D. Campbell is an Associate Professor in the Department of Medicine"
+    }
+   ]
+  }
+ },
+ "Konstantinos Spiliopoulos": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Mathematics and Statistics. The personal site is on math.bu.edu, which fails TLS and was not read, and the CISE profile lists no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "http://math.bu.edu/people/kspiliop/ (PI homepage: NOT read, live or archived (math.bu.edu fails TLS; standing ruling))",
+    "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/ (CISE profile, live: appointment only; its only website link is math.bu.edu)",
+    "https://mathdl.github.io/ (textbook companion site listed in the todo; no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+     "sha256": "7b3d4d47f3b7e8b7b88ca06751f91fb51002b004b1ac2800ec9870a0a899b0ee",
+     "quote": "Professor, CAS (Math/Stat), Director of Statistics"
+    }
+   ]
+  }
+ },
+ "Lei Guo": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Formerly an associate professor in Emerging Media Studies at BU, now a professor at Fudan University. No BU-period student was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20220120065001id_/https://www.bu.edu/cds-faculty/profile/lei-guo/ (CDS profile Wayback 2022-01: no students)",
+    "https://web.archive.org/web/20220302024805id_/https://www.bu.edu/com/profile/lei-guo/ (COM profile Wayback 2022-03: no students; links leiguo.net)",
+    "http://www.leiguo.net/ (leiguo.net (live, \"Updated 2021\"): now professor at Fudan; no students)",
+    "https://www.bu.edu/cds-faculty/culture-community/faculty/ (CDS faculty list live: not listed)"
+   ],
+   "evidence": [
+    {
+     "url": "http://www.leiguo.net/",
+     "sha256": "51f59e5ff8a6e3f39ebaafaca0e71f1925d46435763df3febdb21d835ed87319",
+     "quote": "Previously, I was an associate professor in the Division of Emerging Media Studies"
+    }
+   ]
+  }
+ },
+ "Leonid Levin": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS Professor at BU since 1980. The homepage, CV and department profile name no students or group.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.cs.bu.edu/fac/Lnd/ (home page (live): no students section or group link)",
+    "https://www.cs.bu.edu/fac/Lnd/research/curv.htm (CV (live): affiliations and education, no advisee list)",
+    "https://www.bu.edu/cs/profiles/leonid-levin/ (BU CS profile (live): points to home page, no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cs/profiles/leonid-levin/",
+     "sha256": "f8290c76df03abe4ddbc43cd6b41e406f987fb6e67c8b46c2a3799e5567876da",
+     "quote": "Leonid Levin joined Boston University in 1980."
+    }
+   ]
+  }
+ },
+ "Lorenzo Orecchia": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "BU CS Assistant Professor, then adjunct while moving to the University of Chicago by 2020. No lab page, homepage or CV is linked, and no BU-period student was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cs/profiles/lorenzo-orecchia/ (BU CS profile, live: 404)",
+    "https://web.archive.org/web/20200914220917id_/https://www.bu.edu/cs/profiles/lorenzo-orecchia/ (profile, Wayback Sep 2020: Adjunct Assistant Professor, taking up a position at University of Chicago; no website)",
+    "https://web.archive.org/web/20171203032305id_/https://www.bu.edu/cs/profiles/lorenzo-orecchia/ (profile, Wayback Dec 2017: Assistant Professor; no website or students)",
+    "https://www.bu.edu/cs/about/people/researchers/ (BU CS PhD students, live: names no advisers)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20200914220917id_/https://www.bu.edu/cs/profiles/lorenzo-orecchia/",
+     "sha256": "e1a0cdc268ff7052b1d7127995a08cf443a11293fd018176d74d10716d5d0284",
+     "quote": "Adjunct Assistant Professor"
+    },
+    {
+     "url": "https://web.archive.org/web/20200914220917id_/https://www.bu.edu/cs/profiles/lorenzo-orecchia/",
+     "sha256": "e1a0cdc268ff7052b1d7127995a08cf443a11293fd018176d74d10716d5d0284",
+     "quote": "University of Chicago"
+    }
+   ]
+  }
+ },
+ "Lubomir T. Chitkushev": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Computer Science at Metropolitan College and head of a digital forensics laboratory. No lab page or student list was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/met/profile/lou-chitkushev/ (MET profile, live; names him head of the Digital Forensics Research Laboratory; no lab page linked, no students named in the part read)",
+    "https://www.bu.edu/hic/profile/lou-chitkushev/ (Hariri profile, live; its Website link is the MET profile)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/met/profile/lou-chitkushev/",
+     "sha256": "6eccb6ba42c4c974c9a7a36c900edbcb1f8b8f3b78c4a2609c215774aa96c4bc",
+     "quote": "Head, Digital Forensics Research Laboratory"
+    }
+   ]
+  }
+ },
+ "Marshall Van Alstyne": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Questrom Professor of Information Systems and CDS faculty. The profile read links no lab, group or CV and names no student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/marshall-van-alstyne/ (CDS profile, live (bio; no personal or lab site linked))"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/marshall-van-alstyne/",
+     "sha256": "34234c7bd76cafd268da614478e74cc365956a5ea56cf921690c8121042fda61",
+     "quote": "Professor of Information Systems"
+    }
+   ]
+  }
+ },
+ "Ming Zhang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "MET Assistant Professor of Computer Science. The profile mentions an AICV lab but links no lab page and names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/met/profile/ming-zhang/ (MET profile, live (mentions AICV Lab; no lab, group, CV or student link))"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/met/profile/ming-zhang/",
+     "sha256": "ff2277a2734b5862b5b5e09f2bb828e4061469f7d11fc8ada1c1d38d4d8e310f",
+     "quote": "He created an Artificial Intelligence & Computer Vision (AICV) Lab"
+    }
+   ]
+  }
+ },
+ "Nancy Kopell": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Mathematics and Statistics. The personal page is on math.bu.edu, which fails TLS and was not read, and the department pages name no student of Kopell.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/math/profile/nancy-kopell/ (BU math profile, live; title Professor; only lab link is math.bu.edu/people/nk/ (TLS failure, not read live or archived))",
+    "https://www.bu.edu/math/people/phd-students/ (BU math PhD student directory, live; names no advisers)",
+    "http://www.bu.edu/bme/people/joint/kopell/ (BME joint-faculty page; 301 chain http -> https -> /eng/departments/bme/people/joint/kopell/ (sha c91bcad7d2e008ae00aa72b844dcc3b802dd9b2c3543c3e3d3eb9b8e75d52583, again 301; not followed further))"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/math/profile/nancy-kopell/",
+     "sha256": "dcafcac7bb0fd12bcd59d203c64089cc6fbb73f2e0b7943b8b3ef9c753646a88",
+     "quote": "Professor Kopell is a member of the Applied Mathematics and Dynamical"
+    }
+   ]
+  }
+ },
+ "Naomi Caselli": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Deaf Education faculty in Wheelock and director of the Deaf Center. The CV gives only yearly mentoring counts, and the center roster names no adviser per student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/wheelock/profile/naomi-caselli/ (Wheelock profile, live: Associate Professor, Deaf Education; director of BU Deaf Center; links CV)",
+    "https://www.bu.edu/wheelock/files/2023/08/CaselliCV-Naomi-Caselli.doc (CV (.doc, about 2023): Lecturer 2015-2017, Assistant Professor 2017-present at BU; mentoring section gives only yearly counts, no names)",
+    "https://www.bu.edu/hic/profile/naomi-caselli/ (Hariri profile, live; no student list)",
+    "https://deafcenter.bu.edu/ (Deaf Center home, live)",
+    "https://deafcenter.bu.edu/team (Deaf Center team, live: center roster with many faculty, no adviser per student (not recorded))",
+    "https://deafcenter.bu.edu/research (Deaf Center research areas, live; no people)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/wheelock/files/2023/08/CaselliCV-Naomi-Caselli.doc",
+     "sha256": "b9e514a2cfe6bfe8fe20b70a344e24ea4c6a56d259ea6df7fe06805e0ba8c785",
+     "quote": "2019: 3 doctoral, 2 graduate"
+    }
+   ]
+  }
+ },
+ "Nathan Jones": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Special Education Professor and Associate Dean in Wheelock. The profiles and the 2022 CV name no advisee.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/nathan-jones/ (CDS profile, live; no students)",
+    "https://www.bu.edu/wheelock/profile/nathan-jones/ (Wheelock profile, live; no student list; links CV)",
+    "https://www.bu.edu/wheelock/files/2023/01/Nathan-Jones-Full-CV-2022.docx (full CV 2022 (.docx): stored, but the kit yields only compressed zip bytes, so it could not be read or quoted)",
+    "https://web.archive.org/web/20191225154853id_/http://www.bu.edu:80/wheelock/profile/nathan-jones/ (Wheelock profile, Wayback 2019-12 (via availability API after the kit wayback did not finish and was stopped); no CV link or students)",
+    "https://www.bu.edu/wheelock/files/2023/01/Nathan-Jones-Full-CV-2022.docx (2022 CV (.docx, text extracted by coordinator 12-25): no advisee, dissertation-chair or doctoral-student section; only service committees and his own postdoctoral advisor)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/wheelock/profile/nathan-jones/",
+     "sha256": "03f9a7cee797a8bd3ea80965573482a371a233ba5a487b8f02ea115315676499",
+     "quote": "Associate Dean, Research Professor, Special Education"
+    }
+   ]
+  }
+ },
+ "Neha Gondal": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Associate Professor of Sociology and Computing and Data Sciences. The CDS profile names no student and links no personal or lab page.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/neha-gondal/ (CDS faculty profile, live; no students; links no personal, lab, CV or sociology page)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/neha-gondal/",
+     "sha256": "e8880ba8f27f5b230eb48968f83c5514ef661c684361c96997e0b96ab57b63b2",
+     "quote": "Associate Professor of Sociology + Computing & Data Sciences"
+    }
+   ]
+  }
+ },
+ "Ngozi Okidegbe": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Law professor with a joint CDS appointment. The CDS profile and story name no students or lab.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/okidegbe/ (CDS faculty profile, live; no students)",
+    "https://www.bu.edu/cds-faculty/stories/ngozi-okidegbe/ (CDS story linked from the profile; no mention of students or a lab)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/okidegbe/",
+     "sha256": "1acc5c8b18482f08a51ce8e139aec48687c8dd77ed9dee50b42e8838b302a9fe",
+     "quote": "Professor of Law, Michaels Faculty Research Scholar, and Assistant Professor of Computing & Data Sciences"
+    }
+   ]
+  }
+ },
+ "Paola Sebastiani": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Biostatistics faculty from 2003, now Adjunct Professor. The homepage and SPH pages name no student; the BU Profiles page closed the connection.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "http://people.bu.edu/sebas/ (personal homepage, 301 to https (followed))",
+    "https://people.bu.edu/sebas/ (homepage, copyright 2004; no student page linked)",
+    "https://people.bu.edu/sebas/about.htm (about page, copyright 2001; employment history only)",
+    "https://people.bu.edu/sebas/research.htm (research topics, copyright 2001)",
+    "https://www.bu.edu/sph/profile/paola-sebastiani/ (SPH profile, live: Adjunct Professor, Biostatistics; joined BU 2003 as Associate Professor)",
+    "https://profiles.bu.edu/display/40621 (BUMC profile linked from SPH profile; connection closed by server without response; not retried)",
+    "https://www.bu.edu/sph/news/articles/2018/karen-desalvo-to-deliver-2018-convocation-address/ (2018 SPH awards article: mentorship of more than 30 PhD students, no names)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/sph/profile/paola-sebastiani/",
+     "sha256": "f6ac1fb0a8c0ce55642b9aa48266c66ca2dde663070ca70f50906949daa8e8b2",
+     "quote": "Adjunct Professor, Biostatistics"
+    }
+   ]
+  }
+ },
+ "Peter Gacs": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "CS Professor Emeritus, at BU since 1984. The homepage and short CV list no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs-web.bu.edu/faculty/gacs/ (homepage, live: Professor Emeritus; links CV and publications, no students page)",
+    "https://cs-web.bu.edu/faculty/gacs/papers/short_vita.pdf (short CV PDF, live (http 302 -> https): BU since 1984; no students or advising section)",
+    "https://www.bu.edu/cs/about/people/faculty/ (BU CS faculty list, live: listed under Emeriti Professors)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs-web.bu.edu/faculty/gacs/",
+     "sha256": "402977c27d2d02d3d5412ac6ac068291dac0fc10e27ea83456d1a22e155b023a",
+     "quote": "Professor Emeritus, Computer Science Department, Boston University"
+    }
+   ]
+  }
+ },
+ "Reza Rawassizadeh": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "MET Associate Professor of Computer Science who directs a lab. The lab people page and other pages read label no one as a student of the lab.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://sites.bu.edu/met-realab/people/ (Resource Efficient AI Lab people page, live: no student label)",
+    "https://sites.bu.edu/met-realab/about-the-lab/ (lab about page)",
+    "https://sites.google.com/view/rezar (personal homepage, no student list)",
+    "https://www.bu.edu/met/profile/reza-rawassizadeh/ (MET profile)",
+    "https://www.bu.edu/csmet/profile/reza-rawassizadeh/ (MET CS profile)",
+    "https://www.bu.edu/met/news/computer-science-research-team-wins-best-search-ux-award-for-fitness-tracker-chatbot/ (news: research with MS alum Yi Rong (MET'22), no advising stated)",
+    "https://www.bu.edu/csmet/2023/03/28/bcs-search-industry-award-winners-reza-rawassizadeh-and-yi-rong/ (MET CS news, same award)"
+   ]
+  }
+ },
+ "Roscoe Giles": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus of ECE and CDS. The CDS profile links no homepage, lab or CV and names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/roscoe-giles/ (CDS profile, live: Professor Emeritus of ECE and CDS; links no homepage, lab or CV; no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/roscoe-giles/",
+     "sha256": "9779bde025793a597a28fc5f89a2a4633c8b1ce3e28b999b510218abddb43c4e",
+     "quote": "Professor Emeritus of Electrical & Computer Engineering"
+    }
+   ]
+  }
+ },
+ "Shengzhi Zhang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "MET Computer Science faculty. The MET profile and news pages name no student and link no lab page or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/met/profile/shengzhi-zhang/ (MET profile (no lab or personal page linked, no students))",
+    "https://www.bu.edu/met/news/qa-shengzhi-zhang-2019-01/ (MET Q&A 2019, no students)",
+    "https://www.bu.edu/met/news/computer-science-professor-earns-98k-grant-to-improve-speech-recognition-technology/ (MET grant news, no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/met/profile/shengzhi-zhang/",
+     "sha256": "576646c6fb6926d9ffe7e4cebe7023838e611c45b1cb721d4478e0ee60508697",
+     "quote": "Florida Institute of Technology"
+    }
+   ]
+  }
+ },
+ "Siddharth Mishra-Sharma": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Recently arrived Assistant Professor of Computing and Data Sciences (listed 2024-2026). No lab or personal site is linked and no students are named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/siddharth-mishra-sharma/ (CDS faculty profile, live 2026-12-25; no lab or personal site linked, no students named)",
+    "https://www.bu.edu/cds-faculty/culture-community/faculty/ (CDS faculty list, live 2026-12-25)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/siddharth-mishra-sharma/",
+     "sha256": "e88027b6c8f28587c45fb71583a4f8c2c8ce0427e69a90d544f9ea5de5285ae2",
+     "quote": "Siddharth Mishra-Sharma is an Assistant Professor"
+    }
+   ]
+  }
+ },
+ "Sophie Hao": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "CDS Assistant Professor at BU since 2025. The homepage and BU pages list no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://notaphonologist.com/ (PI homepage, live 2026-12-25; no students or group section; John Lafferty appears only as Hao's own Yale PhD committee member)",
+    "https://www.bu.edu/cds-faculty/profile/sophie-hao/ (CDS faculty profile, live 2026-12-25)",
+    "https://www.bu.edu/cds-faculty/culture-community/faculty/ (CDS faculty list, live 2026-12-25)"
+   ]
+  }
+ },
+ "Stacey Dogan": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Law professor with a secondary CDS appointment. The profiles and full CV name no advisee.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/stacey-dogan/ (CDS faculty profile, live 2026-12-25; no students named)",
+    "https://www.bu.edu/law/profile/stacey-dogan/ (School of Law profile, live 2026-12-25; no students named)",
+    "https://www.bu.edu/law/files/2015/07/Stacey-Dogan.pdf (Full CV (PDF) linked from law profile; flat text searched for student/supervis/advis/thesis/SJD/mentor: no advisee list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cds-faculty/profile/stacey-dogan/",
+     "sha256": "3014946bfe78127e7723ab22aec404197ec9453edc6c1e0d8bbce51a70c31f2c",
+     "quote": "Professor of Law"
+    }
+   ]
+  }
+ },
+ "Stephen Grossberg": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus. The only student list is an undated 2014 file that predates the window; no student from 2016 on is listed.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://sites.bu.edu/steveg/ (PI site, live 2026-12-25: title Professor Emeritus; no current students named)",
+    "https://sites.bu.edu/steveg/files/2016/10/Steves-list-of-students-and-postdocs-5-13-14.pdf ('PhD Student and Postdoctoral Collaborators' PDF linked from the site; undated entries, file name 5-13-14)",
+    "https://sites.bu.edu/steveg/files/2021/08/Grossberg-CV-8-14-21.pdf (CV dated 8-14-21, searched for students/advisor/supervision: no advisee list)",
+    "http://cns.bu.edu/~steve/ (live fetch did not finish within 100 s; stopped by the worker; not retried, not read via Wayback)"
+   ],
+   "evidence": [
+    {
+     "url": "https://sites.bu.edu/steveg/",
+     "sha256": "99307f43bee1b937e9887d6e367e8b8e98ea6b068ab74f011fd15afe6309b4ec",
+     "quote": "Professor Emeritus of Mathematics & Statistics"
+    }
+   ]
+  }
+ },
+ "Steve Homer": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "CS Professor Emeritus. The homepage, paper list and CV name no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cs/profiles/homer/ (CS profile (Professor Emeritus), no students)",
+    "http://cs-www.bu.edu/faculty/homer/main_menu.html (old homepage: 302 to https)",
+    "https://cs-www.bu.edu/faculty/homer/main_menu.html (https form: connection failed)",
+    "https://web.archive.org/web/20160728165026id_/http://cs-www.bu.edu:80/faculty/homer/main_menu.html (old homepage, Wayback 2016-07: no students)",
+    "https://www.cs.bu.edu/faculty/homer/paperlist.html (paper list, live: links the CV)",
+    "https://www.cs.bu.edu/faculty/homer/out-aug18.pdf (CV, live: no students section)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/cs/profiles/homer/",
+     "sha256": "e0f5d79bac7921993e3350d42a0b3e309b9b2fc9b86a6beb137293f71761955a",
+     "quote": "Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Steven Kou": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Questrom finance professor at BU since 2018. The profile, personal site and CV name no advisee.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/questrom/profiles/steven-kou/ (Questrom profile, live 2026-12-25; no students named)",
+    "https://sites.google.com/site/stevenkousg/ (personal site, live 2026-12-25; no students or advising section)",
+    "http://questromapps.bu.edu/faculty/uploadFiles/cvUploadsProfile/FE_Kou_Steven_CV.pdf (CV PDF linked from profile; flat text searched for student/advis/supervis/dissertation: no advisee list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://sites.google.com/site/stevenkousg/",
+     "sha256": "18bc19b9dfcb303024b7ab275e25c503bf1ec397c1333158be6374be0b27546b",
+     "quote": "August 2018 - Now, Allen and Kelli Questrom Professor in Finance"
+    }
+   ]
+  }
+ },
+ "Subhadeep Sarkar": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "At BU as a postdoctoral associate in 2019-2023 (with short lectureships), then faculty at Brandeis. BU mentoring was in the postdoc period, so no advising role at BU counts.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://subhadeep.net/ (personal homepage, live 2026: now Brandeis; BU post-doctoral associate 2019-2023)",
+    "https://subhadeep.net/assets/resources/CV_SUBHADEEP_SARKAR.pdf (CV PDF, live 2026: Supervision and Mentorship section)"
+   ],
+   "evidence": [
+    {
+     "url": "https://subhadeep.net/assets/resources/CV_SUBHADEEP_SARKAR.pdf",
+     "sha256": "47e4c32a61710f69ded95a684519eb5926c8aa081050e1f3c0904d4c7571fe26",
+     "quote": "Post-doctoral Associate at Boston University"
+    }
+   ]
+  }
+ },
+ "Traci Hong": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "COM Professor of Media Science. The COM and Hariri profiles name no students and link no lab site.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/com/profile/traci-hong/ (COM profile, live 2026-12-25 (Professor, Media Science; no lab or student list; links no personal lab site))",
+    "https://www.bu.edu/hic/profile/traci-hong/ (Hariri Institute profile, live 2026-12-25 (its 'Website' link is the COM profile))"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bu.edu/com/profile/traci-hong/",
+     "sha256": "ea211403e1fe44875baa7350723beb77c311dc1abd0f99d4e87f000127a50e79",
+     "quote": "Professor, Media Science"
+    }
+   ]
+  }
+ },
+ "Vasan Ramachandran": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Now an Adjunct Professor of Medicine at BU and Dean of a public health school at UT San Antonio. The medical school profile mentions trainees but names none, and no BU-period student was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cds-faculty/profile/vasan-ramachandran/ (CDS faculty profile, live 2026-12-25: 404)",
+    "https://www.bumc.bu.edu/camed/profile/vasan-ramachandran/ (BU medical school profile, live 2026-12-25 (reached from the todo's busm URL by http->https and a same-host path move); names no trainees and links no lab page)",
+    "https://www.utsa.edu/today/2022/07/story/vasan-ramachandran-inaugural-dean-ut-school-of-public-health-san-antonio.html (UTSA news story: 301 to https://news.utsa.edu (not followed))",
+    "https://profiles.bu.edu/display/40976 (BU Profiles, live 2026-12-25: server closed the connection without a response)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.bumc.bu.edu/camed/profile/vasan-ramachandran/",
+     "sha256": "698294c71bb1e73df88997facf2721ba1962943b5f7fae8d5fb5fa13e6a98703",
+     "quote": "Dr. Ramachandran is an Adjunct Professor of Medicine and Epidemiology"
+    }
+   ]
+  }
+ },
+ "W. Clem Karl": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE Professor and department chair. The CV and students page give only initials for theses in the window, which cannot be recorded.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "math.bu.edu fails TLS, so it is not read live or archived (owner question pending); profiles.bu.edu closed connections; hosts that the fetcher refuses are not read by another route; Google Drive and Docs links are not read",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6u-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.bu.edu/cise/profile/w-clement-karl/ (CISE profile, live 2026-12-25 (Professor, ECE Department Chair))",
+    "https://www.bu.edu/prsocial/profile/w-clement-karl/ (BU experts profile, live (the CISE profile's 'Website' link))",
+    "https://iss.bu.edu/wckarl/ (lab page, live: 302 to https://www.bu.edu/minds/ (not followed))",
+    "https://web.archive.org/web/20190522192216id_/http://iss.bu.edu/wckarl/ (old lab home, Wayback May 2019 (links Students and CV))",
+    "https://web.archive.org/web/20170817113127id_/http://iss.bu.edu/wckarl/Students/students.html (students page, Wayback Aug 2017: stale (lists as 'In progress' students the CV shows graduated in 2013-2014); initials only)",
+    "https://web.archive.org/web/20170829171857id_/http://iss.bu.edu/wckarl/wck-faculty-cv.pdf (faculty CV, Wayback Aug 2017 (Doctoral and Masters Theses Supervision), initials only)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829171857id_/http://iss.bu.edu/wckarl/wck-faculty-cv.pdf",
+     "sha256": "ce16421b2943904c19ed2cf803bf6a17324ee3f2fd500a5f83d322ae16b24348",
+     "quote": "Doctoral Theses Supervision"
+    }
+   ]
   }
  }
 }
