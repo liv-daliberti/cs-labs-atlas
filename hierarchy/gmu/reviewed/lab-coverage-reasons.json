@@ -10,6 +10,18 @@
     "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Richard (H\\.? )?Carver')",
     "DBLP dump dblp-2026-09-01: homepages/88/368 Richard H. Carver (32 records)"
    ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS associate professor. His home page (2017 and 2021 captures, identical) lists no students, group or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20170916083304id_/http://cs.gmu.edu/~rcarver/ (PI home page, Wayback Sep 2017)",
+    "https://web.archive.org/web/20210422133007id_/http://cs.gmu.edu/~rcarver/ (PI home page, Wayback Apr 2021 (identical))"
+   ]
   }
  },
  "Bo Liu": {
@@ -22,6 +34,26 @@
     "census-faculty.json / census-additions.json listing years: 2021-2022",
     "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Bo Liu')",
     "DBLP 58/2670-6 records 2021-2022"
+   ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS assistant professor (directory capture, January 2022); the directory page is now 404. No homepage or student list is linked from any stored page; departure date not established.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20220120191848id_/https://cs.gmu.edu/directory/detail/121/ (GMU CS directory profile, Wayback 2022-01: Assistant Professor; no homepage and no students)",
+    "https://cs.gmu.edu/directory/detail/121/ (live directory/detail/121 (404))",
+    "https://web.archive.org/web/20191211163238id_/https://cs.gmu.edu/directory/phd-students-info/ (GMU CS PhD student index, Wayback 2019-12: no advisers)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220120191848id_/https://cs.gmu.edu/directory/detail/121/",
+     "sha256": "f0452cfaf4eaef1b6fb3802879d769c6558a4e66290e68acee8ba7bddb80dfe1",
+     "quote": "Bo Liu Assistant Professor Office Research Hall 351"
+    }
    ]
   }
  },
@@ -36,6 +68,19 @@
     "https://catalog.gmu.edu/2019-20.pdf (stored)",
     "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Ran Ji')"
    ]
+  },
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor, Systems Engineering and Operations Research. No student list on his profile; one linked business-school page is refused and a lab redirect was not followed.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.futurefinancelab.org/ (301 to https://business.gmu.edu/future-finance-lab (not followed))",
+    "https://business.gmu.edu/future-finance-lab/about-lab (Future of Finance Lab about page (business school); Ran Ji not named, no student roster)",
+    "https://cec.gmu.edu/profiles/rji2 (CEC profile: Associate Professor, SEOR; lists no students)"
+   ]
   }
  },
  "Bo Yu": {
@@ -49,6 +94,17 @@
     "https://catalog.gmu.edu/2019-20.pdf (stored)",
     "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Bo Yu')"
    ]
+  },
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor, Cyber Security Engineering. The department profile names no students and links no lab or personal site.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cybersecurity.gmu.edu/profiles/byu3 (department profile: no students, no lab or personal site link)"
+   ]
   }
  },
  "Qian Liu": {
@@ -61,6 +117,1880 @@
     "census-faculty.json / census-additions.json listing years: 2024",
     "https://catalog.gmu.edu/2019-20.pdf (stored)",
     "OpenAlex sweep schools/gmu/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all GMU-affiliated works scanned by name pattern ('^Qian Liu')"
+   ]
+  },
+  "students": {
+   "code": "pi_left_school",
+   "why": "Research Assistant Professor in Geography at GMU, now Assistant Professor at the University of Missouri. No GMU lab or student page.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20250113124520id_/https://science.gmu.edu/directory/qian-liu (GMU directory, Wayback 2025-01: Research Assistant Professor, Geography & Geoinformation Science (Research Faculty); only external link is Google Scholar)",
+    "https://cafnr.missouri.edu/directory/qian-liu/ (University of Missouri directory, live 2026-12-25: now Assistant Professor at Missouri; 'Ph.D., George Mason University, 2022'; no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20250113124520id_/https://science.gmu.edu/directory/qian-liu",
+     "sha256": "548422e2e77323d12872c98a9cac18a65bc1cc21b04e997ae0c502bca94a7788",
+     "quote": "Qian Liu Research Assistant Professor"
+    }
+   ]
+  }
+ },
+ "Ahmed Bin Zaman": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Assistant Professor (Teaching). His stored personal page lists courses and publications, no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/azaman6 (CS profile: title \"Assistant Professor (Teaching), Department of Computer Science\")",
+    "https://mason.gmu.edu/~azaman6/ (personal page (stored copy): courses and publications, no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/azaman6",
+     "sha256": "f91e2bc961b916b7edc79475c568a4722a8e717a5a4fd0c826de86c574354f5a",
+     "quote": "Assistant Professor (Teaching), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Alexander H. Levis": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "University Professor, ECE, at GMU since 1990. The 2017 lab profile names no students and its People link goes to a login area.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20170908043700id_/http://sysarch.gmu.edu:80/main/people/current/prof-alexander-h-levis/ (SAL profile page, Wayback 2017)",
+    "http://sysarch.gmu.edu/main/people/current/prof-alexander-h-levis/ (SAL profile, live (no response))",
+    "https://ece.gmu.edu/people/full-time-faculty/alexander-h-levis (ECE profile, live (404))"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20170908043700id_/http://sysarch.gmu.edu:80/main/people/current/prof-alexander-h-levis/",
+     "sha256": "ab30970e189033e2f8e35859aa371c76e5d5ffe86191a629cc807b0b776f0771",
+     "quote": "moved to George Mason University in 1990"
+    }
+   ]
+  }
+ },
+ "Alexandre de Barros Barreto": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor, Cyber Security Engineering. The one profile names no students and links no lab page or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cybersecurity.gmu.edu/profiles/adebarro (CYSE profile, live)"
+   ]
+  }
+ },
+ "Amira Roess": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor, Global and Community Health. The only listed page is the university catalog entry, which links no lab, profile or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://catalog.gmu.edu/about-mason/faculty/ (catalog faculty list, live)"
+   ]
+  }
+ },
+ "Andrew T. Crooks": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Associate Professor, Computational and Data Sciences, later at Buffalo (that page answered HTTP 999). Only a GMU staff list was readable; no GMU lab page or student source.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/media/cos-academic-units-faculty-staff (College of Science staff list: Associate Professor, Computational & Data Sciences, Fall 2019)",
+    "https://www.buffalo.edu/cas/geography/faculty/faculty_directory/andrew-crooks.html (later (Buffalo) faculty page: HTTP 999, no content)"
+   ]
+  }
+ },
+ "Anthony Stefanidis": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Professor at GMU 2007-2020, now at William & Mary. His personal site lists no students or lab.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://anthonystefanidis.com/ (personal site, live: at William & Mary since 2020, GMU 2007-2020; no student list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://anthonystefanidis.com/",
+     "sha256": "a4603c74d56ac27bb4ab293c7e791cf92f1fb9c9db72cc433eebade1a5938a98",
+     "quote": "tenured positions at George Mason University (2007-2020)"
+    }
+   ]
+  }
+ },
+ "Arun Sood": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "CS Professor, now Professor Emeritus. His own list of supervised PhD dissertations ends in April 2005, before the window, and no later student is named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20201129143014id_/http://cs.gmu.edu/~asood/ (PI home page (old address), Wayback 2020; Professor, co-director International Cyber Center; 'CV updated March 2014')",
+    "https://web.archive.org/web/20170619043544id_/http://cs.gmu.edu/%7Easood/PhDDissertationsSupervised.html (PhD students supervised, Wayback 2017; latest dissertation April 2005, all before 2016)",
+    "https://web.archive.org/web/20211019023941id_/http://cs.gmu.edu/%7Easood/scit (SCIT papers page: capture is a 302 with unseen target; not followed)",
+    "https://cs.gmu.edu/~asood/ (live: 301 to https://cs.gmu.edu, not followed)",
+    "https://cs.gmu.edu/people/faculty/emeriti-faculty (CS emeriti list, live 2026-12-25)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20170619043544id_/http://cs.gmu.edu/%7Easood/PhDDissertationsSupervised.html",
+     "sha256": "7908429b6ac75cd34f8cd05af24416c70245a9d46ed1cd88d11ac50e6d64df44",
+     "quote": "Ph.D. Students supervised"
+    }
+   ]
+  }
+ },
+ "Bernd-Peter Paris": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE associate professor. His personal site fails TLS certificate verification and was not read; the department profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ece.gmu.edu/people/full-time-faculty/bernd-peter-paris (old profile URL: 404)",
+    "https://ece.gmu.edu/profiles/pparis (current profile: no students)",
+    "http://www.spec.gmu.edu/~pparis/ (personal site: 301 to https, which fails TLS certificate verification (hostname mismatch); not worked around)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.gmu.edu/profiles/pparis",
+     "sha256": "4eb36d423f950fea7460ef946f899f0ce8339c009f321b271db1dd4f86099297",
+     "quote": "Director of the MS in Telecommunications program"
+    }
+   ]
+  }
+ },
+ "Binqian (Bella) Yin": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Assistant Professor (Teaching). No lab or personal page is linked.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/byin2 (CS profile: title \"Assistant Professor (Teaching), Department of Computer Science\"; no lab or personal page linked)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/byin2",
+     "sha256": "76485d38e6c141f14208bb46260a0ae79328d764ce3a33b98afce480f1a34542",
+     "quote": "Assistant Professor (Teaching), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Brad Greenwood": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor, Information Systems, at GMU since 2019. His CV lists two names under GMU advising with no degree, role or year, which cannot be recorded.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://fixedeffects.com/ (personal site, live)",
+    "https://fixedeffects.com/cv/ (CV page)",
+    "https://fixedeffects.com/wp-content/uploads/2026/05/Greenwood-CV-June-2026.pdf (CV June 2026: two undated, role-less names under Advising and Mentoring / George Mason University)"
+   ]
+  }
+ },
+ "Brenda Bannan": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Learning Design and Technology faculty, now Professor Emerita. Her profiles list no students and the linked CV is unavailable.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cehd.gmu.edu/people/faculty/bbannan/ (CEHD profile, live 2026: Professor Emerita; publications only, no student list)",
+    "https://web.archive.org/web/20221002003717id_/https://cehd.gmu.edu/people/faculty/bbannan/ (CEHD profile, Wayback 2022: Professor; links a CV PDF; no student list)",
+    "https://cehd.gmu.edu/people/cv?id=bbannan (CV link on live profile: \"That CV could not be found.\")",
+    "https://cehd.gmu.edu/people/faculty/bbannan/cv.pdf (CV PDF linked by the 2022 capture: live 404; Wayback has no 200 capture 2016-2024 (checked 2026-12-25))"
+   ],
+   "evidence": [
+    {
+     "url": "https://cehd.gmu.edu/people/faculty/bbannan/",
+     "sha256": "75d487ee5db4ecf9511ad030be14b461b44f92601b88d297262025f9cbf36f8c",
+     "quote": "Dr. Brenda Bannan is Professor Emerita"
+    }
+   ]
+  }
+ },
+ "Brittany Johnson": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS assistant professor. Her CV, homepage and profile list no advisees; the rendered INSPIRED lab page's newest item is June 2023, so its member list is stale and gives no dated rows.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~johnsonb/docs/CV.pdf (CV (PDF), live: no advisee list)",
+    "https://people.cs.gmu.edu/~johnsonb/ (homepage (stored by lab-page audit): names the INSPIRED Lab)",
+    "https://people.cs.gmu.edu/~johnsonb/research.html (research page, live: no students)",
+    "https://cs.gmu.edu/profiles/johnsonb (GMU profile, live: no students)",
+    "https://inspired.cs.gmu.edu/ (INSPIRED lab site, live: JavaScript shell, needs a render)",
+    "https://inspired.cs.gmu.edu/ (INSPIRED lab site, rendered (Slurm 33200997): People section with roles)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/johnsonb",
+     "sha256": "00919093b44979e9f35c94ab8e59f76930d399ebe033bc66ee09b77094ddfddb",
+     "quote": "Assistant Professor, Department of Computer Science"
+    },
+    {
+     "url": "https://inspired.cs.gmu.edu/",
+     "sha256": "a395fed5570c69f52b6642a59aef54734f0aacd7c3065d466c773d6fe71717b0",
+     "quote": "Grant Awarded June 2023"
+    }
+   ]
+  }
+ },
+ "Carryl L. Baldwin": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Associate Professor of Psychology at GMU, now at Wichita State. The Wichita pages list only Wichita members; her February 2021 CV is a .docx our reader cannot extract.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.wichita.edu/profiles/academics/fairmount_college_of_liberal_arts_and_sciences/Psychology/Psychology_Faculty/Baldwin-Carryl.php (Wichita State profile (current employer): no students)",
+    "https://www.wichita.edu/academics/fairmount_las/psychology/labs/Baldwins.Lab.php (Wichita WARG lab page: current Wichita members only)",
+    "https://www.wichita.edu/academics/fairmount_las/psychology/documents/Baldwin_CV2021-February.docx (CV (Feb 2021, docx): stored, but the kit gives no text for docx, so it was not read and no row can be quoted)"
+   ]
+  }
+ },
+ "Chaowei Phil Yang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "GGS professor at GMU since 2003. The readable CV and center student pages are stale (2017 captures, entries from 2013 or earlier); cpgis.gmu.edu timed out and no current people page was reachable.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20170910102813id_/http://cpgis.gmu.edu:80/homepage/ (homepage/CV, Wayback 2017: content to c. 2015; in-progress students start 2012-2013 (stale open terms); graduates 2013 or earlier)",
+    "https://web.archive.org/web/20191202040059id_/http://cisc.gmu.edu:80/ (CISC center home, Wayback 2019 (co-directors Yang and Houser))",
+    "https://web.archive.org/web/20171023135019id_/http://cisc.gmu.edu/people/student.htm (CISC Students page, Wayback 2017 (302 from the 2019 snapshot followed): stale, lists a 2011 graduate as current)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20170910102813id_/http://cpgis.gmu.edu:80/homepage/",
+     "sha256": "3dac5099f66d56a3bac2489c739a383d8fe6f21096d3b367d527bc22875efed7",
+     "quote": "recruited as a tenure track Assistant Professor"
+    }
+   ]
+  }
+ },
+ "Christopher Lockhart": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Assistant Professor since 2026 (research assistant professor 2021-2026). His CV gives mentoring counts without names and his site names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://lockhartlab.org (lab/personal site home with news: co-authored posters and abstracts, no student roles)",
+    "https://lockhartlab.org/cv/ (CV: appointments and mentoring counts only, no student names)"
+   ],
+   "evidence": [
+    {
+     "url": "https://lockhartlab.org/cv/",
+     "sha256": "88d2786c8efe332bc11c9db60746b665a3abb2ab4b10be954d107b2e4894cd48",
+     "quote": "Assistant Professor School of Systems Biology • 2026 – Present"
+    }
+   ]
+  }
+ },
+ "Chun-Hung Chen": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor, Systems Engineering and Operations Research. His personal site is on mason.gmu.edu, which our fetcher refuses; the department profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cec.gmu.edu/profiles/cchen9 (CEC profile, live: no students, no news or CV linked)"
+   ]
+  }
+ },
+ "Dana Richards": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS faculty since 1994. Homepage and department profile name no students, lab or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~richards/ (personal homepage, live: old biosketch, no students or lab)",
+    "https://cs.gmu.edu/profiles/richards (GMU profile, live: no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.cs.gmu.edu/~richards/",
+     "sha256": "8768290ddf0677381f468dee7647f71f09f6bcf7624943dcc9ee6101557347aa",
+     "quote": "joined the faculty of George Mason University in the Fall of 1994"
+    }
+   ]
+  }
+ },
+ "Daniel Barbará": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS professor. His students page is undated and stale (its current list predates the window), and the lab people page, unchanged since 2015, names no adviser per student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~dbarbara/students.html (students page, live: undated, stale (In Progress lists people who graduated 2009-2010))",
+    "https://people.cs.gmu.edu/~dbarbara/ (homepage, live)",
+    "https://people.cs.gmu.edu/~dbarbara/cv.html (CV page, live: no advisees)",
+    "https://people.cs.gmu.edu/~dmml/people.html (DMML lab people page: 4 faculty, no advisers, stale since 2015; not recorded)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.cs.gmu.edu/~dbarbara/students.html",
+     "sha256": "a07e93de64c32e78972a9a50c449e05bccbcb5956074f7effef613a99a1c5fcc",
+     "quote": "In Progress James Rogers"
+    }
+   ]
+  }
+ },
+ "Daniel M. Lofaro": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE assistant professor (2018 capture); the profile is now 404 and no lab or personal site is linked. Only course project groups are named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ece.gmu.edu/people/full-time-faculty/daniel-m-lofaro (todo ECE profile, live 2026-12-25: 404)",
+    "https://web.archive.org/web/20180906111631id_/https://ece.gmu.edu/people/full-time-faculty/daniel-m-lofaro (ECE profile, Wayback 2018: Assistant Professor; senior design project groups only; no lab link)",
+    "https://ece.gmu.edu/people/faculty (current ECE faculty page 1 of 4, live: Lofaro not on this page)",
+    "https://ece.gmu.edu/research/centers-and-labs (ECE centers and labs, live: no Lofaro lab)",
+    "https://ece.gmu.edu/news/using-discarded-musical-instruments-construct-robotic-orchestra (news item linked from the 2018 profile: kit wayback 2018-2021 found no 200 capture)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20180906111631id_/https://ece.gmu.edu/people/full-time-faculty/daniel-m-lofaro",
+     "sha256": "cfcce57ced3233897c9c0205c8e6166b4afa487c7f4a186cdf279555a0ec5bfc",
+     "quote": "Daniel M Lofaro Assistant Professor"
+    }
+   ]
+  }
+ },
+ "Daniel Menascé": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "CS University Professor, now Emeritus. Only the banner frame of his old home page was readable; no student list was reachable.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20190927223943id_/http://cs.gmu.edu/~menasce/menasce-web/Menasce-banner.htm (PI home page banner frame, Wayback 2019; name and title only, no links)",
+    "https://web.archive.org/web/20220710001159id_/http://cs.gmu.edu/~menasce/ (old home address, Wayback 2022: only a zip file name)",
+    "https://cs.gmu.edu/~menasce/menasce-web/Menasce-banner.htm (live: 301 to https://cs.gmu.edu, not followed)",
+    "https://cs.gmu.edu/directory/detail/26/ (old directory entry, live: 404)",
+    "https://cs.gmu.edu/people/faculty/emeriti-faculty (CS emeriti list, live 2026-12-25)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/people/faculty/emeriti-faculty",
+     "sha256": "746e97a83b61b528a3495b3d1047dad6ab8fb17ae730bb3f7dc965bf1e028881",
+     "quote": "Daniel Menascé, University Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Dasha Pruss": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Assistant Professor of Philosophy and Computer Science. The Pruss homepage places Pruss at another university in 2025-2026, so the GMU appointment is new; the site has no lab or student pages.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.dashapruss.com/ (homepage, live: no lab or students)",
+    "https://www.dashapruss.com/research (research page, live: publications only)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.dashapruss.com/",
+     "sha256": "4f1590386f36b3fff32191b780416a5358421a3edcbbcab1559b832799e35e4b",
+     "quote": "Assistant Professor of Philosophy and Computer Science at George Mason"
+    },
+    {
+     "url": "https://www.dashapruss.com/",
+     "sha256": "4f1590386f36b3fff32191b780416a5358421a3edcbbcab1559b832799e35e4b",
+     "quote": "In 2025-2026 I was an Assistant Professor of Philosophy"
+    }
+   ]
+  }
+ },
+ "David W. S. Wong": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "GGS professor. His home page, live and 2019, has no student section; the full CV is a .docx our reader cannot read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "http://geospatial.gmu.edu/wong/ (PI home page, live 2026-12-25: bio, publications; no students or CV)",
+    "http://geospatial.gmu.edu/wong/ (kit wayback 2016-2019 timed out (exit 124); availability API used afterwards)",
+    "https://web.archive.org/web/20191102145330id_/http://geospatial.gmu.edu:80/wong/ (PI home page, Wayback 2019 (capture from availability API): no students)",
+    "http://geospatial.gmu.edu/wong/CV_2019.docx (Full CV linked from the 2019 page: .docx, unreadable by the kit; not fetched)"
+   ]
+  }
+ },
+ "Dmitri K. Klimov": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor, School of Systems Biology, at GMU since 2004. Profile, CV and research pages have no advisee section.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/dmitri-klimov (COS directory profile, live: Professor, School of Systems Biology; publications, no students)",
+    "http://binf.gmu.edu/dklimov/cv.html (CV page: GMU Assistant 2004-2008, Associate 2008-2014, Professor 2014-present; no advising section)",
+    "http://binf.gmu.edu/dklimov/research.html (research interests page: no people)",
+    "http://binf.gmu.edu/dklimov (home page: 301, target not seen, not followed)",
+    "https://binf.gmu.edu/dklimov (https form of the home page: connection failed (status -1); not pursued)"
+   ],
+   "evidence": [
+    {
+     "url": "http://binf.gmu.edu/dklimov/cv.html",
+     "sha256": "20313ab5ab83e1e2446442b461e80b7d6228ed1a0821c686c75b74fd79b710b9",
+     "quote": "2014 - present: Professor, George Mason University"
+    }
+   ]
+  }
+ },
+ "Donglian Sun": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "GGS professor. The directory profile, live and 2023, names no students and links no lab, personal page or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/donglian-sun (COS directory profile, live: Professor, GGS; projects and publications; no students, no lab link)",
+    "https://web.archive.org/web/20231201232420id_/https://science.gmu.edu/directory/donglian-sun (same profile, Wayback 2023: no student section)"
+   ]
+  }
+ },
+ "Edward Huang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Systems Engineering and Operations Research faculty. His only known page is on mason.gmu.edu, which our fetcher refuses; he is not on the current department list.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "http://mason.gmu.edu/~chuang10/ (PI website: kit refused (robots / AI opt-out / blocked host); no archived copy requested)",
+    "http://mason.gmu.edu/robots.txt (robots.txt: also refused by the kit, so the barring group could not be read)",
+    "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty (current SEOR faculty list page 1, live: Huang not listed)",
+    "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty?page=1 (SEOR faculty list page 2: not listed)",
+    "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty?page=2 (SEOR faculty list page 3: not listed)"
+   ]
+  }
+ },
+ "Elizabeth White": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS associate professor. Her homepage (dated 6/11) and research page list only undated previous students, which cannot be placed in 2016-2026.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~white/Pages/research.html (research page, live: undated \"Previous Ph.D./M.S./Undergrad\" lists; no current students)",
+    "https://people.cs.gmu.edu/~white/ (homepage (stored by lab-page audit), footer \"6/11\": no students)"
+   ]
+  }
+ },
+ "Eric Osterweil": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS assistant professor at GMU from 2018. Homepage, lab page and CV name no GMU students; he is not on the current faculty list and no departure date was read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20220521055031id_/https://cs.gmu.edu/directory/detail/79/ (CS directory profile, Wayback 2022-05: links cs.gmu.edu/~eoster/)",
+    "https://web.archive.org/web/20220120205853id_/https://cs.gmu.edu/~eoster/ (homepage at old address, Wayback 2022-01 (live old address 301s; redirect not followed): no students named)",
+    "https://msl.cs.gmu.edu/ (Measurable Security Lab page, live: no people)",
+    "https://web.archive.org/web/20221207004108id_/https://cs.gmu.edu/~eoster/cv.pdf (CV, Wayback 2022-12: only Verisign-era interns; no GMU students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20221207004108id_/https://cs.gmu.edu/~eoster/cv.pdf",
+     "sha256": "9807d79c15f96bd83a8a002754b600805e2ae5050caf4551397ee9472770bba6",
+     "quote": "June 2018 - Present George Mason University"
+    }
+   ]
+  }
+ },
+ "Foteini Baldimtsi": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS faculty since 2016. Homepage and department profile have no student section; one news item names a doctoral student without calling her the adviser.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://www.baldimtsi.com/ (personal homepage, live: no students section)",
+    "https://web.archive.org/web/20221129051959id_/https://www.baldimtsi.com/ (homepage, Wayback 2022: no students section)",
+    "https://cs.gmu.edu/profiles/foteini (department profile, live: no students named)",
+    "https://cs.gmu.edu/news/2026-06/george-mason-phd-student-recognized-blockchain-privacy-research (department news 2026-06: doctoral student Aayush Yadav; Baldimtsi quoted, not named as his adviser)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/foteini",
+     "sha256": "ea17037c392d298fddd4f4e63ebece2f5177c50b78b80305afbe8540e1432449",
+     "quote": "has taught at George Mason University since 2016"
+    }
+   ]
+  }
+ },
+ "Gheorghe Tecuci": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS professor since 1990. His page lists no advisees; the Learning Agents Center roster spans many professors with no adviser per student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20191224053629id_/http://lac.gmu.edu:80/members/tecuci.htm (PI page, Wayback 2019-12: no advisees list)",
+    "https://web.archive.org/web/20191202020056id_/http://lac.gmu.edu:80/members/index.html (Learning Agents Center Members, Wayback 2019-12: PhD students and former research assistants on a multi-faculty center roster)",
+    "https://web.archive.org/web/20210413014033id_/http://lac.gmu.edu/news/index.html (LAC news, Wayback 2021-04: no thesis defences after 2008)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20191224053629id_/http://lac.gmu.edu:80/members/tecuci.htm",
+     "sha256": "93f526b02b97693675b20418810493250dbca5f8ec6ea4b882ba59afd1750062",
+     "quote": "joined the faculty of George Mason University in 1990"
+    }
+   ]
+  }
+ },
+ "Giuseppe Ateniese": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS professor. His homepage, live and 2023, and department profile have no students or group section.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ateniese.github.io/ (personal homepage, live: no students or group section)",
+    "https://web.archive.org/web/20231222032113id_/https://ateniese.github.io/ (homepage, Wayback 2023: no students section)",
+    "https://cs.gmu.edu/profiles/ateniese (department profile, live: no students)"
+   ]
+  }
+ },
+ "Grigory Yaroslavtsev": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "At GMU 2021-2024, now away from academia. His homepage and CV list only Indiana University students and interns, no GMU student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://grigory.us/ (personal homepage, live: \"Group and Alumni\" (postdoc, high-school and undergraduate interns, one PhD))",
+    "https://grigory.us/files/yaroslavtsev-cv.pdf (CV (PDF), live: Mentorship and Supervision lists only Indiana University students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://grigory.us/",
+     "sha256": "0a18c9a26b5a3ab2b012d86d9f0b59f79a4ab5e2696241f6b9943091d17eb057",
+     "quote": "'21 – '24. Assistant Professor, GMU CS"
+    },
+    {
+     "url": "https://grigory.us/",
+     "sha256": "0a18c9a26b5a3ab2b012d86d9f0b59f79a4ab5e2696241f6b9943091d17eb057",
+     "quote": "am away from academia"
+    }
+   ]
+  }
+ },
+ "Gurdip Singh": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Divisional dean of the School of Computing since January 2023. The profile names no students and links no lab or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/gsingh36 (GMU profile, live 2026-12-25; divisional dean since January 2023; names no students and links no lab or CV)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/gsingh36",
+     "sha256": "3d3521f046c9d6ca3304e746435372d242a5219d6e398d9ed47e32fc405e2eee",
+     "quote": "became divisional dean of the School of Computing"
+    }
+   ]
+  }
+ },
+ "Hadi El-Amine": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor, Systems Engineering and Operations Research. The department profile names no students and links no lab or personal site.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cec.gmu.edu/profiles/helamine (CEC profile (live); no lab or personal site linked, no students named)"
+   ]
+  }
+ },
+ "Harry Wechsler": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "CS faculty, now Professor Emeritus. His biosketch counts 29 supervised PhD students without naming them.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~wechsler/ (PI home page, live; links only the biosketch and a book page)",
+    "https://people.cs.gmu.edu/~wechsler/biosketch-wechsler.pdf (biosketch PDF, live; says he 'supervised 29 PhD students', names none)",
+    "https://cs.gmu.edu/people/faculty/emeriti-faculty (CS emeriti list, live 2026-12-25)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.cs.gmu.edu/~wechsler/biosketch-wechsler.pdf",
+     "sha256": "16e9f40a00582dea0eed7b6989c21c46b8dc76e62e388de557476eaf73ad97a3",
+     "quote": "Dr. Wechsler supervised 29 PhD students"
+    }
+   ]
+  }
+ },
+ "Hassan Gomaa": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "CS Professor Emeritus. His only linked pages, including a PhD students list, are on mason.gmu.edu, which our fetcher refuses.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/people/faculty/emeriti-faculty (CS emeriti list, live 2026-12-25; 'Hassan Gomaa, Professor Emeritus'; links only mason.gmu.edu/~hgomaa/)",
+    "http://cs.gmu.edu/directory/detail/15/ (old directory entry, live: 301, not followed)"
+   ]
+  }
+ },
+ "Hua Min": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor, Health Administration and Policy. The profile names no students or lab, and its CV link is behind a university login system.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://publichealth.gmu.edu/profiles/hmin3 (College of Public Health profile (live); no students or lab named. Publication list has '*' author markers with no legend about advising)",
+    "https://mymasonportal.gmu.edu/bbcswebdav/xid-197943420_1 (CV link on the profile, on the university course portal (login system); not fetched)"
+   ]
+  }
+ },
+ "Iosif I. Vaisman": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor and Director, School of Systems Biology. No lab or personal page is linked and the school pages list no advisees.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/iosif-vaisman (COS directory profile, live 2026: Professor, Director of the School of Systems Biology; no personal site, no students)",
+    "https://science.gmu.edu/academics/departments-units/systems-biology (School of Systems Biology page, live 2026: no advisee listing)"
+   ]
+  }
+ },
+ "Ivan Avramovic": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: Associate Professor (Teaching); his CV calls the post a full-time teaching professorship. No lab or students on his page.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~iavramo2/ (homepage, live (last updated Nov 2025): no lab or students)",
+    "https://people.cs.gmu.edu/~iavramo2/cv-gmu.pdf (CV PDF, live: no advising or students section)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.cs.gmu.edu/~iavramo2/cv-gmu.pdf",
+     "sha256": "4c045aa5b26d4972586722b57d4242371b9785b268db59e4f0e53e7058dce90c",
+     "quote": "Full-time teaching professor"
+    }
+   ]
+  }
+ },
+ "J. Mark Pullen": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS professor. His 2018 homepage and full CV have no advising or student section.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20180715120002id_/http://netlab.gmu.edu/mpullen/ (homepage, Wayback 2018: CV summary, no student list)",
+    "https://web.archive.org/web/20180517035527id_/http://netlab.gmu.edu/~mpullen/PullenCV57.pdf (full CV PDF, Wayback 2018: no advising/student section)"
+   ]
+  }
+ },
+ "James H. Jones": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE associate professor. The department profile mentions his students without naming them and links no lab or personal page.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ece.gmu.edu/profiles/jjonesu (ECE profile, live 2026: Associate Professor; no personal site, no student names)"
+   ]
+  }
+ },
+ "Jan Allbeck": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS associate professor and Honors College associate dean. The GAIA lab site is an archive with an empty current PhD list and undated alumni.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~jallbeck/ (homepage, live: links the GAIA lab; no students)",
+    "https://cs.gmu.edu/profiles/jallbeck (CS profile, live: no students)",
+    "https://people.cs.gmu.edu/~gaia/index.html (GAIA lab home, stored: says it is an archive, not updated)",
+    "https://people.cs.gmu.edu/~gaia/people.html (GAIA People page, live: undated list; no years)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.cs.gmu.edu/~gaia/index.html",
+     "sha256": "77332f0771ecd41f13df434c2e22101bc4b09fa4ee78bb73c4e5e5ced4649ff4",
+     "quote": "This website remains as an archive, but is not being updated"
+    }
+   ]
+  }
+ },
+ "Jie Xu": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor, Systems Engineering and Operations Research. His only linked personal site is on mason.gmu.edu, which our fetcher refuses; the profile and news name no lab students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://mason.gmu.edu/~jxu13/ (PI web page: refused by the kit (robots/opt-out/block); not fetched, live or archived)",
+    "https://cec.gmu.edu/profiles/jxu13 (CEC profile: Professor, SEOR; no student names)",
+    "https://cec.gmu.edu/news/2026-11/teaching-ai-expect-unexpected (linked news 2026: no students named)",
+    "https://cec.gmu.edu/news/2026-11/future-city-fellowship-charges-interdisciplinary-student-team (linked news 2026: undergraduate fellowship project team Xu advises (project group, not lab))",
+    "https://cec.gmu.edu/news/2024-08/george-mason-researchers-collaborate-15m-nsf-study-electrify-bus-fleets (linked news 2024: no students named)"
+   ]
+  }
+ },
+ "Jill K. Nelson": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE professor and associate dean. The profile links no lab or personal page; the old profile's archive lookup timed out.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ece.gmu.edu/profiles/jnelson (ECE profile, live 2026: Professor, Associate Dean; no personal site, no student names)",
+    "https://ece.gmu.edu/people/full-time-faculty/jill-k-nelson (old profile: kit wayback 2016-2019 timed out and was stopped; availability lookup returned an error (client timeout), no snapshot)"
+   ]
+  }
+ },
+ "Jim X. Chen": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS professor. His homepage, 2018 and 2022 captures, lists no students and links no people page.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20180330012642id_/http://cs.gmu.edu/~jchen/ (homepage, Wayback 2018: no students, no people link)",
+    "https://web.archive.org/web/20220815125829id_/http://cs.gmu.edu/~jchen/ (homepage, Wayback 2022: no students)"
+   ]
+  }
+ },
+ "Jingyuan Yang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor, Information Systems. The only linked personal page is on mason.gmu.edu, which our fetcher refuses; the catalog entry names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://catalog.gmu.edu/about-mason/faculty/ (GMU catalog faculty list: Assistant Professor of Information Systems and Operations Management, PhD 2018 Rutgers)",
+    "http://mason.gmu.edu/~jyang53/ (PI web page: not fetched; the kit refused mason.gmu.edu in this batch (Jie Xu's page))"
+   ]
+  }
+ },
+ "Jinshan Tang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor, Health Informatics. His personal site is refused by our fetcher (mason.gmu.edu), the linked CV has expired and the profiles name no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://mason.gmu.edu/~jtang25/MyWeb/index.htm (personal site: kit refused (robots / AI opt-out / blocked host); not fetched, live or archived)",
+    "https://hapi.gmu.edu/academics/health-informatics/health-informatics-faculty (HAPI faculty page, live: links only)",
+    "https://publichealth.gmu.edu/profiles/jtang25 (CPH profile, live: biography and publications, no students)",
+    "https://gmuedu-my.sharepoint.com/:b:/g/personal/lprincee_gmu_edu/ERSQLNaXEYpOokCuarUWY4EB2P70sJEP1vNOJSReu55qUA?e=oIGe65 (CV linked from profile: SharePoint says the link has expired)"
+   ]
+  }
+ },
+ "John J. Qu": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "The directory lists him as Instructional Faculty in Geography and Geoinformation Science (teaching track); no students, lab or personal page.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/john-qu (College of Science directory profile, live: research, courses, publications; no students, no personal or lab link)"
+   ],
+   "evidence": [
+    {
+     "url": "https://science.gmu.edu/directory/john-qu",
+     "sha256": "9de92389e339d392a6217cd63c05091ddf3805719adeb2d32fe95f8da1d55eb9",
+     "quote": "Geography & Geoinformation Science Department (Instructional Faculty)"
+    }
+   ]
+  }
+ },
+ "Jonathan Katz": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "At GMU only August 2019 - August 2020. His page and CV list University of Maryland students, none marked GMU.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "http://www.cs.umd.edu/~jkatz/students.html (UMD students page, live: PhD students, postdocs, visitors; none marked GMU)",
+    "http://www.cs.umd.edu/~jkatz/katz-cv.pdf (CV PDF, live: GMU August 2019 - August 2020; student lists name no GMU student)",
+    "http://www.cs.umd.edu/~jkatz/menu.html (UMD site menu, live)",
+    "https://cs.gmu.edu/directory/detail/92/ (GMU directory entry: 404)"
+   ],
+   "evidence": [
+    {
+     "url": "http://www.cs.umd.edu/~jkatz/katz-cv.pdf",
+     "sha256": "3ce454d423b7847e7e3d4066ac4489b3b1912b3316bc6443e0d41c2c3b0d7c00",
+     "quote": "George Mason University August, 2019 – August, 2020"
+    }
+   ]
+  }
+ },
+ "Katherine (Raven) Russell": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Associate Professor (Teaching). Her homepage shows courses and no research group.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/krusselc (CS profile, live: title; no lab or students)",
+    "https://gildir.github.io/ (homepage, live: courses and teaching; no group or students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/krusselc",
+     "sha256": "39482d0a6a6c155ced15f54a2a22e1cfc6b7be894ee2315763334b4a8470a210",
+     "quote": "Associate Professor (Teaching), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Kenneth De Jong": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "CS faculty from 1984, now University Professor Emeritus. The shared EC lab people page was last updated in 2009 and gives no in-window students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20190916000618id_/http://cs.gmu.edu/~kdejong/ (PI home page, Wayback 2019; 'Professor Emeritus')",
+    "https://web.archive.org/web/20170619050657id_/http://www.cs.gmu.edu/%7Ekdejong/dejong_bio.html (biosketch, Wayback 2017; joined GMU 1984, emeritus, heads the EC lab; no students named)",
+    "https://web.archive.org/web/20191119064854id_/http://www.cs.gmu.edu/~eclab (EC lab home; 'Last updated: Wednesday September 10, 2008')",
+    "https://people.cs.gmu.edu/~eclab/people.html (EC lab people (De Jong and Luke), live; 'Last updated: Monday February 9, 2009')",
+    "https://cs.gmu.edu/~kdejong/ (live: 301, not followed)",
+    "https://cs.gmu.edu/people/faculty/emeriti-faculty (CS emeriti list, live 2026-12-25)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.cs.gmu.edu/~eclab/people.html",
+     "sha256": "9307c75c93852d442c510a59d8eae7c579692bd752b0f93c8d9f823284d0ccc3",
+     "quote": "Last updated: Monday February 9, 2009"
+    },
+    {
+     "url": "https://cs.gmu.edu/people/faculty/emeriti-faculty",
+     "sha256": "746e97a83b61b528a3495b3d1047dad6ab8fb17ae730bb3f7dc965bf1e028881",
+     "quote": "De Jong, University Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Kenneth J. Hintz": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE associate professor. His personal site is on mason.gmu.edu (refused); the 2016 profile's theses end in 2010 and the current profile is 404.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "http://mason.gmu.edu/~khintz/ (personal home page: mason.gmu.edu is refused by the kit; not fetched, live or archived)",
+    "https://ece.gmu.edu/people/full-time-faculty/kenneth-j-hintz (ECE profile, live: HTTP 404)",
+    "https://ece.gmu.edu/people (ECE people, live: Hintz not listed)",
+    "https://web.archive.org/web/20160602132657id_/https://ece.gmu.edu/people/full-time-faculty/kenneth-j-hintz (ECE profile, Wayback 2016-06 (one availability lookup after kit wayback timed out): theses table ends 2010; senior design teams; no 2016+ students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160602132657id_/https://ece.gmu.edu/people/full-time-faculty/kenneth-j-hintz",
+     "sha256": "f0f03cb2776525d3c93b57f1cfcefec9280abb8e3bbd6f79f96e4042f6d2f3cd",
+     "quote": "Since 1987 he has been an Associate Professor"
+    }
+   ]
+  }
+ },
+ "Kenton Murray": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Assistant professor arriving fall 2026. His lab's joint roster lists Johns Hopkins students or gives no school; no member is stated to be at GMU.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://kentonmurray.com/ (homepage, live: joins GMU fall 2026 (from Johns Hopkins); no student list)",
+    "https://maieutic-nlp.github.io/website/ (MAIEUTIC lab home, live: GMU and JHU team; lab moving to GMU May 2026)",
+    "https://maieutic-nlp.github.io/website/people/ (MAIEUTIC people page, live: JHU students and alumni; three students with no school stated)"
+   ],
+   "evidence": [
+    {
+     "url": "https://kentonmurray.com/",
+     "sha256": "0eb3617f40e2abfd527b0932446fda89e35aac7053e0365880d62cc0a0cc374e",
+     "quote": "I am moving to George Mason University in the fall"
+    }
+   ]
+  }
+ },
+ "Kevin Andrea": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: his homepage says Assistant Professor (Teaching-Track). No group of his own and no students named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://kevinandrea.github.io (homepage, live: title; affiliated labs (CNS, Robotics); no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://kevinandrea.github.io",
+     "sha256": "ff732be8e38e90cec72bb6ab6e7b2471e5c7834af90d62e2db3b2e2d9100d6bc",
+     "quote": "Assistant Professor (Teaching-Track)"
+    }
+   ]
+  }
+ },
+ "Kim T. Blackwell": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "At GMU from 1996, moved to the University of Iowa in August 2023. No lab people page or student source is linked from the GMU pages.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://krasnow1.gmu.edu/CENlab/BlackwellWebBio.html (GMU bio page (live); education and appointment history, no students, no links)",
+    "https://engineering.uiowa.edu/iowa-engineer-2023/kim-avrama-blackwell-named-deo-roy-j-carver-department-biomedical-engineering (Iowa news: GMU professor of bioengineering moves to Iowa as BME DEO effective 16 Aug 2023)"
+   ],
+   "evidence": [
+    {
+     "url": "https://krasnow1.gmu.edu/CENlab/BlackwellWebBio.html",
+     "sha256": "f4b9da71d590299a91ddece9a212262b524c49a5787ca2da1f7ea0f7247bf140",
+     "quote": "Associate Professor, George Mason University, Institute for Computational Sciences and Informatics, September 1996"
+    }
+   ]
+  }
+ },
+ "Kinga Dobolyi": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track (term) assistant professor at GMU, at George Washington University since fall 2021. Her GMU page lists no students or group.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20171004101633id_/http://cs.gmu.edu/directory/detail/11/ (GMU CS directory, Wayback 2017: \"Kinga Dobolyi Term Assistant Professor\")",
+    "https://web.archive.org/web/20170709220002id_/http://cs.gmu.edu/~kdobolyi/ (GMU home page, Wayback 2017: no students, research group or advising list)",
+    "https://cs.engineering.gwu.edu/kinga-dobolyi (GWU directory page (stored capture): joined GWU fall 2021 after eight years at GMU)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20171004101633id_/http://cs.gmu.edu/directory/detail/11/",
+     "sha256": "7c211688464b3b45c7f49b912a0d37c5f33e8df84fdd5001e74242394d7c6395",
+     "quote": "Kinga Dobolyi Term Assistant Professor"
+    },
+    {
+     "url": null,
+     "sha256": "a1827049a0e9749822e2002828fd6285c4328af462966a32a83f1c87219c5e98",
+     "quote": "joined GWU in the fall of 2021"
+    }
+   ]
+  }
+ },
+ "Konrad J. Wessels": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "GGS associate professor. The directory profile names no students and links no lab page or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/konrad-wessels (College of Science directory profile (live, full text read): research, projects, publications; no students, no lab or CV link)"
+   ]
+  }
+ },
+ "Kuo-Chu Chang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor, Systems Engineering and Operations Research. Faculty page captures name no students; his personal pages are 404 or redirect to unfollowed hosts.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20200222164913id_/http://seor.vse.gmu.edu/faculty/chang.html (SEOR faculty page, Wayback 2020-02: professor; no students; links ~kchang pages)",
+    "https://business.gmu.edu/future-finance-lab/about-lab (Future of Finance Lab page: Chang not mentioned)",
+    "https://idia.gmu.edu/faculty-directory/kuo-chu-chang/ (404)",
+    "https://seor.gmu.edu/~kchang/ (404; kit wayback 2016-2022 found no 200 capture; availability API closest is 2013 (not fetched, before the window))"
+   ]
+  }
+ },
+ "Larry Kerschberg": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "CS Professor Emeritus. His only linked pages are on mason.gmu.edu, which our fetcher refuses.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/people/faculty/emeriti-faculty (CS emeriti list, live 2026-12-25; 'Larry Kerschberg, Professor Emeritus'; links only mason.gmu.edu/~kersch/)",
+    "https://cs.gmu.edu/directory/detail/17/ (old directory entry, live: 404)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/people/faculty/emeriti-faculty",
+     "sha256": "746e97a83b61b528a3495b3d1047dad6ab8fb17ae730bb3f7dc965bf1e028881",
+     "quote": "Larry Kerschberg, Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Liping Di": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "GGS professor and founding director of the CSISS center. The center's student page covers many faculty and names no adviser per student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cloud.csiss.gmu.edu/center/personnel/students/ (CSISS center students page: 6 current PhD students, PhD and MS alumni with years; no adviser per student)",
+    "https://cloud.csiss.gmu.edu/center/personnel/faculty/ (CSISS faculty page: director Di plus associate directors, GMU faculty, affiliate and research faculty)",
+    "https://cloud.csiss.gmu.edu/center/ (CSISS home)",
+    "https://cloud.csiss.gmu.edu/center/category/news/ (CSISS news listing: no student/adviser items)",
+    "https://science.gmu.edu/directory/liping-di (College of Science profile: professor, founding director of CSISS; no students)"
+   ]
+  }
+ },
+ "Maha Shamseddine": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Associate Professor (Teaching). No lab or personal site is linked.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/maha (GMU CS profile, live 2026-12-25: \"Associate Professor (Teaching)\"; no lab or personal site linked)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/maha",
+     "sha256": "16697a49e39b8f70f02ed40646f02230b6755bbb3fdb5b96cc7a3c5ae479afcc",
+     "quote": "Associate Professor (Teaching), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Mark Snyder": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Professor (Teaching) and Associate Chair.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/msnyde14 (GMU CS profile: \"Professor (Teaching) and Associate Chair\")"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/msnyde14",
+     "sha256": "704a9be43ec634ec6450d22aa982b57f8e9d228a4442ba8564afbd87b57b4d7b",
+     "quote": "Professor (Teaching) and Associate Chair"
+    }
+   ]
+  }
+ },
+ "Mary (Missy) Cummings": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor and director of the MARC center (GMU since 2022). No lab roster of her own is linked; MARC is a multi-faculty center with no adviser per student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/cummings (GMU CS profile (no lab link; director of MARC))",
+    "https://cs.gmu.edu/research/centers-and-labs (CS Centers and Labs page (links marc.gmu.edu))",
+    "https://marc.gmu.edu/ (MARC home)",
+    "https://marc.gmu.edu/people (MARC People page 1 (center roster, no per-student adviser))",
+    "https://marc.gmu.edu/research/student-projects (MARC Student Projects (class projects, no adviser named))"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/cummings",
+     "sha256": "e8e0aa2d68a3a4146c83c46cc7df72f8164476760d5ffe588c73d4d9ec3de923",
+     "quote": "director of Mason's Autonomy and Robotics Center"
+    }
+   ]
+  }
+ },
+ "Massimiliano Albanese": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "IST professor, at GMU since 2011. His students pages and institutional sites name no advisees.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://maxalbanese.com/students/students.php (students page, live: assistantship/opportunity information only, no names)",
+    "https://web.archive.org/web/20240719084855id_/https://maxalbanese.com/students/students.php (students page 2024: no names)",
+    "https://maxalbanese.com/ (homepage: at GMU since 2011)",
+    "https://web.archive.org/web/20191015090315id_/https://csis.gmu.edu/albanese/ (old institutional page: no student names)",
+    "https://iseai.gmu.edu/albanese/index.php (institutional site: no student names)",
+    "https://ist.gmu.edu/profiles/malbanes (IST profile: Professor / Tenured)",
+    "https://ist.gmu.edu/news/2026-11/george-mason-researchers-explore-how-ai-can-strengthen-human-decision-making (news: names doctoral student Arka Ghosh as a paper collaborator only)",
+    "https://ist.gmu.edu/people/phd-students (IST PhD directory page 1: no adviser field)"
+   ],
+   "evidence": [
+    {
+     "url": "https://maxalbanese.com/",
+     "sha256": "b4205b55b0e46c5bafc17d7842a5edf91a463097b976f6e3d36ceb0258a57e78",
+     "quote": "joined George Mason University in 2011"
+    }
+   ]
+  }
+ },
+ "Michael Jarret Baume": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of Mathematical Sciences, CS affiliate. Neither the profile nor the archived directory page links a lab or personal site.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/mjarretb (GMU CS profile (no personal or lab link))",
+    "https://web.archive.org/web/20240804031338id_/https://cs.gmu.edu/directory/detail/153/ (old CS directory page, Wayback 2024-08 (no website, no students))"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/mjarretb",
+     "sha256": "2a5432605c92a86c4c1d1017956e8524110c4b30f4ba215024b3df09e161d7b0",
+     "quote": "Assistant Professor, Mathematical Sciences Department"
+    }
+   ]
+  }
+ },
+ "Mihai Boicu": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "IST associate professor. His student lists are on mason.gmu.edu, which our fetcher refuses; other pages name no advisee.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ist.gmu.edu/profiles/mboicu (IST profile: Associate Professor / Tenured; personal site is on mason.gmu.edu (kit refusal))",
+    "https://www.futurefinancelab.org/ (lab link on profile: 301 to an unseen target, not followed)",
+    "https://ist.gmu.edu/news/2025-05/ai4defense-develops-dod-driven-smart-solutions (news: AI4Defense program, no advisees)",
+    "https://ist.gmu.edu/news/2024-10/mini-modules-make-major-impact-george-mason (news: teaching modules; one graduate student quoted as a course taker)"
+   ]
+  }
+ },
+ "Monson Hayes": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE professor and chair (2018 capture); the profile is now 404 and the departure date is not established. No student names were found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20180123202618id_/https://ece.gmu.edu/~hayes/ (PI homepage: Professor and Chair, ECE; no student names)",
+    "https://ece.gmu.edu/~hayes/ (live: 301 to an unseen target, not followed)",
+    "https://ece.gmu.edu/people/full-time-faculty/monson-h-hayes (old profile: 404)",
+    "https://ece.gmu.edu/people/faculty/emeritus-and-retired-faculty (emeritus list: Hayes not on it)"
+   ]
+  }
+ },
+ "Nathalia Peixoto": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE associate professor. Her lab pages have nothing newer than 2015, so their member lists give no in-window rows.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://neural.bioengineering.gmu.edu/ (Neural Engineering Laboratory home (live); newest news May/June 2015)",
+    "https://neural.bioengineering.gmu.edu/people/ (lab people page (live, stale since 2015))",
+    "https://neural.bioengineering.gmu.edu/news/ (lab news (2015 only))",
+    "https://neural.bioengineering.gmu.edu/research-projects/ (project titles only)",
+    "https://ece.gmu.edu/people/full-time-faculty/nathalia-peixoto (old ECE profile, 404)"
+   ]
+  }
+ },
+ "Nicholas Rios": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of Statistics at GMU since August 2022. No student is named on his site or profile; the CV is on Google Drive, which is not read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://sites.google.com/view/nicholas-rios/home (PI homepage (live); started at GMU August 2022; CV is a Google Drive link (not fetched))",
+    "https://sites.google.com/view/nicholas-rios/selected-publications (publications)",
+    "https://sites.google.com/view/nicholas-rios/selected-presentations (presentations)",
+    "https://statistics.gmu.edu/profiles/nrios4 (department profile: Assistant Professor of Statistics)"
+   ],
+   "evidence": [
+    {
+     "url": "https://sites.google.com/view/nicholas-rios/home",
+     "sha256": "a92575aaf18076457ebafb3f3e733ab469177d9597b17b5fb2fceda22ee1c4df",
+     "quote": "Assistant Professor of Statistics at George Mason"
+    }
+   ]
+  }
+ },
+ "Ningshi Yao": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE assistant professor. Her lab site answers HTTP 999; department news gives a group photo caption with names but no roles.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ciaolab.org/member/ (CIAO lab members page: HTTP 999; host not tried again, live or archived)",
+    "https://ece.gmu.edu/profiles/nyao4 (ECE profile: Assistant Professor)",
+    "https://ece.gmu.edu/news/2026-04/ningshi-yao-receives-nsf-career-award-advance-future-cyber-physical-systems (news with a lab group photo caption naming 10 people, no roles)",
+    "https://ece.gmu.edu/news/2026-05/george-mason-students-fly-first-place-no-gps-no-grade-and-almost-no-problems (competition team news (project team, not advising))",
+    "https://ece.gmu.edu/news/2026-08/young-engineers-compete-building-ground-and (outreach news; no student advisee named)",
+    "https://ece.gmu.edu/news/2026-03/george-mason-university-engineering-professor-awarded-office-naval-research-grant (grant news; no students named)",
+    "https://ece.gmu.edu/news/2026-05/electrical-engineering-phd-student-puts-power-students-hands (another PI's student (adviser Liling Huang))"
+   ]
+  }
+ },
+ "Nirup M. Menon": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Information Systems professor. The linked CV answers HTTP 999 and the archived profile names no student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://business.gmu.edu/facultyandresearch/faculty/profile/49/61/ (live profile: 404)",
+    "https://web.archive.org/web/20191015121642id_/http://business.gmu.edu/facultyandresearch/faculty/profile/49/61/ (profile, Wayback 2019-10: Professor and Area Chair, ISOM; no student named)",
+    "https://business.gmu.edu/media/com_managedlists/49/Nirup.Menon.CV.pdf (CV linked from the profile: HTTP 999; not tried again, live or archived)"
+   ]
+  }
+ },
+ "Olga Gkountouna": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor, Computational and Data Sciences. The directory profile links no lab page or CV and names no student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/olga-gkountouna (College of Science directory profile; no student, lab or personal site link)"
+   ],
+   "evidence": [
+    {
+     "url": "https://science.gmu.edu/directory/olga-gkountouna",
+     "sha256": "f872feceb89fc18c39c1a2849f38ebfd5a5defa4e846607b4d9e3f2ed369ccef",
+     "quote": "tenure-track Assistant Professor at the Department of Computational and Data Sciences"
+    }
+   ]
+  }
+ },
+ "Parastoo Kamranfar": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Assistant Professor (Teaching).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/pkamranf (GMU CS profile: \"Assistant Professor (Teaching)\")",
+    "https://cs.gmu.edu/people/faculty?page=2 (CS faculty list page 3)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/pkamranf",
+     "sha256": "7ee5c770acd5c59415ff2641d1676ea8d9f35addf0e4e24496b497a1517b2790",
+     "quote": "Assistant Professor (Teaching), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Paul Houser": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "GGS professor, at GMU since 2005. The directory profile links no lab or personal site and names no student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/paul-houser (College of Science directory profile; no student, lab or personal site link)"
+   ],
+   "evidence": [
+    {
+     "url": "https://science.gmu.edu/directory/paul-houser",
+     "sha256": "af629fe232865d9b8ffda492bf3f10d6ab577aca09d0588a719f1e626084a052",
+     "quote": "In 2005, he joined the George Mason University"
+    }
+   ]
+  }
+ },
+ "Pearl Wang": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "CS Associate Professor Emerita. Her 2019 home page names no students, group or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.archive.org/web/20191211163101id_/https://cs.gmu.edu/~pwang/ (PI home page, Wayback 2019 (Associate Professor, CS; Spring 2019 teaching); no students, group or CV link)",
+    "https://cs.gmu.edu/people/faculty/emeriti-faculty (CS emeriti list, live 2026-12-25: 'Pearl Wang, Associate Professor Emerita')"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/people/faculty/emeriti-faculty",
+     "sha256": "746e97a83b61b528a3495b3d1047dad6ab8fb17ae730bb3f7dc965bf1e028881",
+     "quote": "Pearl Wang, Associate Professor Emerita"
+    }
+   ]
+  }
+ },
+ "Qi Wei": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Bioengineering associate professor with a courtesy CS appointment. The profile says she leads the Biomechanics lab but links no lab page.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/qwei2 (GMU CS affiliate profile (Bioengineering; leads the Biomechanics lab; no lab link))"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/qwei2",
+     "sha256": "264a4605fa42271a9d860e4d18a7b39e16805417de1361f3531d2a175cf8545e",
+     "quote": "Qi Wei leads the Biomechanics lab"
+    }
+   ]
+  }
+ },
+ "Ruixin Yang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "GGS associate professor. The profile names no students and links no lab, personal page or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/ruixin-yang (College of Science profile: Associate Professor, GGS; names no students, links no personal or lab page)"
+   ]
+  }
+ },
+ "Sapna Gambhir": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Associate Professor (Teaching).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/sgambhi (GMU CS profile, live 2026-12-25)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/sgambhi",
+     "sha256": "c518b6c6fb9b6898fc4f01d0c144372c5dca42afddd2d2ee5af5d07d0bcd69b1",
+     "quote": "Associate Professor (Teaching), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Sean Luke": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS professor at GMU since 2000. His pages have no student list; the EC lab page was last updated in 2008-2009 and the robotics lab roster names no adviser per student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~sean/ (home page, live 2026-12-25 (no students link))",
+    "https://web.archive.org/web/20171113094123id_/http://cs.gmu.edu/~sean/ (home page (old address), Wayback Nov 2017 (no students link))",
+    "https://people.cs.gmu.edu/~sean/papers/ (publications list, live (no thesis/adviser entries))",
+    "https://cs.gmu.edu/profiles/sean (GMU profile, live (head of Autonomous Robotics Lab))",
+    "https://people.cs.gmu.edu/robotics/pmwiki.php/Main/People (Autonomous Robotics Lab people, live: 16 faculty, no per-student adviser)",
+    "https://people.cs.gmu.edu/~eclab/ (Evolutionary Computation Lab home, live (multi-faculty, last updated 2008))"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/sean",
+     "sha256": "67fec1bdde17df2fff8e90b38bc7e5dbb9b4c0ccfe7aeb43b622cbea63c47b89",
+     "quote": "Luke has taught at George Mason University since 2000"
+    },
+    {
+     "url": "https://people.cs.gmu.edu/~eclab/",
+     "sha256": "b98fe194981590187883edee1d2c0e2eb4b872b040297b2f609d57f461c49191",
+     "quote": "Last updated: Wednesday September 10, 2008"
+    }
+   ]
+  }
+ },
+ "Setareh Rafatirad": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Term (teaching-track) faculty for the whole GMU period, 2013-2020, now at UC Davis. Her CV names no GMU advisees.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://web.cs.ucdavis.edu/~srafatir/ (UC Davis home page: now at UC Davis)",
+    "https://web.cs.ucdavis.edu/~srafatir/pages/documents/CV.pdf (CV: GMU term professor 2013-2020, UC Davis from November 2020; no named GMU advisee list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.cs.ucdavis.edu/~srafatir/pages/documents/CV.pdf",
+     "sha256": "de049ca94365ca6662bdab7931a39c6ee05b825dcea56e8005f72e4fc7d015af",
+     "quote": "Assistant Term Professor, Department of Information"
+    }
+   ]
+  }
+ },
+ "Shun Ye": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor, Information Systems. The business school profile is refused by our fetcher; the catalog entry is the only page read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://catalog.gmu.edu/about-mason/faculty/ (University catalog faculty list: 'Ye, Shun, Associate Professor of Information Systems and Operations Management.')"
+   ]
+  }
+ },
+ "Shuochao Yao": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "CS assistant professor. His home, news and publications pages only invite prospective students and give no student roles.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://yscacaca.github.io/ (home page, live 2026-12-25)",
+    "https://yscacaca.github.io/news/ (news page, live)",
+    "https://yscacaca.github.io/publications/ (publications, live)",
+    "https://web.archive.org/web/20231027214919id_/https://yscacaca.github.io/ (home page, Wayback Oct 2023)"
+   ],
+   "evidence": [
+    {
+     "url": "https://yscacaca.github.io/",
+     "sha256": "8c72bc551c097b27375fd12c12137194f0ef9f39c2795d0369176e352ce0d5df",
+     "quote": "Shuochao Yao is an Assistant Professor of Computer Science"
+    }
+   ]
+  }
+ },
+ "Simin Chen": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "New assistant professor (postdoc at Columbia from September 2024). His site invites students to join but lists no members; the CV mentees are from other schools.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://siminchen.site/ (PI home page, live 2026-12-25)",
+    "https://siminchen.site/uploads/MyCV.pdf (CV, live 2026-12-25 (pre-GMU))"
+   ],
+   "evidence": [
+    {
+     "url": "https://siminchen.site/",
+     "sha256": "a89d085f3ca2c3b1932130064a706a8b4095252e7125d77b1956848a71b4df13",
+     "quote": "Assistant Professor in the Computer Science Department at George Mason University"
+    },
+    {
+     "url": "https://siminchen.site/uploads/MyCV.pdf",
+     "sha256": "e96878934d3303b0976b37e5083beb039cf284284f5c4994d38b3cd3b7584766",
+     "quote": "Sep. 2024 – Postdoc Researcher Columbia University"
+    }
+   ]
+  }
+ },
+ "Song Min Kim": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "At GMU August 2016 - January 2019, now at KAIST. No page names a student advised in the GMU period.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://sites.google.com/view/songminkim (PI home page (KAIST), live 2026-12-25; no people list)",
+    "https://smile.kaist.ac.kr/members (KAIST SMILE members and alumni, live 2026-12-25)",
+    "https://web.archive.org/web/20171021161107id_/https://cs.gmu.edu/directory/detail/63/ (GMU CS directory entry, Wayback 2017)",
+    "https://web.archive.org/web/20170709222449id_/http://cs.gmu.edu/~song/ (GMU home page cs.gmu.edu/~song/, Wayback 2017 (availability API: the capture closest to 2019); no students listed)"
+   ],
+   "evidence": [
+    {
+     "url": "https://sites.google.com/view/songminkim",
+     "sha256": "5b8e0c28105e34522fde1dbba596ecc31cd4296149e3c367dcd329181e9644e6",
+     "quote": "Aug. 2016 - Jan. 2019: Assistant Professor, Computer Science, George Mason University"
+    }
+   ]
+  }
+ },
+ "Sushil Jajodia": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Distinguished University Professor. His students page, live and 2017, is an undated list of PhD graduates with no current students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://csis.gmu.edu/jajodia/ (home page: Distinguished University Professor, founding director of CSIS; links the students page)",
+    "https://csis.gmu.edu/jajodia/students.html (undated PhD graduates list (names with employers); no current students)",
+    "https://web.archive.org/web/20171218101348id_/http://csis.gmu.edu:80/jajodia/students.html (Wayback 2017 capture: same undated graduates list; no current students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://csis.gmu.edu/jajodia/",
+     "sha256": "1b51b677f0e5087dac5e1c6b359ab0dd48d846309ae73731ec1d4ac35b4db7c9",
+     "quote": "Dr. Jajodia has supervised 27 doctoral dissertations"
+    }
+   ]
+  }
+ },
+ "Tamara Maddox": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Professor (Teaching).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/tmaddox (GMU CS profile, live 2026-12-25)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/tmaddox",
+     "sha256": "90e31da5f310069b7bd1f498e2e3b79b2667e1b60771331d34984c4e6af2efbc",
+     "quote": "Professor (Teaching), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Thema Monroe-White": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate professor, Schar School and CS. No personal or lab page with students is linked from the profile.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/tmonroew (GMU CS profile, live 2026-12-25; no students, lab or group page linked)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/tmonroew",
+     "sha256": "de6c3c9a403ca4e3503e1aa0eb7219452ef099f42055838e2d4d9fa4fbc34b02",
+     "quote": "associate professor of artificial intelligence and innovation policy"
+    }
+   ]
+  }
+ },
+ "Wassim Itani": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Teaching-track: CS profile title is Professor (Teaching).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://cs.gmu.edu/profiles/wassims (GMU CS profile, live 2026-12-25)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cs.gmu.edu/profiles/wassims",
+     "sha256": "c72d3dcafbe6ed0b4e10012decc167a193bfc2d023eb39c930cdadf188e601ab",
+     "quote": "Professor (Teaching), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Wenying Ji": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor, Civil, Environmental and Infrastructure Engineering. The only personal page is on mason.gmu.edu, which our fetcher refuses.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://catalog.gmu.edu/about-mason/faculty/ (university catalog faculty list, live: title only)"
+   ]
+  }
+ },
+ "William G. Kennedy": {
+  "students": {
+   "code": "no_advising_role",
+   "why": "Term-teaching associate professor in Computational and Data Sciences since 2018 (research faculty before). No student list on his lab site.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://science.gmu.edu/directory/william-kennedy (directory profile, live: Associate Professor, CDS (Instructional Faculty))",
+    "https://science.gmu.edu/media/205 (CV (July 2019) from the profile: 'Associate Professor (Term Teaching)')",
+    "http://www.MLLab.com (personal lab site, live (updated Aug 2026): no student list)",
+    "http://www.mllab.com/Kennedy-CV.pdf (CV (May 2024): 'Associate Professor (Term)'; committees, one PhD co-direction, MAIS chairs)"
+   ],
+   "evidence": [
+    {
+     "url": "https://science.gmu.edu/media/205",
+     "sha256": "558e9c4c408ffc38acc1a837480424d9752d71a4837abe7890231391573faec9",
+     "quote": "Associate Professor (Term Teaching)"
+    }
+   ]
+  }
+ },
+ "Xiaonan Guo": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "IST assistant professor. The only linked personal page is on mason.gmu.edu, which our fetcher refuses; the IST PhD list does not name Guo.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ist.gmu.edu/profiles/xguo8 (live IST profile: Assistant Professor / tenure-track, IST; only personal link is mason.gmu.edu (kit refusal, not fetched); no students named)",
+    "https://ist.gmu.edu/people/phd-students (live IST PhD students page: no mention of Guo)"
+   ]
+  }
+ },
+ "Xinyuan (Frank) Wang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "CS associate professor. His homepage, last updated December 2016, has no student list.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://people.cs.gmu.edu/~xwangc/ (PI homepage, live 2026-12-25; 'Last update: December, 2016'; no student list)",
+    "https://cs.gmu.edu/profiles/xwangc (department profile, live: no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.cs.gmu.edu/~xwangc/",
+     "sha256": "f1086198462081f9d3d617d16e9c98b8e14badd81bfe4740d75cd50206cecf16",
+     "quote": "Last update: December, 2016"
+    }
+   ]
+  }
+ },
+ "Xuan Wang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE assistant professor. The personal site is on mason.gmu.edu, which our fetcher refuses; profile and news name no advisees.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ece.gmu.edu/profiles/xwang64 (live ECE profile: Assistant Professor, ECE; only personal site is mason.gmu.edu (kit refusal, not fetched))",
+    "https://ece.gmu.edu/news/2024-03/teaching-humans-play-safe (news; no students named)",
+    "https://ece.gmu.edu/news/2024-11/george-mason-robotics-team-showcases-nine-pioneering-studies-international-conference (news; paper author lists only, no advisee roles)",
+    "https://ece.gmu.edu/news/2025-02/multidisciplinary-team-pioneers-ai-algorithms-robot-navigation (news; no students named)",
+    "https://ece.gmu.edu/news/2026-07/career-robot-learning (news; no students named)"
+   ]
+  }
+ },
+ "Xue Chen": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "At GMU August 2020 - July 2021 only, now at USTC. His USTC student tab is empty.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://faculty.ustc.edu.cn/CHENXUE/en/index.htm (PI's USTC page, live: GMU assistant professor 2020.8-2021.7; no GMU students)",
+    "https://faculty.ustc.edu.cn/CHENXUE/en/xsxx/272614/list/index.htm (Student Information tab: total 0)"
+   ],
+   "evidence": [
+    {
+     "url": "https://faculty.ustc.edu.cn/CHENXUE/en/index.htm",
+     "sha256": "072eaa1fd7ec7a35b6c6e1f98649c2276608381d40328c110b874859a1a825e0",
+     "quote": "2020.82021.7"
+    },
+    {
+     "url": "https://faculty.ustc.edu.cn/CHENXUE/en/xsxx/272614/list/index.htm",
+     "sha256": "1b5983be40cc05a2860d43660f37b56efd5e3208265da77429e4b845734ca3dc",
+     "quote": "Student Information total0"
+    }
+   ]
+  }
+ },
+ "Ye Diana Wang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "IST associate professor (2019 listing). She is not on the current IST faculty or PhD student pages and no website is linked; departure date not established.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ist.gmu.edu/people/faculty (live IST primary faculty page 1; no Wang)",
+    "https://ist.gmu.edu/people/faculty?page=4 (live IST faculty last page (Uzuner to Zampieri); no Y. Diana Wang listed)",
+    "https://ist.gmu.edu/people/phd-students (live IST PhD students page 1; no advisers named)"
+   ]
+  }
+ },
+ "Zhisheng Yan": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "IST associate professor leading the MEDIA Lab. The lab site is on mason.gmu.edu, which our fetcher refuses; news items name no advisees.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "mason.gmu.edu (personal and lab pages) is refused by our fetcher and the MARS thesis repository is refused, so neither is read, live or archived; hosts that fail TLS are not read live or archived",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6g-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, directory and catalog pages",
+    "https://ist.gmu.edu/profiles/zyan4 (live IST profile: Associate Professor, leads the MEDIA Lab; only site is mason.gmu.edu (kit refusal))",
+    "https://ist.gmu.edu/news/2026-04/saying-yes-propelled-it-student-academic-professional-success (news on a BAM undergraduate; Yan quoted as associate chair, not as adviser)",
+    "https://ist.gmu.edu/news/2022-10/zhisheng-yan-nabs-best-student-paper-award (news; no students named)",
+    "https://ist.gmu.edu/news/2022-11/zhisheng-yan-nabs-best-student-paper-award (news (same item); no students named)",
+    "https://ist.gmu.edu/news/2023-04/four-cec-faculty-members-win-presidential-faculty-excellence-awards (faculty award news; no students)",
+    "https://ist.gmu.edu/people/phd-students (IST PhD students page 1; no advisers named)"
    ]
   }
  }
