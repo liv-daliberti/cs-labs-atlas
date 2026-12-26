@@ -69,3 +69,10 @@ Export every published school in one call: the install replaces the whole folder
   - `link` writes only the source page, with no image;
   - `thumbnail` also writes a 320 px copy for the site to serve, credited and linked to its source page. The owner approved this for the site on 2026-12-25, with the source link and removal on request. Papers stay under D-0012.
 - **Removal:** when a PI asks, record `opt_out`. The stored bytes are deleted, and later collections and exports skip that person.
+
+## Selection rules added after the first schools were reviewed
+
+- An image whose text names another PI of the school is never proposed, even when it also names this PI (group strips and event photos).
+- A long, news-like caption ranks below any plain portrait.
+- When the image link on a stored page is gone (404 or 410), the PI's own page is read once more, live, and its current links are tried. A 403 is a refusal and is not retried.
+- An image rejected with a note that starts with `placeholder` is refused for every PI of that school.

@@ -18,6 +18,7 @@ COLLEAGUES = {('brenda', 'rubenstein')}
     ('', 'kamara.jpg', 'pi_homepage', 'surname'),
     ('me', 'img1.jpg', 'pi_homepage', 'portrait_word_on_own_page'),
     ('', 'seny.jpeg', 'school_profile', 'first_name_on_own_page'),
+    ('Ana B. Roe and Seny Kamara pose with their framed award', 'x.jpg', 'school_profile', 'full_name_in_long_text'),
 ])
 def test_page_words_tie_an_image_to_the_pi(text, filename, kind, why):
     points, got = H.score(text, filename, KEYS, kind, COLLEAGUES)
@@ -27,6 +28,7 @@ def test_page_words_tie_an_image_to_the_pi(text, filename, kind, why):
 @pytest.mark.parametrize('text, filename, kind', [
     ('Headshot of Brenda Rubenstein', 'brenda%20rubenstein_0.jpg', 'school_profile'),   # Brown pilot: a colleague's photo on the PI's profile
     ('', 'brenda-rubenstein-headshot.jpg', 'school_profile'),
+    ('Headshots of Brenda Rubenstein and Seny Kamara.', '2-people.jpg', 'school_profile'),   # JHU: one strip on several profiles
     ('Portrait of Somebody Unlisted', 'photo.jpg', 'pi_homepage'),
     ('', 'headshot.jpg', 'lab_site'),            # whose headshot? the whole group is on this page
     ('', 'kamara.jpg', 'department_listing'),    # a listing needs the full name
@@ -143,6 +145,38 @@ def test_a_silent_host_is_asked_once_per_run(case, monkeypatch):
             asked.append(url)
     monkeypatch.setattr(H, 'DEAD', set())
     assert [H.get_live(Web, c, f'https://dead.edu/{i}.jpg') for i in range(3)] == [(None, 'http_-1')] * 3 and len(asked) == 1
+
+
+def test_a_placeholder_is_refused_for_everybody(case):
+    decide(case, 'reject', note='wrong person')
+    c = H.connect('u')
+    assert H.rejected(c, 'Seny Kamara') == {case} and not H.rejected(c, 'No Photo')
+    decide(case, 'reject', note='placeholder silhouette')
+    assert H.rejected(c, 'No Photo') == {case}
+    assert not H.candidates([('<img src="profile-default.jpg" alt="Profile Image">', 'https://x.edu/kamara', 'school_profile', 's')], KEYS)
+
+
+def test_a_plain_portrait_beats_a_news_picture():
+    html = '<img src="news.jpg" alt="Seny Kamara receiving an award certificate from Marco Livesu"><img src="kamara.jpg">'
+    assert [c['url'][-10:] for c in H.candidates([(html, 'https://x.edu/kamara', 'school_profile', 's')], KEYS)] == ['kamara.jpg', '.edu/news.jpg'[-10:]]
+
+
+def test_an_expired_image_link_is_read_again_from_the_live_page(case, monkeypatch):
+    class Stored:
+        def get(self, sha):
+            return '<img src="/signed/old/kamara.jpg">'
+    asked = []
+
+    def live(W, c, url, retry=False):
+        asked.append(url)
+        return {'https://x.edu/kamara': (b'<img src="/signed/new/kamara.jpg">', 'ok'), 'https://x.edu/signed/new/kamara.jpg': (b'img', 'ok')}.get(url, (None, 'http_404'))
+    monkeypatch.setattr(H, 'get_live', live)
+    monkeypatch.setattr(H, 'measure', lambda b: ('jpeg', 300, 300))
+    site = dict(url='https://x.edu/kamara', sha256='s', kind='school_profile')
+    c = H.connect('u')
+    c.execute('create table live (url text, sha256 text, raw_zlib blob)')
+    status, detail = H.collect_one(c, type('W', (), {})(), {'pi': 'Seny Kamara'}, site, Stored(), ())
+    assert status == 'proposed' and detail['photo']['url'].endswith('/new/kamara.jpg') and asked.count('https://x.edu/kamara') == 1
 
 
 @pytest.mark.skipif(not shutil.which('convert'), reason='ImageMagick not installed')

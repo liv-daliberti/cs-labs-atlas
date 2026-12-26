@@ -32,11 +32,10 @@ import urllib.parse
 import zlib
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import atlas_paths as P  # noqa: E402
+import atlas_paths as P
 
 HINT = re.compile(r'head-?_?shot|portrait|profile|photo|avatar|selfie|(?<![a-z])(?:me|face|pic|picture|bio|faculty)(?![a-z])', re.I)
-NOT_PORTRAIT = re.compile(r'logo|icon|sprite|banner|favicon|pixel|badge|spinner|tracking|header|footer|button|arrow|qr-?code|/flags?/|placeholder|default[-_]?(?:user|avatar|profile|image)|silhouette', re.I)
+NOT_PORTRAIT = re.compile(r'logo|icon|sprite|banner|favicon|pixel|badge|spinner|tracking|header|footer|button|arrow|qr-?code|/flags?/|placeholder|default[-_]?(?:user|avatar|profile|image)|(?:user|avatar|profile|image|person)[-_]default|silhouette', re.I)
 GENERIC_ALT = set('''a an and the of for to my me i photo photograph picture pic image img headshot head shot portrait profile user avatar face bio
 faculty professor prof dr phd thumbnail icon self selfie by in at on is with alt missing not available small large square cropped copy final web new
 personal homepage home page jpg jpeg png gif webp'''.split())
@@ -86,16 +85,23 @@ def has(tokens, part):
     return part in tokens or (len(part) >= 4 and any(part in t for t in tokens))
 
 
+NEWS_WORDS = 14
+COMPANY = re.compile(r"\b(?:and|with|from|&)\s+[A-Z][\w'-]+\s+(?:[A-Z]\.\s+)?[A-Z][a-z]+")
+
+
 def score(text, filename, keys, page_kind, others=()):
     """(points, why) of one image for one PI; 0 = never propose. text = alt/title/caption; others = colleagues' (first, last)."""
     t, f = words(text), words(filename)
     own = page_kind in OWN
     full_text = any(a in t and b in t for a, b in keys)
     full_file = any(has(f, a) and has(f, b) for a, b in keys)
-    # text that names a colleague and not this PI, whatever the file is called
-    if not full_text and any(a != b and ((a in t and b in t) or (a in f and b in f)) for a, b in others if (a, b) not in keys):
+    # names a colleague: another person's portrait, or a shot of several people
+    if any(a != b and ((a in t and b in t) or (a in f and b in f)) for a, b in others if (a, b) not in keys):
         return 0, 'names_another_person'
     if full_text:
+        # a sentence about an event is a worse bet than any plain portrait
+        if len(t) > NEWS_WORDS or COMPANY.search(text):
+            return 45, 'full_name_in_long_text'
         return 100, 'full_name_in_text'
     if full_file:
         return 90, 'full_name_in_file_name'
@@ -357,7 +363,8 @@ def opted_out(c):
 
 
 def rejected(c, pi):
-    return {r[0] for r in c.execute("select sha256 from decisions where pi=? and decision='reject'", (pi,))}
+    """Images refused for this PI, and any the school uses as a stand-in for everybody (note starts with "placeholder")."""
+    return {r[0] for r in c.execute("select sha256 from decisions where decision='reject' and (pi=? or note like 'placeholder%')", (pi,))}
 
 
 def collect_one(c, W, pi, site, pages, others, wayback=False, retry=False):
@@ -374,11 +381,42 @@ def collect_one(c, W, pi, site, pages, others, wayback=False, retry=False):
     detail = dict(pages_recorded=len(refs), pages_read=[dict(url=u, kind=k, sha256=s) for _, u, k, s in read], tried=[])
     if not read:
         return 'no_stored_page', detail
-    cands = candidates(read, name_keys([pi['pi'], *(pi.get('names') or [])]), others)
+    keys = name_keys([pi['pi'], *(pi.get('names') or [])])
+    cands = candidates(read, keys, others)
     detail['candidates'] = len(cands)
     no = rejected(c, pi['pi'])
+    photo, failed, refused = try_images(c, W, cands[:TRIES], no, detail, wayback, retry)
+    stale = {t['url'] for t in detail['tried'] if t['result'] in ('http_404', 'http_410')}
+    fresh = {}
+    for page in dict.fromkeys(x['page'] for x in cands if x['url'] in stale and x['page_kind'] in OWN and not photo):
+        # the stored page is older than its image links (EPFL signs them for a week): read the PI's own page again, once
+        body, _ = get_live(W, c, original(page)[0], True)
+        if body:
+            kind = next(k for _, u, k, _ in read if u == page)
+            fresh[page] = (body, original(page)[0], kind, hashlib.sha256(body).hexdigest())
+        if len(fresh) == 2:
+            break
+    if fresh:
+        detail['pages_read_again'] = [dict(url=u, kind=k, sha256=x) for _, u, k, x in fresh.values()]
+        seen = {t['url'] for t in detail['tried']}
+        new = [x for x in candidates(list(fresh.values()), keys, others) if x['url'] not in seen]
+        photo, f2, r2 = try_images(c, W, new[:TRIES], no, detail, wayback, retry)
+        # a link the live page no longer shows is replaced by what it shows now
+        failed, refused = (f2, r2) if new else (failed, refused)
+    if photo:
+        detail['photo'] = photo
+        return 'proposed', detail
+    if own and not any(k not in LISTING for *_, k, _ in read):
+        failed = True   # only a listing could be read, not the PI's own page
+    if failed or refused:   # a candidate nobody could look at is not an absence
+        return ('fetch_failed' if failed else 'robots_or_host_refusal'), detail
+    return 'no_photo_on_checked_pages', detail
+
+
+def try_images(c, W, cands, no, detail, wayback, retry):
+    """(photo or None, failed, refused): the first image that opens, looks like a portrait and was not rejected."""
     failed = refused = False
-    for cand in cands[:TRIES]:
+    for cand in cands:
         if W is None:
             detail['tried'].append(dict(url=cand['url'], why=cand['why'], result='offline'))
             failed = True
@@ -395,15 +433,10 @@ def collect_one(c, W, pi, site, pages, others, wayback=False, retry=False):
             c.execute('insert or ignore into images values (?,?,?,?,?,?)', (sha, *m, len(body), body))
             if W is not None:   # one copy of the bytes is enough
                 c.execute('update live set raw_zlib=null where sha256=?', (sha,))
-            detail['photo'] = dict(cand, sha256=sha, format=m[0], width=m[1], height=m[2], fetched_at=now(), licence='not_stated')
-            return 'proposed', detail
+            return dict(cand, sha256=sha, format=m[0], width=m[1], height=m[2], fetched_at=now(), licence='not_stated'), False, False
         refused |= result == 'robots_or_host_refusal'
         failed |= result not in LOOKED_AT and result != 'robots_or_host_refusal'
-    if own and not any(k not in LISTING for *_, k, _ in read):
-        failed = True   # only a listing could be read, not the PI's own page
-    if failed or refused:   # a candidate nobody could look at is not an absence
-        return ('fetch_failed' if failed else 'robots_or_host_refusal'), detail
-    return 'no_photo_on_checked_pages', detail
+    return None, failed, refused
 
 
 def collect(school, only=None, limit=None, offline=False, wayback=False, retry=False, again=False):
