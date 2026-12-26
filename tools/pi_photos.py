@@ -73,6 +73,27 @@ def name_keys(names):
     return list(dict.fromkeys(out))
 
 
+def given(first):
+    """An initial is not a first name: CHAN, C H fits every Chan of a department (CityU). A CJK character is a name."""
+    return len(first) > 1 or not first.isascii()
+
+
+def without(tokens, keys):
+    """The words left after one occurrence of the PI's own first and last name."""
+    for a, b in keys:
+        if a in tokens and b in tokens:
+            left = list(tokens)
+            for x in {a, b}:
+                left[left.index(x)] = ''
+            return left
+    return tokens
+
+
+def near(tokens, a, b):
+    """First and last name within three words of each other, in either order."""
+    return any(abs(i - j) <= 3 for i, x in enumerate(tokens) if x == a for j, y in enumerate(tokens) if y == b)
+
+
 def original(url):
     """(original url, Wayback timestamp or None)."""
     m = WAYBACK.match(url or '')
@@ -91,11 +112,16 @@ COMPANY = re.compile(r"\b(?:and|with|from|&)\s+[A-Z][\w'-]+\s+(?:[A-Z]\.\s+)?[A-
 def score(text, filename, keys, page_kind, others=()):
     """(points, why) of one image for one PI; 0 = never propose. text = alt/title/caption; others = colleagues' (first, last)."""
     t, f = words(text), words(filename)
+    others = [k for k in others if given(k[0])]
+    # a PI known only by initials (R. Sekar) keeps them, unless a colleague has the same last name
+    named = [k for k in keys if given(k[0])] or [k for k in keys if not any(b == k[1] for _, b in others)]
     own = page_kind in OWN
-    full_text = any(a in t and b in t for a, b in keys)
-    full_file = any(has(f, a) and has(f, b) for a, b in keys)
+    full_text = any(a in t and b in t for a, b in named)
+    full_file = any(has(f, a) and has(f, b) for a, b in named)
     # names a colleague: another person's portrait, or a shot of several people
-    if any(a != b and ((a in t and b in t) or (a in f and b in f)) for a, b in others if (a, b) not in keys):
+    # (the PI's own words do not count twice: Leong Wei Lin is not the colleague Wei Lin)
+    rest_t, rest_f = without(t, named), without(f, named)
+    if any(a != b and (near(rest_t, a, b) or near(rest_f, a, b)) for a, b in others if (a, b) not in keys):
         return 0, 'names_another_person'
     if full_text:
         # a sentence about an event is a worse bet than any plain portrait
@@ -107,7 +133,7 @@ def score(text, filename, keys, page_kind, others=()):
     if page_kind in LISTING:
         return 0, 'listing_image_without_full_name'
     last = any(b in t or has(f, b) for _, b in keys)
-    first = any(a in t or a in f for a, _ in keys)
+    first = any(a in t or a in f for a, _ in named)
     unknown = [x for x in t if x not in GENERIC_ALT and len(x) > 1 and not any(x in k for k in keys)]
     if unknown and not last and not first:
         return 0, 'text_about_something_else'
@@ -157,7 +183,7 @@ def name_links(html, page_url, keys):
     found = {}
     for text, href in pairs:
         w = words(text)
-        if len(w) > 12 or not any(a in w and b in w for a, b in keys):
+        if len(w) > 12 or not any(given(a) and a in w and b in w for a, b in keys):
             continue
         try:
             url, stamp = original(urllib.parse.urldefrag(urllib.parse.urljoin(base, href.strip()))[0])

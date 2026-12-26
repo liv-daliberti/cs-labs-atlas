@@ -192,6 +192,19 @@ def test_an_unnamed_picture_shown_for_a_colleague_too_is_not_proposed(case, monk
     assert H.collect_one(c, object(), {'pi': 'Seny Kamara'}, site, page, ())[0] == 'no_photo_on_checked_pages'
 
 
+def test_initials_do_not_make_a_full_name():
+    keys = H.name_keys(['Katie K H Chan', 'K H Chan'])
+    assert H.score('Prof. CHAN, C H', 'chchan_1.jpg', keys, 'department_listing')[0] == 0
+    assert H.score('Prof. Katie Chan', 'x.jpg', keys, 'department_listing')[1] == 'full_name_in_text'
+
+
+def test_the_pis_own_words_are_not_a_colleague_and_initials_only_names_still_work():
+    assert H.score('Leong Wei Lin', 'x.png', H.name_keys(['Wei Lin LEONG']), 'department_listing', {('wei', 'lin')})[0] == 100
+    keys = H.name_keys(['R. Sekar'])
+    assert H.score('R. Sekar portrait', 'x.jpg', keys, 'department_listing', COLLEAGUES)[0] == 100
+    assert H.score('R. Sekar portrait', 'x.jpg', keys, 'department_listing', {('uma', 'sekar')})[0] == 0
+
+
 def test_a_plain_portrait_beats_a_news_picture():
     html = '<img src="news.jpg" alt="Seny Kamara receiving an award certificate from Marco Livesu"><img src="kamara.jpg">'
     assert [c['url'][-10:] for c in H.candidates([(html, 'https://x.edu/kamara', 'school_profile', 's')], KEYS)] == ['kamara.jpg', '.edu/news.jpg'[-10:]]
