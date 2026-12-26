@@ -67,8 +67,12 @@ def name_keys(names):
     for n in names:
         w = words(re.sub(r'\([^)]*\)|\[[^\]]*\]|"[^"]*"', ' ', n))
         if len(w) >= 2:
-            first = next((x for x in w[:-1] if len(x) > 1), w[0])
-            out.append((first, w[-1]))
+            first, last = next((x for x in w[:-1] if len(x) > 1), w[0]), w[-1]
+            if not given(last):   # surname first: CHAN, Katie K H is (katie, chan); (chan, h) would fit CHAN, Rosa H M (CityU)
+                full = [x for x in w if given(x)]
+                if full:
+                    first, last = full[1] if len(full) > 1 else next(x for x in w if not given(x)), full[0]
+            out.append((first, last))
         elif w:
             out.append((w[0], w[0]))
     return list(dict.fromkeys(out))

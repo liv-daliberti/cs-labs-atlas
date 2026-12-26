@@ -199,6 +199,10 @@ def test_initials_do_not_make_a_full_name():
 
 
 def test_the_pis_own_words_are_not_a_colleague_and_initials_only_names_still_work():
+    # surname first with initials last: the surname plus one shared initial is not a name (CityU)
+    assert H.name_keys(['CHAN, Katie K H', 'CHAN, C H']) == [('katie', 'chan'), ('c', 'chan')]
+    assert H.score('Prof. CHAN, Rosa H M', 'rosachan.jpg', H.name_keys(['Katie K H Chan', 'CHAN, Katie K H']), 'department_listing')[0] == 0
+    assert H.score('Prof. WONG, Alex M H', 'wong-alex.jpg', H.name_keys(['WONG, Eric W M']), 'department_listing')[0] == 0
     assert H.score('Leong Wei Lin', 'x.png', H.name_keys(['Wei Lin LEONG']), 'department_listing', {('wei', 'lin')})[0] == 100
     keys = H.name_keys(['R. Sekar'])
     assert H.score('R. Sekar portrait', 'x.jpg', keys, 'department_listing', COLLEAGUES)[0] == 100
