@@ -9,6 +9,922 @@
     "census-faculty.json listing years: 2025-2026",
     "OpenAlex sweep schools/duke/raw/openalex-sweep.sqlite (snapshot 2026-10-14), all Duke-affiliated works matching '^Siqi Liu'"
    ]
+  },
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Assistant Professor of Computer Science listed from 2025. The homepage names no students, and the linked theory wiki timed out.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://siqi-l.github.io/ (PI homepage, live 2026-12-25: no students, group or advising section)",
+    "https://cs.duke.edu/people/appointed-faculty/primary-faculty (department faculty list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://siqi-l.github.io",
+     "sha256": "b521fa6231bc44b18fa62eb98a0b5ca477fec62284d2af40d1e97c0d2cef7a30",
+     "quote": "I am an assistant professor of computer science at Duke University"
+    }
+   ]
+  }
+ },
+ "Allison Chaney": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Adjunct Professor of Business Administration at Fuqua with a CS listing. Only the department and Scholars@Duke profiles were found, with no lab or personal site and no student named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://www.cs.duke.edu/people/faculty/352 (301 to https://cs.duke.edu/people/faculty/352 (bare-host redirect, followed))",
+    "https://cs.duke.edu/people/faculty/352 (301 to https://scholars.duke.edu/person/ajbc (cross-host, not followed))",
+    "https://www.cs.duke.edu/people/faculty (stored CS faculty list: no mention of Chaney, no lab link)",
+    "https://scholars.duke.edu/person/ajbc (Scholars@Duke profile (approved redirect), live 2026-12-25: adjunct professor, Fuqua 2022-present; no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://scholars.duke.edu/person/ajbc",
+     "sha256": "b478d3bd9448930cafabd8722d8c4d68185c07b58b47693e0d82e28d1d6f14e3",
+     "quote": "Adjunct Professor of Business Administration"
+    }
+   ]
+  }
+ },
+ "Angel V Peterchev": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor in Psychiatry, BME, Neurosurgery and ECE who has a brain stimulation lab. The lab People, research and education pages and the ECE profile list no students, only staff and postdoctoral trainees.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://psychiatry.duke.edu/centers-labs-programs/brain-stimulation-engineering-lab/people (BSEL People page, live: staff and postdoctoral trainees only)",
+    "https://psychiatry.duke.edu/centers-labs-programs/brain-stimulation-engineering-lab (BSEL home, live)",
+    "https://psychiatry.duke.edu/brain-stimulation-engineering-lab/research (BSEL research page, live)",
+    "https://psychiatry.duke.edu/brain-stimulation-engineering-lab/education (BSEL education page, live)",
+    "https://ece.duke.edu/people/angel-peterchev/ (ECE profile, live: no student list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/angel-peterchev/",
+     "sha256": "d4c0a1bd801019608d79acb0a800bb4dde16b40e897244dcc6d2c85e56f34352",
+     "quote": "Professor in Psychiatry and Behavioral Sciences"
+    }
+   ]
+  }
+ },
+ "Benjamin Rossman": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Associate Professor of Computer Science and Mathematics. The 2022 capture of the personal page and the Scholars profile list no students; the live page timed out.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://users.cs.duke.edu/~br148/ (live: connect timeout)",
+    "https://web.archive.org/web/20250526065702id_/https://users.cs.duke.edu/~br148/ (Wayback 2025: archive returned 503 (service offline))",
+    "https://web.archive.org/web/20221126150923id_/https://users.cs.duke.edu/~br148/ (personal page, Wayback 2022: teaching and publications only, no students or advising section)",
+    "http://www.cs.duke.edu/people/faculty/334 (Scholars profile (stored): research overview, no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20221126150923id_/https://users.cs.duke.edu/~br148/",
+     "sha256": "3ebb2fd2a7d0fcfcd0a693fb69e732ee3d6fe4dcd298851a1ffc848914c1c5e7",
+     "quote": "I am an associate professor in Computer Science and Mathematics"
+    }
+   ]
+  }
+ },
+ "Brian Mann": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "MEMS faculty with an ECE listing and director of a training grant. No lab site is linked, and the trainee roster names no adviser.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://pratt.duke.edu/people/brian-mann/ (Pratt profile, live: no lab site or student list)",
+    "https://tast-nrt.pratt.duke.edu/people (NSF TAST NRT people (training grant, Mann is director))",
+    "https://tast-nrt.pratt.duke.edu/people/trainees (TAST trainees by cohort: no advisers named)"
+   ],
+   "evidence": [
+    {
+     "url": "https://pratt.duke.edu/people/brian-mann/",
+     "sha256": "a048ffc0b14182788b866d7cb16a74b3d4fb93b645111c230fbd1826ffa51db6",
+     "quote": "Department of Mechanical Engineering and Materials Science"
+    }
+   ]
+  }
+ },
+ "Christ D Richmond": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE faculty. Only the department profile was read; it links no lab site, CV or student list.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/christ-richmond/ (ECE profile, live: no lab site, CV or student list)"
+   ]
+  }
+ },
+ "David Page": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Biostatistics & Bioinformatics at Duke since 2019. The Scholars pages link no lab or personal site and name no student; a student's own pages do not give years and adviser together.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://qlanners.github.io/professional/ (Quinn Lanners Professional Experience page (live): Duke PhD years)",
+    "https://qlanners.github.io/ (Quinn Lanners home page (stored): PhD co-advised by Rudin, Page, Volfovsky)",
+    "https://scholars.duke.edu/person/david.page (Scholars@Duke profile (stored): joined Duke 2019; no student list)",
+    "https://scholars.duke.edu/person/david.page/teaching-mentoring (Scholars@Duke teaching & mentoring: courses only)"
+   ],
+   "evidence": [
+    {
+     "url": "https://scholars.duke.edu/person/david.page",
+     "sha256": "0df6918aae2c00fd90162387e2402024ba20945e24b89721739879b3302f0b7a",
+     "quote": "David Page Duke Health Distinguished Professor of Biostatistics & Bioinformatics"
+    }
+   ]
+  }
+ },
+ "Ehsan Abadi": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Radiology faculty with an ECE listing. The imaging center pages name no adviser for any student, the linked lab site timed out and the radiology profile redirect was not followed.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://cvit.duke.edu/about/team/ (CVIT center team page: faculty, staff, advisory boards; two M.S. students named only as association officers, no adviser)",
+    "https://cvit.duke.edu/news/ (CVIT news: no mention of \"student\")",
+    "https://radiology.duke.edu/faculty/member/ehsan-abadi/ (radiology profile: 301 with no visible target, not followed)"
+   ]
+  }
+ },
+ "Ehsan Samei": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Distinguished Professor of Radiology with an ECE listing. The imaging center roster names no adviser, the linked lab site timed out and the ECE profile lists no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://cvit.duke.edu/about/team/ (CVIT center team page: faculty, staff, advisory boards; two M.S. students named only as association officers, no adviser)",
+    "https://cvit.duke.edu/news/ (CVIT news: no mention of \"student\")",
+    "https://ece.duke.edu/people/ehsan-samei/ (ECE profile: publications, no student list or lab people page)"
+   ],
+   "evidence": [
+    {
+     "url": "https://cvit.duke.edu/about/team/",
+     "sha256": "22c9d83132030abfdcee212f1b4157bf2e5d1b062dd4aa98bf6221f94883022c",
+     "quote": "Distinguished Professor of Radiology"
+    }
+   ]
+  }
+ },
+ "Emily Wenger": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of ECE at Duke since 2024. Only the ECE and Scholars@Duke profiles were found, with no lab or personal site and no student named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/emily-wenger/ (ECE profile (stored): no lab link, no students)",
+    "https://scholars.duke.edu/person/emily.wenger (Scholars@Duke profile (live): no homepage link, no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/emily-wenger/",
+     "sha256": "9f56e26abb7620611afd7cfe3fca7b9bde4c3135a6c24bebd308808589576ac5",
+     "quote": "Cue Family Assistant Professor of Electrical and Computer Engineering"
+    }
+   ]
+  }
+ },
+ "Filippo Ascolani": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Assistant Professor of Statistical Science, a recent hire. The personal site and the department thesis and alumni tables name no advisee; the CV on Google Drive is not read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://filippoascolani.github.io/ (personal site: no students listed; CV on Google Drive (not fetched))",
+    "https://stat.duke.edu/alumni/alumni-lists-theses (STAT alumni lists and theses table (PhD, MSS, undergraduate, with Advisor Name); batch 21 re-sweep added 0 row(s))",
+    "https://stat.duke.edu/undergraduate/graduate-distinction/undergraduate-theses (STAT past undergraduate theses with Advisor lines; batch 21 re-sweep added 0 row(s))",
+    "https://stat.duke.edu/people/students/phd-students (current PhD directory: no adviser shown)",
+    "https://stat.duke.edu/people/appointed-faculty/primary-faculty (faculty list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://stat.duke.edu/alumni/alumni-lists-theses",
+     "sha256": "6b6a354ce167e6ac40106d9a8856ac310b692767f30efd0393fd3e52053e22b4",
+     "quote": "Assistant Professor of Statistical Science"
+    }
+   ]
+  }
+ },
+ "George Dimitri Konidaris": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Listed as Adjunct Assistant Professor of Computer Science, with Duke appointment dates not established. No stored or linked page gives a student list datable to Duke.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "http://www.cs.duke.edu/~gdk (homepage live: 301, no visible target)",
+    "https://scholars.duke.edu/person/gdk (Scholars profile: 404)",
+    "http://www.cs.duke.edu/people/faculty/257 (stored department profile: 404)",
+    "https://cs.duke.edu/people/other-faculty/adjunct-and-visiting-faculty (stored adjunct list: Konidaris not listed)"
+   ]
+  }
+ },
+ "Guglielmo Scovazzi": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Civil and Environmental Engineering and Mathematics. No lab page is linked, and the CV is a Dropbox viewer that could not be rendered (robots disallowed).",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://scholars.duke.edu/person/guglielmo.scovazzi (Scholars profile (stored); no lab website linked)",
+    "https://scholars.duke.edu/person/guglielmo.scovazzi/teaching-mentoring (teaching and mentoring (courses only))",
+    "https://www.dropbox.com/scl/fi/o9vvqv3upfgz0y191oj0i/GS_CV.pdf?rlkey=0qiqwgczbo2ph7l43po589uzj&dl=0 (CV link on Scholars: Dropbox JavaScript preview shell, kit text empty; needs a render or coordinator decision)"
+   ],
+   "evidence": [
+    {
+     "url": "https://scholars.duke.edu/person/guglielmo.scovazzi",
+     "sha256": "eb68e28a9709992248ed96bbccc8132d11820958ed95bf057cd956338ba6f486",
+     "quote": "Professor in the Department of Civil and Environmental Engineering"
+    }
+   ]
+  }
+ },
+ "Haozhe Wang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Assistant Professor of ECE at Duke since 2023. The lab members page, live and in a 2024 capture, lists only the faculty member, and lab news gives no student roles.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://www.the-wang-lab.com/members (lab members page, live: lists only the faculty member)",
+    "https://web.archive.org/web/20241128000728id_/https://www.the-wang-lab.com/members (lab members page, Wayback 2024: only the faculty member)",
+    "https://www.the-wang-lab.com (lab homepage news: first names and two postdoc welcomes, no student roles)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.the-wang-lab.com/members",
+     "sha256": "603c391c93b56d6fb4e3bcc606574a537722c4402d8c979f72e8f6ca2cc5e00f",
+     "quote": "is an Assistant Professor in Electrical and Computer Engineering at Duke University"
+    }
+   ]
+  }
+ },
+ "Hisham Z. Massoud": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus of ECE. The department profile links no lab or personal page and names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/hisham-massoud/ (ECE profile (stored): Professor Emeritus; no lab page or student list linked)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/hisham-massoud/",
+     "sha256": "5da5dd6184d082031af61fd1fbb6f40761b167db87b63c63cdc25d8d6412cf75",
+     "quote": "Professor Emeritus of Electrical and Computer Engineering"
+    }
+   ]
+  }
+ },
+ "Hongkai Zhao": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Mathematics at Duke since 2020. Only Scholars@Duke pages were found, with no lab or personal site and no student named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://scholars.duke.edu/person/Hongkai.Zhao (Scholars profile; no lab or personal website linked)",
+    "https://scholars.duke.edu/person/Hongkai.Zhao/teaching-mentoring (teaching and mentoring (courses only))"
+   ],
+   "evidence": [
+    {
+     "url": "https://scholars.duke.edu/person/Hongkai.Zhao",
+     "sha256": "bbd1c27922c4e5d229bac035dcc1e42156123770fb8aba6f0e0f1e08eeca74ab",
+     "quote": "Ruth F. DeVarney Distinguished Professor of Mathematics"
+    }
+   ]
+  }
+ },
+ "Jeffrey Beck": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of Neurobiology with a secondary ECE listing. The Neurobiology lab page has no member list, and no lab site or CV naming students was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://www.neuro.duke.edu/research/faculty-labs/beck-lab (Neurobiology lab page, live; lab menu has publications only, no members)",
+    "https://www.neuro.duke.edu/people/students (Neurobiology students page, live; Beck not named)",
+    "https://ece.duke.edu/faculty/jeffrey-beck/ (ECE profile, 301 then 404)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.neuro.duke.edu/research/faculty-labs/beck-lab",
+     "sha256": "45c713b58c6dd7f0037e9b1acf652d15fc7bc7c6a7624659c6cf54efaf0960c3",
+     "quote": "Assistant Professor of Neurobiology"
+    }
+   ]
+  }
+ },
+ "Jeffrey L. Krolik": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of ECE. The only personal page is on www.ee.duke.edu, which fails TLS, and the ECE profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "http://www.ee.duke.edu/~jk/ (old personal page, live: 302 to https)",
+    "https://www.ee.duke.edu/~jk/ (https target: TLS certificate hostname mismatch; not fetched by any other route)",
+    "https://ece.duke.edu/people/jeffrey-krolik/ (ECE profile, live; no students or lab link)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/jeffrey-krolik/",
+     "sha256": "4e448da7ef0255eb2fee9101cd102608191834a8851c10bae43aaf3290d7845a",
+     "quote": "Jeffrey Krolik is Professor of Electrical and Computer Engineering at Duke University"
+    }
+   ]
+  }
+ },
+ "Jerome Lynch": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Vinik Dean of Engineering and professor in CEE and ECE, listed since 2022 after moving from Michigan. The department profile links no lab site or student list.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/jerome-lynch/ (ECE profile: title, bio, publications; no lab or student links)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/jerome-lynch/",
+     "sha256": "1b071d015228c40bea66cb63072176f7e159c84c879a798b7ea707a181b89b72",
+     "quote": "Vinik Dean of Engineering"
+    }
+   ]
+  }
+ },
+ "Jian-Guo Liu": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Mathematics and Physics at Duke since 2009. The approved personal math page and the Scholars teaching and mentoring page list no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://web.archive.org/web/20160224075741id_/http://www.math.duke.edu/~jliu/ (personal math page, stored 2016 capture: contact, research, publication links only)",
+    "https://scholars.duke.edu/person/jian-guo.liu (Scholars@Duke overview)",
+    "https://scholars.duke.edu/person/jian-guo.liu/academic-experience (Scholars appointments)",
+    "https://scholars.duke.edu/person/jian-guo.liu/teaching-mentoring (Scholars teaching & mentoring: courses only, no mentoring list)",
+    "http://math.duke.edu/~jliu/ (batch-14 retry: approved target answered 301 to https://math.duke.edu/~jliu/ (http->https, followed))",
+    "https://math.duke.edu/~jliu/ (302 to https://sites.math.duke.edu/~jliu/ (new host; not an approved kind, not followed))",
+    "https://sites.math.duke.edu/~jliu/ (batch-15 retry (approved redirect, live 2026-12-25): contact, research interests, publication links; no students, CV or group link)"
+   ],
+   "evidence": [
+    {
+     "url": "https://scholars.duke.edu/person/jian-guo.liu/academic-experience",
+     "sha256": "75596d0ed6a15f6515aae379a66d8f7b0c4a15b1e1a4b58152355248ab485337",
+     "quote": "Professor of Mathematics and Physics"
+    }
+   ]
+  }
+ },
+ "Jian Pei": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Computer Science at Duke since 2023. The home page carries a PhD recruiting notice but no people list, and the ECE and Scholars profiles name no student.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://sites.duke.edu/jianpei/ (Jian Pei home page (live): recruiting notice, no people list)",
+    "https://scholars.duke.edu/person/Jian.Pei (Scholars@Duke profile (stored): no student list)",
+    "https://web.archive.org/web/20240708112539id_/https://ece.duke.edu/faculty/jian-pei (ECE faculty profile, Wayback 2024-07: no student list)"
+   ],
+   "evidence": [
+    {
+     "url": null,
+     "sha256": "08f9dd408e821098b0996f41cd0ff5bea8e8d63c3f1ec894f23b243bd9664e02",
+     "quote": "Arthur S. Pearse Distinguished Professor of Computer Science"
+    }
+   ]
+  }
+ },
+ "John A. Board": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Associate Professor Emeritus of ECE. The ECE and Scholars profiles link no lab or personal site and name no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/john-board/ (ECE profile (live): emeritus; no students, no lab or personal site)",
+    "https://scholars.duke.edu/person/jab (Scholars@Duke profile (stored): no student list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/john-board/",
+     "sha256": "26465634d1318d08d9c5ad9783eb807c468eb6e4cbf036eee0739b42b5b0d7f3",
+     "quote": "Associate Professor Emeritus of Electrical and Computer Engineering"
+    }
+   ]
+  }
+ },
+ "Joseph Yuan-Chieh Lo": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor in Radiology, BME and ECE. A 2020 homepage capture mentions over forty advisees without naming any, and no people page could be read.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://web.archive.org/web/20200430200519id_/http://railabs.duhs.duke.edu/~jyl/ (personal lab homepage, 2020 capture; links publications, research, jobs; no people page)",
+    "https://ece.duke.edu/people/joseph-lo/ (ECE faculty profile, live: positions, courses, publications; no student list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20200430200519id_/http://railabs.duhs.duke.edu/~jyl/",
+     "sha256": "a45ec0d2be1c855cd6272abf38d581a866168746e0dba9eafdb9e72b8d096900",
+     "quote": "over forty students"
+    }
+   ]
+  }
+ },
+ "Kishor S. Trivedi": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Distinguished Professor Emeritus of ECE. The lab People page names PhD students without years on a site whose latest news is from 2018, so no dated student can be recorded.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://trivedi.pratt.duke.edu/people (DHAAL people page (live): PhD Students Fricks, Sukhwani, Wang, no years)",
+    "https://web.archive.org/web/20260611064032id_/https://trivedi.pratt.duke.edu/people (DHAAL people page, Wayback 2026-06 (same student list))",
+    "https://trivedi.pratt.duke.edu/ (DHAAL home (live): latest news item April 2018)",
+    "https://trivedi.pratt.duke.edu/people/rafael-fricks (Rafael Fricks member page: no years)",
+    "https://scholars.duke.edu/person/kst (Scholars@Duke profile (stored): no student names)"
+   ],
+   "evidence": [
+    {
+     "url": "https://trivedi.pratt.duke.edu/people",
+     "sha256": "86e8600a31fc89975604ad9a1a751180b3992034afc38fcbc167359110c34d68",
+     "quote": "Distinguished Professor Emeritus of Electrical and Computer Engineering"
+    }
+   ]
+  }
+ },
+ "Landon Cox": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "CS faculty who left Duke for Microsoft Research in summer 2018. The Duke homepage captures and genealogy tab name no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://web.archive.org/web/20180628054512id_/https://users.cs.duke.edu/~lpcox/ (homepage 2018: 'After 13 years at Duke, I moved to Microsoft Research ... in the summer of 2018.' No student list)",
+    "https://web.archive.org/web/20151121011238id_/https://users.cs.duke.edu/~lpcox/tabs/genealogy.html (genealogy tab: Cox's academic ancestors only)",
+    "https://web.archive.org/web/20211127031744id_/https://users.cs.duke.edu/~lpcox/files/d43d2aa7fd352b34c4967eb4bafd935f-12.html ('Moving to MSR' post: no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20180628054512id_/https://users.cs.duke.edu/~lpcox/",
+     "sha256": "a6b4918c33b658f7a084c96c4bd4bb8e45e29ff3ee14456d645aeb3f25908dd4",
+     "quote": "After 13 years at Duke, I moved to Microsoft Research"
+    }
+   ]
+  }
+ },
+ "Loren W. Nolte": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus of ECE. The department profile links no lab site or CV and names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/loren-nolte/ (ECE profile: emeritus; publications only, no lab site, no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/loren-nolte/",
+     "sha256": "e77e6ce1c25fe8c892565b83be0e21053cb5fa1721a4e82d70c0cc0eaccd396d",
+     "quote": "Professor Emeritus in the Department of Electrical and Computer Engineering"
+    }
+   ]
+  }
+ },
+ "Majda Hadziahmetovic": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Clinician scientist in Ophthalmology with an ECE appointment. Only the ECE profile was found, with no lab site, CV or student section.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/majda-hadziahmetovic/ (ECE faculty profile, live)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/majda-hadziahmetovic/",
+     "sha256": "1b4789d775346718799dc6dff1dcd2f9b1c6b28396e621cea890d0db983cb402",
+     "quote": "Associate Professor of Ophthalmology"
+    }
+   ]
+  }
+ },
+ "Marko Cetina": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of Physics with an ECE appointment. The profiles and linked news name no Cetina students and no lab site or CV is linked.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/marko-cetina/ (ECE faculty profile, live)",
+    "https://pratt.duke.edu/news/glimpses-quantum-computing-phase-changes-show-researchers-tipping-point/ (Pratt news article linked from profile; names no Cetina students)",
+    "https://scholars.duke.edu/person/Marko.Cetina (Scholars@Duke profile; courses only, no advisees)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/marko-cetina/",
+     "sha256": "81b4744fbe056254529d95205415ccc7fee8d36b510c5db20ea4e0c15da05329",
+     "quote": "Assistant Professor of Physics"
+    }
+   ]
+  }
+ },
+ "Martin A. Brooke": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor of ECE. No personal lab site was found, and the one linked article on student mentoring redirected elsewhere and its archive copy timed out.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/martin-brooke/ (ECE faculty profile, live; no lab site, CV or student list)",
+    "https://amll.pratt.duke.edu/current-members (AMLL members (Collins lab), stored; Brooke not named)",
+    "https://web.archive.org/web/20181209005006id_/http://amll.pratt.duke.edu/ (AMLL home 2018, stored; Brooke not named)",
+    "https://researchblog.duke.edu/index.php/2017/12/26/martin-brooke-mentoring-students-toward-an-x-prize-for-ocean-robotics/ (news on student mentoring: 301 to today.duke.edu/science-technology/ (not followed); Wayback timed out)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/martin-brooke/",
+     "sha256": "475e5407bbd57ae6bf2c55d69b6da439caa2110e9cfe169e1c9842a763c4af86",
+     "quote": "Associate Professor of Electrical and Computer Engineering"
+    }
+   ]
+  }
+ },
+ "Mauro Maggioni": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Mathematics and Computer Science. The 2016 homepage list gives no role labels and the 2015 CV student entries end before 2016.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://web.archive.org/web/20160302090502id_/http://www.math.duke.edu/~mauro (homepage 2016: 'Current:' list mixes postdocs and students with no role labels)",
+    "https://web.archive.org/web/20150905171830id_/http://www.math.duke.edu/~mauro/MyCV.pdf (CV 2015: 'TRAINING OF STUDENTS' all end 2014 or earlier)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160302090502id_/http://www.math.duke.edu/~mauro",
+     "sha256": "64003b148268ec0d72085dbd19a3d78f6a538855f67c262d2b846b240e27615c",
+     "quote": "Professor of Mathematics"
+    }
+   ]
+  }
+ },
+ "Michael Gehm": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of ECE and Physics at Duke since 2013. Only current and archived department profiles were found, with no group site or student list.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/michael-gehm/ (ECE faculty profile, live: no lab, CV or student links)",
+    "https://web.archive.org/web/20190709092906id_/http://ece.duke.edu:80/faculty/michael-gehm (old ECE faculty page, Wayback 2019 (via availability API after kit wayback timed out): no lab or student links)",
+    "https://archive.org/wayback/available?url=https://ece.duke.edu/faculty/michael-gehm&timestamp=2018 (availability API lookup)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/michael-gehm/",
+     "sha256": "2ff490f06700f0c2a7e2ab4ab00d6987a09df5c46bb5646bb1138d0ec403e70d",
+     "quote": "Director of Graduate Studies, Professor of ECE"
+    }
+   ]
+  }
+ },
+ "N. Bora Keskin": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Fuqua professor at Duke since 2015. The homepage lists no students, and the CV student list gives no years, degrees or roles, so nothing can be dated.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://people.duke.edu/~nk145/ (personal page (live 2026-12-25): publications, no student section)",
+    "https://people.duke.edu/~nk145/vita/cv.pdf (CV (live): 'Student Supervision and Collaboration' list, no years or degrees)"
+   ],
+   "evidence": [
+    {
+     "url": "https://people.duke.edu/~nk145/vita/cv.pdf",
+     "sha256": "26c6fc995d9e7e0a6a159161ea16eec3cc340e4c5794881ebf54afa3225b16b0",
+     "quote": "Student Supervision and Collaboration"
+    }
+   ]
+  }
+ },
+ "Qing Huo Liu": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of ECE at Duke since 1999. The personal page is on www.ee.duke.edu, which fails TLS, and the archived ECE profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/faculty/qing-liu (live: 301 to trailing-slash URL (followed))",
+    "https://ece.duke.edu/faculty/qing-liu/ (live: 404)",
+    "https://web.archive.org/web/20230708053007id_/https://ece.duke.edu/faculty/qing-liu (stored 2023 ECE profile: bio and research, no students)",
+    "http://www.ee.duke.edu/~qhliu/ (personal page linked from profile: 302 to https)",
+    "https://www.ee.duke.edu/~qhliu/ (TLS certificate hostname mismatch; not worked around, not read via Wayback)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20230708053007id_/https://ece.duke.edu/faculty/qing-liu",
+     "sha256": "1b7cd4e1b28d49d821f9067a34519706e5712e86b5d12997d4132d2acc16c38b",
+     "quote": "Since June 1999 he has been with Duke University"
+    }
+   ]
+  }
+ },
+ "Ricardo Henao": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor of Biostatistics & Bioinformatics with ECE and Surgery appointments. The ECE profile links no lab page or CV and names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/ricardo-henao/ (ECE profile (live 2026-12-25): appointments, courses, publications; no lab site, CV or student list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/ricardo-henao/",
+     "sha256": "f925529625fcf1d1130a636853935cfef581b6d1effe4ee2f88e0a21aae2da3e",
+     "quote": "Associate Professor of Biostatistics & Bioinformatics"
+    }
+   ]
+  }
+ },
+ "Richard B. Fair": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Distinguished Professor Emeritus of ECE. The only linked group page is on www.ee.duke.edu, which fails TLS, and the ECE profile names no students.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/richard-fair/ (ECE profile (live 2026-12-25): emeritus, research text, no student list)",
+    "http://www.ee.duke.edu/research/microfluidics/ (lab page linked from profile: 302 to https on www.ee.duke.edu, which fails TLS (certificate hostname mismatch); not followed, not read via Wayback)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/richard-fair/",
+     "sha256": "4fd481b8567da10f65c130370e8fe483a5b741fa6a5cc7482a0f0c1a62294e36",
+     "quote": "Lord-Chandran Distinguished Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Robert L. Bryant": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Mathematics with a joint CS listing. Only the department faculty list was found, with no personal, lab or CV page linked and no student named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://web.archive.org/web/20170406063733id_/http://www.cs.duke.edu:80/people/faculty/ (CS faculty list 2017 (lists Bryant as Professor of Math and Computer Science))"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20170406063733id_/http://www.cs.duke.edu:80/people/faculty/",
+     "sha256": "5b357b281095337d345f8e7ac4837b92724a32f4d32f77a001514ab8ae3a0f2a",
+     "quote": "Bryant, Robert L. Professor of Math and Computer Science"
+    }
+   ]
+  }
+ },
+ "Sheng Luo": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Biostatistics & Bioinformatics at Duke since 2017. The CV file could not be read and the personal site returns 404; the mentoring summary lists only University of Texas advisees.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://scholars.duke.edu/person/sheng.luo/academic-experience (appointments)",
+    "https://scholars.duke.edu/person/sheng.luo/teaching-mentoring (Advising & Mentoring Summary: all advisees are University of Texas School of Public Health students)",
+    "https://github.com/shengluoDuke/CV/blob/master/Luo_Sheng_CV.pdf (CV file viewer: PDF content not in the page; no anchor to the raw file)",
+    "https://sites.duke.edu/shengluo/ (personal site: live 404)",
+    "https://sites.duke.edu/shengluo/students/ (students page: live 404)",
+    "https://stat.duke.edu/alumni/alumni-lists-theses (STAT alumni table: no Sheng Luo entry)",
+    "https://stat.duke.edu/undergraduate/graduate-distinction/undergraduate-theses (STAT undergraduate theses: no Sheng Luo entry)"
+   ],
+   "evidence": [
+    {
+     "url": "https://scholars.duke.edu/person/sheng.luo/teaching-mentoring",
+     "sha256": "a785eb0c9acf94a54a0bcdf82910d350fa43bbf9605e5f7955af81c2209c9a67",
+     "quote": "University of Texas"
+    }
+   ]
+  }
+ },
+ "Stefan M Goetz": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Faculty in Psychiatry and Behavioral Sciences who is now an Associate Professor at the University of Cambridge. The personal pages show only the Cambridge group, and no Duke student was found.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://stephanmgoetz.github.io (personal page (live): University of Cambridge group only)",
+    "https://ece.duke.edu/people/stefan-goetz/ (Duke ECE profile: no students, no lab link)",
+    "https://web.archive.org/web/20240309194212id_/https://stephanmgoetz.github.io/ (personal page, Wayback 2024-03 (earliest found): already Cambridge)"
+   ],
+   "evidence": [
+    {
+     "url": "https://stephanmgoetz.github.io",
+     "sha256": "bf1a1a73d8a63cc5c3fbca310d3882fabbf14ae5821e60a0eab7d566e3547111",
+     "quote": "Associate Professor, University of Cambridge"
+    }
+   ]
+  }
+ },
+ "Theo Benson": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "CS Assistant Professor at Duke from 2013 to 2017, then at Brown. The Duke homepage has no people list and the Brown CV gives Duke students no recordable years.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://web.archive.org/web/20170201102620id_/https://users.cs.duke.edu/~tbenson/ (PI Duke homepage, Wayback 2017-02: no student list)",
+    "https://web.archive.org/web/20180201112230id_/https://users.cs.duke.edu/~tbenson/ (Wayback 2018-02 (same page in 2019-10): 'I have moved to Brown University')",
+    "https://web.archive.org/web/20151228125334id_/http://www.cs.duke.edu:80/people/faculty/?csid=3930 (department profile 2015: links ~tbenson)",
+    "https://web.archive.org/web/20191221132035id_/http://cs.brown.edu:80/~tab/ (PI Brown homepage, Wayback 2019-12: no student list)",
+    "https://cs.brown.edu/people/tab/TBensonCV.pdf (PI CV (c. 2021), live: Duke Jul 2013-Aug 2017; student mentoring section)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20191017150840id_/https://users.cs.duke.edu/~tbenson/",
+     "sha256": "da2be1342663af11ba6dfd56f4bbeea0ebf94b03610823491e971ec8811ce933",
+     "quote": "I have moved to Brown University"
+    }
+   ]
+  }
+ },
+ "William Paul Segars": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor in Radiology and Biomedical Engineering. Only Scholars@Duke pages were found, with no lab website or mentoring list.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://scholars.duke.edu/person/paul.segars (Scholars profile; no lab link, no mentoring list)",
+    "https://scholars.duke.edu/person/paul.segars/academic-experience (appointments)"
+   ],
+   "evidence": [
+    {
+     "url": "https://scholars.duke.edu/person/paul.segars",
+     "sha256": "6ff6838c1f17c80b8e2815291893ff9d2b81233c606f597a5b16a60f397d0ec7",
+     "quote": "Professor in Radiology"
+    }
+   ]
+  }
+ },
+ "William T. Joines": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus of ECE. The profile says Joines supervised more than 60 MS and PhD students but names none, and links no lab page or CV.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://ece.duke.edu/people/william-joines/ (ECE profile (stored live): Professor Emeritus; bio, publications; no student names, no lab or personal page link)",
+    "https://web.archive.org/web/20240721044920id_/https://ece.duke.edu/faculty/william-joines (ECE profile capture 2024-07: titled Professor (not yet emeritus); no student names)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.duke.edu/people/william-joines/",
+     "sha256": "f8ed30315fd75fbdac3c8a2355c7d5c7a30b3c1f2e5e17df113c05846be0c2a5",
+     "quote": "Professor Emeritus of Electrical and Computer Engineering"
+    }
+   ]
+  }
+ },
+ "Xiao Hu": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor in Nursing with ECE and other appointments. Only the archived ECE profile was found (the live one returns 404), with no lab page or student named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://web.archive.org/web/20220527131420id_/https://ece.duke.edu/faculty/xiao-hu (ECE profile, May 2022)",
+    "https://ece.duke.edu/faculty/xiao-hu (live: 301 to the trailing-slash URL, which answers 404)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220527131420id_/https://ece.duke.edu/faculty/xiao-hu",
+     "sha256": "2fe5bbd2a6c2dc246fe8ad08a90dc60256197dd957792c237cf3a305f34d5ed5",
+     "quote": "Professor of Biostatistics and Bioinformatics"
+    }
+   ]
+  }
+ },
+ "Xin Li": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE Professor at Duke since 2017. The lab Current Members captures from 2018 and 2022 list only the PI, and no Duke-period student is named.",
+   "reviewed_at": "2026-12-25",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "www.ee.duke.edu fails TLS, so it is not read live or archived; people.ee.duke.edu answers 403 (stored copies only); DukeSpace serves a bot challenge and is not read; Dropbox and Google Drive files are not read; hosts that the fetcher refuses are not read by another route",
+    "stage-6 lab-by-lab review 12-25 (scratch/s6d-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages",
+    "https://scholars.duke.edu/person/Xin.Li (Scholars profile, live; no advisee list in stored text)",
+    "https://web.archive.org/web/20211028041204id_/http://xinli.pratt.duke.edu/ (group home, Wayback 2021-10; news only through 2016)",
+    "https://web.archive.org/web/20221002195606id_/http://xinli.pratt.duke.edu/people/current-members (Current Members, Wayback 2022-10; lists only the faculty)",
+    "https://web.archive.org/web/20221002194649id_/http://xinli.pratt.duke.edu/people/alumni (Alumni, Wayback 2022-10)",
+    "https://web.archive.org/web/20180103012324id_/http://xinli.pratt.duke.edu/people/current-members (Current Members, Wayback 2018-01; lists only the faculty)"
+   ]
   }
  }
 }
