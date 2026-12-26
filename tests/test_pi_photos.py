@@ -1,0 +1,126 @@
+"""Stage 12: a photo is tied to a PI by the page's words, reviewed as exact bytes, and never shown after an opt-out."""
+import hashlib
+import json
+import shutil
+import subprocess
+
+import pytest
+
+import pi_photos as H
+
+KEYS = H.name_keys(['Seny Kamara'])
+COLLEAGUES = {('brenda', 'rubenstein')}
+
+
+@pytest.mark.parametrize('text, filename, kind, why', [
+    ('Headshot of Seny Kamara', 'x.jpg', 'department_listing', 'full_name_in_text'),
+    ('', 'SenyKamara_2024.jpg', 'lab_site', 'full_name_in_file_name'),
+    ('', 'kamara.jpg', 'pi_homepage', 'surname'),
+    ('me', 'img1.jpg', 'pi_homepage', 'portrait_word_on_own_page'),
+    ('', 'seny.jpeg', 'school_profile', 'first_name_on_own_page'),
+])
+def test_page_words_tie_an_image_to_the_pi(text, filename, kind, why):
+    points, got = H.score(text, filename, KEYS, kind, COLLEAGUES)
+    assert points > 0 and got == why
+
+
+@pytest.mark.parametrize('text, filename, kind', [
+    ('Headshot of Brenda Rubenstein', 'brenda%20rubenstein_0.jpg', 'school_profile'),   # Brown pilot: a colleague's photo on the PI's profile
+    ('', 'brenda-rubenstein-headshot.jpg', 'school_profile'),
+    ('Portrait of Somebody Unlisted', 'photo.jpg', 'pi_homepage'),
+    ('', 'headshot.jpg', 'lab_site'),            # whose headshot? the whole group is on this page
+    ('', 'kamara.jpg', 'department_listing'),    # a listing needs the full name
+])
+def test_somebody_else_or_nobody_is_not_proposed(text, filename, kind):
+    assert H.score(text, filename, KEYS, kind, COLLEAGUES)[0] == 0
+
+
+def test_images_resolve_through_wayback_and_skip_furniture():
+    html = '<img src="logo.png" alt="Seny Kamara"><img src="/a/kamara.jpg"><img src="data:x" data-src="me.jpg">'
+    url = 'https://web.archive.org/web/20220101id_/https:/cs.x.edu/~seny/'
+    found = H.candidates([(html, url, 'pi_homepage', 's')], KEYS)
+    assert [c['url'] for c in found] == ['https://cs.x.edu/a/kamara.jpg', 'https://cs.x.edu/~seny/me.jpg']
+    assert found[0]['archive_ts'] == '20220101'
+
+
+def test_unnamed_lead_image_only_on_own_homepage():
+    html = '<img src="https://lh3.example.com/abc"><img src="https://lh3.example.com/def">'
+    got = H.candidates([(html, 'https://sites.x.edu/seny', 'pi_homepage', 's')], KEYS)
+    assert [(c['url'][-3:], c['why']) for c in got] == [('abc', 'lead_image_on_own_homepage')]
+    assert not H.candidates([(html, 'https://sites.x.edu/lab', 'lab_site', 's')], KEYS)
+
+
+@pytest.fixture
+def case(tmp_path, monkeypatch):
+    monkeypatch.setattr(H.P, 'data', lambda name, school: tmp_path / name)
+    monkeypatch.setattr(H.P, 'store', lambda school: tmp_path / 'store')
+    monkeypatch.setattr(H.P, 'school_part', lambda school, part: tmp_path / part)
+    (tmp_path / 'pis.json').write_text(json.dumps([{'pi': 'Seny Kamara'}, {'pi': 'No Photo'}]))
+    c = H.connect('u')
+    body = b'bytes'
+    sha = hashlib.sha256(body).hexdigest()
+    c.execute('insert into images values (?,?,?,?,?,?)', (sha, 'jpeg', 200, 200, 5, body))
+    photo = dict(url='https://x.edu/k.jpg', page='https://x.edu/kamara', page_kind='school_profile', sha256=sha, format='jpeg', why='surname', text='')
+    c.execute('insert into outcomes values (?,?,?,?)', ('Seny Kamara', 'proposed', 'now', json.dumps(dict(photo=photo))))
+    c.execute('insert into outcomes values (?,?,?,?)', ('No Photo', 'no_photo_on_checked_pages', 'now', '{}'))
+    c.commit()
+    c.close()
+    return sha
+
+
+def decide(sha, decision, **kw):
+    H.record('u', [dict(pi='Seny Kamara', sha256=sha, decision=decision, reviewer='t', **kw)])
+
+
+def test_gate_waits_for_review_then_passes(case):
+    assert H.gate_findings('u')[0]
+    with pytest.raises(ValueError, match='not the current proposal'):
+        decide('0' * 64, 'accept')
+    decide(case, 'accept')
+    bad, info = H.gate_findings('u')
+    assert not bad and info['pi_photos']['photos'] == 1
+
+
+def test_rejection_needs_a_note_and_reopens(case):
+    with pytest.raises(ValueError, match='note'):
+        decide(case, 'reject')
+    decide(case, 'reject', note='group photo')
+    assert H.compute('u')['by_status']['rejected'] == 1 and H.gate_findings('u')[0]
+
+
+def test_opt_out_removes_the_bytes_and_is_permanent(case, tmp_path):
+    decide(case, 'accept')
+    decide(None, 'opt_out')
+    c = H.connect('u')
+    assert not c.execute('select * from images').fetchall()
+    c.execute("update outcomes set status='proposed'")
+    c.commit()
+    assert H.compute('u')['by_status']['opted_out'] == 1
+    assert H.export(['u'], 'link', tmp_path / 'site') == 0
+
+
+def test_link_export_carries_no_image(case, tmp_path):
+    assert H.export(['u'], 'link', tmp_path / 'a') == 0   # a proposal is never exported
+    decide(case, 'accept')
+    assert H.export(['u'], 'link', tmp_path / 'b') == 1
+    (row,) = json.loads((tmp_path / 'b/data/pi-photos/u.json').read_text())['labs'].values()
+    assert row == dict(name='Seny Kamara', page='https://x.edu/kamara', credit='x.edu')
+
+
+@pytest.mark.parametrize('result, status', [('http_403', 'fetch_failed'), ('http_404', 'fetch_failed'), ('robots_or_host_refusal', 'robots_or_host_refusal')])
+def test_an_image_nobody_could_open_is_not_an_absence(case, monkeypatch, result, status):
+    class Stored:
+        def get(self, sha):
+            return '<img src="kamara.jpg">'
+    monkeypatch.setattr(H, 'get_live', lambda *a: (None, result))
+    site = dict(url='https://x.edu/kamara', sha256='s', kind='pi_homepage')
+    assert H.collect_one(H.connect('u'), object(), {'pi': 'Seny Kamara'}, site, Stored(), ())[0] == status
+
+
+@pytest.mark.skipif(not shutil.which('convert'), reason='ImageMagick not installed')
+def test_measure_and_thumbnail():
+    png = subprocess.run(['convert', '-size', '640x800', 'xc:red', 'png:-'], capture_output=True, check=True).stdout
+    assert H.measure(png) == ('png', 640, 800)
+    assert H.measure(H.thumbnail(png, 'png')) == ('jpeg', 256, 320)
+    assert H.measure(b'<html>not an image</html>') is None
+    assert H.shape_problem(1200, 300) and H.shape_problem(40, 40) and not H.shape_problem(300, 400)

@@ -39,6 +39,7 @@ wired into pi_hierarchy.py / chain_audit.py. Prints one JSON line per stage and 
   9 accuracy  accuracy/summary-<key>.json: lab precision >= .95, student-link precision >= .97, lab coverage >= .90, on the current build
  10 release   the charter says released and the newest release counts the school
  11 code      every current unique paper has a source-backed code-search outcome (parallel collection; docs/PAPER-CODE.md)
+ 12 photos    every PI has a reviewed source-backed photo, or a closing reason (parallel collection; docs/PI-PHOTOS.md)
 A gate a hand decision waives is recorded in hierarchy/<key>/reviewed/gate-exceptions.json ({"6": {"reason", "by", "decided"}}): it
 reports `waived`, with the reason, and the open items stay listed. Michigan shipped that way (stages 6-9, owner, 2026-11-02).
 
@@ -941,7 +942,12 @@ def g11(key):
     return gate_findings(key)
 
 
-GATES = {'0': g0, '1': g1, '2': g2, '3': g3, '4': g4, '5': g5, '6': g6, '7': g7, '8': g8, '9': g9, '10': g10, '11': g11}
+def g12(key):
+    from pi_photos import gate_findings
+    return gate_findings(key)
+
+
+GATES = {'0': g0, '1': g1, '2': g2, '3': g3, '4': g4, '5': g5, '6': g6, '7': g7, '8': g8, '9': g9, '10': g10, '11': g11, '12': g12}
 
 
 def exceptions(key):
@@ -1062,6 +1068,8 @@ STEPS = {
     '10': [H('release', 'status = "released" in the charter, regenerate paths.sh, run the rebuild and the export, hand off to the site (the owner or coordinator decides)')],
     '11': [L('paper-code-inventory', 'tools/paper_code.py', 'status', '{key}', '--write'),
            H('paper-code-research', 'atlas paper-code queue {key}; inspect each paper, project and code hosts; record evidenced outcomes with atlas paper-code record {key} REVIEW.json (docs/PAPER-CODE.md)')],
+    '12': [L('pi-photos-collect', 'tools/pi_photos.py', 'collect', '{key}'),
+           H('pi-photos-review', 'atlas pi-photos sheet {key} --out DIR; check every numbered portrait against its page tie; atlas pi-photos record {key} REVIEW.json; repeat collect after rejections (docs/PI-PHOTOS.md)')],
 }
 
 
