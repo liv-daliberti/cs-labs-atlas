@@ -95,12 +95,12 @@ search routes, association evidence, review records and negative outcomes.
 Stages 0–10 keep their existing numbers; this parallel track does not change
 their release conditions or the current stages 0–9 score.
 
-### Stage 12 — PI photos (owner request 2026-12-25)
+### Stage 13 — PI photos (owner request 2026-12-25)
 
 For every PI of every university, collect one source-backed photo for the lab's
 panel in the atlas: `atlas pi-photos collect <school>`, review the contact sheet
 from `atlas pi-photos sheet`, then `atlas pi-photos record <school> REVIEW.json`.
-`atlas stage-gate <school> 12 --record` passes when every PI has an accepted
+`atlas stage-gate <school> 13 --record` passes when every PI has an accepted
 photo or a closing reason. A photo is tied to a PI by the page it is on, never by
 its appearance. Like Stage 11 this is a parallel track and changes no other
 stage's release condition or score. Rules and rights: [PI-PHOTOS.md](PI-PHOTOS.md).

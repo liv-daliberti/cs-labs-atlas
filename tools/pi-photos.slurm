@@ -1,5 +1,5 @@
 #!/bin/bash
-# Stage 12 (tools/pi_photos.py collect): one school per array task, a few schools at a time; a rerun does only the open PIs.
+# Stage 13 (tools/pi_photos.py collect): one school per array task, a few schools at a time; a rerun does only the open PIs.
 # usage: atlas submit --array=0-<n-1>%8 tools/pi-photos.slurm <school> [<school> ...]
 #SBATCH --job-name=pi-photos
 #SBATCH --partition=all

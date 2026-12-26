@@ -1,4 +1,4 @@
-"""Stage 12: a photo is tied to a PI by the page's words, reviewed as exact bytes, and never shown after an opt-out."""
+"""Stage 13: a photo is tied to a PI by the page's words, reviewed as exact bytes, and never shown after an opt-out."""
 import hashlib
 import json
 import shutil
@@ -115,6 +115,20 @@ def test_an_image_nobody_could_open_is_not_an_absence(case, monkeypatch, result,
     monkeypatch.setattr(H, 'get_live', lambda *a: (None, result))
     site = dict(url='https://x.edu/kamara', sha256='s', kind='pi_homepage')
     assert H.collect_one(H.connect('u'), object(), {'pi': 'Seny Kamara'}, site, Stored(), ())[0] == status
+
+
+def test_an_unstored_site_is_read_live_and_an_unreadable_one_stays_open(case, monkeypatch):
+    class Nothing:
+        def get(self, sha):
+            return None
+    site = dict(url='https://x.edu/kamara', kind='pi_homepage')
+    pi = {'pi': 'Seny Kamara', 'listings': [dict(sha256='l', url='https://x.edu/people', year=2026)]}
+    monkeypatch.setattr(H, 'get_live', lambda W, c, url, retry=False: (b'<p>no picture</p>', 'ok'))
+    assert H.collect_one(H.connect('u'), object(), pi, site, Nothing(), ())[0] == 'no_photo_on_checked_pages'
+    monkeypatch.setattr(H, 'get_live', lambda W, c, url, retry=False: (None, 'http_403'))
+    assert H.collect_one(H.connect('u'), object(), pi, site, Nothing(), ())[0] == 'no_stored_page'
+    listing = type('L', (), {'get': lambda self, sha: b'<p>list</p>'})()
+    assert H.collect_one(H.connect('u'), object(), pi, site, listing, ())[0] == 'fetch_failed'
 
 
 def test_a_silent_host_is_asked_once_per_run(case, monkeypatch):

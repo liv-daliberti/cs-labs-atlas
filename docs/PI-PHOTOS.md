@@ -1,8 +1,8 @@
-# Stage 12: PI photos
+# Stage 13: PI photos
 
 Owner request, 2026-12-25: for each lab at each university, collect a picture of the PI and show it on the lab in the atlas.
 
-Stage 12 runs beside the other stages, like Stage 11. It needs `pis.json` and the Stage 3 website record, changes no other stage's gate or score, and is judged per PI.
+Stage 13 runs beside the other stages, like Stage 11. (Stage 12 is the AI-disclosure review.) It needs `pis.json` and the Stage 3 website record, changes no other stage's gate or score, and is judged per PI.
 
 ## Running it
 
@@ -13,7 +13,7 @@ atlas pi-photos record <school> REVIEW.json         # accept / reject / opt_out
 atlas pi-photos collect <school>                    # after rejections: the next candidate
 atlas pi-photos collect <school> --wayback          # images gone from the live web
 atlas submit --array=0-<n-1>%8 tools/pi-photos.slurm <school> ...   # many schools
-atlas stage-gate <school> 12 --record
+atlas stage-gate <school> 13 --record
 ```
 
 `collect` skips PIs that already have a result. `--retry` asks again with fresh requests. Do not run it for a school while another job is fetching that school's pages.
@@ -64,7 +64,7 @@ Export every published school in one call: the install replaces the whole folder
 ## Fetching, storage and rights
 
 - Requests go through `tools/school_web.py`: robots.txt, per-host delays, and no return to a host that refused. Redirects are followed only within the same site.
-- Images, results and decisions are in `stores/<school>/pi-photos.sqlite`, which is not in git. Reports are `reports/pi-photos.json` and `reports/STAGE-12.md`.
+- Images, results and decisions are in `stores/<school>/pi-photos.sqlite`, which is not in git. Reports are `reports/pi-photos.json` and `reports/STAGE-13.md`.
 - Photos on faculty pages rarely state a licence, so each record says `licence: not_stated`. `atlas pi-photos export` therefore requires an explicit `--display`:
   - `link` writes only the source page, with no image;
   - `thumbnail` also writes a 320 px copy for the site to serve, credited and linked to its source page. The owner approved this for the site on 2026-12-25, with the source link and removal on request. Papers stay under D-0012.

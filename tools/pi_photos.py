@@ -1,11 +1,11 @@
-"""Stage 12: one source-backed photo of every PI (owner request 2026-12-25; docs/PI-PHOTOS.md).
+"""Stage 13: one source-backed photo of every PI (owner request 2026-12-25; docs/PI-PHOTOS.md).
 
   atlas pi-photos collect <school> [--pi NAME] [--limit N] [--offline] [--wayback] [--retry]
         read the pages stage 3 already stored (own site, school profile, department listing), pick the image that the
         PAGE says is this PI, fetch it politely, keep the bytes in stores/<school>/pi-photos.sqlite as a PROPOSAL
   atlas pi-photos sheet <school> --out DIR      numbered contact sheets + sheet.json of the proposals awaiting review
   atlas pi-photos record <school> REVIEW.json   [{pi, sha256, decision: accept|reject|opt_out, reviewer, note}]
-  atlas pi-photos status <school>|all [--write] per-PI outcome, counts, STAGE-12.md
+  atlas pi-photos status <school>|all [--write] per-PI outcome, counts, STAGE-13.md
   atlas pi-photos export <school> [...] --display link|thumbnail --out DIR     the website's data file
 
 Rules
@@ -191,7 +191,13 @@ class Pages:
     def __init__(self, school):
         self.audit = self._ro(P.data('labpage-audit-captures.sqlite', school))
         self.live = self._ro(P.data('school-captures.sqlite', school))
-        self.live_url = {}
+        self.listings = self._ro(P.data('listings-captures.sqlite', school))
+        self.live_url, self.listing_url = {}, {}
+        if self.listings:
+            try:
+                self.listing_url = {s: u for u, s in self.listings.execute('select capture_url, sha256 from captures where sha256 is not null')}
+            except sqlite3.Error:
+                pass
         if self.live:
             try:
                 self.live_url = {s: u for u, s in self.live.execute('select url, sha256 from live where status=200 and sha256 is not null')}
@@ -211,6 +217,9 @@ class Pages:
                 return unpack(r[0])
         if sha in self.live_url:
             r = self.live.execute('select raw_zlib from live where url=?', (self.live_url[sha],)).fetchone()
+            return unpack(r[0]) if r and r[0] else None
+        if sha in self.listing_url:
+            r = self.listings.execute('select raw_zlib from captures where capture_url=?', (self.listing_url[sha],)).fetchone()
             return unpack(r[0]) if r and r[0] else None
         return None
 
@@ -353,7 +362,15 @@ def rejected(c, pi):
 
 def collect_one(c, W, pi, site, pages, others, wayback=False, retry=False):
     refs = page_refs(site)
+    # the PI's two latest department listings: only an image with the full name counts there
+    refs += [(x['sha256'], x['url'], LISTING[0]) for x in sorted(pi.get('listings') or [], key=lambda x: x.get('year') or 0)[-2:]
+             if x.get('sha256') and x.get('url') and x['sha256'] not in {r[0] for r in refs}]
     read = [(b, url, kind, sha) for sha, url, kind in refs if (b := pages.get(sha))]
+    own = (site or {}).get('url')
+    if own and W is not None and not any(k not in LISTING for *_, k, _ in read):   # the recorded site was never stored: read it now
+        body, _ = get_live(W, c, original(own)[0], retry)
+        if body:
+            read.insert(0, (body, original(own)[0], site.get('kind') or 'lab_site', hashlib.sha256(body).hexdigest()))
     detail = dict(pages_recorded=len(refs), pages_read=[dict(url=u, kind=k, sha256=s) for _, u, k, s in read], tried=[])
     if not read:
         return 'no_stored_page', detail
@@ -382,19 +399,21 @@ def collect_one(c, W, pi, site, pages, others, wayback=False, retry=False):
             return 'proposed', detail
         refused |= result == 'robots_or_host_refusal'
         failed |= result not in LOOKED_AT and result != 'robots_or_host_refusal'
+    if own and not any(k not in LISTING for *_, k, _ in read):
+        failed = True   # only a listing could be read, not the PI's own page
     if failed or refused:   # a candidate nobody could look at is not an absence
         return ('fetch_failed' if failed else 'robots_or_host_refusal'), detail
     return 'no_photo_on_checked_pages', detail
 
 
-def collect(school, only=None, limit=None, offline=False, wayback=False, retry=False):
+def collect(school, only=None, limit=None, offline=False, wayback=False, retry=False, again=False):
     pis = json.loads(Path(P.data('pis.json', school)).read_text())
     keys = {p['pi']: name_keys([p['pi'], *(p.get('names') or [])]) for p in pis}
     sites, pages = websites(school), Pages(school)
     c = connect(school)
     W = None if offline else fetcher(c, school)
     out = opted_out(c)
-    done = {pi for pi, st in c.execute('select pi, status from outcomes') if st in ('proposed', 'accepted', 'opted_out', 'no_photo_on_checked_pages')}
+    done = {pi for pi, st in c.execute('select pi, status from outcomes') if st in ('proposed', 'accepted', 'opted_out') or (st == 'no_photo_on_checked_pages' and not again)}
     todo = [p for p in pis if p['pi'] not in out and (p['pi'] == only if only else retry or p['pi'] not in done)][:limit]
     for i, p in enumerate(todo, 1):
         others = {k for n, ks in keys.items() if n != p['pi'] for k in ks}
@@ -439,7 +458,7 @@ def compute(school):
     cur = current(school)
     n = collections.Counter(r['status'] for r in cur.values())
     closed = sum(n[s] for s in CLOSED)
-    return dict(school=school, stage=12, measured_at=now(), pis=len(cur), closed=closed, open=len(cur) - closed,
+    return dict(school=school, stage=13, measured_at=now(), pis=len(cur), closed=closed, open=len(cur) - closed,
                 photos=n['accepted'], by_status=dict(sorted(n.items())), gate='pass' if cur and closed == len(cur) else 'fail', rows=cur)
 
 
@@ -462,10 +481,10 @@ def atomic(path, data):
 def write(r):
     dest = P.school_part(r['school'], 'reports')
     atomic(dest / 'pi-photos.json', (json.dumps(r, ensure_ascii=False, indent=1) + '\n').encode())
-    lines = ['# Stage 12: PI photos', '', f"Measured {r['measured_at']}; gate: {r['gate']}; {r['photos']} of {r['pis']} PIs have an accepted photo.", '',
+    lines = ['# Stage 13: PI photos', '', f"Measured {r['measured_at']}; gate: {r['gate']}; {r['photos']} of {r['pis']} PIs have an accepted photo.", '',
              '| PI | Outcome | Found on |', '| --- | --- | --- |']
     lines += [f"| {pi.replace('|', '/')} | {x['status']} | {(x['photo'] or {}).get('page', '')} |" for pi, x in r['rows'].items()]
-    atomic(dest / 'STAGE-12.md', ('\n'.join(lines) + '\n').encode())
+    atomic(dest / 'STAGE-13.md', ('\n'.join(lines) + '\n').encode())
 
 
 def record(school, entries):
@@ -575,6 +594,7 @@ def main(argv=None):
     ap.add_argument('--offline', action='store_true', help='select from stored pages only; fetch nothing')
     ap.add_argument('--wayback', action='store_true', help='an image gone from the live web is read from the archive (shared 6 s slot)')
     ap.add_argument('--retry', action='store_true', help='also PIs that already have an outcome, with fresh requests')
+    ap.add_argument('--again', action='store_true', help='also judge again the PIs closed without a photo, from stored answers')
     ap.add_argument('--write', action='store_true')
     ap.add_argument('--display', choices=('link', 'thumbnail'))
     ap.add_argument('--out')
@@ -586,7 +606,7 @@ def main(argv=None):
     if a.action == 'export' and not a.display:
         ap.error('--display is required (docs/PI-PHOTOS.md)')
     if a.action == 'collect':
-        collect(school, a.pi, a.limit, a.offline, a.wayback, a.retry)
+        collect(school, a.pi, a.limit, a.offline, a.wayback, a.retry, a.again)
     elif a.action == 'sheet':
         print(sheet(school, a.out), 'proposals')
         return 0
