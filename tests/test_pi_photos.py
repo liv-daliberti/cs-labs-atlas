@@ -205,6 +205,37 @@ def test_the_pis_own_words_are_not_a_colleague_and_initials_only_names_still_wor
     assert H.score('R. Sekar portrait', 'x.jpg', keys, 'department_listing', {('uma', 'sekar')})[0] == 0
 
 
+def test_images_drawn_by_a_page_script_carry_their_name():
+    page = """<script>var ret = [{"title":"李波","url":"../info/1.htm","picUrl":"/__local/a.jpg","fields":{"zc":"x"}},{"title":"刘祥龙","url":"../info/2.htm","picUrl":"/__local/b.jpg"},
+      {"title":"王磊","url":"../info/3.htm","picUrl":"/__local/c.jpg"},{"title":"王磊","url":"../info/4.htm","picUrl":"/__local/d.jpg"}];</script>
+      <script>u.addimg("/_resources/e.jpg?randomid=1","","曹忠升","17576");</script>"""
+    url = 'https://x.edu.cn/szdw/list.htm'
+    found = lambda name: [c['url'] for c in H.candidates([(page, url, 'department_listing', 's')], H.name_keys([name]))]
+    assert found('刘祥龙') == ['https://x.edu.cn/__local/b.jpg']
+    assert found('曹忠升') == ['https://x.edu.cn/_resources/e.jpg?randomid=1']
+    assert found('王磊') == []   # two people of one name
+    assert H.name_links(page, url, H.name_keys(['刘祥龙']))[0][0] == 'https://x.edu.cn/info/2.htm'
+    assert H.name_links(page, url, H.name_keys(['王磊'])) == []
+
+
+def test_a_lab_site_at_the_pis_own_address_is_their_page():
+    find = lambda url, name, img: [c['why'] for c in H.candidates([(img, url, 'lab_site', 's')], H.name_keys([name]))]
+    assert find('https://ylmao.github.io/', 'Yunlong Mao [NJU primary c87]', '<img src="portrait.jpg">') == ['portrait_word_on_own_page']
+    assert find('https://personal.ntu.edu.sg/anwitaman/', 'Anwitaman Datta', '<img src="images/anwitaman.jpg">') == ['first_name_on_own_page']
+    assert find('https://maolab.org/', 'Yunlong Mao', '<img src="portrait.jpg">') == []
+    assert find('https://ylmao.github.io/', 'Yunlong Mao', '<img src="https://s01.flagcounter.com/mini/a.png">') == []
+
+
+def test_a_chinese_portrait_label_is_not_a_name():
+    page = '<img src="/DFS/file/2020/x.jpg" alt="头像">'
+    assert H.candidates([(page, 'https://x.edu.cn/fuxiao/', 'school_profile', 's')], H.name_keys(['伏晓']))[0]['why'] == 'portrait_word_on_own_page'
+
+
+def test_an_alt_text_that_repeats_the_file_name_is_not_another_person():
+    page = '<img src="/people/faculty/images/jfcai.jpg" alt="jfcai">'
+    assert H.candidates([(page, 'https://x.edu/profile/jfcai', 'school_profile', 's')], H.name_keys(['Jian-Feng Cai']))[0]['why'] == 'lead_image_on_own_profile'
+
+
 def test_a_plain_portrait_beats_a_news_picture():
     html = '<img src="news.jpg" alt="Seny Kamara receiving an award certificate from Marco Livesu"><img src="kamara.jpg">'
     assert [c['url'][-10:] for c in H.candidates([(html, 'https://x.edu/kamara', 'school_profile', 's')], KEYS)] == ['kamara.jpg', '.edu/news.jpg'[-10:]]

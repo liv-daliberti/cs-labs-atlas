@@ -33,11 +33,12 @@ from pathlib import Path
 
 import atlas_paths as P
 
-HINT = re.compile(r'head-?_?shot|portrait|profile|photo|avatar|selfie|(?<![a-z])(?:me|face|pic|picture|bio|faculty)(?![a-z])', re.I)
-NOT_PORTRAIT = re.compile(r'logo|icon|sprite|banner|favicon|pixel|badge|spinner|tracking|header|footer|button|arrow|qr-?code|/flags?/|placeholder|default[-_]?(?:user|avatar|profile|image)|(?:user|avatar|profile|image|person)[-_]default|silhouette|^(?:error|loading|blank|menu)\b', re.I)
+HINT = re.compile(r'head-?_?shot|portrait|profile|photo|avatar|selfie|(?<![a-z])(?:me|face|pic|picture|bio|faculty)(?![a-z])|头像|照片|相片|證件照|证件照', re.I)
+NOT_PORTRAIT = re.compile(r'logo|icon|sprite|banner|favicon|pixel|badge|spinner|tracking|header|footer|button|arrow|qr-?code|/flags?/|placeholder|default[-_]?(?:user|avatar|profile|image)|(?:user|avatar|profile|image|person)[-_]default|silhouette|^(?:error|loading|blank|menu)\b|^(?:nav|close|position|search|bg|btn|share|phone|wechat|weixin)(?:[-_.\d]|$)', re.I)
+NOT_CONTENT = re.compile(r'statcounter|flagcounter|clustrmaps|piwik|matomo|facebook\.com/tr\b|linkedin\.com/collect|shields\.io|/badge/|d=identicon|spamspan|error-page|/spacer\.|img-404', re.I)   # counters, trackers, badges
 GENERIC_ALT = set('''a an and the of for to my me i photo photograph picture pic image img headshot head shot portrait profile user avatar face bio
 faculty professor prof dr phd thumbnail icon self selfie by in at on is with alt missing not available small large square cropped copy final web new
-personal homepage home page jpg jpeg png gif webp'''.split())
+personal homepage home page jpg jpeg png gif webp 头像 照片 个人照片 教师照片 相片 证件照'''.split())
 WAYBACK = re.compile(r'^https?://web\.archive\.org/web/(\d{4,14})[a-z_]*/(https?):/+(.+)$', re.I)
 OWN = ('pi_homepage', 'school_profile')    # pages about one person; a lab_site shows the whole group
 LISTING = ('department_listing',)          # many people: only an image that carries the PI's full name counts
@@ -64,7 +65,7 @@ def name_keys(names):
     """(first, last) of every spelling of the PI; CJK and one-word names are kept whole."""
     out = []
     for n in names:
-        w = words(re.sub(r'\([^)]*\)|"[^"]*"', ' ', n))
+        w = words(re.sub(r'\([^)]*\)|\[[^\]]*\]|"[^"]*"', ' ', n))
         if len(w) >= 2:
             first = next((x for x in w[:-1] if len(x) > 1), w[0])
             out.append((first, w[-1]))
@@ -135,6 +136,8 @@ def score(text, filename, keys, page_kind, others=()):
     last = any(b in t or has(f, b) for _, b in keys)
     first = any(a in t or a in f for a, _ in named)
     unknown = [x for x in t if x not in GENERIC_ALT and len(x) > 1 and not any(x in k for k in keys)]
+    if page_kind == 'school_profile':   # an alt text that only repeats the file name (jfcai | jfcai.jpg) says nothing about someone else
+        unknown = [x for x in unknown if x not in f]
     if unknown and not last and not first:
         return 0, 'text_about_something_else'
     if last:
@@ -167,6 +170,32 @@ def json_rows(html):
     return rows
 
 
+TSITES = re.compile(r'\.addimg\(\s*"([^"]+)"\s*,\s*"[^"]*"\s*,\s*"([^"]*)"')   # the faculty-homepage system many Chinese universities use
+
+
+def script_rows(html):
+    """Objects of the JSON arrays written inside a page's scripts (staff lists the browser draws: Beihang)."""
+    text, rows, at = html.decode('utf-8', 'replace') if isinstance(html, bytes) else html, [], 0
+    while (m := re.compile(r'\[\s*\{\s*"').search(text, at)):
+        try:
+            value, at = json.JSONDecoder(strict=False).raw_decode(text, m.start())
+            rows += [d for d in value if isinstance(d, dict)]
+        except ValueError:
+            at = m.end()
+    return rows
+
+
+def script_images(html):
+    """(link, name) of images drawn by a page's scripts. A name with two different pictures is two people: neither counts."""
+    text = html.decode('utf-8', 'replace') if isinstance(html, bytes) else html
+    pairs = [(m[1], m[2]) for m in TSITES.finditer(text)]
+    pairs += [(v, row_name(d)) for d in script_rows(text) for v in d.values() if isinstance(v, str) and IMAGE_LINK.search(v)]
+    links = {}
+    for link, name in pairs:
+        links.setdefault(name.strip(), set()).add(link)
+    return [(link, name) for link, name in pairs if name.strip() and len(links[name.strip()]) == 1]
+
+
 def row_name(d):
     return next((d[k] for k in ('name', 'fullName', 'full_name', 'displayName', 'title') if isinstance(d.get(k), str)), '')
 
@@ -180,6 +209,7 @@ def name_links(html, page_url, keys):
     else:
         soup = BeautifulSoup(html, 'html.parser')
         pairs = [(a.get_text(' ') or a.get('title') or '', a['href']) for a in soup.find_all('a', href=True)]
+        pairs += [(row_name(d), d[k]) for d in script_rows(html) for k in ('link', 'url', 'href') if isinstance(d.get(k), str)]
     found = {}
     for text, href in pairs:
         w = words(text)
@@ -224,10 +254,12 @@ def images(html, page_url):
             parts = urllib.parse.urlsplit(url)
         except ValueError:
             return
-        if parts.scheme not in ('http', 'https') or not parts.hostname or parts.path.lower().endswith('.svg'):
+        if parts.scheme not in ('http', 'https') or not parts.hostname or parts.path.lower().endswith('.svg') or NOT_CONTENT.search(url):
             return
         out.setdefault(url, (url, stamp or ts, ' '.join(text.split())[:300], parts.path.rsplit('/', 1)[-1]))
 
+    for link, name in script_images(html):
+        add(link, name)
     for im in soup.find_all('img'):
         text = ' '.join(filter(None, (im.get('alt'), im.get('title'))))
         fig = im.find_parent('figure')
@@ -245,10 +277,19 @@ def images(html, page_url):
     return list(out.values())
 
 
+def personal(url, keys):
+    """The address itself carries the PI's name and no word for a group: ylmao.github.io, personal.ntu.edu.sg/anwitaman."""
+    u = urllib.parse.urlsplit(original(url)[0])
+    where = urllib.parse.unquote((u.hostname or '') + u.path).lower()
+    return not re.search(r'lab|group|team|people|member|staff', where) and any(len(k) >= 3 and k in where for pair in keys for k in pair)
+
+
 def candidates(pages, keys, others=()):
     """Best first. pages = [(html, url, kind, sha256)]."""
     found = {}
     for html, url, kind, sha in pages:
+        if kind == 'lab_site' and personal(url, keys):
+            kind = 'pi_homepage'
         lead = False   # the first content image of the page has been seen
         for order, (src, ts, text, fn) in enumerate(images(html, url)):
             if NOT_PORTRAIT.search(fn) or NOT_PORTRAIT.search(text):

@@ -28,7 +28,7 @@ Identity comes from the page, never from comparing faces. In order of strength:
 | the full name in the file name | any recorded page except as noted below |
 | the surname, in the text or file name | the PI's own page, school profile or lab site |
 | the first name, or a word such as "headshot" or "me" | the PI's own page or school profile only |
-| the first image of the page, with nothing else to go on | the PI's own homepage only |
+| the first content image of the page, with nothing else to go on | the PI's own homepage or school profile |
 
 An image whose text or file name gives another PI of the school is never proposed. Neither is a logo, banner or placeholder, an image under 80 px, or one shaped like a banner.
 
@@ -80,3 +80,6 @@ Export every published school in one call: the install replaces the whole folder
 - A PI for whom only a listing could be read stays open (`no_stored_page`): a listing alone never proves that there is no photo.
 - The first content image of the PI's own school profile may be proposed as a weak tie. An unnamed picture that is also shown for a colleague is refused.
 - Initials are not a first name ("CHAN, C H" fits every Chan of a department). A PI whose own name is only initials keeps them when no colleague has the same last name.
+- Images that a page's script draws count with the name the script gives them: staff lists written as data (Beihang) and the faculty-homepage system of many Chinese universities (`addimg`). Two people of one name with two pictures: neither counts.
+- A lab site whose address carries the PI's name and no word for a group (`ylmao.github.io`) is read as their own homepage.
+- Counters, trackers and page furniture never count as the first image. 头像, 照片 and 证件照 are portrait words, not names. On a school profile, an alt text that only repeats the file name is ignored.
