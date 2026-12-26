@@ -236,6 +236,13 @@ def test_an_alt_text_that_repeats_the_file_name_is_not_another_person():
     assert H.candidates([(page, 'https://x.edu/profile/jfcai', 'school_profile', 's')], H.name_keys(['Jian-Feng Cai']))[0]['why'] == 'lead_image_on_own_profile'
 
 
+def test_a_name_inside_another_name_is_not_a_match():
+    s = lambda f, n: H.score('', f, H.name_keys([n]), 'department_listing')[1]
+    assert s('zhangjingzhao.jpg', 'Zhao Hang') == 'listing_image_without_full_name'
+    for f, n in (('zhangjingzhao.jpg', 'Zhang Jingzhao'), ('jeffhuang.png', 'Jeff Huang'), ('smithjohn2.jpg', 'John Smith'), ('john-smithphoto.jpg', 'John Smith'), ('li_wei.jpg', 'Wei Li'), ('정재웅교수.jpg', '정재웅')):
+        assert s(f, n) == 'full_name_in_file_name', f
+
+
 def test_a_plain_portrait_beats_a_news_picture():
     html = '<img src="news.jpg" alt="Seny Kamara receiving an award certificate from Marco Livesu"><img src="kamara.jpg">'
     assert [c['url'][-10:] for c in H.candidates([(html, 'https://x.edu/kamara', 'school_profile', 's')], KEYS)] == ['kamara.jpg', '.edu/news.jpg'[-10:]]

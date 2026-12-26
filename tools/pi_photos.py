@@ -106,6 +106,17 @@ def has(tokens, part):
     return part in tokens or (len(part) >= 4 and any(part in t for t in tokens))
 
 
+def together(tokens, a, b):
+    """Both names in a file name: as words, or run together (jeffhuang, smithphoto). A part inside another name does not count
+    (zhangjingzhao.jpg is not Zhao Hang)."""
+    if a == b:   # a name kept whole: 정재웅교수.jpg
+        return a in tokens or (len(a) >= 3 and any(t.startswith(a) for t in tokens))
+    if any(len(a + b) >= 6 and (a + b in t or b + a in t) for t in tokens):
+        return True
+    edge = lambda x: x in tokens or (len(x) >= 4 and any(t.startswith(x) or t.endswith(x) for t in tokens))
+    return edge(a) and edge(b) and (a in tokens or b in tokens or not any(a in t and b in t and len(t) < len(a) + len(b) for t in tokens))
+
+
 NEWS_WORDS = 14
 COMPANY = re.compile(r"\b(?:and|with|from|&)\s+[A-Z][\w'-]+\s+(?:[A-Z]\.\s+)?[A-Z][a-z]+")
 
@@ -118,7 +129,7 @@ def score(text, filename, keys, page_kind, others=()):
     named = [k for k in keys if given(k[0])] or [k for k in keys if not any(b == k[1] for _, b in others)]
     own = page_kind in OWN
     full_text = any(a in t and b in t for a, b in named)
-    full_file = any(has(f, a) and has(f, b) for a, b in named)
+    full_file = any(together(f, a, b) for a, b in named)
     # names a colleague: another person's portrait, or a shot of several people
     # (the PI's own words do not count twice: Leong Wei Lin is not the colleague Wei Lin)
     rest_t, rest_f = without(t, named), without(f, named)
