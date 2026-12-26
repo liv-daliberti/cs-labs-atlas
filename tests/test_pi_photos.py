@@ -117,6 +117,20 @@ def test_an_image_nobody_could_open_is_not_an_absence(case, monkeypatch, result,
     assert H.collect_one(H.connect('u'), object(), {'pi': 'Seny Kamara'}, site, Stored(), ())[0] == status
 
 
+def test_a_silent_host_is_asked_once_per_run(case, monkeypatch):
+    c = H.connect('u')
+    c.execute('create table robots (host text primary key, fetched_at text, status int, body text)')
+    c.execute("insert into robots values ('dead.edu', '', -1, '')")
+    asked = []
+
+    class Web:
+        @staticmethod
+        def live(c, url, refresh=False):
+            asked.append(url)
+    monkeypatch.setattr(H, 'DEAD', set())
+    assert [H.get_live(Web, c, f'https://dead.edu/{i}.jpg') for i in range(3)] == [(None, 'http_-1')] * 3 and len(asked) == 1
+
+
 @pytest.mark.skipif(not shutil.which('convert'), reason='ImageMagick not installed')
 def test_measure_and_thumbnail():
     png = subprocess.run(['convert', '-size', '640x800', 'xc:red', 'png:-'], capture_output=True, check=True).stdout

@@ -46,6 +46,7 @@ LISTING = ('department_listing',)          # many people: only an image that car
 MAGIC = ((b'\xff\xd8\xff', 'jpeg'), (b'\x89PNG\r\n\x1a\n', 'png'), (b'GIF8', 'gif'))
 MIN_SIDE, MAX_BYTES, TRIES = 80, 20_000_000, 4
 LOOKED_AT = ('not_an_image', 'too_small', 'not_portrait_shaped', 'rejected_by_review', 'archive_404')
+DEAD = set()   # hosts whose robots.txt did not answer in this process
 CLOSED = ('accepted', 'no_photo_on_checked_pages', 'opted_out')
 DECISIONS = {'accept': 'accepted', 'reject': 'rejected', 'opt_out': 'opted_out'}
 
@@ -311,8 +312,15 @@ def same_site(a, b):
 def get_live(W, c, url, retry=False):
     """(bytes or None, result). Redirects are followed only inside the same site; each hop passes robots again."""
     for _ in range(4):
+        host = urllib.parse.urlsplit(url).netloc
+        if host in DEAD:   # did not answer earlier in this run: the next run asks again
+            return None, 'http_-1'
         r = W.live(c, url, refresh=retry)
         if r is None:
+            row = c.execute('select status from robots where host=?', (host,)).fetchone()
+            if row and row[0] == -1:
+                DEAD.add(host)
+                return None, 'http_-1'
             return None, 'robots_or_host_refusal'
         st = r[0]
         if st == 200:
@@ -572,7 +580,7 @@ def main(argv=None):
     if a.action in ('sheet', 'export') and not a.out:
         ap.error('--out is required')
     if a.action == 'export' and not a.display:
-        ap.error('--display is required: hosting copies of photos is the owner\'s decision (docs/PI-PHOTOS.md)')
+        ap.error('--display is required (docs/PI-PHOTOS.md)')
     if a.action == 'collect':
         collect(school, a.pi, a.limit, a.offline, a.wayback, a.retry)
     elif a.action == 'sheet':

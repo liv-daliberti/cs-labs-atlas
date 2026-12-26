@@ -66,5 +66,5 @@ Export every published school in one call: the install replaces the whole folder
 - Images, results and decisions are in `stores/<school>/pi-photos.sqlite`, which is not in git. Reports are `reports/pi-photos.json` and `reports/STAGE-12.md`.
 - Photos on faculty pages rarely state a licence, so each record says `licence: not_stated`. `atlas pi-photos export` therefore requires an explicit `--display`:
   - `link` writes only the source page, with no image;
-  - `thumbnail` also writes a 320 px copy for the site to serve, credited and linked to its source page. It needs the owner's decision, because the site otherwise hosts only openly licensed files (D-0012).
+  - `thumbnail` also writes a 320 px copy for the site to serve, credited and linked to its source page. The owner approved this for the site on 2026-12-25, with the source link and removal on request. Papers stay under D-0012.
 - **Removal:** when a PI asks, record `opt_out`. The stored bytes are deleted, and later collections and exports skip that person.
