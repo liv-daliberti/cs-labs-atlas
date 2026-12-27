@@ -1781,6 +1781,17 @@
      "url": "https://www.cs.princeton.edu/people/profile/aalevy",
      "at": "2026-10-30T17:21:08+00:00",
      "result": "listed"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://amitlevy.com/",
+     "on": "https://www.cs.princeton.edu/people/profile/aalevy",
+     "at": "2026-10-22T18:41:17+00:00",
+     "result": "listed",
+     "anchor_href": "/~aalevy",
+     "source_sha256": "93f0f49c2acf85919bfbae24d131cd7c8efd29958c512858aca7a245a1cf6e6c",
+     "via": "https://www.cs.princeton.edu/~aalevy",
+     "note": "The profile links /~aalevy; its fetch on 2026-10-22 (labpage-captures id 108, sha256 687a54fca220ad49b850e51c4af748e4285ca74d94b7d92e19c58ec7b5edd1c1) ended at final URL https://amitlevy.com/. That copy was deleted on 2026-12-25 on the owner's instruction; the deletion log scratch/s3-all-1219/levy-removal/deleted-captures.json keeps url, final_url and sha256. Nothing from the site is read or used."
     }
    ],
    "official_link_evidence": [
@@ -1809,9 +1820,13 @@
    ],
    "robots": {
     "host": "amitlevy.com",
+    "robots_url": "https://amitlevy.com/robots.txt",
     "allowed": false,
-    "verdict": "names_our_agents",
-    "rule": "robots.txt group for ClaudeBot / anthropic-ai: Disallow: / (stage 6 kit refusal 2026-12-25)"
+    "verdict": "refused",
+    "rule": "Disallow: / (groups User-agent: ClaudeBot, User-agent: anthropic-ai, User-agent: Claude-Web)",
+    "checked_at": "2026-12-25T08:34:38",
+    "status": 200,
+    "stored": "schools/princeton/raw/school-captures.sqlite, table robots, host amitlevy.com (read by the stage 6 kit, which then refused the page)"
    }
   },
   {
