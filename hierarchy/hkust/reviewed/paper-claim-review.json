@@ -205,6 +205,72 @@
           "kind": "arxiv_abstract_page"
         }
       ]
+    },
+    {
+      "id": "hkust-20261227-qiangyang-W3111502470",
+      "pi": "Qiang YANG 楊强",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W3111502470",
+        "doi": "10.1007/s10618-020-00729-1"
+      },
+      "why": "The OpenAlex byline gives Qiang Yang only 'WeBank, Shenzhen, China', and page 1 of arXiv v1 (the journal article's author block) likewise prints WeBank alone for him, while HKUST is printed for other authors. The PI's own authorship names another institution and not the school, so the lab-paper rule does not admit the work to his lab (it stays a lab paper of Yangqiu Song). The hold records that review outcome for the open Wenyi Xiao link and admits no paper.",
+      "reviewed_by": "claude-s3-all-1219",
+      "reviewed_at": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2012/2012.04945v1.pdf",
+          "sha256": "e6005c47190bf1967abb53cbeffef43005fbb9274a7eb36fdf9c5190bc429b32",
+          "quote": "Qiang Yang WeBank, China"
+        }
+      ]
+    },
+    {
+      "id": "hkust-20261227-qiongluo-W7203734060",
+      "pi": "Qiong LUO 羅瓊",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W7203734060",
+        "doi": "10.48550/arxiv.2608.17414"
+      },
+      "why": "Page 1 of arXiv v1 and the raw OpenAlex affiliation name only HKUST(GZ), the Guangzhou university that the school charter excludes (schools/hkust.toml affiliation.excluded_regex). The derived Hong Kong institution id cannot override the literal excluded-campus string, so the build withholds the work (school_excluded_child_only). The hold records that outcome for the open Yuanbang Liu link and admits no paper.",
+      "reviewed_by": "claude-s3-all-1219",
+      "reviewed_at": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2608/2608.17414v1.pdf",
+          "sha256": "dda83895ccb3682663c4605acc0f6b2050c3e65dbf9b29c3f9d63a26293adc7e",
+          "quote": "Yuanbang Liu, Chenxi Ruan, Yihan Hou, Qiong Luo & Wei Zeng"
+        },
+        {
+          "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2608/2608.17414v1.pdf",
+          "sha256": "dda83895ccb3682663c4605acc0f6b2050c3e65dbf9b29c3f9d63a26293adc7e",
+          "quote": "HKUST(GZ)"
+        }
+      ]
+    },
+    {
+      "id": "hkust-20261227-qiangyang-W2950692118",
+      "pi": "Qiang YANG 楊强",
+      "decision": "hold",
+      "match": {
+        "oa": "https://openalex.org/W2950692118"
+      },
+      "why": "OpenAlex gives Qiang Yang only 'WeBank', so the page-1 reader never selected this KDD 2019 work (neither unaffiliated nor carrying a school institution id) and no page row exists. Page 1 of arXiv v1 prints 'Qiang Yang†∗' with ∗ = Hong Kong University of Science and Technology, and the 2019 CSE listing covers the date: a reader sees Yang at HKUST as well as WeBank. There is no accept action, and a retie of a released school would touch many records, so the claim is held as an explicit review outcome, as for Princeton (Klusowski, 2026-12-27), EPFL (Lazarevski) and Cambridge (Lio). The hold explains the open Wenyi Xiao link (paper_not_lab_paper, with W3111502470) and admits no paper.",
+      "reviewed_by": "claude-s3-all-1219",
+      "reviewed_at": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1905/1905.11900v1.pdf",
+          "sha256": "eda6e86419cf11369b88721e7b7def3e3eec95986e72e812d058e36b883aa724",
+          "quote": "Vincent W. Zheng† , Qiang Yang†∗"
+        },
+        {
+          "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1905/1905.11900v1.pdf",
+          "sha256": "eda6e86419cf11369b88721e7b7def3e3eec95986e72e812d058e36b883aa724",
+          "quote": "∗ Hong Kong University of Science and Technology, Hong Kong"
+        }
+      ]
     }
   ]
 }
