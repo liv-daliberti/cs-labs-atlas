@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "school": "princeton",
+ "decisions": [
+  {
+   "id": "klusowski-randomized-greedy-model-search-preprint-2025",
+   "pi": "Jason Klusowski",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W4415334302",
+    "doi": "10.48550/arxiv.2506.15643"
+   },
+   "why": "OpenAlex lists no institution for Klusowski on this arXiv preprint. Page 1 of arXiv v1 prints 'Jason M. Klusowskia,11,*' with affiliation 1 'Department of Operations Research and Financial Engineering, Princeton University', but the page-1 reader stored the work as ok_untied: the run-together markers ('a,11,*') defeat the mechanical marker pairing. A reader sees Klusowski at Princeton. There is no accept action, and a tie-rule change or retie on released Princeton would touch many records, so the claim is held as an explicit review outcome, as for EPFL (owner 2026-12-25, Lazarevski) and Cambridge (Lio). The hold explains the open Chang Yu link (paper_not_lab_paper) and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-27",
+   "evidence": [
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.15643v1.pdf",
+     "sha256": "941d23e84a0f4aa1e80109f1aa57d15903df565d26e18ed749e9b538a9afce35",
+     "quote": "Xin Chena1 , Jason M. Klusowskia,11,* , Yan Shuo Tanb2 , and Chang Yua1"
+    },
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.15643v1.pdf",
+     "sha256": "941d23e84a0f4aa1e80109f1aa57d15903df565d26e18ed749e9b538a9afce35",
+     "quote": "1 Department of Operations Research and Financial Engineering, Princeton University"
+    }
+   ]
+  }
+ ]
+}
