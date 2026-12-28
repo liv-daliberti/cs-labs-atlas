@@ -453456,5 +453456,33 @@
     ],
     "reviewed_by": "claude-s3-all-1219",
     "reviewed_on": "2026-12-26"
+  },
+  {
+    "school": "brown",
+    "pi": "Sohini Ramachandran",
+    "student": "brown_fac_samuel-punshon-smith",
+    "action": "rename",
+    "name": "Samuel Pattillo Smith",
+    "person": "ext:brown:samuel-pattillo-smith",
+    "reason": "Both sources of this record name the Ramachandran PhD student Sam (Samuel Pattillo) Smith: the lab's people page ('Sam Smith graduate student', joined June 2017) and his 2022 Brown PhD thesis with Ramachandran as advisor. A family-name match had keyed the record to the Applied Mathematics faculty member Samuel Punshon-Smith (Prager Assistant Professor), a different person. Students audit seed d9dbc5090ac5 (claude-s3-all-1219-reviewer-brown) failed the row as the wrong person.",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20210122214020id_/http://brown.edu/Research/Ramachandran_Lab/people/",
+        "sha256": "0232e3c7e26e734cf89087205eb749bde58de1c3b36fd6ee0839bb371b16d7a8",
+        "quote": "Sam Smith graduate student"
+      },
+      {
+        "url": "https://repository.library.brown.edu/api/search/?q=genre:theses%20AND%20date_dsi:%5B2016-01-01T00:00:00Z%20TO%202026-12-31T23:59:59Z%5D&fl=pid,contributor_display,mods_note_thesis_ssim,rel_type_facet_ssim,ir_collection_name,primary_title&sort=pid%20asc&rows=500&start=500",
+        "sha256": "b5e11f2b70e455edcb881ef8ffabb4b89c40ebf1367e1cf9b4f4e3a86e34148a",
+        "quote": "\"Smith, Samuel Pattillo (creator)\", \"Ramachandran, Sohini (Advisor)\""
+      },
+      {
+        "url": "https://web.archive.org/web/20220307201501id_/https://bulletin.brown.edu/archive/2019-20/faculty/",
+        "sha256": "de9242167e397f586f68b99b22b4c18920c4b8d6050c1a65ab9e51471456529b",
+        "quote": "Samuel Punshon-Smith Prager Assistant Professor of Applied Mathematics"
+      }
+    ],
+    "reviewed_by": "claude-s3-all-1219",
+    "reviewed_at": "2026-12-28"
   }
 ]
