@@ -1,55 +1,52 @@
 {
  "school": "vt",
  "summary": {
-  "labs": 93,
-  "with_students": 45,
-  "with_papers": 35,
+  "labs": 141,
+  "with_students": 113,
+  "with_papers": 136,
   "students_reasoned": {
-   "open": 33,
-   "appointment_ended_early": 1,
-   "new_hire_2025_or_later": 14
+   "sources_exhausted": 16,
+   "open": 8,
+   "new_hire_no_students_yet": 1,
+   "administrator_no_lab": 1,
+   "appointment_ended_early": 2
   },
   "papers_reasoned": {
-   "open": 48,
-   "appointment_ended_early": 1,
-   "new_hire_2025_or_later": 9
+   "sources_exhausted": 1,
+   "no_identity": 4
   },
-  "papers_per_lab_median": 0
+  "papers_per_lab_median": 25
  },
  "labs": [
   {
    "pi": "Osman Balci",
    "department": "CS",
    "title": "Emeritus faculty",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 8,
+   "members": 8,
+   "student_sources": {
+    "lab page": 8
+   },
+   "papers": 6,
+   "reasons": {}
   },
   {
    "pi": "Christopher L. Barrett",
    "department": "CS",
    "title": "Professors",
    "students": 0,
+   "members": 0,
    "student_sources": {},
-   "papers": 0,
+   "papers": 5,
    "reasons": {
     "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
+     "code": "sources_exhausted",
+     "why": "The 2017 VT news article identifies Barrett as a VT Biocomplexity Institute and CS professor, and the dated VT faculty catalog confirms the appointment. Both checked sources discuss faculty status and research, but neither names an individual VT advisee or lab student in the 2016–2018 overlap. Biocomplexity collaborators and paper coauthors are not assumed to be students.",
+     "sources_checked": [
+      "https://news.vt.edu/articles/2017/10/bi-beyondsequencealignment.html (sha256 98db9dd2f5e1cbeffcb00c049c0552c3fc9594f5cb75c8f39c2ee52874a27be8, captured 2026-11-12): vt-barrett-vt-news-r7.html",
+      "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html (sha256 8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4, captured 2026-11-12): vt-barrett-vt-catalog-r7.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -57,49 +54,43 @@
    "pi": "Doug Bowman",
    "department": "CS",
    "title": "Frank J. Maher Professor",
-   "students": 1,
+   "students": 7,
+   "members": 7,
    "student_sources": {
-    "roster+co-author": 1
+    "lab page": 7
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 103,
+   "reasons": {}
   },
   {
    "pi": "Kirk Cameron",
    "department": "CS",
    "title": "Professor",
-   "students": 6,
+   "students": 7,
+   "members": 7,
    "student_sources": {
-    "lab page": 6
+    "lab page": 7
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 39,
+   "reasons": {}
   },
   {
    "pi": "Ing-Ray Chen",
    "department": "CS",
    "title": "Emeritus faculty",
    "students": 0,
+   "members": 0,
    "student_sources": {},
-   "papers": 0,
+   "papers": 41,
    "reasons": {
     "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
+     "code": "sources_exhausted",
+     "why": "VT announced Chen’s emeritus status in 2025. His retained CS homepage describes research and publications but supplies no named 2016–2026 VT advisee or lab roster. The emeritus announcement also names no student. No publication coauthor is inferred to be a student; revisit if a dated adviser or member record is located.",
+     "sources_checked": [
+      "https://people.cs.vt.edu/~irchen/ (sha256 eac9c8cc3b90faf3e3145eface1231f436edd70a69ac68d2418f2b1c28a83ea9, captured 2026-11-12): vt-chen-home-r7.html",
+      "https://news.vt.edu/articles/2025/02/eng-cs-national-dialogue-pandemic-ethics/eng-cs-Ing-Ray-Chen-honored-with-emeritus-status.html (sha256 b6b6cdb30275db6b283d1cfb49bee56e8666d5a9da1d2aaa67f5646236fa08cf, captured 2026-11-12): vt-chen-emeritus-r7.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -107,97 +98,73 @@
    "pi": "Stephen Edwards",
    "department": "CS",
    "title": "Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "adviser list": 1
+   },
+   "papers": 55,
+   "reasons": {}
   },
   {
    "pi": "Wu-chun Feng",
    "department": "CS",
    "title": "Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 31,
+   "members": 31,
+   "student_sources": {
+    "lab page": 31
+   },
+   "papers": 126,
+   "reasons": {}
   },
   {
    "pi": "Edward Fox",
    "department": "CS",
    "title": "Emeritus faculty",
-   "students": 1,
+   "students": 50,
+   "members": 50,
    "student_sources": {
+    "lab page": 49,
     "roster+co-author": 1
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 66,
+   "reasons": {}
   },
   {
    "pi": "Lenwood S. Heath",
    "department": "CS",
    "title": "Emeritus faculty",
-   "students": 5,
+   "students": 21,
+   "members": 21,
    "student_sources": {
-    "lab page": 5
+    "lab page": 21
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 63,
+   "reasons": {}
   },
   {
    "pi": "Dennis Kafura",
    "department": "CS",
    "title": "Emeritus faculty",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "lab page": 1
+   },
+   "papers": 18,
+   "reasons": {}
   },
   {
    "pi": "Wenjing Lou",
    "department": "CS",
    "title": "W.C. English Endowed Professor",
-   "students": 1,
+   "students": 13,
+   "members": 14,
    "student_sources": {
-    "lab page": 1
+    "lab page": 13
    },
-   "papers": 182,
+   "papers": 191,
    "reasons": {}
   },
   {
@@ -205,130 +172,110 @@
    "department": "CS",
    "title": "Professors",
    "students": 1,
+   "members": 1,
    "student_sources": {
     "lab page": 1
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 46,
+   "reasons": {}
   },
   {
    "pi": "T. M. Murali",
    "department": "CS",
    "title": "Professor",
-   "students": 25,
+   "students": 35,
+   "members": 35,
    "student_sources": {
     "roster+co-author": 1,
-    "lab page": 24
+    "lab page": 34
    },
-   "papers": 39,
+   "papers": 40,
    "reasons": {}
   },
   {
    "pi": "Chris North",
    "department": "CS",
    "title": "Professor",
-   "students": 1,
+   "students": 7,
+   "members": 7,
    "student_sources": {
-    "roster+co-author": 1
+    "roster+co-author": 1,
+    "lab page": 6
    },
-   "papers": 1,
+   "papers": 106,
    "reasons": {}
   },
   {
    "pi": "Adrian Sandu",
    "department": "CS",
    "title": "Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 1,
+   "members": 9,
+   "student_sources": {
+    "lab page": 1
+   },
+   "papers": 99,
+   "reasons": {}
   },
   {
    "pi": "Cliff Shaffer",
    "department": "CS",
    "title": "Professor",
-   "students": 5,
+   "students": 16,
+   "members": 16,
    "student_sources": {
-    "lab page": 5
+    "lab page": 14,
+    "adviser list": 2
    },
-   "papers": 57,
+   "papers": 58,
    "reasons": {}
   },
   {
    "pi": "Deborah Tatar",
    "department": "CS",
    "title": "Emeritus faculty",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "lab page": 1
+   },
+   "papers": 27,
+   "reasons": {}
   },
   {
    "pi": "Layne Watson",
    "department": "CS",
    "title": "Emeritus faculty",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 2,
+   "members": 2,
+   "student_sources": {
+    "lab page": 2
+   },
+   "papers": 47,
+   "reasons": {}
   },
   {
    "pi": "Godmar Back",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 3,
+   "students": 4,
+   "members": 4,
    "student_sources": {
-    "lab page": 3
+    "lab page": 4
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 10,
+   "reasons": {}
   },
   {
    "pi": "Ali Butt",
    "department": "CS",
    "title": "Professor",
-   "students": 1,
+   "students": 35,
+   "members": 35,
    "student_sources": {
-    "lab page": 1
+    "lab page": 35
    },
-   "papers": 78,
+   "papers": 81,
    "reasons": {}
   },
   {
@@ -336,46 +283,46 @@
    "department": "CS",
    "title": "Associate Professor",
    "students": 3,
+   "members": 3,
    "student_sources": {
     "lab page": 3
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 21,
+   "reasons": {}
   },
   {
    "pi": "Denis Gracanin",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 4,
+   "students": 26,
+   "members": 26,
    "student_sources": {
-    "lab page": 4
+    "lab page": 26
    },
-   "papers": 121,
+   "papers": 122,
    "reasons": {}
   },
   {
    "pi": "Chang-Tien Lu",
    "department": "CS",
    "title": "Professor",
-   "students": 1,
+   "students": 49,
+   "members": 49,
    "student_sources": {
-    "roster+co-author": 1
+    "roster+co-author": 1,
+    "lab page": 48
    },
-   "papers": 172,
+   "papers": 181,
    "reasons": {}
   },
   {
    "pi": "Alexey Onufriev",
    "department": "CS",
    "title": "Professor",
-   "students": 1,
+   "students": 13,
+   "members": 13,
    "student_sources": {
-    "lab page": 1
+    "lab page": 13
    },
    "papers": 66,
    "reasons": {}
@@ -384,108 +331,93 @@
    "pi": "Eli Tilevich",
    "department": "CS",
    "title": "Professor",
-   "students": 22,
+   "students": 13,
+   "members": 13,
    "student_sources": {
-    "lab page": 22
+    "lab page": 13
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 76,
+   "reasons": {}
   },
   {
    "pi": "Anil Vullikanti",
    "department": "CS",
    "title": "Associate Professors",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "adviser list": 1
+   },
+   "papers": 34,
+   "reasons": {}
   },
   {
    "pi": "Daphne Yao",
    "department": "CS",
    "title": "Professor, Elizabeth and James E. Turner Jr. '56 Faculty Fellow, and CACI Facult",
-   "students": 2,
+   "students": 26,
+   "members": 27,
    "student_sources": {
-    "roster+co-author": 2
+    "lab page": 23,
+    "roster+co-author": 3
    },
-   "papers": 90,
+   "papers": 95,
    "reasons": {}
   },
   {
    "pi": "Liqing Zhang",
    "department": "CS",
    "title": "Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 21,
+   "members": 21,
+   "student_sources": {
+    "lab page": 21
+   },
+   "papers": 98,
+   "reasons": {}
   },
   {
    "pi": "Bert Huang",
    "department": "CS",
    "title": "Assistant Professors",
-   "students": 4,
+   "students": 10,
+   "members": 10,
    "student_sources": {
-    "roster+co-author": 2,
-    "lab page": 2
+    "roster+co-author": 1,
+    "lab page": 9
    },
-   "papers": 17,
+   "papers": 18,
    "reasons": {}
   },
   {
    "pi": "Changhee Jung",
    "department": "CS",
    "title": "Assistant Professors",
-   "students": 1,
+   "students": 7,
+   "members": 7,
    "student_sources": {
-    "lab page": 1
+    "lab page": 7
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 15,
+   "reasons": {}
   },
   {
    "pi": "Dongyoon Lee",
    "department": "CS",
    "title": "Assistant Professors",
    "students": 0,
+   "members": 0,
    "student_sources": {},
-   "papers": 0,
+   "papers": 17,
    "reasons": {
     "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
+     "code": "sources_exhausted",
+     "why": "Lee’s current Stony Brook biography dates his VT assistant professorship to 2014–2019, which the VT 2017–18 faculty catalog corroborates. The checked biography and catalog do not identify a VT student or advisee from the overlapping 2016–2019 period. Current Stony Brook students cannot be assigned to his former VT lab.",
+     "sources_checked": [
+      "https://www3.cs.stonybrook.edu/~dongyoon/index.html (sha256 3fef599d80cf53f523e08a270a2791380b2f8f7aa0c0b56a84c83da80bf706ca, captured 2026-11-12): vt-dongyoon-sbu-r7.html",
+      "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html (sha256 8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4, captured 2026-11-12): vt-dongyoon-catalog-r7.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -493,100 +425,79 @@
    "pi": "Kurt Luther",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 11,
+   "students": 20,
+   "members": 21,
    "student_sources": {
-    "lab page": 11
+    "lab page": 20
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 48,
+   "reasons": {}
   },
   {
    "pi": "B. Aditya Prakash",
    "department": "CS",
    "title": "Assistant Professors",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "lab page": 1
+   },
+   "papers": 31,
+   "reasons": {}
   },
   {
    "pi": "Sharath Raghvendra",
    "department": "CS",
    "title": "Adjunct faculty",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 13,
+   "members": 13,
+   "student_sources": {
+    "lab page": 13
+   },
+   "papers": 21,
+   "reasons": {}
   },
   {
    "pi": "Aisling Kelliher",
    "department": "CS",
    "title": "Associate Professors",
    "students": 5,
+   "members": 5,
    "student_sources": {
     "lab page": 5
    },
-   "papers": 25,
+   "papers": 24,
    "reasons": {}
   },
   {
    "pi": "Na Meng",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 7,
+   "students": 32,
+   "members": 32,
    "student_sources": {
-    "lab page": 7
+    "lab page": 32
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 84,
+   "reasons": {}
   },
   {
    "pi": "Alla Rozovskaya",
    "department": "CS",
    "title": "Assistant Professors",
    "students": 0,
+   "members": 0,
    "student_sources": {},
-   "papers": 0,
+   "papers": 5,
    "reasons": {
     "students": {
-     "code": "appointment_ended_early",
-     "why": "last listed 2017; the appointment at the school ends before the papers can accrue (R-PAP-01)",
-     "quote": "Assistant Professors",
-     "by": "census"
-    },
-    "papers": {
-     "code": "appointment_ended_early",
-     "why": "last listed 2017; the appointment at the school ends before the papers can accrue (R-PAP-01)",
-     "quote": "Assistant Professors",
-     "by": "census"
+     "code": "sources_exhausted",
+     "why": "The VT faculty hiring announcement establishes Rozovskaya’s VT appointment; the current Queens College faculty page identifies her later institution. These checked pages do not name a VT advisee or lab member for 2016–2026. Queens College affiliation and publication coauthors alone do not establish a VT student relationship.",
+     "sources_checked": [
+      "https://news.vt.edu/articles/2015/08/082815-engineering-newfacultyhires.html (sha256 12e899d744bacd57653569f1c65717332208b938fd8d09929c46e7105da8494e, captured 2026-11-12): vt-alla-hire-r7.html",
+      "https://www.cs.qc.cuny.edu/rozovskaya.html (sha256 f5f808e1bfd6df76e3166a4e27128aef27eea2dd5e931e28db85df8db653f0a8, captured 2026-11-12): vt-alla-cuny-r7.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -594,41 +505,32 @@
    "pi": "Francisco Servant",
    "department": "CS",
    "title": "Assistant Professors",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 14,
+   "members": 14,
+   "student_sources": {
+    "lab page": 14
+   },
+   "papers": 12,
+   "reasons": {}
   },
   {
    "pi": "Chandan Reddy",
    "department": "CS",
    "title": "Professor",
-   "students": 5,
+   "students": 7,
+   "members": 7,
    "student_sources": {
-    "lab page": 5
+    "lab page": 7
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 111,
+   "reasons": {}
   },
   {
    "pi": "Matthew Hicks",
    "department": "CS",
    "title": "Associate Professor",
    "students": 9,
+   "members": 9,
    "student_sources": {
     "lab page": 9
    },
@@ -639,67 +541,56 @@
    "pi": "Xun (Steve) Jian",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 4,
+   "students": 21,
+   "members": 21,
    "student_sources": {
-    "lab page": 4
+    "lab page": 21
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 16,
+   "reasons": {}
   },
   {
    "pi": "Tanushree Mitra",
    "department": "CS",
    "title": "Assistant Professors",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 7,
+   "members": 7,
+   "student_sources": {
+    "roster+co-author": 1,
+    "lab page": 6
+   },
+   "papers": 13,
+   "reasons": {}
   },
   {
    "pi": "Gang Wang",
    "department": "CS",
    "title": "Assistant Professors",
-   "students": 1,
+   "students": 22,
+   "members": 22,
    "student_sources": {
-    "lab page": 1
+    "lab page": 22
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 18,
+   "reasons": {}
   },
   {
    "pi": "R. Benjamin Knapp",
    "department": "CS",
    "title": "Emeritus faculty",
    "students": 0,
+   "members": 0,
    "student_sources": {},
-   "papers": 0,
+   "papers": 1,
    "reasons": {
     "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
+     "code": "sources_exhausted",
+     "why": "VT’s emeritus announcement says Knapp advised students but does not name an individual or dated adviser relationship. The current VT faculty directory lists him as emeritus and likewise gives no named student. His historical advising is acknowledged; a specific 2016–2026 student link remains unverified from these sources.",
+     "sources_checked": [
+      "https://news.vt.edu/articles/2026/01/eng-cs-knapp-conferred-emeritus-status.html (sha256 a69caf6f3376b51151b370603c15ef8fc16230ed6b4b9523579c8facd11d4954, captured 2026-11-12): vt-ben-emeritus-r7.html",
+      "https://cs.vt.edu/people/faculty.html (sha256 e3f508169f1ce818a27c3351d14a67a6b652c574feb4a62751510d3ec747203e, captured 2026-11-12): vt-faculty-r7.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -707,43 +598,37 @@
    "pi": "Dimitrios Nikolopoulos",
    "department": "CS",
    "title": "John W. Hancock Professor of Engineering",
-   "students": 0,
-   "student_sources": {},
-   "papers": 30,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 47,
+   "members": 48,
+   "student_sources": {
+    "lab page": 47
+   },
+   "papers": 33,
+   "reasons": {}
   },
   {
    "pi": "Nicholas F. Polys",
    "department": "CS",
    "title": "Director of IT Special Projects in Advanced Research Computing and Affiliate Res",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 7,
+   "members": 7,
+   "student_sources": {
+    "lab page": 7
+   },
+   "papers": 15,
+   "reasons": {}
   },
   {
    "pi": "Naren Ramakrishnan",
    "department": "CS",
    "title": "University Distinguished Professor",
-   "students": 2,
+   "students": 34,
+   "members": 34,
    "student_sources": {
-    "roster+co-author": 2
+    "roster+co-author": 2,
+    "lab page": 32
    },
-   "papers": 2,
+   "papers": 65,
    "reasons": {}
   },
   {
@@ -751,16 +636,28 @@
    "department": "CS",
    "title": "Professor",
    "students": 0,
+   "members": 0,
    "student_sources": {},
    "papers": 0,
    "reasons": {
     "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
+     "code": "sources_exhausted",
+     "why": "The PI CS page describes Ribbens’s research and teaching without a named student roster. The official CS faculty profile identifies him as a VT professor and lists research interests, but also names no advisee or group member. Committee membership or general student interaction is not treated as an advising relationship.",
+     "sources_checked": [
+      "https://people.cs.vt.edu/ribbens/ (sha256 c54c756f6392c215180139e5355a1ea398a32b9e16a7bb736ad52a7d6c056f9e, captured 2026-11-12): vt-cal-home-r7.html",
+      "https://website.cs.vt.edu/people/faculty/cal-ribbens.html (sha256 b9d6267117fb41dbecf696de741349cd802b67cd9ed8a2bc68034e7ce488e6a9, captured 2026-11-12): vt-cal-vt-r7.html"
+     ],
+     "by": "review"
     },
     "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
+     "code": "sources_exhausted",
+     "why": "The documented VT listing period is 2022–2025. Ribbens's own VT publication list and his exact full-name DBLP record end in 2020; the VT OpenAlex sweep yielded no later matching authorship. No paper can be attributed within the supported period from these checked sources. Revisit if newer attributed work is found.",
+     "sources_checked": [
+      "https://people.cs.vt.edu/ribbens/r/publications.html (sha256 30f9e3815489d0e7b4eecb879e418a11192043b3b3d037bf8f6f85addd47f373, captured 2026-11-10): latest listed paper SIGCSE 2020",
+      "https://dblp.org/pid/30/4586 (dblp-2026-09-01.xml.gz, person record sha256 9951cc3643c157fa077debfd92c3aae2387c066db4973f97f42b57ce3f9b7c63): latest publication year 2020",
+      "https://www.registrar.vt.edu/content/dam/registrar_vt_edu/archived-catalogs/catalog-2022-2023.pdf (sha256 80cba63faf6223af1cadd0d33c734968fb75c9c2110dc422572b8d147f940a19): Calvin Ribbens listed in 2022"
+     ],
+     "by": "review"
     }
    }
   },
@@ -768,9 +665,10 @@
    "pi": "Debswapna Bhattacharya",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 2,
+   "students": 13,
+   "members": 13,
    "student_sources": {
-    "lab page": 2
+    "lab page": 13
    },
    "papers": 21,
    "reasons": {}
@@ -779,123 +677,104 @@
    "pi": "Jin-Hee Cho",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 1,
+   "students": 38,
+   "members": 38,
    "student_sources": {
-    "lab page": 1
+    "lab page": 38
    },
-   "papers": 81,
+   "papers": 88,
    "reasons": {}
   },
   {
    "pi": "Hoda Eldardiry",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 2,
+   "students": 23,
+   "members": 23,
    "student_sources": {
-    "roster+co-author": 2
+    "roster+co-author": 2,
+    "lab page": 21
    },
-   "papers": 60,
+   "papers": 65,
    "reasons": {}
   },
   {
    "pi": "Bo Ji",
    "department": "CS",
    "title": "Professor",
-   "students": 14,
+   "students": 39,
+   "members": 41,
    "student_sources": {
-    "lab page": 14
+    "lab page": 39
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 58,
+   "reasons": {}
   },
   {
    "pi": "Scott McCrickard",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 31,
+   "members": 31,
+   "student_sources": {
+    "lab page": 31
+   },
+   "papers": 70,
+   "reasons": {}
   },
   {
    "pi": "Chris Brown",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 43,
+   "members": 43,
+   "student_sources": {
+    "lab page": 43
+   },
+   "papers": 60,
+   "reasons": {}
   },
   {
    "pi": "Tijay Chung",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 11,
+   "members": 11,
+   "student_sources": {
+    "lab page": 11
+   },
+   "papers": 26,
+   "reasons": {}
   },
   {
    "pi": "Brendan David-John",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 26,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 16,
+   "members": 16,
+   "student_sources": {
+    "lab page": 16
+   },
+   "papers": 25,
+   "reasons": {}
   },
   {
    "pi": "Peng Gao",
    "department": "CS",
    "title": "Assistant Professor",
    "students": 0,
+   "members": 0,
    "student_sources": {},
-   "papers": 0,
+   "papers": 15,
    "reasons": {
     "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
+     "code": "sources_exhausted",
+     "why": "The PI-owned CS page covers biography, publications, teaching, service and open positions; its student text recruits prospective applicants and names no current or former student. The official VT CS profile also has no member or advisee list. Recruitment text and publication coauthors are not evidence of a PI–student relation.",
+     "sources_checked": [
+      "https://people.cs.vt.edu/penggao/ (sha256 4054ff534d2b7d10ce63c81f7a14fe27b5e2fb3fae5757a703f8cd6b882a18d2, captured 2026-11-12): peng-home-20261112.html",
+      "https://website.cs.vt.edu/people/faculty/peng-gao.html (sha256 72af2f17d91d1849d72f6a652882549831d5c25a2091bdb942e0261cbe4a999e, captured 2026-11-12): peng-vt-20261112.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -903,9 +782,10 @@
    "pi": "Muhammad Ali Gulzar",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 4,
+   "students": 11,
+   "members": 11,
    "student_sources": {
-    "lab page": 4
+    "lab page": 11
    },
    "papers": 30,
    "reasons": {}
@@ -914,27 +794,22 @@
    "pi": "Shaddi Hasan",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 8,
+   "members": 8,
+   "student_sources": {
+    "lab page": 8
+   },
+   "papers": 13,
+   "reasons": {}
   },
   {
    "pi": "Thang Hoang",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 2,
+   "students": 10,
+   "members": 10,
    "student_sources": {
-    "lab page": 2
+    "lab page": 10
    },
    "papers": 17,
    "reasons": {}
@@ -943,169 +818,145 @@
    "pi": "Lifu Huang",
    "department": "CS",
    "title": "Adjunct faculty",
-   "students": 1,
+   "students": 12,
+   "members": 12,
    "student_sources": {
-    "roster+co-author": 1
+    "roster+co-author": 6,
+    "lab page": 6
    },
-   "papers": 32,
+   "papers": 43,
    "reasons": {}
   },
   {
    "pi": "Anuj Karpatne",
    "department": "CS",
    "title": "Associate professor",
-   "students": 2,
+   "students": 14,
+   "members": 14,
    "student_sources": {
-    "roster+co-author": 2
+    "roster+co-author": 2,
+    "lab page": 12
    },
-   "papers": 43,
+   "papers": 38,
    "reasons": {}
   },
   {
    "pi": "Sang Won Lee",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 9,
+   "students": 12,
+   "members": 12,
    "student_sources": {
-    "lab page": 9
+    "lab page": 12
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 63,
+   "reasons": {}
   },
   {
    "pi": "Ismini Lourentzou",
    "department": "CS",
    "title": "Adjunct faculty",
    "students": 1,
+   "members": 1,
    "student_sources": {
     "roster+co-author": 1
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 17,
+   "reasons": {}
   },
   {
    "pi": "Eugenia Rho",
    "department": "CS",
    "title": "Assistant professor",
-   "students": 0,
-   "student_sources": {},
+   "students": 10,
+   "members": 10,
+   "student_sources": {
+    "lab page": 10
+   },
    "papers": 19,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "reasons": {}
   },
   {
    "pi": "Jamie Sikora",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 3,
+   "members": 3,
+   "student_sources": {
+    "lab page": 3
+   },
+   "papers": 25,
+   "reasons": {}
   },
   {
    "pi": "Chris Thomas",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 1,
+   "students": 5,
+   "members": 5,
    "student_sources": {
-    "roster+co-author": 1
+    "roster+co-author": 1,
+    "lab page": 4
    },
-   "papers": 3,
+   "papers": 23,
    "reasons": {}
   },
   {
    "pi": "Bimal Viswanath",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 3,
+   "students": 14,
+   "members": 14,
    "student_sources": {
-    "lab page": 3
+    "lab page": 14
    },
-   "papers": 12,
+   "papers": 13,
    "reasons": {}
   },
   {
    "pi": "Dan Williams",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 13,
+   "students": 6,
+   "members": 6,
    "student_sources": {
-    "lab page": 13
+    "lab page": 6
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "papers": 25,
+   "reasons": {}
   },
   {
    "pi": "Dawei Zhou",
    "department": "CS",
    "title": "Associate Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 11,
+   "members": 16,
+   "student_sources": {
+    "lab page": 11
+   },
+   "papers": 53,
+   "reasons": {}
   },
   {
    "pi": "Sam H. Noh",
    "department": "CS",
    "title": "Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 7,
+   "members": 7,
+   "student_sources": {
+    "lab page": 7
+   },
+   "papers": 17,
+   "reasons": {}
   },
   {
    "pi": "Yan Chen",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 5,
+   "students": 3,
+   "members": 3,
    "student_sources": {
-    "lab page": 5
+    "lab page": 3
    },
    "papers": 25,
    "reasons": {}
@@ -1114,62 +965,56 @@
    "pi": "Xuan Wang",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 4,
+   "students": 10,
+   "members": 10,
    "student_sources": {
-    "lab page": 4
+    "lab page": 10
    },
-   "papers": 16,
+   "papers": 26,
    "reasons": {}
   },
   {
    "pi": "Ihudiya Finda Williams",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 2,
+   "members": 2,
+   "student_sources": {
+    "lab page": 2
+   },
+   "papers": 13,
+   "reasons": {}
   },
   {
    "pi": "Pinar Yanardag",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    },
-    "papers": {
-     "code": "open",
-     "why": "no recorded reason yet"
-    }
-   }
+   "students": 6,
+   "members": 6,
+   "student_sources": {
+    "roster+co-author": 1,
+    "lab page": 5
+   },
+   "papers": 19,
+   "reasons": {}
   },
   {
    "pi": "Shengwei An",
    "department": "CS",
    "title": "Assistant Professor",
    "students": 0,
+   "members": 0,
    "student_sources": {},
    "papers": 7,
    "reasons": {
     "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
+     "code": "sources_exhausted",
+     "why": "The PI homepage describes a VT appointment, publications, teaching and active PhD recruitment, but has no named lab members or advisees. The linked official CS faculty profile identifies the PI and research area but supplies no member list. No student is inferred from publication coauthors; revisit when a roster or explicit adviser record is found.",
+     "sources_checked": [
+      "https://answ.in/ (sha256 a7d9703220c451d3a1212d1031fd2ee2bac635fc6a83be497de126f76ad68fa6, captured 2026-11-12): shengwei-home-20261112.html",
+      "https://website.cs.vt.edu/people/faculty/shengwei-an.html (sha256 d2045aa6f87bf5978b58cf254d1ed4146891a22730fdf863046e076ebab601a5, captured 2026-11-12): shengwei-vt-20261112.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -1178,20 +1023,18 @@
    "department": "CS",
    "title": "Associate Professor",
    "students": 0,
+   "members": 0,
    "student_sources": {},
-   "papers": 0,
+   "papers": 9,
    "reasons": {
     "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Associate Professor); no students or UChicago papers yet",
-     "quote": "Associate Professor",
-     "by": "census"
-    },
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Associate Professor); no students or UChicago papers yet",
-     "quote": "Associate Professor",
-     "by": "census"
+     "code": "sources_exhausted",
+     "why": "The PI-owned homepage and linked official VT faculty profile were reviewed for a named student or advisee list. Neither gives one. The current recall review likewise found no member-list page. Publication coauthors are not treated as students; revisit when a roster or explicit advising source is found.",
+     "sources_checked": [
+      "https://canoalberto.github.io/ (sha256 43478c50ae4b5ca19cc827bdf7386cd9a8d520a76ee29a2aa07ed454b7e117c4; captured lab-websites review 2026-11-11)",
+      "https://website.cs.vt.edu/people/faculty/alberto-cano.html (sha256 75c8a6f022db02f6c9738b05651324fd0f4beaab6df4315e01c23a53eeca77a0; captured lab-websites review 2026-11-11)"
+     ],
+     "by": "review"
     }
    }
   },
@@ -1199,48 +1042,43 @@
    "pi": "Jiaming Cui",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 10,
+   "students": 11,
+   "members": 11,
    "student_sources": {
-    "lab page": 10
+    "lab page": 11
    },
-   "papers": 12,
+   "papers": 13,
    "reasons": {}
   },
   {
    "pi": "Sanmay Das",
    "department": "CS",
    "title": "Professor",
-   "students": 0,
-   "student_sources": {},
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "lab page": 1
+   },
    "papers": 8,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor); no students or UChicago papers yet",
-     "quote": "Professor",
-     "by": "census"
-    }
-   }
+   "reasons": {}
   },
   {
    "pi": "Steven Flammia",
    "department": "CS",
    "title": "Professor",
    "students": 0,
+   "members": 0,
    "student_sources": {},
-   "papers": 0,
+   "papers": 11,
    "reasons": {
     "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor); no students or UChicago papers yet",
-     "quote": "Professor",
-     "by": "census"
-    },
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor); no students or UChicago papers yet",
-     "quote": "Professor",
-     "by": "census"
+     "code": "sources_exhausted",
+     "why": "His PI homepage identifies his VT professorship and lists research and publications without a student or group roster. The Institute for Advanced Computing profile describes his center leadership and team-building role, but names no student members. The center faculty team is not treated as his lab students; revisit if a named student roster appears.",
+     "sources_checked": [
+      "https://sflammia.github.io/ (sha256 75408ea370dea48ee069d424ae4678ffa4c8d3564a8319eeb630297c62aa6e47, captured 2026-11-12): steven-home-20261112.html",
+      "https://iac.vt.edu/about/faculty/flammia-steven.html (sha256 8f4218e08b94cf5cae884e8d29b39609abc3c95bcf4e9b5a569c2c3892791cae, captured 2026-11-12): steven-vt-20261112.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -1248,51 +1086,33 @@
    "pi": "Christine Julien",
    "department": "CS",
    "title": "Professor and Department Head",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor and Department Head); no students or UChicago papers yet",
-     "quote": "Professor and Department Head",
-     "by": "census"
-    },
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor and Department Head); no students or UChicago papers yet",
-     "quote": "Professor and Department Head",
-     "by": "census"
-    }
-   }
+   "students": 1,
+   "members": 2,
+   "student_sources": {
+    "lab page": 1
+   },
+   "papers": 9,
+   "reasons": {}
   },
   {
    "pi": "Murat Kantarcioglu",
    "department": "CS",
    "title": "Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor); no students or UChicago papers yet",
-     "quote": "Professor",
-     "by": "census"
-    },
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor); no students or UChicago papers yet",
-     "quote": "Professor",
-     "by": "census"
-    }
-   }
+   "students": 5,
+   "members": 5,
+   "student_sources": {
+    "roster+co-author": 1,
+    "lab page": 4
+   },
+   "papers": 42,
+   "reasons": {}
   },
   {
    "pi": "Sumeet Khatri",
    "department": "CS",
    "title": "Assistant Professor",
    "students": 2,
+   "members": 2,
    "student_sources": {
     "lab page": 2
    },
@@ -1303,97 +1123,67 @@
    "pi": "Huaicheng Li",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
-    },
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
-    }
-   }
+   "students": 15,
+   "members": 15,
+   "student_sources": {
+    "lab page": 15
+   },
+   "papers": 9,
+   "reasons": {}
   },
   {
    "pi": "Atul Mantri",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
-    },
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
-    }
-   }
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "lab page": 1
+   },
+   "papers": 4,
+   "reasons": {}
   },
   {
    "pi": "Ryan P. McMahan",
    "department": "CS",
    "title": "Professor",
-   "students": 0,
-   "student_sources": {},
-   "papers": 0,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor); no students or UChicago papers yet",
-     "quote": "Professor",
-     "by": "census"
-    },
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Professor); no students or UChicago papers yet",
-     "quote": "Professor",
-     "by": "census"
-    }
-   }
+   "students": 10,
+   "members": 10,
+   "student_sources": {
+    "lab page": 10
+   },
+   "papers": 18,
+   "reasons": {}
   },
   {
    "pi": "Eric Pauley",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
+   "students": 2,
+   "members": 2,
+   "student_sources": {
+    "lab page": 2
+   },
    "papers": 5,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
-    }
-   }
+   "reasons": {}
   },
   {
    "pi": "Palash Sashittal",
    "department": "CS",
    "title": "Assistant Professor",
    "students": 0,
+   "members": 0,
    "student_sources": {},
    "papers": 10,
    "reasons": {
     "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
+     "code": "sources_exhausted",
+     "why": "The PI-owned homepage, its publications page, and the linked official VT faculty profile were reviewed. They identify the PI and works but provide no named VT student roster. The recall review found no readable member-list page; publication coauthors are not inferred to be students.",
+     "sources_checked": [
+      "https://sashitt2.github.io/ (sha256 cbc261cc4d0dd0eb802a6b3fce034714c4a00e77bea57f212d6f4c9191191e8d; captured lab-websites review 2026-11-11)",
+      "https://website.cs.vt.edu/people/faculty/palash-sashittal.html (sha256 6ed5f43ff692df7c7a892609806c4897aaa99943869ad029de8b4fa6d004b88e; captured lab-websites review 2026-11-11)"
+     ],
+     "by": "review"
     }
    }
   },
@@ -1401,53 +1191,43 @@
    "pi": "David H Smith IV.",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "adviser list": 1
+   },
    "papers": 11,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
-    }
-   }
+   "reasons": {}
   },
   {
    "pi": "Kirshanthan Sundararajah",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 0,
-   "student_sources": {},
+   "students": 6,
+   "members": 6,
+   "student_sources": {
+    "lab page": 6
+   },
    "papers": 12,
-   "reasons": {
-    "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
-    }
-   }
+   "reasons": {}
   },
   {
    "pi": "Ali Vakilian",
    "department": "CS",
    "title": "Assistant professor",
    "students": 0,
+   "members": 1,
    "student_sources": {},
-   "papers": 0,
+   "papers": 2,
    "reasons": {
     "students": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant professor); no students or UChicago papers yet",
-     "quote": "Assistant professor",
-     "by": "census"
-    },
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant professor); no students or UChicago papers yet",
-     "quote": "Assistant professor",
-     "by": "census"
+     "code": "sources_exhausted",
+     "why": "Vakilian’s PI page distinguishes Virginia Tech mentorship from interns at other institutions and lists the VT mentee as a postdoc, not a student. Rutgers lists him among its new faculty. Neither checked page names a qualifying VT student; the postdoc and TTIC interns are not converted into VT student links.",
+     "sources_checked": [
+      "https://www.mit.edu/~vakilian/ (sha256 ec76fc2b303f97696c56e8f8a78e9d282fd1c03d6ea8ac0e4135ed0dc8769aa6, captured 2026-11-12): vt-ali-home-r7.html",
+      "https://p3.rutgers.edu/new-faculty-welcome (sha256 1f529e52a8d8b91ce0f4466eeafa6b427c6237d0b5066ee97b9656f14483bd83, captured 2026-11-12): vt-ali-rutgers-r7.html"
+     ],
+     "by": "review"
     }
    }
   },
@@ -1455,35 +1235,707 @@
    "pi": "Tu Vu",
    "department": "CS",
    "title": "Assistant Professor",
-   "students": 11,
+   "students": 4,
+   "members": 4,
    "student_sources": {
-    "lab page": 11
+    "lab page": 4
    },
-   "papers": 0,
-   "reasons": {
-    "papers": {
-     "code": "new_hire_2025_or_later",
-     "why": "first listed 2025 (Assistant Professor); no students or UChicago papers yet",
-     "quote": "Assistant Professor",
-     "by": "census"
-    }
-   }
+   "papers": 6,
+   "reasons": {}
   },
   {
    "pi": "Jiaqi Leng",
    "department": "CS",
    "title": "Assistant Professor",
    "students": 0,
+   "members": 2,
    "student_sources": {},
-   "papers": 0,
+   "papers": 1,
    "reasons": {
     "students": {
      "code": "open",
      "why": "no recorded reason yet"
+    }
+   }
+  },
+  {
+   "pi": "Ella Atkins",
+   "department": "CS",
+   "title": "Fred D. Durham Professor of Engineering; head, Kevin T. Crofton Department of Ae",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 0,
+   "reasons": {
+    "students": {
+     "code": "sources_exhausted",
+     "why": "Courtesy CS appointment; AOE department head since 2022. Her AOE profile names no Virginia Tech student, and its A2Sys lab page (live and a 2025 capture) is navigation only, with no members. VTechWorks thesis records were not checked for this PI: the repository answered 429 to an item page during this batch and I stopped using the host.",
+     "sources_checked": [
+      "https://www.aoe.vt.edu/people/faculty/ella-atkins.html (sha256 fa46ca10a660dfee93b61a872bce4c80a47b09ea78536313b0dc98e34d71a1a9, captured 2026-12-27): profile; biography and awards, no current advisees listed",
+      "https://www.aoe.vt.edu/people/faculty/ella-atkins/A2Sys.html (sha256 fa19c49573b9ddfec3a7e85c4c6e99ea52b0ea47025ca40c8e3e556a1a49a9de, captured 2026-12-27): A2Sys lab page: no member content",
+      "https://web.archive.org/web/20250612153158id_/https://www.aoe.vt.edu/people/faculty/ella-atkins/A2Sys.html (sha256 dd06ce3db5c82d180fbd7efa57dca5fe833ff6eddebb877e17dbc4b5c19d141e, captured 2025-06-12): same lab page, no member content"
+     ],
+     "by": "review"
     },
     "papers": {
+     "code": "no_identity",
+     "why": "D-0016: CSRankings link without affiliation/homepage signal (DBLP 78/6551; the record names no school and links no school page; 2026-11-19 audit T746).",
+     "quote": "Fred D. Durham Professor of Engineering; head, Kevin T. Crofton Department of Aerospace and Ocean Engineering; and professor by courtesy, Department of Computer Science",
+     "by": "census"
+    }
+   }
+  },
+  {
+   "pi": "Joseph L. Gabbard",
+   "department": "CS",
+   "title": "Professor, Grado Department of Industrial and Systems Engineering; professor by ",
+   "students": 22,
+   "members": 22,
+   "student_sources": {
+    "lab page": 22
+   },
+   "papers": 3,
+   "reasons": {}
+  },
+  {
+   "pi": "Thomas Hou",
+   "department": "CS",
+   "title": "Professor, Bradley Department of Electrical and Computer Engineering; professor ",
+   "students": 15,
+   "members": 15,
+   "student_sources": {
+    "lab page": 15
+   },
+   "papers": 17,
+   "reasons": {}
+  },
+  {
+   "pi": "Benjamin Jantzen",
+   "department": "CS",
+   "title": "Associate professor, Department of Philosophy; associate professor by courtesy, ",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 0,
+   "reasons": {
+    "students": {
+     "code": "sources_exhausted",
+     "why": "Philosophy faculty with a courtesy CS appointment. His personal site has no people or lab page and his 2026 CV has grants, publications, teaching and service but no list of advisees or lab members. VTechWorks thesis records were not checked for this PI: the repository answered 429 to an item page during this batch and I stopped using the host.",
+     "sources_checked": [
+      "https://www.ratiocination.org/ (sha256 5af5b7abb2e95cb169f801a342a36d0f9f9ed59eac7a635251eb7e97c95fe909, captured 2026-12-27): homepage: research statement; menu has only About, Publications, CV, Resources",
+      "https://www.ratiocination.org/wp-content/uploads/2026/06/CV.pdf (sha256 d69d8a073175478755d6cd933ce91d24ebabe4adf2b97852a44c6aca397c9c5c, captured 2026-12-27): CV: no advising section; names a Digital Philosophy Lab he managed, without members"
+     ],
+     "by": "review"
+    },
+    "papers": {
+     "code": "no_identity",
+     "why": "D-0016: CSRankings link without affiliation/homepage signal (DBLP 97/9837; the record names no school and links no school page; 2026-11-19 audit T746).",
+     "quote": "Associate professor, Department of Philosophy; associate professor by courtesy, Department of Computer Science",
+     "by": "census"
+    }
+   }
+  },
+  {
+   "pi": "Myounghoon \"Philart\" Jeon",
+   "department": "CS",
+   "title": "Professor, Grado Department of Industrial and Systems Engineering; professor by ",
+   "students": 83,
+   "members": 83,
+   "student_sources": {
+    "lab page": 83
+   },
+   "papers": 99,
+   "reasons": {}
+  },
+  {
+   "pi": "Mingi Jeong",
+   "department": "CS",
+   "title": "Assistant Professor, Department of Aerospace and Ocean Engineering; assistant pr",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 0,
+   "reasons": {
+    "students": {
+     "code": "new_hire_no_students_yet",
+     "why": "Joined Virginia Tech AOE in December 2025 (CV); the homepage says he is hiring PhD students and lists no Virginia Tech members; every mentee on the CV is from Dartmouth. VTechWorks thesis records were not checked for this PI: the repository answered 429 to an item page during this batch and I stopped using the host.",
+     "sources_checked": [
+      "https://mingijeong.github.io/ (sha256 4cbdd0bffc0021c85cd830cd6dc1fc70ea3d361c41c571514d7108a7e93b5935, captured 2026-12-27): homepage: new assistant professor, hiring PhD students",
+      "https://MingiJeong.github.io/assets/pdf/Mingi_Jeong_CV.pdf (sha256 4bab18565c14f7ec687fed966b0157d81213522d7546963dec3451f0080b9dba, captured 2026-12-27): CV: 12/2025 - current Virginia Tech; Mentorship Experience is Dartmouth Reality and Robotics Lab only"
+     ],
+     "by": "review"
+    },
+    "papers": {
+     "code": "no_identity",
+     "why": "D-0016: CSRankings link without affiliation/homepage signal (DBLP 145/8108; the record names no school and links no school page; 2026-11-19 audit T746).",
+     "quote": "Assistant Professor, Department of Aerospace and Ocean Engineering; assistant professor by courtesy, Department of Computer Science",
+     "by": "census"
+    }
+   }
+  },
+  {
+   "pi": "Ruoxi Jia",
+   "department": "CS",
+   "title": "Assistant professor, Bradley Department of Electrical and Computer Engineering; ",
+   "students": 13,
+   "members": 13,
+   "student_sources": {
+    "lab page": 13
+   },
+   "papers": 50,
+   "reasons": {}
+  },
+  {
+   "pi": "Lingjia Liu",
+   "department": "CS",
+   "title": "Andrew J. Young Professor, Bradley Department of Electrical and Computer Enginee",
+   "students": 34,
+   "members": 34,
+   "student_sources": {
+    "lab page": 34
+   },
+   "papers": 100,
+   "reasons": {}
+  },
+  {
+   "pi": "Thomas L. Martin",
+   "department": "CS",
+   "title": "Professor, Bradley Department of Electrical and Computer Engineering; professor ",
+   "students": 5,
+   "members": 5,
+   "student_sources": {
+    "lab page": 5
+   },
+   "papers": 10,
+   "reasons": {}
+  },
+  {
+   "pi": "Scott F. Midkiff",
+   "department": "CS",
+   "title": "Professor, Bradley Department of Electrical and Computer Engineering; professor ",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 20,
+   "reasons": {
+    "students": {
+     "code": "administrator_no_lab",
+     "why": "ECE professor with a CS courtesy appointment; the ECE profile records a 2021 Capital CIO of the Year award (university IT leadership), leaves 'Affiliated Research Group' empty and links only Google Scholar; the CS courtesy page lists interests only. No lab or student list was found. VTechWorks thesis records were not checked for this PI: the repository answered 429 to an item page during this batch and I stopped using the host.",
+     "sources_checked": [
+      "https://ece.vt.edu/people/profile/midkiff.html (sha256 d9368f5c4d494e4fe894e4cc338aded2d34f5f63b6466272dea70240e71c1179, captured 2026-12-27): ECE profile: CIO award, no lab link, no students",
+      "https://website.cs.vt.edu/people/faculty/courtesy-appointment-faculty/scott-f-midkiff.html (sha256 2f464b97a78bebedc2fc40c7ccbd3cc2472d334730cc8b214c2f5a6d9c731319, captured 2026-12-27): CS courtesy page: research interests and contact only"
+     ],
+     "by": "review"
+    }
+   }
+  },
+  {
+   "pi": "Walid Saad",
+   "department": "CS",
+   "title": "Professor, Bradley Department of Electrical and Computer Engineering; professor ",
+   "students": 43,
+   "members": 43,
+   "student_sources": {
+    "lab page": 43
+   },
+   "papers": 349,
+   "reasons": {}
+  },
+  {
+   "pi": "Simon Stepputtis",
+   "department": "CS",
+   "title": "Assistant professor, Department of Mechanical Engineering; assistant professor b",
+   "students": 12,
+   "members": 12,
+   "student_sources": {
+    "lab page": 12
+   },
+   "papers": 0,
+   "reasons": {
+    "papers": {
+     "code": "no_identity",
+     "why": "D-0016: CSRankings link without affiliation/homepage signal (DBLP 192/7092; the record names no school and links no school page; 2026-11-19 audit T746).",
+     "quote": "Assistant professor, Department of Mechanical Engineering; assistant professor by courtesy, Department of Computer Science",
+     "by": "census"
+    }
+   }
+  },
+  {
+   "pi": "A. Lynn Abbott",
+   "department": "Electrical and Computer Engineering",
+   "title": "A. Lynn Abbott Professor",
+   "students": 2,
+   "members": 2,
+   "student_sources": {
+    "lab page": 2
+   },
+   "papers": 21,
+   "reasons": {}
+  },
+  {
+   "pi": "Angelos Stavrou",
+   "department": "Electrical and Computer Engineering",
+   "title": "Angelos Stavrou Professor",
+   "students": 3,
+   "members": 3,
+   "student_sources": {
+    "lab page": 3
+   },
+   "papers": 29,
+   "reasons": {}
+  },
+  {
+   "pi": "Binoy Ravindran",
+   "department": "Electrical and Computer Engineering",
+   "title": "Binoy Ravindran Professor",
+   "students": 8,
+   "members": 8,
+   "student_sources": {
+    "lab page": 8
+   },
+   "papers": 65,
+   "reasons": {}
+  },
+  {
+   "pi": "Daniel J. Stilwell",
+   "department": "Electrical and Computer Engineering",
+   "title": "Daniel J. Stilwell Professor",
+   "students": 2,
+   "members": 2,
+   "student_sources": {
+    "lab page": 2
+   },
+   "papers": 1,
+   "reasons": {}
+  },
+  {
+   "pi": "Haibo Zeng",
+   "department": "Electrical and Computer Engineering",
+   "title": "Haibo Zeng Associate Professor",
+   "students": 9,
+   "members": 9,
+   "student_sources": {
+    "lab page": 9
+   },
+   "papers": 43,
+   "reasons": {}
+  },
+  {
+   "pi": "Haining Wang",
+   "department": "Electrical and Computer Engineering",
+   "title": "Haining Wang Professor",
+   "students": 2,
+   "members": 2,
+   "student_sources": {
+    "lab page": 2
+   },
+   "papers": 58,
+   "reasons": {}
+  },
+  {
+   "pi": "Jeffrey H. Reed",
+   "department": "Electrical and Computer Engineering",
+   "title": "Jeffrey H. Reed Willis G. Worcester Professor",
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "lab page": 1
+   },
+   "papers": 84,
+   "reasons": {}
+  },
+  {
+   "pi": "Jianhua Xuan",
+   "department": "Electrical and Computer Engineering",
+   "title": "Jianhua (Jason) Xuan Professor",
+   "students": 11,
+   "members": 11,
+   "student_sources": {
+    "lab page": 11
+   },
+   "papers": 15,
+   "reasons": {}
+  },
+  {
+   "pi": "Michael S. Hsiao",
+   "department": "Electrical and Computer Engineering",
+   "title": "Michael S. Hsiao Professor",
+   "students": 19,
+   "members": 19,
+   "student_sources": {
+    "lab page": 19
+   },
+   "papers": 27,
+   "reasons": {}
+  },
+  {
+   "pi": "Ming Jin",
+   "department": "Electrical and Computer Engineering",
+   "title": "Ming Jin Shirish S. Sathaye Junior Faculty Fellow Assistant Professor",
+   "students": 16,
+   "members": 16,
+   "student_sources": {
+    "lab page": 16
+   },
+   "papers": 28,
+   "reasons": {}
+  },
+  {
+   "pi": "Ryan K. Williams",
+   "department": "Electrical and Computer Engineering",
+   "title": "Ryan K. Williams Assistant Professor",
+   "students": 13,
+   "members": 13,
+   "student_sources": {
+    "lab page": 13
+   },
+   "papers": 30,
+   "reasons": {}
+  },
+  {
+   "pi": "Yang Yi",
+   "department": "Electrical and Computer Engineering",
+   "title": "Yang (Cindy) Yi Professor",
+   "students": 53,
+   "members": 53,
+   "student_sources": {
+    "lab page": 53
+   },
+   "papers": 68,
+   "reasons": {}
+  },
+  {
+   "pi": "Yulia R. Gel",
+   "department": "STAT",
+   "title": "Yulia Gel Professor",
+   "students": 1,
+   "members": 1,
+   "student_sources": {
+    "lab page": 1
+   },
+   "papers": 11,
+   "reasons": {}
+  },
+  {
+   "pi": "Thinh T. Doan",
+   "department": "ECE",
+   "title": "Thinh T. Doan Assistant Professor",
+   "students": 6,
+   "members": 6,
+   "student_sources": {
+    "lab page": 6
+   },
+   "papers": 24,
+   "reasons": {}
+  },
+  {
+   "pi": "Joseph G. Tront",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "TRONT, Joseph G. (1978), Professor",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 26,
+   "reasons": {
+    "students": {
      "code": "open",
      "why": "no recorded reason yet"
+    }
+   }
+  },
+  {
+   "pi": "Jung-Min Park",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "PARK, Jung-Min (2003), Professor",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 28,
+   "reasons": {
+    "students": {
+     "code": "open",
+     "why": "no recorded reason yet"
+    }
+   }
+  },
+  {
+   "pi": "Peter M. Athanas",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "ATHANAS, Peter M. (1992), Professor",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 18,
+   "reasons": {
+    "students": {
+     "code": "open",
+     "why": "no recorded reason yet"
+    }
+   }
+  },
+  {
+   "pi": "Virgilio Centeno",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "CENTENO, Virgilio (2001), Assoc. Professor",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 23,
+   "reasons": {
+    "students": {
+     "code": "open",
+     "why": "no recorded reason yet"
+    }
+   }
+  },
+  {
+   "pi": "Yue Joseph Wang",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "WANG, Yue Joseph (2002), Grant A. Dove Professor",
+   "students": 15,
+   "members": 15,
+   "student_sources": {
+    "lab page": 15
+   },
+   "papers": 23,
+   "reasons": {}
+  },
+  {
+   "pi": "Allen B. MacKenzie",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "MACKENZIE, Allen B. (2003), Prof.",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 8,
+   "reasons": {
+    "students": {
+     "code": "appointment_ended_early",
+     "why": "last listed 2018; the appointment at the school ends before the papers can accrue (R-PAP-01)",
+     "quote": "MACKENZIE, Allen B. (2003), Prof.",
+     "by": "census"
+    }
+   }
+  },
+  {
+   "pi": "T. Charles Clancy",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "CLANCY, Charles (2011), Professor",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 36,
+   "reasons": {
+    "students": {
+     "code": "open",
+     "why": "no recorded reason yet"
+    }
+   }
+  },
+  {
+   "pi": "A. A. Louis Beex",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "BEEX, Aloysius A. (1979), Professor",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 17,
+   "reasons": {
+    "students": {
+     "code": "open",
+     "why": "no recorded reason yet"
+    }
+   }
+  },
+  {
+   "pi": "R. Michael Buehrer",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "BUEHRER, Michael (2001), Professor",
+   "students": 23,
+   "members": 23,
+   "student_sources": {
+    "lab page": 23
+   },
+   "papers": 99,
+   "reasons": {}
+  },
+  {
+   "pi": "Montasir M. Abbas",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "ABBAS, Montasir (2005), Prof.",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 25,
+   "reasons": {
+    "students": {
+     "code": "open",
+     "why": "no recorded reason yet"
+    }
+   }
+  },
+  {
+   "pi": "John A. Burns",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "BURNS, John A. (1974), Hatcher Prof.",
+   "students": 9,
+   "members": 9,
+   "student_sources": {
+    "lab page": 9
+   },
+   "papers": 25,
+   "reasons": {}
+  },
+  {
+   "pi": "Weiguo Fan",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "FAN, Weiguo (2002), R. B. Pamplin Prof.",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 32,
+   "reasons": {
+    "students": {
+     "code": "appointment_ended_early",
+     "why": "last listed 2017; the appointment at the school ends before the papers can accrue (R-PAP-01)",
+     "quote": "FAN, Weiguo (2002), R. B. Pamplin Prof.",
+     "by": "census"
+    }
+   }
+  },
+  {
+   "pi": "Yili Hong",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "HONG, Yili (2009), Assoc. Prof.",
+   "students": 19,
+   "members": 19,
+   "student_sources": {
+    "lab page": 19
+   },
+   "papers": 37,
+   "reasons": {}
+  },
+  {
+   "pi": "Zhenyu James Kong",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "KONG, Zhenyu \"James\" (2013), Prof.",
+   "students": 32,
+   "members": 32,
+   "student_sources": {
+    "lab page": 32
+   },
+   "papers": 48,
+   "reasons": {}
+  },
+  {
+   "pi": "Hesham A. Rakha",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "RAKHA, Hesham A. (1999), Samuel Reynolds Pritchard Prof.",
+   "students": 5,
+   "members": 5,
+   "student_sources": {
+    "lab page": 5
+   },
+   "papers": 92,
+   "reasons": {}
+  },
+  {
+   "pi": "Robert Hildebrand",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "HILDEBRAND, Robert (2017), Asst. Prof.",
+   "students": 4,
+   "members": 4,
+   "student_sources": {
+    "lab page": 4
+   },
+   "papers": 9,
+   "reasons": {}
+  },
+  {
+   "pi": "Gretchen L. Matthews",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "MATTHEWS, Gretchen L. (2018), Prof.",
+   "students": 45,
+   "members": 45,
+   "student_sources": {
+    "lab page": 45
+   },
+   "papers": 12,
+   "reasons": {}
+  },
+  {
+   "pi": "Weijun Xie",
+   "department": "Virginia Tech registrar faculty directory",
+   "title": "XIE, Weijun (2017), Asst. Prof.",
+   "students": 19,
+   "members": 19,
+   "student_sources": {
+    "lab page": 19
+   },
+   "papers": 11,
+   "reasons": {}
+  },
+  {
+   "pi": "Tao Lin",
+   "department": "MATH",
+   "title": "Tao Lin , bio Professor",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 26,
+   "reasons": {
+    "students": {
+     "code": "sources_exhausted",
+     "why": "Math professor. His profile and his personal research page list research and publications but no students; the VITA linked from the profile is a 404. VTechWorks thesis records were not checked for this PI: the repository answered 429 to an item page during this batch and I stopped using the host.",
+     "sources_checked": [
+      "https://math.vt.edu/people/faculty/lin-tao.html (sha256 dd429f27157f378c9694636391480de9d078b6b93454f1bee7761cfb569be199, captured 2026-12-27): math profile: research description, no students",
+      "https://personal.math.vt.edu/tlin/research/ (sha256 6f2c1416dce7313af4f7501ed9a765dc35e245aed986d6f30a581317ba8aab34, captured 2026-12-27): research page: the word 'student' does not occur"
+     ],
+     "by": "review"
+    }
+   }
+  },
+  {
+   "pi": "Xi Chen",
+   "department": "ISE",
+   "title": "Xi Chen , bio Associate Professor",
+   "students": 6,
+   "members": 6,
+   "student_sources": {
+    "lab page": 6
+   },
+   "papers": 16,
+   "reasons": {}
+  },
+  {
+   "pi": "Jia-Bin Huang",
+   "department": "Virginia Tech Board of Visitors 2018-19 faculty salary report",
+   "title": "Huang, Jia-Bin Assistant Professor 102,245 AY",
+   "students": 7,
+   "members": 7,
+   "student_sources": {
+    "lab page": 7
+   },
+   "papers": 22,
+   "reasons": {}
+  },
+  {
+   "pi": "J. Todd Ogle",
+   "department": "LIB",
+   "title": "Todd Ogle, PhD Executive Director Todd is an associate professor in the Universi",
+   "students": 0,
+   "members": 0,
+   "student_sources": {},
+   "papers": 15,
+   "reasons": {
+    "students": {
+     "code": "sources_exhausted",
+     "why": "University Libraries faculty who directs the ARIES programme; its page, live and in a 2024 capture, advertises student assistant posts but lists no students by name or role. VTechWorks thesis records were not checked for this PI (the repository answered 429 to an item page during this batch).",
+     "sources_checked": [
+      "https://lib.vt.edu/research-teaching/aries.html (sha256 87eb778f3c4063c3ea4240887ceb55581dd02c84b1da8b0b69434053eb3e73b8, captured 2026-12-27): ARIES page: Ogle is Executive Director and associate professor in University Libraries; a Student Research Assistants paragraph invites applicants and names no one",
+      "https://web.archive.org/web/20241218174007id_/https://lib.vt.edu/research-teaching/aries.html (sha256 26f4942c9ec7b33b5050602d58f5d2573698b626191175ae456e336302a20d00, captured 2024-12-18): earlier capture of the same programme page, no advisee roster"
+     ],
+     "by": "review"
     }
    }
   }
