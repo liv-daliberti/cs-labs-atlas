@@ -115,7 +115,18 @@
  "Jeffrey S. Rosenthal": {},
  "Jianwen Zhu": {},
  "Linbo Wang": {},
- "Mariano P. Consens": {},
+ "Mariano P. Consens": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "His personal page was not updated after about 2009 and lists projects but no people; the MIE profile gives research interests and biography with no student or lab listing; the linked Database Group page returns 404.",
+   "sources_checked": [
+    "http://www.cs.toronto.edu/~consens/ (sha256 b398004256d506d6ec255f16799edbe73064443962431dce781073adb08bea02, captured 2026-12-27): personal page, last activity about 2009: no students",
+    "https://www.mie.utoronto.ca/faculty_staff/consens/ (sha256 a1f773017763923991183e8d19379885329bb2478133cc8d8b66f2f5eb6243a9, captured 2026-12-27): MIE profile: research bio, no students or lab link"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
+  }
+ },
  "Merve Bodur": {},
  "Rhonda N. McEwen": {},
  "Stephen Brown": {},
@@ -159,14 +170,37 @@
  "Matt Ratto": {},
  "Aviv Shachak": {},
  "Nadia Caidi": {},
- "Viliam Makis": {},
+ "Viliam Makis": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "The MIE profile titles him Professor Emeritus and names his Quality, Reliability and Maintenance and Vibration Monitoring laboratories without any link or member list; the department emeriti page lists him without students.",
+   "sources_checked": [
+    "https://www.mie.utoronto.ca/faculty_staff/makis/ (sha256 e9a1ca31f7a130b1c625d00999a9fc234324b6ff51f11a2bb1fa0e6da5b41e94, captured 2026-12-27): MIE profile: Professor Emeritus; names two laboratories without links or members",
+    "https://www.mie.utoronto.ca/faculty-staff/emeriti/ (sha256 32a27d77cf1bdc0467087b47ef7c608a9a52a5d95bec484e0610ac040a3d5901, captured 2026-12-27): emeriti list includes Makis; no students"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
+  }
+ },
  "Vahid Sarhangian": {},
  "Prasanth B. Nair": {},
  "Berj L. Bardakjian": {},
  "Periklis Andritsos": {},
  "Paul B. Yoo": {},
  "Salma Emara": {},
- "Michael Evans": {},
+ "Michael Evans": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "His personal page holds only contact details with no links or student list, the UTSC faculty page refused our fetcher (999), the Statistics directory page returned no entry for him, and no 2016-2022 capture of the personal page exists, so no source that would name his students could be read.",
+   "sources_checked": [
+    "https://utstat.utoronto.ca/mikevans/openpage.html (sha256 d24e76bab32f14fc6de0f3b8a8bc65fbf9d9ad363c47d5a8ce4374457f516215, captured 2026-12-27): personal page: name and address only, no links",
+    "https://www.statistics.utoronto.ca/people/directories/all-faculty?page=2 (sha256 43145771ee9280c20c8a1727533dc9ec45ddb9e83bb19da44028f113b978bd7e, captured 2026-12-27): department directory page: text does not include his entry",
+    "https://www.utsc.utoronto.ca/cms/faculty (sha256 27a98627ef88cfc3baad6c1da7afffd9219c99412e74a6d306ae63eb825b21a8, captured 2026-12-27): UTSC faculty page refused the fetcher (status 999)"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
+  }
+ },
  "Hau-Tieng Wu": {
   "papers": {
    "code": "status_only_no_attributable_school_work",
@@ -272,7 +306,18 @@
    }
   }
  },
- "Ohad Shamir": {},
+ "Ohad Shamir": {
+  "students": {
+   "code": "new_hire_2025_or_later",
+   "why": "The homepage says he started at Toronto in August 2026 and is recruiting; the students page lists current members under 'Weizmann Institute' (Barzilai, Kornowski) and alumni whose degrees (2014-2025) predate the Toronto appointment.",
+   "sources_checked": [
+    "https://www.cs.toronto.edu/~oshamir/ (sha256 593ba2797ad165f4b2dcf638bd49a00b9f6dcff2e8560f650f73cee0aaf001ab, captured 2026-12-27): homepage: joined Toronto August 2026",
+    "https://www.cs.toronto.edu/~oshamir/Students.html (sha256 be515fc38afc2c8f9c5e6df2d9b69513d4da132df96471e169989a411a019ccd, captured 2026-12-27): Students page: current members are all Weizmann; alumni all dated before Toronto"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
+  }
+ },
  "Kyros Kutulakos": {
   "papers": {
    "code": "reviewed_school_attribution_hold",
@@ -293,6 +338,76 @@
     "University of Toronto ECE faculty profile: https://www.ece.utoronto.ca/people/lehn-p-w/; lists Peter W. Lehn as Professor.",
     "OpenAlex candidate work record: https://api.openalex.org/works/W7161801005; candidate retained for review but not treated as a verified author binding."
    ]
+  }
+ },
+ "Mark Fox": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Fox is Professor Emeritus. His EIL lab's Members page names only him, the Alumni table is an undated early-2000s contact list, and neither his biography, MIE profile nor the publications page states any student supervised in 2016-2026.",
+   "sources_checked": [
+    "https://eil.mie.utoronto.ca/ (sha256 f15b52d57d5688436882ab714e89ce1d6a567a542310db3aa99375f3f0948918, captured 2026-12-27): EIL lab home: no student roster",
+    "https://eil.mie.utoronto.ca/members/ (sha256 66c45396579d89b711c6601d363e72ae890b0de9de02c1906486859f27244a1b, captured 2026-12-27): EIL Members page lists only Prof. Fox",
+    "https://eil.mie.utoronto.ca/members/alumni/ (sha256 8dd552bf282087e7b60d43bceed2f6fc9ddf429d84e0b3a30afb5aa4529728fd, captured 2026-12-27): undated alumni contact table from the early 2000s",
+    "https://eil.mie.utoronto.ca/members/msf/ (sha256 a9854bde65a5cf7734063dc42f896ec127c6b5e360bae4fc5624060581ab21d0, captured 2026-12-27): biography: Professor Emeritus; no advisee list",
+    "https://www.mie.utoronto.ca/faculty_staff/fox/ (sha256 7499fbe3f963145d928d0d0da22be80cda4201f5b1e0d7095fd966dbb2bedd21, captured 2026-12-27): MIE profile: Professor Emeritus; no students",
+    "https://eil.mie.utoronto.ca/papers/ (sha256 2296b632c04406065e5357c48b47ecbcf3f6ac8ae3ac8109ad6d6fdbbfa3e481, captured 2026-12-27): publications page: no thesis entries"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
+  }
+ },
+ "Andreas Moshovos": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The lab's Current page names nine M.A.Sc./Ph.D. candidates but carries no date, is the same text in the 2025 capture and the live page, and is visibly stale (start page still calls COHESA 'newly formed'), so it cannot date anyone to 2026. Exact-URL Wayback lookups found no 200 capture of the Current or start page from the years when the list was fresh, the Alumni page gives no in-window years, and no linked thesis record was found. Students certainly exist; the dating sources could not be reached.",
+   "sources_checked": [
+    "https://www.eecg.utoronto.ca/~moshovos/000/doku.php?id=start (sha256 0e331b30ac3969fe58dae0405716dc4d35e2fa5dd90d5dd3e5faa96905277168, captured 2026-12-27): lab start page; mentions the 'newly formed' NSERC COHESA network, i.e. text dating from about 2017",
+    "https://www.eecg.utoronto.ca/~moshovos/000/doku.php?id=wiki:current (sha256 43f5a70e6ee02eee906c8ba34d86cb1b1ef60ea6c4d62a01845d55891570efdb, captured 2026-12-27): undated Current list: Mahmoud, Sharify, Delmas Lascorz, Roodi, Nikolic, Edo Vivancos, Awad, Hadi Zadeh, Sha",
+    "https://web.archive.org/web/20250916022835id_/https://www.eecg.utoronto.ca/~moshovos/000/doku.php?id=wiki:current (sha256 290d3a8474f4742d39a8b1cc78132399f6c1f82190ddae7beaeb8c148ed7d13d, captured 2025-09-16): same Current list, same text",
+    "https://www.eecg.utoronto.ca/~moshovos/000/doku.php?id=wiki:alumni (sha256 531d0e11d1ac641193543c527ce772b7e83848215971345c02072df154e6bc63, captured 2026-12-27): Alumni list with no years except one of 2001",
+    "https://www.eecg.utoronto.ca/~moshovos/000/doku.php?id=wiki:publications (sha256 e767fee89d5b23ee8b907dd4202da08d229b8a0a67a99a5967fd5e0b672aa6c1, captured 2026-12-27): publications page only points to Google Scholar"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
+  }
+ },
+ "Mark Chignell": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The Interactive Media Lab's 2019 members page lists names under 'Lab Members' without any student role or year, the live lab site does not respond, and Wayback requests for the 2016-2017 members page and the director's member page timed out, so no source stating who was a student could be read.",
+   "sources_checked": [
+    "https://web.archive.org/web/20190116025436id_/http://imedia.mie.utoronto.ca/ (sha256 e866e29a6097365a631122a3bc358f8b3cedf7607ce8dd905b0840fe5956e4ab, captured 2019-01-16): Interactive Media Lab home, director Chignell",
+    "https://web.archive.org/web/20190604083358id_/http://imedia.mie.utoronto.ca/members/ (sha256 3ab00d11cce91cbe7560ada11dddf1ce90ead7dbbeb7af6130cb4dcafbe93fed, captured 2019-06-04): members page: names under 'Lab Members' and 'Alumni' with no role or year"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
+  }
+ },
+ "Jakob Foerster": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The December 2020 homepage from his brief Toronto appointment names no students, the 2021 one already shows Oxford, the FLAIR members page lists only Oxford students, and his CV (the likely supervision list) is on Google Drive, which the kit refuses.",
+   "sources_checked": [
+    "https://sites.google.com/view/jakob-foerster/home (sha256 f6c31216b3691766ca2b0a613af767e91f2bf5d6e89c36f4e6b169093d310224, captured 2026-12-27): current homepage (Oxford); CV link is Google Drive, refused by the kit",
+    "https://web.archive.org/web/20201203112144id_/http://www.jakobfoerster.com/ (sha256 5f926997a963331f725d73ec592d444dccb5f39045b92c00de4b86ca5dc4d791, captured 2020-12-03): homepage from the Toronto period: names no students",
+    "https://web.archive.org/web/20211204083927id_/http://www.jakobfoerster.com/ (sha256 c404caf053547f067b7e6a85bac7468b1bab1b74ab33902e9435daeb49e11c47, captured 2021-12-04): by then Associate Professor at Oxford",
+    "https://foersterlab.com/members/ (sha256 ee631cc7dfce2f094874c321252a668ac9d826dbb3990967f5205f5c8d66a95c, captured 2026-12-27): FLAIR members and alumni are all Oxford, dated 2021 on"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
+  }
+ },
+ "Blair Armstrong": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "His personal page is a single research statement with no people or lab link, the CS directory points only there, and the UTSC site that hosts his undergraduate appointment refused our fetcher (999), so no student list could be read.",
+   "sources_checked": [
+    "https://blairarmstrong.net/ (sha256 2bd178ea17ae99054a1b282b4e0e80ccfb5127ae671e672703eb7e461dfc60b3, captured 2026-12-27): personal page: research interests only, no people or lab link",
+    "https://web.cs.toronto.edu/people/faculty-directory (sha256 ab4fff5fca74192a963b7a39ee58ac698b8e46d7a1179317d230f8163a8b5337, captured 2026-12-27): CS directory links only to that personal page",
+    "https://www.utsc.utoronto.ca/cms/faculty (sha256 27a98627ef88cfc3baad6c1da7afffd9219c99412e74a6d306ae63eb825b21a8, captured 2026-12-27): UTSC faculty site refused the fetcher (status 999)"
+   ],
+   "reviewed_by": "claude-s3-all-1219 (stage-6 lab worker, 2026-12-28)",
+   "reviewed_on": "2026-12-28"
   }
  }
 }
