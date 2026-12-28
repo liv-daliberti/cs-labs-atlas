@@ -1419,6 +1419,33 @@
     "observed": "2025-01-16",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucf/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "reviewed_s5_ucf_wasfy_b_mikhael_20261227_0",
+    "start": "2024",
+    "end": "2025-12",
+    "asof": null,
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20241004093112id_/https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "40c3c57cba23a2c1450c8c86fbb755d4d9d59b922f16d046b6e2fbcad02efcd3",
+      "quote": "Wasfy Mikhael Professor",
+      "observed": "2024-10-04",
+      "kind": "unit_listing_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20251010034423id_/https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "6f96f84ab233bd217174b7b7a3343cb0b74bad5a86c5c34ba987ae7a9f63897a",
+      "quote": "Wasfy Mikhael Professor",
+      "observed": "2025-10-10",
+      "kind": "unit_listing_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-27",
+    "note": "CECS faculty directory captured 2024-10-04 and 2025-10-10: Wasfy Mikhael Professor. A dated capture naming the PI with the UCF title proves the appointment in that year (owner rule: a same-year listing proves the appointment); the census already lists the PI in 2026."
+   }
   ]
  },
  "Azadeh Vosoughi": {
@@ -1890,5 +1917,1118 @@
     "reviewed": "s4_addperiods_20261217"
    }
   ]
+ },
+ "Dr. Narsingh Deo": {
+  "openalex": [
+   "https://openalex.org/A5108559244"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4252069670",
+    "sha256": "07632d963a7fe125ea4b16ab35d379a0c75408627bd6f50ed5465e3fd8b0cd5d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Narsingh Deo | Department of EECS, Univ of Central Florida, Orlando, FL, USA",
+    "observed": "2018-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2018,
+    "source_page": 19
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5108559244 'Narsingh Deo', 4 UCF works 2016-2018 in the sweep, e.g. 'Detecting and Identifying Communities in Dynamic and Complex Networks: Definition and Surv' (2018) bylined Department of EECS, Univ of Central Florida, Orlando, FL, USA. Graph algorithms / networks, fits the CS Professor Emeritus listing.",
+  "dblp": [
+   "https://dblp.org/pid/93/4704"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/93/4704",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/93/4704)",
+    "sha256": "2af44501857f7f9910719da21073acdee27aeb5ae9b0ea0ec9748f0850c9abc0",
+    "quote": "Narsingh Deo | 29 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): only DBLP person of the name; the 2016 record is co-authored with UCF CS faculty Charles E. Hughes and the 2012-2018 records with Mahadevan Vasudevan (UCF community-detection work, also in the bound OpenAlex id).",
+  "dblp_identity_review": {
+   "pi": "Dr. Narsingh Deo",
+   "school": "ucf",
+   "dblp_pids": [
+    "93/4704"
+   ],
+   "dblp_names": [
+    "Narsingh Deo"
+   ],
+   "route": "coauthor_with_school_pis",
+   "evidence": [
+    {
+     "pid": "93/4704",
+     "verdict": "this PI",
+     "records": 29
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Dr. Narsingh Deo')"
+  }
+ },
+ "Mesut Ozdag": {
+  "openalex": [
+   "https://openalex.org/A5002929808"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4411218706",
+    "sha256": "6d171a7bd2984b1d58bd8c8f3a34073e76504df020af41959d74ebb12cee2f5d",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Mesut Ozdag | Department of Computer Science , University of Central Florida , Orlando , Florida , USA",
+    "observed": "2025-05-28",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 8
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5002929808 'Mesut Ozdag', 2 UCF works 2018-2025 in the sweep, e.g. 'AI-DRIVEN VULNERABILITY ANALYSIS IN SMART CONTRACTS: TRENDS, CHALLENGES AND FUTURE DIRECTI' (2025) bylined Department of Computer Science , University of Central Florida , Orlando , Florida , USA.",
+  "dblp": [
+   "https://dblp.org/pid/246/2220"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/246/2220",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/246/2220)",
+    "sha256": "75927b2f71f0a816edb225766583211a1b5ebea16ade9606632d1e9fa3870f5e",
+    "quote": "Mesut Ozdag | 2 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): only DBLP person of the name; the 2019 record is co-authored with Sunny Raj and Alvaro Velasquez (UCF deep-learning robustness group), the 2025 record matches the UCF-bylined 2025 work of the bound OpenAlex id ('AI-Driven Vulnerability Analysis in Smart Contracts').",
+  "dblp_identity_review": {
+   "pi": "Mesut Ozdag",
+   "school": "ucf",
+   "dblp_pids": [
+    "246/2220"
+   ],
+   "dblp_names": [
+    "Mesut Ozdag"
+   ],
+   "route": "title_match_with_school_affiliated_openalex",
+   "evidence": [
+    {
+     "pid": "246/2220",
+     "verdict": "this PI",
+     "records": 2
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Mesut Ozdag')"
+  }
+ },
+ "Wu Lin": {
+  "openalex": [
+   "https://openalex.org/A5123872746"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7165659700",
+    "sha256": "8e767f25dc2bacf7b0465425de8c5fe51488e703d5fd475e4f61866c12fa479e",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Lin, Wu | National Research Center for Applied Cybersecurity ATHENE , Germany; University of Central Florida , Orlando , United States",
+    "observed": "2026-06-22",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 14
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5123872746 'Lin, Wu', 1 UCF works 2026-2026 in the sweep, e.g. 'SOAP-Bubbles: Structured Weight Uncertainty for Neural Networks' (2026) bylined National Research Center for Applied Cybersecurity ATHENE , Germany; University of Central Florida , Orlando ,. Bayesian deep learning / optimisation (SOAP, structured uncertainty), fits the CS Assistant Professor listing."
+ },
+ "Ali Siahkoohi": {
+  "openalex": [
+   "https://openalex.org/A5044553315"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7131625903",
+    "sha256": "a9fb5e64a9491e039ed166471d05580715e6fd0892e18a69cad679b96da1566e",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Siahkoohi, Ali | Department of Computer Science , University of Central Florida , Orlando , Florida , USA",
+    "observed": "2026-02-24",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 4
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5044553315 'Siahkoohi, Ali', 8 UCF works 2021-2026 in the sweep, e.g. 'Conditional neural control variates for variance reduction in Bayesian inverse problems' (2026) bylined Department of Computer Science , University of Central Florida , Orlando , Florida , USA. ORCID 0000-0001-8779-2247 on the works; Bayesian inference / scientific machine learning, fits the CS Assistant Professor listing."
+ },
+ "Luis Arboleda": {
+  "openalex": [
+   "https://openalex.org/A5006001051"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7133694751",
+    "sha256": "1a9b31a91a5f922bad942c99d117fa636ead76c023b48940c14a56dc3fcda6fc",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Luis G. Arboleda-Monsalve | Univ. of Central Florida; Univ. of Michigan; Universidad Nacional de Colombia, Sede Medellín",
+    "observed": "2026-03-05",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 4
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5006001051 'Luis G. Arboleda-Monsalve', 59 UCF works 2018-2026 in the sweep, e.g. 'Critical State Behavior of Granular Materials from Direct Shear, Simple Shear, and True Tr' (2026) bylined Univ. of Central Florida; Univ. of Michigan; Universidad Nacional de Colombia, Sede Medellín. Publishes as 'Luis G. Arboleda-Monsalve' (ORCID 0000-0002-2977-2544), Department of Civil, Environmental, and Construction Engineering - the CECS unit listing.",
+  "aliases": [
+   "Luis G. Arboleda-Monsalve",
+   "Luis Arboleda-Monsalve"
+  ],
+  "why_aliases": "2026-12-27 (claude-s5-1222): the name the PI publishes under (raw author name in the sweep evidence above)."
+ },
+ "Xinyu Chen": {
+  "openalex": [
+   "https://openalex.org/A5100443888",
+   "https://openalex.org/A5141082214"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7161722582",
+    "sha256": "99de3731d06f749546e3b80a9671dfe4ff2354870e078ed9f49ef1aecfc19ca5",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Chen, Xinyu | University of Central Florida Orlando , FL 32816",
+    "observed": "2026-05-09",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 10
+   },
+   {
+    "url": "https://api.openalex.org/works/W7161727531",
+    "sha256": "b95f259429971add57b8716fb4e7446cc58f72992fb493c0bb4e29f2116eb8f2",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Chen, Xinyu | Institute of Artificial Intelligence , University of Central Florida , Orlando , USA",
+    "observed": "2026-05-16",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 10
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5100443888 'Chen, Xinyu', 1 UCF works 2026-2026 in the sweep, e.g. 'TailedTS: Benchmark Dataset for Heavy-Tailed Time Series Prediction and Periodicity Quanti' (2026) bylined University of Central Florida Orlando , FL 32816; A5141082214 'Chen, Xinyu', 1 UCF works 2026-2026 in the sweep, e.g. 'PULSE: Generative Phase Evolution for Non-Stationary Time Series Forecasting' (2026) bylined Institute of Artificial Intelligence , University of Central Florida , Orlando , USA. Both ids carry the raw name with a UCF byline in 2026 (time-series / AI benchmarks; A5141082214 bylined Institute of Artificial Intelligence, UCF); ORCID 0000-0001-6208-7744 on A5100443888."
+ },
+ "Zhipeng  Deng": {
+  "openalex": [
+   "https://openalex.org/A5101432369",
+   "https://openalex.org/A5123419643",
+   "https://openalex.org/A5130107448",
+   "https://openalex.org/A5128092366"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7165173002",
+    "sha256": "d701d410f4eb7ed1ea5e939a091a357f5021e45f368005adf0828f0de6780e98",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Zhipeng Deng | University of Central Florida, Orlando, FL, USA",
+    "observed": "2026-06-19",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 14
+   },
+   {
+    "url": "https://api.openalex.org/works/W7129060268",
+    "sha256": "9d728442fc7d3b80d426916bc42fd536d54f749c74b5bc58ac7f10fdb1c9cec0",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Zhipeng Deng | University of Central Florida",
+    "observed": "2026-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 3
+   },
+   {
+    "url": "https://api.openalex.org/works/W7140091699",
+    "sha256": "0f29f4470087ccaaffe40d6edbb70d79e362501fb8cd69b7d7fb3748d0b63c1a",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Zhipeng Deng | Department of Mechanical and Aerospace Engineering, College of Engineering and Computer Science, University of Central Florida, Orlando, FL, USA",
+    "observed": "2026-02-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 5
+   },
+   {
+    "url": "https://api.openalex.org/works/W7133564981",
+    "sha256": "cd7e10899039823f2c538b10e9627cfbcffc48eae1c659d34ab134e96cb44773",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Zhipeng Deng | Department of Mechanical and Aerospace Engineering, College of Engineering and Computer Science, University of Central Florida, Orlando, Florida, US",
+    "observed": "2026-03-04",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 4
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5101432369 'Zhipeng Deng', 7 UCF works 2025-2026 in the sweep, e.g. 'Quantum Reinforcement Learning for Air Conditioning Control Based on Variational Quantum C' (2026) bylined University of Central Florida, Orlando, FL, USA; A5123419643 'Zhipeng Deng', 1 UCF works 2026-2026 in the sweep, e.g. 'Personalized Environmental Control Systems for lighting and daylighting: a systematic revi' (2026) bylined University of Central Florida; A5130107448 'Zhipeng Deng', 2 UCF works 2025-2026 in the sweep, e.g. 'The rise of quantum computing—Take a BITE for built environment and urban microclimate res' (2026) bylined Department of Mechanical and Aerospace Engineering, College of Engineering and Computer Science, University of; A5128092366 'Zhipeng Deng', 1 UCF works 2026-2026 in the sweep, e.g. 'Optimization of a latent heat thermal energy storage device for waste heat recovery in dat' (2026) bylined Department of Mechanical and Aerospace Engineering, College of Engineering and Computer Science, University of. A5101432369 and A5123419643 carry ORCID 0000-0002-4729-2026; A5130107448 and A5128092366 carry the same raw name bylined Department of Mechanical and Aerospace Engineering, UCF (quantum computing / building energy, the same topics). A5041453660 (ORCID 0009-0005-7602-5460, Westlake) and A5101432371 (ORCID 0000-0003-0603-5717, Syracuse) are not added. | 2026-12-27 (claude-s5-1222, independent check): A5101432369 also holds a few works of namesakes elsewhere (e.g. a West China Hospital orthopaedics paper); only UCF-affiliated sweep works are matched, and its 6 UCF works in the build (2025-2026: ventilation, urban airflow, vehicle thermal comfort, quantum RL for air conditioning) are the PI's."
+ },
+ "Xishun Liao": {
+  "openalex": [
+   "https://openalex.org/A5050822564"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7162769005",
+    "sha256": "a4ae554fdf4144a458bea0cb1092d9a4a60f6e91ce93a279ee4f8538604c95e4",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Liao, Xishun | University of Central Florida , Orlando , FL , USA",
+    "observed": "2026-05-28",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 11
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5050822564 'Liao, Xishun', 2 UCF works 2026-2026 in the sweep, e.g. 'GPS-Enhanced Tourist Mobility Modeling with Seasonal Spatial Priors and LLM-Based Activity' (2026) bylined University of Central Florida , Orlando , FL , USA. ORCID 0000-0002-7219-8971; mobility modelling, previously UC Riverside."
+ },
+ "Junfeng Ma": {
+  "openalex": [
+   "https://openalex.org/A5139113686"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7221675853",
+    "sha256": "e120d969567fd7ae81be89edbb6b7f6c72495efb35001f1a6304a5be5d5641d3",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Ma, Junfeng | University of Central Florida",
+    "observed": "2026-10-13",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 24
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5139113686 'Ma, Junfeng', 1 UCF works 2026-2026 in the sweep, e.g. 'Signal Multimodal Physiological Fusion for Cognitive Workload Classification in Intelligen' (2026) bylined University of Central Florida. The only UCF-affiliated author of the name in the sweep."
+ },
+ "Vishnu Prabhu": {
+  "openalex": [
+   "https://openalex.org/A5028695264",
+   "https://openalex.org/A5124058910",
+   "https://openalex.org/A5126484289"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7161178186",
+    "sha256": "8a01c47b347a131fac54c536caa9164bb36b8bf2bd5e64f0c58e89967c6709a0",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Vishnunarayan Girishan Prabhu | School of Modeling, Simulation and Training, University of Central Florida, Orlando, United States of America",
+    "observed": "2026-05-15",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 10
+   },
+   {
+    "url": "https://api.openalex.org/works/W7125898548",
+    "sha256": "9d8abd8195bf963d50284bba5d99386e6c33e84d17eed875d6f6586a47879f52",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Vishnu Prabhu | Univ. of Central Florida; Univ. of North Carolina at Charlotte",
+    "observed": "2026-01-28",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 1
+   },
+   {
+    "url": "https://api.openalex.org/works/W7130701948",
+    "sha256": "c35046e513a6b5513641ff26882828141630fef202d2315cb29ec8b2240f881c",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Vishnu Prabhu | School of Modeling and Simulation, University of Central Florida, Orlando, FL, USA",
+    "observed": "2026-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 4
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5028695264 'Vishnunarayan Girishan Prabhu', 16 UCF works 2024-2026 in the sweep, e.g. 'Positive body image is a pathway between nature contact and life satisfaction across 58 na' (2026) bylined School of Modeling, Simulation and Training, University of Central Florida, Orlando, United States of America; A5124058910 'Vishnu Prabhu', 1 UCF works 2026-2026 in the sweep, e.g. 'Examining Heat Stress and Noise in Construction: A Reddit-Based Investigation of Workplace' (2026) bylined Univ. of Central Florida; Univ. of North Carolina at Charlotte; A5126484289 'Vishnu Prabhu', 1 UCF works 2026-2026 in the sweep, e.g. 'Addressing Data Incompleteness in NHANES 2021–2023' (2026) bylined School of Modeling and Simulation, University of Central Florida, Orlando, FL, USA. Publishes as 'Vishnunarayan Girishan Prabhu' / 'Vishnu Prabhu' (ORCID 0000-0001-5410-9894 on A5028695264 and A5126484289), School of Modeling, Simulation and Training, UCF. Other UCF 'Prabhu' authors (Varadraj Gurupur, Deepa Fernandes Prabhu) are not added.",
+  "aliases": [
+   "Vishnunarayan Girishan Prabhu",
+   "Vishnunarayan Prabhu"
+  ],
+  "why_aliases": "2026-12-27 (claude-s5-1222): the name the PI publishes under (raw author name in the sweep evidence above)."
+ },
+ "Peng “Patrick” Sun": {
+  "openalex": [
+   "https://openalex.org/A5100614090",
+   "https://openalex.org/A5086653764"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7139981747",
+    "sha256": "df47a7350b560a438e6063a2e4e45a0ae735a1808973479f877473edccbd26db",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Peng Patrick Sun | Department of Civil, Environmental, and Construction Engineering, University of Central Florida, 12800 Pegasus Drive, Orlando, FL 32816, USA",
+    "observed": "2026-03-21",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 5
+   },
+   {
+    "url": "https://api.openalex.org/works/W7119106323",
+    "sha256": "94c1f07ae4fda2a7053b8f7dd30eb38256b43d606f5ef0b9e3a91e3f5b9340b3",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Peng Patrick Sun | Department of Civil, Environmental, and Construction Engineering, University of Central Florida, 12800 Pegasus Drive, Orlando, FL 32816, USA",
+    "observed": "2026-01-07",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 0
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5100614090 'Peng Patrick Sun', 15 UCF works 2020-2026 in the sweep, e.g. 'Towards robust UAV-based volume measurement by cascaded georeferencing using multimodal im' (2026) bylined Department of Civil, Environmental, and Construction Engineering, University of Central Florida, 12800 Pegasus; A5086653764 'Peng Patrick Sun', 4 UCF works 2022-2026 in the sweep, e.g. 'Region-based digital image correlation framework to monitor UHPC girders under cyclic load' (2026) bylined Department of Civil, Environmental, and Construction Engineering, University of Central Florida, 12800 Pegasus. Both ids carry ORCID 0000-0002-1227-5533 and the byline Department of Civil, Environmental, and Construction Engineering, UCF (the CECS unit listing).",
+  "aliases": [
+   "Peng Sun",
+   "Peng Patrick Sun"
+  ],
+  "why_aliases": "2026-12-27 (claude-s5-1222): the names the PI publishes under (raw author names in the sweep evidence above)."
+ },
+ "Hae-Bum Yun": {
+  "openalex": [
+   "https://openalex.org/A5074179382"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4361214511",
+    "sha256": "b7661b08aba328e67246153e9d2575cdb24e4bce266ef12512febc81cf06f6d4",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Hae-Bum Yun | Department of Civil, Environmental and Construction Engineering, University of Central Florida, Orlando, FL 32816, USA",
+    "observed": "2023-03-28",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2023,
+    "source_page": 4
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5074179382 'Hae-Bum Yun', 12 UCF works 2016-2023 in the sweep, e.g. 'Comparison of deep convolutional neural network classifiers and the effect of scale encodi' (2023) bylined Department of Civil, Environmental and Construction Engineering, University of Central Florida, Orlando, FL 32. ORCID 0000-0003-0703-8012; Department of Civil, Environmental, and Construction Engineering, UCF."
+ },
+ "Matthew Mosher": {
+  "openalex": [
+   "https://openalex.org/A5026728543"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4410236385",
+    "sha256": "434c051565d4d906d93338ac41105c9262a6efd925c2eda862d3d35bd418260f",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Matthew Mosher | University of Central Florida, Orlando, FL, USA",
+    "observed": "2025-04-15",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 6
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5026728543 'Matthew Mosher', 12 UCF works 2016-2025 in the sweep, e.g. 'Building Story and Interest: How Lore and Atmosphere Affect Immersion Within an ARG' (2025) bylined University of Central Florida, Orlando, FL, USA. ORCID 0000-0002-9065-2816; Nicholson School of Communication and Media (games / tangible media), the NSCM listing.",
+  "periods": [
+   {
+    "id": "reviewed_s5_ucf_matthew_mosher_20261227_0",
+    "start": "2019",
+    "end": "2025-12",
+    "asof": null,
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191116000813id_/https://communication.ucf.edu/person/matthew-mosher/",
+      "sha256": "7433ce242d43230f96c91fd01750ea829a240e621effe49676bc074b88dda25e",
+      "quote": "Matthew Mosher Assistant Professor",
+      "observed": "2019-11-16",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20201028233132id_/https://communication.ucf.edu/person/matthew-mosher/",
+      "sha256": "0e91d3bdd2629658cb98dcd2527610ceed7c86d2e2f7755b35e01573d7c795d4",
+      "quote": "Matthew Mosher Assistant Professor",
+      "observed": "2020-10-28",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20211021210649id_/https://communication.ucf.edu/person/matthew-mosher/",
+      "sha256": "b7735a1065b2ec1245e3b05dee9c7f7f4a2de0b25a3964a9876f30f640da98ed",
+      "quote": "Matthew Mosher Associate Professor",
+      "observed": "2021-10-21",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20221130140144id_/https://communication.ucf.edu/person/matthew-mosher/",
+      "sha256": "549590fbf721e84f7e09afb65702dc8ef6705f832496aaf0248c340a332c2f42",
+      "quote": "Matthew Mosher Associate Professor",
+      "observed": "2022-11-30",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230927115416id_/https://communication.ucf.edu/person/matthew-mosher/",
+      "sha256": "f78ccdb3287a428a64302ec904223d556865646e4d70cfebf73d1327cda7dd68",
+      "quote": "Matthew Mosher Associate Professor",
+      "observed": "2023-09-27",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20241205130534id_/https://communication.ucf.edu/person/matthew-mosher/",
+      "sha256": "19e657a538edfe3a58065b256d7e0c58246abd796bb801a0192049e715d1e0c5",
+      "quote": "Matthew Mosher Associate Professor",
+      "observed": "2024-12-05",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20251207095150id_/https://communication.ucf.edu/person/matthew-mosher/",
+      "sha256": "f68daf0c40a076d2ec00c7ab2f6fc7e65a39b3b7088582a85452f77d6bba8448",
+      "quote": "Matthew Mosher Associate Professor",
+      "observed": "2025-12-07",
+      "kind": "own_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-27",
+    "note": "Own Nicholson School of Communication and Media profile captured every year 2019-2025 (Assistant, then Associate Professor, Games and Interactive Media). A dated capture naming the PI with the UCF title proves the appointment in that year (owner rule: a same-year listing proves the appointment); the census already lists the PI in 2026."
+   }
+  ]
+ },
+ "Florian Jentsch": {
+  "openalex": [
+   "https://openalex.org/A5063646267"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4407614841",
+    "sha256": "7162a5d40fa774b940f6fab13a1803616c81b4feb9aa8e550de334dffa845d52",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Florian Jentsch | Department of Psychology, University of Central Florida, Orlando, FL, United States; Team Performance Laboratory, Institute for Simulation and Training, University of Central Florida, Orlando, FL, United States",
+    "observed": "2025-02-17",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 2
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5063646267 'Florian Jentsch', 45 UCF works 2016-2025 in the sweep, e.g. 'Artificial social intelligence in teamwork: how team traits influence human-AI dynamics in' (2025) bylined Department of Psychology, University of Central Florida, Orlando, FL, United States; Team Performance Laborato. ORCID 0000-0001-9879-7764 (the ORCID already bound); Department of Psychology, UCF.",
+  "periods": [
+   {
+    "id": "reviewed_s5_ucf_florian_jentsch_20261227_0",
+    "start": "2020",
+    "end": "2025-12",
+    "asof": null,
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20201024064516id_/https://sciences.ucf.edu/psychology/person/florian-jentsch/",
+      "sha256": "a2e7f0cd2d92f6d7180b3ed5fa257bb5cc76a5e8c7b64b709ee6d251b21edcd6",
+      "quote": "Florian Jentsch Department Chair/Professor",
+      "observed": "2020-10-24",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210918013345id_/https://sciences.ucf.edu/psychology/person/florian-jentsch/",
+      "sha256": "782ae2441136688b07a98946d505fdd145e4f218dc5acd5268a61eac534d4b35",
+      "quote": "Florian Jentsch Department Chair/Professor",
+      "observed": "2021-09-18",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220119114118id_/https://sciences.ucf.edu/psychology/person/florian-jentsch/",
+      "sha256": "3ecd4f8d7dbfc20e9c187a233ff196f343570be085de1146f3c04580d0799016",
+      "quote": "Florian Jentsch Department Chair/Professor",
+      "observed": "2022-01-19",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20231129053855id_/https://sciences.ucf.edu/psychology/person/florian-jentsch/",
+      "sha256": "d3038cdcd1cf6a9ec383746c1e377657a24a94cbc67b17d2100e0a57ca1b000f",
+      "quote": "Florian Jentsch Department Chair/Professor",
+      "observed": "2023-11-29",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20241011180544id_/https://sciences.ucf.edu/psychology/person/florian-jentsch/",
+      "sha256": "c67005b8607ae8de2d69f3c605bae53e5f5914321090e2895a374965dc26410f",
+      "quote": "Florian Jentsch Department Chair/Professor",
+      "observed": "2024-10-11",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20251005160534id_/https://sciences.ucf.edu/psychology/person/florian-jentsch/",
+      "sha256": "e57ad5e6b5de5e22cafc8d6cad2014576e1d031d2bb9823150176e07cfbe0203",
+      "quote": "Florian Jentsch Professor",
+      "observed": "2025-10-05",
+      "kind": "own_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-27",
+    "note": "Own UCF Psychology profile captured every year 2020-2025 (Department Chair/Professor). A dated capture naming the PI with the UCF title proves the appointment in that year (owner rule: a same-year listing proves the appointment); the census already lists the PI in 2026."
+   }
+  ]
+ },
+ "Yue Zhao": {
+  "openalex": [
+   "https://openalex.org/A5106669546"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4319785702",
+    "sha256": "e779501226d885a3be9237588747cbc77535570b89d935e6f88545bbda89d091",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Yue Zhao | Department of Mathematics University of Central Florida Orlando Florida USA; Department of Mathematics, University of Central Florida, Orlando, Florida, USA",
+    "observed": "2023-01-31",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2023,
+    "source_page": 1
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5106669546 'Yue Zhao', 6 UCF works 2016-2023 in the sweep, e.g. 'The average degree of edge chromatic critical graphs with maximum degree seven' (2023) bylined Department of Mathematics University of Central Florida Orlando Florida USA; Department of Mathematics, Univer. Department of Mathematics, UCF (edge colouring); DBLP 48/76-8, already bound, carries the note 'University of Central Florida, Department of Mathematics'.",
+  "periods": [
+   {
+    "id": "reviewed_s5_ucf_yue_zhao_20261227_0",
+    "start": "2019",
+    "end": "2025-12",
+    "asof": null,
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191020145912id_/https://sciences.ucf.edu/math/person/yue-zhao/",
+      "sha256": "af93a673d9e29c7786eb50b23750e5a95111467c01c8892bc9212eca0724c13e",
+      "quote": "Yue Zhao Professor",
+      "observed": "2019-10-20",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20201204210350id_/https://sciences.ucf.edu/math/person/yue-zhao/",
+      "sha256": "7a0374f27c6ca8fe06f68994c53c0885a1c808fc085d26bc70d1aeee14028d20",
+      "quote": "Yue Zhao Professor",
+      "observed": "2020-12-04",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20211020195312id_/https://sciences.ucf.edu/math/person/yue-zhao/",
+      "sha256": "d9930a86095eb27d0df7363df86a1d9f506e8337bdbd6d767bb03bcd94db3e3b",
+      "quote": "Yue Zhao Professor",
+      "observed": "2021-10-20",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20221126162050id_/https://sciences.ucf.edu/math/person/yue-zhao/",
+      "sha256": "ba01361efc0fc3070ea0f88af148b4aafba3d197fe24e47f9fbbac5114dff6dd",
+      "quote": "Yue Zhao Professor",
+      "observed": "2022-11-26",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20231128172407id_/https://sciences.ucf.edu/math/person/yue-zhao/",
+      "sha256": "778da6ede928e7a40c4d548b7bd3a227c890fbac918fa4a42373409971d4cb77",
+      "quote": "Yue Zhao Professor",
+      "observed": "2023-11-28",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240910073918id_/https://sciences.ucf.edu/math/person/yue-zhao/",
+      "sha256": "0773fd9ff73b9562ec1139444a57e2af3ffa49a7577c77dc374645a7386d88f7",
+      "quote": "Yue Zhao Professor",
+      "observed": "2024-09-10",
+      "kind": "own_profile_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20250918060601id_/https://sciences.ucf.edu/math/person/yue-zhao/",
+      "sha256": "d0c055280fbe72dfead7b5d63ed1111389fd22121d39764147a70d477ec51f88",
+      "quote": "Yue Zhao Professor",
+      "observed": "2025-09-18",
+      "kind": "own_profile_capture"
+     }
+    ],
+    "reviewed": "claude-s5-1222;2026-12-27",
+    "note": "Own UCF Department of Mathematics profile captured every year 2019-2025. A dated capture naming the PI with the UCF title proves the appointment in that year (owner rule: a same-year listing proves the appointment); the census already lists the PI in 2026."
+   }
+  ]
+ },
+ "Dr. Sheau-Dong Lang": {
+  "openalex": [
+   "https://openalex.org/A5113770265"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/authors?search=Sheau-Dong%20Lang&filter=affiliations.institution.id:I106165777&per-page=25",
+    "sha256": "c5a2c84b26b02ceb7cc8795c1a1c9c350cadb94bde474a6ba05db343457d1a07",
+    "quote": "A5113770265 'Sheau-Dong Lang' | University of Central Florida (55 works, UCF 1986-2010)",
+    "observed": "2026-12-27",
+    "source": "OpenAlex author search filtered to UCF (I106165777), fetched 2026-12-27, stored in schools/ucf/raw/school-captures.sqlite live"
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): the only UCF author of the name (school-filtered author search: 55 works, UCF 1986-2010; information retrieval / data mining).",
+  "dblp": [
+   "https://dblp.org/pid/06/7030"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/06/7030",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/06/7030)",
+    "sha256": "5a24a665eb4d1cb5706ed81950d1222f2e5f7679d0a3fe50222c28c7631333c8",
+    "quote": "Sheau-Dong Lang | 14 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): only DBLP person of the name; 1994-2010 records on information retrieval, intrusion detection and outlier mining, the topics of the UCF OpenAlex id above.",
+  "dblp_identity_review": {
+   "pi": "Dr. Sheau-Dong Lang",
+   "school": "ucf",
+   "dblp_pids": [
+    "06/7030"
+   ],
+   "dblp_names": [
+    "Sheau-Dong Lang"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "06/7030",
+     "verdict": "this PI",
+     "records": 14
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Dr. Sheau-Dong Lang')"
+  }
+ },
+ "Yadi Cao": {
+  "dblp": [
+   "https://dblp.org/pid/330/3851"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/330/3851",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/330/3851)",
+    "sha256": "e1ef7108cd650b4f58acf30b2a5ef459e0115c939d85ab383487a4ed07db9700",
+    "quote": "Yadi Cao | 14 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): only DBLP person of the name (scientific machine learning, 2026 records); the school-filtered OpenAlex author search returns two 2026 UCF ids of the name (A5166137585, A5151740690).",
+  "dblp_identity_review": {
+   "pi": "Yadi Cao",
+   "school": "ucf",
+   "dblp_pids": [
+    "330/3851"
+   ],
+   "dblp_names": [
+    "Yadi Cao"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "330/3851",
+     "verdict": "this PI",
+     "records": 14
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Yadi Cao')"
+  }
+ },
+ "Karthik Gajulapalli": {
+  "dblp": [
+   "https://dblp.org/pid/243/6885"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/243/6885",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/243/6885)",
+    "sha256": "b45dd0470564a9b3e0782bc9a4debbdc9f4b1bb03b38777df8f8812937586ef5",
+    "quote": "Karthik Gajulapalli | 8 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): only DBLP person of the name (complexity theory 2023-2026); the school-filtered OpenAlex author search returns A5051473853 'Karthik Gajulapalli' (ORCID 0009-0000-1029-1882), last institutions UCF and Georgetown.",
+  "dblp_identity_review": {
+   "pi": "Karthik Gajulapalli",
+   "school": "ucf",
+   "dblp_pids": [
+    "243/6885"
+   ],
+   "dblp_names": [
+    "Karthik Gajulapalli"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "243/6885",
+     "verdict": "this PI",
+     "records": 8
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Karthik Gajulapalli')"
+  }
+ },
+ "Mingyo Seo": {
+  "dblp": [
+   "https://dblp.org/pid/204/6844"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/204/6844",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/204/6844)",
+    "sha256": "c6aac9c0ffd9869743dea99404a9aa39e725469b89ed81ad7ff0b44ef63b8018",
+    "quote": "Mingyo Seo | 17 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): only DBLP person of the name (robot learning, 2022-2026, UT Austin co-authors); the school-filtered OpenAlex author search returns A5075135654 'Mingyo Seo' (ORCID 0000-0003-0966-0462), last institutions UCF and UT Austin.",
+  "dblp_identity_review": {
+   "pi": "Mingyo Seo",
+   "school": "ucf",
+   "dblp_pids": [
+    "204/6844"
+   ],
+   "dblp_names": [
+    "Mingyo Seo"
+   ],
+   "route": "unique_name_field_match",
+   "evidence": [
+    {
+     "pid": "204/6844",
+     "verdict": "this PI",
+     "records": 17
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Mingyo Seo')"
+  }
+ },
+ "Yohanna Cruz": {
+  "openalex": [
+   "https://openalex.org/A5161068600"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/authors?search=Yohanna%20Cruz&filter=affiliations.institution.id:I106165777&per-page=25",
+    "sha256": "155dfc897f8c33ccfdfea77f2fbf8465c67a15f0d4f744ca01b78396e89ac065",
+    "quote": "A5161068600 'Yohanna Mejia Cruz' | University of Central Florida (1 work, 2026)",
+    "observed": "2026-12-27",
+    "source": "OpenAlex author search filtered to UCF (I106165777), fetched 2026-12-27, stored in schools/ucf/raw/school-captures.sqlite live"
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): the only UCF author the school-filtered search returns for the name ('Yohanna Mejia Cruz', 1 UCF work, 2026).",
+  "aliases": [
+   "Yohanna Mejia Cruz"
+  ],
+  "why_aliases": "2026-12-27 (claude-s5-1222): the name on the bound OpenAlex author (search evidence above)."
+ },
+ "James Baker": {
+  "dblp": [
+   "https://dblp.org/pid/72/8056"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/72/8056",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/72/8056)",
+    "sha256": "f4f53a0265f56449cd518f10dcc77648a79e0d4e105a576031ed7cf1790265c5",
+    "quote": "James K. Baker | 7 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): the CS all-faculty list of 2021 names him 'Dr. James K. Baker' (listed 2019-2026, Professor, later Professor Emeritus); DBLP 72/8056 'James K. Baker' holds his speech-recognition records 1984-2009 (Dragon Systems large-vocabulary recognition with Janet M. Baker). The earlier hold mistook the pooled 'James Baker' person 52/385 for him.",
+  "dblp_identity_review": {
+   "pi": "James Baker",
+   "school": "ucf",
+   "dblp_pids": [
+    "72/8056"
+   ],
+   "dblp_names": [
+    "James K. Baker"
+   ],
+   "route": "reviewed_source_match",
+   "evidence": [
+    {
+     "pid": "72/8056",
+     "verdict": "this PI",
+     "records": 7
+    },
+    {
+     "pid": "72/8056",
+     "url": "https://web.archive.org/web/20210414013308id_/https://www.cs.ucf.edu/people/all-faculty/",
+     "sha256": "2d965856d436f391f3121fa39f4153f13ebdaa2a09a59aac602f93c2cc0cd587",
+     "quote": "Dr. James K. Baker"
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'James Baker')"
+  }
+ },
+ "Jakub Tomczak": {
+  "dblp": [
+   "https://dblp.org/pid/80/8238"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/80/8238",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/80/8238)",
+    "sha256": "e466074bef6fcc3e6b0aa67426dd0c6dae1a31df0aa4ec1344fd0a343388fd43",
+    "quote": "Jakub M. Tomczak | 75 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): the UCF expert profile (www.ucf.edu/expert/jakub-tomczak/, stored) describes the associate professor as a generative-AI researcher, NeurIPS 2024 program chair and author of the book 'Deep Generative Modeling'; DBLP 80/8238 'Jakub M. Tomczak' (notes Eindhoven University of Technology, Vrije Universiteit Amsterdam) holds that book (2022) and his generative-modelling records. The earlier hold looked only at 'Jakub Tomczak 0001' (Silesian University of Technology), a namesake.",
+  "dblp_identity_review": {
+   "pi": "Jakub Tomczak",
+   "school": "ucf",
+   "dblp_pids": [
+    "80/8238"
+   ],
+   "dblp_names": [
+    "Jakub M. Tomczak"
+   ],
+   "route": "official_profile_publication_match",
+   "evidence": [
+    {
+     "pid": "80/8238",
+     "verdict": "this PI",
+     "records": 75
+    },
+    {
+     "pid": "80/8238",
+     "url": "https://www.ucf.edu/expert/jakub-tomczak/",
+     "sha256": "01c7b2cd00779a1bf759a0b3d0d7bf9f3b6ef9e874bc0d51f815cec2cd47867a",
+     "quote": "the author of the first fully comprehensive book on generative AI, “Deep Generative Modeling.”"
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Jakub Tomczak')"
+  }
+ },
+ "Chase Brown": {
+  "superseded_hold": "2026-12-27 (claude-s5-1222): OpenAlex author search filtered to UCF for 'Chase Brown' 0 authors; the UCF OpenAlex sweep (snapshot 2026-10-14) holds no UCF-affiliated authorship under the name; the local DBLP dump person 234/1698 has one 2018 drone-detection challenge record, not tied to UCF. No ORCID or homepage is named in the census sources. The person stays a PI with no papers attributed.",
+  "dblp": [
+   "https://dblp.org/pid/212/0203"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/212/0203",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/212/0203)",
+    "sha256": "a1801b4352ee401a57e0d0034f9206c8a02ac9e2b83bfd3031e7009fd290ef33",
+    "quote": "Chase A. Brown | 1 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): the UCF MSE profile (stored) lists his publication 'Chase A. Brown and Jonathan D. Wren, Persistent homology centrality ...' and a Ph.D. in neuroscience from the OU Health Sciences Center with the Oklahoma Medical Research Foundation; DBLP 212/0203 'Chase A. Brown' holds 'BioVDB: biological vector database for high-throughput gene expression meta-analysis' (2024) with Jonathan D. Wren. The pooled 'Chase Brown' person 234/1698 (a 2018 drone-detection challenge) is not bound.",
+  "dblp_identity_review": {
+   "pi": "Chase Brown",
+   "school": "ucf",
+   "dblp_pids": [
+    "212/0203"
+   ],
+   "dblp_names": [
+    "Chase A. Brown"
+   ],
+   "route": "official_profile_publication_match",
+   "evidence": [
+    {
+     "pid": "212/0203",
+     "verdict": "this PI",
+     "records": 1
+    },
+    {
+     "pid": "212/0203",
+     "url": "https://mse.ucf.edu/person/chasebrown/",
+     "sha256": "53b560d1b1bebe92b61649fe5daeca6205c6a007a7c9768ab387dd7bd78b0be3",
+     "quote": "Chase A. Brown and Jonathan D. Wren",
+     "observed": "2026-12-27",
+     "kind": "own_profile_live"
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Chase Brown')"
+  }
+ },
+ "Sunny Gupta": {
+  "superseded_hold": "2026-12-27 (claude-s5-1222): OpenAlex author search filtered to UCF for 'Sunny Gupta' 0 authors; the UCF OpenAlex sweep (snapshot 2026-10-14) holds no UCF-affiliated authorship under the name; the local DBLP dump person 144/7361 is a federated-learning author with IIT Bombay co-authors (Amit Sethi), not tied to UCF. No ORCID or homepage is named in the census sources. The person stays a PI with no papers attributed.",
+  "openalex": [
+   "https://openalex.org/A5022090249"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4406024753",
+    "sha256": "dfdce970d49905dad0662f33e45b9315623719c623848e4acff082f3dd9af27e",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Sunny Gupta | Department of Materials Science & Engineering, University of California Berkeley, Berkeley, California 94720, United States; Department of Materials Science and Nanoengineering, Rice University, Houston, Texas 77005, United States",
+    "observed": "2025-01-02",
+    "source": "/n/fs/resemble/homogenizing-science/schools/rice/raw/openalex-sweep.sqlite",
+    "source_year": 2025,
+    "source_page": 0,
+    "source_note": "stored OpenAlex sweep of another atlas school (rice); the work record names this author id"
+   },
+   {
+    "url": "https://mse.ucf.edu/person/sunny-gupta/",
+    "sha256": "b3dd16b997691ef9a1b09278b9ee4e2c23fdd66926c358b065e2b6b2a6a38264",
+    "quote": "He earned his doctorate in materials science and nanoengineering from Rice University.",
+    "observed": "2026-12-27",
+    "kind": "own_profile_live"
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): the UCF Materials Science and Engineering profile (stored) says he earned his doctorate in materials science and nanoengineering from Rice University and later served as a research scientist there; A5022090249 'Sunny Gupta' (ORCID 0000-0001-5763-6411) is bylined 'Department of Materials Science and NanoEngineering, Rice University' on 2018-2025 works (2D transition-metal dichalcogenides, his field). The DBLP person 144/7361 (federated learning, IIT Bombay) is a namesake and is not bound."
+ },
+ "Seongmi Song": {
+  "dblp": [
+   "https://dblp.org/pid/366/8701"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/366/8701",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/366/8701)",
+    "sha256": "2717f70af8c826e57655002cc0e16c80a41265cbdb5c15600fd995fe0d7fb833",
+    "quote": "Seongmi Song | 1 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): only DBLP person of the name; its record (2023, bodyweight-supported treadmill walking on land and underwater, with Andrew D. Nordin of Texas A&M) fits the MAE profile: an assistant professor researching neurobiomechanics, with earlier research positions at Texas A&M University.",
+  "dblp_identity_review": {
+   "pi": "Seongmi Song",
+   "school": "ucf",
+   "dblp_pids": [
+    "366/8701"
+   ],
+   "dblp_names": [
+    "Seongmi Song"
+   ],
+   "route": "official_profile_biography_match",
+   "evidence": [
+    {
+     "pid": "366/8701",
+     "verdict": "this PI",
+     "records": 1
+    },
+    {
+     "pid": "366/8701",
+     "url": "https://mae.ucf.edu/person/seongmi-song/",
+     "sha256": "2651284e3b5984c79d4a55c40215fd8065fdedb09418ba454417870cce09f29b",
+     "quote": "Her research focuses on neurobiomechanics"
+    },
+    {
+     "pid": "366/8701",
+     "url": "https://mae.ucf.edu/person/seongmi-song/",
+     "sha256": "2651284e3b5984c79d4a55c40215fd8065fdedb09418ba454417870cce09f29b",
+     "quote": "holding previous research positions at Texas A&M University"
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Seongmi Song')"
+  }
+ },
+ "Wenzhong Zhou": {
+  "superseded_hold": "2026-12-27 (claude-s5-1222): OpenAlex author search filtered to UCF for 'Wenzhong Zhou' 0 authors; the UCF OpenAlex sweep (snapshot 2026-10-14) holds no UCF-affiliated authorship under the name; the local DBLP dump person 234/8383 has MRI-reconstruction (Beijing Institute of Technology co-authors) and dam-leakage imaging records, not tied to UCF. No ORCID or homepage is named in the census sources. The person stays a PI with no papers attributed.",
+  "openalex": [
+   "https://openalex.org/A5015264393"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7125944115",
+    "sha256": "289d5eb5f637caebaadaf2d3c79971f9bb3a70cd87876ce43aa73ad3276c24d3",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Wenzhong Zhou | Sino-French Institute of Nuclear Engineering and Technology, Sun Yat-Sen University, Zhuhai, 519082, China",
+    "observed": "2026-01-28",
+    "source": "/n/fs/resemble/homogenizing-science/schools/sysu/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 11,
+    "source_note": "stored OpenAlex sweep of another atlas school (sysu); the work record names this author id"
+   },
+   {
+    "url": "https://mae.ucf.edu/person/wenzhong-zhou/",
+    "sha256": "764bca4349be1e3ebd5940caec19443947aa30c1c29effcc46683263b0547e96",
+    "quote": "an associate professor at Sun Yat-sen University, an assistant professor at the City University of Hong Kong",
+    "observed": "2026-12-27",
+    "kind": "own_profile_live"
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): the UCF MAE profile (stored) lists his earlier posts as associate professor at Sun Yat-sen University and assistant professor at the City University of Hong Kong, in nuclear fuel modelling; A5015264393 'Wenzhong Zhou' (ORCID 0000-0003-2576-8684, City University of Hong Kong and Sun Yat-sen University, fuel behaviour / fission gas release 2019-2026) carries that work. The DBLP person 234/8383 (MRI reconstruction) is a namesake and is not bound. | 2026-12-27 (claude-s5-1222, independent check): A5101072370 (ORCID 0000-0001-6669-5640) is not bound: its cluster mixes high-energy-physics accelerator works with the nuclear-engineering ones, and it has no UCF work."
+ },
+ "Qian Lou": {
+  "openalex": [
+   "https://openalex.org/A5006753786"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4415330728",
+    "sha256": "5881ef095f7eef94b12a51cb528946b2857256486225e7334e9332265c554a45",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Qian Lou | University of Central Florida,FL,USA",
+    "observed": "2026-04-21",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 0
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5006753786 'Qian Lou', 81 UCF works 2022-2026 in the sweep, e.g. 'VQEzy: An Open-Source Dataset for Parameter Initialization in Variational Quantum Eigensol' (2026) bylined University of Central Florida,FL,USA. ORCID 0000-0001-5462-2567; privacy-preserving / secure deep learning, the research of the bound DBLP person 207/3962."
+ },
+ "Dr. Qian (Ken) Luo": {
+  "openalex": [
+   "https://openalex.org/A5006753786"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4415330728",
+    "sha256": "5881ef095f7eef94b12a51cb528946b2857256486225e7334e9332265c554a45",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Qian Lou | University of Central Florida,FL,USA",
+    "observed": "2026-04-21",
+    "source": "/n/fs/resemble/homogenizing-science/schools/ucf/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 0
+   }
+  ],
+  "why_openalex": "2026-12-27 (claude-s5-1222): A5006753786 'Qian Lou', 81 UCF works 2022-2026 in the sweep, e.g. 'VQEzy: An Open-Source Dataset for Parameter Initialization in Variational Quantum Eigensol' (2026) bylined University of Central Florida,FL,USA. Same person as the 'Qian Lou' census row: the 2022 CS all-faculty list prints 'Dr. Qian (Ken) Luo Assistant Professor' and no Qian Lou; the 2023 list prints 'Dr. Qian Lou Assistant Professor' and no Luo, in the same alphabetical slot (between 'Dr. Niels da Vitoria Lobo' and 'Dr. Dan C. Marinescu'); the bound author's UCF-bylined works start 2022-09-20. This row carries the 2022 listing, the Qian Lou row 2023-2026, so no year is counted twice.",
+  "aliases": [
+   "Qian Lou"
+  ],
+  "source_name_alias_review": {
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "alias": "Qian Lou",
+   "why": "The 2022 list misspells the surname: the person publishes as 'Qian Lou' (bound OpenAlex author A5006753786, ORCID 0000-0001-5462-2567; DBLP 207/3962), and the 2023-2026 lists print 'Dr. Qian Lou' in the same slot.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W4415330728",
+     "sha256": "5881ef095f7eef94b12a51cb528946b2857256486225e7334e9332265c554a45",
+     "quote": "Qian Lou | University of Central Florida,FL,USA"
+    }
+   ]
+  },
+  "dblp": [
+   "https://dblp.org/pid/207/3962"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/207/3962",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/207/3962)",
+    "sha256": "f6fe4696cb5b9ea4a6423e875a41ff3afd69f21ff4acb7cf6ae0940137a285eb",
+    "quote": "Qian Lou | 87 records"
+   }
+  ],
+  "why_dblp": "2026-12-27 (claude-s5-1222): the 'Qian Lou' DBLP person (privacy-preserving deep learning, 2021-2026), bound on the 'Qian Lou' row too; this row is the 2022 listing of the same person under a misspelled surname (see why_openalex).",
+  "dblp_identity_review": {
+   "pi": "Dr. Qian (Ken) Luo",
+   "school": "ucf",
+   "dblp_pids": [
+    "207/3962"
+   ],
+   "dblp_names": [
+    "Qian Lou"
+   ],
+   "route": "reviewed_source_match",
+   "evidence": [
+    {
+     "pid": "207/3962",
+     "verdict": "this PI",
+     "records": 87
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-27",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Dr. Qian (Ken) Luo')"
+  }
  }
 }

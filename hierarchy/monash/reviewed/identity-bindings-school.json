@@ -2395,9 +2395,11 @@
  },
  "Mahbubur Rahim": {
   "openalex": [
-   "https://openalex.org/A5102440102"
+   "https://openalex.org/A5102440102",
+   "https://openalex.org/A5112188666",
+   "https://openalex.org/A5103295732"
   ],
-  "why_openalex": "2026-10-30 (reviewed): unique name match under family name and first given name among the school's OpenAlex authors: 6 school works 2016-2023, raw names ['Mahbubur Rahim'], ORCID none, venues ['Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences', 'Lecture notes in computer science', 'Journal of the Association for Information Systems', 'Journal of Critical Realism']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)",
+  "why_openalex": "2026-10-30 (reviewed): unique name match under family name and first given name among the school's OpenAlex authors: 6 school works 2016-2023, raw names ['Mahbubur Rahim'], ORCID none, venues ['Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences', 'Lecture notes in computer science', 'Journal of the Association for Information Systems', 'Journal of Critical Realism']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works) | 2026-12-27 (claude-s5-1222): added A5112188666, A5103295732: two more Monash ids of the same person: A5112188666 'Md Mahbubur Rahim' (Monash, 1-3 works a year 2016-2021 on cloud ERP / procurement digital transformation, the information-systems field of the reviewed id) and A5103295732 'Rahim Mahbubur' (Monash, 2017, ERP post-implementation amendments).",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W4380790384",
@@ -2405,13 +2407,42 @@
     "quote": "Mahbubur Rahim | Caulfield School of Information Systems, Monash University, Caulfield, Australia",
     "observed": "2023-06-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/monash/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W3190180290",
+    "sha256": "c0f5adfac5ed14e40a6cec134306203190b3e61f130efc163acc95e169ea6a8e",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Md. Mahbubur Rahim | Monash University, Melbourne, Australia",
+    "observed": "2021-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/monash/raw/openalex-sweep.sqlite",
+    "source_year": 2021,
+    "source_page": 45
+   },
+   {
+    "url": "https://api.openalex.org/works/W2625367124",
+    "sha256": "c535cbebec92f80e119122b7509b50600610accda522b6963043eaa0c96d6ce1",
+    "quote": "Rahim Mahbubur | Monash University",
+    "observed": "2017-06-15",
+    "source": "OpenAlex API record fetched 2026-12-27, stored in schools/monash/raw/school-captures.sqlite live"
    }
   ],
   "identity_binding_review": {
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
-  }
+  },
+  "identity_binding_additions": [
+   {
+    "reviewed_by": "claude-s5-1222",
+    "reviewed_on": "2026-12-27",
+    "added": [
+     "https://openalex.org/A5112188666",
+     "https://openalex.org/A5103295732"
+    ],
+    "why": "two more Monash ids of the same person: A5112188666 'Md Mahbubur Rahim' (Monash, 1-3 works a year 2016-2021 on cloud ERP / procurement digital transformation, the information-systems field of the reviewed id) and A5103295732 'Rahim Mahbubur' (Monash, 2017, ERP post-implementation amendments).",
+    "note": "added to the reviewed id above; the earlier id and its review are kept unchanged"
+   }
+  ]
  },
  "Mahsa Salehi": {
   "openalex": [
@@ -4262,9 +4293,10 @@
  },
  "Chetan Arora": {
   "openalex": [
-   "https://openalex.org/A5129056619"
+   "https://openalex.org/A5129056619",
+   "https://openalex.org/A5019739552"
   ],
-  "why_openalex": "2026-10-30 (reviewed): LOW-VOLUME PASS (1-2 school works): unique name match under family name and first given name among the school's OpenAlex authors: 1 school works 2026-2026, raw names ['Chetan Arora'], ORCID ['0000-0003-1466-7386'], venues []; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)",
+  "why_openalex": "2026-10-30 (reviewed): LOW-VOLUME PASS (1-2 school works): unique name match under family name and first given name among the school's OpenAlex authors: 1 school works 2026-2026, raw names ['Chetan Arora'], ORCID ['0000-0003-1466-7386'], venues []; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works) | 2026-12-27 (claude-s5-1222): added A5019739552: the main Monash profile of the name: 82 Monash works 2023-2026 (requirements / software engineering, Faculty of IT), ORCID 0000-0003-1466-7386 - the same ORCID the reviewed 1-work id carries. The IIT Delhi namesake (A5101532736, other ORCID) is not added. | 2026-12-27 (claude-s5-1222, independent check): A5019739552 also holds some IIT Delhi computer-vision works of the namesake (OpenAlex cluster mix; the reviewed A5129056619 now redirects to it). Only Monash-affiliated sweep works are matched; every Monash work under it in the build (2023-2025, requirements and software engineering) is the PI's.",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W7135231840",
@@ -4272,13 +4304,31 @@
     "quote": "Chetan Arora | Department of Software Systems and Cybersecurity, Monash University, Clayton, Australia",
     "observed": "2026-03-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/monash/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4415125342",
+    "sha256": "3077d82ab63ad82a577c315651546a62fc75f6c77d00358eaa925788893639d7",
+    "quote": "Chetan Arora | Monash University,Faculty of IT,Melbourne,Australia",
+    "observed": "2025-09-01",
+    "source": "OpenAlex API record fetched 2026-12-27, stored in schools/monash/raw/school-captures.sqlite live"
    }
   ],
   "identity_binding_review": {
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
-  }
+  },
+  "identity_binding_additions": [
+   {
+    "reviewed_by": "claude-s5-1222",
+    "reviewed_on": "2026-12-27",
+    "added": [
+     "https://openalex.org/A5019739552"
+    ],
+    "why": "the main Monash profile of the name: 82 Monash works 2023-2026 (requirements / software engineering, Faculty of IT), ORCID 0000-0003-1466-7386 - the same ORCID the reviewed 1-work id carries. The IIT Delhi namesake (A5101532736, other ORCID) is not added.",
+    "note": "added to the reviewed id above; the earlier id and its review are kept unchanged"
+   }
+  ]
  },
  "Erniel Bayhon Barrios": {
   "openalex": [
@@ -4330,9 +4380,10 @@
  },
  "Jackie Rong": {
   "openalex": [
-   "https://openalex.org/A5018494545"
+   "https://openalex.org/A5018494545",
+   "https://openalex.org/A5034724899"
   ],
-  "why_openalex": "2026-10-30 (reviewed): LOW-VOLUME PASS (1-2 school works): unique name match under family name and first given name among the school's OpenAlex authors: 2 school works 2020-2026, raw names ['Jackie Rong'], ORCID ['0000-0002-9462-3924'], venues ['Chemical Engineering Journal Advances']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)",
+  "why_openalex": "2026-10-30 (reviewed): LOW-VOLUME PASS (1-2 school works): unique name match under family name and first given name among the school's OpenAlex authors: 2 school works 2020-2026, raw names ['Jackie Rong'], ORCID ['0000-0002-9462-3924'], venues ['Chemical Engineering Journal Advances']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works) | 2026-12-27 (claude-s5-1222): added A5034724899: the PI publishes as 'Jia Rong': A5034724899 carries ORCID 0000-0002-9462-3924, the ORCID of the reviewed id A5018494545 ('Jackie Rong'), with Faculty of Information Technology, Monash bylines 2019-2026. | 2026-12-27 (claude-s5-1222, independent check): A5112121253 was not added: it is 'Rong Jia' with ORCID 0000-0002-0408-7487, not the PI's ORCID (its stream-scheduling papers are another person's).",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W7163138373",
@@ -4340,13 +4391,44 @@
     "quote": "Jackie Rong | Department of Chemical & Biological Engineering, Monash University, Wellington Road, Clayton, VIC 3800, Australia",
     "observed": "2026-06-02",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/monash/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7141001077",
+    "sha256": "f7b74388ea1d290c3964a581bd7320b0796f9d5203ead98c074a0873c10969c4",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jia Rong | Centre for Learning Analytics, Monash University, Clayton, VIC, Australia",
+    "observed": "2026-03-27",
+    "source": "/n/fs/resemble/homogenizing-science/schools/monash/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 24
+   },
+   {
+    "url": "https://api.openalex.org/works/W7163049814",
+    "sha256": "f5e0acb6f978b7405bb50bc8619e9685ccdef4496a9f2f49edea1cb2f2c984aa",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Jia Rong | Monash University, Australia",
+    "observed": "2026-06-02",
+    "source": "/n/fs/resemble/homogenizing-science/schools/monash/raw/openalex-sweep.sqlite",
+    "source_year": 2026,
+    "source_page": 42
    }
   ],
   "identity_binding_review": {
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
-  }
+  },
+  "identity_binding_additions": [
+   {
+    "reviewed_by": "claude-s5-1222",
+    "reviewed_on": "2026-12-27",
+    "added": [
+     "https://openalex.org/A5034724899"
+    ],
+    "why": "the PI publishes as 'Jia Rong': A5034724899 carries ORCID 0000-0002-9462-3924, the ORCID of the reviewed id A5018494545 ('Jackie Rong'), with Faculty of Information Technology, Monash bylines 2019-2026.",
+    "note": "added to the reviewed id above; the earlier id and its review are kept unchanged"
+   }
+  ]
  },
  "Kai Ming Ting": {
   "openalex": [

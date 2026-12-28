@@ -1,0 +1,84 @@
+{
+ "school": "monash",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-28T00:04:24Z",
+ "seed": "7d27aae30e6b",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "Harnam Thandi": "50faeb70e69a35e9",
+  "Gail Bourne": "6e3d750b16f9c5ff",
+  "Livia Mammarella": "8ca629d368c54420",
+  "Chris Nelson": "4309dbc9eddf44df",
+  "Ahsan Aziz": "2c6ec66b73252432",
+  "Peter Brown": "4f72d9bf38a5e694"
+ },
+ "sample": [
+  "Ahsan Aziz",
+  "Chris Nelson",
+  "Gail Bourne",
+  "Harnam Thandi",
+  "Livia Mammarella",
+  "Peter Brown"
+ ],
+ "sample_hash": "2b51997d5eb70d09",
+ "reviewer": "sonnet-reviewer2-s5-1227",
+ "verdicts": [
+  {
+   "name": "Ahsan Aziz",
+   "verdict": "pass",
+   "evidence": "WebSearch (name + Monash/cybersecurity/publications; Melbourne variants) found no Monash record; Crossref api.crossref.org/works?query.author=<name>&query.affiliation=Monash (top 100): only Abdul Aziz (Monash Malaysia, media studies), a different name. Semantic Scholar author search (api.semanticscholar.org/graph/v1/author/search) id 2401407 pools 'Coercion-Resistant E-Voting Scheme with Blind Signatures' (10.1109/CCC.2019.00009, Melbourne); https://api.openalex.org/works/https://doi.org/10.1109/CCC.2019.00009 gives raw affiliation 'Melbourne Institute of Technology, Melbourne, VIC, Austraila' (author A5009342468, 1 work, no ORCID). Possible lead (same city, security topic), but no source read links that author to the Monash Assistant Lecturer, so it does not prove the hold wrong; the hold's 'none tied to Monash' stands.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer2-s5-1227",
+   "seed": "7d27aae30e6b",
+   "sample_hash": "2b51997d5eb70d09"
+  },
+  {
+   "name": "Chris Nelson",
+   "verdict": "pass",
+   "evidence": "WebSearch (Monash/SensiLab/games; Scholar title and paper titles): only a Melbourne-university HCI namesake; Crossref api.crossref.org/works?query.author=<name>&query.affiliation=Monash (top 100): 0 Monash-affiliated or matching hits; Semantic Scholar author search (api.semanticscholar.org/graph/v1/author/search) ('Chris Nelson'): namesakes in other fields, none shown to be the Monash person. The Google Scholar profile cited by the hold did not surface and was not re-read. Nothing read contradicts the hold.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer2-s5-1227",
+   "seed": "7d27aae30e6b",
+   "sample_hash": "2b51997d5eb70d09"
+  },
+  {
+   "name": "Gail Bourne",
+   "verdict": "pass",
+   "evidence": "WebSearch result quoting https://www.monash.edu/it/hcc/people: 'Gail Bourne / Senior Lecturer (Ed-Focused/WIL)' (Computing Education); no publications found (name, 'G. Bourne', LinkedIn queries); Crossref api.crossref.org/works?query.author=<name>&query.affiliation=Monash (top 100): 0 hits; Semantic Scholar author search (api.semanticscholar.org/graph/v1/author/search): total 0. OpenAlex raw-author search returned 429.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer2-s5-1227",
+   "seed": "7d27aae30e6b",
+   "sample_hash": "2b51997d5eb70d09"
+  },
+  {
+   "name": "Harnam Thandi",
+   "verdict": "pass",
+   "evidence": "WebSearch (name, reversed order, Monash/Melbourne, LinkedIn): nothing under the name; Crossref api.crossref.org/works?query.author=<name>&query.affiliation=Monash (top 100): 0 hits; Semantic Scholar author search (api.semanticscholar.org/graph/v1/author/search): total 0. OpenAlex surname search returned 429.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer2-s5-1227",
+   "seed": "7d27aae30e6b",
+   "sample_hash": "2b51997d5eb70d09"
+  },
+  {
+   "name": "Livia Mammarella",
+   "verdict": "pass",
+   "evidence": "WebSearch (name, Monash/Melbourne IS, LinkedIn): nothing under the name; Crossref api.crossref.org/works?query.author=<name>&query.affiliation=Monash (top 100): 0 hits; Semantic Scholar author search (api.semanticscholar.org/graph/v1/author/search): total 0. OpenAlex surname search returned 429.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer2-s5-1227",
+   "seed": "7d27aae30e6b",
+   "sample_hash": "2b51997d5eb70d09"
+  },
+  {
+   "name": "Peter Brown",
+   "verdict": "pass",
+   "evidence": "WebSearch: monash.edu/it/hcc/people lists 'Mr Peter Brown, Lecturer (Ed-Focused/WIL)', Computing Education; mga.monash.edu/blog/event-highlights-recaps/loty-2025/ Lecturer of the Year. Searches for WIL/computing-education papers found none; Crossref api.crossref.org/works?query.author=<name>&query.affiliation=Monash (top 100): no Monash-affiliated Peter Brown; Semantic Scholar author search (api.semanticscholar.org/graph/v1/author/search) returns 480 namesakes (top 40 seen), none shown tied to Monash FIT.",
+   "fixed": false,
+   "reviewed_by": "sonnet-reviewer2-s5-1227",
+   "seed": "7d27aae30e6b",
+   "sample_hash": "2b51997d5eb70d09"
+  }
+ ],
+ "reviewed_at": "2026-12-28T00:07:55Z"
+}
