@@ -1,54 +1,108 @@
 {
-  "version": 1,
-  "school": "stanford",
-  "decisions": [
+ "version": 1,
+ "school": "stanford",
+ "decisions": [
+  {
+   "id": "stanford-grimmer-2017-appam-chicago-period-20261114",
+   "pi": "Justin Grimmer",
+   "decision": "reject",
+   "match": {
+    "oa": "https://openalex.org/W3021512372"
+   },
+   "why": "The package dates this APPAM record 2017-11-03. Grimmer's Stanford-hosted CV records a University of Chicago associate professorship in 2017-2018, between his Stanford appointments. The 2017 Stanford CS directory listing alone does not establish Stanford authorship for this November record; the OpenAlex Stanford affiliation conflicts with the dated employment history.",
+   "reviewed_by": "codex-release-preflight-1114",
+   "reviewed_at": "2026-11-14",
+   "evidence": [
     {
-      "id": "stanford-grimmer-2017-appam-chicago-period-20261114",
-      "pi": "Justin Grimmer",
-      "decision": "reject",
-      "match": {"oa": "https://openalex.org/W3021512372"},
-      "why": "The package dates this APPAM record 2017-11-03. Grimmer's Stanford-hosted CV records a University of Chicago associate professorship in 2017-2018, between his Stanford appointments. The 2017 Stanford CS directory listing alone does not establish Stanford authorship for this November record; the OpenAlex Stanford affiliation conflicts with the dated employment history.",
-      "reviewed_by": "codex-release-preflight-1114",
-      "reviewed_at": "2026-11-14",
-      "evidence": [
-        {
-          "url": "https://cap.stanford.edu/profiles/viewCV?facultyId=23137&name=Justin_Grimmer",
-          "sha256": "c837ba7057834eb201eba032c673d3189d30fddeacc3056f02900206c024a718",
-          "quote": "University of Chicago Associate Professor, Department of Political Science and the College. 2017-2018."
-        }
-      ]
-    },
-    {
-      "id": "stanford-ng-2016-aamas-invited-abstract-20261115",
-      "pi": "Andrew Ng",
-      "decision": "reject",
-      "match": {"oa": "https://openalex.org/W2468125857"},
-      "why": "The publisher's one-page AAMAS 2016 proceedings PDF labels this record an ABSTRACT, says it describes what Ng will discuss in a talk, and contains a short biography. It is an invited-talk abstract rather than a research paper, despite the OpenAlex article type.",
-      "reviewed_by": "codex-release-preflight-1114",
-      "reviewed_at": "2026-11-15",
-      "evidence": [
-        {
-          "url": "https://www.ifaamas.org/Proceedings/aamas2016/pdfs/p1.pdf",
-          "sha256": "ef95214676bb2d5ba9dd2d376870f06b4aad887dfbd1f51539d8d93e3f4e5b7f",
-          "quote": "In this talk, Dr. Ng will help separate hype from reality"
-        }
-      ]
-    },
-    {
-      "id": "stanford-yang-2023-eacl-tutorial-abstract-20261115",
-      "pi": "Diyi Yang",
-      "decision": "reject",
-      "match": {"oa": "https://openalex.org/W4386576738"},
-      "why": "The ACL Anthology publishes this six-page item in EACL 2023 Tutorial Abstracts. Its text describes the planned tutorial and gives a session schedule and presenter biographies. It is a tutorial description rather than an original research paper.",
-      "reviewed_by": "codex-release-preflight-1114",
-      "reviewed_at": "2026-11-15",
-      "evidence": [
-        {
-          "url": "https://aclanthology.org/2023.eacl-tutorials.3.pdf",
-          "sha256": "1766470f3a0ece4f3b9fcf280cfdb0db783980b6bb53a52a6a3829d05372f190",
-          "quote": "2   Tutorial Outline"
-        }
-      ]
+     "url": "https://cap.stanford.edu/profiles/viewCV?facultyId=23137&name=Justin_Grimmer",
+     "sha256": "c837ba7057834eb201eba032c673d3189d30fddeacc3056f02900206c024a718",
+     "quote": "University of Chicago Associate Professor, Department of Political Science and the College. 2017-2018."
     }
-  ]
+   ]
+  },
+  {
+   "id": "stanford-ng-2016-aamas-invited-abstract-20261115",
+   "pi": "Andrew Ng",
+   "decision": "reject",
+   "match": {
+    "oa": "https://openalex.org/W2468125857"
+   },
+   "why": "The publisher's one-page AAMAS 2016 proceedings PDF labels this record an ABSTRACT, says it describes what Ng will discuss in a talk, and contains a short biography. It is an invited-talk abstract rather than a research paper, despite the OpenAlex article type.",
+   "reviewed_by": "codex-release-preflight-1114",
+   "reviewed_at": "2026-11-15",
+   "evidence": [
+    {
+     "url": "https://www.ifaamas.org/Proceedings/aamas2016/pdfs/p1.pdf",
+     "sha256": "ef95214676bb2d5ba9dd2d376870f06b4aad887dfbd1f51539d8d93e3f4e5b7f",
+     "quote": "In this talk, Dr. Ng will help separate hype from reality"
+    }
+   ]
+  },
+  {
+   "id": "stanford-yang-2023-eacl-tutorial-abstract-20261115",
+   "pi": "Diyi Yang",
+   "decision": "reject",
+   "match": {
+    "oa": "https://openalex.org/W4386576738"
+   },
+   "why": "The ACL Anthology publishes this six-page item in EACL 2023 Tutorial Abstracts. Its text describes the planned tutorial and gives a session schedule and presenter biographies. It is a tutorial description rather than an original research paper.",
+   "reviewed_by": "codex-release-preflight-1114",
+   "reviewed_at": "2026-11-15",
+   "evidence": [
+    {
+     "url": "https://aclanthology.org/2023.eacl-tutorials.3.pdf",
+     "sha256": "1766470f3a0ece4f3b9fcf280cfdb0db783980b6bb53a52a6a3829d05372f190",
+     "quote": "2   Tutorial Outline"
+    }
+   ]
+  },
+  {
+   "id": "stanford-20261227-hinds-W4318478228",
+   "pi": "Pamela Hinds",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W4318478228",
+    "doi": "10.1287/orsc.2022.1655"
+   },
+   "why": "A school work the page-1 reader never read (publisher article, no stored open copy). Neither OpenAlex nor Crossref prints an affiliation for Hinds; only first author Stice-Lusvardi is at Stanford, and the stored advising entries (a 'Doctoral Dissertation Advisor (AC)' name list) are not accepted as an adviser anchor for the unaffiliated-PI route. The hold records that outcome for the open Stice-Lusvardi link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-27",
+   "evidence": [
+    {
+     "url": "https://api.crossref.org/works/10.1287/orsc.2022.1655",
+     "sha256": "d70c2d095dc6f9d636a4d874a43f4512fe0e5c75fb49b76224425861f6fdd584",
+     "quote": "\"given\":\"Ryan\",\"family\":\"Stice-Lusvardi\",\"sequence\":\"first\",\"affiliation\":[{\"name\":\"Department of Management Science and Engineering, Stanford University, Stanford, California 94305\"}]"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1287/orsc.2022.1655",
+     "sha256": "d70c2d095dc6f9d636a4d874a43f4512fe0e5c75fb49b76224425861f6fdd584",
+     "quote": "\"given\":\"Pamela J.\",\"family\":\"Hinds\",\"sequence\":\"additional\",\"affiliation\":[]"
+    }
+   ]
+  },
+  {
+   "id": "stanford-20261227-gevaert-W7125522521",
+   "pi": "Olivier Gevaert",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W7125522521",
+    "doi": "10.48550/arxiv.2601.15504"
+   },
+   "why": "A school work the page-1 reader never read (no pi-works page row). OpenAlex lists no institution for Gevaert; page 1 of arXiv v1 marks him 1,2,5, all Stanford University. Zhan's lab-page 'is a Ph.D. student' line names no adviser, so it is not an adviser anchor. The hold records that outcome for the open Xianghao Zhan link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-27",
+   "evidence": [
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2601/2601.15504v1.pdf",
+     "sha256": "dc2be89b6bf2fb72d3b059fd5eb8ff49e73d9108c0f42ac54426192eeaadd095",
+     "quote": "Olivier Gevaert1,2,5,#"
+    },
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2601/2601.15504v1.pdf",
+     "sha256": "dc2be89b6bf2fb72d3b059fd5eb8ff49e73d9108c0f42ac54426192eeaadd095",
+     "quote": "Department of Biomedical Data Science, Stanford University, Stanford, CA 94305, USA."
+    }
+   ]
+  }
+ ]
 }
