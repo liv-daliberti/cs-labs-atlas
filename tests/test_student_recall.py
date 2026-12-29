@@ -1383,3 +1383,25 @@ def test_pdf_literal_markup_and_smallcaps_are_text(monkeypatch):
     monkeypatch.setattr(R, 'page_text_lines', lambda raw: text)
     assert R.page_text(b'%PDF-1.7 retained original') == R.norm_text(text)
     assert 'shewchuk' in R.page_text(b'%PDF-1.7 retained original', fold_smallcaps=True)
+
+
+def test_capture_honours_block_rows_of_the_school_stores_and_their_wayback_copies(tree, tmp_path, monkeypatch):
+    """D-0221 (owner 2026-12-29): a block row in school-captures binds the recall tool, live and via Wayback; other hosts still fetch."""
+    import school_web as W
+    sc = tmp_path / 'school-captures.sqlite'
+    x = sqlite3.connect(sc)
+    x.execute('create table blocked (host text primary key, at text, why text)')
+    x.execute("insert into blocked values ('sites.blocked.example', '2026-12-18T11:53:30', 'HTTP 403 access refusal')")
+    x.commit(); x.close()
+    monkeypatch.setattr(P, 'data', lambda name, school=None, **kw: tmp_path / name)
+    calls = []
+    monkeypatch.setattr(W, 'live', lambda conn, url: calls.append(url) or (404, b'', []))
+    c = R._store(tmp_path / 'cap.sqlite')
+    with pytest.raises(SystemExit, match='blocked since an earlier'):
+        R.capture('u', 'PI00', 'https://sites.blocked.example/~pi/', store=c, sleep=lambda s: None)
+    with pytest.raises(SystemExit, match='no Wayback copies'):
+        R.capture('u', 'PI00', 'https://web.archive.org/web/2020/https://sites.blocked.example/~pi/', store=c, sleep=lambda s: None)
+    assert calls == []
+    with pytest.raises(SystemExit):   # an unblocked host is requested (404 here)
+        R.capture('u', 'PI00', 'https://open.example/p', store=c, sleep=lambda s: None)
+    assert calls == ['https://open.example/p']

@@ -554,6 +554,36 @@ def _store(path):
     return c
 
 
+def school_blocked_hosts(key, store):
+    """Every host with a block row in the school's capture stores (school-captures, labpage-audit-captures) and in the recall store
+    itself, keyed by host without 'www.' (D-0221, owner 2026-12-29: once a host has a block row, no new request to it and no Wayback copy
+    of it; stored live HTTP 200 captures stay usable). Unreadable or missing stores are skipped."""
+    out = {}
+    for name in ('school-captures.sqlite', 'labpage-audit-captures.sqlite'):
+        try:
+            path = Path(P.data(name, key))
+        except (KeyError, ValueError, TypeError):
+            continue
+        if not path.exists():
+            continue
+        try:
+            other = sqlite3.connect(f'file:{path}?mode=ro', uri=True, timeout=60)
+            try:
+                rows = other.execute('select host, why from blocked').fetchall()
+            finally:
+                other.close()
+        except sqlite3.Error:
+            continue
+        for h, why in rows:
+            out.setdefault(str(h).lower().removeprefix('www.'), f'{why} ({name})')
+    for h, why in store.execute('select host, why from blocked').fetchall():
+        out.setdefault(str(h).lower().removeprefix('www.'), why)
+    return out
+
+
+WAYBACK_TARGET = re.compile(r'^https?://(?:web\.)?archive\.org/web/[^/]+/(?:https?://)?([^/:?#]+)', re.I)
+
+
 def capture(key, pi, url, file=None, store=None, sleep=time.sleep, _hops=0):
     """Store the member-list page of a sampled PI. With `file` the bytes are a page you already hold; otherwise one polite live fetch through
     school_web.live (robots incl. the Claude agent groups, a challenge blocks the host) at least 3 s after any earlier fetch of the same host.
@@ -581,6 +611,12 @@ def capture(key, pi, url, file=None, store=None, sleep=time.sleep, _hops=0):
     row = c.execute('select why from blocked where host=?', (host,)).fetchone()
     if row:   # a challenge, an access refusal or a robots refusal earlier (any process): the host is never fetched again; the PI is unverifiable
         raise SystemExit(f'{host}: blocked since an earlier refusal or challenge ({row[0]}); never fetched again: record the PI as unverifiable')
+    others = school_blocked_hosts(key, c)
+    if bare in others:   # D-0221: a block row in any of the school's capture stores binds this tool too
+        raise SystemExit(f'{host}: blocked since an earlier refusal or challenge ({others[bare]}); never fetched again: record the PI as unverifiable')
+    m = WAYBACK_TARGET.match(url)
+    if m and m.group(1).lower().removeprefix('www.') in others:   # D-0221: no Wayback copies of a blocked host
+        raise SystemExit(f'{url}: a Wayback copy of {m.group(1)}, which is blocked ({others[m.group(1).lower().removeprefix("www.")]}); no Wayback copies of a blocked host (D-0221): record the PI as unverifiable')
     saved = [row[0] for row in c.execute("select fetched_at from live where url like ?", (f'%//{host}/%',)) if row[0]]
     if saved:   # Compare instants: offsets can put the lexically largest timestamp earlier.
         instants = []
