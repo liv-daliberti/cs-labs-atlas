@@ -1,0 +1,51 @@
+{
+ "school": "polyu",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-29T07:16:34Z",
+ "seed": "f4e4a09fb7b0",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "LI Fei": "91a06dfdee47d4ec",
+  "PATHAK Ajay Kumar": "8f514dc7c234be3b",
+  "Lin Wang": "280841b8de7e1089"
+ },
+ "sample": [
+  "LI Fei",
+  "Lin Wang",
+  "PATHAK Ajay Kumar"
+ ],
+ "sample_hash": "2293098427c65dfd",
+ "reviewer": "sonnet-polyu-identity-r4-1229",
+ "verdicts": [
+  {
+   "name": "LI Fei",
+   "verdict": "pass",
+   "evidence": "Stored capture of https://www.polyu.edu.hk/lms/people/academic-staff/fei-li/ (sha256 2ec303be...): Dr LI Fei, Research Assistant Professor, fei-faye.li@polyu.edu.hk, ORCID 0000-0003-3861-4625, one publication 'Li, F., Lo, C. K., Tang, C. S., & Zhou, P. (2024). Will Diversity, Equity, and Inclusion Commitment Improve Manufacturing Firms' Market Performance?...'. api.openalex.org authors?filter=orcid:0000-0003-3861-4625 returns count 0. The paper is split across OpenAlex ids that are pooled namesake clusters: A5100325797 (DOI 10.1177/10591478241265479; ORCID 0000-0002-1709-3405; also the PolyU civil-engineering / Tongji water-hydraulics Fei Li) and A5100325905 (SSRN 10.2139/ssrn.4885933; ORCID 0000-0003-4782-7366; 85 works incl. UNC finance, Zhejiang robotics, BUPT web services). Neither id is this PI as a whole. DBLP dump dblp-2026-09-01: the Li Fei / Fei Li person records have no PolyU note and none carries the PI's ORCID. Re-scan for r4: 49 person records named Li Fei / Fei Li in the dump, matching the hold; none with a PolyU or Hong Kong note, none with the PI's ORCID.",
+   "fixed": false,
+   "reviewed_by": "sonnet-polyu-identity-r4-1229",
+   "seed": "f4e4a09fb7b0",
+   "sample_hash": "2293098427c65dfd"
+  },
+  {
+   "name": "Lin Wang",
+   "verdict": "pass",
+   "evidence": "Stored capture of https://www.polyu.edu.hk/me/people/academic-teaching-staff/wang-lin-dr/ (sha256 69528635...), the page of Dr WANG Lin (ME), Selected Publications: quote present: 'Lin Wang , Yuefa Fang, Dan Zhang. Design of 4-DOF hybrid parallel robots with an integrated three-fingered robot end effector. Mechanism and Machine Theory, 189 (2023): 105443.' Second credited work also listed: 'Jiming Tang, Lin Wang , Ran Liu, Yongheng Xing, Dan Zhang. A novel Schatz-derived 7R reconfigurable mechanism with double-rocker motion branch ... 10.1016/j.mechmachtheory.2026.106547'.",
+   "fixed": false,
+   "reviewed_by": "sonnet-polyu-identity-r4-1229",
+   "seed": "f4e4a09fb7b0",
+   "sample_hash": "2293098427c65dfd"
+  },
+  {
+   "name": "PATHAK Ajay Kumar",
+   "verdict": "pass",
+   "evidence": "Duplicate of census row KUMAR Ajay. Archived COMP listing https://web.archive.org/web/20250811050427id_/https://www.polyu.edu.hk/comp/people/academic-staff/ (stored, sha256 4eb897ae...): 'Prof. PATHAK Ajay Kumar Affiliated Professor PhD(HKU); FIAPR; FIEEE', photo file Kumar-Ajay3.jpg, e-mail ajay.kumar@polyu.edu.hk, room PQ835, phone 2766 7254; DSAI listing capture (eeca11be...): 'Prof. KUMAR Ajay' with the same e-mail, room and phone. Stored capture of https://web.comp.polyu.edu.hk/csajaykr/ (sha256 35369631...) is headed 'Ajay Kumar ... Department of Data Science and Artificial Intelligence'. Re-checked: no 'Ajay Kumar Pathak' in the DBLP dump or in the stored OpenAlex sweep's author names. The listing's PATHAK entry gives its Personal Website as http://www.comp.polyu.edu.hk/~csajaykr, the census row's source URL.",
+   "fixed": false,
+   "reviewed_by": "sonnet-polyu-identity-r4-1229",
+   "seed": "f4e4a09fb7b0",
+   "sample_hash": "2293098427c65dfd"
+  }
+ ],
+ "reviewed_at": "2026-12-29T07:18:34Z"
+}
