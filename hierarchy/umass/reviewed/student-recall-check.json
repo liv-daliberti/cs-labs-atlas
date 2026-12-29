@@ -1,0 +1,4749 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "umass",
+ "drawn_at": "2026-12-29T00:53:35Z",
+ "drawn_by": "",
+ "seed": 1877983655,
+ "binds": {
+  "students.json": "34206db368229b2f59af1372c643791ab00d004a2d285ab93c59102d50671db5",
+  "pis.json#stage6": "967156479143339309ba0dde6400b3fd093b0fd7d62249e5f1e4f155b5929386"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 27,
+  "1-2": 7,
+  "3+": 92
+ },
+ "picked": {
+  "0": 12,
+  "1-2": 7,
+  "3+": 11
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Akshay Krishnamurthy",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://catalog.umass.edu/undergradguide/2021-2022/Page18310.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "UMass homepage says it moved to akshaykrishnamurthy.com (captured): no member list. CICS profile host answered 403; catalog URL is not a list."
+  },
+  {
+   "pi": "Arya Mazumdar",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://catalog.umass.edu/undergradguide/2021-2022/Page18310.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "people.cs ~arya 404; Wayback snapshots failed (transport error); current UCSD homepage (captured) lists no members."
+  },
+  {
+   "pi": "C. Mani Krishna",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "ECE directory profile (captured) lists no students or lab site; web search found none."
+  },
+  {
+   "pi": "Eric Polizzi",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "Archived homepage (2024) is \"under construction\"; its Group page returned 404 in the Wayback snapshots tried; live people.umass.edu refused."
+  },
+  {
+   "pi": "Ethan Zuckerman",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.cics.umass.edu/about/directory/ethan-zuckerman",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "Lab site publicinfrastructure.org refused by the capture tool (robots unreadable); archived CICS profile (captured) lists no students."
+  },
+  {
+   "pi": "Holly Yanco",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.cics.umass.edu/about/directory/holly-yanco",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "ECE profile and archived CICS profile (captured) list no members; web search found only the former UMass Lowell lab."
+  },
+  {
+   "pi": "James MacGregor Smith",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Deceased 2024; college obituary (captured) names no students; web search found no lab or homepage list."
+  },
+  {
+   "pi": "Justin Domke",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.umass.edu/~domke/?_gl=1*1opd1u5*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDQ2MDExMy4yOC4xLjE3MjA0NjE0NTEuMC4wLjA.",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~domke/pubs.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/justin-domke",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Homepage (captured) has no students section."
+  },
+  {
+   "pi": "Katrin Erk",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.katrinerk.com",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.katrinerk.com/publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/katrin-erk",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.katrinerk.com/teaching/students-and-postdocs",
+    "sha256": "2b5763bb7ba78ad49be3ad5f9e4bdc8a3b4d9b2cc311c94a1df0bfe6122d1668",
+    "quote": "PhD students:",
+    "fetched_at": "2026-12-28T19:55:54"
+   },
+   "listed": [
+    {
+     "name": "Yejin Cho",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gabriella Chronis",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eric Holgate",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Juan Diego Rodriguez",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gemma Boleda",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2014,
+      2015
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Pengxiang Cheng",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Elisa Ferracane",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Su Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Alex Rosenfeld",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Stephen Roller",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Iz Beltagy",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Nicholas Gaylord",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Taesun Moon",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Alexis Palmer",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Alex Tomkovich",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Inge de Bleecker",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Stephen Hilderbrand",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Isaiah Hogue",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gus Baker-Kallus",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sunny Ananthanarayan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kaitlin Adams",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kelsey Ball",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Urmilla Banerjee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Riley Brands",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Meghana Chappidi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aidan Coyne",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Trevor Fountain",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kristen Marshello",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Travis Nguyen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jessika Roesner",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Emily Tagtow",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jeane Wenzel",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Winston Wu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andrew Young",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Siddharth Subramaniam",
+     "role": "research_assistant",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dan Garrette",
+     "role": "research_assistant",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Elias Ponvert",
+     "role": "research_assistant",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Travis Brown",
+     "role": "research_assistant",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Weiwei Ding",
+     "role": "research_assistant",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Leah Velleman",
+     "role": "research_assistant",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kelly Smith",
+     "role": "intern",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Oliver Culo",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2006
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Hajo Keffer",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ],
+     "exclude": "outside_school"
+    }
+   ],
+   "notes": "Own Students and PostDocs page. Own About page (extra page): UT Austin from 2006, moved to UMass Amherst in 2025. Entries dated before 2025 excluded as outside_school (no same-line proof, so they count toward X); undated entries left eligible.",
+   "extra_pages": [
+    {
+     "url": "https://www.katrinerk.com/about",
+     "sha256": "3af5788ab645d392a8a047e09a98743e58fdcdff5febda07baacbdd1a6d40a1f"
+    }
+   ]
+  },
+  {
+   "pi": "Laura Haas",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://dream.cs.umass.edu/?_gl=1*uwqkhd*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU1NDk5Ny4zMy4xLjE3MjA1NTUzODYuMC4wLjA.",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://dream.cs.umass.edu/people/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://dream.cs.umass.edu/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/laura-haas",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://dream.cs.umass.edu/people/",
+    "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+    "quote": "Pracheta Amaranath",
+    "fetched_at": "2026-12-28T19:54:12"
+   },
+   "listed": [
+    {
+     "name": "Laura Haas",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Peter Haas",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alexandra Meliou",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Marco Serafini",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Neha Makhija",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yicong Huang",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Pracheta Amaranath",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Riddho Ridwanul Haque",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Md. Ashraful Islam",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Juelin Liu",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Vasilis Vittis",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Aman Malali",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hojae Son",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yanqi Chen",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Redwan Ahmed Rizvee",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Qi Qi",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Anne Pham",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sho Glashausser",
+     "role": "student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Arisa Tajima",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Sandeep Polisetty",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Brett Mullins",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Chenghao Lyu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Zafeiria (Iro) Moumoulidou",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Cen Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Maliha Tashfia Islam",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Ryan McKenna",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Joie Yeahuay Wu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Matteo Brucato",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Anna Fariha",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Shivam Srivastava",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Dan Zhang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Xiaolan Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Liping Peng",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Wenzhao Liu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Yue Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Liudmila Elagina",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Michael Hay",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Chao Li",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Wentian Lu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Abhinav Parate",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011,
+      2014
+     ]
+    },
+    {
+     "name": "Patrick Stahlberg",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Ke Yang",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Abhishek Roy",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jagrati Agrawal",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yunmeng Ban",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zhao Cao",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Richard Cocci",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kevin Conor",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vani Gupta",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Boduo Li",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Edward Mazur",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yanming Nie",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ravali Pochampally",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ravishankar Guruswamy Rajamony",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rahul Ramakrishna",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thanh Tran",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Haopeng Zhang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Merritt Kowaleski",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Beryl Larson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Mary Feng",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Linda Yeboah",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Kevin Fernandes",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Joseph Scherr",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Hridya Turlapati",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Jeffrey Pezzone",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Gerome Miklau",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yanlei Diao",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dan Sheldon",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "James Allan",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Bruce Croft",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Deepak Ganesan",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Neil Immerman",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "David Jensen",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Brian Levine",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Andrew McCallum",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Andrew McGregor",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Prashant Shenoy",
+     "role": "faculty",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "DREAM Lab People page (her primary lab per CICS profile). Shared by six faculty; page does not say who advises whom. Anna Fariha also appears as affiliated faculty."
+  },
+  {
+   "pi": "Lee Spector",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20260413043453/https://sites.hampshire.edu/ci-lab/",
+    "sha256": "5c8903a2b5fbb5afd270dc7ea752bf39001868c70503e8c605284341399e0f50",
+    "quote": "Anil Kumar Saini (UMass PhD student)",
+    "fetched_at": "2026-12-28T20:14:35"
+   },
+   "listed": [
+    {
+     "name": "Lee Spector",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Michael Garcia",
+     "role": "undergrad",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260413043453/https://sites.hampshire.edu/ci-lab/",
+      "sha256": "5c8903a2b5fbb5afd270dc7ea752bf39001868c70503e8c605284341399e0f50",
+      "quote": "Michael Garcia (Hampshire College undergrad)",
+      "school": "Hampshire College"
+     }
+    },
+    {
+     "name": "Thomas Helmuth",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ian Estabrooks MacPherson",
+     "role": "undergrad",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260413043453/https://sites.hampshire.edu/ci-lab/",
+      "sha256": "5c8903a2b5fbb5afd270dc7ea752bf39001868c70503e8c605284341399e0f50",
+      "quote": "Ian Estabrooks MacPherson (Hampshire College undergrad)",
+      "school": "Hampshire College"
+     }
+    },
+    {
+     "name": "Edward Pantridge",
+     "role": "student",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260413043453/https://sites.hampshire.edu/ci-lab/",
+      "sha256": "5c8903a2b5fbb5afd270dc7ea752bf39001868c70503e8c605284341399e0f50",
+      "quote": "Edward Pantridge (Hampshire College grad, Swoop Inc.)",
+      "school": "Hampshire College"
+     }
+    },
+    {
+     "name": "Anil Kumar Saini",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Bill Tozier",
+     "role": "affiliate",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Adam Alpern",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sneha Reddy Aenugu",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Isaac Allison",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kwaku Yeboah Antwi",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ben Bailey",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Bradford Barr",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Beryl Bell",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Raphael Crawford-Marks",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nirman Dave",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mike Dean",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lauren Easley",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daniel Gerow",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kyle Harrington",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ian Herold",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daniel Homer",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathaniel Jones",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Karthik Kannappan",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jon Klein",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "William La Cava",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ian Lindsay",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Brian Martin",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nic McPhee",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Blossom Metevier",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Eva Moshkovich",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Scott Niekum",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zeke Nierenberg",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Julian Oks",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "George Price",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alan Robinson",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Micah Savitzky",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Silvana Saca",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Maurisa S",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Saul Shanabrook",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Moshe Sipper",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Timothy Stiles",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andrew Stout",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tapojit Debnath Tapu",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Emma Tosch",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathan Whitehouse",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jake Wisdom",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Frode Zahn",
+     "role": "member",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Hampshire CI Lab (his group), Wayback 2026 snapshot; live host unreadable. \"Lab Members and Affiliates\" treated as present roster; freshness unclear."
+  },
+  {
+   "pi": "Roderic A. Grupen",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://catalog.umass.edu/undergradguide/2022-2023/Page19801.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "robots_disallowed",
+   "page": null,
+   "listed": [],
+   "notes": "people.cs ~grupen redirects to www-robotics.cs.umass.edu, whose robots refuses the path; not fetched."
+  },
+  {
+   "pi": "Chip Weems",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.umass.edu/~weems/homepage/index.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~weems/homepage/students.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/chip-weems",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.umass.edu/~weems/homepage/students.html",
+    "sha256": "b3a310e7f7d65c667d2d9e178b86a51189269ac0bb9c35718455af171017cdb6",
+    "quote": "Hia Ghosh, Ph.D., In Progress, CS. Proposed research area: Pedagogical Approaches to Teaching Neurodiverse Populations in Introductory Courses in Computer Science, Co-Supervised with Neena Thota.",
+    "fetched_at": "2026-12-28T19:56:38"
+   },
+   "listed": [
+    {
+     "name": "Deepak Rana",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      1991
+     ]
+    },
+    {
+     "name": "Rabindranath Dutta",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      1993
+     ]
+    },
+    {
+     "name": "Martin Herbordt",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      1994
+     ]
+    },
+    {
+     "name": "Steven Dropsho",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Zhenlin Wang",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Tim Richards",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Edward Walters",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Niall Emmart",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Hia Ghosh",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ranysha Ware",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Allison DeJordy",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Colin Tincknell",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Addison Mayberry",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "M. Tyler Maxwell",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Matt Laquidara",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Matthew Thoennes",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Crystal Gross",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Nandini Natarajan",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Katja Daumueller",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    }
+   ],
+   "notes": "Own students page. Ghosh is \"In Progress\"; the masters list is undated."
+  },
+  {
+   "pi": "Daeyoung Kim",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://websites.umass.edu/dkim1/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/2/2539/files/2025/08/CVdaeyoungkim.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20250119212229/https://people.math.umass.edu/~daeyoung/works/fullcv.pdf",
+    "sha256": "5107e7272e2a7d5ee0943d1cf8bbfc8513f59fc752964b2c034c55e1856e9ad0",
+    "quote": "• Li Wang (Department of Mathematics and Statistics, UMass Amherst) Fall 2016 - Spring 2021",
+    "fetched_at": "2026-12-28T20:14:27"
+   },
+   "listed": [
+    {
+     "name": "Li Wang",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2016,
+      2021
+     ]
+    },
+    {
+     "name": "Brian Kim",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20250119212229/https://people.math.umass.edu/~daeyoung/works/fullcv.pdf",
+      "sha256": "5107e7272e2a7d5ee0943d1cf8bbfc8513f59fc752964b2c034c55e1856e9ad0",
+      "quote": "• Brian Kim (Department of Mathematics, Amherst College) Fall 2012",
+      "school": "Amherst College"
+     }
+    },
+    {
+     "name": "Weilong Hu",
+     "role": "student",
+     "section": "other",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Xiangdong Gu",
+     "role": "student",
+     "section": "other",
+     "years": [
+      2012,
+      2011
+     ]
+    },
+    {
+     "name": "Boxuan Cui",
+     "role": "student",
+     "section": "other",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Dong Yan",
+     "role": "student",
+     "section": "other",
+     "years": [
+      2011
+     ]
+    }
+   ],
+   "notes": "Full CV linked from the math homepage (Wayback): \"Thesis advisor\" and \"Independent Study with students\". Exam/thesis committee names are not advisees and are not listed."
+  },
+  {
+   "pi": "Hossein Pishro-Nik",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.umass.edu/engineering/media/3626/download?inline",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "ECE profile and personal academic site (captured) have no students page. The stored CV candidate is another professor's (Goeckel)."
+  },
+  {
+   "pi": "Jeremy Gummeson",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://people.umass.edu/fanwar/Fatima_s_CV.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "ECE profile and jeremygummeson.com (captured) have no members page (/people is 404). The stored CV candidate is another person's; live people.umass.edu refused."
+  },
+  {
+   "pi": "Mingda Qiao",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://sites.google.com/site/acmonsterqiao/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://keruiwu.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/mingda-qiao",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.google.com/site/acmonsterqiao/",
+    "sha256": "5312c2568d3c815bcc3286246b14054c5bf4dcbde4ffafa3d57d6a01338b9db0",
+    "quote": "Kerui Wu",
+    "fetched_at": "2026-12-28T19:56:06"
+   },
+   "listed": [
+    {
+     "name": "Helia Karisani",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kerui Wu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Own homepage, Students section."
+  },
+  {
+   "pi": "Neil Immerman",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20221107094148id_/https://people.cs.umass.edu/~mcgregor/goodies/mcgregor-cv.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://catalog.umass.edu/undergradguide/2021-2022/Page18310.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Homepage (captured) has no students section."
+  },
+  {
+   "pi": "Wayne P. Burleson",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20250712214040id_/http://www.ecs.umass.edu/ece/tessier/vitae.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.umass.edu/engineering/media/6106/download?inline",
+    "sha256": "c27682352101df10eb133a047179ca701c5422d731d592dd9dc4eb2629d49362",
+    "quote": "24. Negin Mohajerri. Memristor Circuits for High Performance Edge ML (started January 2025)",
+    "fetched_at": "2026-12-28T20:14:57"
+   },
+   "listed": [
+    {
+     "name": "Negin Mohajerri",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Mohammed Faheemur",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Shayan Moini",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Shuo Li",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Xiaolin Xu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Raghavan Kumar",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Gesine Hinterwalder",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Vikram Suresh",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Georg Becker",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Lang Lin",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Basab Datta",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Jinwook Jang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Vishak Venkatraman",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Matt Heath",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Atul Maheshwari",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Andrew Laffely",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Jeongseon Euh",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Andres Garcia Garcia",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Hyunhee Choi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1997
+     ]
+    },
+    {
+     "name": "Bongjin Jung",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Zheng Zhou",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Taek-Soo Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1995
+     ]
+    },
+    {
+     "name": "Mircea Stan",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1995
+     ]
+    },
+    {
+     "name": "Yongjin Jeong",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1994
+     ]
+    },
+    {
+     "name": "Max Cohen Hoffing",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yuhe Zhao",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zhe Xu",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Matt Burke",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jackie Lagasse",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Shweta Malik",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mark Buckler",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vinay Patel",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mehrenosh Dabiowala",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vikram Suresh",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sudheendra Srivaths",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ashwin Lakshminarsinham",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Krishna Chillara",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mike Todd",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Serge Zhilyaev",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Xiang Yun",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lang Lin",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Venkatesh Arunachalam",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ibis Benito",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dan Holcomb",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Basab Datta",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sheng Xu",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jinwook Jang",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chris Cowell",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aiyappan Natarajan",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jeevan Chittamuru",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vijay Shankar",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Srividya Srinivasaraghavan",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sriram Srinivasan",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Manoj Sinha",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Santosh Thampuram",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Atul Maheshwari",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Prashant Jain",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Subramanian Venkatraman",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chandrika Duggirala",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Anki Nalamalpu",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nitin Srimal",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jason Ko",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Bongjin Jung",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sashi Obilisetty",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yamini Polisetty",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wei-han Lien",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Walter Marvin",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Brayden Bergeron",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jordan Andrade",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathan Costa",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joe Maloyan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andrew Hartnett",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Byran Tam",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Matt Caswell",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ethan Miller",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "\"Graduate Students with theses completed under supervision\" (April 2025), linked from his ECE profile."
+  },
+  {
+   "pi": "Andrew Lan",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://ml4ed.cc/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.umass.edu/~andrewlan/lab.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://nish-19.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sonyawong.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://krirk-n.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/andrew-lan",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "ml4ed.cc (Wayback) has no people page; lab.html on people.umass.edu is refused live and 404/failed in Wayback; CICS profile host answered 403."
+  },
+  {
+   "pi": "Andrew McGregor",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.umass.edu/~mcgregor/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://theory.cs.umass.edu/people.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~mcgregor/research/research.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20221107094148id_/https://people.cs.umass.edu/~mcgregor/goodies/mcgregor-cv.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/andrew-mcgregor",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.umass.edu/~mcgregor/goodies/mcgregor-cv.pdf",
+    "sha256": "a700a51a5f6bfddcdf7e4ae9aae72bc7ef73500fd76ead6ac8a444a6dc924b4b",
+    "quote": "Raghav Addanki, 2022 (co-advised with Cameron Musco).",
+    "fetched_at": "2026-12-28T19:57:34"
+   },
+   "listed": [
+    {
+     "name": "Rik Sengupta",
+     "role": "phd",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Raghav Addanki",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "David Tench",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Sofya Vorotnikova",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Mark McCartin-Lim",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Hoa Vu",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Michael Crouch",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "John Brattin",
+     "role": "undergrad",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Marco Leandro Carmosino",
+     "role": "undergrad",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Nicolas Scarrci",
+     "role": "undergrad",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Vinay Shah",
+     "role": "undergrad",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Daniel Stubbs",
+     "role": "undergrad",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Sofya Vorotnikova",
+     "role": "undergrad",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Md. Ashraful Alam",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Daniel Barowy",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Marc Cartright",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Van Dang",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Niall Emmart",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Sam Huston",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Bodou Li",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Kriste Krstovski",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Soumyabrata Pal",
+     "role": "ms",
+     "section": "other",
+     "years": []
+    }
+   ],
+   "notes": "His own CV (linked from homepage), supervision sections. The shared Theory Group page (other host) was not used because it lists all faculty's students. Committee lists omitted."
+  },
+  {
+   "pi": "David Irwin",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20220808092926id_/https://www.sustainablecomputinglab.io/people",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20241106070835id_/https://www.sustainablecomputinglab.io/people",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250908112939id_/https://www.sustainablecomputinglab.io/people",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.sustainablecomputinglab.io/people",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.sustainablecomputinglab.io/people",
+    "sha256": "b12ca1db9c517f2aaf4fca1508aac1711cc3f17facc6e9ce39728619d1467b73",
+    "quote": "Talha Mehboob",
+    "fetched_at": "2026-12-28T19:55:16"
+   },
+   "listed": [
+    {
+     "name": "David Irwin",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Talha Mehboob",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xiaoding (Rebecca) Guan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Thanathorn (Tammy) Sukprasert",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "John Thiede",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Noman Bashir",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Akansha Singh Bansal",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Pradeep Ambati",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Supreeth Shastri",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Dong Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Sean Barker",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Zain Mustafa",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Xue Ouyang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Jiannan Tian",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Mythili Anbazhagan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    }
+   ],
+   "notes": "Sustainable Computing Lab People page (last updated July 2025). Alumni years are from each person's own paragraph."
+  },
+  {
+   "pi": "Gayane Vardoyan",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.umass.edu/~gvardoyan/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~gvardoyan/#publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20241103152122id_/https://people.cs.umass.edu/~gvardoyan/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~gvardoyan/CV/cv.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/gayane-vardoyan",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.umass.edu/~gvardoyan/",
+    "sha256": "a73835ebdc7436d9d8efb237ef098a78228366230f2b2211b41507294955a0f2",
+    "quote": "Luise Prielinger, Kenneth Goodenough, Guus Avis, Stefan Krastanov, Don Towsley, Gayane Vardoyan",
+    "fetched_at": "2026-12-28T19:56:41"
+   },
+   "listed": [
+    {
+     "name": "Leonardo Bacciottini",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ankith Mohan",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Luise Prielinger",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eric Yau",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Meghashrita Das",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dhaval Vaidya",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Radhika Jamwal",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Héctor Calero Mas",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kevin Shan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Boris Goranov",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aksel Tacettin",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tianchen Qu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ioana-Lisandra Drăgănescu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ionut Ciobanu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Avni Gunjikar",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Supervised Students section of own homepage."
+  },
+  {
+   "pi": "Ina Fiterau Brostean",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://groups.cs.umass.edu/infofusion/home/?_gl=1*o6xbe6*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDQ4Njc0OC4zMC4xLjE3MjA0ODc5ODQuMC4wLjA.",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://groups.cs.umass.edu/infofusion/team/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://groups.cs.umass.edu/infofusion/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20211017055417id_/https://groups.cs.umass.edu/infofusion/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240708100436id_/https://groups.cs.umass.edu/infofusion/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/ina-fiterau-brostean",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://groups.cs.umass.edu/infofusion/team/",
+    "sha256": "3e3c05276b2c98652361fefdb5313d0413357663be31de90e6f9119e2f73e11b",
+    "quote": "Purity Mugambi",
+    "fetched_at": "2026-12-28T19:55:18"
+   },
+   "listed": [
+    {
+     "name": "Purity Mugambi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shiv Shankar",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ke Xiao",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Edmond Cunningham",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sidong Zhang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Trang Nguyen",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sneha Pullanoor",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Joyita Dutta",
+     "role": "collaborator",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "James Priest",
+     "role": "collaborator",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Erik Learned-Miller",
+     "role": "collaborator",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Vangelis Kalogerakis",
+     "role": "collaborator",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Iman Deznabi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yunfei Luo",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Nicholas Polosky",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Abhishek Sharma",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Akhila Josyula",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Bharath Narasimhan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Chandler Tayek",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Monica Munnangi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Ritesh Kumar",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Ritwik Anand",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Yi Ren Fung",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Ziqiang Guan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Abhinav Shaw",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Debasmita Ghose",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Natcha Simsiri",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Rheeya Uppaal",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Shasvat Desai",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Sneha Bhattacharya",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Evan Fellman",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Renos Zabounidis",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Genglin Liu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Larry Tseng",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Deep Chakraborty",
+     "role": "affiliate",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Bhanu Pratap Singh",
+     "role": "affiliate",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Purva Pruthi",
+     "role": "affiliate",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Joie Wu",
+     "role": "affiliate",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Aritra Ghosh",
+     "role": "affiliate",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Elita Lobo",
+     "role": "affiliate",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Shivam Srivastava",
+     "role": "affiliate",
+     "section": "other",
+     "years": []
+    }
+   ],
+   "notes": "Lab Team page. Former collaborators/affiliates are undated students of other labs."
+  },
+  {
+   "pi": "Phillipa Gill",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20171225003441id_/http://calipr.cs.umass.edu/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20181123025241id_/http://calipr.cs.umass.edu/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://catalog.umass.edu/undergradguide/2021-2022/Page18310.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+    "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+    "quote": "1. Jerry Chai (PhD, UMass – Amherst, co-advised with A. Houmansadr) Fall 2018 - present",
+    "fetched_at": "2026-12-28T19:57:37"
+   },
+   "listed": [
+    {
+     "name": "Jerry Chai",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Shahrooz Pouryousef",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Arun Dunna",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Arian Niaki",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Shinyoung Cho",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "5. Shinyoung Cho (PhD, Stony Brook University) Spring 2016 - present",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Rachee Singh",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Abbas Razaghpanah",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "7. Abbas Razaghpanah (PhD, Stony Brook University) Fall 2013 - present",
+      "school": "Stony Brook"
+     }
+    },
+    {
+     "name": "Nguyen Phong Hoang",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2018
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Zachary Weinberg",
+     "role": "postdoc",
+     "section": "other",
+     "years": [
+      2019
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Rishab Nithyanand",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "1. Rishab Nithyanand (PhD, Stony Brook U.; co-advised with Rob Johnson) Spring 2015 - Fall 2016",
+      "school": "Stony Brook"
+     }
+    },
+    {
+     "name": "Siva Prasad",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Isaac Vawter",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Sharath Paduru",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "3. Sharath Paduru (MS, Stony Brook University) Spring 2016 - Fall 2016",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Michael Liuzzi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "4. Michael Liuzzi (MS, Stony Brook University) Spring 2016 - Fall 2016",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Ruwaifa Anwar",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014,
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "5. Ruwaifa Anwar (MS, Stony Brook University) Fall 2014 - Fall 2016",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Adrian (Anke) Li",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014,
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "6. Adrian (Anke) Li (MS, Stony Brook University) Fall 2014 - Fall 2016",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Nikhil Mohan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "7. Nikhil Mohan (MS, Stony Brook University) Fall 2015 - Fall 2016",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Ravi Sadineni",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "8. Ravi Sadineni (MS, Stony Brook University) Spring 2015 - Fall 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Ashish Singh",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "9. Ashish Singh (MS, Stony Brook University) Spring 2015 - Fall 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Arpit Singh",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "10. Arpit Singh (MS, Stony Brook University) Spring 2015 - Fall 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Praveen Alam",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "11. Praveen Alam (MS, Stony Brook University) Spring 2015 - Fall 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Shriya Gupta",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "12. Shriya Gupta (MS, Stony Brook University) Summer 2015 - Fall 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Haseeb Niaz",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013,
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "13. Haseeb Niaz (MS, Stony Brook University) Fall 2013 - Spring 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Himanshu Shah",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014,
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "14. Himanshu Shah (MS, Stony Brook University) Spring 2014 - Spring 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Rajesh Golani",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "15. Rajesh Golani (MS, Stony Brook University) Spring 2014 - Fall 2014",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Albert Williams",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2018,
+      2019
+     ]
+    },
+    {
+     "name": "John Geenty",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2016,
+      2018
+     ]
+    },
+    {
+     "name": "Jack Zhao",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2016,
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "3. Jack Zhao (Undergrad, Hampshire College) Fall 2016 - Spring 2017",
+      "school": "Hampshire College"
+     }
+    },
+    {
+     "name": "Xinwen (Jason) Wang",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "4. Xinwen (Jason) Wang (Undergraduate, Stony Brook University) Fall 2015 - Fall 2016",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Srinivas Muthunoori",
+     "role": "ms",
+     "section": "other",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "5. Srinivas Muthunoori (MS, Stony Brook University) Spring 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Eric Goren",
+     "role": "highschool",
+     "section": "other",
+     "years": [
+      2014,
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "6. Eric Goren (High school intern, Stony Brook University) Summer 2014, Summer 2015",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Hyungjoon Koo",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "7. Hyungjoon Koo (PhD, Stony Brook University) Summer 2014 - Fall 2014",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Taha Khan",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "8. Taha Khan (PhD, Stony Brook University) Fall 2014",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Tzu-Wen Lee",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2013,
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "9. Tzu-Wen Lee (PhD, Stony Brook University) Fall 2013 - Spring 2014",
+      "school": "Stony Brook University"
+     }
+    },
+    {
+     "name": "Haneef Ghanim",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "10. Haneef Ghanim (Undergraduate, University of Toronto) Summer 2011",
+      "school": "University of Toronto"
+     }
+    },
+    {
+     "name": "Serge Gorbunov",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.umass.edu/~phillipa/pgill_cv.pdf",
+      "sha256": "4ab3fccddf482978e0f68635da01aa8da9b126940d13f9f0323040e2b3f4aaee",
+      "quote": "11. Serge Gorbunov (Undergraduate, University of Toronto) Summer 2011",
+      "school": "University of Toronto"
+     }
+    }
+   ],
+   "notes": "Own CV dated August 2019, STUDENTS/MENTEES; used because it is dated. CV \"Current\" means 2019, so section other. PhD committee names omitted. Outside-school only where the same line names the school."
+  },
+  {
+   "pi": "Ravi Karkar",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.umass.edu/~rkarkar/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~rkarkar/#pubs",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~rkarkar/resources/rkarkar_CV.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250521082933id_/http://wsslab.org/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "http://wsslab.org/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/ravi-karkar",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.umass.edu/~rkarkar/",
+    "sha256": "3de0d6c257caca8e637f30c0d39a12d2df62859f7f495384f6c21296447d282d",
+    "quote": "Current PhD Mentees:",
+    "fetched_at": "2026-12-28T19:56:44"
+   },
+   "listed": [
+    {
+     "name": "Abhay Sheel Anand",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Itir Sayar",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jeongah (Jasmine) Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sabrina Zaman Ishita",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sidharth Kaliappan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Qiuyue (Joy) Zhong",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Own homepage, Current PhD Mentees."
+  },
+  {
+   "pi": "Razieh Rahimi",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.umass.edu/~rahimi/?_gl=1*17n38kn*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0Mzk5MDIuMC4wLjA.",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~rahimi/Students.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://people.cs.umass.edu/~rahimi/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/razieh-rahimi",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.umass.edu/~rahimi/Students.html",
+    "sha256": "95a422761d8daa88c0495aa51db9b9c61a326ad0e47b0184771c1c86ead33982",
+    "quote": "Debrup Das",
+    "fetched_at": "2026-12-28T19:56:47"
+   },
+   "listed": [
+    {
+     "name": "Debrup Das",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Sam O'Nuallain",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kyle Whitecross",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Chang Zeng",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Puxuan Yu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Own Students page."
+  },
+  {
+   "pi": "Scott Niekum",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.umass.edu/~sniekum/NiekumCV.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231209042458id_/https://people.cs.umass.edu/~sniekum/lab.php",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/scott-niekum",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.umass.edu/~sniekum/lab.php",
+    "sha256": "82885c297a087aebe755d2d11f7849d394cd3376f69ee5ed6d513ef2d8a44abe",
+    "quote": "Yaswanth Chittepu",
+    "fetched_at": "2026-12-28T19:56:53"
+   },
+   "listed": [
+    {
+     "name": "Yaswanth Chittepu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shripad Deskmukh",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Abhranil Chandra",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tuhina Tripathi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Harshit Sikchi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mincheol Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Akanksha Saran",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Caleb Chuck",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Prasoon Goyal",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daniel Brown",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wonjoon Goo",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ajinkya Jain",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yuchen Cui",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Own lab page. Alumni are UT Austin PhDs on separate lines and undated."
+  },
+  {
+   "pi": "Shlomo Zilberstein",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://groups.cs.umass.edu/shlomo/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://groups.cs.umass.edu/shlomo/people/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://groups.cs.umass.edu/shlomo/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20191212191240id_/https://groups.cs.umass.edu/shlomo/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20201201180654id_/https://groups.cs.umass.edu/shlomo/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221203060417id_/https://groups.cs.umass.edu/shlomo/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20241008183657id_/https://groups.cs.umass.edu/shlomo/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cics.umass.edu/about/directory/shlomo-zilberstein",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://groups.cs.umass.edu/shlomo/people/",
+    "sha256": "ab9936fddeed74045ae304345bc578252f90da0df60e71077ad5cf3ab4b2fa0f",
+    "quote": "Moumita Choudhury",
+    "fetched_at": "2026-12-28T19:55:21"
+   },
+   "listed": [
+    {
+     "name": "Shlomo Zilberstein",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Jessica Sweeney",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Moumita Choudhury",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jahir Sadik Monon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mason Nakamura",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Amit Sarker",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dorian Benhamou Goldfajn",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Saaduddin Mahmud",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Abhinav Bhatia",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Shuwa Miura",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Samer Nashed",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Connor Basich",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Sandhya Saisubramanian",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Justin Svegliato",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "John “Pete” Peterson",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Minori Narita",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Huy Hoang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ]
+    },
+    {
+     "name": "Allyson Beach",
+     "role": "ra",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Ishan Khatri",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019,
+      2020
+     ]
+    },
+    {
+     "name": "Shane Parr",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019,
+      2020
+     ]
+    },
+    {
+     "name": "Rick Freedman",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Kyle Wray",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Luis Pineda",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Jason Zhuo",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ]
+    },
+    {
+     "name": "Yi Fung",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ]
+    },
+    {
+     "name": "Roman Ganchin",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ]
+    },
+    {
+     "name": "Xiaojian Wu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Varan Culanathan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ]
+    },
+    {
+     "name": "Nicholas Rose",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ]
+    },
+    {
+     "name": "Felix Voelker",
+     "role": "visitor",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Haochong Zhang",
+     "role": "visitor",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yi Lu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Akshat Kumar",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Feng Wu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Shuhan Bao",
+     "role": "ra",
+     "section": "alumni",
+     "years": [
+      2011,
+      2012
+     ]
+    },
+    {
+     "name": "Alan Carlin",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Siddharth Srivastava",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010,
+      2011
+     ]
+    },
+    {
+     "name": "Thomas Rossi",
+     "role": "ra",
+     "section": "alumni",
+     "years": [
+      2010,
+      2011
+     ]
+    },
+    {
+     "name": "Cathy Tianjiao Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2010,
+      2011
+     ]
+    },
+    {
+     "name": "Max Binshtok",
+     "role": "ra",
+     "section": "alumni",
+     "years": [
+      2009,
+      2010
+     ]
+    },
+    {
+     "name": "Christopher Amato",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Marek Petrik",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Stephen Ambrogio",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Martin Allen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Mark Gruman",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Sven Seuken",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Raphen Becker",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Zhengzhu Feng",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Daniel Bernstein",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Natasha Beliaeva",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Daniel Szer",
+     "role": "visitor",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alex Asinovski",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Max Horstmann",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Andrew Arnt",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Joshua Grass",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Eric Hansen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Jianliang Zhao",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Dietrich Eisenhardt",
+     "role": "visitor",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Balakrishnan Ashok",
+     "role": "ra",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Victor Danilchenko",
+     "role": "ra",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Guoqing Sun",
+     "role": "ra",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Qingya Zhao",
+     "role": "ra",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Shawn Broussard",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yaron Koren",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "William Yeoh",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2010,
+      2011
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Claudia Goldman",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2001,
+      2004
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Laurent Jeanpierre",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2004
+     ],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Own group People page."
+  },
+  {
+   "pi": "Stephen J. Frasier",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.umass.edu/engineering/media/3686/download?inline",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.umass.edu/microwave-remote-sensing/people/alumni/2020-present",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.umass.edu/microwave-remote-sensing/visiting-scholars",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.umass.edu/microwave-remote-sensing/people/students",
+    "sha256": "a68a0bcf85254f1d7cf210b393992a047409f3a9b2c01ffc4637328e038f4896",
+    "quote": "Takuya Seaver",
+    "fetched_at": "2026-12-28T19:58:21"
+   },
+   "listed": [
+    {
+     "name": "Marc Closa Tarres",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Joseph Maloyan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Rita Meraz Rivera",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hanie Sanaei",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Takuya Seaver",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ekin Su Saçın",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Qingchuan Wu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Anthony Migridichian",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Steven J. Beninati",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Maia Esty",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Eric Sutherland",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jezabel Vilardell Sanchez",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019,
+      2023
+     ]
+    },
+    {
+     "name": "William Heberling",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Yuki Itoh",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Casey Wolsieffer",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Joseph Waldinger",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Dustin Lagoy",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Kan Fu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Sheila P. Werth",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Yang Lei",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Robert A. Palumbo, Jr",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Joseph W. Sapp",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Krzysztof A. Orzel",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Lauren C. (Izzy) Masiunas",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Chad A. Baldi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Rafael Medina-Sanchez",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Jorge Trabal",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Vijay Venkatesh",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Jorge Salazar",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Razi Ahmed",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Rockwell Schrock",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Benjamin St. Peter",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Jason Dvorsky",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Brian Paulsen",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Anthony Swochak",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Anthony Hopf",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Shiril Tichkule",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Matthew McLinden",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Alejandro Monsivais Huertero",
+     "role": "visiting_scientist",
+     "section": "other",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alessio Biondi",
+     "role": "visiting",
+     "section": "other",
+     "years": [
+      2025,
+      2026
+     ]
+    },
+    {
+     "name": "Joan Camps Garriga",
+     "role": "visiting",
+     "section": "other",
+     "years": [
+      2025,
+      2026
+     ]
+    }
+   ],
+   "notes": "MIRSL (co-directed lab) Students, Alumni 2010-2019 and 2020-present, and Visiting Scholars pages; alumni entries do not name an adviser.",
+   "extra_pages": [
+    {
+     "url": "https://www.umass.edu/microwave-remote-sensing/people/alumni/2020-present",
+     "sha256": "28e4cebeb720e32193d1676c669d814aa9895a15edf6e65599ccb53eeec3b092"
+    },
+    {
+     "url": "https://www.umass.edu/microwave-remote-sensing/people/alumni/2010-2019",
+     "sha256": "86226faa605a5eece498b4b53e989345306fc4ebf06cf7586e3898806c05aee9"
+    },
+    {
+     "url": "https://www.umass.edu/microwave-remote-sensing/visiting-scholars",
+     "sha256": "e0838af36f7ae38dcdb21aba9725d4fff7bd87f99af517d43876ee4c6625d4fa"
+    }
+   ]
+  }
+ ],
+ "filled_by": "claude-s3-all-1219-filler-umass (Claude Sonnet), 2026-12-27",
+ "signoff": {
+  "reviewer": "",
+  "date": "",
+  "note": "a fresh reviewer: not the drawer and not the filler"
+ }
+}
