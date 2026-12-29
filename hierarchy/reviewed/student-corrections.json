@@ -199587,7 +199587,7 @@
     "pi": "Fernando De La Torre Frade",
     "student": "cmu_person_ri_142512",
     "action": "replace_relations",
-    "expected_member_sha256": "16663d16f0c10fec066962a8de4797913bd5c6ea62882200be68d39dcf9f328f",
+    "expected_member_sha256": "d82f3c856b26f0c36d6cda4f04fe6a43721168b0febc9dcf6790ddda6bedd268",
     "relations": [
       {
         "type": "direct_lab_membership",
@@ -199664,7 +199664,14 @@
       "masters"
     ],
     "reason": "Finite final-precision source-family repair: retain independently supported episodes; qualify missing lab originals and unsupported aggregate context dates as nonaffirmative provenance, with literal RI endpoint/own doctoral-card facts where corroborated. No person drop, inferred absence or new identity join.",
-    "evidence": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/proposed-final-precision-proof-gap-repairs.v5.json"
+    "evidence": "/n/fs/resemble/homogenizing-science/worktrees/cmu-stage06-1220/reports/schools/cmu-stage06-20261220/proposed-final-precision-proof-gap-repairs.v5.json",
+    "preimage_review": {
+      "reviewed_on": "2026-12-29",
+      "reviewed_by": "claude-table-1222 (owner 2026-12-29: take over CMU stage 5)",
+      "previous_expected_member_sha256": "16663d16f0c10fec066962a8de4797913bd5c6ea62882200be68d39dcf9f328f",
+      "finding": "The pre-correction member record changed after this correction was written (12-21 12:59): its role labels now read [masters_student, staff] and the labs-API relation arrives as direct_lab_membership/staff/2026. Its sources are unchanged: the same two RI captures (sha256 28e49473..., 5a61cb64...), the same quotes (\"current staff: Felipe San Martín\", \"Human Sensing Lab / staff: Felipe San Martín\") and the same 2026 year. This correction still states exactly what those sources support, so it applies unchanged and only the preimage hash is refreshed. No relation, role, source or person changed.",
+      "member_sha256_now": "d82f3c856b26f0c36d6cda4f04fe6a43721168b0febc9dcf6790ddda6bedd268"
+    }
   },
   {
     "school": "cmu",
