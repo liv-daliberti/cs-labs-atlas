@@ -1,0 +1,69 @@
+{
+ "school": "brown",
+ "bar": "docs/LAB-PAGES.md, acceptance bar (2026-10-31)",
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-28",
+   "label": "first lab-page additions round: fresh random 20 of 175 proposed students (seed 672999378), independent reviewer claude-s3-all-1219-reviewer-brown",
+   "additions_generated_at": "2026-12-12T23:38:12+00:00",
+   "students": {
+    "sampled": 20,
+    "seed": 672999378,
+    "membership_errors": 0.0,
+    "doubtful_count": 1,
+    "role_or_year_errors": 1
+   },
+   "papers": {
+    "sampled": 0,
+    "seed": null,
+    "errors": 0,
+    "note": "no lab-page paper additions (0 proposed): nothing is wired, nothing to sample"
+   },
+   "items": {
+    "membership": [],
+    "doubtful": [
+     "Nora Ayanian: Andrew Opem: listed under 'Undergraduate Students' without the '(at USC)' mark that two PhD students carry, but the ACT site is carried over from USC (home news stops June 2020, former members unmarked); cannot tell from stored pages whether these undergraduates are USC-era"
+    ],
+    "role_or_year": [
+     "James Tompkin: Yiwen Huang: recorded [2025,2025]; page prints 'Yiwen (Nick) Huang 2024-' under Doctoral Students (2025 is the preceding name Joel Salzman's)"
+    ]
+   },
+   "membership_score": 0.5,
+   "role_year_errors": 1,
+   "paper_score": 0.0,
+   "result": "pass",
+   "note": "Sample is within the bar, but reading the James Tompkin page showed a parser defect outside the sample: 8 of its rows are wrong (5 years taken from the preceding name; Hanspeter Pfister, Daniel Haehn, Gaurav Bharaj are not his Brown students). Fix before wiring."
+  },
+  {
+   "round": 2,
+   "date": "2026-12-28",
+   "label": "second lab-page additions round after a full hand review: fresh random 20 of 159 proposed students (seed 974567331), independent reviewer claude-s3-all-1219-reviewer2-brown",
+   "additions_generated_at": "2026-12-12T23:38:12+00:00",
+   "students": {
+    "sampled": 20,
+    "seed": 974567331,
+    "membership_errors": 0.0,
+    "doubtful_count": 0,
+    "role_or_year_errors": 1
+   },
+   "papers": {
+    "sampled": 0,
+    "seed": null,
+    "errors": 0,
+    "note": "no lab-page paper additions (0 proposed): nothing is wired, nothing to sample"
+   },
+   "items": {
+    "membership": [],
+    "doubtful": [],
+    "role_or_year": [
+     "Jacob Rosenstein: Gabriel Weedon: page prints only the degree year 'Sc.B. 2019'; recorded [2019,2019] asserts a 2019 start the page does not state (degree year should be [null,2019])"
+    ]
+   },
+   "membership_score": 0.0,
+   "role_year_errors": 1,
+   "paper_score": 0.0,
+   "result": "pass"
+  }
+ ]
+}
