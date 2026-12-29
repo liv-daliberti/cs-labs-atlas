@@ -12925,23 +12925,6 @@
     "note": "listed under PhD Students on the lab people page, undated current member; dated by capture year 2023"
    },
    {
-    "name": "Anjul Tyagi",
-    "role": "phd",
-    "years": [
-     2023,
-     2023
-    ],
-    "years_basis": "capture_date",
-    "alumni": false,
-    "section": "PhD Students",
-    "url": "https://web.archive.org/web/20230208162517id_/https://www3.cs.stonybrook.edu/~mueller/people/",
-    "sha256": "10896fb558d4a9b6bf4220c3b0a89a18729f3e6d7be30ceb451abcabbf1f2519",
-    "captured": "2023-02-08",
-    "quote": "Anjul Tyagi (Indian Institute of Information Technology, India)",
-    "rule": "R-STU-01",
-    "note": "listed under PhD Students on the lab people page, undated current member; dated by capture year 2023"
-   },
-   {
     "name": "Xinyu Zhang",
     "role": "phd",
     "years": [
@@ -13688,6 +13671,16 @@
     "quote": "Nafees Ahmed 2016",
     "rule": "R-STU-01",
     "note": "MS graduates table: year 2016 (graduation year only)"
+   }
+  ],
+  "corrections": [
+   {
+    "date": "2026-12-29",
+    "by": "claude-s3-all-1219",
+    "action": "dropped row",
+    "name": "Anjul Tyagi",
+    "sha256_prefix": "10896fb5",
+    "why": "The 2023-02-08 capture still listed him under PhD Students, but the lab page's 2025-11-26 capture prints \"Anjul Tyagi, PhD ('22)\" under Alumni (PhD); the 2023 year is a stale listing. Students audit seed 7a741d966f34 (claude-s3-all-1219-reviewer-stonybrook) failed the row."
    }
   ]
  },
