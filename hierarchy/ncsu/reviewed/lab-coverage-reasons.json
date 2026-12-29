@@ -10,6 +10,26 @@
     "schools/ncsu/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): authorships by name 'rodman': none of his in 2016-2026",
     "census listings 2016-2026 (ranks_by_year): listed 2016 only"
    ]
+  },
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Computer Science listed in 2016. The 2017 department profile names no students and links no homepage, and the current profile answers 404.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://web.archive.org/web/20170104205641id_/https://www.csc.ncsu.edu/people/rodman (department profile 2017: Dr. Robert D. Rodman, Professor; no students, no homepage link)",
+    "https://csc.ncsu.edu/group/faculty/emeritus/ (emeritus and retired faculty list 2026; Rodman not on it)",
+    "https://csc.ncsu.edu/people/rodman (current profile: 404 (after approved www -> csc redirect))"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20170104205641id_/https://www.csc.ncsu.edu/people/rodman",
+     "sha256": "fdceb99375c184182722d5da48084b835fb5a4db083c7b0cfd630cf1663dda00",
+     "quote": "Dr. Robert D. Rodman, Professor"
+    }
+   ]
   }
  },
  "Dennis Bahler": {
@@ -23,6 +43,28 @@
     "schools/ncsu/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): authorships by name 'bahler': 0 hits",
     "census listings 2016-2026: Associate Professor Emeritus every year"
    ]
+  },
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Associate Professor Emeritus of Computer Science. The homepage capture, last updated 2009, and the lab page name no students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/bahler/ (CS profile, live: Associate Professor Emeritus; publications to 2000; no students)",
+    "http://www4.ncsu.edu:80/~bahler/ (old homepage, live 302 (not followed))",
+    "https://web.archive.org/web/20190723111520id_/http://www4.ncsu.edu:80/~bahler/ (newest capture: www4 'This page is no longer available')",
+    "https://web.archive.org/web/20181216013229id_/http://www4.ncsu.edu:80/~bahler/ (homepage Dec 2018 (last update 2009); no student list)",
+    "https://web.archive.org/web/20180528163609id_/http://www4.ncsu.edu:80/~bahler/kdl.html (Knowledge Discovery Laboratory page 2018; names no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20140908221048id_/http://www4.ncsu.edu:80/~bahler/",
+     "sha256": "e8b339f87f55c34e5dfd983f595f441c6abc6ca57a3c0721a062f7e0e709aa47",
+     "quote": "(last update 29-JAN-09 by Dennis Bahler)"
+    }
+   ]
   }
  },
  "William Stewart": {
@@ -35,6 +77,1423 @@
     "DBLP dump dblp-2026-09-01 person 88/4893: 47 records 1974-2010, 0 dated 2016+",
     "schools/ncsu/raw/openalex-sweep.sqlite (snapshot of the school's works 2016-2026): authorships by name 'william stewart': namesake only (ORCID 0000-0003-4482-9147, EPFL)",
     "census listings 2016-2026: Professor Emeritus every year"
+   ]
+  },
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus of Computer Science. The profile links no homepage, lab page or CV and names no students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/billy/ (CSC profile: Professor Emeritus; no homepage, lab or CV link; no students named)"
+   ],
+   "evidence": [
+    {
+     "url": "https://csc.ncsu.edu/people/billy/",
+     "sha256": "a8829ed374be96ef097afbb518a3babc905f47c5e197d5fe94630f8af2ed1b59",
+     "quote": "Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Chin Ho Lee": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Assistant Professor of Computer Science. The homepage, department profile and theory group page name no students of this PI; the group page builds its student and alumni tabs with JavaScript, and a render showed only the faculty tab, with the group roster naming no advisers.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://chinholee.github.io (PI homepage, live: no student list)",
+    "https://csc.ncsu.edu/people/clee45/ (department profile: assistant professor, no students)",
+    "https://ncsu-theory-lab.github.io/ (multi-PI theory group page; Students/Alumni tabs built by JavaScript (js/renderContent.js), needs render)"
+   ],
+   "evidence": [
+    {
+     "url": "https://chinholee.github.io",
+     "sha256": "9402e2ea37f77c0ed26f0935016e2fa493431e0ec921f75ec99d0014861f0907",
+     "quote": "I am an assistant professor at the Computer Science Department"
+    }
+   ]
+  }
+ },
+ "Edward Gehringer": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor in Computer Science and ECE. The department profile and a 2022 capture of the homepage name no students; the short link to the website redirects elsewhere and was not followed.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/efg/ (department profile: Professor, CS and ECE; no student list)",
+    "https://people.engr.ncsu.edu/efg/ (homepage: host name does not resolve; stopped on host per NC State note (no Wayback))",
+    "http://go.ncsu.edu/efg (profile 'Website' short link: 302, not followed)",
+    "https://web.archive.org/web/20220405155115id_/https://people.engr.ncsu.edu/efg/ (R1: homepage, Wayback 2022-04: bio only, names no students; its Students links point back to the home page; research.html and publications.html linked, not read (outside the item))"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20220405155115id_/https://people.engr.ncsu.edu/efg/",
+     "sha256": "8465aea6e2f323454cf3540699662e8487316fd5c60197dca549b79f3f374716",
+     "quote": "Edward F. Gehringer Professor"
+    }
+   ]
+  }
+ },
+ "Gregory E. Rothermel": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "The department profile calls the PI Past Department Head (retired), while a December 2025 catalog capture still lists the PI as a professor. The pages read link no homepage, group page or CV and name no students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/gerother/ (department profile: 'Past Department Head (retired)' Professor; no student list, no homepage link)",
+    "https://csc.ncsu.edu/group/faculty/ (faculty listing: Gregg Rothermel, Past Department Head (retired))",
+    "https://web.archive.org/web/20251215081813id_/https://catalog.ncsu.edu/graduate/engineering/computer-science/ (stored catalog capture 2025-12: Department Head Gregory E. Rothermel, Professor (appointment only))"
+   ],
+   "evidence": [
+    {
+     "url": "https://csc.ncsu.edu/people/gerother/",
+     "sha256": "f98f3fdb3966e5fde9fbe877aa0a54589f059c5db8320a435df2a8841afd7b9d",
+     "quote": "Past Department Head (retired)"
+    }
+   ]
+  }
+ },
+ "John-Paul Ore": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Assistant Professor of Computer Science. The personal site is recruiting PhD students and names only earlier University of Nebraska undergraduate mentees; no lab page is linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://jpwco.com/ (personal site, live: recruiting note; only mentees are UNL undergraduates (2016-18), no NC State student list)",
+    "https://csc.ncsu.edu/people/jwore/ (department profile, live: Assistant Professor; website link is jpwco.com; no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://jpwco.com/",
+     "sha256": "677011ceeaf604260a16e3ec142b9c5394a23ac5ea1f7bc5d0aaacf7fcb91017",
+     "quote": "I am actively recruiting motivated PhD students to join my lab."
+    }
+   ]
+  }
+ },
+ "Justin Bradley": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor of Computer Science, previously at the University of Nebraska-Lincoln. The one linked personal site fails TLS certificate verification and was not read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/jmbradl5/ (department profile, live: Associate Professor, previously University of Nebraska-Lincoln; no student list; website link is justinbradley.unl.edu)",
+    "https://justinbradley.unl.edu/ (linked personal site: TLS certificate verification failed; not read, live or archived)"
+   ],
+   "evidence": [
+    {
+     "url": "https://csc.ncsu.edu/people/jmbradl5/",
+     "sha256": "a3923a86555eb395f2383eb3c76f212ef2a7f2affd4ecd81de12a530d7665c73",
+     "quote": "University of Nebraska"
+    }
+   ]
+  }
+ },
+ "Khaled Abdel Harfoush": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor of Computer Science. The profile names no students and links no personal or lab page; its thesis repository links were not read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/kaharfou/ (NC State CSC profile (stored): bio, publications, grants; no student names)"
+   ],
+   "evidence": [
+    {
+     "url": "https://csc.ncsu.edu/people/kaharfou/",
+     "sha256": "f3c5a2306f47d2d68fdc3cefff9ab21566bec94dac20cc24823a48ea880cdf08",
+     "quote": "mentors students in networking research"
+    }
+   ]
+  }
+ },
+ "Man-Ki Yoon": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Assistant Professor of Computer Science at NC State. The personal site and department profile list no students or group; publication co-authors carry no role.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://mankiyoon.github.io/ (personal site, live: bio, teaching, publications, grants; no students or group section)",
+    "https://csc.ncsu.edu/people/myoon2/ (NC State CSC profile (stored); no student names found by 'student' grep)"
+   ],
+   "evidence": [
+    {
+     "url": "https://mankiyoon.github.io/",
+     "sha256": "4b276d03997fe846b8e41a671dbe3e45d5db2fc877acf23de9e427a5c88f3e04",
+     "quote": "I am an Assistant Professor in the Department"
+    }
+   ]
+  }
+ },
+ "Matthias Stallmann": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor emeritus of Computer Science. The home page and department profile name no students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://mfms.wordpress.ncsu.edu/ (personal home page, live: research, teaching, invitation to MS thesis/independent study; no student list)",
+    "https://csc.ncsu.edu/people/mfms/ (NC State CSC profile (stored): professor emeritus, bio and publications; no student names)"
+   ],
+   "evidence": [
+    {
+     "url": null,
+     "sha256": "cf1bfb64fa4bffbbfb05b3b1f5a23433a82b8f0753c3cfa32045f0ed19490040",
+     "quote": "is a professor emeritus"
+    }
+   ]
+  }
+ },
+ "Michael Rappa": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Distinguished University Professor, retired. The stored biography and department profile name no advisee; the institute programme roster was not used because it names no adviser.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://digitalenterprise.org/mrappa/ (page stored under the todo's personal URL, live: biography, mentions 'a team of his students' with no names; surrounding menu looks like a repurposed domain)",
+    "https://csc.ncsu.edu/people/mrappa/ (NC State CSC profile (stored): bio, publications, grants; no student names)"
+   ],
+   "evidence": [
+    {
+     "url": "https://digitalenterprise.org/mrappa/",
+     "sha256": "81f14b0a3cf1841b08d87168cdcf6cfd6dcb1c7ce59136526c9cc8b5ed88a835",
+     "quote": "Michael Rappa is the founding director of the Institute for Advanced Analytics"
+    }
+   ]
+  }
+ },
+ "Nagiza Samatova": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Computer Science professor listed 2016-2021. The 2019 department profile links only a CV whose newest entries are from early 2013, so no student can be dated in the window; no stored page states a departure.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/nfsamato (current department profile: 404)",
+    "https://web.archive.org/web/20191211165104id_/https://www.csc.ncsu.edu/people/nfsamato (department profile 2019: Professor; only link is the CV)",
+    "https://freescience.org/cs/samatova/cv.pdf (CV linked from the profile; newest entries are early 2013)",
+    "https://csc.ncsu.edu/group/faculty/emeritus/ (emeritus list: Samatova not listed)",
+    "https://csc.ncsu.edu/group/faculty/professors/ (professors list: Samatova not listed)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20191211165104id_/https://www.csc.ncsu.edu/people/nfsamato",
+     "sha256": "f7b0146564f8109c90c13faea8e69e103e67cc4028f28cbe14814d7033661f04",
+     "quote": "Dr. Nagiza Samatova, Professor"
+    }
+   ]
+  }
+ },
+ "Ranga Raju Vatsavai": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Computer Science. The homepage and CVs give no advisee list, and the STAC-Lab page answers 404 with no Wayback capture, so the lab roster could not be read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://rvatsavai.github.io/ (PI homepage (NCSU 2014-))",
+    "https://rvatsavai.github.io/cv/ (CV web page: appointment 2014-, Professor 2022-)",
+    "https://rvatsavai.github.io/files/raju-cv.pdf (full CV PDF; no advisee section)",
+    "https://rvatsavai.github.io/files/Raju-nsf-biosketch-May-2020.pdf (NSF biosketch 2020; no advisees)",
+    "https://rvatsavai.github.io/research/ (research page)",
+    "https://rvatsavai.github.io/teaching/ (teaching page)",
+    "https://rvatsavai.github.io/year-archive/ (news page)",
+    "https://csc.ncsu.edu/people/rrvatsav/ (department profile: Professor)",
+    "https://csc.ncsu.edu/ai/thesis/ (department AI thesis page; PI not named)",
+    "https://research.csc.ncsu.edu/stac/ (R2: STAC-Lab page (404 live), Wayback default window: no 200 capture of the exact URL (2026-12-28))"
+   ],
+   "evidence": [
+    {
+     "url": "https://rvatsavai.github.io/cv/",
+     "sha256": "f00f229d3ac340f59cec467a1bbe18f9fda76af0fc7df9d4c6187c0e865c7ca8",
+     "quote": "Professor (2022-), Department of Computer Science"
+    }
+   ]
+  }
+ },
+ "Sharath Raghvendra": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor of Computer Science. No personal page, lab page or CV is listed or linked from a stored page, so no student list could be read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/skraghve/ (department profile: Associate Professor; publications only, no website link)",
+    "https://csc.ncsu.edu/ai/faculty/ (AI faculty page: research homepage link is the department profile itself)"
+   ],
+   "evidence": [
+    {
+     "url": "https://csc.ncsu.edu/people/skraghve/",
+     "sha256": "5c513f629c30407d09a2933db62d595fdaeebd5cdfc44fba668424a67469846d",
+     "quote": "Sharath Raghvendra"
+    }
+   ]
+  }
+ },
+ "Steffen Heber": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Computer Science. The homepage, about, research and teaching pages and the department profile name no students; the teaching page only gives a count of mentored students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://sheber.wordpress.ncsu.edu/ (PI homepage, live)",
+    "https://sheber.wordpress.ncsu.edu/about-me/ (about-me page (joined NCSU in 2003))",
+    "https://sheber.wordpress.ncsu.edu/research/ (research and projects page)",
+    "https://sheber.wordpress.ncsu.edu/teaching/ (teaching page: says mentored more than 50 students, names none)",
+    "https://csc.ncsu.edu/people/sheber/ (CS profile (Professor, Director of Graduate Programs); no students named)"
+   ],
+   "evidence": [
+    {
+     "url": "https://sheber.wordpress.ncsu.edu/teaching/",
+     "sha256": "40d4599510a88e276ac6ab38f73ec45f5e08d7fcedcf41b8d62466dc97e9f57f",
+     "quote": "I have mentored more than 50 students"
+    }
+   ]
+  }
+ },
+ "Brian Hughes": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus in ECE. The profile links no lab page, homepage or CV and lists no students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ece.ncsu.edu/people/blhughes/ (ECE profile, live 2026-12-26: titled Professor Emeritus; no lab page, homepage or CV link)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.ncsu.edu/people/blhughes/",
+     "sha256": "df944fa51f7d00754d3d885f693a17bbd8dd5a2248f1f650e4043c8f1d5d15a1",
+     "quote": "Brian Hughes Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Edward Grant": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor Emeritus in ECE. The only student list read, on the CRIM center page, is undated and its content stops around 2010, so no student can be dated in the window.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ece.ncsu.edu/people/egrant/ (ECE profile, live 2026-12-26: Professor Emeritus; no lab or homepage link)",
+    "https://web.archive.org/web/20240723095215id_/https://research.ece.ncsu.edu/crim/?page_id=306 (CRIM 'Director and Students' page (stored 2024 capture): undated, content stops around 2010)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.ncsu.edu/people/egrant/",
+     "sha256": "1f2476746e33a6fe61f67e28a95399e720c32a81aa169516ba7bbbec175cdb0d",
+     "quote": "Edward Grant Professor Emeritus"
+    },
+    {
+     "url": "https://web.archive.org/web/20240723095215id_/https://research.ece.ncsu.edu/crim/?page_id=306",
+     "sha256": "a65181f1a77e2d461a931d5dcff86a3d383e0e298569c8d6fd5e675915ed652d",
+     "quote": "Director and Students"
+    }
+   ]
+  }
+ },
+ "Joel Trussell": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE professor on the faculty since 1980. The homepage pages and department profile name no students and link no lab or students page; no page read states a retirement.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://hjthomepage.wordpress.ncsu.edu (PI homepage)",
+    "https://hjthomepage.wordpress.ncsu.edu/2018/01/30/hjt_page/ (PI bio and publications page (no students named))",
+    "https://hjthomepage.wordpress.ncsu.edu/ieee_info_page/ (IEEE information page (no students))",
+    "https://ece.ncsu.edu/people/hjt/ (ECE profile, live 404 (www.ece 301 6b35261ba284bda601e22c48c0d850d59b8d46b48cfff859fd11831b312e2fd1))",
+    "https://web.archive.org/web/20190105112816id_/https://www.ece.ncsu.edu/people/hjt/ (ECE profile, Wayback 2019 (appointment; no students))"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20190105112816id_/https://www.ece.ncsu.edu/people/hjt/",
+     "sha256": "68e8c1805e6c3c73a6dcf2f9c4c7b01769182be41ef07f92cdcfb6a896a8c1a6",
+     "quote": "Joel joined the faculty of N.C. State University in 1980"
+    }
+   ]
+  }
+ },
+ "Mo-Yuen Chow": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE Professor Emeritus. The pages read and the July 2020 CV name no students; the live ADAC lab site does not answer and Wayback requests for it and its alumni page timed out.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://moyuenchow.wordpress.ncsu.edu/ (PI homepage, live)",
+    "https://moyuenchow.wordpress.ncsu.edu/files/2020/08/MY-Chow-CV-2020-07.pdf (CV July 2020: student counts only, no names)",
+    "https://moyuenchow.wordpress.ncsu.edu/research/ (research page, links the ADAC lab site)",
+    "https://moyuenchow.wordpress.ncsu.edu/biography/ (biography)",
+    "https://moyuenchow.wordpress.ncsu.edu/professional-activities/ (professional activities)",
+    "https://web.archive.org/web/20141026231223id_/http://www.adac.ncsu.edu:80/ (ADAC lab home, Wayback 2014 (before the window); links people pages)",
+    "https://ece.ncsu.edu/people/chow/ (ECE profile: Professor Emeritus)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20141026231223id_/http://www.adac.ncsu.edu:80/",
+     "sha256": "3be6d2fdf8e09b0cea9257966caab2ae0ec72e8aad08b3334e01b5d0affb6fc4",
+     "quote": "The ADAC lab, directed by Dr. Mo-Yuen Chow"
+    }
+   ]
+  }
+ },
+ "Nuria González-Prelcic": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Joined NC State ECE in 2020 and is now listed as adjunct. The profile and linked news name no students and no website is linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ece.ncsu.edu/people/ngonzal9/ (ECE profile: joined NC State 2020; now Adjunct Associate Professor; no website)",
+    "https://ece.ncsu.edu/2022/ece-faculty-receive-ieee-vehicular-technology-society-2022-best-vehicular-electronics-paper-award/ (award news; no advising statement seen in the 'student' matches)",
+    "https://ece.ncsu.edu/2022/the-future-of-6g-in-north-carolina/ (6G news article linked from the profile)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.ncsu.edu/people/ngonzal9/",
+     "sha256": "05b59c1e09d975505d4aa969b8aa3683699fd00f725ab6948d9805d9877cf8f0",
+     "quote": "She joined the faculty at NC State as an Associate Professor in 2020."
+    }
+   ]
+  }
+ },
+ "Rhett Davis": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ECE professor at NC State since 2002. The personal site, EDA design-kit site and department profile carry no student list.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://wrdavis.wordpress.ncsu.edu (PI site, live (welcome page only))",
+    "https://eda.ncsu.edu (NC State EDA design-kit site, no people)",
+    "https://ece.ncsu.edu/people/wdavis/ (ECE profile: at NC State since 2002)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ece.ncsu.edu/people/wdavis/",
+     "sha256": "7ffcfc5322952e9656753f90784280b7227d3261fc5a107372a977dec4139736",
+     "quote": "Dr. Davis came to NC State in 2002"
+    }
+   ]
+  }
+ },
+ "Yannis Viniotis": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE professor. The profile and a 2012 homepage capture list no students, and the Wayback request for an in-window capture of the homepage timed out.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ece.ncsu.edu/people/candice/ (stored ECE profile (Professor); no student list)",
+    "https://web.archive.org/web/20120115170610id_/http://www4.ncsu.edu:80/~candice/ (stored 2012 homepage; CV lines (Assistant Professor 1988, Professor 2005-present); no student list, no people links)",
+    "https://ece.ncsu.edu/2021/professor-yannis-viniotis-receives-inaugural-snowflake-faculty-fellowship/ (2021 news item linked from profile; names no student)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20120115170610id_/http://www4.ncsu.edu:80/~candice/",
+     "sha256": "87ea1dae49469426261cc357e544a00b490de27f3e953b7d0898b393c107e3a5",
+     "quote": "Professor, NCSU, 2005-present"
+    }
+   ]
+  }
+ },
+ "Yaoyao Jia": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ECE Assistant Professor from August 2019 to August 2021, then at UT Austin. The NC State lab members page, the source most likely to list NC State-period students, was not recovered, and the UT pages place no student at NC State.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ece.ncsu.edu/people/yjia6/ (stored NC State profile: 404)",
+    "https://research.ece.ncsu.edu/bioelectronics/lab-members/ (stored 404 (also bioelectronics root and publications))",
+    "https://web.archive.org/web/20210919144311id_/https://research.ece.ncsu.edu/bioelectronics/ (NC State Bioelectronics Lab home 2021 (lab established August 2019); names no student)",
+    "https://sites.utexas.edu/yjia/people/ (UT Austin people page: states NC State Aug. 2019 to Aug. 2021; no student placed at NC State)",
+    "https://sites.utexas.edu/yjia/news/ (UT news: no NC State student)",
+    "https://sites.utexas.edu/yjia/teaching/ (UT teaching: course list only)",
+    "https://sites.utexas.edu/yjia/publications/ (UT publications: links only)"
+   ],
+   "evidence": [
+    {
+     "url": "https://sites.utexas.edu/yjia/people/",
+     "sha256": "f268d07d0908b6466260f112c56a9675048d657b879b890fe608297988d5f55f",
+     "quote": "Department of Electrical and Computer Engineering at The University of Texas at Austin"
+    }
+   ]
+  }
+ },
+ "Ali Hajbabaie": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor in Civil, Construction and Environmental Engineering. Only the graduate faculty list was read; the listed personal site does not exist.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/about/people/graduate-faculty/ (stored graduate faculty list: Professor, Civil Const & Environ Engineering (appointment evidence only))"
+   ]
+  }
+ },
+ "Carolyn J. Mattingly": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Biological Sciences. The lab home and People page, live and in a 2025 capture, list only database staff and curators; no 2016-2021 capture of the People page was found.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://mattinglylab.wordpress.ncsu.edu/me/ (lab People page, live: PI, CTD staff and curators; no students)",
+    "https://mattinglylab.wordpress.ncsu.edu/ (lab home, live: no students)",
+    "https://web.archive.org/web/20250121123452id_/https://mattinglylab.wordpress.ncsu.edu/me/ (lab People page, Wayback 2025-01 (newest): CTD team only; no students)",
+    "https://mattinglylab.wordpress.ncsu.edu/me/ (retry R3 (12-28): Wayback CDX check for /me/ 2016-2021: no 200 capture of that exact URL; no further try (sha256 is the stored live page))"
+   ],
+   "evidence": [
+    {
+     "url": "https://mattinglylab.wordpress.ncsu.edu/me/",
+     "sha256": "e6eee08cfbcefaf40fde2bd024b95adbf9b0a46c2ec8bda068bf47fbc9a0b338",
+     "quote": "Carolyn J. Mattingly, PhD Distinguished Professor"
+    }
+   ]
+  }
+ },
+ "Clement Kleinstreuer": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Mechanical and Aerospace Engineering. The lab students page is stale and undated (publication record ends 2018), and the one request for an earlier capture failed with a refused connection.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://web.archive.org/web/20241211164736id_/https://mae.ncsu.edu/cmpl/faculty-students/ (lab Faculty & Students page, Wayback 2024-12 (todo URL; also the default-window newest capture))",
+    "https://mae.ncsu.edu/cmpl/faculty-students/ (same page live: 404)",
+    "https://web.archive.org/web/20250612092502id_/https://mae.ncsu.edu/cmpl/news/ (lab news, Wayback 2025: only placeholder items dated Jun 23, 2016)",
+    "https://web.archive.org/web/20241108173359id_/https://mae.ncsu.edu/cmpl/research-projects/cmp-lab-publication-record/ (lab publication record, Wayback 2024: summary dated May 2017, newest item 2018)",
+    "https://mae.ncsu.edu/cmpl/faculty-students/ (retry R3: one dated Wayback request (2016-2021) failed: web.archive.org connection refused, exit 124 at 110 s; no capture read; no further try (sha256 is the stored live 404))"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20241211164736id_/https://mae.ncsu.edu/cmpl/faculty-students/",
+     "sha256": "314f6d81d2f14d1fc658a469515a54aa7a149a3487f8ddc86e933801c7575d56",
+     "quote": "Faculty & Students"
+    }
+   ]
+  }
+ },
+ "Cynthia Vinzant": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of Mathematics in 2016-17. Only the 2016-17 graduate catalog was read, which is appointment evidence; no homepage or group page is listed or linked, so no student source was read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf (graduate catalog 2016-17 (appointment evidence only): 'Vinzant, Cynthia Leslie, Assistant Professor, Mathematics')"
+   ],
+   "evidence": [
+    {
+     "url": "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf",
+     "sha256": "f3bf1ca1dc115cbb7d78675d8e19fe5914fb9cc8c72366fa564d244e0905fc15",
+     "quote": "Vinzant, Cynthia Leslie, Assistant Professor, Mathematics"
+    }
+   ]
+  }
+ },
+ "David S. Lalush": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Faculty in the joint NC State/UNC Biomedical Engineering department. The homepage and lab page, live and in a 2026 capture, name no students and link no people page or CV.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://sites.google.com/a/ncsu.edu/dslalush2/home (PI homepage, live: no students)",
+    "https://sites.google.com/a/ncsu.edu/dslalush2/laboratory (lab page, live: research areas only)",
+    "https://web.archive.org/web/20260115003956id_/https://sites.google.com/a/ncsu.edu/dslalush2/home (PI homepage, Wayback 2026-01: no students)"
+   ],
+   "evidence": [
+    {
+     "url": "https://sites.google.com/a/ncsu.edu/dslalush2/home",
+     "sha256": "8edcfe56f2aacfb14ba7fb02757a860cc91e7cdf9866481e1c3686d51d02214e",
+     "quote": "Laboratory for Emerging Imaging Technologies"
+    }
+   ]
+  }
+ },
+ "Denis Fourches": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of Chemistry in 2016-17. Only the 2016-17 graduate catalog was read, which is appointment evidence; no homepage or group page is listed or linked, so no student source was read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf (graduate catalog 2016-17 (appointment evidence only): 'Fourches, Denis, Assistant Professor, Chemistry')"
+   ],
+   "evidence": [
+    {
+     "url": "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf",
+     "sha256": "f3bf1ca1dc115cbb7d78675d8e19fe5914fb9cc8c72366fa564d244e0905fc15",
+     "quote": "Fourches, Denis, Assistant Professor, Chemistry"
+    }
+   ]
+  }
+ },
+ "Gregory D. Buckner": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Mechanical and Aerospace Engineering. The assistant pages were last dated about 2013: dated entries fall before the window and the current lists are undated, so no student can be dated.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "http://gdbucknerncsu.weebly.com/ (PI site home, live: Professor, MAE)",
+    "http://gdbucknerncsu.weebly.com/doctoral.html (doctoral assistants, live: graduates up to August 2013; undated current list)",
+    "http://gdbucknerncsu.weebly.com/masters-thesis-option.html (masters assistants, live: graduates up to August 2013; undated current list)",
+    "http://gdbucknerncsu.weebly.com/undergraduate.html (undergraduate assistants, live: entries 2003-2009)"
+   ],
+   "evidence": [
+    {
+     "url": "http://gdbucknerncsu.weebly.com/doctoral.html",
+     "sha256": "c968dd3c69a18cc9d469508c2fb7cdee59ad8e803e5ed954e789de1ae0de19b7",
+     "quote": "Current Doctoral Research Assistants"
+    }
+   ]
+  }
+ },
+ "H. Sebastian Heese": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor in the Poole College of Management. Only the graduate faculty list was read; no homepage, profile or CV is listed or linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/about/people/graduate-faculty/ (graduate faculty list, stored: appointment evidence only (Heese Hans Sebastian, Professor, ITAO - Poole COM))"
+   ],
+   "evidence": [
+    {
+     "url": "https://grad.ncsu.edu/about/people/graduate-faculty/",
+     "sha256": "cf9c41b4e4083d8b2344a8522e562bd3a0aaa533e06fd2751fc9f8318993792d",
+     "quote": "Heese Hans Sebastian"
+    }
+   ]
+  }
+ },
+ "Helena Mitásová": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Marine, Earth and Atmospheric Sciences. Only the 2016-17 graduate catalog was read, which is appointment evidence; no homepage or group page is listed or linked, so no student source was read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf (2016-17 graduate catalog: Professor, Marine, Earth and Atmospheric; Center for Geospatial Analytics faculty (appointment evidence only))"
+   ],
+   "evidence": [
+    {
+     "url": "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf",
+     "sha256": "f3bf1ca1dc115cbb7d78675d8e19fe5914fb9cc8c72366fa564d244e0905fc15",
+     "quote": "Mitasova, Helena, Professor"
+    }
+   ]
+  }
+ },
+ "Hien Tran": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Mathematics. Only the graduate faculty list and catalog were read; neither links a homepage, lab page or CV.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/about/people/graduate-faculty/ (graduate faculty list: 'Tran Hien Trong Professor Mathematics' (appointment evidence only); no profile link)",
+    "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf (2016-17 graduate catalog: Professor, Mathematics (appointment evidence only))"
+   ],
+   "evidence": [
+    {
+     "url": "https://grad.ncsu.edu/about/people/graduate-faculty/",
+     "sha256": "cf9c41b4e4083d8b2344a8522e562bd3a0aaa533e06fd2751fc9f8318993792d",
+     "quote": "Tran Hien Trong"
+    }
+   ]
+  }
+ },
+ "Hong Luo": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Mechanical and Aerospace Engineering. The captured lab, people and news pages have not been updated since about 2013, so no student can be dated in the window.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "http://people.engr.ncsu.edu/hluo2/ (lab home, live: failed (status -1))",
+    "https://web.archive.org/web/20201027125414id_/http://people.engr.ncsu.edu/hluo2/ (CFD lab home, Wayback 2020; newest news 2013)",
+    "https://web.archive.org/web/20191214110614id_/https://people.engr.ncsu.edu/hluo2/people.html (people page, Wayback 2019: stale current list (joined 2013) and alumni ending 2013 or earlier)",
+    "https://web.archive.org/web/20191214100633id_/https://people.engr.ncsu.edu/hluo2/news.html (news page, Wayback 2019: newest item 10/3/2013)",
+    "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf (appointment evidence only)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20201027125414id_/http://people.engr.ncsu.edu/hluo2/",
+     "sha256": "031621dceedb0d4b4d7a34af5b2c0d4b9f2be4384147ffef8ea79e7e1bff661f",
+     "quote": "Computational Fluid Dynamics Laboratory"
+    }
+   ]
+  }
+ },
+ "Hong Wan": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Joined NC State ISE in 2019. The profile, spotlight and department student lists name no student with this PI as adviser, and no lab or personal site is linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/hwan4/ (ISE profile: Associate Professor, previously Purdue; no student list or lab link)",
+    "https://ise.ncsu.edu/2023/10/18/faculty-spotlight-hong-wan/ (faculty spotlight 2023: mentions 'Wan and her students', names none)",
+    "https://ise.ncsu.edu/2019/03/20/welcome-new-data-analytics-faculty-members/ (2019 welcome of new faculty (appointment evidence))",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (department PhD student list: no adviser field)",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/on-the-job-market/ (job-market list: no adviser field)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ise.ncsu.edu/people/hwan4/",
+     "sha256": "b882a7b3e4dee791be05ab94b4c179a6cc64a358935cb211dd49a90aaf24f97e",
+     "quote": "Faculty Spotlight | Hong Wan"
+    }
+   ]
+  }
+ },
+ "John W. Baugh Jr.": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Civil, Construction, and Environmental Engineering. The homepage and project pages give no advisee list or CV; the theses they cite are earlier than the window or carry no year and adviser statement.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://jwbaugh.github.io (PI homepage, live (no student list; links only alloy, vitri, subdomain))",
+    "https://jwbaugh.github.io/subdomain/ (subdomain modeling project page (trailing-slash redirect followed); only 2011-2013 theses and co-authored papers)",
+    "https://jwbaugh.github.io/vitri/ (Vitri project page (trailing-slash redirect followed); theses 1999-2002 only)",
+    "https://jwbaugh.github.io/alloy/ (Alloy case studies page (trailing-slash redirect followed); publications, no students named as advisees)"
+   ],
+   "evidence": [
+    {
+     "url": "https://jwbaugh.github.io",
+     "sha256": "ba9ba79f94dd6ffcdc141efc6abe286f2495ad862c060932d96caea12e2ab4ba",
+     "quote": "John Baugh Professor Department of Civil, Construction, and Environmental Engineering"
+    }
+   ]
+  }
+ },
+ "Julie Swann": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Joined NC State in 2017 as ISE department head. The profile, student pages and news name no advisee, and no personal or lab site or CV is linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/jlswann/ (ISE profile page, live: bio and news links, no student list and no personal or lab site)",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (ISE current PhD students page, live: generic text, no names)",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/on-the-job-market/ (ISE PhD job-market page, live: does not name Swann or Ivy)",
+    "https://ise.ncsu.edu/2021/03/16/to-eradicate-guinea-worm-disease-in-humans-scientists-focus-on-dogs/ (ISE news, live: names only a Georgia Tech PhD student)",
+    "https://ise.ncsu.edu/2020/07/29/all-systems-go/ (ISE feature on Swann, live: no students named)",
+    "https://ise.ncsu.edu/2021/02/16/four-university-study-focuses-on-student-well-being-during-the-pandemic/ (ISE news, live: no Ph.D. student named)",
+    "https://ise.ncsu.edu/2020/11/18/from-testing-to-distribution-the-logistics-behind-covid-19-vaccines/ (ISE news, live: no students named)",
+    "https://ise.ncsu.edu/2023/10/18/supporting-all-north-carolinians/ (ISE news, live: no students of Swann named)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ise.ncsu.edu/2020/07/29/all-systems-go/",
+     "sha256": "7870140e2e28ba2d724b5415f250451b6b977671c504bb25cd51e03c35612eb0",
+     "quote": "Since Julie Swann joined NC State in 2017"
+    }
+   ]
+  }
+ },
+ "Kazufumi Ito": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Mathematics. The CV uploaded in 2021 lists NC State PhD theses up to 2015, before the window, and names no later students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://kito.wordpress.ncsu.edu (PI homepage, live (no student list; links CV))",
+    "https://kito.wordpress.ncsu.edu/files/2021/03/vitae.pdf (PI CV (uploaded 2021), live: eleven NC State PhD theses listed, latest 2015; M.Sc. students not named)"
+   ],
+   "evidence": [
+    {
+     "url": "https://kito.wordpress.ncsu.edu",
+     "sha256": "ac0aaa4afdf23b30e58eebfa1734a831b435d81cf250fa214a710a432577591e",
+     "quote": "Kazufumi Ito Professor Department of Mathematics"
+    }
+   ]
+  }
+ },
+ "Kevin Oliver": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Learning, Design, and Technology. The web pages give only counts of students; the full CV is a .docx file whose text could not be extracted.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://kevoliver.weebly.com/ (PI homepage, live: counts of doctoral students, no names)",
+    "https://kevoliver.weebly.com/curriculum-vitae.html (CV highlights page, live: counts only; links the full CV as .docx)",
+    "https://web.archive.org/web/20260928002016id_/https://kevoliver.weebly.com/curriculum-vitae.html (newest Wayback capture of the CV highlights page: same content)",
+    "https://kevoliver.weebly.com/uploads/1/2/5/5/12559/oliver_cv_sept26.docx (full CV (.docx), stored but the kit cannot extract its text; needs a render)",
+    "https://kevoliver.weebly.com/at-work.html (At Work page, live: photo captions, no names)",
+    "https://dchlab.weebly.com/ (Digital Cultural Heritage Lab home, live (http->https followed))",
+    "https://dchlab.weebly.com/about.html (lab About page: faculty associates only)"
+   ],
+   "evidence": [
+    {
+     "url": "https://kevoliver.weebly.com/",
+     "sha256": "9f8c5f399113ad12b403999f5837ac77c42714acdd1ad396b4a131aa60a93859",
+     "quote": "graduating 17 doctoral students"
+    }
+   ]
+  }
+ },
+ "Leila Hajibabai": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "At NC State ISE since 2019. Profile and news pages name PhD students as co-authors but not as advisees, and no homepage, group page or CV is linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/lhajiba/ (department profile (no homepage or student list linked))",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (ISE current PhD students (no advisers named))",
+    "https://ise.ncsu.edu/2024/10/28/faculty-spotlight-leila-hajibabai/ (spotlight (no student names))",
+    "https://ise.ncsu.edu/2022/06/30/the-ultimate-collaboration/ (news: joined NC State 2019)",
+    "https://ise.ncsu.edu/2022/06/08/new-model-finds-best-sites-for-electric-vehicle-charging-stations/ (research news (co-authors, no adviser statement))",
+    "https://ise.ncsu.edu/2023/05/08/helping-first-responders/ (research news (first author, no adviser statement))",
+    "https://ise.ncsu.edu/2025/02/20/new-technique-aims-to-make-food-deliveries-more-efficient/ (research news (co-authors, no adviser statement))",
+    "https://ise.ncsu.edu/2026/04/30/new-tool-helps-food-banks/ (research news (first author Salami, no adviser statement))",
+    "https://ise.ncsu.edu/2025/04/07/it-all-started-with-one-great-idea/ (course case-competition team (not lab members))",
+    "https://ise.ncsu.edu/2026/10/22/turning-food-rescue-into-community-impact/ (news (no match for 'student' in body))"
+   ],
+   "evidence": [
+    {
+     "url": "https://ise.ncsu.edu/people/lhajiba/",
+     "sha256": "dd6dbf74774ee7638281482c20bde4fe3a8b6cb93792f2bf1cb41f505e37453c",
+     "quote": "Faculty Spotlight: Leila Hajibabai"
+    }
+   ]
+  }
+ },
+ "Michael B. Sano": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Associate Professor in Molecular Biomedical Sciences. Only the graduate faculty list was read; no homepage, group page or CV is listed or linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/about/people/graduate-faculty/ (graduate faculty list: Associate Professor, Dept Molecular Biomedical Sciences; no profile link (appointment evidence only))"
+   ]
+  }
+ },
+ "Moody T. Chu": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Mathematics at NC State since 1993. The homepage, research page, CV and teaching page name no students or advisees.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://mtchu.math.ncsu.edu (PI homepage)",
+    "https://mtchu.math.ncsu.edu/Research/research.html (research page)",
+    "https://mtchu.math.ncsu.edu/Research/vita.pdf (CV (2023/2025): NC State professor; no advising section)",
+    "https://mtchu.math.ncsu.edu/Teaching/class.html (teaching page)"
+   ],
+   "evidence": [
+    {
+     "url": "https://mtchu.math.ncsu.edu/Research/vita.pdf",
+     "sha256": "9e9380c319bccc0f1dbea8c7e0848cb78d56712afdc1f37253ee65d58a929ccb",
+     "quote": "Professor, North Carolina State University, Raleigh, NC, 1993-"
+    }
+   ]
+  }
+ },
+ "Osman Ozaltin": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ISE faculty since 2013. The directory, profile and spotlight pages give no advisees, and no homepage, lab page or CV is linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/oyozalti/ (ISE directory entry, live; links no homepage, group page or CV)",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (ISE current PhD students page, live; no adviser data for this PI in kit text or raw HTML)",
+    "https://ise.ncsu.edu/2018/10/17/faculty-profile-osman-ozaltin/ (ISE faculty profile 2018)",
+    "https://ise.ncsu.edu/2021/03/17/faculty-spotlight-ozman-ozaltin/ (ISE faculty spotlight 2021)",
+    "https://ise.ncsu.edu/person-tag/osman-ozaltin/ (ISE person-tag archive; no post content)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ise.ncsu.edu/people/oyozalti/",
+     "sha256": "ddc29a669748cd9c3fe433a7d1b6cf1c08df0a17c313721f7d50e360b984bac8",
+     "quote": "Faculty Profile: Osman Ozaltin"
+    }
+   ]
+  }
+ },
+ "Reha Uzsoy": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ISE Distinguished Professor since 2007. No homepage, lab page or CV is linked; the only students named in connection with the PI are in a 2014 news item, before the window.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/ruzsoy/ (ISE directory entry, live; no homepage, lab page or CV linked)",
+    "https://ise.ncsu.edu/2013/11/05/faculty-profile-reha-uzsoy/ (ISE faculty profile 2013 (appointment))",
+    "https://ise.ncsu.edu/2014/06/11/modeling-for-philanthrop-ie/ (ISE news 2014 (Irem Sengul, Amber Williams on a food-bank team with Ivy and Uzsoy))",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (ISE current PhD students page; no adviser data)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ise.ncsu.edu/people/ruzsoy/",
+     "sha256": "06863e9fcb28105b06729aea9e4e5d6c8393d683854760468e04fb34127eea21",
+     "quote": "Faculty Profile: Reha Uzsoy"
+    }
+   ]
+  }
+ },
+ "Robert B. Handfield": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Distinguished University Professor in the Poole College of Management. Only the 2016-17 graduate catalog was read, which is appointment evidence; no homepage or group page is listed or linked, so no student source was read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf (Graduate Catalog 2016-17 (appointment only))"
+   ],
+   "evidence": [
+    {
+     "url": "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf",
+     "sha256": "f3bf1ca1dc115cbb7d78675d8e19fe5914fb9cc8c72366fa564d244e0905fc15",
+     "quote": "Handfield, Robert B"
+    }
+   ]
+  }
+ },
+ "Roger Azevedo": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Psychology in 2016-17. Only the 2016-17 graduate catalog was read, which is appointment evidence; no homepage or group page is listed or linked, so no student source was read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf (Graduate Catalog 2016-17 (appointment only))"
+   ],
+   "evidence": [
+    {
+     "url": "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf",
+     "sha256": "f3bf1ca1dc115cbb7d78675d8e19fe5914fb9cc8c72366fa564d244e0905fc15",
+     "quote": "Azevedo, Roger, Professor, Psychology"
+    }
+   ]
+  }
+ },
+ "Russell King": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "ISE Distinguished Professor and Associate Department Head. The profile and news pages name no advisee and link no personal, lab or group page.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/king/ (ISE profile, live; no homepage or student list linked)",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (ISE current PhD students, live; no adviser field)",
+    "https://ise.ncsu.edu/2020/03/25/faculty-spotlight-russell-king/ (ISE spotlight article (grep 'student': no advisee seen))",
+    "https://ise.ncsu.edu/2019/07/17/new-tool-tackles-uncertainty-in-military-logistics-planning/ (ISE research news (grep 'student': navigation only))",
+    "https://ise.ncsu.edu/2025/04/02/king-of-the-winners/ (ISE award news (no 'Ph.D.' on page))"
+   ],
+   "evidence": [
+    {
+     "url": "https://ise.ncsu.edu/people/king/",
+     "sha256": "a172db7c83e2bb92a997500fa01afbec459a072d3534ce281ea41a6cd5586bcc",
+     "quote": "Faculty Spotlight | Russell King"
+    }
+   ]
+  }
+ },
+ "Ryan Murray": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Associate Professor of Mathematics. The homepage, publications and teaching pages name no students, and no CV or group page is linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://rwmurray.wordpress.ncsu.edu (homepage, live; no students or group page)",
+    "https://rwmurray.wordpress.ncsu.edu/publications/ (publications, live; 'student' not on the page)",
+    "https://rwmurray.wordpress.ncsu.edu/teaching/ (teaching history, live (dates the NC State start))"
+   ],
+   "evidence": [
+    {
+     "url": "https://rwmurray.wordpress.ncsu.edu",
+     "sha256": "35e17300f56ad927574e2ef2da085d5e18be29ca5284b7496ad576d2302f4e8f",
+     "quote": "associate professor in mathematics at NC State University"
+    }
+   ]
+  }
+ },
+ "Teomara Rutherford": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor in TELS in 2016-17. Only the 2016-17 graduate catalog was read, which is appointment evidence; no homepage or group page is listed or linked, so no student source was read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf (graduate faculty list 2016-17 (appointment evidence only))"
+   ],
+   "evidence": [
+    {
+     "url": "https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf",
+     "sha256": "f3bf1ca1dc115cbb7d78675d8e19fe5914fb9cc8c72366fa564d244e0905fc15",
+     "quote": "Rutherford, Teomara Alexandra, Assistant Professor, TELS"
+    }
+   ]
+  }
+ },
+ "Umut Dur": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Economics faculty. The homepage pages list no students; the CV, the likely place for an advising list, is on Google Drive and was not read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://umutdur.wordpress.ncsu.edu/ (homepage, live; title line only)",
+    "https://umutdur.wordpress.ncsu.edu/home/ (home subpage, live; default text)",
+    "https://umutdur.wordpress.ncsu.edu/research/ (research subpage, live; empty)",
+    "https://sites.google.com/site/umutdur/ (Google Sites homepage (linked from William Phan's page), live; CV is a Google Drive link; no student list)"
+   ],
+   "evidence": [
+    {
+     "url": "https://sites.google.com/site/umutdur/",
+     "sha256": "7138386f76869ee8c465f4e0a00628ffef175f1bddf15deaae46ef5be6f33c48",
+     "quote": "CV in PDF"
+    }
+   ]
+  }
+ },
+ "William Phan": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Economics faculty at NC State since 2017. The homepage and CV have no advising or supervision section.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://wphan.wordpress.ncsu.edu/ (homepage, live; publications only)",
+    "https://wphan.wordpress.ncsu.edu/files/2026/11/Phan-CV.pdf (CV, live; no advising or supervision section)"
+   ],
+   "evidence": [
+    {
+     "url": "https://wphan.wordpress.ncsu.edu/files/2026/11/Phan-CV.pdf",
+     "sha256": "9352e9b0fa17c3788d575b916d7b40033665d0876f1839dd339e0457f5b66e31",
+     "quote": "Assistant Professor, North Carolina State University, 2024-2026."
+    }
+   ]
+  }
+ },
+ "Yunan Liu": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "ISE professor from 2011 to 2024, now adjunct. The homepage, a 2025 capture, the profile and the department PhD list name no students of this PI.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://yliu48.github.io/ (PI homepage, live: professor 2011-2024, now adjunct and at Amazon; no students named)",
+    "https://yliu48.github.io/files/2019/02/faculty-profile-yunan-liu-initial-layout-01.pdf (2019 magazine profile linked by the homepage: no students)",
+    "https://web.archive.org/web/20250228072827id_/https://yliu48.github.io/ (homepage, Feb 2025 capture (availability API after a 2016-2021 wayback call found no 200 capture): no students)",
+    "https://ise.ncsu.edu/people/yliu48/ (ISE profile, live)",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (ISE PhD students list: no advisers)"
+   ],
+   "evidence": [
+    {
+     "url": "https://yliu48.github.io/",
+     "sha256": "ebc46d0a27d1fec439a6f9a519f6cfc4f7f4b01a60ae2bf6699e2e22ef934b57",
+     "quote": "from 2011 to 2024"
+    }
+   ]
+  }
+ },
+ "Zhilin Li": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Professor of Mathematics. The homepage, outreach page and an older linked CV name students only from before the window or without dates; no students page is linked.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://zhilin.math.ncsu.edu/zhilin.html (PI homepage, live: courses through Spring 2026; no students page or CV linked)",
+    "https://zhilin.math.ncsu.edu/TEACHING/Outreach.html (REU and GEARS programs page: lists 2015 participants only (pre-window))",
+    "https://zhilin.math.ncsu.edu/TEACHING/Going%20Global:%20Zhilin%20Li%20talks%20hosting%20international%20scholars%20%7C%20oia.ncsu.edu.pdf (2015 NC State OIA article on hosting visiting scholars: no students named)",
+    "https://web.archive.org/web/20210119011947id_/https://zhilin.math.ncsu.edu/zhilin.html (homepage, Jan 2021 capture (availability API): links a CV, no students page)",
+    "https://zhilin.math.ncsu.edu/ncsu_academic.pdf (CV linked by the 2021 capture: items end about 2010 (PhD graduates 2000-2009))"
+   ],
+   "evidence": [
+    {
+     "url": "https://zhilin.math.ncsu.edu/TEACHING/Outreach.html",
+     "sha256": "76e732e2f9938d958612cf0ef31c3c5ae02b1845bfb523a6ac64bef3268e9101",
+     "quote": "2015 GEAR Program"
+    }
+   ]
+  }
+ },
+ "Carla Savage": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus of Computer Science. The profile links no homepage, students page or CV and names no students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/savage/ (CS profile, live: Professor Emeritus; no homepage, students page or CV linked)"
+   ],
+   "evidence": [
+    {
+     "url": "https://csc.ncsu.edu/people/savage/",
+     "sha256": "0392a89028bd92a6a4e78fd7b6c2115863fa96fde75b2c403faf63602cd350ad",
+     "quote": "Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Dave Kaber": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Moved to the University of Florida and is listed as adjunct; the January 2020 profile names no students and links no lab or homepage.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/dbkaber (ISE profile, live 404 (kit wayback then timed out; availability API used))",
+    "https://web.archive.org/web/20200105193638id_/https://www.ise.ncsu.edu/people/dbkaber/ (ISE profile, Jan 2020: 'David Kaber is the ISE Department Head at the University of Florida in Gainsville.'; no student list, lab or homepage link)"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20200105193638id_/https://www.ise.ncsu.edu/people/dbkaber/",
+     "sha256": "4a87d7778518f8b3be1adcfcfa8886f39eb06a9ede29305d67fd2ac081583d4f",
+     "quote": "David Kaber is the ISE Department Head at the University of Florida"
+    }
+   ]
+  }
+ },
+ "David Thuente": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus of Computer Science. No personal page, lab page or CV is listed or linked, and the profile names no students.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/djthuent/ (CS profile, live: 'David Thuente DT Professor Emeritus'; publications only; no homepage or group link)"
+   ],
+   "evidence": [
+    {
+     "url": "https://csc.ncsu.edu/people/djthuent/",
+     "sha256": "af34ee438c2787740e1d5aa1204e612d20c328b7d9a3b5bb9d4c413ef34a2cd5",
+     "quote": "Professor Emeritus"
+    }
+   ]
+  }
+ },
+ "Jessica Staddon": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Adjunct in Computer Science, listed 2016-2018. The homepage fails TLS, the profile answers 404 and the directories answer 403, so no student source was read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "http://home.jessicastaddon.com (PI homepage, 301 to https on the same host)",
+    "https://home.jessicastaddon.com/ (PI homepage, TLS failure (SSLEOFError); not read, not via Wayback)",
+    "https://csc.ncsu.edu/people/jnstaddo (CS people page, live 404)",
+    "https://csc.ncsu.edu/directories/associate.php (CS directory, live 403; not read by another route)",
+    "https://www.csc.ncsu.edu/directories/adjunct.php (adjunct directory (fetched as csc.ncsu.edu same path this batch), 403)"
+   ]
+  }
+ },
+ "Jim Wilson": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus in ISE. The profile names no students and links no homepage; theses naming this adviser are in the repository that is not fetched.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/jwilson/ (ISE profile (emeritus faculty); no homepage link, no students named)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ise.ncsu.edu/people/jwilson/",
+     "sha256": "9c8552418f6c55906af6963adb2d9fd3d0e789b4c5464c06ab58429f9614178b",
+     "quote": "Jim Wilson"
+    }
+   ]
+  }
+ },
+ "Richard Wysk": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Professor Emeritus in ISE, retired in June 2019. The profile links no homepage or lab page and no page read names advisees.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/rawysk/ (ISE profile (Groups: Faculty: Emeritus; no homepage, lab or CV link))",
+    "https://ise.ncsu.edu/2019/05/23/wysk-goes-out-on-top/ (ISE news, 2019: retirement the following month)",
+    "https://ise.ncsu.edu/2016/12/21/camal-wins-roi-grant/ (ISE news on CAMAL grant (no students named))",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (ISE current PhD students (live 2026): no adviser field)"
+   ],
+   "evidence": [
+    {
+     "url": "https://ise.ncsu.edu/2019/05/23/wysk-goes-out-on-top/",
+     "sha256": "0bca8abaf40b43974449ac772e0dec15fdd6d669c02a42e015fe089054b819c2",
+     "quote": "Just a month before his retirement"
+    }
+   ]
+  }
+ },
+ "Robert St. Amant": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Adjunct in Computer Science. The homepage answers 410 and the newest capture says the page is gone; a 2012 capture has only undated student lists from before the window.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://csc.ncsu.edu/people/stamant (CSC profile: 404 (www.csc URL returns the approved 301 first))",
+    "https://www4.ncsu.edu/~stamant/ (homepage live: 410 (reached via same-path http->https redirect))",
+    "https://web.archive.org/web/20120218220619id_/http://www4.ncsu.edu:80/~stamant/ (homepage, Wayback 2012 (pre-window; undated student lists))",
+    "https://web.archive.org/web/20190721190439id_/http://www4.ncsu.edu/~stamant/ (newest Wayback capture, 2019: 'This page is no longer available' notice)",
+    "https://csc.ncsu.edu/directories/professors.php (CSC faculty directory: 403, not read by any other route)"
+   ],
+   "evidence": [
+    {
+     "url": "https://www4.ncsu.edu/~aszanto/",
+     "sha256": "7af3691c39eeedd1936e8ae02ef30f7535067fb36ab0fbd4ec91480ade43ea2b",
+     "quote": "This page is no longer available"
+    }
+   ]
+  }
+ },
+ "Jon Stallings": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of Statistics listed 2016-2018. No page of this PI could be read: the statistics people page host no longer resolves and its 2018 capture only redirects to another faculty member's page, and the website in the census record belongs to a different person.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "http://www.stat.ncsu.edu/people/stallings/ (NC State statistics people page: live host does not resolve; kit wayback timed out 18:35 EST 2026-12-27; availability lookup returned 503)",
+    "https://jonstallrich.com/ (todo 'website': belongs to a DIFFERENT person, Jon Stallrich (Associate Professor, NC State), not Jon Stallings)",
+    "https://web.archive.org/web/20180705035439id_/http://www.stat.ncsu.edu/people/stallings/ (retry R4: statistics people page, Wayback 2018: only a meta refresh to https://www.stat.ncsu.edu/people/stallrich/ (other path, not followed))"
+   ]
+  }
+ },
+ "Julie Ivy": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Industrial and Systems Engineering faculty, now Distinguished Professor Emerita. The archived 2025 department profile names no students, the department PhD pages do not name her as adviser, and her University of Michigan page answered 999 and was not read.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://jsivy.engin.umich.edu/ (PI's University of Michigan page, live: status 999, not read; host not retried live or archived)",
+    "https://ise.ncsu.edu/people/jsivy (NC State ISE profile, live: 404; kit wayback timed out 18:49 EST 2026-12-27; availability lookup returned no snapshot (archive-side timeout))",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/ (ISE current PhD students page: no names)",
+    "https://ise.ncsu.edu/future-students/graduate-programs/current-phd-students/on-the-job-market/ (ISE PhD job-market page: does not name Ivy)",
+    "https://web.archive.org/web/20250206224248id_/https://ise.ncsu.edu/people/jsivy (retry R4: ISE profile, Wayback 2025: Distinguished Professor Emerita; no student or advising list (publications only))"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20250206224248id_/https://ise.ncsu.edu/people/jsivy",
+     "sha256": "54356faadadef9cfa3dc27cb15b9a3b4cef7990da3e343eefd8a4a4843b73cde",
+     "quote": "Distinguished Professor Emerita"
+    }
+   ]
+  }
+ },
+ "Renran Tian": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Assistant Professor of Industrial and Systems Engineering, listed 2024-2026. The lab site linked from the directory answers 404 after its redirect, the team page answers 404 with no archived capture, and the department news pages name no student.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ise.ncsu.edu/people/rtian2/ (ISE directory entry, live; links lab website https://www.ise.ncsu.edu/icel)",
+    "https://www.ise.ncsu.edu/icel (lab website: 301 to https://ise.ncsu.edu/icel (unapproved redirect, not followed))",
+    "https://ise.ncsu.edu/icel/team/ (lab team page: live 404; no Wayback 200 capture (availability lookup empty))",
+    "https://ise.ncsu.edu/icel/publications/ (live 404)",
+    "https://ise.ncsu.edu/2025/04/18/tian-earns-national-award/ (ISE news 2025 (CAREER award))",
+    "https://ise.ncsu.edu/2024/10/28/three-big-questions/ (ISE new-faculty Q&A 2024)",
+    "https://ise.ncsu.edu/person-tag/renran-tian/ (ISE person-tag archive; no post content)",
+    "https://ise.ncsu.edu/icel (retry R4: lab site via approved redirect, live: 404)"
+   ]
+  }
+ },
+ "Stephen L. Campbell": {
+  "students": {
+   "code": "emeritus_no_listed_students",
+   "why": "Distinguished Professor of Mathematics Emeritus. The graduate students page names no student dated 2016 or later, and no 2016-2018 capture of it exists to date the undated entries.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://slc.math.ncsu.edu/ (homepage, live; says Distinguished Professor of Mathematics Emeritus)",
+    "https://slc.math.ncsu.edu/Grad_Students.html (current and former graduate students, live (after the approved http->https redirect); newest dated item 2015, one undated 'Current Student')",
+    "https://web.archive.org/web/20250909160119id_/https://slc.math.ncsu.edu/Grad_Students.html (newest archived capture (default window), identical to live)",
+    "https://slc.math.ncsu.edu/Grad_Students.html (retry R4: Wayback 2016-2018 window: no 200 capture (2026-12-28 23:06))"
+   ],
+   "evidence": [
+    {
+     "url": "https://slc.math.ncsu.edu/",
+     "sha256": "e255760c6ddbb36e31f21fd0897dd7ce364156be24c17cc6faac7142f2acae90",
+     "quote": "Distinguished Professor of Mathematics Emeritus"
+    }
+   ]
+  }
+ },
+ "Tao Pang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Mathematics professor and director of the Financial Mathematics program. The homepage (live and 2021 capture) has no students section, CV or group link, and the publications page lists authors only.",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://tpang.math.ncsu.edu/ (homepage, live 2026-12-27; no student or advising section)",
+    "https://tpang.math.ncsu.edu/papers.html (publications list linked from homepage, live; authors only, no advising statement seen in the text shown)",
+    "https://web.archive.org/web/20210422162931id_/https://tpang.math.ncsu.edu/ (retry R4: homepage, Wayback 2021: no student or advising section)"
+   ]
+  }
+ },
+ "Eric Rotenberg": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Professor of Electrical and Computer Engineering. The homepage host no longer resolves; its December 2022 capture names no students and links a students page whose archived copy could not be retrieved (timeout).",
+   "reviewed_at": "2026-12-29",
+   "reviewed_by": "claude-s6-1222",
+   "sources_checked": [
+    "repository.lib.ncsu.edu (NC State theses) serves a bot challenge and is never fetched, live or archived; Google Drive CVs are refused by the fetcher; the people.engr.ncsu.edu site root did not answer; catalog.ncsu.edu and grad.ncsu.edu faculty listings are appointment evidence only",
+    "stage-6 lab-by-lab review 12-25/12-29 (scratch/s6w-1225/LAB-BRIEF.md): personal and lab sites, CVs, Wayback captures, department, profile and news pages, and retry passes R1-R4",
+    "https://ece.ncsu.edu/people/ericro/ (ECE profile, live 2026-12-26: Professor; Website link is people.engr.ncsu.edu/ericro)",
+    "http://people.engr.ncsu.edu/ericro (live fetch failed: host name does not resolve)",
+    "https://archive.org/wayback/available?url=http://people.engr.ncsu.edu/ericro&timestamp=2019 (one availability lookup after kit wayback hung (exit 124): no snapshot returned, API reported a client timeout)",
+    "http://people.engr.ncsu.edu/ericro (retry R3 live try: status -1, empty (host does not resolve/answer))",
+    "https://web.archive.org/web/20221208005425id_/http://people.engr.ncsu.edu/ericro (retry R3 homepage, Wayback Dec 2022: no student names; has a relative students.htm link (not fetched: outside the item))",
+    "http://people.engr.ncsu.edu/ericro/students.htm (retry R4: students page, one default-window wayback: timed out at 110 s (exit 124, 2026-12-28 23:22); no page stored)"
    ]
   }
  }
