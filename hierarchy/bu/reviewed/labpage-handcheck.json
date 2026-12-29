@@ -1,0 +1,78 @@
+{
+ "school": "bu",
+ "bar": "docs/LAB-PAGES.md, acceptance bar (2026-10-31)",
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-28",
+   "label": "first lab-page additions round: fresh random 20 of 272 proposed students (seed 448997363), independent reviewer claude-s3-all-1219-reviewer-bu",
+   "additions_generated_at": "2026-12-15T21:15:25+00:00",
+   "students": {
+    "sampled": 20,
+    "seed": 448997363,
+    "membership_errors": 2.0,
+    "doubtful_count": 1,
+    "role_or_year_errors": 2
+   },
+   "papers": {
+    "sampled": 0,
+    "seed": null,
+    "errors": 0,
+    "note": "no lab-page paper additions (0 proposed): nothing is wired, nothing to sample"
+   },
+   "items": {
+    "membership": [
+     "Emiliano Dall’Anese: Nicola Bastianello: wrong school; visiting student 2019-2021 in the PI's CU Boulder group (page lists CU Boulder era students), not BU",
+     "Emiliano Dall’Anese: Benjamin Rautio: wrong school; entry prints 'ECEE CU Boulder, 2022'"
+    ],
+    "doubtful": [
+     "Archana Venkataraman: Ravi Shankar: PhD Sep 2017 - Oct 2023; the page says the PI was at Johns Hopkins 2016-2022, so the studentship began there and nothing shows a BU enrolment"
+    ],
+    "role_or_year": [
+     "Eshed Ohn-Bar: Jiatong Guo: role phd by section_heading, but the only heading is <h2>Team</h2>; no role is printed",
+     "Chen Yang: Amartya Dutta: role other, but the entry prints 'Position in Lab: Ph.D. Student (2015-2020)'"
+    ]
+   },
+   "membership_score": 2.5,
+   "role_year_errors": 2,
+   "paper_score": 0.0,
+   "result": "fail"
+  },
+  {
+   "round": 2,
+   "date": "2026-12-28",
+   "label": "second lab-page additions round after a full hand review: fresh random sample of 16 proposed students (seed 892327016), independent reviewer claude-s3-all-1219-reviewer2-bu",
+   "additions_generated_at": "2026-12-28T23:29:33+00:00",
+   "students": {
+    "sampled": 16,
+    "seed": 892327016,
+    "membership_errors": 3.0,
+    "doubtful_count": 1,
+    "role_or_year_errors": 1
+   },
+   "papers": {
+    "sampled": 0,
+    "seed": null,
+    "errors": 0,
+    "note": "no lab-page paper additions (0 proposed): nothing is wired, nothing to sample"
+   },
+   "items": {
+    "membership": [
+     "Archana Venkataraman: Sayan Ghosal: another school (Johns Hopkins); the PI's own CV on the lab site (stored, sha256 23cdff0e, updated 08/31/2024) lists this person under 'PhD Students (JHU)', Sept 2017 - Oct 2023; PI arrived at BU after JHU 2016-2022",
+     "Archana Venkataraman: Ravi Shankar: another school (Johns Hopkins); the PI's own CV on the lab site (stored, sha256 23cdff0e, updated 08/31/2024) lists this person under 'PhD Students (JHU)', Sept 2017 - Oct 2023",
+     "Archana Venkataraman: Naresh Nandakumar: another school (Johns Hopkins); the PI's own CV on the lab site (stored, sha256 23cdff0e, updated 08/31/2024) lists this person under 'PhD Students (JHU)', June 2017 - Aug 2023"
+    ],
+    "doubtful": [
+     "Tommaso Ranzani: Leanna Frasch: the entry prints 'Rotating PhD student, 1st Year'; a rotation is not yet lab membership (docs/LAB-PAGES.md: not_a_student includes a rotation student)"
+    ],
+    "role_or_year": [
+     "Ed Chien: Matteo Couplet: years [2026, 2026] by capture year, but the entry is dated: 'Postdoctoral researcher, joined AY24/25'"
+    ]
+   },
+   "membership_score": 3.5,
+   "role_year_errors": 1,
+   "paper_score": 0.0,
+   "result": "fail"
+  }
+ ]
+}

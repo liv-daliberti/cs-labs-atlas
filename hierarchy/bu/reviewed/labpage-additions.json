@@ -10,25 +10,6 @@
  },
  "students": [
   {
-   "name": "Matteo Couplet",
-   "role": null,
-   "years": [
-    2026,
-    2026
-   ],
-   "url": "https://cs-people.bu.edu/edchien/team.html",
-   "sha256": "8dca13cabb2c57d60775397271985c7a677efe9d1e3dcb9ee84ab36264860a83",
-   "quote": "Current Team Members Adrish Dey PhD student, joined AY22/23 Daniel Scrivener PhD student, joined AY22/23 Erick Jimenez Berumen PhD student, joined AY23/24 Matteo Couplet",
-   "note": "lab-page audit 2026-12-28; section: Current Team Members",
-   "pi": "Ed Chien",
-   "alumni": false,
-   "rule": "LP-STU-01",
-   "auto": true,
-   "pi_first_year": 2020,
-   "role_basis": "withheld_hand_check_20261110",
-   "years_basis": "capture_year_current"
-  },
-  {
    "name": "Andrew Zhang",
    "role": null,
    "years": null,
@@ -203,82 +184,6 @@
    "pi_first_year": 2021,
    "role_basis": "withheld_hand_check_20261110",
    "years_basis": "none"
-  },
-  {
-   "name": "Leanna Frasch",
-   "role": "phd",
-   "years": [
-    2026,
-    2026
-   ],
-   "url": "https://sites.bu.edu/ranzani-lab/people/",
-   "sha256": "d78ac5fafb07d2c97a06cca3d05f29f2a52e6ebcc0fef4df9b4d08fc114ce307",
-   "quote": "Leanna Frasch (she/her) Rotating PhD",
-   "note": "lab-page audit 2026-12-28; section: PhD Candidate, Mechanical Engineering, 3rd Year > Research",
-   "pi": "Tommaso Ranzani",
-   "alumni": false,
-   "rule": "LP-STU-01",
-   "auto": true,
-   "pi_first_year": null,
-   "role_basis": "section_heading",
-   "years_basis": "capture_year_current"
-  },
-  {
-   "name": "Sayan Ghosal",
-   "role": "phd",
-   "years": [
-    2017,
-    2023
-   ],
-   "url": "https://www.nsa-lab.org/members/",
-   "sha256": "ea10ae236f31fe1cee3baaa6d75ce75539a6c05d01ee72e0823269e936d3362b",
-   "quote": "Sayan Ghosal PhD",
-   "note": "lab-page audit 2026-12-28; section: ALUMNI",
-   "pi": "Archana Venkataraman",
-   "alumni": true,
-   "rule": "LP-STU-01",
-   "auto": true,
-   "pi_first_year": null,
-   "role_basis": "entry",
-   "years_basis": "stated_in_entry"
-  },
-  {
-   "name": "Naresh Nandakumar",
-   "role": "phd",
-   "years": [
-    2017,
-    2023
-   ],
-   "url": "https://www.nsa-lab.org/members/",
-   "sha256": "ea10ae236f31fe1cee3baaa6d75ce75539a6c05d01ee72e0823269e936d3362b",
-   "quote": "Naresh Nandakumar PhD",
-   "note": "lab-page audit 2026-12-28; section: ALUMNI",
-   "pi": "Archana Venkataraman",
-   "alumni": true,
-   "rule": "LP-STU-01",
-   "auto": true,
-   "pi_first_year": null,
-   "role_basis": "entry",
-   "years_basis": "stated_in_entry"
-  },
-  {
-   "name": "Ravi Shankar",
-   "role": "phd",
-   "years": [
-    2017,
-    2023
-   ],
-   "url": "https://www.nsa-lab.org/members/",
-   "sha256": "ea10ae236f31fe1cee3baaa6d75ce75539a6c05d01ee72e0823269e936d3362b",
-   "quote": "Ravi Shankar PhD",
-   "note": "lab-page audit 2026-12-28; section: ALUMNI",
-   "pi": "Archana Venkataraman",
-   "alumni": true,
-   "rule": "LP-STU-01",
-   "auto": true,
-   "pi_first_year": null,
-   "role_basis": "entry",
-   "years_basis": "stated_in_entry"
   }
  ],
  "papers": [],
@@ -788,6 +693,61 @@
    "quote": "Arjun Somayazulu Undergraduate (Oct 2019 – May 2022)",
    "reviewer": "claude-s3-all-1219-cleanup-bu",
    "date": "2026-12-28"
+  },
+  {
+   "pi": "Ed Chien",
+   "name": "Matteo Couplet",
+   "decision": "held",
+   "reason": "The entry is dated 'Postdoctoral researcher, joined AY24/25', but the row carries the capture year [2026, 2026]. Found by LP round 2.",
+   "url": "https://cs-people.bu.edu/edchien/team.html",
+   "sha256": "8dca13cabb2c57d60775397271985c7a677efe9d1e3dcb9ee84ab36264860a83",
+   "quote": "Current Team Members Adrish Dey PhD student, joined AY22/23 Daniel Scrivener PhD student, joined AY22/23 Erick Jimenez Berumen PhD student, joined AY23/24 Matteo Couplet",
+   "reviewer": "claude-s3-all-1219",
+   "date": "2026-12-29"
+  },
+  {
+   "pi": "Tommaso Ranzani",
+   "name": "Leanna Frasch",
+   "decision": "held",
+   "reason": "Her entry reads 'Rotating PhD student, 1st Year'; docs/LAB-PAGES.md treats rotation students as not_a_student. Found by LP round 2.",
+   "url": "https://sites.bu.edu/ranzani-lab/people/",
+   "sha256": "d78ac5fafb07d2c97a06cca3d05f29f2a52e6ebcc0fef4df9b4d08fc114ce307",
+   "quote": "Leanna Frasch (she/her) Rotating PhD",
+   "reviewer": "claude-s3-all-1219",
+   "date": "2026-12-29"
+  },
+  {
+   "pi": "Archana Venkataraman",
+   "name": "Sayan Ghosal",
+   "decision": "rejected",
+   "reason": "The PI's CV (stored sha256 23cdff0e…, updated 08/31/2024) lists him under 'PhD Students (JHU)', separate from 'PhD Students (BU)'; his 2017-2023 PhD was in her Johns Hopkins lab (she moved to BU in 2023). Found by LP round 2 (claude-s3-all-1219-reviewer2-bu).",
+   "url": "https://www.nsa-lab.org/members/",
+   "sha256": "ea10ae236f31fe1cee3baaa6d75ce75539a6c05d01ee72e0823269e936d3362b",
+   "quote": "Sayan Ghosal PhD",
+   "reviewer": "claude-s3-all-1219",
+   "date": "2026-12-29"
+  },
+  {
+   "pi": "Archana Venkataraman",
+   "name": "Naresh Nandakumar",
+   "decision": "rejected",
+   "reason": "The PI's CV (stored sha256 23cdff0e…) lists him under 'PhD Students (JHU)'; his 2017-2023 PhD was in her Johns Hopkins lab. Found by LP round 2.",
+   "url": "https://www.nsa-lab.org/members/",
+   "sha256": "ea10ae236f31fe1cee3baaa6d75ce75539a6c05d01ee72e0823269e936d3362b",
+   "quote": "Naresh Nandakumar PhD",
+   "reviewer": "claude-s3-all-1219",
+   "date": "2026-12-29"
+  },
+  {
+   "pi": "Archana Venkataraman",
+   "name": "Ravi Shankar",
+   "decision": "rejected",
+   "reason": "The PI's CV (stored sha256 23cdff0e…) lists him under 'PhD Students (JHU)'; his 2017-2023 PhD was in her Johns Hopkins lab. Found by LP round 2.",
+   "url": "https://www.nsa-lab.org/members/",
+   "sha256": "ea10ae236f31fe1cee3baaa6d75ce75539a6c05d01ee72e0823269e936d3362b",
+   "quote": "Ravi Shankar PhD",
+   "reviewer": "claude-s3-all-1219",
+   "date": "2026-12-29"
   }
  ]
 }
