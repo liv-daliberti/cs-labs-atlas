@@ -10,25 +10,6 @@
  },
  "students": [
   {
-   "name": "Zhengyang He",
-   "role": null,
-   "years": [
-    2026,
-    2026
-   ],
-   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
-   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
-   "quote": "Zhengyang He University assistant Zhengyang He received his Ph.D. in Computer Science in 2025 from the",
-   "note": "lab-page audit 2026-12-13; section: Current Team",
-   "pi": "Ivona Brandic",
-   "alumni": false,
-   "rule": "LP-STU-01",
-   "auto": true,
-   "pi_first_year": null,
-   "role_basis": "none",
-   "years_basis": "capture_year_current"
-  },
-  {
    "name": "Sabrina Herbst",
    "role": "phd",
    "years": [
@@ -673,26 +654,6 @@
    "pi_first_year": 2022,
    "role_basis": "entry",
    "years_basis": "stated_in_entry"
-  },
-  {
-   "name": "Carl-Martin Pfeiler",
-   "role": "phd",
-   "years": [
-    2015,
-    2022
-   ],
-   "url": "https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
-   "capture_url": "https://web.archive.org/web/20221209114115id_/https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
-   "sha256": "d372164153a8949e893efd074ef86135b760d0fe9f81e234342f3b16e6f22f76",
-   "quote": "Carl-Martin Pfeiler (BSc/MSc",
-   "note": "lab-page audit 2026-12-13; section: Prof. Dr. Michael Karkulik (PhD student 2009-2012)",
-   "pi": "Dirk PRAETORIUS",
-   "alumni": true,
-   "rule": "LP-STU-01",
-   "auto": true,
-   "pi_first_year": null,
-   "role_basis": "section_heading",
-   "years_basis": "stated_in_entry"
   }
  ],
  "papers": [],
@@ -887,6 +848,30 @@
    "source": {
     "url": "https://mariachris.github.io/group.html",
     "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973"
+   }
+  },
+  {
+   "pi": "Dirk PRAETORIUS",
+   "name": "Carl-Martin Pfeiler",
+   "decision": "held",
+   "reason": "The entry reads \"BSc/MSc/PhD student 2015-2022\"; the row gives the whole span to the PhD (independent review round 1). The hand-read rows carry the master's 2018 and the PhD 2018-2022.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+    "sha256": "d372164153a8949e893efd074ef86135b760d0fe9f81e234342f3b16e6f22f76"
+   }
+  },
+  {
+   "pi": "Ivona Brandic",
+   "name": "Zhengyang He",
+   "decision": "held",
+   "reason": "The page describes a University assistant with a Ph.D. from 2025: a postdoc, not a student (independent review round 1).",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+    "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b"
    }
   }
  ]
