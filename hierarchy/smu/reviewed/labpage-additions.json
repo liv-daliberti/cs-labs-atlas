@@ -1,0 +1,207 @@
+{
+ "school": "smu",
+ "generated_at": "2026-12-29T20:57:29+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [],
+ "papers": [],
+ "hand_review_20261229": [
+  {
+   "pi": "Qianru SUN",
+   "name": "Yaoyao Liu",
+   "decision": "rejected",
+   "reason": "The page prints MPI for Informatics: a PhD student there, co-advised from SMU.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://qianrusun.com",
+    "sha256": "8a0d0e8818ff61b5be8c93ccef3aba4f5df3827e57a8faa00b1d5c8ef34c0248"
+   }
+  },
+  {
+   "pi": "Qianru SUN",
+   "name": "Zhongqi Yue",
+   "decision": "rejected",
+   "reason": "The page prints NTU: a PhD student there, co-advised from SMU.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://qianrusun.com",
+    "sha256": "8a0d0e8818ff61b5be8c93ccef3aba4f5df3827e57a8faa00b1d5c8ef34c0248"
+   }
+  },
+  {
+   "pi": "Yang DENG",
+   "name": "Zhenlong Dai",
+   "decision": "rejected",
+   "reason": "The page reads \"Visiting Student at NUS from ZJU\": the previous school.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://dengyang17.github.io/group.html",
+    "sha256": "2cdbbe755c378915d21968c5c51a9f65b81da11241792f4ee19a15f631489c24"
+   }
+  },
+  {
+   "pi": "Yue DUAN",
+   "name": "Soohyeon Choi",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://yueduan.github.io/lab.html",
+    "sha256": "305796ecceff12868dd7f515512306a42be34874d178ec0841a0f4a3d608fae3"
+   }
+  },
+  {
+   "pi": "Yue DUAN",
+   "name": "Mengmeng Ge",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://yueduan.github.io/lab.html",
+    "sha256": "305796ecceff12868dd7f515512306a42be34874d178ec0841a0f4a3d608fae3"
+   }
+  },
+  {
+   "pi": "Yue DUAN",
+   "name": "Junmo Lee",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://yueduan.github.io/lab.html",
+    "sha256": "305796ecceff12868dd7f515512306a42be34874d178ec0841a0f4a3d608fae3"
+   }
+  },
+  {
+   "pi": "Yue DUAN",
+   "name": "Sajad Meisami",
+   "decision": "rejected",
+   "reason": "Former member with a 2025 PhD of the PI's previous school (Illinois Institute of Technology); no page places them at SMU.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://yueduan.github.io/lab.html",
+    "sha256": "305796ecceff12868dd7f515512306a42be34874d178ec0841a0f4a3d608fae3"
+   }
+  },
+  {
+   "pi": "Antoine LEDENT",
+   "name": "Mun Chong Soo",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://sites.google.com/view/antoine-ledent/research-group",
+    "sha256": "791106433fed41ea2a57de7866a80d8b21a1cee0cce94a67db7153937feabde6"
+   }
+  },
+  {
+   "pi": "Yuchen LI",
+   "name": "Zhang Yipeng",
+   "decision": "rejected",
+   "reason": "RMIT PhD student co-supervised from SMU, as the page prints.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://yuchenli.net/#publications",
+    "sha256": "b7586bb6b5ffa01243de1b283cad1ef28f4e2d9232746ba2c965de832e1ef361"
+   }
+  },
+  {
+   "pi": "David LO",
+   "name": "Jiakun LIU",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://soarsmu.github.io/team/",
+    "sha256": "a9a8ba280a33852ac7042af0656706e104fe4622403f9c730360aa820202af01"
+   }
+  },
+  {
+   "pi": "David LO",
+   "name": "Zhipeng ZHAO",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://soarsmu.github.io/team/",
+    "sha256": "a9a8ba280a33852ac7042af0656706e104fe4622403f9c730360aa820202af01"
+   }
+  },
+  {
+   "pi": "Haiyang XUE",
+   "name": "Qiqi Lai",
+   "decision": "rejected",
+   "reason": "Visitor listed under the @PolyU heading: the previous school.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://haiyangxc.github.io/hyxue/#team",
+    "sha256": "4cbe81d9c0fb185f6f82cb454d6513d1e4273ac347733117fef29fdbbbe3e223"
+   }
+  },
+  {
+   "pi": "Bin ZHU",
+   "name": "Guangzhao Dai",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://binzhubz.github.io/team/",
+    "sha256": "6bd86d4f7b7a927d6967f3cc0ad14af1cf6523579c16f7522c8369ca20d0de2c"
+   }
+  },
+  {
+   "pi": "Bin ZHU",
+   "name": "Huiqiong Li",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://binzhubz.github.io/team/",
+    "sha256": "6bd86d4f7b7a927d6967f3cc0ad14af1cf6523579c16f7522c8369ca20d0de2c"
+   }
+  },
+  {
+   "pi": "Bin ZHU",
+   "name": "Mai Phan Quoc Hung",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://binzhubz.github.io/team/",
+    "sha256": "6bd86d4f7b7a927d6967f3cc0ad14af1cf6523579c16f7522c8369ca20d0de2c"
+   }
+  },
+  {
+   "pi": "Bin ZHU",
+   "name": "Huiyan Qi",
+   "decision": "rejected",
+   "reason": "The page gives a staff title (research scientist or research engineer), not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-29",
+   "source": {
+    "url": "https://binzhubz.github.io/team/",
+    "sha256": "6bd86d4f7b7a927d6967f3cc0ad14af1cf6523579c16f7522c8369ca20d0de2c"
+   }
+  }
+ ]
+}
