@@ -1,0 +1,5320 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "uva",
+ "drawn_at": "2026-12-29T19:33:34Z",
+ "drawn_by": "",
+ "seed": 341337201,
+ "binds": {
+  "students.json": "27385f5b5c1670b02c15b0ce2482e9233b231745ac3f8f444f5ef8fefc3172d3",
+  "pis.json#stage6": "c8893a0415b66bec14ba721c5b8c0d37ef7ac8bc94abc2f97a129f571fd494e7"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 23,
+  "1-2": 15,
+  "3+": 87
+ },
+ "picked": {
+  "0": 10,
+  "1-2": 10,
+  "3+": 10
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Henry Kautz",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://engineering.virginia.edu/faculty/henry-kautz",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20230531014209id_/https://henrykautz.com/students.html",
+    "sha256": "955877652227a3ae842108ca4d925115e2d9862c6f5322fbc3a6c3cac9732097",
+    "quote": "Anis Zaman (2021) studied how online behavior",
+    "fetched_at": "2026-12-28T22:30:35"
+   },
+   "listed": [
+    {
+     "name": "Anis Zaman",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Nabil Hossain",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Phyo Thiha",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Tim Kopp",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Anna Loparev",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Brian Dickinson",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Young Song Chol",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Iftekahar Naim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Yi Chu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Tivadar Pápai",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Chetan Bhole",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Adam Sadilek",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Alan Liu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Tian Sang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Lin Liao",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Don Patterson",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Ashish Sabharwal",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Yongshao Ruan",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    }
+   ],
+   "notes": "Past-students page of henrykautz.com (Wayback 2023; live site 301s to the blocked cs.virginia.edu). No current section. Every student shown predates his UVA move (homepage: NSF 2018-2022, before that Rochester), so 2016-2021 names are outside_school (no same-line proof).",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20250406100945id_/https://henrykautz.com/",
+     "sha256": "8b4f2358bc4a0316c1488fcab38e4573d490d9d87b3bfe19604ff401beb35963"
+    }
+   ]
+  },
+  {
+   "pi": "Jack Doerner",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://jackdoerner.net/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/jack-doerner",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "jackdoerner.net home, about, research, teaching (stored live 200): no student list. Profile host blocked."
+  },
+  {
+   "pi": "John R. Hott",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://cs.robbiehott.com",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://cs.robbiehott.com/publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/john-r-hott",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "cs.robbiehott.com home (12-29), /about/, /research/ read: no student or group list, no nav link to one. Profile host blocked."
+  },
+  {
+   "pi": "Michael Albert",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.michaelalbert.co/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.michaelalbert.co/research.html",
+     "source": "audit lab_page.pubs_page"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "michaelalbert.co home, research page and CV PDF: no student or advisee list."
+  },
+  {
+   "pi": "Sandhya Dwarkadas",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://engineering.virginia.edu/faculty/sandhya-dwarkadas",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.cs.rochester.edu/u/sandhya/",
+    "sha256": "567aee535dafe6111963c55f35efe92baaec1327e8aa56c1012997470e51b7d4",
+    "quote": "Current Graduate Students",
+    "fetched_at": "2026-12-29T14:38:47"
+   },
+   "listed": [
+    {
+     "name": "Shuang Zhai",
+     "role": "graduate student",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sudhanshu Gupta",
+     "role": "graduate student",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sayak Chakraborti",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Divya Ojha",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Xiaowan Dong",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sharanyan Srikanthan",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Hongzhou Zhao",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Arrvindh Shriraman",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Hemayet Hossain",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Xiao Zhang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Chunqiang Tang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Umit Rencuzogullari",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "DeQing (Luke) Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Rajeev Balasubramonian",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Srinivasan Parthasarathy",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Mohsen Mohammadi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Amin Mosayyebzadeh",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Qiyuan Qiu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Chao Li",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Shantonu Hossain",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Rongrong Zhong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Nitin Bhardwaj",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Shivashankar Balu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Rajeev Garg",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Sotiris Ioannidis",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Nikolaos Hardavellas",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1997
+     ]
+    }
+   ],
+   "notes": "Stored live 200 Rochester homepage (she is \"Visiting Research Professor\" there; page: at Rochester until 2022, now UVA). JUDGEMENT: the two current students and 2016-2022 alumni taken as Rochester students, outside_school without same-line proof. No UVA group page found (web search)."
+  },
+  {
+   "pi": "Thomas B. Horton",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.virginia.edu/~horton/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/thomas-b-horton",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "cs.virginia.edu (403) and engineering.virginia.edu (challenge) have block rows: no new request, no Wayback copy (D-0221). Homepage cs.virginia.edu/~horton not readable; only Wayback copies of blocked hosts held."
+  },
+  {
+   "pi": "Tyler Cody",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://tcody.net/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://datascience.virginia.edu/people/tyler-cody",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "tcody.net and datascience profile (live 200) list no students. His AGI Lab page: datascience.virginia.edu/node/3698 answers 302 to /labs/agi-lab, not approved, not followed."
+  },
+  {
+   "pi": "Xinyao Yi",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://engineering.virginia.edu/faculty/xinyao-yi",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "bot_challenge",
+   "page": null,
+   "listed": [],
+   "notes": "cs.virginia.edu (403) and engineering.virginia.edu (challenge) have block rows: no new request, no Wayback copy (D-0221). Only known page is the engineering profile; web search found no homepage."
+  },
+  {
+   "pi": "Yan Long",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://yanlong.site/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/yan-long",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://yanlong.site/team/",
+    "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+    "quote": "Current Advisees",
+    "fetched_at": "2026-12-29T02:45:00"
+   },
+   "listed": [
+    {
+     "name": "Pai ZHENG",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Pai ZHENG (PhD student at HKUST(GZ), since 2025)",
+      "school": "HKUST(GZ)"
+     }
+    },
+    {
+     "name": "Haoran YAN",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Haoran YAN (PhD student at HKUST(GZ), since 2025)",
+      "school": "HKUST(GZ)"
+     }
+    },
+    {
+     "name": "Ziyu SHAO",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Ziyu SHAO (PhD student at HKUST(GZ), since 2026)",
+      "school": "HKUST(GZ)"
+     }
+    },
+    {
+     "name": "Chi ZHANG",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Chi ZHANG (PhD student at HKUST(GZ), since 2026)",
+      "school": "HKUST(GZ)"
+     }
+    },
+    {
+     "name": "Ziping CONG",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Ziping CONG (PhD student at HKUST(GZ), since 2026)",
+      "school": "HKUST(GZ)"
+     }
+    },
+    {
+     "name": "Yaxin LI",
+     "role": "mphil",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Yaxin LI (MPhil student at HKUST(GZ), since 2025)",
+      "school": "HKUST(GZ)"
+     }
+    },
+    {
+     "name": "Shuhao ZHANG",
+     "role": "mphil",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Shuhao ZHANG (MPhil student at HKUST(GZ), since 2025)",
+      "school": "HKUST(GZ)"
+     }
+    },
+    {
+     "name": "Jiancong CUI",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Jiancong CUI (PhD student at Northeastern University, since 2024)",
+      "school": "Northeastern University"
+     }
+    },
+    {
+     "name": "Hui ZHUANG",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Hui ZHUANG (PhD student at Northeastern University, since 2024)",
+      "school": "Northeastern University"
+     }
+    },
+    {
+     "name": "Yuchen ZHANG",
+     "role": "ms",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Yuchen ZHANG (MS student at HKU)",
+      "school": "HKU"
+     }
+    },
+    {
+     "name": "Chenfan SHENG",
+     "role": "ms",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Chenfan SHENG (MS student at University of Sydney)",
+      "school": "University of Sydney"
+     }
+    },
+    {
+     "name": "Xuhui ZHANG",
+     "role": "undergrad",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Xuhui ZHANG (UG student at HIT)",
+      "school": "HIT"
+     }
+    },
+    {
+     "name": "Yucheng ZHENG",
+     "role": "undergrad",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Yucheng ZHENG (UG student at Xiamen University Malaysia)",
+      "school": "Xiamen University Malaysia"
+     }
+    },
+    {
+     "name": "Tobias Alam",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022,
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Tobias Alam , UMich, M.S. Computer Science, 2022-2025",
+      "school": "UMich"
+     }
+    },
+    {
+     "name": "Christopher Pellegrini",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024,
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Christopher Pellegrini , NEU, Ph.D Cybersecurity, 2024-2025",
+      "school": "NEU"
+     }
+    },
+    {
+     "name": "Haozhe Weng",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024,
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Haozhe Weng, ZJU, M.S. Electrical and Information Eng. 2024-2025",
+      "school": "ZJU"
+     }
+    },
+    {
+     "name": "Nina Shamsi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2023,
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Nina Shamsi , NEU, Ph.D. Electrical and Computer Eng., 2023-2025",
+      "school": "NEU"
+     }
+    },
+    {
+     "name": "Sarah Bargfrede",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Sarah Bargfrede , UMich, B.S. Computer Science, 2023-2024",
+      "school": "UMich"
+     }
+    },
+    {
+     "name": "Jiaming Yao",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Jiaming Yao , UMich, M.S. Data Science, 2023-2024",
+      "school": "UMich"
+     }
+    },
+    {
+     "name": "Yumai Sun",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Yumai Sun , UMich, M.S. Electrical and Computer Eng., 2022-2023",
+      "school": "UMich"
+     }
+    },
+    {
+     "name": "Haoliang Cheng",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Haoliang Cheng , UMich, B.S. Computer Engineering, 2022-2023",
+      "school": "UMich"
+     }
+    },
+    {
+     "name": "Shivan Prasad",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Shivan Prasad , UMich, B.S. Computer Science, 2021-2022",
+      "school": "UMich"
+     }
+    },
+    {
+     "name": "Mia Li",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Mia Li, UMich, B.S. Computer Science, 2020",
+      "school": "UMich"
+     }
+    },
+    {
+     "name": "Weikun Lyu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yanlong.site/team/",
+      "sha256": "378d0a308f4d7d901d34672f1cfc7ec9f6e59d0d442b577bce3aefb55ae96004",
+      "quote": "Weikun Lyu ,UMich, B.S. Computer Science, 2020",
+      "school": "UMich"
+     }
+    },
+    {
+     "name": "Emiko Sano",
+     "role": "high school",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ],
+     "exclude": "rotation_or_highschool"
+    }
+   ],
+   "notes": "SENSE Lab team page: every advisee is placed at HKUST(GZ), Northeastern, Michigan or elsewhere; none at UVA. His pages name only HKUST(GZ) (pis.json: UVA from July 2025). PI not excluded on filler judgement; flagged."
+  },
+  {
+   "pi": "abhi shelat",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.virginia.edu/~shelat/Me.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.cs.virginia.edu:80/people/faculty/shelat.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://shelat.khoury.northeastern.edu/",
+    "sha256": "7c9868c2847ad60fe0ebc41733082bbd0bba0b047d5815bef273d76d79e35484",
+    "quote": "My former PhD students include Mona Sergi (2013, Google), Chih-hao Shen (2014, Google),",
+    "fetched_at": "2026-12-29T14:37:10"
+   },
+   "listed": [
+    {
+     "name": "Mona Sergi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Chih-hao Shen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Ben Kreuter",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Yash Kondi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Jack Doerner",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Eysa Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Schuyler Rosefield",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "LaKyah Tyner",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Ran Cohen",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Current Northeastern homepage, \"Students\" section: former students only, no school per name. JUDGEMENT: names left eligible because the page does not place them; several (2022-2026) are probably Northeastern-only. Doerner excluded: his own stored homepage (jackdoerner.net/about/) says his PhD was at Northeastern. /bio answers 308 to /bio/ (not approved). UVA-period pages are on blocked cs.virginia.edu."
+  },
+  {
+   "pi": "Andrew Grimshaw",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.virginia.edu/~grimshaw",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.cs.virginia.edu/~grimshaw/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/andrew-grimshaw",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Stored live 200 cs.virginia.edu/~grimshaw home, research, projects (2026-12-23): no member list or link to one. Profile host blocked."
+  },
+  {
+   "pi": "Baishakhi Ray",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.rayb.info/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.rayb.info/personnel",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "http://rayb.info",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.rayb.info/personnel",
+    "sha256": "9d317fb073ecc4d94f656bacf4fd8e04fa4014eccfee4d353d541356ce6384cf",
+    "quote": "Meet The Team",
+    "fetched_at": "2026-12-28T22:26:13"
+   },
+   "listed": [
+    {
+     "name": "Yangruibo Ding",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Vikram Nitin",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Alex Mathai",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ira Ceka",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jinjun Peng",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Simin Chen",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Kexin Pei",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dongdong She",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ziyuan Zhong",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Saikat Chakraborty",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yuchi Tian",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rahul Krishna",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chong Tang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "ARiSE Lab roster (Columbia): current Columbia students are outside_school (page-level placement only), alumni undated. UVA-period rayb.info captures (2017-2019) have no member list. UVA 2015 to July 2018 per those pages.",
+   "extra_pages": [
+    {
+     "url": "https://www.rayb.info/",
+     "sha256": "7273a699357dcfb5929be4ac07116589185b0a2bae6ee46259de1a7b3d79a72e"
+    }
+   ]
+  },
+  {
+   "pi": "John Knight",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.virginia.edu/~jck/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "cs.virginia.edu (403) and engineering.virginia.edu (challenge) have block rows: no new request, no Wayback copy (D-0221). cs.virginia.edu/~jck answered 403; web search found no student list elsewhere."
+  },
+  {
+   "pi": "Kamin Whitehouse",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.virginia.edu/~whitehouse/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.cs.virginia.edu/~whitehouse/#publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "http://www.cs.virginia.edu:80/people/faculty/whitehouse.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "cs.virginia.edu (403) and engineering.virginia.edu (challenge) have block rows: no new request, no Wayback copy (D-0221). cs.virginia.edu/~whitehouse answered 403; web search found no lab roster elsewhere."
+  },
+  {
+   "pi": "Kevin Sullivan",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.virginia.edu/~sullivan/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/kevin-sullivan",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "cs.virginia.edu (403) and engineering.virginia.edu (challenge) have block rows: no new request, no Wayback copy (D-0221). cs.virginia.edu/~sullivan not readable; kevinjsullivan.com failed on an expired certificate (lab-page audit store)."
+  },
+  {
+   "pi": "Luke Dahl",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://music.virginia.edu/interaction-lab",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://music.virginia.edu/people/profile/lsd5k",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "music.virginia.edu/interaction-lab and /people/luke-dahl read: no member or advisee list."
+  },
+  {
+   "pi": "Ronald D. Williams",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.ece.virginia.edu:80/faculty/williams.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "ECE faculty page (Wayback 2018): no student or group list. Memoriam page host blocked."
+  },
+  {
+   "pi": "Stephen G. Wilson",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.ece.virginia.edu:80/faculty/wilson.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+    "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+    "quote": "Former Members",
+    "fetched_at": "2026-12-29T14:38:42"
+   },
+   "listed": [
+    {
+     "name": "Zafer Vatansever",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Zafer Vatansever"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Zafer Vatansever"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Graduate Students",
+       "kind": "current_section",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Hamid Hosseinianfar",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Hamid Hosseinianfar"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Hamid Hosseinianfar"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Graduate Students",
+       "kind": "current_section",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yuxin Xu",
+     "role": "ms",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Yuxin Xu"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Yuxin Xu"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Graduate Students",
+       "kind": "current_section",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Abdulmajeed Alenezi",
+     "role": "ms",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Abdulmajeed Alenezi"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Abdulmajeed Alenezi"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Graduate Students",
+       "kind": "current_section",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Emeka Ikpeazu",
+     "role": "ms",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Emeka Ikpeazu"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Emeka Ikpeazu"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Graduate Students",
+       "kind": "current_section",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sarah Beth Donaire",
+     "role": "undergrad",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Sarah Beth Donaire"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Sarah Beth Donaire"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Graduate Students",
+       "kind": "current_section",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Jie Lian",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Jie Lian, Ph.D ( Dec 2017 )"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Jie Lian, Ph.D ( Dec 2017 )"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Jie Lian, Ph.D ( Dec 2017 )",
+       "kind": "capture_observation",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Deepyaman Maiti",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Deepyaman Maiti, Ph.D ( Aug 2017 )"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Deepyaman Maiti, Ph.D ( Aug 2017 )"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Deepyaman Maiti, Ph.D ( Aug 2017 )",
+       "kind": "capture_observation",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Alex Park",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Stephen G. Wilson",
+      "note": "OMCL roster shared by two faculty; names no adviser for this student.",
+      "source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Alex Park, BS ( May 2016 )"
+      },
+      "role_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Alex Park, BS ( May 2016 )"
+      },
+      "context_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Faculty Prof. Maїté Brandt-Pearce Prof. Stephen G. Wilson"
+      },
+      "time_source": {
+       "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+       "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+       "quote": "Alex Park, BS ( May 2016 )",
+       "kind": "capture_observation",
+       "year": 2020
+      },
+      "faculty": [
+       {
+        "name": "Stephen G. Wilson",
+        "quote": "Prof. Stephen G. Wilson"
+       },
+       {
+        "name": "Maїté Brandt-Pearce",
+        "quote": "Prof. Maїté Brandt-Pearce"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sara Davis",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Xu Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Mohammad Noshad",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Yi Tang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Tingjun Xie",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Anup Shrinivasan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Houbing Song",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Ankit Gupta",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Ryan Hinton",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Kirtan Modi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Neda Cvijetic",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Joseph Graham",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Jun He",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Yvan Pointurier",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Michael Baedke",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Bo Xu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Qun Zhang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Norman Adams",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Kumar Peddanarappagari",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Fritz B. Mezger",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Maїté Brandt-Pearce",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "OMCL people page (Wayback 2020, school capture, imported), shared by Brandt-Pearce and S. G. Wilson; no adviser named per student. pi_attribution_unproven scope_hold on the eligible names."
+  },
+  {
+   "pi": "Toby Berger",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.ece.virginia.edu:80/faculty/berger.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "ECE faculty page (Wayback 2024): no student or group list."
+  },
+  {
+   "pi": "Westley Weimer",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.virginia.edu/~weimer/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.cs.virginia.edu:80/people/faculty/weimer.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.eecs.umich.edu/~weimerw/",
+    "sha256": "f5fa8c9b78a480388d076241b0b048dd414a8d980ff4e5b2650a3841b1e14c16",
+    "quote": "Priscila Santiesteban, Ph.D. Student",
+    "fetched_at": "2026-12-29T14:38:47"
+   },
+   "listed": [
+    {
+     "name": "Priscila Santiesteban",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Madeline Endres",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hammad Ahmad",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yu Huang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kevin Leach",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Colton Holoday",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kevin Angstadt",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jonathan Dorn",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jamie Floyd",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Anish Tondwalkar",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zachary P. Fry",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Claire Le Goues",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Adam Brady",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Pieter Hooimeijer",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Raymond P.L. Buse",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kinga Dobolyi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zohreh Sharafi",
+     "role": "research fellow",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Michigan homepage \"Research Group\" + \"Emeritus Members\" (undated, includes UVA-period students; strict rule drops them). The one current student is at Michigan. UVA-period pages are on blocked cs.virginia.edu. JUDGEMENT: the reviewer may prefer unverifiable."
+  },
+  {
+   "pi": "Anil Vullikanti",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://engineering.virginia.edu/faculty/anil-vullikanti",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "cs.virginia.edu (403) and engineering.virginia.edu (challenge) have block rows: no new request, no Wayback copy (D-0221). Own homepage cs.virginia.edu/~vsakumar answered 403; biocomplexity blocked; dtdlab.virginia.edu profile has no student list."
+  },
+  {
+   "pi": "Ashish Venkat",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.virginia.edu/venkat/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.cs.virginia.edu/venkat/#students",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://www.cs.virginia.edu/venkat/#papers",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.cs.virginia.edu/venkat/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250906124138id_/https://www.cs.virginia.edu/venkat/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231117084129id_/https://www.cs.virginia.edu/venkat/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20210916150024id_/https://www.cs.virginia.edu/venkat/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/ashish-venkat",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.cs.virginia.edu/venkat/",
+    "sha256": "93493a703a6e01ed7380c453d0c0396875666cab0a118b147c93c00db3a36d07",
+    "quote": "I am very fortunate to work with an outstanding group of graduate and undergraduate students.",
+    "fetched_at": "2026-12-29T14:38:40"
+   },
+   "listed": [
+    {
+     "name": "Logan Moody",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Arnabjyoti Kalita",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alenkruth Krishnan Murali",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Saket Upadhyay",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yilong Yang",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Divya Bagla",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Michael Shires",
+     "role": "me",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lars Christensen",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Thomas Bakewell",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jay Lalwani",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lingxi Wu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Uday Kiran",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Wei Qi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Conner Ward",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Alex Schaefer",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Amanda Hail",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Sam Colvin",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Griffin Chozick",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Muhammad Abdullah",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Layne Berry",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Joey Rudek",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    }
+   ],
+   "notes": "Stored live 200 homepage (school capture 2026-12-23, imported), Students + Alumni."
+  },
+  {
+   "pi": "Chen Chen",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://chenannie45.github.io/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://chenannie45.github.io/students.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://chenannie45.github.io/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/chen-chen",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://chenannie45.github.io/students.html",
+    "sha256": "8ceacf27948fdbe72da994fb9e34ad21e593f6b8d3e2daeb1b66a267e80bc929",
+    "quote": "I have been fortunate to work with the following excellent students.",
+    "fetched_at": "2026-12-29T14:38:41"
+   },
+   "listed": [
+    {
+     "name": "Guanghui Min",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Ke Wan",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Tianyi Zhao",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Tianhao Huang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yujie Zhang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    }
+   ],
+   "notes": "Students page (school capture 2026-12-23, imported), revised 2026-05."
+  },
+  {
+   "pi": "David Evans",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://uvasrg.github.io/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://uvasrg.github.io/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/david-evans",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://uvasrg.github.io/team/",
+    "sha256": "3c0f74da072788dc662093c3572ad3f11bf787e2be7dc58e038eca27404ea229",
+    "quote": "PhD Students",
+    "fetched_at": "2026-12-29T14:38:42"
+   },
+   "listed": [
+    {
+     "name": "Yu-Han (Hannah) Cyberey",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019,
+      2025
+     ]
+    },
+    {
+     "name": "Anshuman Suri",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019,
+      2024
+     ]
+    },
+    {
+     "name": "Josephine Lamp",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018,
+      2024
+     ]
+    },
+    {
+     "name": "Fnu Suya",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017,
+      2023
+     ]
+    },
+    {
+     "name": "Bargav Jayaraman",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016,
+      2022
+     ]
+    },
+    {
+     "name": "Xiao Zhang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018,
+      2022
+     ]
+    },
+    {
+     "name": "Weilin Xu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013,
+      2019
+     ]
+    },
+    {
+     "name": "Samee Zahur",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Yuchen Zhou",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Yan Huang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Karsten Nohl",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Nathanael Paul",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Jinlin Yang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Elena (Minjun) Long",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Mingtian Tan",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Junyan Huang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Nia Mucher",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Sicheng Zhu",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2019,
+      2020
+     ]
+    },
+    {
+     "name": "Mohammad Etemad",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2016,
+      2017
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Mahnush Movahedi",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Muhammad Naveed",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Zihao Su",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ]
+    },
+    {
+     "name": "Yiran Yao",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Yulong Tian",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Michael Jerge",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Archit Uniyal",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Mainuddin Jonas",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Ethan Lowman",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ]
+    },
+    {
+     "name": "Hannah Li",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015,
+      2017
+     ]
+    },
+    {
+     "name": "Longze Chen",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Simon Sibomana",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Ivan Alagenchev",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Tianhao Tong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Yikan Chen",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2009,
+      2011
+     ]
+    },
+    {
+     "name": "Jeffrey Shirley",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Benjamin Cox",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Ana Nora Sovarel",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Lingxuan Hu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002,
+      2004
+     ]
+    },
+    {
+     "name": "Selvin George",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Greg Yukl",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "David Larochelle",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Joel Winstead",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Weilin Zhong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Darion Cassel",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2016,
+      2017
+     ]
+    },
+    {
+     "name": "Jack Doerner",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ]
+    },
+    {
+     "name": "William Melicher",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2012,
+      2013
+     ]
+    },
+    {
+     "name": "Patrick Mutchler",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2010,
+      2011
+     ]
+    },
+    {
+     "name": "Adriana Porter Felt",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2006,
+      2008
+     ]
+    },
+    {
+     "name": "Matt Spear",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2005,
+      2006
+     ]
+    },
+    {
+     "name": "Christopher Frost",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2003,
+      2004
+     ]
+    },
+    {
+     "name": "Jonathan McCune",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2001,
+      2003
+     ]
+    },
+    {
+     "name": "John Calandrino",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "William (GJ) Halfond",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Felipe Huici",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Shinjini Bose",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2024,
+      2026
+     ]
+    },
+    {
+     "name": "Alexander Chung",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025,
+      2026
+     ]
+    },
+    {
+     "name": "Brett Haas",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025,
+      2026
+     ]
+    },
+    {
+     "name": "David Onks",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025,
+      2026
+     ]
+    },
+    {
+     "name": "Zihan Mei",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yanjin Chen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ]
+    },
+    {
+     "name": "Evan Rose",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021,
+      2023
+     ]
+    },
+    {
+     "name": "Tingwei Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ]
+    },
+    {
+     "name": "Scott Hong",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Meredith James",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ]
+    },
+    {
+     "name": "Yifu Lu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ]
+    },
+    {
+     "name": "Jinghui Tian",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Isabelle Fang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Katherine Knipmeyer",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Justin Chen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Sean Miller",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "William Buerk",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ],
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Nick Figgins",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Anika Karpurapu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ],
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Jack Prescott",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019,
+      2021
+     ]
+    },
+    {
+     "name": "Pragun Ananda",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Emily Buerk",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Brian Tran",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Alex Becker",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Jessie Li",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Konrad Siebor",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Katherine Weinschenk",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Erwin Wijaya",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Youssef Errami",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019,
+      2020
+     ]
+    },
+    {
+     "name": "Cameron Lloyd",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Kush Patel",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019,
+      2020
+     ]
+    },
+    {
+     "name": "James Houghton",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019,
+      2020
+     ]
+    },
+    {
+     "name": "Samuel Medlin",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Jonah Weissman",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Nathaiel Grevatt",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ]
+    },
+    {
+     "name": "Aditi Narvekar",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017,
+      2019
+     ]
+    },
+    {
+     "name": "Helen Simecek",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017,
+      2019
+     ]
+    },
+    {
+     "name": "Matthew Wallace",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ]
+    },
+    {
+     "name": "Parvesh Samayamanthula",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Anant Kharkar",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2018
+     ]
+    },
+    {
+     "name": "Jesse Nayak",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ]
+    },
+    {
+     "name": "Felix Park",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ]
+    },
+    {
+     "name": "Amar Singh",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ]
+    },
+    {
+     "name": "Kelvin Sparks",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ]
+    },
+    {
+     "name": "Noah Kim",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Samuel Havron",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2017
+     ]
+    },
+    {
+     "name": "Ziqi Liu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ]
+    },
+    {
+     "name": "Hao Bai",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014,
+      2016
+     ]
+    },
+    {
+     "name": "Karen Pan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ]
+    },
+    {
+     "name": "Ori Shimony",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ]
+    },
+    {
+     "name": "Hunter Leath",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014,
+      2015
+     ]
+    },
+    {
+     "name": "Shay Batheja",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Samantha Lagestee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Andrew Lee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Mike Verdicchio",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Brian Walter",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Corey Ames",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014,
+      2015
+     ]
+    },
+    {
+     "name": "Natnatee Dokmai",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2013,
+      2015
+     ]
+    },
+    {
+     "name": "Mark Hannan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Michael Mahoney",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Kyle McGuire",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Rob Michaels",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Theo Gutman-Solo",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2013,
+      2014
+     ]
+    },
+    {
+     "name": "Travis Dean",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Robert Jacobs",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Guanmei Liang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Jonathan Burket",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2010,
+      2013
+     ]
+    },
+    {
+     "name": "Peter Chapman",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2009,
+      2012
+     ]
+    },
+    {
+     "name": "Jenny Cha",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Jiamin Chen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Austin DeVinney",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Brittany Harris",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "SangHyung Koo",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Casey Mihaloew",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Michael Weaver",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2010,
+      2011
+     ]
+    },
+    {
+     "name": "Shengxuan (Jerry) Ye",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Muzzammil Zaveri",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2010,
+      2011
+     ]
+    },
+    {
+     "name": "Paul DiOrio",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Richard Hsu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Rachel Lathbury",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Meghan Knoll",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Carly Simpson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Salvatore Guarnieri",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2003,
+      2006
+     ]
+    },
+    {
+     "name": "Michael Peck",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2003,
+      2004
+     ]
+    },
+    {
+     "name": "David Friedman",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Adam Trost",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2001,
+      2002
+     ]
+    },
+    {
+     "name": "Ryan Persaud",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    }
+   ],
+   "notes": "Security Research Group team page (school capture 2026-12-23, imported): graduated PhD, current, visitors, masters and undergraduate alumni. Group-photo captions not listed."
+  },
+  {
+   "pi": "Maite Brandt-Pearce",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.ece.virginia.edu/~optcom/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.ece.virginia.edu/~optcom/people.htm",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "http://www.ece.virginia.edu/~optcom/publications.htm",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20220213212817id_/http://www.ece.virginia.edu/~optcom/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+     "source": "student row source"
+    },
+    {
+     "url": "http://www.ece.virginia.edu:80/faculty/brandt-pearce.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20200128124926id_/http://www.ece.virginia.edu:80/~optcom/people.htm",
+    "sha256": "d5762eedd3ee08bbc2a5b0482aea4dbb0aadb99cf6a66203cf57bcac739c6a25",
+    "quote": "Former Members",
+    "fetched_at": "2026-12-29T14:38:42"
+   },
+   "listed": [
+    {
+     "name": "Zafer Vatansever",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hamid Hosseinianfar",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yuxin Xu",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Abdulmajeed Alenezi",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Emeka Ikpeazu",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sarah Beth Donaire",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jie Lian",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Deepyaman Maiti",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Alex Park",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Sara Davis",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Xu Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Mohammad Noshad",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Yi Tang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Tingjun Xie",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Anup Shrinivasan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Houbing Song",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Ankit Gupta",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Ryan Hinton",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Kirtan Modi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Neda Cvijetic",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Joseph Graham",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Jun He",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Yvan Pointurier",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Michael Baedke",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Bo Xu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Qun Zhang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Norman Adams",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Kumar Peddanarappagari",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Fritz B. Mezger",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Stephen G. Wilson",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "OMCL people page (Wayback 2020, school capture, imported), shared by Brandt-Pearce and S. G. Wilson; no adviser named per student. Eligible here: the tool rejects a scope_hold for this PI (page prints the name as Maïte, sample as Maite); not forced."
+  },
+  {
+   "pi": "Scott T. Acton",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20191204233119id_/https://viva-lab.ece.virginia.edu/pages/currentmember.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20220705122001id_/https://viva-lab.ece.virginia.edu/pages/alumni.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20191205215050id_/https://viva-lab.ece.virginia.edu/pages/alumni.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20220705115244id_/https://viva-lab.ece.virginia.edu/pages/currentmember.html",
+     "source": "student row source"
+    },
+    {
+     "url": "http://www.ece.virginia.edu:80/faculty/acton.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20220705115244id_/https://viva-lab.ece.virginia.edu/pages/currentmember.html",
+    "sha256": "44ffc8a067afd451442d4eed740c0c02c737256e6f0231d32cbfe4b15eb4cf72",
+    "quote": "CURRENT MEMBERS",
+    "fetched_at": "2026-12-29T14:38:43"
+   },
+   "listed": [
+    {
+     "name": "Matthew Korban",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2021
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jie Wang",
+     "role": "graduate student",
+     "section": "current",
+     "years": [
+      2016,
+      2021
+     ]
+    },
+    {
+     "name": "Haoyi Ma",
+     "role": "graduate student",
+     "section": "current",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Tanjin Taher Toma",
+     "role": "graduate student",
+     "section": "current",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Samarth Singh",
+     "role": "graduate student",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Soumee Guha",
+     "role": "graduate student",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Andrea Vaccari",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2014,
+      2017
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Sedat Ozer",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2013,
+      2015
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Qian Sang",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2011,
+      2013
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dipti Mukherjee",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      1999,
+      2002,
+      2013
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Peter Tay",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2006
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinshan Tang",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2001,
+      2004
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alfredo Restrepo",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      1998
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Tiffany Ly",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Nasrin Sadeghzadehyazdi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Nazia Tabassum",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Tamal Batabyal",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Rituparna Sarkar",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Suvadip Mukherjee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Alla Aksel",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Saurav Basu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Rob Janiczek",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Drew Gilliam",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Bing Li",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Jing Cui",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Gang Dong",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Michael Grant",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Nilanjan Ray",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Yongjian Yu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Joe Bosworth",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Wei Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1997
+     ]
+    },
+    {
+     "name": "Aanchal Gupta",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Anoosha Papireddy",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Michael Stuecheli",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Clare Yang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Michael Landau",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Josh Poulin",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Adam Bergeron",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Katherine Outland",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Marija Cvijetic",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Brian O'Dell",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Kirill Orlov",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "John Pickard",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Adam Goobic",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Sridhar Avula",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Kate Weber",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Michael Welser",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Sean Jellish",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Junaid Ahmed",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Badrinarayan Ragunathan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Matthew Burton",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "David Cary",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Zhongxiu Hu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Anthony Wright",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Takashi Koshimizu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "C. Andrew Segall",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1997
+     ]
+    },
+    {
+     "name": "Kelsey Pope",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1997
+     ]
+    },
+    {
+     "name": "Timothy Jackson",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Jerome Landis",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Mark Taiclet",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Darren Tepe",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1996
+     ]
+    },
+    {
+     "name": "Melynda Reed",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1995
+     ]
+    },
+    {
+     "name": "Auapong Yaicharoen",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1995
+     ]
+    }
+   ],
+   "notes": "VIVA current-members and alumni pages (Wayback 2022-07, school captures, imported). Current section is the 2022 roster; strict rule counts it as current. Jie Wang also appears in the MS alumni column.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20220705122001id_/https://viva-lab.ece.virginia.edu/pages/alumni.html",
+     "sha256": "1c75b38b4878469849a5866617344bb8dbdc9a488285223ba419ea35a5c0813c"
+    }
+   ]
+  },
+  {
+   "pi": "Stephen Baek",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.stephenbaek.com",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://stephenbaek.github.io/lab",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://stephenbaek.github.io/publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20260808035843id_/http://stephenbaek.github.io/lab",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240806193140id_/https://stephenbaek.github.io/lab/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://datascience.virginia.edu/people/stephen-baek",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://stephenbaek.github.io/lab/",
+    "sha256": "ee5fa85ac9a1d483067993bb03b0badc599e64f40d30fd72f665a727cc09efb7",
+    "quote": "Graduate Students",
+    "fetched_at": "2026-12-29T02:48:09"
+   },
+   "listed": [
+    {
+     "name": "Xinlun Cheng",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Trevor Reed",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Joseph Choi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Navya Annapareddy",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jason Wang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zoë Gray",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jack Beerman",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Clarence Williams",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Layla Ranjbar",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Habiba Morsy",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tyler Abele",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jinyoung Jeong",
+     "role": "visiting scholar",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Florian Wiesner",
+     "role": "visiting scholar",
+     "section": "alumni",
+     "years": [
+      2025
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Sanghun Choi",
+     "role": "visiting professor",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Shahab Azarfar",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2023,
+      2025
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Phong C.H. Nguyen",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2021,
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Mohammad Shafkat Islam",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2021,
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dominik O. Mattioli",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jerome Charton",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2019,
+      2021
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Nima Hamidi Ghalehjegh",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Negin Moghadasi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Venous Roshdibenam",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ]
+    },
+    {
+     "name": "Yusen (Forest) He",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017,
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Zhiyu Sun",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016,
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Bingzhe Chen",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024,
+      2025
+     ]
+    },
+    {
+     "name": "Sehyun Chun",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018,
+      2021
+     ]
+    },
+    {
+     "name": "Jessica Shull",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018,
+      2021
+     ]
+    },
+    {
+     "name": "Benjamin Perlson",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016,
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Zachary Nolte",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015,
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Samuel S. Mate",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school"
+    }
+   ],
+   "notes": "Lab page (Team + Alumni). UVA start 2021 (about page: \"In 2021, I joined the University of Virginia\"); alumni periods ending before 2021 are Iowa-era, outside_school without same-line proof. 2018-2021 entries left eligible.",
+   "extra_pages": [
+    {
+     "url": "https://stephenbaek.github.io/about/",
+     "sha256": "c515d3d43a89b756bcd0a552cec7083a540ebdd6e4582e816cfb8c2501744766"
+    }
+   ]
+  },
+  {
+   "pi": "Wajih Ul Hassan",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.virginia.edu/~hur7wv/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20241108013942id_/https://dartlab.org/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250807175743id_/https://dartlab.org/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://dartlab.org/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://engineering.virginia.edu/faculty/wajih-ul-hassan",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://dartlab.org/team/",
+    "sha256": "753418ad6f476611954f33e22e84c4702a72caf60b3669ef38481f00998f061f",
+    "quote": "Current Students & Collaborators",
+    "fetched_at": "2026-12-29T14:38:45"
+   },
+   "listed": [
+    {
+     "name": "Muhammad Shoaib",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Rui Zhao",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Saleha Muzammil",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sasha Morgan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Katz Yan",
+     "role": "graduate researcher",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kelly Farran",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shehab Salem",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tyler Qiu",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shaunak Dogra",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Austin Song",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ishmam Abtahi",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Michael Kent",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Talha Hameed",
+     "role": "external collaborator",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Mughees Ur Rehman",
+     "role": "external collaborator",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Terrance Luangrath",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathan Koh",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mitchell Hong",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rahul Ramesh Reddy",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jason Mensah-Homiah",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Matthew Beck",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Mati Ur Rehman",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Anne Zhang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Sheharyar Khalid",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Rhys Fonville",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Briana Nabriat",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Leojai Hibbert",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Lavanya Krishna",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Qi Liu",
+     "role": "visiting",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Elliot Hong",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Ria Singh",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Aleeza Khan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Amudhan Selvam",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Ivy Watson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jessica Choi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Katherine Gabriel",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sebastian Wiktorowicz",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ekamjot Singh",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Cyrus Collins",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Navraj Singh",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jamar Oldacre",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sharon Biju",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Josh Tomiak",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jinghan Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aaron Li",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vincent Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sherry Zhao",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vishal Kamalakrishnan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wentao Chen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Flavien Moise",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Santino Martella",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tommy Qu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alex Suh",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Samyu Krishnasamy",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "DART Lab team page (school capture 2026-12-23, imported)."
+  },
+  {
+   "pi": "William T. Scherer",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20160102220707id_/http://finance.sys.virginia.edu/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "http://www.sys.virginia.edu:80/william-t-scherer.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20160102220707id_/http://finance.sys.virginia.edu:80/people/",
+    "sha256": "97217de0cc0c58c1394914ddc3891a152a1147206721898e505714618648062f",
+    "quote": "Graduate Students",
+    "fetched_at": "2026-12-28T22:30:08"
+   },
+   "listed": [
+    {
+     "name": "Matthew Burkett",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Faraz Dadgostari",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Roy Hayes",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Andrew Todd",
+     "role": "graduate student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Matt Olfat",
+     "role": "alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mark Paddrick",
+     "role": "alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Steve Yang",
+     "role": "alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Peter Beling",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Financial Decision Engineering people page (Wayback 2016). Shared by Beling and Scherer as \"Faculty Advisors\", no adviser per student; no professor title on the page, so no scope_hold possible. Stale 2016 current section counted."
+  },
+  {
+   "pi": "Yonghwi Kwon",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://yonghwi-kwon.github.io/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://yonghwi-kwon.github.io/#team",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://yonghwi-kwon.github.io/#publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20231210130738id_/https://www.cs.virginia.edu/~yk2bb/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://yonghwi-kwon.github.io/",
+    "sha256": "a3675b0be59a439ab740ce8fa31a6754f8e83cc0cca2c64750fab44f5009d296",
+    "quote": "Former Students",
+    "fetched_at": "2026-12-29T14:38:46"
+   },
+   "listed": [
+    {
+     "name": "Kyungchan Lim",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jiacheng Li",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yonghwi-kwon.github.io/",
+      "sha256": "a3675b0be59a439ab740ce8fa31a6754f8e83cc0cca2c64750fab44f5009d296",
+      "quote": "Jiacheng Li (UMD, PhD, Fall 2024~), focusing on Software Security/CPS Security (Testing/Decompilation)",
+      "school": "UMD"
+     }
+    },
+    {
+     "name": "Andrew Kim",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yonghwi-kwon.github.io/",
+      "sha256": "a3675b0be59a439ab740ce8fa31a6754f8e83cc0cca2c64750fab44f5009d296",
+      "quote": "Andrew Kim (UMD, Master, Fall 2025~), focusing on Software Security/Programming Languages",
+      "school": "UMD"
+     }
+    },
+    {
+     "name": "Min-gyoung Ban",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yonghwi-kwon.github.io/",
+      "sha256": "a3675b0be59a439ab740ce8fa31a6754f8e83cc0cca2c64750fab44f5009d296",
+      "quote": "Min-gyoung Ban (UMD, PhD, Fall 2026~), focusing on Systems/Software Security",
+      "school": "UMD"
+     }
+    },
+    {
+     "name": "Anna Filyurina",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yonghwi-kwon.github.io/",
+      "sha256": "a3675b0be59a439ab740ce8fa31a6754f8e83cc0cca2c64750fab44f5009d296",
+      "quote": "Anna Filyurina (UMD, PhD, Fall 2026~), focusing on Systems/Software Security",
+      "school": "UMD"
+     }
+    },
+    {
+     "name": "Xavier Francois",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yonghwi-kwon.github.io/",
+      "sha256": "a3675b0be59a439ab740ce8fa31a6754f8e83cc0cca2c64750fab44f5009d296",
+      "quote": "Xavier Francois (UMD, Undergraduate, Fall 2024~), focusing on Software Security",
+      "school": "UMD"
+     }
+    },
+    {
+     "name": "Mikias Kelela",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yonghwi-kwon.github.io/",
+      "sha256": "a3675b0be59a439ab740ce8fa31a6754f8e83cc0cca2c64750fab44f5009d296",
+      "quote": "Mikias Kelela (UMD, Undergraduate, Summer 2025~), focusing on Software Security",
+      "school": "UMD"
+     }
+    },
+    {
+     "name": "Ali Ahad",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Erin Avllazagaj",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://yonghwi-kwon.github.io/",
+      "sha256": "a3675b0be59a439ab740ce8fa31a6754f8e83cc0cca2c64750fab44f5009d296",
+      "quote": "Erin Avllazagaj (PhD 2024, UMD, Co-advised with Prof. Tudor Dumitraș) [USENIX'21, USENIX'24 ]",
+      "school": "UMD"
+     }
+    },
+    {
+     "name": "Chijung Jung",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "JiHo Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Bora Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Sungjin Yi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ]
+    },
+    {
+     "name": "Abbas Naderi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jake Smith",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jack McDowell",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Calvin Krist",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rajiv Sarvepalli",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Haoxiang Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Homepage Team section (school capture 2026-12-03, imported; now UMD). UMD-placed names outside_school with same-line proof. JUDGEMENT: Ali Ahad (PhD 2026, UMD) left eligible, he was a UVA student of Kwon. UVA-period cs.virginia.edu page is blocked."
+  }
+ ],
+ "filled_by": "claude-s3-all-1219-filler-uva (Claude Sonnet), 2026-12-29",
+ "signoff": {
+  "reviewer": "claude-s3-all-1219-reviewer-uva",
+  "date": "2026-12-29",
+  "note": "Fresh review of all 30 entries against stored captures; no entry changed. Checked: readable pages and rosters; unverifiable PIs against school, lab-audit and recall capture stores (lab-audit copies of blocked hosts are Wayback and not used). OMCL: the tool accepts pi_attribution_unproven for S. G. Wilson and refuses it for Brandt-Pearce (spelling of the printed name vs the sample name); left as the tool decides (both held: R1 .935, U .533, R2 .661; neither: R1 .906, U .467, R2 .861). Yan Long, Ray, Weimer, Dwarkadas stay readable: each page is a dated or current member list, so no reason class fits; as unverifiable they would give U .633 (above .60), R1 .918, R2 .673. shelat: no same-line or start-year proof for Kreuter, Kondi, Lee, Tyner; left eligible. Ahad left eligible (parenthesis names the degree school; recorded as a UVA-period student). Kautz: no captured UVA start year; the 2016-2021 exclusions rest on his 2018-2022 NSF statement (if eligible: R1 .915). Evans 2017 group-photo caption names not listed (no role or section; with them R1 .915)."
+ }
+}
