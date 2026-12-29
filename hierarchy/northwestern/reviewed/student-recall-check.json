@@ -1,0 +1,6403 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "northwestern",
+ "drawn_at": "2026-12-29T01:20:48Z",
+ "drawn_by": "",
+ "seed": 629522842,
+ "binds": {
+  "students.json": "000f9f4e3df81edbe5ad50ad9b8b0166b01552fb056f2e5726c298f16cde8727",
+  "pis.json#stage6": "9e9aacb69154e240ff2b1c125ba173c29a0c8b6613cddb83befe734ded6b3932"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 24,
+  "1-2": 10,
+  "3+": 96
+ },
+ "picked": {
+  "0": 10,
+  "1-2": 10,
+  "3+": 10
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Abel N. Kho",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20240116095244/https://www.feinberg.northwestern.edu/sites/chip/about-us/faculty-students-and-staff/index.html",
+    "sha256": "c3032f810a16dfba9696e034580de4ee62b6245c40be6794ccd6647591074b1d",
+    "quote": "Students, Post Docs, and Fellows",
+    "fetched_at": "2026-12-28T20:34:11"
+   },
+   "listed": [
+    {
+     "name": "Abel Kho",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Theresa Walunas",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Faraz Ahmad",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Al'ona Furmanchuk",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "David Liebovitz",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yuan Luo",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Gigi Dawood",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Noah Forrest",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Steven Tran",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yuyang Yang",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Jiancheng Ye",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jennifer Bannon",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Rick Chagnon",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Anh Hien Chung",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Nick Easton",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Lacey Gleason",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jennifer Heinrich",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Kiera Martin",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Vesna Mitrovic",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Mercedes Nodal",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Andrea VanderLaan",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ricky Watson",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Eva Winckler",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "CHIP center Faculty/Students/Staff page; live URL now redirects to the Feinberg AI institute section (not followed), so Wayback 2024-01. Forrest and Yang name another primary mentor; Ye names no mentor (left eligible: faculty quotes there do not fit the scope_hold form). Center-wide page, not a personal lab page."
+  },
+  {
+   "pi": "Chris Riesbeck",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.northwestern.edu/~riesbeck/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://users.cs.northwestern.edu/~riesbeck/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/riesbeck-chris.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Homepage and For Students page (both captured) list no students; school profile links no lab page."
+  },
+  {
+   "pi": "Dongning Guo",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://commnet.eecs.northwestern.edu/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://sites.northwestern.edu/commnet/people/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/guo-dongning.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.northwestern.edu/commnet/people/",
+    "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+    "quote": "Communications and Networking Laboratory",
+    "fetched_at": "2026-12-28T20:22:37"
+   },
+   "listed": [
+    {
+     "name": "Michael Honig",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Randall Berry",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dongning Guo",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Ermin Wei",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Igor Kadota",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Abraham Haddad",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Chung-Chieh Lee",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Federico Bobbio",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Sergio A. Dorado-Rojas",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Swaroop Gopalam",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Henry Abrahamson",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Henry Abrahamson Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Henry Abrahamson Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Shujie Cao",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Shujie Cao Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Shujie Cao Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yueqi Chen",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yueqi Chen Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yueqi Chen Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Kayla Comer English",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Kayla Comer English Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Kayla Comer English Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Neel Dhulipala",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Neel Dhulipala Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Neel Dhulipala Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Martial Felix",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Martial Felix Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Martial Felix Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Mehmetcan Gok",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Mehmetcan Gok Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Mehmetcan Gok Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Robert Hayek",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Robert Hayek Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Robert Hayek Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yanzhi Li",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yanzhi Li Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yanzhi Li Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yunai Li",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yunai Li Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yunai Li Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yaxuan Liu",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yaxuan Liu Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yaxuan Liu Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Arman Mollakhani",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Arman Mollakhani Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Arman Mollakhani Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Phil Kangle Mu",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Phil Kangle Mu Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Phil Kangle Mu Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pawan Poojary",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Pawan Poojary Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Pawan Poojary Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Zhenyu Sun",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Zhenyu Sun Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Zhenyu Sun Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Zongyun Xie",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Zongyun Xie Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Zongyun Xie Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Lihui Yi",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Lihui Yi Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Lihui Yi Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yiming Zhang",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yiming Zhang Ph.D. Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yiming Zhang Ph.D. Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yue Cui",
+     "role": "visitor",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yue Cui Visiting Student. Ph.D. Student in CS from the City University of Hong Kong."
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yue Cui Visiting Student. Ph.D. Student in CS from the City University of Hong Kong."
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Ph.D. Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Tanay Kale",
+     "role": "ms",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Tanay Kale Master’s Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Tanay Kale Master’s Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Master Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Zhiyi Wang",
+     "role": "ms",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Zhiyi Wang Master’s Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Zhiyi Wang Master’s Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Master Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Yubo Zhang",
+     "role": "visitor",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yubo Zhang Visiting Student. Received his M.S. in EE from Northwestern University."
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Yubo Zhang Visiting Student. Received his M.S. in EE from Northwestern University."
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Master Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pedro Lustosa",
+     "role": "visitor",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Pedro Lustosa Visiting Student."
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Pedro Lustosa Visiting Student."
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Undergraduate Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Lily Liu",
+     "role": "undergrad",
+     "section": "current",
+     "years": [],
+     "scope_hold": {
+      "reason": "pi_attribution_unproven",
+      "pi": "Dongning Guo",
+      "note": "Shared CommNet Lab roster (several faculty); no adviser is named for this person.",
+      "source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Lily Liu Undergraduate Student"
+      },
+      "role_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Lily Liu Undergraduate Student"
+      },
+      "context_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Faculty Michael Honig Professor of Electrical and Computer Engineering AT&T Research Professor View Profile Randall Berry Chair and Professor of Electrical and Computer Engineering John A. Dever Professor of Electrical and Computer Engineering View Profile Dongning Guo Professor of Electrical and Computer Engineering and (by courtesy) Computer Science"
+      },
+      "time_source": {
+       "url": "https://sites.northwestern.edu/commnet/people/",
+       "sha256": "1abf33a5a270f2db833c3ae3e2b6448f0aa19b8718f378e147a16e552508dd74",
+       "quote": "Undergraduate Students",
+       "kind": "current_section",
+       "year": 2026
+      },
+      "faculty": [
+       {
+        "name": "Michael Honig",
+        "quote": "Michael Honig Professor of Electrical and Computer Engineering"
+       },
+       {
+        "name": "Dongning Guo",
+        "quote": "Dongning Guo Professor of Electrical and Computer Engineering"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Kalyan Cherukuri",
+     "role": "highschool",
+     "section": "current",
+     "years": [],
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Chandra R. Murthy",
+     "role": "faculty",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ningning Ding",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Cuneyd Ozturk",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Abdurrahman Fouda",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lina Liu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Xiaochun Niu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zhuoyi Zhao",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Grant Griffin",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ankit Walishetti",
+     "role": "highschool",
+     "section": "alumni",
+     "years": [],
+     "exclude": "rotation_or_highschool"
+    }
+   ],
+   "notes": "Guo homepage lists no students and links only CommNet; CommNet people page is shared by several faculty and names no advisers, so current members carry pi_attribution_unproven holds."
+  },
+  {
+   "pi": "Ilya Morozov",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://sites.google.com/stanford.edu/imorozov",
+     "source": "audit lab_page.lab_site"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Stanford Google site moved to sites.google.com/view/imorozov: no students listed; CV is on github.com, robots refused."
+  },
+  {
+   "pi": "Jennifer Cutler",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.kellogg.northwestern.edu/faculty/directory/cutler_jennifer.aspx",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "Kellogg faculty profile 404 on every URL tried (.aspx, bare, slash, academics-research); web search found no personal site."
+  },
+  {
+   "pi": "Matthew C. Tresch",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "sralab.org Tresch Neuromechanics people page captured: lists only the PI; no students; search found no other lab page."
+  },
+  {
+   "pi": "Mohammad Hosseini",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "No lab page; Galter library profile 404; search found only profiles."
+  },
+  {
+   "pi": "Noelle I Samia",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://osf.io/pd6kz/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://statistics.northwestern.edu/people/faculty/noelle-samia.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Statistics profile has no member list and no lab site (osf.io link is a preregistration)."
+  },
+  {
+   "pi": "Sidhanth Mohanty",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/mohanty-sidhanth.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Homepage sidhanthm.com (captured) lists no students."
+  },
+  {
+   "pi": "Wenxin Jiang",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://statistics.northwestern.edu/people/faculty/wenxin-jiang.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Statistics profile only; no lab site or students section."
+  },
+  {
+   "pi": "Andrew Crotty",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/crotty-andrew.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "School profile links no site; Brown-hosted homepage lists no students; department PhD directory is not a PI list."
+  },
+  {
+   "pi": "Annie Liang",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.anniehliang.com/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20230923135851id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sites.northwestern.edu/andreiiakovlev/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://economics.northwestern.edu/people/directory/annie-liang.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "anniehliang.com home and CV list no students."
+  },
+  {
+   "pi": "Benjamin Golub",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://bengolub.net/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://bengolub.net/#published_papers",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://theory.cs.northwestern.edu/students/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://economics.northwestern.edu/people/directory/ben-golub.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://bengolub.net/wp-content/uploads/2022/06/golub_cv-1.pdf",
+    "sha256": "7a2df8a14975dd64cf82dd45e086659fd3bf73008a78a26a3c35484552dcf560",
+    "quote": "In progress:",
+    "fetched_at": "2026-12-28T20:26:02"
+   },
+   "listed": [
+    {
+     "name": "Mauricio Fernandez Duque",
+     "role": "postdoc",
+     "section": "other",
+     "years": [
+      2016,
+      2018
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Boli Xu",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022,
+      2023
+     ]
+    },
+    {
+     "name": "Chaofeng Wu",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Anant Shah",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Vasu Chaudhary",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Gaoyang Cai",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Shallabh Tiwari",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Eduard Talamas",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://bengolub.net/wp-content/uploads/2022/06/golub_cv-1.pdf",
+      "sha256": "7a2df8a14975dd64cf82dd45e086659fd3bf73008a78a26a3c35484552dcf560",
+      "quote": "Eduard Talamas, University of Pennsylvania (2017–2018). Placement: Assistant Professor,",
+      "school": "University of Pennsylvania"
+     }
+    },
+    {
+     "name": "Evan Sadler",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014,
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://bengolub.net/wp-content/uploads/2022/06/golub_cv-1.pdf",
+      "sha256": "7a2df8a14975dd64cf82dd45e086659fd3bf73008a78a26a3c35484552dcf560",
+      "quote": "Evan Sadler, Harvard (2014–2017). Placement: Assistant Professor, Columbia.",
+      "school": "Harvard"
+     }
+    },
+    {
+     "name": "Zoë Hitzig",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018,
+      2023
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Chang Liu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018,
+      2023
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yixi Jiang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019,
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Krishna Dasaratha",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015,
+      2021
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Nir Hak",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016,
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Kevin He",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016,
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ryota Ijiima",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013,
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Rithvik Rao",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://bengolub.net/wp-content/uploads/2022/06/golub_cv-1.pdf",
+      "sha256": "7a2df8a14975dd64cf82dd45e086659fd3bf73008a78a26a3c35484552dcf560",
+      "quote": "Senior Thesis Harvard: Rithvik Rao (2021-22), Katherine Deng (2020–21, winner of Hoopes Prize for",
+      "school": "Harvard"
+     }
+    },
+    {
+     "name": "Katherine Deng",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://bengolub.net/wp-content/uploads/2022/06/golub_cv-1.pdf",
+      "sha256": "7a2df8a14975dd64cf82dd45e086659fd3bf73008a78a26a3c35484552dcf560",
+      "quote": "Senior Thesis Harvard: Rithvik Rao (2021-22), Katherine Deng (2020–21, winner of Hoopes Prize for",
+      "school": "Harvard"
+     }
+    },
+    {
+     "name": "Hellary Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yan Che",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2014,
+      2015
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Kristen Shim",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Kate Steinman",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school"
+    }
+   ],
+   "notes": "CV (dated 2025-09) linked from bengolub.net, Advising section. CV gives NU appointment from 01/2021; students under the Harvard/Penn headings excluded outside_school. Homepage itself lists no students."
+  },
+  {
+   "pi": "Douglas Downey",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.northwestern.edu/~ddowney/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://users.cs.northwestern.edu/~ddowney/students.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://users.cs.northwestern.edu/~ddowney/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20231003203355id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221129184214id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/downey-douglas.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://users.cs.northwestern.edu/~ddowney/students.html",
+    "sha256": "b09ddeb34d9ed3d09963b74087c828ecdc05d2df9c1647d720615e042acd130c",
+    "quote": "Current PhD Students",
+    "fetched_at": "2026-12-28T20:22:50"
+   },
+   "listed": [
+    {
+     "name": "Chris Coleman",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mike D'Arcy",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yi Yang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chandra Sekhar Bhagavatula",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thanapon Noraset",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Lucas",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yiben Yang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mohammed Alam",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zheng Yuan",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ruimin Zhu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "David Demeter",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Personal students page; alumni undated."
+  },
+  {
+   "pi": "Kaylee Payne Kruzan",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.preventivemedicine.northwestern.edu/Divisions/behavioral-medicine/kruzan-lab.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.kayleekruzan.com/_files/ugd/5766b8_9fb93aad34fc4e17bc3ee133a7d3ef5a.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.kayleekruzan.com/_files/ugd/5766b8_9fb93aad34fc4e17bc3ee133a7d3ef5a.pdf",
+    "sha256": "04b8bd01fd5f3765bd8e4078b4b20220a893d79cef782896dbf129bf702f8128",
+    "quote": "TEACHING AND MENTORING",
+    "fetched_at": "2026-12-28T20:30:01"
+   },
+   "listed": [
+    {
+     "name": "Connie Chau",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Eva Hentges",
+     "role": "ms",
+     "section": "other",
+     "years": [
+      2023,
+      2024
+     ]
+    },
+    {
+     "name": "Elizabeth Adkins",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2025
+     ],
+     "exclude": "co_advised_elsewhere"
+    }
+   ],
+   "notes": "Feinberg Kruzan Lab page has no member list; used CV (updated June 2025) mentoring section. Adkins is a committee membership only."
+  },
+  {
+   "pi": "Lee A. D. Cooper",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20211203040026id_/https://www.pathdata.io/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20231210134321/https://www.pathdata.io/",
+    "sha256": "c3cd456a3ba368558bd40c7791be9a21a4c9ecd40c6a223512f78aefe212204b",
+    "quote": "MD/PhD Program, Northwestern",
+    "fetched_at": "2026-12-28T20:31:27"
+   },
+   "listed": [
+    {
+     "name": "Lee Cooper",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Jeffrey Goldstein",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Mohamed Tageldin",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Bilal Naved",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Pooya Mobadersany",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Safoora Yousefi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Saumya Gurbani",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ramraj Chandradevan",
+     "role": "other",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sanghoon Lee",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yue Hou",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jianpeng Xu",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Matt Reyna",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "pathdata.io is now parked (domain for sale); Wayback 2023-12 People section (same content as 2021-12). Stale. Tageldin is printed as PhD Candidate, Emory."
+  },
+  {
+   "pi": "Michael Honig",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://commnet.eecs.northwestern.edu/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://sites.northwestern.edu/commnet/people/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://ar.mccormick.northwestern.edu/services/profiles/329/curriculum_vitae",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/honig-michael.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://users.ece.northwestern.edu/~mh/students.html",
+    "sha256": "4f9410fbd2fdaef07f197982bac2e9246477191257da3d5617eda00dcb512126",
+    "quote": "Former Ph.D. Students",
+    "fetched_at": "2026-12-28T20:26:50"
+   },
+   "listed": [
+    {
+     "name": "Hao Zhou",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Khalid Zeineddine",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Cheng Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Binnan Zhuang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Changxin Shi",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Minguang Xu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jieying Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Manish Agarwal",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Junjik Bae",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wiroonsak Santipach",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jianwei Huang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yakun Sun",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Peijuan Liu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chi Zhou",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Weimin Xiao",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wayne Phoel",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gowri Rajappan",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rapeepat Ratasuk",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joon Bae Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Eyal Beigman",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jarkko Kaleva",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alexander Krebs",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Thanh Nguyen",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "David Schmidt",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Maximilian Riemensberger",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Francisco Rubio",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Daniel Ryan",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Matthew Peacock",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yalin Sagduyu",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Hongxia Shen",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Graeme Woodward",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Personal Students page (last modified 2008: stale, but \"Students\" is its current section). Shared CommNet page (other host, many current students, no advisers) not used here. \"Former Post-docs and Visiting Students\" is a mixed heading, all marked not_a_student and undated."
+  },
+  {
+   "pi": "Randy Freeman",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.eecs.northwestern.edu/~freeman/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://robotics.northwestern.edu/people/alumni.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/freeman-randy.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://ar.mccormick.northwestern.edu/services/profiles/318/curriculum_vitae",
+    "sha256": "78a8291cf051c9d2399ac1b5f93c2dad92aa9ce2602cc800234b79a6cdb2f0e4",
+    "quote": "GRADUATE STUDENT SUPERVISION:",
+    "fetched_at": "2026-12-28T20:26:52"
+   },
+   "listed": [
+    {
+     "name": "Matthew Elwin",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Bryan Van Scoy",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Bo Guan",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Teke Xu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Taeho Kang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Anvesh Tanuku",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Joshua Lawrence",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Wei Tong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Nazirah Mohd",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Thomas Nelson",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Michael Hwang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Peng Yang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Zhenglu Wu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Anna Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Reto Duss",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Vincent Rawls",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Brian Miller",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Adrian Jost",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Marcel Strebel",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Matthias Holenweg",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    }
+   ],
+   "notes": "Homepage has no member list; CV linked from the school profile, supervision section (ends 2017)."
+  },
+  {
+   "pi": "Russell Joseph",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.eecs.northwestern.edu/~rjoseph/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.eecs.northwestern.edu/~rjoseph/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20230923135851id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/joseph-russ.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Homepage and projects page list no students; school profile has no CV or lab page."
+  },
+  {
+   "pi": "Seda Ogrenci",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://www.eecs.northwestern.edu/~seda/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.eecs.northwestern.edu/~seda/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://eecs.northwestern.edu/~memik/cv.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.eecs.northwestern.edu/~memik/cv.htm",
+     "source": "student row source"
+    },
+    {
+     "url": "http://www.eecs.northwestern.edu/~seda/cv.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/ogrenci-seda.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://www.eecs.northwestern.edu/~seda/",
+    "sha256": "5178136e110f9c39bf8644feb088bd80ca765f30756eb812316d2fdba75268a2",
+    "quote": "Current PhD Student",
+    "fetched_at": "2026-12-28T20:25:40"
+   },
+   "listed": [
+    {
+     "name": "Dawei Li",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Kaicheng Zhang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Siddhartha Joshi",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Yingyi Luo",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2015
+     ]
+    }
+   ],
+   "notes": "Homepage lab members section; stale (start years 2011-2015) but headed current. CV on same host lists the same four.",
+   "extra_pages": [
+    {
+     "url": "http://www.eecs.northwestern.edu/~seda/cv.pdf",
+     "sha256": "64924fceade0c93ddb8937dc86e33706865bcdd8a0355f7e644cd39e38c53f40"
+    }
+   ]
+  },
+  {
+   "pi": "Ann Kennedy",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.scripps.edu/faculty/kennedy/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://680470e4-077c-4cf8-9f88-73005a013b53.usrfiles.com/ugd/680470_26509b7d57fe43eebf94b794f783582a.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://680470e4-077c-4cf8-9f88-73005a013b53.usrfiles.com/ugd/680470_26509b7d57fe43eebf94b794f783582a.pdf",
+    "sha256": "59dee06e529cbd052f8f107f78700f179e670ca7bba40f11a42a3da28954ab16",
+    "quote": "Mentorship",
+    "fetched_at": "2026-12-28T20:30:00"
+   },
+   "listed": [
+    {
+     "name": "Amadeus Maes",
+     "role": "postdoc",
+     "section": "other",
+     "years": [
+      2022
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Richard Gast",
+     "role": "postdoc",
+     "section": "other",
+     "years": [
+      2022
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Arin Pamucku",
+     "role": "postdoc",
+     "section": "other",
+     "years": [
+      2021,
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ryan Lu",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Sebastian Malagon-Perez",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Ruize Yang",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Mark Agrios",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Nai-Hsing Yeh",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Melissa Fajardo",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Zachary Jessen",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2022
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Natalie Koh",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2021
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Jennifer Sun",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Sam Minkowicz",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Sherry An",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2024
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Alec Lei",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Qiaohan Yang",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Isabelle Rieth",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2023
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Peter Salvino",
+     "role": "phd",
+     "section": "other",
+     "years": [
+      2022
+     ],
+     "exclude": "co_advised_elsewhere"
+    },
+    {
+     "name": "Andrew Ulmer",
+     "role": "staff",
+     "section": "other",
+     "years": [
+      2020,
+      2022
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Charlene Kim",
+     "role": "staff",
+     "section": "other",
+     "years": [
+      2018,
+      2019
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Lauren Hyoseo Yoon",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2022,
+      2024
+     ]
+    },
+    {
+     "name": "Megan Tjandrasuwita",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2020,
+      2022
+     ]
+    },
+    {
+     "name": "James Deacon",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Iman Wahle",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2017,
+      2020
+     ]
+    },
+    {
+     "name": "Aya Jishi",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2018,
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jalani Williams",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2017,
+      2019
+     ],
+     "exclude": "outside_school"
+    }
+   ],
+   "notes": "PI left NU in 2024 (now Scripps); lab site people URL 404. CV (linked as student row source) Mentorship section; CV gives NU appointment from 2020, so names dated wholly before 2020 excluded. Committee-only names co_advised_elsewhere."
+  },
+  {
+   "pi": "Eleanor O'Rourke",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.eleanorourke.com",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.eleanorourke.com/students.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "http://www.eleanorourke.com/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "http://www.eleanorourke.com/CV.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221129184214id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231003203355id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/orourke-eleanor.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://www.eleanorourke.com/students.html",
+    "sha256": "9eafca93dc9d00ad347a09630f0383ba6c710eb9b3d24a690be50e4c56bd2e31",
+    "quote": "Current Ph.D. Students",
+    "fetched_at": "2026-12-28T20:24:04"
+   },
+   "listed": [
+    {
+     "name": "Melissa Chen",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gobi Dasu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kristin Fasiang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ayse Hunt",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mora Labisi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yinmiao Li",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Caryn Tran",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Stephanie Rissmiller",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kathryn Cunningham",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jamie Gorson",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Garrett Hedman",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Harrison Kwik",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nicholas LaGrassa",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Grace Alexander",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Cooper Barth",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sehmon Burnam",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Victoria Cabales",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ankita Chowdry",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Megan Conlon",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ella Cutler",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jonathan Dai",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Anna Deng",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Armaan Dhingra",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andrew Finke",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kalli Gaggos",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Cindy Hu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Salome Kariuki",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "David Latimore",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Elise Lee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Suzy Lee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sarah Lim",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Maggie Lou",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Allison Lu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nneoma Oradiegwu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Patrice Power",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ava Robinson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Armaan Shah",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Josh Shi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Morgan Walker",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Maxine Whitely",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dani Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lily Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daniel Zhu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Personal students page; alumni undated."
+  },
+  {
+   "pi": "Izzy Grosof",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://ar.mccormick.northwestern.edu/services/profiles/3958/curriculum_vitae",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/grosof-isaac.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://ar.mccormick.northwestern.edu/services/profiles/3958/curriculum_vitae",
+    "sha256": "ce95ab5a002b4dea4e653b850230438480e477f0172bc6ea5c5a53e7291da0e9",
+    "quote": "ADVISING",
+    "fetched_at": "2026-12-28T20:27:02"
+   },
+   "listed": [
+    {
+     "name": "Ziyuan Wang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Cameron Curtis",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Heyuan Yao",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yanis Zain",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jay Kowalik",
+     "role": "undergrad",
+     "section": "other",
+     "years": [
+      2025
+     ]
+    }
+   ],
+   "notes": "Personal site (isaacg1.github.io) robots names AI agents: not used. CV linked from the school profile, Advising section."
+  },
+  {
+   "pi": "Larry Birnbaum",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20221129184214id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231003203355id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/birnbaum-larry.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://ar.mccormick.northwestern.edu/services/profiles/399/curriculum_vitae",
+    "sha256": "42e339f3b6036f66f69a7dfbbd36765f4281a37c892511dbfd93a43bdf7e40c2",
+    "quote": "Doctoral students",
+    "fetched_at": "2026-12-28T20:26:57"
+   },
+   "listed": [
+    {
+     "name": "Bruce Krulwich",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1993
+     ]
+    },
+    {
+     "name": "Matthew Brand",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1994
+     ]
+    },
+    {
+     "name": "Michael Freed",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Christopher Johnson",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Sanjay Sood",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Earl Wagner",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Jiahui Liu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Francisco Iacobelli",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Patrick McNally",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Shawn O’Banion",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Miriam Boon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jason Cohn",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Victor Bursztyn",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "No own lab page (C3 Lab people page is Hammond's and does not list him). CV doctoral students list; the three \"Current student\" entries look stale but are printed as current."
+  },
+  {
+   "pi": "Leslie A. DeChurch",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://atlas.northwestern.edu/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://atlas.northwestern.edu/our-team/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://atlas.northwestern.edu/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20191017052159id_/https://atlas.northwestern.edu/our-team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20201204112333id_/https://atlas.northwestern.edu/our-team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20220925114242id_/https://atlas.northwestern.edu/our-team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://atlas.northwestern.edu/atlas-alumni/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20211020080711id_/https://atlas.northwestern.edu/undergraduate-research-team/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://atlas.northwestern.edu/our-team/",
+    "sha256": "b1a4ada4eeb8f6c51dee206b3d827b96f2fee9b5a348b855ac7a44b7437cd5a6",
+    "quote": "ATLAS PhD Students",
+    "fetched_at": "2026-12-28T20:24:12"
+   },
+   "listed": [
+    {
+     "name": "Amelia Emery",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2027
+     ]
+    },
+    {
+     "name": "Lucy Rubin",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Aidan Einhorn",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Luna Xu",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Kyra Doherty",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2027
+     ]
+    },
+    {
+     "name": "Jonathan Wu",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Eva Offutt",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jay Jeon",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Kim Nguyen",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Ainsley Lauer",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Thomas Langford",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Louise Oh",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Cindy Wu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Ruby Chao",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Emily Park",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jaelyn Egan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Wilson Ting",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Seora Kim",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "James Cavanaugh-Gialloreto",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Zayn Elmasry",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Emma Rosenbaum",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Ariel Gordon",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Charlotte Cagliostro",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Ximena Munoz",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Fumika Hoshi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Carli Kelley",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Sherry Xue",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Tano Barendsen-Rossi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Mackenzie Matheson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Amanda Han",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Maxwell Johnson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Rachel McCardell",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Shannon Lackey",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Kaitlyn Margolis",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "McKenzie Wood",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Gwyn Hodges",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Shea Christian",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Valerie Gruest",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Andrea Albanez",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Victoria Linner",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Alexa Harris",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Alina Lungeanu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lindsay Larson",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ilya Gokhman",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Ashley Niler",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Gabriel Plummer",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Alexandra Harris-Watson",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Kathryn Dalrymple Narciso",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Benjamin Jones",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Joe McDonald",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Raquel Asencio",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Dorothy Carter",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Amy Wax",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Peter Seely",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Miliani Jimenez-Rodriguez",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Toshio Murase",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Michael T. Braun",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "ATLAS our-team, undergraduate team and alumni pages. Alumni whose PhD is printed from Georgia Tech / UCF / Georgia (PI's earlier lab) excluded outside_school (name and school on separate lines, so no same-line proof).",
+   "extra_pages": [
+    {
+     "url": "https://atlas.northwestern.edu/undergraduate-research-team/",
+     "sha256": "49932690c9a77ce84fa27784ffb1a4af5d70607611e91be3e6bce2c0ebf56216"
+    },
+    {
+     "url": "https://atlas.northwestern.edu/atlas-alumni/",
+     "sha256": "5550ad442bc7ff61be382897c6ca94b6cad7e4f6d7e3293398f310b4a071e2d2"
+    }
+   ]
+  },
+  {
+   "pi": "Marcelo Worsley",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://marceloworsley.com/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://tiilt.northwestern.edu/people/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://tiilt.northwestern.edu/papers/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20191222235920id_/https://tiilt.northwestern.edu/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20210117124238id_/https://tiilt.northwestern.edu/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20241008182903id_/https://tiilt.northwestern.edu/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20230923135851id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://tiilt.northwestern.edu/people/",
+    "sha256": "6bebb4d481ec47f823cd8e6610e1969e2a7f530fe5a64706d11b568d523a189c",
+    "quote": "Graduate Students",
+    "fetched_at": "2026-12-28T20:24:13"
+   },
+   "listed": [
+    {
+     "name": "Marcelo Worsley",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Bookyung Shin",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Di Wu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Maryam Azmandian",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jacob Puthipiroj",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Khushbu Kshirsagar",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Michael Smith",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tochukwu Eze",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Meg Butler",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Khalil Anderson",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Connor Bain",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "David Bar-El",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Herminio Bodon",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Victoria C. Chavez",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Stephanie T. Jones",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sarah Priscilla Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kit Martin",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Natalie Melo",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ashley Quiterio",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "JaCoya Thompson",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Emily Q. Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Prasanna Bansode",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aziza Mirsaidova",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Anna Xiao",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "AnnaRose",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vedant Apte",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Justin Aronson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sam Arrants",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Robert Bell",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Audrey Benitez",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Afreen Bhumgara",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Emily Blackman",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sara Bouftas",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Bobbie Burgess",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Eugenia Cao",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ethan M. Chan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Simeon Charles",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Chen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Natalie Cheng",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Haley De Boom",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Audrey DeBruine",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Caroline DeMarco",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Melissa Escamilla Perez",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Timothy Fu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kira Furuichi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Durell Gill",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alex Gist",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathaniel Hardy",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Keigo Healy",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joy Hsu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kelia Human",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sengdao Inthavong",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jannah Issa",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "JooYoung Jang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Justin Jia",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marc Jiang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Edward Kang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aaron Karp",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Priya Kini",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andy Ko",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jaiveer Kothari",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vishesh Kumar",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tom Large",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Judy Lee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alison Levin",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zoe Lewis",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jeremy Libretti-River",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Stephenie Liew",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Irena Liu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aryan Mahajan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Milind Maiti",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Beck Mallwitz",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seth May",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zachary McCoy",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kevin Mendoza",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Eric Mertz",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andy Moran",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Timothy Mwiti",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tyler Nanoff",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jordan Nishina",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Saahas Parise",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Julie Park",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Harrison Pearl",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sebastian Perez",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Danny Pineda",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ethan Pineda",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lindsay Rawitscher",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alexander Redding",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathan Summer Reiff",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joonyong Rhee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Antonio Rocha",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gabe Rojas-Westall",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sophie Rollins",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Deniz Sagnaklar",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Siddhartha Saha",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Shankar Salawan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "John Sanchez",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Siddharth Sheth",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sydney Simmons",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jimmy Song",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Elana Stettin",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kya Suzuki",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lucas Takayasu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nicole Tartakovsky",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kidus Tessma",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yamini Ulaganathan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Avi Vaid",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Neil Vakharia",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Adia Wallace",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Angela Wan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joshua Wang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marco Wang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Naomi Wu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Richard Wu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kris Yun",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mitchell Zhen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lucas Zurbuchen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aimee van den Berg",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "TIILT people page; all alumni undated."
+  },
+  {
+   "pi": "Michael Horn",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://eecs.northwestern.edu/~mhorn/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20220925113453id_/https://tidal.northwestern.edu/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221129184214id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231003203355id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20181106063839id_/https://tidal.northwestern.edu/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20190916005935id_/https://tidal.northwestern.edu/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://tidal.northwestern.edu/people/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://tidal.northwestern.edu/people/",
+    "sha256": "7c690a5ce5d8422f433a2b5997677ebd8c794045a7535facab5c3765646f24d7",
+    "quote": "Our Team",
+    "fetched_at": "2026-12-28T20:24:15"
+   },
+   "listed": [
+    {
+     "name": "Michael Horn",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Amartya Banerjee",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Maddie Brucker",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nicholas LaGrassa",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alexandros Lotsos",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yinmiao Li",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Melanie West",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Cameron Roberts",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Frances Judd",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Khushbu Kshirsagar",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ozivell Ecford",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lexie (Xinyue) Zhao",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Danielle Chan",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chelsi Miller",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "John Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wade Berger",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zeina Leong",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Elham Beheshti",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Krystal Villanosa",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sarah D'Angelo",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mmachi Obiorah",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Pei-Yi (Patricia) Kuo",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sarah Alsulaiman",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sharona Levy",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "TIDAL people page; alumni marked per person, undated."
+  },
+  {
+   "pi": "Noshir Contractor",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20171224141347id_/http://sonic.northwestern.edu/people/graduate-student-researchers/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20191116234737id_/http://sonic.northwestern.edu/people/graduate-student-researchers/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20201001052405id_/http://sonic.northwestern.edu/people/graduate-student-researchers/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sonic.northwestern.edu/index.html%3Fp=658.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sonic.northwestern.edu/index.html%3Fp=12881.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sonic.northwestern.edu/people/research-staff/index.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20230923135851id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/contractor-noshir.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20240705165559/https://sonic.northwestern.edu/home/people/graduate-student-researchers/",
+    "sha256": "fb4d0c921c53147f758c7fd772bae28c25fe19b195753949a6bca4f13bd1680b",
+    "quote": "Graduate Student Researchers",
+    "fetched_at": "2026-12-28T20:32:33"
+   },
+   "listed": [
+    {
+     "name": "Neelam Modi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Megan Chan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Vsevolod Suschevskiy",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Liangdongsheng (Simon) Lyu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sara Abdulla",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alison Casler",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Alexa DeFillippis",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Declan Kneita",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Olga Lew-Kiedroska",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Sharon Lin",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Gulsimo Osimi",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Glenna Wang",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Alessia Sammarra",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alina Lungeanu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Brian Keegan",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Brooke Foucault Welles",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Cataldo Dino Ruta",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chunke Su",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "David Huffaker",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Fabio Fonti",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jackie Ng",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marlon Twyman II",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Robert Whitbred",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ryan Whalen",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lindsay Young",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Edward Palazzolo",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mengxiao Zhu",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sophia Sullivan",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alexandros Nathan",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ivan Hernandez",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Iris Jeon Gahyun",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Michael Schultz",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Patrick Park",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Toshio Murase",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Hank Green",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Meghan McCarter",
+     "role": "staff",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Eric Forbush",
+     "role": "staff",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Khwan Kim",
+     "role": "staff",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Kitty Cheung",
+     "role": "staff",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Brent Hoagland",
+     "role": "staff",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "William Stawicki",
+     "role": "staff",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Zachary Pligge",
+     "role": "staff",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Barbara O’Keefe",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Baozhen Li",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Chuang Zhang",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Fahime Ghasemian",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Hank Green",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jennifer Brown",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinling Li",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Konstantinos Yfantis",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Li Yu",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Lidwien van de Wijngaert",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Meikuan Huang",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Patricia Jones",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Roberto Dandi",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Shigeki Toyama",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Silvia Andreoli",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Tim Hannigan",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Tony Vashevko",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Toshio Murase",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yulia Popova",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yuval Kalish",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Curie Chang",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jemin George",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "York Yao",
+     "role": "visitor",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alex Alwan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Alex Brown",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Amaar Nanabhai",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Amy Wang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Brian Gee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Brandon Caldwell",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Cameron Witz",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "David Brandon",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Helen Burkhardt",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Henry Li",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Henry Yang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Huiran (Tina) Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Jeremy Aregood",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Jessica Cohen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Joe Blackman",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Joe Celentino",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Joel Kirshner",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "John Takiguchi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Jun Wang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kate Kim",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Kathleen Young",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Megan Angell",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Melina Sherman",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Armstrong",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Natalie Jean Burg",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Nicholas House",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Nick Merrill",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nikita Jain",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Olivia Martins",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Peter Nam",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Rachel Gradone",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Sanne ten Tije",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Shuran Zhang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Sidhartha Jha",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Tommy Rousse",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tomomi Suenaga",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Aaron Glynn",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alejandro Valdivieso",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Annie Wang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andrew Hyatt",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andrew Swarbrick",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Austin Taylor",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Brian Willard",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dan Zink",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dana Dettloff",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "David Huffaker",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Eugene Park",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Evan Gray",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Edwin Lim",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Feihong Hsu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hannah Aubry",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hua Wang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mallika Bhandari",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "James Miller",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jeff Tamer",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jeffrey Lee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jered Wierzbicki",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jeremy Piech",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jordan Liu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kaho Arakawa",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kat Wong",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kevin Jun",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Larkin Brown",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Laurel Lau",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Liwen Ouyang",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Maryam Fazel-Zarandi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Matthew Baron",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mike Chan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mira Johnson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mo Ran",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Neel Kunjur",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nick Paras",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Pascal Yammine",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Peter Taylor",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rohan Agarwal",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Samantha Mait",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Samuel Learner",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Scott Gaonkar",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Scott Neaves",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Steven Christopher Hynes",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Stone Shen",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thomas Cho",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tyla Landry",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tyler Mount",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vinay Sridharan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Will Hicks",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zachary Johnson",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "sonic.northwestern.edu live refused (403): Wayback only. PhD and undergrad-intern pages from 2024-07/08 snapshots (rosters as of then); alumni page from 2020-10 (later snapshot did not load). Alumni undated except \"Class of\" years.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20240801214233/https://sonic.northwestern.edu/home/people/research-staff/",
+     "sha256": "ed4b7b8e9ebf2774d81d4a76f6f349d07e68fdedce831ba2ef8c7241e0b49b83"
+    },
+    {
+     "url": "https://web.archive.org/web/20201001044923/https://sonic.northwestern.edu/people/sonic-alumni-new/",
+     "sha256": "1adea02e67da8b27b57d9a5df5f7679181e9a92d130660facc136fb7de53a9e6"
+    }
+   ]
+  },
+  {
+   "pi": "Simone Campanoni",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://users.cs.northwestern.edu/~simonec/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://users.cs.northwestern.edu/~simonec/Team.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://users.cs.northwestern.edu/~simonec/Research_by_year.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20221129184214id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231003203355id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20230923135851id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231003051244id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/l-r.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/campanoni-simone.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://users.cs.northwestern.edu/~simonec/Team.html",
+    "sha256": "8ff8a68ed5b575f0810e3c1f8a39b9f4ac4f4cc1a2f02453fb9e0f6e3aedbc46",
+    "quote": "Current Ph.D. student mentees",
+    "fetched_at": "2026-12-28T20:24:18"
+   },
+   "listed": [
+    {
+     "name": "Tommy McMichen",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yian Su",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "David Dlott",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Federico Sossai",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Haocheng Gao",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Benjamin Ye",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Enrico A. Deiana",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Riley Boksenbaum",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Pengxiang Huang",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathan Greiner",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jasper Liang",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Xiao Chen",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tzu-Hsuan Huang",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Drew Kersnar",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alexandra Grimes",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Siyuan Chai",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zhenqing Hu",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yian Su",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ettore M. G. Trainiti",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jordan Timmerman",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Leonard",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Shrivant Bhartia",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jiarui Lu",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zachary Dale Gerstenfeld",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Riley Boksenbaum",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nikhil Kalghatgi",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kevin McAfee",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Souradip Ghosh",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Drew Kersnar",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "David O’Sullivan",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lukas Gross",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Leonard",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sasha Weiss",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathan John Shelly",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Angelo Matni",
+     "role": "undergrad",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Team page; alumni undated (same person may appear under master and undergraduate)."
+  },
+  {
+   "pi": "Yan Chen",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.cs.northwestern.edu/~ychen/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://users.cs.northwestern.edu/~ychen/#students",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://users.cs.northwestern.edu/~ychen/publication-byYear.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://users.cs.northwestern.edu/~ychen/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221129184214id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231003203355id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20230923135851id_/https://www.mccormick.northwestern.edu/computer-science/people/phd-students/s-z.html",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://users.cs.northwestern.edu/~ychen/",
+    "sha256": "b287cec675069d1f5139b11ea8ec49d30af09df0fefc7c8a94b9ccea8783bb84",
+    "quote": "Current Graduate Students and Research Staff",
+    "fetched_at": "2026-12-28T20:24:21"
+   },
+   "listed": [
+    {
+     "name": "Ziyi Guo",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yuhao Jiang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Robin Luo",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nan Yan",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lingzhi Wang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Sherwin Shen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Mohammad Kavousi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Kaiyu Hou",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Xutong Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Zhenyang Qu",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Xiang Pan",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Xitao Wen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Vaibhav Rastogi",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Yinzhi Cao",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Hongyu Gao",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Kai Chen",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Zhichun Li",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Yao Zhao",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Guohan Lv",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Haitao Xu",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Homepage students section."
+  }
+ ],
+ "filled_by": "claude-s3-all-1219-filler-northwestern (Claude Sonnet), 2026-12-28",
+ "signoff": {
+  "reviewer": "",
+  "date": "",
+  "note": "a fresh reviewer: not the drawer and not the filler"
+ }
+}
