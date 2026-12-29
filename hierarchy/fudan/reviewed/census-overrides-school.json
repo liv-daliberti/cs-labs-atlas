@@ -5741,15 +5741,49 @@
   "reviewed_on": "2026-12-19"
  },
  "许扬": {
-  "no_identity": true,
-  "why_no_identity": "许扬 (Yang Xu): no publication identity found after a search on 2026-12-19 by claude-easy3-papers-1219. Searched the Fudan profile page, the DBLP dump and the Fudan OpenAlex sweep. The profile page (青年研究员, e-mail xuyyang@fudan.edu.cn) gives no homepage, field or publication. DBLP has 92 people named Yang Xu; those with a Fudan affiliation are 徐扬 (networks, 61/3906-10) and a coding-theory author (61/3906-40). Fudan works left on the name page cannot be tied to 许扬.",
   "no_identity_sources": [
    {
     "url": "https://ai.fudan.edu.cn/xy1/list.htm",
     "sha256": "a6c2c795049c48e226825f6ed202cfb3010620fd4bb5b86d8cf6eaa0a03255a8",
     "quote": "许扬"
    }
-  ]
+  ],
+  "superseded_hold": "许扬 (Yang Xu): no publication identity found after a search on 2026-12-19 by claude-easy3-papers-1219. Searched the Fudan profile page, the DBLP dump and the Fudan OpenAlex sweep. The profile page (青年研究员, e-mail xuyyang@fudan.edu.cn) gives no homepage, field or publication. DBLP has 92 people named Yang Xu; those with a Fudan affiliation are 徐扬 (networks, 61/3906-10) and a coding-theory author (61/3906-40). Fudan works left on the name page cannot be tied to 许扬.",
+  "dblp": [
+   "https://dblp.org/pid/61/3906-40"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/61/3906-40",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/61/3906-40)",
+    "sha256": "41740cdd3335396a34a38130d48118782bea199fd40483d8f067f7ba4f36f34f",
+    "quote": "Yang Xu 0040 | notes: University of Hong Kong, Faculty of Science; PhD 2017 Fudan University, School of Mathematical Sciences; ORCID 0000-0002-9151-8555"
+   }
+  ],
+  "why_dblp": "2026-12-29 (claude-s5-1222; identity audit r1, reviewer sonnet-fudan-identity-r1-1229): the Fudan computer-science profile https://cs.fudan.edu.cn/7b/e6/c24781a490470/page.htm gives 许扬 a Fudan mathematics bachelor's and doctorate, an HKU postdoc and coding-theory research (MacWilliams identities, minimal codes); the local DBLP dump record 61/3906-40 'Yang Xu 0040' carries the notes 'Fudan University, School of Mathematical Sciences' (PhD 2017) and 'University of Hong Kong, Faculty of Science', ORCID 0000-0002-9151-8555, and holds the MacWilliams-identity and minimal-code papers. OpenAlex A5100462090 pools many people named Yang Xu and is not bound.",
+  "dblp_identity_review": {
+   "pi": "许扬",
+   "school": "fudan",
+   "dblp_pids": [
+    "61/3906-40"
+   ],
+   "dblp_names": [
+    "Yang Xu 0040"
+   ],
+   "route": "official_profile_field_match",
+   "evidence": [
+    {
+     "pid": "61/3906-40",
+     "verdict": "this PI",
+     "records": 18
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-29",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author '许扬')"
+  }
  },
  "蒋晶": {
   "no_identity": true,
