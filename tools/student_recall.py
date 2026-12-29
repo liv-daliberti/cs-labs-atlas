@@ -66,7 +66,7 @@ RATCHET_LEVEL = 0
 FIXED_BARS = dict(
     R1=0.90,   # strict recall on the READABLE sampled PIs (names listed on the page and placeable, found in students.json), stratum-weighted
     Z=0.05,    # max share of ALL PIs with no recorded student and no researched (non-boilerplate, >= 2 sources) reason
-    X=0.20,    # max share excluded without same-line, captured proof of another school (guard against hiding misses)
+    X=0.20,    # max share excluded without same-line, captured proof of another school, and not page-supported (owner 2026-12-29; guard against hiding misses)
 )
 # U = max share of the sample that may be unverifiable (no member-list page, robots, challenge, login, unreachable ...).
 # R2 = estimated whole-school CURRENT PhD recall; unverifiable PIs count as recall 0.
@@ -1203,6 +1203,27 @@ def classify_entry(e):
     return 'eligible', cur and role_class({'roles': [e.get('role') or '']}) == 'phd'
 
 
+# Owner 2026-12-29: exclusions that the page itself supports do not count toward the X cap: the PI's own name (is_the_pi, the name
+# matches the sampled PI) and a not_a_student exclusion whose recorded role is a non-student title printed on the page (postdoc, staff,
+# faculty, scientist, lab manager, collaborator, visiting scholar ...). A role that is unclear ("student or postdoc", "page does not
+# say") or a bare "visitor" (it may be a visiting student) still counts. The fresh reviewer checks that the role is the page's own.
+_NONSTUDENT_ROLE = re.compile(r'post-?doc|\bstaff\b|faculty|professor|lecturer|scientist|lab manager|research (?:associate|engineer|programmer)'
+                              r'|engineer|collaborator|visiting (?:scholar|researcher|professor|faculty)|administrat|\bpi\b', re.I)
+_UNCLEAR_ROLE = re.compile(r'student|does not say|unclear|unknown|\?|\bor\b', re.I)
+
+
+def page_supported_exclusion(e, pi):
+    """True when an exclusion is supported by the page itself and so does not count toward the X cap (owner 2026-12-29)."""
+    why = e.get('exclude')
+    if why == 'is_the_pi':
+        a, b = norm_text(e.get('name') or '').split(), norm_text(pi or '').split()
+        return bool(a and b) and a[-1] == b[-1] and a[0][:1] == b[0][:1]
+    if why == 'not_a_student':
+        role = str(e.get('role') or '')
+        return bool(_NONSTUDENT_ROLE.search(role)) and not _UNCLEAR_ROLE.search(role)
+    return False
+
+
 def entry_counts(rec_entry, rows):
     """Per sampled PI: L eligible names, K of them recorded; Lc/Kc the current-PhD part; and the exclusions."""
     c = collections.Counter()
@@ -1328,7 +1349,7 @@ def evaluate_record(key, rec, st=None, binds_now=None, conn=None, pis=None):
     sample = rec.get('sample') or []
     if len(sample) < min(SAMPLE_SIZE, len(pis)):
         fnd.append(f'sample: {len(sample)} PIs drawn, {min(SAMPLE_SIZE, len(pis))} needed')
-    per_pi, excl, listed, proven_external = {}, 0, 0, 0
+    per_pi, excl, listed, proven_external, page_supported = {}, 0, 0, 0, 0
     metric_rows = []
     conn = conn if conn is not None else (_store(captures_path(key)) if Path(captures_path(key)).exists() else None)
     for r in sample:
@@ -1383,6 +1404,8 @@ def evaluate_record(key, rec, st=None, binds_now=None, conn=None, pis=None):
                 fnd.append(f'{r["pi"]}: {e.get("name")!r}: section must be one of {SECTIONS}')
             if e.get('exclude') and e['exclude'] not in EXCLUDE_REASONS:
                 fnd.append(f'{r["pi"]}: {e.get("name")!r}: exclude reason must be one of {EXCLUDE_REASONS}')
+            elif e.get('exclude') and 'outside_school_evidence' not in e and page_supported_exclusion(e, r['pi']):
+                page_supported += 1
             if 'scope_hold' in e:
                 if rec.get('scope_hold_schema') != SCOPE_HOLD_SCHEMA:
                     fnd.append(f'{r["pi"]}: scope_hold requires a new worksheet with scope_hold_schema {SCOPE_HOLD_SCHEMA}')
@@ -1406,8 +1429,9 @@ def evaluate_record(key, rec, st=None, binds_now=None, conn=None, pis=None):
     num.update(sample=len(sample), readable=len(readable), unverifiable=len(unv), unverifiable_share=round(len(unv) / len(sample), 3) if sample else None,
                unverifiable_reasons=dict(collections.Counter(r.get('unverifiable_reason') for r in unv)),
                names_listed=listed, names_excluded=excl, excluded_share=round(excl / listed, 3) if listed else 0.0,
-               proven_external_school=proven_external, x_counted_exclusions=excl - proven_external,
-               x_counted_share=round((excl - proven_external) / listed, 3) if listed else 0.0,
+               proven_external_school=proven_external, page_supported_exclusions=page_supported,
+               x_counted_exclusions=excl - proven_external - page_supported,
+               x_counted_share=round((excl - proven_external - page_supported) / listed, 3) if listed else 0.0,
                undated_excluded=sum(c['undated_excluded'] for c in per_pi.values()), eligible_names=sum(c['L'] for c in per_pi.values()),
                scope_unproven_names=sum(c['scope_unproven'] for c in per_pi.values()),
                scope_potential_current_phd=sum(c['Lc_unproven'] for c in per_pi.values()),
@@ -1463,7 +1487,7 @@ def gate_items(key, th=None):
     if n.get('x_counted_share', 0) > th['X']:
         items.append(f'recall record: {n["x_counted_exclusions"]} of {n["names_listed"]} listed names were excluded by the checker without same-line captured proof of another school '
                      f'({n["x_counted_share"]:.0%} > {th["X"]:.0%}; {n["proven_external_school"]} source-checked outside-school names remain visible in the raw '
-                     f'{n["names_excluded"]} exclusions); unsupported exclusions cannot raise recall')
+                     f'{n["names_excluded"]} exclusions; {n.get("page_supported_exclusions", 0)} page-supported postdoc/staff/PI exclusions are not counted); unsupported exclusions cannot raise recall')
     return items
 
 

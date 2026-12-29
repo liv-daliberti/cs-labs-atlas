@@ -343,6 +343,31 @@ def test_R_STU_17_nonstudent_exclusion_keeps_capture_validation_and_x_count(tree
     assert any('not on any captured page' in f for f in R.evaluate_record('u', rec, conn=conn)['findings'])
 
 
+def test_page_supported_exclusions_do_not_count_toward_x_owner_20261229(tree):
+    """Owner 2026-12-29: a postdoc/staff title or the PI's own name supports the exclusion; unclear roles and bare visitors still count."""
+    rec = R.draw('u', drawn_by='drawer')
+    sampled_pi = rec['sample'][-1]['pi']
+    student = tree['st'][sampled_pi][0]['name']
+    pages = {}
+    rec = fill(rec, pages, {sampled_pi: [
+        dict(name=student, role='phd', section='current'),
+        dict(name='Paula Postdoc', role='postdoc', section='current', exclude='not_a_student'),
+        dict(name='Sam Staff', role='research staff', section='current', exclude='not_a_student'),
+        dict(name=sampled_pi, role='pi', section='current', exclude='is_the_pi'),
+        dict(name='Una Clear', role='student or postdoc (page does not say)', section='current', exclude='not_a_student'),
+        dict(name='Vic Visitor', role='visitor', section='current', exclude='not_a_student'),
+        dict(name='Other Person', role='pi', section='current', exclude='is_the_pi'),
+    ]})
+    conn = make_store(tree, pages)
+    ev = R.evaluate_record('u', rec, conn=conn)
+    assert ev['findings'] == []
+    n = ev['numbers']
+    assert n['names_excluded'] == 6 and n['page_supported_exclusions'] == 3
+    assert n['x_counted_exclusions'] == 3   # unclear role, bare visitor, and an is_the_pi name that is not the sampled PI
+    assert R.page_supported_exclusion(dict(exclude='not_a_student', role='staff/postdoc'), sampled_pi)
+    assert not R.page_supported_exclusion(dict(exclude='outside_school', role='postdoc'), sampled_pi)
+
+
 def test_R_STU_31_captured_same_line_external_school_proof_keeps_x_cap(tree, monkeypatch):
     rec = R.draw('u', drawn_by='drawer')
     pages = {}
