@@ -1,0 +1,40 @@
+{
+ "school": "tudelft",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-29T06:29:11Z",
+ "seed": "2af4a34c9aae",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "C.A.M. Marijnen": "18b7864fa625230a",
+  "H.J.M. Meijer": "21090a473a358d34"
+ },
+ "sample": [
+  "C.A.M. Marijnen",
+  "H.J.M. Meijer"
+ ],
+ "sample_hash": "15ede9b1fea1a08e",
+ "reviewer": "sonnet-idaudit4-1229",
+ "verdicts": [
+  {
+   "name": "C.A.M. Marijnen",
+   "verdict": "fail",
+   "evidence": "PROOF: OpenAlex A5011488517 'Corrie A.M. Marijnen' is this PI. https://www.universiteitleiden.nl/en/staffmembers/corrie-marijnen (own university profile) is 'Prof. dr. C.A.M. Marijnen', involved in HollandPTC of LUMC, Erasmus MC and TU Delft and 'appointed as Medical Delta Professor in 2016'; it links ORCID 0000-0003-0189-5953. api.openalex.org A5011488517 (404 works) carries that ORCID, and 1 of its works has a TU Delft affiliation. TU Delft's stored professors listing (20181215123052) has 'Prof.dr. C.A.M. Marijnen' with staff.tudelft.nl/en/C.A.M.Marijnen/. No DBLP record. The tie rests on exact initials plus the Delft appointment; the TU Delft 2020 Medical Delta news page returned 403 and was not read. Only the initials form was searched.",
+   "fixed": false,
+   "reviewed_by": "sonnet-idaudit4-1229",
+   "seed": "2af4a34c9aae",
+   "sample_hash": "15ede9b1fea1a08e"
+  },
+  {
+   "name": "H.J.M. Meijer",
+   "verdict": "fail",
+   "evidence": "PROOF: DBLP homepages/m/ErikMeijer (Erik Meijer 0001) and OpenAlex A5053775941 are this PI. https://mathgenealogy.org/id.php?id=219202 reads 'Henricus Johannes Maria (Erik) Meijer, Ph.D. Katholieke Universiteit Nijmegen 1992, Calculating Compilers'; the DBLP record links that very page and ORCID 0000-0001-6779-0295. https://ocw.tudelft.nl/teachers/e-meijer/ says Erik Meijer was appointed part-time professor of Cloud Programming at TU Delft (Software Engineering Research Group), and TU Delft's stored listing (20181215123052) has 'Prof.dr. H.J.M. Meijer' with staff.tudelft.nl/en/H.J.M.Meijer/. A5053775941 carries the same ORCID and has 4 works with TU Delft affiliation (2012-2018, e.g. 'Debugging data flows in reactive programs'). The DBLP affiliation note does not itself name Delft. Only the initials form was searched.",
+   "fixed": false,
+   "reviewed_by": "sonnet-idaudit4-1229",
+   "seed": "2af4a34c9aae",
+   "sample_hash": "15ede9b1fea1a08e"
+  }
+ ],
+ "reviewed_at": "2026-12-29T07:00:13Z"
+}
