@@ -1,4 +1,6 @@
-# Current all-school progress — December 25, 2026
+# Current all-school progress — December 28, 2026
+
+**December 28 complete table recount:** All 105 schools remeasured (2026-12-29 03:52 UTC, code `9690f41cf`); no gate evaluation errored. Mean score 64.0→65.2 (median 57.3→57.7); 22 schools rose and none fell. Stage 7 passes rose from 4 to 20 (MIT, Princeton, Berkeley, Oxford, Toronto, Harvard, UChicago, Brown, HKUST, Virginia Tech, Northwestern, Rice, UMass Amherst, UC Santa Barbara, CU Boulder, UNC); Stage 6 from 3 to 6 (MIT, Princeton, Rice); Stage 5 from 93 to 97 (NTU, Monash, UCF, CAS); Stage 3 from 103 to 104 (Princeton back). Labs with students rose from 7,392 to 7,708 (+316), led by Stage 6 student work at Duke (0→118; rank 76→33), Boston University (0→121; rank 48→30) and UNC (0→54; rank 78→45). MIT is now first, Princeton third. Same merge as before: Discovery column and hand-added table.md sections carried over; a re-render from the installed snapshots reproduces the table, CSV and text exactly.
 
 **December 25 evening recount:** All 105 schools remeasured again (2026-12-26 01:09 UTC, code `8ba005d2c`); no gate evaluation errored and no gate changed. Labs with students rose from 7,180 to 7,392 (+212), all from Stage 6 student work at CU Boulder (0→108; rank 82→39) and George Mason (0→104; rank 52→35). Tsinghua (85.9→85.5) and PKU (74.8→74.4) dipped slightly after the employment-date period updates. Mean score 63.7→64.0. Same merge and exact re-render check as the afternoon recount.
 
