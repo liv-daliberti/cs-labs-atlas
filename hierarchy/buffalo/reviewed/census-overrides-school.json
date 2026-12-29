@@ -2130,7 +2130,23 @@
    },
    "interpretation_limit": "Source-proved single ordinary home-role observation point only. Preserve all native qualified labels, departments, rank/year/period arrays and other fields. This is not an employment start or continuous interval; no new global provider bindings or coverage counts."
   },
-  "not_pi_reason": null
+  "not_pi_reason": null,
+  "openalex": [
+   "https://openalex.org/A5109286228"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2789573700",
+    "sha256": "de94dc4ec65dc9054517e57bcf9737bbb13beecfc479cced50a09a4c6fd73cca",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Russ Miller | Department of Computer Science and Engineering, State University of New York at Buffalo, Buffalo, NY, USA; Department of Computer Science and Engineering, State University of New York at Buffalo, Buffalo, NY, USA (",
+    "observed": "2018-01-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/buffalo/raw/openalex-sweep.sqlite",
+    "source_year": 2018,
+    "source_page": 2
+   }
+  ],
+  "why_openalex": "2026-12-29 (claude-s5-1222): A5109286228 'Russ Miller', 2 University at Buffalo works 2016-2018 in the sweep, e.g. 'A modern approach to discrete structures' (2018) bylined Department of Computer Science and Engineering, State University of New York at Buffalo, Buffalo, NY, USA; Dep. It is the only University at Buffalo author id in the sweep under the name; the byline is the UB Department of Computer Science and Engineering, the department whose ladder-faculty list carries him 2016-2026. The DBLP person m/RussMiller has no record matching a UB-affiliated sweep work, so it alone yielded nothing."
  },
  "Changxu (Sean) Wu": {
   "is_pi": true,
@@ -2512,8 +2528,42 @@
    "independent_responsibility_quote": "Co-Director, Center for Socially Relevant Computing (CSRC)"
   },
   "not_pi_reason": null,
-  "no_identity": true,
-  "why_no_identity": "claude-easy3-papers-1219 2026-12-19: 'Eminent Teaching Professor Emeritus' (Michael F. Buckley, MS RIT; embedded systems, software engineering; co-director of the Center for Socially Relevant Computing), listed 2016-2024 and 'In Memoriam' on the 2024 adjunct listing (capture https://web.archive.org/web/20240919172056id_/https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.adjunct.html sha256 346f5a79c2c9f13cb356ec963bed835401531489b01cb406e066c3ad33d1497b). Searched: the local DBLP dump (names Mike/Michael Buckley, Michael F. Buckley: 2008 SIGCSE 'Socially relevant computing' with Nordlinger and Subramanian is the last record of his; the 2004-2005 image-analysis records and the 2026 MIE oncology record are other people; nothing in 2016-2026), the school's OpenAlex author stats (no match). No in-window paper is attributable."
+  "superseded_hold": "claude-easy3-papers-1219 2026-12-19: 'Eminent Teaching Professor Emeritus' (Michael F. Buckley, MS RIT; embedded systems, software engineering; co-director of the Center for Socially Relevant Computing), listed 2016-2024 and 'In Memoriam' on the 2024 adjunct listing (capture https://web.archive.org/web/20240919172056id_/https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.adjunct.html sha256 346f5a79c2c9f13cb356ec963bed835401531489b01cb406e066c3ad33d1497b). Searched: the local DBLP dump (names Mike/Michael Buckley, Michael F. Buckley: 2008 SIGCSE 'Socially relevant computing' with Nordlinger and Subramanian is the last record of his; the 2004-2005 image-analysis records and the 2026 MIE oncology record are other people; nothing in 2016-2026), the school's OpenAlex author stats (no match). No in-window paper is attributable.",
+  "dblp": [
+   "https://dblp.org/pid/28/4288"
+  ],
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/28/4288",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "source": "external/dblp-dump/dblp-2026-09-01.xml.gz (record homepages/28/4288)",
+    "sha256": "f2f9012ce9cd59dd5cd7d4ea3935429ee23574432090ec843c248dcf6b6bc682",
+    "quote": "Michael Buckley | 5 records"
+   }
+  ],
+  "why_dblp": "2026-12-29 (claude-s5-1222; identity audit r1, reviewer sonnet-buffalo-identity-r1-1229): the local DBLP dump person record homepages/28/4288 'Michael Buckley' holds conf/sigcse/BuckleyKSAB04 'Benefits of using socially-relevant projects in computer science and engineering education' (2004, with Carl Alphonce of UB CSE; doi 10.1145/971300.971463) and conf/sigcse/BuckleyNS08 'Socially relevant computing' (2008; doi 10.1145/1352135.1352255); OpenAlex works W4256125622 and W2130124764 give the author 'Michael Buckley' at University at Buffalo, and the census lists him as co-director of UB's Center for Socially Relevant Computing. The record pools other people's papers under the unnumbered name (owner 2026-12-17: a pooled profile still binds the right person).",
+  "dblp_identity_review": {
+   "pi": "Mike Buckley",
+   "school": "buffalo",
+   "dblp_pids": [
+    "28/4288"
+   ],
+   "dblp_names": [
+    "Michael Buckley"
+   ],
+   "route": "pooled_profile_with_own_papers",
+   "evidence": [
+    {
+     "pid": "28/4288",
+     "verdict": "this PI",
+     "records": 5
+    }
+   ],
+   "confidence": "high",
+   "reviewed_by": "claude-s5-1222",
+   "reviewed_on": "2026-12-29",
+   "source": "DBLP dump dblp-2026-09-01 streamed locally 2026-12-22 (all records with author 'Mike Buckley')"
+  }
  },
  "Qiaoqiang Gan": {
   "is_pi": true,
@@ -4206,5 +4256,23 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/buffalo/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Satish Tripathi": {
+  "openalex": [
+   "https://openalex.org/A5111985818"
+  ],
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3022994897",
+    "sha256": "dbd049e20268e3ffade86bbf359cd7b59cd6afc3197cbc8c5b43fc1ccbf3fe0e",
+    "sha256_of": "the work record (JSON, sorted keys) as stored in the sweep page",
+    "quote": "Satish Kumar Tripathi | University at Buffalo, Buffalo, NY, USA; University at Buffalo, Buffalo, USA",
+    "observed": "2020-03-01",
+    "source": "/n/fs/resemble/homogenizing-science/schools/buffalo/raw/openalex-sweep.sqlite",
+    "source_year": 2020,
+    "source_page": 7
+   }
+  ],
+  "why_openalex": "2026-12-29 (claude-s5-1222): A5111985818 'Satish Kumar Tripathi', 2 University at Buffalo works 2020-2020 in the sweep, e.g. 'SDN: shape of things to come' (2020) bylined University at Buffalo, Buffalo, NY, USA; University at Buffalo, Buffalo, USA. One byline ('Support U.S. research during COVID-19', 2020) reads 'President, University at Buffalo'; Satish K. Tripathi was UB President in the listed years (the DBLP binding in identity-bindings-school.json already names him so), and this is the only UB author id in the sweep under the name."
  }
 }

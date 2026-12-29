@@ -1,0 +1,29 @@
+{
+ "school": "buffalo",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-29T04:16:48Z",
+ "seed": "b1be613bc2cb",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "Mike Buckley": "b2e124946bcf32e0"
+ },
+ "sample": [
+  "Mike Buckley"
+ ],
+ "sample_hash": "d6fbd7d32c7f451b",
+ "reviewer": "sonnet-buffalo-identity-r1-1229",
+ "verdicts": [
+  {
+   "name": "Mike Buckley",
+   "verdict": "fail",
+   "evidence": "Local DBLP dump dblp-2026-09-01.xml.gz (streamed; all records with author Mike/Michael/M. ... Buckley): person record key homepages/28/4288 'Michael Buckley' exists, and papers under that exact name include his own: conf/sigcse/BuckleyNS08 'Socially relevant computing' (Michael Buckley, John Nordlinger, Devika Subramanian, 2008, https://doi.org/10.1145/1352135.1352255) and conf/sigcse/BuckleyKSAB04 'Benefits of using socially-relevant projects...' (Michael Buckley, Helene Kershner, Kris Schindler, Carl Alphonce, Jennifer Braswell, 2004, https://doi.org/10.1145/971300.971463). OpenAlex API for both DOIs (W2130124764, W4256125622): raw author 'Michael Buckley', institution 'University at Buffalo, State University of New York', so they are him. So a DBLP person record holding his papers exists. Caveats: that record is a pooled unnumbered name that also carries other people's papers (owner rule of 12-17: a pooled profile still binds the right person); OpenAlex gives him author id null on both works (no OpenAlex identity found); the buffalo openalex-sweep.sqlite has no Mike/Michael Buckley authorship (only two unaffiliated-id 'M. Buckley' entries on one 2024 work); orcid.org not contacted. Separate record homepages/39/5663 'Michael F. Buckley' (FTCS 1995, 1996 with Siewiorek) was not confirmed to be him; one web search found nothing. No in-window (2016-2026) paper of his was found, so the fail concerns the 'no identity with papers' wording, not the absence of in-window papers.",
+   "fixed": false,
+   "reviewed_by": "sonnet-buffalo-identity-r1-1229",
+   "seed": "b1be613bc2cb",
+   "sample_hash": "d6fbd7d32c7f451b"
+  }
+ ],
+ "reviewed_at": "2026-12-29T04:20:21Z"
+}
