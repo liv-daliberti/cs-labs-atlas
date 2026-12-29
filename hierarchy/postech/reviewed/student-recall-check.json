@@ -1,0 +1,6968 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "postech",
+ "drawn_at": "2026-12-29T18:10:26Z",
+ "drawn_by": "",
+ "seed": 1104803969,
+ "binds": {
+  "students.json": "13becfa8f041b638fd11e0f8ac5e09d85a4e431939f7445f5953fcc5d593f5e4",
+  "pis.json#stage6": "12e12cb45fb9222363ae92a8e497f44fe0bb03824f9f6956920225da25898438"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 10,
+  "1-2": 2,
+  "3+": 82
+ },
+ "picked": {
+  "0": 10,
+  "1-2": 2,
+  "3+": 18
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Hojin Song",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://eee.postech.ac.kr/en-people/en-professor/view.php?id=320",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Searched eee profile (links mad.postech.ac.kr) and MADs member + alumni pages (live). Both are shared with Prof. Wonbin Hong: entries print only Antenna/RFIC group, no adviser per person (R-STU-33). No own list found."
+  },
+  {
+   "pi": "Hong, Ki Sang",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://iip.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "iip.postech.ac.kr live does not answer. Wayback 2018 people.html is a frame that loads students_contents.html / alumni_contents.html; both return 404 in the archive (never archived)."
+  },
+  {
+   "pi": "JU HONG PARK",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "postechms.com (Maker Space page he directs) lists no members; no candidate URL or own lab page found. The labs-round sources (bio, directory) give no member list."
+  },
+  {
+   "pi": "Jeany Son",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://cse.postech.ac.kr/_res/postech/csepostech/etc/POSTECH_CSE_brochure__260227%28Web%29001.pdf#page=20",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://jeanyson.github.io/",
+    "sha256": "e5e95f436b22df1e1f7ff612255baa2195ee284f03c222ee986fb912f23c45f0",
+    "quote": "Chanhui Lee, Ph.D. Student@POSTECH",
+    "fetched_at": "2026-12-29T13:12:51"
+   },
+   "listed": [
+    {
+     "name": "Seonghoon Yu",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dongwon Kim",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yeonghwan Song",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://jeanyson.github.io/",
+      "sha256": "e5e95f436b22df1e1f7ff612255baa2195ee284f03c222ee986fb912f23c45f0",
+      "quote": "Yeonghwan Song, Ph.D. Student@GIST",
+      "school": "GIST"
+     }
+    },
+    {
+     "name": "Jinyeob Choi",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://jeanyson.github.io/",
+      "sha256": "e5e95f436b22df1e1f7ff612255baa2195ee284f03c222ee986fb912f23c45f0",
+      "quote": "Jinyeob Choi, Ph.D. Student@GIST",
+      "school": "GIST"
+     }
+    },
+    {
+     "name": "HyungRok Jung",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://jeanyson.github.io/",
+      "sha256": "e5e95f436b22df1e1f7ff612255baa2195ee284f03c222ee986fb912f23c45f0",
+      "quote": "HyungRok Jung, Ph.D. Student@GIST",
+      "school": "GIST"
+     }
+    },
+    {
+     "name": "Donggyu Choi",
+     "role": "phd",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://jeanyson.github.io/",
+      "sha256": "e5e95f436b22df1e1f7ff612255baa2195ee284f03c222ee986fb912f23c45f0",
+      "quote": "Donggyu Choi, Ph.D. Student@GIST",
+      "school": "GIST"
+     }
+    },
+    {
+     "name": "Chanhui Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jinsoo Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seokwoo Jang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seunggyun Lim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dongjun Nam",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Taeil Ha",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yewon Kang",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ahyun Seo",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Junbeom Hong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://jeanyson.github.io/",
+      "sha256": "e5e95f436b22df1e1f7ff612255baa2195ee284f03c222ee986fb912f23c45f0",
+      "quote": "Junbeom Hong, GIST M.S. → Meissa Inc.",
+      "school": "GIST"
+     }
+    },
+    {
+     "name": "Jimin Sohn",
+     "role": "ms",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://jeanyson.github.io/",
+      "sha256": "e5e95f436b22df1e1f7ff612255baa2195ee284f03c222ee986fb912f23c45f0",
+      "quote": "Jimin Sohn, GIST M.S. (Co-advised by Prof. Jonghyun Choi) → LG Innotek",
+      "school": "GIST"
+     }
+    }
+   ],
+   "notes": "Duplicate record of 손진희 (our data keeps the students under the other record). Own homepage, Members + Alumni (live). Joined POSTECH 2025/8; GIST members excluded with same-line proof. Seonghoon Yu also in alumni as GIST PhD (listed once, as current postdoc)."
+  },
+  {
+   "pi": "Kweon, Jae Ryong",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://mathhome.postech.ac.kr/~kweon/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "mathhome.postech.ac.kr/~kweon/ does not answer; Wayback 2018 returns 404. No other lab page found."
+  },
+  {
+   "pi": "Minseok Choi",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Own Google Sites homepage read whole (live): a single page with no people/student section."
+  },
+  {
+   "pi": "Park, Hong June",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://analog.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "analog.postech.ac.kr live fetch gave no answer within 180 s (stopped by my timeout; no status stored). Wayback 2023 front page read (image-map menu); the three menu targets are not archived (404 / no answer). No member page seen."
+  },
+  {
+   "pi": "Song, Woo Jin",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "http://cspl.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "cspl.postech.ac.kr live fetch gave no answer within 180 s (stopped by my timeout; no status stored). Wayback 2018 menu links people_students.htm and people_alumni.htm; both 404 in the archive."
+  },
+  {
+   "pi": "Wonyeol Lee",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Own homepage has no student list. pl-lab.org/members is shared by Wonyeol Lee and Sungwoo Park with no adviser per student (only co-adviser Chung-Kil Hur printed for one)."
+  },
+  {
+   "pi": "Young Hwan Kim",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://eee.postech.ac.kr/en-people/en-professor/view.php?id=312",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "js_not_renderable",
+   "page": null,
+   "listed": [],
+   "notes": "eee profile; dahn.postech.ac.kr (live dead, Wayback 2018 front has no members); Wayback 2018 wensy member page shows only headings and counts (Ph.D. 13, M.S. >40), names loaded by a POST script."
+  },
+  {
+   "pi": "Hyun Jong Yang",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20230615053108id_/http://aislab.postech.ac.kr/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://aislab.postech.ac.kr/professor",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://web.archive.org/web/20211202030217id_/https://aislab.postech.ac.kr/index.php/professor/aluimni/",
+    "sha256": "25975f6c2c45679866268a3f5da6306f0f17bec198805cf824077e8a1da40cf7",
+    "quote": "Ph.D. 2020, UNIST",
+    "fetched_at": "2026-12-29T13:30:10"
+   },
+   "listed": [
+    {
+     "name": "Harim Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20211202030217id_/https://aislab.postech.ac.kr/index.php/professor/aluimni/",
+      "sha256": "25975f6c2c45679866268a3f5da6306f0f17bec198805cf824077e8a1da40cf7",
+      "quote": "Dr. Harim Lee received his B.S degree in electrical engineering from the Kyungpook National University, Daegu, Korea in 2013, and M.S degree (advisor Prof. Young-Joo Suh) in IT Convergence Engineering from POSTECH in 2015. He received his Ph.D. degree (advisor Prof. Hyun Jong Yang) at the School of Electrical and Computer Engineering, UNIST, in Aug. 2020. From Sept. 2020 to Aug. 2021, he worked as a post-doctoral researcher with Prof. Hyun Jong Yang in the Department of Electrical Engineering, POSTECH. He has worked as a tenure-track assistant professor at the school of electrical engineering, Kumoh National Institute of Technology.",
+      "school": "UNIST"
+     }
+    },
+    {
+     "name": "Myeung Un Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Hyeonmyung Oh",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Woojin Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    }
+   ],
+   "notes": "Reviewer 2026-12-29: the only member list found (Wayback 2021 AiSLab Alumni) holds UNIST degrees only, i.e. the group before the PI joined POSTECH in July 2020; it lists no POSTECH member. Members page not archived (2020, 2021, 2022, 2023 tried); live host only says the lab moved to SNU.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20211202032805id_/https://aislab.postech.ac.kr/index.php/professor/",
+     "sha256": "d141f624ad9f83f8b0f0d7c9d3f1b7db078f26c063889a61915356fa7b5999fc"
+    }
+   ]
+  },
+  {
+   "pi": "Jong Kim",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20240912154558id_/https://sangdon.github.io/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://hpc.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": {
+    "url": "https://web.archive.org/web/20240912154558id_/https://sangdon.github.io/team/",
+    "sha256": "e125341bae10fd5081a674cabe0314caebff05f28800ffd9f28401bc5943443a",
+    "quote": "co-advised with Jong Kim",
+    "fetched_at": "2026-12-29T13:29:16"
+   },
+   "listed": [
+    {
+     "name": "Namgyu Park",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "notes": "Reviewer 2026-12-29: own lab site hpc.postech.ac.kr failed certificate verification, not read. The only page naming a student is Sangdon Park's team page (Namgyu Park, co-advised with Jong Kim): another professor's list, not Jong Kim's member list (R-STU-33)."
+  },
+  {
+   "pi": "Dongwoo Kim",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://dongwookim-ml.github.io/data/team.js",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ml.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://dongwookim-ml.github.io/data/team.js",
+    "sha256": "7238bedff1f2b2a84c18b4fdac7e3c93f3c1b8ae14b92c1dc5473ae757ac8902",
+    "quote": "name: 'MoonJeong Park',",
+    "fetched_at": "2026-12-29T13:21:04"
+   },
+   "listed": [
+    {
+     "name": "MoonJeong Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seungbeom Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seunghyuk Cho",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jaeseung Heo",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Saemi Moon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Youngbin Choi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Minjong Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kyeongheung Yun",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seokwon Yoon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chongtae Ahn",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sunghyun Choi",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Suhyeon Jun",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seoyeon Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yesong Ko",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Munsun Jo",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jinho Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Dain Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jinhyeok Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Myeonghyeon Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    }
+   ],
+   "notes": "Own team data file behind the PI's team page (live)."
+  },
+  {
+   "pi": "Duck Young Kim",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://fi.postech.ac.kr/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "http://fi.postech.ac.kr/Alumni.html",
+     "source": "student row source"
+    },
+    {
+     "url": "http://fi.postech.ac.kr/intern.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.postech.ac.kr/eng/research/researcher_search_list.do?mode=view&id=34883ef052dfdf9f510f3edb263aeb4b&pager.offset=0&pagerLimit=12&srSearchVal=%EA%B9%80%EB%8D%95%EC%98%81",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://fi.postech.ac.kr/students.html",
+    "sha256": "c2286f50158a43d06b7fdb2feee7f7099f46904a1244d8af0767719fc9799c7d",
+    "quote": "Integrated PhD student",
+    "fetched_at": "2026-12-29T13:21:05"
+   },
+   "listed": [
+    {
+     "name": "Hyun Sik Yoon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Harry Lim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hyeon Min Yun",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Eun-Jun Choi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jae Woo Bong",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seon Jeong Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Haein Jo",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tay Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dayeon Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "JeongHa Shin",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Gyeong Hwan Min",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Ju Hyun Cho",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Gihong Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Minseop Go",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yeon Seok Oh",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Tae Kyu Lim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yeong Won Song",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Taewoong Song",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Ki Hyun Ryu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Chang Hyun Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Tae Joon Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hyun-Ki Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yang-Ji Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Amit Kumar Sinha",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Prerna Swati",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Bo Bae Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Won-Il Jeong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Rocku Oh",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sujeong Baek",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Hye Rim Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ha Young Oh",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jong Il Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Kee Beom Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Han Sol Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ki Chang Namgung",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Woon Sang Baek",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Bucyeye Shema Mireille",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Bomin Kim",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Minseo Ryu",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Haein Hwang",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jangwon Son",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yun Jeong",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2025,
+      2026
+     ]
+    },
+    {
+     "name": "Seung Joon Baek",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yunseong Choi",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Hongeun Yoon",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Hyeong Jun Yun",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "In Han Kang",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Seung Won Ham",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Dong Gi Song",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Kyu Hwa Hong",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Da Hyeon Baek",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Gye Yun Kim",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Ji Young Jung",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Min Cho",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Su Hyeon Jo",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Dong Hyun Kim",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Woo In Jeong",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2017,
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Chang Jin Hwang",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jong Yun Kim",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jae Young Son",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sae Byul Han",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Hyuk Jin Yun",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sung Hyuk Lee",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "In Chic Kang",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jung Hun Kim",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Dong Kyu Lee",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Hae Dong Jung",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Su Hee Shin",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ian Stroud",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2011,
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Joshi Yashvardhan",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Clayton Parson",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sang Eun Kim",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Aman Aggarwal",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sun Min Suh",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sung Dae Lee",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sravan Pulapakura",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Prem Pranjal",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Sergi Marsol Torrent",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Kapil Kumar Garg",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Shreya",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Hoang Duc Duy",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2025
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Javier Herraiz Sanchez",
+     "role": "visitor",
+     "section": "other",
+     "years": [
+      2025
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Duck Young Kim",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    }
+   ],
+   "notes": "Own lab pages (live). Director page: UNIST 2010-2020, so entries dated before 2020 are outside_school (no same-line proof). 2020 entries kept (move month not stated; labs round had excluded 2020 degrees). 2024-25 visitors have no student cue (not_a_student).",
+   "extra_pages": [
+    {
+     "url": "http://fi.postech.ac.kr/Alumni.html",
+     "sha256": "1a7893bd16bcf58dc050cb8e57e85cfbd6915cca2dc60c9065d26dbe75703996"
+    },
+    {
+     "url": "http://fi.postech.ac.kr/intern.html",
+     "sha256": "5f82fff629577e1396d9ef8a46dc8f11afccac73e5640c3f716bba1dbbe31d7c"
+    },
+    {
+     "url": "http://fi.postech.ac.kr/Visitors.html",
+     "sha256": "6ef9b83bfed8bf01d0b53aa13489570f82609120850bfe4bbdefc471fd953769"
+    },
+    {
+     "url": "http://fi.postech.ac.kr/people.html",
+     "sha256": "c01326871972214b2f2cf0a296cc2ac28bfb79b809f6661a3cc0e6d891dff516"
+    }
+   ]
+  },
+  {
+   "pi": "Jaeho Lee",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://jaeho-lee.github.io/docs/me/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://effl.postech.ac.kr/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://effl.postech.ac.kr/people/alumni/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://effl.postech.ac.kr/people/interns/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://effl.postech.ac.kr/people/",
+    "sha256": "d45473fbbcb3ea58cbdd9e4ff89ce209188c93e0bfee07dbf5b3678ab49b3de7",
+    "quote": "Administrative Staff @ EffL (22.03--).",
+    "fetched_at": "2026-12-29T13:21:12"
+   },
+   "listed": [
+    {
+     "name": "Jaeho Lee",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Sangyoon Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jiyun Bae",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Minjae Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hyunjong Ok",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yongjun Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hyeonjun Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sangbeom Ha",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jegwang Ryu",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Minhee Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Minsoo Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kwangmo Yang",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Saeyoun Choi",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Wonjune Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Junhyeok Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seung-Ah Song",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Seunghyeon Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2024,
+      2026
+     ]
+    },
+    {
+     "name": "Taesun Yeom",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2024,
+      2026
+     ]
+    },
+    {
+     "name": "Minkyu Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2023,
+      2025
+     ]
+    },
+    {
+     "name": "Juyun Wee",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2023,
+      2025
+     ]
+    },
+    {
+     "name": "Yu Ji Byun",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2023,
+      2025
+     ]
+    },
+    {
+     "name": "Seungwoo Son",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022,
+      2024
+     ]
+    },
+    {
+     "name": "Hagyeong Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022,
+      2024
+     ]
+    },
+    {
+     "name": "Jiwoon Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022,
+      2024
+     ]
+    },
+    {
+     "name": "Junwon Seo",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022,
+      2024
+     ]
+    },
+    {
+     "name": "Jihye Han",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Youngmin Kim",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Yoonjoo Nam",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2026
+     ]
+    }
+   ],
+   "notes": "Own lab EffL people, alumni, interns pages (live). Alumni ranges printed as (yy.mm--yy.mm).",
+   "extra_pages": [
+    {
+     "url": "https://effl.postech.ac.kr/people/alumni/",
+     "sha256": "778edb4ff166d69bd40b5ee9e8d7e11efccf88187d34a6b1efd77b926c62c105"
+    },
+    {
+     "url": "https://effl.postech.ac.kr/people/interns/",
+     "sha256": "35a4c0c009c0793b6023f92770a1e021d1809bf3a5f6448c1373df120fe0cc7e"
+    }
+   ]
+  },
+  {
+   "pi": "Jisung Park",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://caos.postech.ac.kr/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.caos.postech.ac.kr/ourteam",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://www.caos.postech.ac.kr/publications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20230921124539id_/https://www.caos.postech.ac.kr/ourteam",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240920111217id_/https://www.caos.postech.ac.kr/ourteam",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250916105648id_/https://www.caos.postech.ac.kr/ourteam",
+     "source": "student row source"
+    },
+    {
+     "url": "https://cse.postech.ac.kr/_res/postech/csepostech/etc/POSTECH_CSE_brochure__260227%28Web%29001.pdf#page=15",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20240920111217id_/https://www.caos.postech.ac.kr/ourteam",
+    "sha256": "3760e29de4220b5f911edf84dd0ae92b6b71ad2da5055c797db6b10e93ca30c1",
+    "quote": "Group Head",
+    "fetched_at": "2026-12-29T13:31:57"
+   },
+   "listed": [
+    {
+     "name": "Jisung Park",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Sungjun Cho",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yonggon Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sucheol Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hyunuk Cho",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hyeongmin Oh",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seunghun Oh",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dowon Son",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Donghyuk Kim",
+     "role": "intern",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Woosung Choi",
+     "role": "intern",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jiyoung Choi",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Taehoon Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ]
+    },
+    {
+     "name": "Damin Lee",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jeongmin Oh",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Kihyun Park",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Woocheol Kim",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "notes": "CAOS live page is shared with Sungjin Lee (no adviser per person) and his homepage has no list: used Wayback 2024-09 and 2023-09 captures where Jisung Park is sole Group Head.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20230921124539id_/https://www.caos.postech.ac.kr/ourteam",
+     "sha256": "441533284914cef553048b0c1e0562e5fdd3c89c8ce679781a41ebd45c49d050"
+    }
+   ]
+  },
+  {
+   "pi": "Kyungchul Yang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.csdl-lab.postech.ac.kr/doctor-course",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240724005510id_/https://www.csdl-lab.postech.ac.kr/doctor-course",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221004204342id_/https://www.csdl-lab.postech.ac.kr/doctor-course",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.csdl-lab.postech.ac.kr/ob-members",
+     "source": "student row source"
+    },
+    {
+     "url": "https://eee.postech.ac.kr/en-people/en-professor/view.php?id=329",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.csdl-lab.postech.ac.kr/doctor-course",
+    "sha256": "e9709d693b8ffb74192a7271fabe9634681a4b093553f234b2aa94364d5efb59",
+    "quote": "민우홍 (Woohong Min)",
+    "fetched_at": "2026-12-29T13:21:21"
+   },
+   "listed": [
+    {
+     "name": "민우홍 Woohong Min",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "이희성 Heeseong Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "권용민 Yongmin Kwon",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "명세호",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "양현구",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "이효진",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "한윤경",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "정진호",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "이명규",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "신동민",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "김경중",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "안석기",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "이태교",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "손재용",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "황영준",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "조성혜",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "양대열",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "경규범",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "오종의",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "장석일",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "박성익",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "최승훈",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "정홍실",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "허갑준",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "조구희",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "정지욱",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "도영욱",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "조한설",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "임승찬",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "최상원",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "김경범",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "장정화",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "최상훈",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "성범창",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "박성현",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "서찬희",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "김지성",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "이태한",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "이동훈",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    }
+   ],
+   "notes": "Own lab CSDL students + OB pages (live). People in both OB tables and 민우홍 listed once. First OB table = Master, second = Doctor.",
+   "extra_pages": [
+    {
+     "url": "https://www.csdl-lab.postech.ac.kr/ob-members",
+     "sha256": "95bf84b7a552f8cc2b49201a650414305d0262794c2d7ab90025d3400d16cf54"
+    }
+   ]
+  },
+  {
+   "pi": "Minsu Cho",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://cvlab.postech.ac.kr/~mcho/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20181230190349id_/https://cvlab.postech.ac.kr/~mcho/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20200622004035id_/https://cvlab.postech.ac.kr/~mcho/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20211205013703id_/https://cvlab.postech.ac.kr/~mcho/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231208122142id_/https://cvlab.postech.ac.kr/~mcho/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://cvlab.postech.ac.kr/page/members",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://cvlab.postech.ac.kr/~mcho/",
+    "sha256": "73f6bd4361d549e22644ea0549421efbda8a5e43e604e0db1fd044bb3f6a3e8e",
+    "quote": "MEMBERS",
+    "fetched_at": "2026-12-29T13:21:29"
+   },
+   "listed": [
+    {
+     "name": "Chunghyun Park",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jungbin Yoon",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinhwi Lee",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Yoonwoo Jeong",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Dayoung Gong",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Sangki Kim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Sua Choi",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Junmyeong Lee",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Chanyoung Kwak",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Eunha Park",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Won-gyun Yu",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Junhong Lee",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Hoseung Choi",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Cheolhwan Bae",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Youngwoon Kim",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Hyunmin Kim",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Seunghyeon Lee",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Seongho Ryu",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hyeongseop Song",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Ahyun Seo",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Junha Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Manjin Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Sanghyun Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Seungwook Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Dahyun Kang",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Eunchan Jo",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jaejun Hwang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Nahyuk Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jeongbeen Yoon",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Woohyeon Shim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Juhong Min",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Min Jung Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yunseon Choi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jongmin Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Deunsol Jung",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Seungho Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Byungjin Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Joonseok Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jungtaek Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Ilchae Jung",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Heeseung Kwon",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Seungkwan Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Hyunsoo Chung",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Kihyun You",
+     "role": "student",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Dongju Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Wonpyo Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Jonghwan Mun",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Paul Hongsuck Seo",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Jeany Son",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Edgar DUC",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Hector Dang-Nhu",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Pierre Jobic",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Matthieu Toulemont",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Idil Kanpolat",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Kai Han",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://cvlab.postech.ac.kr/~mcho/",
+      "sha256": "73f6bd4361d549e22644ea0549421efbda8a5e43e604e0db1fd044bb3f6a3e8e",
+      "quote": "Kai Han (co-advised with J. Ponce, ENS), 2016, Intern at Inria Paris",
+      "school": "Inria Paris"
+     }
+    },
+    {
+     "name": "Sergiu Irimie",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://cvlab.postech.ac.kr/~mcho/",
+      "sha256": "73f6bd4361d549e22644ea0549421efbda8a5e43e604e0db1fd044bb3f6a3e8e",
+      "quote": "Sergiu Irimie (co-advised with J. Ponce, ENS), 2016, Intern at Inria Paris",
+      "school": "Inria Paris"
+     }
+    },
+    {
+     "name": "Yumin Suh",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://cvlab.postech.ac.kr/~mcho/",
+      "sha256": "73f6bd4361d549e22644ea0549421efbda8a5e43e604e0db1fd044bb3f6a3e8e",
+      "quote": "Yumin Suh (co-advised with J. Ponce, ENS), 2015, Intern at Inria Paris",
+      "school": "Inria Paris"
+     }
+    }
+   ],
+   "notes": "Own homepage MEMBERS + Alumni (live). Interns at Inria Paris excluded with same-line proof; interns from other schools \"at POSTECH\" kept."
+  },
+  {
+   "pi": "PooGyeon Park",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20161004175102id_/http://spac.postech.ac.kr/index.php/msstu/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20200218013149id_/http://spac.postech.ac.kr/index.php/phdstu/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20210510223026id_/http://spac.postech.ac.kr/index.php/phdstu/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://spac.postech.ac.kr/spac/mem/alumni.do",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20171206024740id_/http://spac.postech.ac.kr/index.php/phdstu/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20200217171851id_/http://spac.postech.ac.kr/index.php/msstu/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20210510214742id_/http://spac.postech.ac.kr/index.php/msstu/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://spac.postech.ac.kr/spac/mem/member.do",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://spac.postech.ac.kr/spac/mem/member.do",
+    "sha256": "e88c8bf2d689430188f740233df811fd5ac9b6ee6f99deed3f1741c57eb89ad4",
+    "quote": "PRINCIPAL INVESTIGATOR",
+    "fetched_at": "2026-12-29T13:21:32"
+   },
+   "listed": [
+    {
+     "name": "Poogyeon Park (박부견)",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Kyungsoo Kim (김경수)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Yongbeom Park (박용범)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Seunghyun Ryu (류승현)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Haeseong Lee (이해성)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Seongrok Moon (문성록)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Hyejin Lee (이혜진)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Hyeseung Hong (홍혜승)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Yelim Kim (김예림)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jeongmin Park (박정민)",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jeongmin Ryu (유정민)",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Yoonbong Jeong (정윤봉)",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Minkyu Cha (차민규)",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Chan Park (박찬)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hyeonwoo Na (나현우)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Minseon Gwak (곽민선)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Junhui Lee (이준희)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Hosub Lee (이호섭)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Minho Lee (이민호)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Taesu Park (박태수)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Minsu Kim (김민수)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Dongwoo Kim (김동우)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Inseok Park (박인석)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Chaneun Park (박찬은)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Junwoong Hur (허준웅)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Junmin Park (박준민)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Seokyoung Lee (이석영)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Sangmok Jung (정상목)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Namkyu Kwon (권남규)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Jihye Seo (서지혜)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Wonil Lee (이원일)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Juman Song (송주만)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Bumyong Park (박범용)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Jinwoo Yoo (유진우)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Insun Song (송인선)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Jaewook Shin (신재욱)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Byunghoon Kang (강병훈)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Changki Jeong (정창기)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Namwoong Kong (공남웅)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Changhee Lee (이창희)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Sungwook Yun (윤성욱)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Moonsoo Chang (장문수)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Jeongwan Ko (고정완)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Yunjong Choi (최윤종)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Sunghyun Kim (김성현)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Soonyong Jeong (정순용)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Dongkyoo Kim (김동규)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Doojin Choi (최두진)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Seungcheol Jeong (정승철)",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Taesung Cho (조태성)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jaeho Lee (이재호)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Juyong Lee (이주용)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Jongseok Lee (이종석)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Mirim Ha (하미림)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Gyumin Lee (이규민)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Kyungmin Lee (이경민)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Mingyo Shin(신민교)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Jaeyoung Cho (조재영)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Dalho Shin (신달호)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Sujin Kim (김수진)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Hyunseop Choi (최현섭)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Jaetae Song (송재태)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "Doohun Lee (이두흔)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Wonseok Park (박원석)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Taewon Park (박태원)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Taesu Kim (김태수)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Duho Kim (김두호)",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    }
+   ],
+   "notes": "Own lab SPAC member + alumni pages (live). Two people under a POST-DOC heading have histories \"2022.09 - Present Ph.D. Candidate\": listed as phd.",
+   "extra_pages": [
+    {
+     "url": "https://spac.postech.ac.kr/spac/mem/alumni.do",
+     "sha256": "6989046a7ec509c8019c0619466da97725dde22c603222f6d755c5aac1fc0b6f"
+    }
+   ]
+  },
+  {
+   "pi": "Seokhyung Kang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_1",
+     "source": "student row source"
+    },
+    {
+     "url": "https://eee.postech.ac.kr/en-people/en-professor/view.php?id=5663",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_1",
+    "sha256": "fd729cd1bdc8a0b92cbe79260b207ce6c4d6444835f0190a95d12212c293b762",
+    "quote": "Current member",
+    "fetched_at": "2026-12-29T13:22:50"
+   },
+   "listed": [
+    {
+     "name": "Minhyuk Kweon",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Youngchang Choi",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jongho Yoon",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jaekyung Im",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Kyungjun Min",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jaemin Seo",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Seonghyeon Park",
+     "role": "postdoc",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinoh Cho",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jaeseung Lee",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Joonseok Kim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Kyumin Cho",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Junyeong Seo",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jinmo Ahn",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Myungjun Kook",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jingon Lee",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Sehyeon Kim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Seongyeol Lee",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jeyeong Park",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Daeheon Lee",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Junhwan Jang",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Howoo Jang",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jeonhyun Choi",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Donghwan Yoon",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Hayoung Shin",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yunjun Nam",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Dowon Kwon",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Yeonwoo Shim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hyunjung Cho",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hyeonjae Lee",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Namsung Kim",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Junsu Hwang",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hyunwoo Kim",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Wonseok Lee",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yeonwoo Yoo",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Soy Kim",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Minseok Kim",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Junseob Wang",
+     "role": "undergrad",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yunseok Jung",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jonghyeon Nam",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sunggyu Jang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hyeonwoo Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jakang Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dohun Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Junseok Hur",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Donggyu Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sejin Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sunghye Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Eunji Kwon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sung-Yun Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Minjae Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seojeong Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seung Ju Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seongbin Kwon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Haena Song",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Aeri Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jiyoung Min",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jihye Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Minjeong Choi",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daeyeon Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sunmean Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seunggyu Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chanhee Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sangho Yoon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Myong Kong",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seunghan Baek",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hyun-Jeong Kwon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sodam Han",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Eunsik Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sunghoon Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yoonho Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seungwon Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yesung Kang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ho Sub Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yonghee Yun",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Taeho Lim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mingyu Woo",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sanggi Do",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jaemin Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Byeong-Jun Bang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sang-Won Cho",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gyu-Jin Bae",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hae-Seong Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joonho Hyun",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sanghun Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chan Young Jang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Junho Hyeon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kai Chen",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jae Hoon Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sung-In Cho",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jinwook Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hyo-Eon Yang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jae-Seong Lim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dong-Gon Yoo",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Eun-Joo Hwang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kyung Joon Kwon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Philippe Lavole",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jung-Il Ahn",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Myung Jin Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sung-Kyu Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ji Yeon An",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Suk-Ju Kang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Taehoon Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jae Woon Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wook Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Bong Suk Kang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hyung Gyun Yang",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yasir Jan",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Doo Youn Ka",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hyoun-Soo Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tae-Il Bae",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hong Bo Che",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dai Joon Hyun",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sharjeel Saeed",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Min Kyu Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kyung-Tae Do",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jong-Suk Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jong Sub Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sang Yeop Back",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Bong-Hyun Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yang Hyo Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "So Wi jo",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joong-Min Ra",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jong Eun Koo",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jung-Yun Choi",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gwon-Ho Ryu",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Haeng Sun Son",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sung-Pil Moon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seokhyeong Kang",
+     "role": "faculty",
+     "section": "alumni",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Jae-Rim Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tak-Yung Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tae-Hoon Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Tae-Hwan Park",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Byeong-Cheol Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Min-Su Kim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sung-Wook Jung",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mun Hyun Jung",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hyung-Joong Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jae Hyuck Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yong Hwan Noh",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jin Kuc Cho",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joon Young Cho",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Myung Sub Sim",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sang-Yeol Han",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jae-Soo Yoon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Dong Hahk Lee",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kwon Ho Cha",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Young Se Kwon",
+     "role": "student",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Reviewer 2026-12-29: csdl.postech.ac.kr certificate now verifies with the ordinary capture; read member board pages 1-3 and Alumni board pages 1-7 (live). Alumni board is undated and names no adviser; pages 4-7 reach back before the PI started (Seokhyeong Kang himself is listed, so the older names are an earlier group's). All undated, so none counts.",
+   "extra_pages": [
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_1&page=2",
+     "sha256": "2c8e5e922ac7d330903c6103f67d971daa1acfb45ee67630eb95b55c9d9fb9d8"
+    },
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_1&page=3",
+     "sha256": "a794d22e604094e7b3f39bd22476a3ea800ec2b2feca7da7ba8433080d420d2c"
+    },
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_2",
+     "sha256": "8431f1dc3459c3a5bf94b6d800ae96ef13fb063220bb64f4740db025c10e7c04"
+    },
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_2&page=2",
+     "sha256": "4e8fb81d29d3a64dbd18c1deee01fe1dc9447b054a28df153197db498547c1f1"
+    },
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_2&page=3",
+     "sha256": "93e64f0f90d0916d46fa9b453e713f6c8131f3c8cb79daa8ab859edb2d4f9970"
+    },
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_2&page=4",
+     "sha256": "aff664654c90c8c478f688b8ae1af8f32a4b0f21bdd0c558c2cac6eed717c3c0"
+    },
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_2&page=5",
+     "sha256": "6f1c2567d587bb743985a5dad58043a0d004e055ac84d65a34bcd913ef7c5230"
+    },
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_2&page=6",
+     "sha256": "ccb3a96c9f13c14af5f6c440d48258b06cbb4bb5760f1ef4f35247be33a82794"
+    },
+    {
+     "url": "https://csdl.postech.ac.kr/bbs/board.php?bo_table=sub4_2&page=7",
+     "sha256": "d623d569e6e53f38989b36d8c1d632834655ad0884c221a03eb440336b11889a"
+    }
+   ]
+  },
+  {
+   "pi": "Seon-Kyoo Lee",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://ics-lab.postech.ac.kr/people/advisor",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://ics-lab.postech.ac.kr/people/members",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ics-lab.postech.ac.kr/people/alumni",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://ics-lab.postech.ac.kr/people/members",
+    "sha256": "2029420651010cf2f132e03c3e46cb160a9a85e2cfb28a40456e73e41801b3ac",
+    "quote": "Graduate Students",
+    "fetched_at": "2026-12-29T13:22:51"
+   },
+   "listed": [
+    {
+     "name": "김병찬 Byeong-Chan Kim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "김태현 Taehyeon Kim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "김민욱 Minwook Kim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "성현우 Hyeonwoo Seong",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "박정빈 Jeongbin Park",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "이제원 Jewon Lee",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "김 성훈 Sunghoon Kim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "김영건 Younggun Kim",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "송한얼 Han-Ul Song",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "최한민 Hanmin Choi",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "조한빈 Han bin Jo",
+     "role": "intern",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "황선우 Sunwoo Hwang",
+     "role": "intern",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "김주은 Joo eun Kim",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "문지원 Ji-Won Moon",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "김승범 Seung-Beom Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    }
+   ],
+   "notes": "Own lab ICSL members + alumni (live). Byeong-Chan Kim is marked co-advised from PICS (kept).",
+   "extra_pages": [
+    {
+     "url": "https://ics-lab.postech.ac.kr/people/alumni",
+     "sha256": "56e9291a7bbc43dbf7dcd173324c5847f3bf1ec0f5f56c389d17fe42d9e71f20"
+    }
+   ]
+  },
+  {
+   "pi": "Seungjin Choi",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://mlg.postech.ac.kr/~seungjin/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20171227181034id_/http://mlg.postech.ac.kr/~seungjin/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20181213145533id_/http://mlg.postech.ac.kr/~seungjin/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20191218130540id_/http://mlg.postech.ac.kr/~seungjin/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "http://mlg.postech.ac.kr/~seungjin/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://mlg.postech.ac.kr/~seungjin/students.html",
+    "sha256": "3583f2b8bb27d160553397f6bfb6259edec643659e1cb07d15399dbe1dd8c645",
+    "quote": "Past Students",
+    "fetched_at": "2026-12-29T13:23:56"
+   },
+   "listed": [
+    {
+     "name": "Jungtaek Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Saehoon Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Juho Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Bonkon Koo",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Yong-Deok Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Hyohyeong Kang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Kye-Hyeon Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Yunjun Nam",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Yongsoo Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Sunho Park",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Jiho Yoo",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Sangki Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Jong Kyoung Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Hyekyoung Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Beomjo Shin",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Youngnam Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Wonbin Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Yoonho Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Minseop Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Inhyuk Jo",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Jiyuu Yi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Hahn Thi Vu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Sojeong Ha",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Hien Duy Pham",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Huong Thi Pham",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Eunsil Gim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Thu Hoai Tran",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Huyen Le Thanh",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Sangmin Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Hyojung Shin",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Shounan An",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Sun Ho Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Minje Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Jaehwan Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Kijeong Nam",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Heeyoul Choi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Sookjeong Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Seong-Cheol Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Yong-Choon Cho",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Inseon Jang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Yongjin Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Hyejin Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Hye-Kyoung Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Heonseok Hong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2002
+     ]
+    },
+    {
+     "name": "O Young Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Youngki Lyu",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    }
+   ],
+   "notes": "Own students page (live). Current headings (Postdocs/Ph.D./M.S.) are empty; PI has left (homepage \"was a Professor\"). One entry per person (PhD over MS). Co-supervised kept."
+  },
+  {
+   "pi": "Sunghyun Cho",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://scho.postech.ac.kr/cv",
+     "source": "student row source"
+    },
+    {
+     "url": "https://cg.postech.ac.kr/ourteam",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20241112115142id_/https://cg.postech.ac.kr/ourteam/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://cg.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://scho.postech.ac.kr/cv",
+    "sha256": "ae01d15900d7de27cd5e39271ac88c864cc9dbeca784a73619a3f6d4f2bbc064",
+    "quote": "PhD Students",
+    "fetched_at": "2026-12-29T13:23:57"
+   },
+   "listed": [
+    {
+     "name": "Wonjoon Jin",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Geonung Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seungjoo Shin",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Heemin Yang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nuri Ryu",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Woohyeok Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jinhyeok Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jiyun Won",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gyujin Sim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jeongeun Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jungin Jang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yunkyu Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kyujin Han",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daeyeon Kim",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gangmin Kwon",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Junpyo Seo",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kyoungkook Kang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jaesung Rim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Janghyeok Han",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Minsu Gong",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Haeyun Choi",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jaekyeong Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Hyeongmin Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Haechan Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Hwayoon Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Geonu Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Seongtae Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Kiyeon Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Jucheol Won",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://scho.postech.ac.kr/cv",
+      "sha256": "ae01d15900d7de27cd5e39271ac88c864cc9dbeca784a73619a3f6d4f2bbc064",
+      "quote": "Jucheol Won (MS 2020, DGIST)",
+      "school": "DGIST"
+     }
+    },
+    {
+     "name": "Janghun Jo",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://scho.postech.ac.kr/cv",
+      "sha256": "ae01d15900d7de27cd5e39271ac88c864cc9dbeca784a73619a3f6d4f2bbc064",
+      "quote": "Janghun Jo (MS 2020, DGIST)",
+      "school": "DGIST"
+     }
+    },
+    {
+     "name": "Seoyoun Ji",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://scho.postech.ac.kr/cv",
+      "sha256": "ae01d15900d7de27cd5e39271ac88c864cc9dbeca784a73619a3f6d4f2bbc064",
+      "quote": "Seoyoun Ji (MS 2020, DGIST, co-advised with Prof. Hoon Sung Chwa)",
+      "school": "DGIST"
+     }
+    },
+    {
+     "name": "Junghun Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://scho.postech.ac.kr/cv",
+      "sha256": "ae01d15900d7de27cd5e39271ac88c864cc9dbeca784a73619a3f6d4f2bbc064",
+      "quote": "Junghun Kim (MS 2019, DGIST, now at Industrial Bank of Korea)",
+      "school": "DGIST"
+     }
+    },
+    {
+     "name": "Jaeyong Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://scho.postech.ac.kr/cv",
+      "sha256": "ae01d15900d7de27cd5e39271ac88c864cc9dbeca784a73619a3f6d4f2bbc064",
+      "quote": "Jaeyong Park (MS 2019, DGIST, co-advised with Prof. Suha Kwak )",
+      "school": "DGIST"
+     }
+    },
+    {
+     "name": "Jiwoon Ahn",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://scho.postech.ac.kr/cv",
+      "sha256": "ae01d15900d7de27cd5e39271ac88c864cc9dbeca784a73619a3f6d4f2bbc064",
+      "quote": "Jiwoon Ahn (MS 2019, DGIST, co-advised with Prof. Suha Kwak , now at Kakao)",
+      "school": "DGIST"
+     }
+    }
+   ],
+   "notes": "Own CV page with student list (live); CG lab page is shared and not used. DGIST alumni excluded with same-line proof (POSTECH from Aug 2019)."
+  },
+  {
+   "pi": "Tae-Hyun Oh",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20220524022642id_/https://ami.postech.ac.kr/members",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20231219053855id_/https://ami.postech.ac.kr/members",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240918022848id_/https://ami.postech.ac.kr/members",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ami.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20240918022848id_/https://ami.postech.ac.kr/members",
+    "sha256": "f3f4e93da23f37d4009e38275d319b8101c1103ef93b87f80d5c174c9e2c7315",
+    "quote": "Current Members",
+    "fetched_at": "2026-12-29T13:26:14"
+   },
+   "listed": [
+    {
+     "name": "Tae-Hyun Oh",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Nam Hyeon-Woo",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Moon Ye-Bin",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kwon Byung-Ki",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kim Youwang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kim Sung-Bin",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kim Jun-Seong",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hyunwoo Ha",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kim Ji-Yeon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kim Yu-Ji",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jo Won-Jun",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Oh Hyun-Bin",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Choi Wonseok",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lee Hyoseok",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shin Dong-Yeon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kim GeonU",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Han EunGi",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lee Jung-Mok",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Lee Chae-Yeon",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sohwi Lim",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Baek Seong-Eun",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kyeongseon Ella Kim",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Kim Yewon",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Song Seung-Ah",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Lee Hyun",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Corentin Nivelet Etcheberry",
+     "role": "visiting",
+     "section": "other",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Avilasha Mandal",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Do Huu Dat",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jisoo Kim",
+     "role": "intern",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Han Byeol-Yi",
+     "role": "visiting",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Kim Ji-Yun",
+     "role": "staff",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jieun Lee",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Kyungdon Joo",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Own AMI lab members page, Wayback 2024-09 (live host does not answer). One entry per person (current student over earlier MS-alumni/researcher lines). \"Researcher\" = staff. Earlier captures 2022/2023 add no further student."
+  },
+  {
+   "pi": "Wook-Shin Han",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20231205221238id_/http://dslab.postech.ac.kr/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251115184211id_/http://dslab.postech.ac.kr/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "http://dslab.postech.ac.kr/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "http://dslab.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://dslab.postech.ac.kr/team/",
+    "sha256": "0a27806083383f3b895888114aa9462eafbeeff591fee8c962a6fbb956d867f7",
+    "quote": "Group Members",
+    "fetched_at": "2026-12-29T13:25:00"
+   },
+   "listed": [
+    {
+     "name": "Wook-Shin Han",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Jeong-Hoon Lee",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yukyoung Lee",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "WonSeok Lee",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Sunho Cha",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "JaeHyun Ha",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "HyukKyu Kang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jueun Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sangoh Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "InHyuk Na",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sungho Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Taejun Yoon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Joohyung Yun",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seungah Jang",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "HyoJeong Yun",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Inseong Baek",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Junwoo Hong",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Minwoo Kim",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Woojin Lee",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Junho Moon",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gain Shin",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Romans Kasperovics",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinha Kim",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Junyoung Kim",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jihwan Lee",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Lydia Manikonda",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinoh Oh",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Minh-Duc Pham",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinsoo Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seongyun Ko",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "DoYup Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kyoungmin Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "YeonSu Park",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "HyeonJi Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kijae Hong",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "TaeSung Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Won-Sik Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Je-Yong Shin",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Woo-Seong Kwak",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sungjin Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sungmun Chung",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Seon-Hyo Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sunji Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daniel Tri Nguyen",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sang-Yeon Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kyung-Yul Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Byeong hoon So",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "SeungMin Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "JungHo Cho",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "MinWoo Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "JiSung Jung",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "JeongEun Ha",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jeongeum Seok",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "JooYoung Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thanh-Hieu Bui",
+     "role": "member",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Joong-Won Hwang",
+     "role": "member",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Jaehwa Kim",
+     "role": "member",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "KyoungHun Kim",
+     "role": "member",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Chang-Uk Kwak",
+     "role": "member",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Changhyun Min",
+     "role": "member",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Trong-Dat Nguyen",
+     "role": "member",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Jeong-Ki Park",
+     "role": "member",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Min Yu",
+     "role": "member",
+     "section": "other",
+     "years": []
+    }
+   ],
+   "notes": "Own lab team page (live). Alumni undated (strict rule: not counted). Honorary members recorded as other."
+  },
+  {
+   "pi": "Young Myoung Ko",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.lstlab.org/people/professor/index.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.lstlab.org/people/alumni/index.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.lstlab.org/people/index.html",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.lstlab.org/people/index.html",
+    "sha256": "d22f336e6114f71fe0db6b309de41da16b19d3b0b5398c26c9baafced8a1d8e3",
+    "quote": "Research members",
+    "fetched_at": "2026-12-29T13:25:01"
+   },
+   "listed": [
+    {
+     "name": "Young Myoung Ko",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Minseok Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jaehyoung Ju",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Donghyun Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mingyu Son",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Samuel Yoon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Juyoung Ha",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jeesoo Baik",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Minjun Son",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seunghoon Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jaechan Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Cheol Hui Jeong",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Junhui Park",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Haiwon Jang",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dong Geun Kim",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gyujin Park",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jongwon Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jeongyoon Shin",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Dayoung Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Chan Yeong Moon",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Ju Ho Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Eunbi Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Phuc Tran Hong Nguyen",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Seung Min Baik",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Dongyeon Jeong",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Chang Hyup Oh",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Yongkyu Cho",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Euihwan Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Insoo Jung",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    }
+   ],
+   "notes": "Own lab LST people + alumni (live). Jongwon Kim (now postdoc) and Jeongyoon Shin (now research staff) listed once with their degree.",
+   "extra_pages": [
+    {
+     "url": "https://www.lstlab.org/people/alumni/index.html",
+     "sha256": "930da9aa1ff3cb7da6854c87a32f31a02af99436260561ca52589f6972db41e1"
+    }
+   ]
+  },
+  {
+   "pi": "Youngjin Kim [POSTECH primary 65825cb1b95e]",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://powersys.postech.ac.kr/eslab/mem/current-members.do",
+     "source": "student row source"
+    },
+    {
+     "url": "https://powersys.postech.ac.kr/eslab/bbs/news.do",
+     "source": "student row source"
+    },
+    {
+     "url": "https://powersys.postech.ac.kr/eslab/mem/alumni.do",
+     "source": "student row source"
+    },
+    {
+     "url": "https://eee.postech.ac.kr/en-people/en-professor/view.php?id=339",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://powersys.postech.ac.kr/eslab/mem/current-members.do",
+    "sha256": "dcd9e6ef92ebf384f9c0064fabd2c225043888601c182e5cdbadfea29b3aae62",
+    "quote": "Current Members",
+    "fetched_at": "2026-12-29T13:25:07"
+   },
+   "listed": [
+    {
+     "name": "Prasanth Ram J",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Derick Mathew",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Gi-Ho Lee",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Teke Gush",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Seung-Jun Ham",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ki-Chang Yoon",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ji-Hun Ha",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gi-Woong Han",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Seung-Wan Nam",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yu-Seok Jang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yeong-Woo Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dong-Hwan Shin",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Byeong-Cheol Jeong",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Woo-Rim Oh",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Min-Yeong Kang",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gyeong-Bin Ko",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tae-Woo Kang",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ju-Hyeon Kim",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yun-Su Choi",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Se-In Na",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jae-pil Ban",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jae-Young Park",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Ye-Eun Jang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jae-Beom Im",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jun-Soo Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Soon-Young Kwon",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Jong-Hyun Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Gook-Pil Yang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Sang-Won Hwang",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "notes": "Own lab ESL current + alumni (live). Gi-Ho Lee (PhD 2025, now postdoc), Dong-Hwan Shin and Byeong-Cheol Jeong (MS alumni, now PhD) listed once. Research Assistant = staff.",
+   "extra_pages": [
+    {
+     "url": "https://powersys.postech.ac.kr/eslab/mem/alumni.do",
+     "sha256": "48e8e527ecfd8f6d773a2521b1ba6d90287f705985317f4a37f81a93de6da5de"
+    }
+   ]
+  },
+  {
+   "pi": "곽수하",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20230624074152id_/https://suhakwak.github.io/team.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240419190507id_/https://suhakwak.github.io/team.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250816215343id_/https://suhakwak.github.io/team.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260809075936id_/https://suhakwak.github.io/team.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20181230190349id_/https://cvlab.postech.ac.kr/~mcho/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://cvlab.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://suhakwak.github.io/team.html",
+    "sha256": "0616d56c1a1e7345bcb32b740af6ef376bf0e80287d0025ff28f2ae8940c16e1",
+    "quote": "Undergrad Interns and Visitors",
+    "fetched_at": "2026-12-29T13:25:12"
+   },
+   "listed": [
+    {
+     "name": "Suha Kwak",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Dongwon Kim",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Sohyun Lee",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinsung Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Inho Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Youngkil Song",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Taegyu Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jaehyun Pahk",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Taekyoung Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dongmin Kang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yoonjae Baek",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gawon Seo",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yeho Gwon",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Namhun Kim",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Namho Kim",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hyunuk Shin",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jaesang Won",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kyungrae Kang",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Inkwan Hwang",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Heeseo Kim",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Duckhun Seo",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Bosung Seo",
+     "role": "undergrad",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Boseung Jeong",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Minguk Kang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Donghyeon Kwon",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Dongkeun Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Sungyeon Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Sehyun Hwang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Namyup Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Nayeong Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Juwon Kang",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Youngseok Yoon",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Seoyeon Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jungwoo Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Hyunjoon Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Minkyo Seo",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Taeyoung Son",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Kyungmoon Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jiwoon Ahn",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://suhakwak.github.io/team.html",
+      "sha256": "0616d56c1a1e7345bcb32b740af6ef376bf0e80287d0025ff28f2ae8940c16e1",
+      "quote": "Jiwoon Ahn (DGIST MS, 2019; now",
+      "school": "DGIST"
+     }
+    },
+    {
+     "name": "Jaeyong Park",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://suhakwak.github.io/team.html",
+      "sha256": "0616d56c1a1e7345bcb32b740af6ef376bf0e80287d0025ff28f2ae8940c16e1",
+      "quote": "Jaeyong Park (DGIST MS, 2019;",
+      "school": "DGIST"
+     }
+    },
+    {
+     "name": "Azammat Charaf Zadah",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Junhyeong Cho",
+     "role": "intern",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    }
+   ],
+   "notes": "Own team page (live). DGIST MS alumni excluded with same-line proof."
+  },
+  {
+   "pi": "박상돈",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://sangdon.github.io/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://sangdon.github.io/team/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://sangdon.github.io/publication/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20250807003038id_/https://sangdon.github.io/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240912154558id_/https://sangdon.github.io/team/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ml.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sangdon.github.io/team/",
+    "sha256": "b20a0f7e5f39684f780fd92e87588c3a3184d31ef33aa05e107e7ea0661caeaf",
+    "quote": "Leader",
+    "fetched_at": "2026-12-29T13:25:13"
+   },
+   "listed": [
+    {
+     "name": "Sangdon Park",
+     "role": "faculty",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Amir",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Deokhyung Kang",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Minjae Lee",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Kyungmin Kim",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Junyoung Yang",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yoonjae Jung",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jaewan Choi",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Junyoung Park",
+     "role": "phd",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Byeonggyu Kim",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jaewoo Jeong",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Minseok Kim",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sechan Lee",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jungbin Jun",
+     "role": "ms",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jiyoung Choi",
+     "role": "staff",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yohan Lee",
+     "role": "intern",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hyeonu Cho",
+     "role": "intern",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Namgyu Park",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Minjae Gwon",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    }
+   ],
+   "notes": "Own team page (live). Yohan Lee prints \"SKKU CSE Undergrad\" (visiting intern, kept). Years printed as '25 / '26."
+  },
+  {
+   "pi": "옥정슬",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://sites.google.com/view/jungseulok",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20230324172005id_/https://sites.google.com/view/jungseulok",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ml.postech.ac.kr/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.google.com/view/jungseulok",
+    "sha256": "0b3ea344ad1a00dc02fa215ab1c9a55fdef07560d1b9f6da620eda2ba582cd6a",
+    "quote": "Students",
+    "fetched_at": "2026-12-29T13:25:14"
+   },
+   "listed": [
+    {
+     "name": "Youngsik Yoon",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jabin Koo",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jinhwan Nam",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Seungjoon Lee",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Sunung Mun",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Minwoo Jang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Minhyeon Oh",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jeongyeon Hwang",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "SeockBean Song",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Sungjae Lee",
+     "role": "phd",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Changhwan Sung",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Suhwan Kim",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Junhyuk Kwon",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Chi Yeong Heo",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jangwon Son",
+     "role": "ms",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jaechang Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hyejin Park",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hoyoung Kim",
+     "role": "phd",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jeongjin Kim",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Seokhee Jin",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Gangbok Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yunjoo Lee",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jinwoo Jeon",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Byungchan Ko",
+     "role": "ms",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    }
+   ],
+   "notes": "Own homepage Post-doc / Students / Alumni (live). Postdocs Hoyoung Kim and Jaechang Kim listed once with their 2026 degree; SeockBean Song once as current PhD."
+  }
+ ],
+ "filled_by": "claude-s06-1228-filler-postech",
+ "signoff": {
+  "reviewer": "claude-s06-1228-reviewer-postech",
+  "date": "2026-12-29",
+  "note": "Checked all 30 entries against stored captures. Changes: (1) Seokhyung Kang: added member pages 2-3 and alumni pages 1-7 (certificate now verifies), all names listed, alumni undated, PI himself is_the_pi. (2) Jong Kim: readable -> unverifiable/page_unreachable (only another professor's page names a student). (3) Hyun Jong Yang: readable -> unverifiable/no_member_list_page (only list is the pre-POSTECH UNIST alumni). Other 27 entries unchanged."
+ },
+ "filled_date": "2026-12-29"
+}
