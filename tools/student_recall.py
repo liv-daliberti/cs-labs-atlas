@@ -837,6 +837,10 @@ def decode_page(raw):
         return raw.decode('gb18030', 'replace')
 
 
+BLOCK_TAGS = (r'address|article|aside|blockquote|center|dd|div|dl|dt|fieldset|figcaption|figure|footer|form|h[1-6]|header|hr|li|main|nav|ol|option|p|pre|'
+              r'section|table|tbody|tfoot|thead|title|tr|ul')
+
+
 def page_text_lines(raw):
     """The visible text of a stored page with line breaks kept at block ends (for a checker to read), links dropped."""
     if raw.startswith(b'%PDF-'):
@@ -846,6 +850,20 @@ def page_text_lines(raw):
         except (FileNotFoundError, subprocess.CalledProcessError, subprocess.TimeoutExpired):
             return ''
         return '\n'.join(' '.join(line.split()) for line in extracted.splitlines() if line.strip())
+    s = without_hidden_html(decode_page(raw))
+    # A newline in HTML source is a space on screen; only <pre> text keeps its own line breaks.
+    s = re.sub(r'(?is)<pre\b.*?</pre>', lambda m: m.group(0).replace('\n', '<br>'), s)
+    s = re.sub(r'\s+', ' ', s)
+    s = re.sub(rf'(?i)</?(?:{BLOCK_TAGS})\b[^>]*>|<br\s*/?>', '\n', s)
+    s = html.unescape(re.sub(r'<[^>]+>', ' ', s)).replace('\xa0', ' ')
+    return '\n'.join(' '.join(x.split()) for x in s.split('\n') if x.strip())
+
+
+def source_text_lines(raw):
+    """The lines of an HTML page as page_text_lines cut them before 2026-12-29 (source-code newlines counted as line breaks).
+    Kept only so that a quote recorded from such a line stays valid; never shown to a checker."""
+    if raw.startswith(b'%PDF-'):
+        return page_text_lines(raw)
     s = decode_page(raw)
     s = without_hidden_html(s)
     s = re.sub(r'(?i)</(p|div|li|tr|h\d|section|ul|table)>|<br\s*/?>', '\n', s)
@@ -1357,7 +1375,7 @@ def verified_external_school(entry, pages, conn, key):
     name, q, institution = norm_text(entry.get('name') or ''), norm_text(quote), norm_text(school)
     if not (name and name in q and institution in q):
         return False
-    return any(norm_text(line) == q for line in page_text_lines(stored['raw']).splitlines())
+    return any(norm_text(line) == q for lines in (page_text_lines, source_text_lines) for line in lines(stored['raw']).splitlines())
 
 
 def _weights(sample_rows, sizes):

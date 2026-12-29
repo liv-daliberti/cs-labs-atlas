@@ -510,6 +510,32 @@ def test_page_text_lines_keeps_block_breaks():
     assert R.page_text_lines(b'<ul><li>A One</li><li>B Two</li></ul><script>x</script>') == 'A One\nB Two'
 
 
+def test_page_text_lines_reads_source_newlines_as_a_browser_does():
+    # Haizhou Li's page (CUHK-Shenzhen): the HTML source is wrapped at 78 characters inside one <p>, the screen shows one entry.
+    raw = b"<p>23. Mehmet Sinan\nYILDIRIM <span\nstyle='x'>(NUS)</span>, 01/2022 -</p>\n<p>24. Ada\nLovelace (NTU)</p>"
+    assert R.page_text_lines(raw) == '23. Mehmet Sinan YILDIRIM (NUS) , 01/2022 -\n24. Ada Lovelace (NTU)'
+    # Separate blocks never join, whichever tag opens or closes them, and <pre> keeps its line breaks.
+    assert R.page_text_lines(b'<dl><dt>Ada Lovelace\n<dd>NUS</dl><p>Bob One\n<p>NTU<pre>Cy Two\nHKU</pre>').split('\n') == [
+        'Ada Lovelace', 'NUS', 'Bob One', 'NTU', 'Cy Two', 'HKU']
+
+
+def test_source_newline_proof_line_binds_person_and_school_and_old_quotes_stay_valid():
+    raw = b'<ul><li>Ada Lovelace\n(National University of Singapore), 2022</li><li>Bob One</li><li>Monash University\nand others</li></ul>'
+    c = sqlite3.connect(':memory:')
+    c.execute('create table live (url text primary key, fetched_at text, status int, sha256 text, content_type text, raw_zlib blob, text text)')
+    import hashlib, zlib
+    sha = hashlib.sha256(raw).hexdigest(); url = 'https://lab.example/people'
+    c.execute('insert into live values (?,?,?,?,?,?,?)', (url, '2026', 200, sha, 'text/html', zlib.compress(raw), ''))
+    def ok(name, quote, school):
+        e = dict(name=name, exclude='outside_school', outside_school_evidence=dict(url=url, sha256=sha, quote=quote, school=school))
+        return R.verified_external_school(e, [dict(url=url, sha256=sha)], c, 'no-such-school')
+    assert ok('Ada Lovelace', 'Ada Lovelace (National University of Singapore), 2022', 'National University of Singapore')
+    assert not ok('Bob One', 'Bob One Monash University and others', 'Monash University')      # two entries are not one line
+    assert not ok('Bob One', 'Bob One', 'Monash University')
+    assert ok('Ada Lovelace', 'Ada Lovelace (National University of Singapore), 2022', 'Singapore')
+    assert 'Monash University' in R.source_text_lines(raw).split('\n')                      # the earlier cut is still known
+
+
 def test_page_text_reads_attribute_names_of_a_data_file():
     assert 'ada lovelace' in R.page_text(b'<people><person name="Ada Lovelace" role="phd"/></people>')
     assert 'ada lovelace' not in R.page_text(b'<html><body><a title="Ada Lovelace">x</a></body></html>')
