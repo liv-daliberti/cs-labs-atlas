@@ -1,0 +1,139 @@
+{
+ "school": "uestc",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-29T06:26:59Z",
+ "seed": "1c40a9f5f3ec",
+ "n": 50,
+ "worker": "claude-s5-1222",
+ "population": {
+  "高辉": "c490d5dda1d5a8fe",
+  "吴劲": "838874b6de294657",
+  "张引": "bd89ed6185a4b785",
+  "李珂": "612c7e00d73a624c",
+  "傅彦": "443ea10dc688cc20",
+  "郝玉洁": "74e2343dffb6b34f",
+  "曹晟": "a6186213023918f3",
+  "余盛季": "d4d9dc3ead63edd9",
+  "杨挺": "42cbfb09d097126d",
+  "王晓斌": "4d5364544ce99695",
+  "魏祖宽": "5e05167fafe0a9af"
+ },
+ "sample": [
+  "余盛季",
+  "傅彦",
+  "吴劲",
+  "张引",
+  "曹晟",
+  "李珂",
+  "杨挺",
+  "王晓斌",
+  "郝玉洁",
+  "高辉",
+  "魏祖宽"
+ ],
+ "sample_hash": "b8ee755484c613e3",
+ "reviewer": "sonnet-uestc-identity-r3-1229",
+ "verdicts": [
+  {
+   "name": "余盛季",
+   "verdict": "pass",
+   "evidence": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20009?yxsh=08: associate professor, sjyu@uestc.edu.cn, no publications. Stored OpenAlex sweep: A5004408250 (2021 text matching) and A5100532850 ('Yu Shengji', 2017 cloud computing), one UESTC SCSE work each, no ORCID, no e-mail tie (note: the row counts one id; there are two, one name-reversed). api.openalex.org raw-affiliation search for sjyu@uestc.edu.cn: 0. Local DBLP dump 2026-09-01: homepages/147/6897 'Shengji Yu', no affiliation note.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "傅彦",
+   "verdict": "pass",
+   "evidence": "No advisor page found under the yjsjy indexes read. Stored OpenAlex sweep: several Yan Fu ids (A5010806818, A5110082043, A5102773413, A5085341638 among the larger), no e-mail or identifier tie to the PI. Local DBLP dump 2026-09-01: no Yan Fu record with a UESTC note. Web search found no non-disallowed PI page.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "吴劲",
+   "verdict": "fail",
+   "evidence": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/10721?yxsh=09: 吴劲, SISE professor, e-mail wj@uestc.edu.cn, papers in KDD, WWW, INFOCOM, Neural Networks. https://api.openalex.org/works/W3011674106 ('Recommendation via Collaborative Autoregressive Flows', Neural Networks 2020, doi 10.1016/j.neunet.2020.03.010): authorship A5116212182 Jin Wu (ORCID 0000-0001-6653-0088), raw affiliation 'School of Information and Software Engineering, University of Electronic Science and Technology of China, China. Electronic address: wj@uestc.edu.cn'. Proven identity: OpenAlex A5116212182 (13 UESTC works in the sweep, all the SISE / Fan Zhou group line). Do NOT bind DBLP: journals/nn/ZhouMTZWZ20 lists this paper under 'Jin Wu 0002' (18/1539-2, HKUST / UESTC Automation), a different person's profile; 18/1539 is a disambiguation page. The A5116212182 cluster also holds non-UESTC works by namesakes outside the school.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "张引",
+   "verdict": "pass",
+   "evidence": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20279?yxsh=01: 研究员, 理学博士, SICE, no e-mail, no titles. Stored OpenAlex sweep: A5100343725 (radar; carries yinzhang@uestc.edu.cn on W3215715933) and A5100343712 (ORCID 0000-0002-1772-0763) are both large SICE authors; the PI's page read gives no e-mail or identifier to tie either. Local DBLP dump 2026-09-01: 91/3045-2 and 91/3045-3 both carry UESTC notes, neither names the school. Two same-name candidates, no tie. (faculty.uestc.edu.cn not fetched.)",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "曹晟",
+   "verdict": "pass",
+   "evidence": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/11421?yxsh=08: 研究员, e-mail 7332517@qq.com, research in network security and coding, no publications. Stored OpenAlex sweep: A5101425388 / A5140627262 (ORCID 0000-0002-0929-9067) are plausible, A5102821467 (ORCID 0009-0009-8703-7466) is another; no e-mail or identifier tie. OpenAlex raw-affiliation searches for 7332517@qq.com and caosheng@uestc.edu.cn: 0. Local DBLP dump 2026-09-01: 81/1143 'Sheng Cao', no note.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "李珂",
+   "verdict": "pass",
+   "evidence": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/12439?yxsh=08: professor, 哲学博士, kli@uestc.edu.cn, no publications. OpenAlex raw-affiliation search for kli@uestc.edu.cn: 0; no UESTC sweep authorship carries it for a Ke Li. Local DBLP dump 2026-09-01: Ke Li 0019 (75/6627-19) and 0020 (75/6627-20) both carry UESTC notes without a school; 75/6627 is a disambiguation page. Sweep ids A5100343462 and A5100343450 (Exeter/UESTC) are candidates; nothing read ties one.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "杨挺",
+   "verdict": "pass",
+   "evidence": "BORDERLINE, caller should look. https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/20010?yxsh=08: 杨挺, SCSE, yting@uestc.edu.cn. https://api.openalex.org/works/W3105507192 (doi 10.1016/j.compmedimag.2020.101812): A5102829545 Ting Yang (ORCID 0000-0001-7291-6104) carries 'Electronic address: yting@uestc.edu.cn'. So this ONE PAPER is demonstrably the PI's. But A5102829545 is a mixed cluster: 1 of its 55 works has a UESTC affiliation (others Tianjin University, Shaanxi University of Chinese Medicine, COPD medicine, HKBU), so the author id and its ORCID are not demonstrably this PI (PI is a stray in someone else's profile). Local DBLP dump 2026-09-01: the paper (journals/cmig/KumarWKYKAA21) sits on bare 'Ting Yang', whose record 88/3999 is publtype=disambiguation. A5052451594 (UESTC blockchain line) has no e-mail or identifier tie. Under a strictly literal reading of 'candidate's works carry the e-mail' this row would be a fail.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "王晓斌",
+   "verdict": "pass",
+   "evidence": "No advisor page found under the yjsjy indexes read. Stored OpenAlex sweep: A5036254084 (4 works), A5010517882 (1), A5100604906 (1), three different ORCIDs, no tie. Local DBLP dump 2026-09-01: 17/5812 'Xiaobin Wang', no note.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "郝玉洁",
+   "verdict": "pass",
+   "evidence": "No advisor page found under the yjsjy indexes read. Stored OpenAlex sweep: single UESTC candidate A5047239157 (2 works 2016, 2022, SCSE, ORCID 0009-0003-2844-6733); a same-name match only, no page of the PI's ties it. Local DBLP dump 2026-09-01: 28/2365 'Yujie Hao', no note.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "高辉",
+   "verdict": "fail",
+   "evidence": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/10369?yxsh=08: 高辉, SCSE professor since 2006-11, huigao@uestc.edu.cn (data mining, parallel algorithms). https://api.openalex.org/works/W4380079466 ('CFNCM: Collaborative filtering neighborhood-based model for predicting miRNA-disease associations', Comput. Biol. Med. 2023, doi 10.1016/j.compbiomed.2023.107165, since retracted): A5101603187 Hui Gao (ORCID 0000-0002-9557-7739), corresponding, raw affiliation 'School of Computer Science and Engineering, Center for Informational Biology, University of Electronic Science and Technology of China, Chengdu, China. Electronic address: huigao@uestc.edu.cn'. Proven identity: OpenAlex A5101603187 (41 UESTC works in the sweep, mostly SCSE / Big Data Research Center). No DBLP pid: the paper sits on bare 'Hui Gao' (46/5223, disambiguation).",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  },
+  {
+   "name": "魏祖宽",
+   "verdict": "pass",
+   "evidence": "No advisor page found under the yjsjy indexes read. Stored OpenAlex sweep: single named id A5110091114 (2 works 2016, 2024) plus one 2022 authorship with no author id ('Wei Zukuan'); no tie to a PI page. Local DBLP dump 2026-09-01: 03/1954 'Zukuan Wei', no affiliation note. Name match only.",
+   "fixed": false,
+   "reviewed_by": "sonnet-uestc-identity-r3-1229",
+   "seed": "1c40a9f5f3ec",
+   "sample_hash": "b8ee755484c613e3"
+  }
+ ],
+ "reviewed_at": "2026-12-29T06:42:26Z"
+}
