@@ -16,6 +16,7 @@ bin/atlas task done T012 --commit <hash>         # 4. finish with the commit; or
 - Scope keys are the paths/files the task writes. Keep them accurate: overlap is how a duplicate is caught. `--allow-overlap 'reason'` is recorded; use it only for provably disjoint work.
 - A stale claim (no heartbeat for its ttl) stops blocking; the next claimant takes it over. Keep the lease too (`bin/atlas lease acquire <name>`); the queue does not replace it.
 - Long-running work is a restartable Slurm job (explicit --mem/--time/--cpus, `sbatch --test-only` first). The job is the work; agents claim only the REVIEW step ("review T033 results") and heartbeat while the job runs.
+- **No CPU jobs on GPU machines (owner 2026-12-29).** Every node of every Slurm partition we can reach has GPUs (`sinfo -o "%P %N %G"`), so CPU-only work (builds, gates, tests, scans, downloads, collectors) runs on the login/compute host itself under `nice`, restartable (setsid/nohup + a log), not through sbatch/srun/`atlas submit`/`atlas pipeline`. `tools/agent_worktree.sh land` now runs its tests locally by default.
 - Landing: `bin/atlas task land-lock acquire`, then `tools/agent_worktree.sh land <name>`, then `bin/atlas task land-lock release`. Without the lock the land warns (`git config atlas.landLock enforce` makes it refuse).
 
 ## Store-sourced schools: record decisions, never edit their reviewed JSON
