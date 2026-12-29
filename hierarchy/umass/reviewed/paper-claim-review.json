@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "school": "umass",
+ "decisions": [
+  {
+   "id": "umass-20261228-zhai-W7166873331",
+   "pi": "Juan Zhai",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W7166873331",
+    "doi": "10.18653/v1/2026.findings-acl.1768"
+   },
+   "why": "The stored ACL Findings 2026 record lists no institution for Zhai and has no pi-works page row, so the page-1 reader never read it. Page 1 of arXiv v1 (2605.03356, the same paper) places both authors at UMass Amherst Manning CICS. Gehao Zhang is Zhai's PhD student on her own page, but the paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Gehao Zhang link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-28",
+   "evidence": [
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2605/2605.03356v1.pdf",
+     "sha256": "c02cd5859a6a14f1be52ed75f8ad4fded8190d8f377f3531af0e4ff9a5b370bc",
+     "quote": "Gehao Zhang and Juan Zhai"
+    },
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2605/2605.03356v1.pdf",
+     "sha256": "c02cd5859a6a14f1be52ed75f8ad4fded8190d8f377f3531af0e4ff9a5b370bc",
+     "quote": "Manning College of Information and Computer Sciences University of Massachusetts Amherst"
+    }
+   ]
+  }
+ ]
+}
