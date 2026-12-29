@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "school": "yale",
+ "decisions": [
+  {
+   "id": "yale-20261229-liu-W7164920103",
+   "pi": "Chi Liu",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W7164920103",
+    "doi": "10.48550/arxiv.2606.15323"
+   },
+   "why": "The stored sweep record of this June 2026 arXiv preprint gives the byline author 'Liu, Chi' (author id A5138793906) no institution and no raw affiliation. Identity is not the gap (dblp_person_page_doi); the build's school basis is empty, so rows_from_hits drops the hit as hit_without_school_affiliation. The advisee-on-the-byline route does not fire because Jun Hou's advising evidence does not qualify as a stated-advisee anchor (adviser_anchor_basis returns none for it). The work has no pi-works page row, so no page-1 tie exists. Page 1 of arXiv v1 (2606.15323) gives Chi Liu markers b,c: Yale Biomedical Engineering and Yale Radiology and Biomedical Imaging. Jun Hou, on the byline at Yale Biomedical Engineering, is the student recorded in Liu's lab. The paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Jun Hou link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-29",
+   "evidence": [
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2606/2606.15323v1.pdf",
+     "sha256": "e0fdf7bfe1d88400bf4dbb6361737f267e2134c9f273e44477002d0dff5cfb32",
+     "quote": "PPDM: Pixel Puzzling Diffusion Model for Speed and Memory Efficient"
+    },
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2606/2606.15323v1.pdf",
+     "sha256": "e0fdf7bfe1d88400bf4dbb6361737f267e2134c9f273e44477002d0dff5cfb32",
+     "quote": "of Biomedical Engineering, Yale University, New Haven, CT, USA"
+    }
+   ]
+  }
+ ]
+}

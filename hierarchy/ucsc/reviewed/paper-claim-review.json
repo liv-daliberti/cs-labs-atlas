@@ -1,0 +1,157 @@
+{
+ "version": 1,
+ "school": "ucsc",
+ "decisions": [
+  {
+   "id": "ucsc-20261229-wang-W4411119815",
+   "pi": "Xin Eric Wang",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W4411119815",
+    "doi": "10.18653/v1/2025.findings-naacl.448"
+   },
+   "why": "The stored sweep record of this Findings of NAACL 2025 paper gives Xin Eric Wang's authorship (A5100328100) no institution and no raw affiliation. Identity is not the gap (pi_orcid); the school basis is empty, so rows_from_hits drops the hit as hit_without_school_affiliation. The advisee-on-the-byline route does not fire because the roster entries for Saaket Agashe and Yue Fan do not qualify as stated-advisee anchors. The work has no pi-works page row, so the page-1 reader never read it. Page 1 of the arXiv v1 (2310.03903, the earlier three-author version under a slightly different title) gives Wang University of California, Santa Cruz. Saaket Agashe is the student recorded in Wang's lab. The paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Saaket Agashe link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-29",
+   "evidence": [
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2310/2310.03903v1.pdf",
+     "sha256": "40be56303f06048ef561f317f9877cfbcf58e44cdf6a59ab6a4b75f5139bb00a",
+     "quote": "E VALUATING M ULTI -AGENT C OORDINATION A BILI TIES IN L ARGE L ANGUAGE M ODELS"
+    },
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2310/2310.03903v1.pdf",
+     "sha256": "40be56303f06048ef561f317f9877cfbcf58e44cdf6a59ab6a4b75f5139bb00a",
+     "quote": "University of California, Santa Cruz"
+    }
+   ]
+  },
+  {
+   "id": "ucsc-20261229-seifelnasr-W7213373544",
+   "pi": "Magy Seif El-Nasr",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W7213373544"
+   },
+   "why": "The stored sweep record of this September 2026 preprint (no DOI in the record) gives the byline 'El-Nasr, Magy Seif' (A5087676774) no institution and no raw affiliation. Identity is not the gap (pi_orcid); the school basis is empty, so rows_from_hits drops the hit as hit_without_school_affiliation. The advisee-on-the-byline route does not fire because the roster entry for Ulia Zaman (and for the other UCSC students on the byline) does not qualify as a stated-advisee anchor. The work has no pi-works page row, so the page-1 reader never read it. Page 1 of arXiv v1 (2609.13718) gives Seif El-Nasr University of California Santa Cruz. Ulia Zaman is the student recorded in Seif El-Nasr's lab. The paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Ulia Zaman link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-29",
+   "evidence": [
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2609/2609.13718v1.pdf",
+     "sha256": "58dd641f9a264a1545f8833ce4ea1a9a8035aae5b0d56f94157c24f8d9e7a109",
+     "quote": "Oops, Not Now: PEARL, a RAG-Based Support"
+    },
+    {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2609/2609.13718v1.pdf",
+     "sha256": "58dd641f9a264a1545f8833ce4ea1a9a8035aae5b0d56f94157c24f8d9e7a109",
+     "quote": "University of California Santa Cruz"
+    }
+   ]
+  },
+  {
+   "id": "ucsc-20261229-yanik-W2981191000",
+   "pi": "A. Ali Yanik",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W2981191000",
+    "doi": "10.1126/sciadv.aav9786"
+   },
+   "why": "The stored record puts the PI's reviewed OpenAlex id (A5020564110) at UC Santa Cruz, but its byline spells him \"Ahmet A. Yanik\", which the identity name guard reads as a given-name conflict with the census name \"A. Ali Yanik\" (author_id_full_given_name_conflicts, tools/pihier/identity.py), so the work never reaches the lab-paper rows. UCSC's engineering faculty directory lists \"Ahmet A Yanik\", Associate Professor of Electrical and Computer Engineering; a reviewed census alias would remove the conflict and is put to the owner as a recommendation. Maverick McLanahan is the co-author recorded in Yanik's lab, but the paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Maverick McLanahan link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-29",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W2981191000",
+     "sha256": "968ab3898e04d465a5f678c7ae66316d86d33adab123177176f1bcc7450bc9bb",
+     "quote": "Electro-plasmonic nanoantenna: A nonfluorescent optical probe for ultrasensitive label-free detection of electrophysiological signals",
+     "kind": "OpenAlex_work_record",
+     "hash_basis": "SHA256 of the OpenAlex API response body fetched 2026-12-29"
+    },
+    {
+     "url": "https://web.archive.org/web/20250521id_/https://engineering.ucsc.edu/people/faculty",
+     "sha256": "9313a404f7e384ca931f3c13c909bf3f695253bc34d0de3db48116efb61e0acb",
+     "quote": "Ahmet A Yanik"
+    }
+   ]
+  },
+  {
+   "id": "ucsc-20261229-yanik-W3027886265",
+   "pi": "A. Ali Yanik",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W3027886265",
+    "doi": "10.1364/brain.2020.bw4c.2"
+   },
+   "why": "The stored record puts the PI's reviewed OpenAlex id (A5020564110) at UC Santa Cruz, but its byline spells him \"Ahmet A. Yanik\", which the identity name guard reads as a given-name conflict with the census name \"A. Ali Yanik\" (author_id_full_given_name_conflicts, tools/pihier/identity.py), so the work never reaches the lab-paper rows. UCSC's engineering faculty directory lists \"Ahmet A Yanik\", Associate Professor of Electrical and Computer Engineering; a reviewed census alias would remove the conflict and is put to the owner as a recommendation. Maverick McLanahan is the co-author recorded in Yanik's lab, but the paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Maverick McLanahan link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-29",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W3027886265",
+     "sha256": "ca003cd62121636eefffe5d56da9a14331b03ff84e55ddfd901a363746030971",
+     "quote": "Electro-plasmonic nanoresonators for wireless voltage sensing and ultra-high bandwidth brain computer interfaces",
+     "kind": "OpenAlex_work_record",
+     "hash_basis": "SHA256 of the OpenAlex API response body fetched 2026-12-29"
+    },
+    {
+     "url": "https://web.archive.org/web/20250521id_/https://engineering.ucsc.edu/people/faculty",
+     "sha256": "9313a404f7e384ca931f3c13c909bf3f695253bc34d0de3db48116efb61e0acb",
+     "quote": "Ahmet A Yanik"
+    }
+   ]
+  },
+  {
+   "id": "ucsc-20261229-yanik-W3083385229",
+   "pi": "A. Ali Yanik",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W3083385229",
+    "doi": "10.1117/12.2569154"
+   },
+   "why": "The stored record puts the PI's reviewed OpenAlex id (A5020564110) at UC Santa Cruz, but its byline spells him \"Ahmet A. Yanik\", which the identity name guard reads as a given-name conflict with the census name \"A. Ali Yanik\" (author_id_full_given_name_conflicts, tools/pihier/identity.py), so the work never reaches the lab-paper rows. UCSC's engineering faculty directory lists \"Ahmet A Yanik\", Associate Professor of Electrical and Computer Engineering; a reviewed census alias would remove the conflict and is put to the owner as a recommendation. Maverick McLanahan is the co-author recorded in Yanik's lab, but the paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Maverick McLanahan link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-29",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W3083385229",
+     "sha256": "6adeae55329d32263508e19c1573180a3af15dd572b432d884fdda14fb49f3fc",
+     "quote": "Field-effect electro-plasmonics: a quantum leap in neurotechnologies",
+     "kind": "OpenAlex_work_record",
+     "hash_basis": "SHA256 of the OpenAlex API response body fetched 2026-12-29"
+    },
+    {
+     "url": "https://web.archive.org/web/20250521id_/https://engineering.ucsc.edu/people/faculty",
+     "sha256": "9313a404f7e384ca931f3c13c909bf3f695253bc34d0de3db48116efb61e0acb",
+     "quote": "Ahmet A Yanik"
+    }
+   ]
+  },
+  {
+   "id": "ucsc-20261229-yanik-W3090414497",
+   "pi": "A. Ali Yanik",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W3090414497",
+    "doi": "10.1364/cleo_qels.2020.fm3q.2"
+   },
+   "why": "The stored record puts the PI's reviewed OpenAlex id (A5020564110) at UC Santa Cruz, but its byline spells him \"Ahmet A. Yanik\", which the identity name guard reads as a given-name conflict with the census name \"A. Ali Yanik\" (author_id_full_given_name_conflicts, tools/pihier/identity.py), so the work never reaches the lab-paper rows. UCSC's engineering faculty directory lists \"Ahmet A Yanik\", Associate Professor of Electrical and Computer Engineering; a reviewed census alias would remove the conflict and is put to the owner as a recommendation. Maverick McLanahan is the co-author recorded in Yanik's lab, but the paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Maverick McLanahan link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-29",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W3090414497",
+     "sha256": "d9d106ad95b5b1b0876a0457ff6aa5457f147344fb2f542728477074c598d162",
+     "quote": "Ultrasensitive Field-Effect Plasmonics: Electro-Active Probes for Wireless Voltage Sensing and Electrophysiology",
+     "kind": "OpenAlex_work_record",
+     "hash_basis": "SHA256 of the OpenAlex API response body fetched 2026-12-29"
+    },
+    {
+     "url": "https://web.archive.org/web/20250521id_/https://engineering.ucsc.edu/people/faculty",
+     "sha256": "9313a404f7e384ca931f3c13c909bf3f695253bc34d0de3db48116efb61e0acb",
+     "quote": "Ahmet A Yanik"
+    }
+   ]
+  }
+ ]
+}

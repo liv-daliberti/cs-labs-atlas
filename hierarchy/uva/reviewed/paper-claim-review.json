@@ -170,6 +170,27 @@
      "kind": "faculty_end_moved"
     }
    ]
+  },
+  {
+   "id": "uva-20261229-brandtpearce-W2783373028",
+   "pi": "Maite Brandt-Pearce",
+   "decision": "hold",
+   "match": {
+    "oa": "https://openalex.org/W2783373028",
+    "doi": "10.1109/ecoc.2017.8345997"
+   },
+   "why": "The stored record of this ECOC 2017 paper spells the PI's byline 'Malte Brandt-Pearce' under the reviewed author id A5080067300, with a University of Virginia affiliation. 'Malte' contradicts the census given name 'Maite', so the full-given-name guard drops the surname-only hit under the reviewed id (author_id_full_given_name_conflicts) and the work never reaches rows_from_hits. The work has no arXiv copy and no pi-works row, so page 1 was not read. Yuxin Xu, on the byline at the University of Virginia, is the student recorded in Brandt-Pearce's lab. The paper-claim layer has no admit decision, so no build route admits this work. The hold records that review outcome for the open Yuxin Xu link and admits no paper.",
+   "reviewed_by": "claude-s3-all-1219",
+   "reviewed_at": "2026-12-29",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/W2783373028",
+     "sha256": "66e8d6c16741882e2c913ee22a803e9315e25badc13fe606c2d91e201cf01435",
+     "quote": "Regenerator Site Predeployment in Nonlinear Dynamic Flexible-Grid Networks",
+     "kind": "openalex_record",
+     "hash_basis": "response body"
+    }
+   ]
   }
  ]
 }
