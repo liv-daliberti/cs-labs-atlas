@@ -160,9 +160,41 @@ def not_faculty_row(text):
     return bool(INCOMING.search(t)) or (bool(NOT_FACULTY.search(t)) and not re.search(r'professor|lecturer|faculty', t, re.I))
 
 
+def own_page_source(x, s):
+    """A source the census row itself records as the person's own page (owner 2026-12-29): its URL is the row's reviewed
+    `profile_url` or `pi_basis` page. Such a quote proves its year without repeating the name ('I am an assistant professor
+    at TU Delft', '哈尔滨工业大学航天学院副教授', an ORCID employment role): the page, not the sentence, identifies the person.
+    The page was reviewed as this person's basis (a roster chosen as the basis lists the person, if only under another
+    script). The quote must itself state a faculty rank with no past-tense marker (OWN_PAGE_RANK/OWN_PAGE_PAST); the
+    faculty-row, hash, date and window guards still apply; any other source still needs the name."""
+    url, q = s.get('url'), ' '.join(str(s.get('quote') or '').split())
+    if not (bool(url) and url in {x.get('profile_url'), (x.get('pi_basis') or {}).get('url')} - {None, ''}
+            and bool(OWN_PAGE_RANK.search(q)) and not OWN_PAGE_PAST.search(q) and not OWN_PAGE_CLOSED_RANGE.search(q)):
+        return False
+    so = s.get('structured_role_observation')
+    if isinstance(so, dict) or re.search(r'orcid\.org/', url):
+        # an ORCID-style employment role is dated by its own start/end date, never by the record's fetch time
+        # (Duke 2026-12-29: an Associate Professor role that ended in 2017, fetched 2026)
+        d = re.match(r'(\d{4})', str((so or {}).get('date') or ''))
+        return bool(d) and int(d.group(1)) == source_year(s)
+    if re.search(r'\.pdf(?:$|[?#])', url, re.I) or re.search(r'\bcv\b|curriculum|resume', url, re.I):
+        # a CV lists every post: without the name, only a line marked present proves the capture year
+        # (USTC 2026-12-29: 'Associate Professor ... USTC' under a later 'Professor ... SYSU 2017.12-Present')
+        return bool(OWN_PAGE_PRESENT.search(q))
+    return True
+
+
+# Without the name, the quote itself must state a faculty rank, in the present: 'Before joining UMass, he worked as an
+# assistant professor at SMU', an old line of a CV kept on a later employer's site, an address or a committee role prove nothing.
+OWN_PAGE_RANK = re.compile(r'\b(?:professor(?:ship)?|lecturer|reader|prof\.)|(?:教授|讲师|研究员|博导|博士生导师|硕导|硕士生导师|교수|准教授|講師)', re.I)
+OWN_PAGE_CLOSED_RANGE = re.compile(r'(?<!\d)(?:\d{1,2}/)?(?:19|20)\d\d(?:[./]\d{1,2})?\s*(?:-|–|—|~|to|至|到)\s*(?:\d{1,2}/)?(?:19|20)\d\d(?!\d)')  # '2014-2018 Assistant Professor': a past post
+OWN_PAGE_PRESENT = re.compile(r'\b(?:present|now|current(?:ly)?)\b|(?:至今|现任|现为|目前)', re.I)
+OWN_PAGE_PAST = re.compile(r'\b(?:before|formerly|former|previously|worked as|served as|was an?|until|retired|emerit\w*|moved|left)\b|(?:曾任|曾经|原任|退休|荣休)', re.I)
+
+
 def pi_listings(x, yearly, n, source_role_override=None):
     """A PI's dated listings, {year: listing}: the census row's own sources (a dated capture whose quote names the
-    family name and is a faculty row) and the verified yearly department listings (listings/<school>/listings.json) of
+    family name, or whose page is the row's own profile/basis page, and is a faculty row) and the verified yearly department listings (listings/<school>/listings.json) of
     the PI's census rows; the first listing of a year is kept."""
     import source_role_corrections as SRC
     role_observations = SRC.reviewed_observations(source_role_override or {})
@@ -189,7 +221,7 @@ def pi_listings(x, yearly, n, source_role_override=None):
         full_alias = any(' ' + ' '.join(a) + ' ' in ' ' + quote + ' ' for a in aliases)
         # A recorded Chinese full name is one opaque name, not an initial or surname.
         literal_alias = any(a in ''.join(str(s.get('quote') or '').split()) for a in literal_aliases)
-        named = bool(sur and sur in quote) or full_alias or literal_alias
+        named = bool(sur and sur in quote) or full_alias or literal_alias or own_page_source(x, s)
         if y and 2016 <= y <= 2026 and s.get('sha256') and s.get('quote') and named and not not_faculty_row(s['quote']):
             listings.setdefault(y, dict(url=s['url'], sha256=s['sha256'], quote=s['quote'], kind=s.get('kind') or '', year=y,
                                         **{k: s[k] for k in ('rank', 'emeritus', 'visiting') if k in s}))
