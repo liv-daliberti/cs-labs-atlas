@@ -100,6 +100,42 @@ def submit_pins(this_checkout, main_checkout, args):
     return pins, args
 
 
+def _gpu_option(word):
+    """--gres=gpu[:type]:N, --gpus=N, --gpus-per-node/-task/-socket=N, -GN (a count of 0 is not a GPU request)."""
+    if word.startswith('--gres='):
+        return 'gpu' in word
+    if word.startswith(('--gpus=', '--gpus-per-')):
+        return word.split('=', 1)[-1] not in ('', '0')
+    if word.startswith('-G') and not word.startswith('--'):
+        return word[2:].lstrip('=') not in ('', '0')
+    return False
+
+
+def requests_gpu(args, cwd='.'):
+    """True when an `atlas submit` asks Slurm for a GPU, in the options before the script or in the script's #SBATCH header.
+    Owner 2026-12-29: no CPU jobs on Slurm. Every node in every partition has GPUs, so CPU-only work runs locally on soak."""
+    words, script, i = [], None, 0
+    while i < len(args):
+        a = args[i]
+        if a in ('--gres', '--gpus', '-G'):                       # value in the next word
+            words.append((a + '=' if a.startswith('--') else a) + (args[i + 1] if i + 1 < len(args) else ''))
+            i += 2
+            continue
+        if a.startswith('-'):
+            words.append(a)
+        elif (Path(cwd) / a).is_file():
+            script = Path(cwd) / a
+            break
+        i += 1
+    if script is not None:
+        for line in script.read_text(errors='replace').splitlines()[1:]:
+            if line.startswith('#SBATCH'):
+                words.extend(line.split()[1:2])
+            elif line.strip() and not line.startswith('#'):
+                break
+    return any(_gpu_option(w) for w in words)
+
+
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     if not argv or argv[0] in ('-h', '--help', 'help'):
@@ -128,6 +164,10 @@ def main(argv=None):
     if kind == 'sh':
         return _run(['bash', CODE / target, *args])
     if cmd == 'submit':  # the job runs the code of THIS commit, whatever lands before it starts (tools/job_code_snapshot.sh)
+        if not requests_gpu(args, os.getcwd()):
+            print('atlas submit: refused, no GPU requested (no --gres=gpu:... / --gpus / -G in the options or the #SBATCH header). '
+                  'Owner 2026-12-29: no CPU jobs on Slurm, because every node has GPUs; run CPU work locally on soak (nice).', file=sys.stderr)
+            return 3
         pins, args = submit_pins(CODE, Path(_paths().CODE), args)
         if pins is None:
             print('atlas submit: cannot read HEAD of the pinned checkout', file=sys.stderr)

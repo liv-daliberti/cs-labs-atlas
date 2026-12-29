@@ -22,7 +22,7 @@ def repo_with_code(tmp_path):
 
 
 def run(r, script, env_extra=None):
-    env = dict(os.environ, CS_ATLAS_CODE=str(r), TMPDIR=str(r.parent), SLURM_JOB_ID='42')
+    env = dict(os.environ, CS_ATLAS_CODE=str(r), TMPDIR=str(r.parent), SLURM_JOB_ID='42', SLURM_JOB_GPUS='0')   # a GPU job: see the CPU-job test
     for name in ['CS_ATLAS_SNAPSHOT_COMMIT', 'SNAPSHOT_REPO', 'SNAPSHOT_DIR', 'SNAPSHOT_MIN_KB']:
         env.pop(name, None)
     env.update(env_extra or {})
@@ -129,3 +129,20 @@ def test_fixture_repository_is_independent_of_enclosing_job_snapshot(tmp_path, m
     assert 'commit ' + git(fixture, 'rev-parse', 'HEAD') in result.stdout
     assert result.stdout.splitlines()[1] == 'print("v1")'
     assert not (tmp_path / 'enclosing-snapshot').exists()
+
+
+def test_a_slurm_job_without_a_gpu_is_refused_before_any_work(tmp_path):
+    """Owner 2026-12-29: no CPU jobs on Slurm (every node has GPUs). The helper stops such a job before extracting anything."""
+    r = repo_with_code(tmp_path)
+    env = {'SLURM_JOB_GPUS': '', 'SLURM_STEP_GPUS': '', 'SLURM_GPUS_ON_NODE': '', 'CUDA_VISIBLE_DEVICES': ''}
+    p = run(r, 'echo "work ran"', env)
+    assert p.returncode == 9 and 'work ran' not in p.stdout          # sourcing failed, so `|| exit 9` ended the job
+    assert 'refused' in p.stderr and 'no GPU' in p.stderr
+    assert not list(tmp_path.glob('atlas-code-*'))
+
+
+def test_outside_slurm_the_guard_does_not_apply(tmp_path):
+    r = repo_with_code(tmp_path)
+    p = run(r, 'cat "$CS_ATLAS_TOOLS/x.py"', {'SLURM_JOB_ID': '', 'SLURM_JOB_GPUS': ''})
+    assert p.returncode == 0, p.stderr
+    assert p.stdout.splitlines()[-1] == 'print("v1")'

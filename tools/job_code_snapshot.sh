@@ -12,6 +12,12 @@
 # SNAPSHOT_REPO=<checkout> takes the code from another checkout of the repository (a worktree under test; default the main
 # checkout). SNAPSHOT_DIR=<dir> puts the snapshot there (the caller removes it); otherwise it is $TMPDIR/atlas-code-<user>-<jobid>,
 # removed by an EXIT trap this file installs only when the caller has none (else call snapshot_remove from your trap).
+# Owner 2026-12-29: no CPU jobs on Slurm. Every node in every partition has GPUs, so a Slurm job that was given no GPU stops here,
+# before it does any work. Run CPU work locally on soak instead (`atlas submit` already refuses such scripts; this also catches plain sbatch).
+if [ -n "${SLURM_JOB_ID:-}" ] && [ -z "${SLURM_JOB_GPUS:-}${SLURM_STEP_GPUS:-}${SLURM_GPUS_ON_NODE:-}${CUDA_VISIBLE_DEVICES:-}" ]; then
+  echo "job_code_snapshot: refused: Slurm job $SLURM_JOB_ID has no GPU. No CPU jobs on Slurm (every node has GPUs); run it locally on soak" >&2
+  return 3 2>/dev/null || exit 3
+fi
 _c=${CS_ATLAS_SNAPSHOT_COMMIT:-}
 _how=submit
 [ -n "$_c" ] || { _c=HEAD; _how=job-start; }

@@ -42,3 +42,26 @@ def test_bin_atlas_uses_its_own_atlas_cli_whatever_the_cwd(tmp_path):
     (tmp_path / 'atlas_cli' / '__main__.py').write_text('')
     out = subprocess.run([str(CODE / 'bin' / 'atlas'), 'help'], cwd=tmp_path, capture_output=True, text=True)
     assert out.returncode == 0 and 'usage: atlas' in out.stdout
+
+
+def test_submit_refuses_a_job_that_requests_no_gpu(tmp_path, monkeypatch, capsys):
+    """Owner 2026-12-29: no CPU jobs on Slurm (every node has GPUs). sbatch is never called for a CPU-only script."""
+    (tmp_path / 'cpu.slurm').write_text('#!/bin/bash\n#SBATCH --cpus-per-task=2\n#SBATCH --mem=8G\necho hi\n#SBATCH --gres=gpu:1\n')
+    monkeypatch.chdir(tmp_path)
+    import atlas_cli as A
+    called = []
+    monkeypatch.setattr(A, '_run', lambda argv, cwd=None: called.append(argv) or 0)
+    assert A.main(['submit', '--partition=all', 'cpu.slurm']) == 3
+    assert not called
+    assert 'no GPU requested' in capsys.readouterr().err
+
+
+def test_requests_gpu_reads_options_and_the_sbatch_header(tmp_path):
+    import atlas_cli as A
+    (tmp_path / 'cpu.slurm').write_text('#!/bin/bash\n#SBATCH --mem=8G\necho hi\n')
+    (tmp_path / 'gpu.slurm').write_text('#!/bin/bash\n#SBATCH --job-name=x\n#SBATCH --gres=gpu:a100:1\necho hi\n')
+    yes = [['gpu.slurm'], ['--gres=gpu:2', 'cpu.slurm'], ['--gpus=1', 'cpu.slurm'], ['-G', '1', 'cpu.slurm'], ['--gres', 'gpu:1', 'cpu.slurm'],
+           ['--gpus-per-node=2', 'cpu.slurm']]
+    no = [['cpu.slurm'], ['--gpus=0', 'cpu.slurm'], ['--gres=tmp:10G', 'cpu.slurm'], ['cpu.slurm', '--gres=gpu:1']]   # after the script: its own args
+    assert all(A.requests_gpu(a, tmp_path) for a in yes)
+    assert not any(A.requests_gpu(a, tmp_path) for a in no)
