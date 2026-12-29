@@ -33,6 +33,25 @@
     "census-overrides-school.json period override_period_s4add_cuhksz_pooi_yuen_kam",
     "hierarchy/cuhksz/reviewed/person-website-review.json: absence row"
    ]
+  },
+  "students": {
+   "code": "sources_exhausted",
+   "why": "The two school profiles name no student, the school PhD student search shows no records, and no lab or personal site is linked.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20260418101436id_/https://sai.cuhk.edu.cn/en/teacher/159 (SAI profile, stored capture)",
+    "https://web.archive.org/web/20250421081316id_/https://sse.cuhk.edu.cn/en/faculty/pooiyuenkam (SSE profile, stored capture)",
+    "https://web.archive.org/web/20260203022137id_/https://sai.cuhk.edu.cn/en/student-search (SAI Ph.D. student search: no records)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260418101436id_/https://sai.cuhk.edu.cn/en/teacher/159",
+     "sha256": "7a30126fbdb57e77ab850421f5dc2df0c296cc493709e48166f314e3d1401ee0",
+     "quote": "He is now a professor at the CUHK(SZ)"
+    }
+   ]
   }
  },
  "Wang, Xiao-Ping": {
@@ -44,6 +63,433 @@
    "sources_checked": [
     "census-overrides-school.json period override_period_s4add_cuhksz_wang_xiao_ping",
     "schools/cuhksz/raw/openalex-sweep.sqlite (2016-2026): A5100459925 2025 works"
+   ]
+  },
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The school profile names no student. The CUHK-Shenzhen personal site it links, myweb.cuhk.edu.cn/wangxiaoping, has no archive capture.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20260124042925id_/https://sse.cuhk.edu.cn/en/faculty/wangxiaoping (SSE profile, Wayback 2026-01; no advisees)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260124042925id_/https://sse.cuhk.edu.cn/en/faculty/wangxiaoping",
+     "sha256": "33df02b3b3c06f4ea1ca3c896b2e01c3ce4cc429326439da17900ba3f6be9a7e",
+     "quote": "Prof. Wang is currently a Presidential Chair Professor"
+    }
+   ]
+  }
+ },
+ "Connie Chang-Hasnain": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Read the archived myweb home, publications, Projects and Labs pages and the school faculty list. The Labs page is empty and no page names a student.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20251208133711id_/https://myweb.cuhk.edu.cn/conniechang (stored faculty site home page, Wayback 2025-12; no member list)",
+    "https://web.archive.org/web/20260118203221id_/https://myweb.cuhk.edu.cn/conniechang/Home/AcademicPublications (stored publications page, Wayback 2026-01; no members)",
+    "https://web.archive.org/web/20260925143321id_/https://sse.cuhk.edu.cn/en/teacher-search (stored SSE faculty list; links only the myweb site)",
+    "https://web.archive.org/web/20260118192637id_/https://myweb.cuhk.edu.cn/conniechang/Home/OurTeams (myweb Labs (OurTeams) page, Wayback 2026-01, no members)",
+    "https://web.archive.org/web/20260118205015id_/https://myweb.cuhk.edu.cn/conniechang/Home/MediaReport (myweb Labs page (MediaReport), Wayback 2026-01, empty)",
+    "https://web.archive.org/web/20260118205015id_/https://myweb.cuhk.edu.cn/conniechang/Home/MediaReport (Labs page (archived): empty)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20251208133711id_/https://myweb.cuhk.edu.cn/conniechang",
+     "sha256": "df7704761f5d498ecec893d41ca0f7ee4fd3fabb3fb0e8a8f4318e1d0138fd90",
+     "quote": "Connie Chang-Hasnain is the professor at the School of Science and Engineering"
+    }
+   ]
+  }
+ },
+ "David Zhang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Read the PolyU homepage, its teaching page and the CV. The CV names award-winning students of earlier schools only, and no page names a CUHK-Shenzhen student.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "http://www4.comp.polyu.edu.hk/~csdzhang/ (PolyU homepage, live; no member list)",
+    "http://www4.comp.polyu.edu.hk/~csdzhang/David_CV.pdf (CV; start date; only award winners named as students, no CUHK-Shenzhen supervision list)",
+    "http://www4.comp.polyu.edu.hk/%7Ecsdzhang/teaching.html (homepage teaching page, live (course list))",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "http://www4.comp.polyu.edu.hk/~csdzhang/David_CV.pdf",
+     "sha256": "ff3357f30dced96a7346bb7326fd73b0c06edcc68fd01d6c59c42fe8a0c40265",
+     "quote": "Chinese University of Hong Kong, Shenzhen (2018"
+    }
+   ]
+  }
+ },
+ "Jakwang Kim": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "At CUHK-Shenzhen since fall 2025. The homepage, CV page and archived data-science PhD directory name no student of theirs.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://sites.google.com/view/jakwangkim (homepage, live 2026)",
+    "https://sites.google.com/view/jakwangkim/cv (CV page, live 2026 (CV itself is a Google Drive file, not read))",
+    "https://web.archive.org/web/20260109134345id_/https://sds.cuhk.edu.cn/en/student-search (SDS PhD directory (parts archived 2025-26), no entry naming him)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://sites.google.com/view/jakwangkim",
+     "sha256": "11d49e36f309745257e49e00c079ac28d6b29630365491c46d1f5866ad067247",
+     "quote": "From fall 2025, I am an assistant professor"
+    }
+   ]
+  }
+ },
+ "Jun Han": {
+  "students": {
+   "code": "pi_left_school",
+   "why": "Left CUHK-Shenzhen for HKUST in 2024. The CV supervision section lists only Notre Dame students and the current group page lists only HKUST members.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://stevenhan1991.github.io/ (homepage, live 2026 (now HKUST))",
+    "https://stevenhan1991.github.io/group/ (group page, live (HKUST members only))",
+    "https://web.archive.org/web/20220721043605id_/https://stevenhan1991.github.io/ (homepage, Wayback 2022 (CUHK-Shenzhen; no members))",
+    "https://web.archive.org/web/20241117164411id_/https://stevenhan1991.github.io/ (homepage, Wayback 2024 (no members))",
+    "https://web.archive.org/web/20241103090404id_/http://stevenhan1991.github.io/assets/pdf/cv.pdf (CV PDF, Wayback 2024 (supervision section lists Notre Dame students only))",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://stevenhan1991.github.io/",
+     "sha256": "7bde1130bf4cdf8ee8f7364e2cec481ba0f6b8f49c96afc40888c2cbc8122fa7",
+     "quote": "Offically joined HKUST"
+    }
+   ]
+  }
+ },
+ "Kai Zhou": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The school profile names no student. The CUHK-Shenzhen personal site it links, myweb.cuhk.edu.cn/zhoukai, has no archive capture and the host is not read live.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20260124051159id_/https://sse.cuhk.edu.cn/en/faculty/zhoukai (SSE profile, Wayback 2026 (no students named))",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260124051159id_/https://sse.cuhk.edu.cn/en/faculty/zhoukai",
+     "sha256": "3c7e62c1fa5e38078e9756422c335d5b2ef53c13d9b566c326e9eef5086b87aa",
+     "quote": "Since the end of 2023 he joined CUHK(SZ) as an Assistant Professor"
+    }
+   ]
+  }
+ },
+ "Li Jiang": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Read the live and 2025 archived homepage: biography, publications, service and teaching, with a call for applicants. No member list is linked.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://llijiang.github.io (homepage, live 2026 (no member list))",
+    "https://web.archive.org/web/20251010162755id_/https://llijiang.github.io (homepage, Wayback 2025 (no member list))",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://llijiang.github.io",
+     "sha256": "87bd78bdb9ded7bb159ba87d100255335fae62a74c530b0f184f9630399c4045",
+     "quote": "I am looking for self-motivated PhD and MPhil students"
+    }
+   ]
+  }
+ },
+ "Li Qiu": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "Joined in 2024; the school page has no member list. Its Labs page, myweb.cuhk.edu.cn/qiuli/Home/MediaReport, and Projects page have no readable archive capture.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20261215105022id_/https://myweb.cuhk.edu.cn/qiuli (faculty page, Wayback 2026-12 (no member list))",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20261215105022id_/https://myweb.cuhk.edu.cn/qiuli",
+     "sha256": "3e062cf9e4d8f336f9f47ef0bf9ad18ea381c5fbc80e3f1c1a33f0e288b9d18e",
+     "quote": "He joined The Chinese University of Hong Kong, Shenzhen in 2024"
+    }
+   ]
+  }
+ },
+ "PUI, David You-Hong": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The lab website home names no student. Its Labs and Projects pages (myweb.cuhk.edu.cn/puiyouhong/Home/MediaReport and OurTeams) have no archive capture.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20251208130340id_/https://myweb.cuhk.edu.cn/puiyouhong (lab website home, Wayback 2025-12)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20251208130340id_/https://myweb.cuhk.edu.cn/puiyouhong",
+     "sha256": "af84c3fcd752c6971fd7a3b46adfa5a82cc15b2dc475462a00f9963beb81174d",
+     "quote": "Presidential Chair Professor in School of Science and Engineering"
+    }
+   ]
+  }
+ },
+ "Qingyu Li": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "At CUHK-Shenzhen since January 2025. The homepage, CV page and teaching page name no student here; the only thesis supervision shown was at TU Munich.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://lqycrystal.github.io/qingyuli.github.io/ (homepage, stored live)",
+    "https://lqycrystal.github.io/qingyuli.github.io/cv/ (CV page, live)",
+    "https://lqycrystal.github.io/qingyuli.github.io/teaching/ (teaching page, live (master thesis supervision at TU Munich only))",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://lqycrystal.github.io/qingyuli.github.io/",
+     "sha256": "a139b289f17a1e9b1c3f97055904c4a71c77d6a688a6d17367726ae6439f0166",
+     "quote": "I am actively seeking self-motivated PhD"
+    },
+    {
+     "url": "https://lqycrystal.github.io/qingyuli.github.io/cv/",
+     "sha256": "1a23eb9f9c990def7aee9382ba308dfca65bed261e05690160c89d0bf5b16696",
+     "quote": "Jan. 2025 - Current"
+    }
+   ]
+  }
+ },
+ "Shixiong Chen": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "The School of Medicine profile and the joint laboratory contact page name no student, and no own site is linked.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20251109031849id_/https://med.cuhk.edu.cn/en/teacher/1062 (School of Medicine profile, stored capture)",
+    "https://web.archive.org/web/20250316131459id_/https://med.cuhk.edu.cn/en/page/1466 (joint laboratory page: lists him as contact, no students)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20251109031849id_/https://med.cuhk.edu.cn/en/teacher/1062",
+     "sha256": "e3cbd29e580ef225b07c10aa580f530285ab5674be369fe3365e7acc55de5997",
+     "quote": "He is currently an associate professor in School of"
+    }
+   ]
+  }
+ },
+ "SHUAI, Zhigang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The school page has no member list. The group site it names, www.shuaigroup.net, answered 403 and was not read further.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20251208123959id_/https://myweb.cuhk.edu.cn/shuaizhigang (school homepage, Wayback 2025-12-08; no member list)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20251208123959id_/https://myweb.cuhk.edu.cn/shuaizhigang",
+     "sha256": "b2ed9e23d54a0cfaf28e74bbfd650c47d65775e7614ff20a3c5a09b05d74da77",
+     "quote": "since 2022, he joined the School of Science and Engineering"
+    }
+   ]
+  }
+ },
+ "Shuguang Cui": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The school page has no member list and links no own site. Its Labs and Projects pages under myweb.cuhk.edu.cn/cuishuguang have no archive capture.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20260423083121id_/https://myweb.cuhk.edu.cn/cuishuguang (school homepage, Wayback 2026-04-23; no member list, Personal Website field empty)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260423083121id_/https://myweb.cuhk.edu.cn/cuishuguang",
+     "sha256": "98217d7ce43db604a773d05b9398238f05719d692cb3f623e5c2a4437d38501a",
+     "quote": "Chair Professor in Electrical and Computer Engineering at the Univ. of Arizona"
+    }
+   ]
+  }
+ },
+ "Terry Ye": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The school page has no member list and links no own site. Its Labs and Projects pages under myweb.cuhk.edu.cn/taoye have no archive capture.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20251208124636id_/https://myweb.cuhk.edu.cn/taoye (school homepage, Wayback 2025-12-08; no member list)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20251208124636id_/https://myweb.cuhk.edu.cn/taoye",
+     "sha256": "9d51885f0ab24f835706e6ee6f478fc41994e1d5412428a159658889cffe7fbd",
+     "quote": "Before joining CUHK(SZ), Dr. Ye had been the Professor"
+    }
+   ]
+  }
+ },
+ "Wang, Dong": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "Read the archived personal home and research pages; the site has no people page and the only readable pages name no student. The teaching page has no capture.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20240710070925id_/https://mypage.cuhk.edu.cn/academics/wangdong/ (PI homepage, Wayback 2024-07 (newest in 2024-2026); no member list)",
+    "https://web.archive.org/web/20240418003431id_/https://mypage.cuhk.edu.cn/academics/wangdong/research.html (research page, Wayback 2024-04 (publication list))",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240710070925id_/https://mypage.cuhk.edu.cn/academics/wangdong/",
+     "sha256": "65ee0945210d23244d2dc4117dde76fec5a577317451eb4282233a991148e18a",
+     "quote": "Dong is an Assistant Professor in Mathematics at the Chinese University of Hong Kong, Shenzhen from Aug. 2020"
+    },
+    {
+     "url": "https://web.archive.org/web/20240710070925id_/https://mypage.cuhk.edu.cn/academics/wangdong/",
+     "sha256": "65ee0945210d23244d2dc4117dde76fec5a577317451eb4282233a991148e18a",
+     "quote": "Research assistant/ Ph.D./ Postdoc positions are available"
+    }
+   ]
+  }
+ },
+ "Wenye Li": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "The only personal site is an under-construction page that names nobody.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20250210133745id_/https://mypage.cuhk.edu.cn/academics/wyli/ (personal site, Wayback 2025-02)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20250210133745id_/https://mypage.cuhk.edu.cn/academics/wyli/",
+     "sha256": "b905178cabdc581058bca1b92ad6bd2286b38d2562f065365607a52d6e13fc27",
+     "quote": "Under construction."
+    }
+   ]
+  }
+ },
+ "Yang Li": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "Joined CUHK-Shenzhen in March 2026. The group page lists only students graduated 2022-2025 at Tsinghua and no current member.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://yangli-feasibility.com/home/group.html (research group page, live)",
+    "https://yangli-feasibility.com/home/ (home, live)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://yangli-feasibility.com/home/",
+     "sha256": "aa4117676c709b3f0c27e2044f4e265b4f66721998c3b3bc6dd790539d4bf7d8",
+     "quote": "I joined the School of AI at The Chinese University of Hong Kong, Shenzhen"
+    }
+   ]
+  }
+ },
+ "Ying-Chih Chiang": {
+  "students": {
+   "code": "primary_source_access_gap",
+   "why": "The archived personal page shows only career and education. The Lab page it links, mypage.cuhk.edu.cn/academics/chiangyc/lab.html, has no archive capture.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20250317120655id_/https://mypage.cuhk.edu.cn/academics/chiangyc/about.html (PI page, Wayback 2025-03 (index.html 2025-01 identical))",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20250317120655id_/https://mypage.cuhk.edu.cn/academics/chiangyc/about.html",
+     "sha256": "931c115d581bcb9ccf39f0c6ad624174ed0b5b21a0e848b6c4e6dc8faebd4fb0",
+     "quote": "2020/03 - present: Assistant professor"
+    }
+   ]
+  }
+ },
+ "Yuhua Jin": {
+  "students": {
+   "code": "new_arrival_no_students_yet",
+   "why": "At CUHK-Shenzhen since 2024. The homepage and CV name no student and the site has no people page.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://ultra-jin.com/ (home, live)",
+    "https://ultra-jin.com/curriculum-vitae/ (CV page, live)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://ultra-jin.com/",
+     "sha256": "e939269dcdf7df24344db132167f388b6cd49f58eb75ef168b7b165a73c5ed73",
+     "quote": "I’m currently building my research team"
+    }
+   ]
+  }
+ },
+ "Yutian Li": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "The school profile (biography and publications) names no student, and no own site is linked.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20250318035250id_/https://sse.cuhk.edu.cn/en/faculty/liyutian (SSE profile, Wayback 2025-03)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20250318035250id_/https://sse.cuhk.edu.cn/en/faculty/liyutian",
+     "sha256": "2bb3a402ea600088c0eb2491e56c61baa82a1c51a6abf2c3f4d6b58c93c717aa",
+     "quote": "He Joined the School of Science and Engineering"
+    }
+   ]
+  }
+ },
+ "ZHANG, Rui": {
+  "students": {
+   "code": "sources_exhausted",
+   "why": "The school profile names no student and links no own site.",
+   "reviewed_at": "2026-12-28",
+   "reviewed_by": "claude-s06-1228",
+   "sources_checked": [
+    "https://web.archive.org/web/20260124060732id_/https://sse.cuhk.edu.cn/en/faculty/zhangrui (SSE profile, Wayback 2026-01)",
+    "stage-6 lab-by-lab review 2026-12-28 (scratch/s6-1228/BRIEF.md): profile, homepage, lab pages, CV and archived captures where the site allows them"
+   ],
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260124060732id_/https://sse.cuhk.edu.cn/en/faculty/zhangrui",
+     "sha256": "d3b78bdfc4da8aea9c47dcd23845cafafb93d02f501c66a18efe747a4e4f59df",
+     "quote": "Since 2022, he has joined the School of Science and Engineering"
+    }
    ]
   }
  }
